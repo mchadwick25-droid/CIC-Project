@@ -1,0 +1,498 @@
+{
+ "schema_version": 1,
+ "work_key": "jerome-opera-pl23-part1-with-regula-pachomii-lat-m/the-rule-of-pachomius-praecepta-instituta-judicia-monita-and",
+ "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+ "title": "The Rule of Pachomius and related Pachomian writings, in Jerome's Latin",
+ "row_ids": [
+  "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883--regula-pachomii-in-jerome-s-latin"
+ ],
+ "work_lines": [
+  4235,
+  7290
+ ],
+ "in_brief": "Jerome's Latin version, made from Greek, of rules, admonitions and letters of the Pachomian monasteries in Egypt. His preface says it was for Latin monks who knew neither Greek nor Egyptian. It holds numbered rules, exhortations, letters and coded sayings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome's preface says he dictated this Latin to a secretary from a Greek version of the precepts of Pachomius, Theodorus and Orsiesius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4343,
+     "words": "quo Pachomii et Theodori et Orsiesii precepta"
+    },
+    {
+     "line": 4352,
+     "words": "accito notario, ut erant de"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Jerome says the presbyter Silvanus sent him the books to translate. The presbyter Leontinus and other brothers, sent for this purpose, pressed him while he was silent in grief for Paula.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4335,
+     "words": "accepi libros ab homine Dei"
+    },
+    {
+     "line": 4350,
+     "words": "urgebant autem missi ad"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Jerome reports Silvanus saying that many Latins in the Thebaid monasteries and at Metanoea knew neither Egyptian nor Greek, the languages in which the precepts were written.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4341,
+     "words": "habitarent plurimi Latinorum, qui"
+    },
+    {
+     "line": 4342,
+     "words": "ignorarent /Egyptiacum | Grecumque sermonem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Schodde, writing in 1885 without having seen it, denies that the 194-article Rule translates Pachomius's original rules. Following Mangold, he calls it an enlarged form of the shorter list in Palladius and Sozomen.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "pachomius_rules-ethiopic_schodde1885.txt",
+     "line": 146,
+     "words": "But this cannot be the case, as Orsiesius and Theodorus"
+    },
+    {
+     "file": "pachomius_rules-ethiopic_schodde1885.txt",
+     "line": 146,
+     "words": "evidently enlarged forms of the shorter list"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Latin edition's editor dates the translation to the end of 404, or into 405, because the preface mourns Paula, whose death he places early in 404.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4303,
+     "words": "catur 404, sub cujus initium, dormivit"
+    },
+    {
+     "line": 4305,
+     "words": "Ad ejusdem igitur anni finem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The work is in Latin. Jerome says that in the letters he kept the coded signs as he found them and imitated the plainness of Egyptian speech, so that rhetoric should not change apostolic men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4494,
+     "words": "nos Epistolas"
+    },
+    {
+     "line": 4495,
+     "words": "in nostram linguam vertimus, eadem ut"
+    },
+    {
+     "line": 4497,
+     "words": "Egyptii sermonis imitati sumus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The editor says Pachomius first wrote the Rule in Syriac and it was then put into Greek. Jerome's preface speaks of Egyptian turned into Greek. The two accounts do not agree.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4243,
+     "words": "quam Syriace ab ipso auctore conscriptam"
+    },
+    {
+     "line": 4353,
+     "words": "Egyptiaca in Grecam linguam versa"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The dossier holds numbered rules under several headings (precepts, institutes, judgements, laws), then exhortations (Monita), letters and coded sayings of Pachomius, and an Easter letter of Theodorus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4524,
+     "words": "EXORDIUM PR/JECEPTORUM"
+    },
+    {
+     "line": 5927,
+     "words": "PRJECEPTA ATQUE JUDICIA"
+    },
+    {
+     "line": 6286,
+     "words": "EPISTOLA ET VERBA MYSTICA"
+    },
+    {
+     "line": 7212,
+     "words": "Ad omnia Monasteria de Pascha"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Jerome presents Pachomius, Theodorus and Orsiesius as the first founders of monasteries in the Thebaid and Egypt, following a command of God and of an angel sent for this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4344,
+     "words": "Qui primi per Thebaidem et"
+    },
+    {
+     "line": 4346,
+     "words": "preceptum Dei, et angeli"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Several letters use single letters as a secret language. A heading to the first says readers hear the sound but cannot understand its force or sense.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6295,
+     "words": "nos sonwm audimus"
+    },
+    {
+     "line": 4492,
+     "words": "alphabetum speciale, signis quibusdam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor says printed editions before Holstenius gave neither the whole Rule nor the judgements, admonitions and letters, although Jerome's preface shows these were translated together.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4287,
+     "words": "Ille tamen editiones nec totam"
+    },
+    {
+     "line": 4289,
+     "words": "simul abs Hieronymo fuisse Latine reddita"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's 1883 Paris reprint of the Verona edition of Vallarsi and Maffei. Its editor follows Holstenius's text of the Rule (Rome 1661), compared with the editions of Statius and Ciaconius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 394,
+     "words": "VALLARSII ET MAFF"
+    },
+    {
+     "line": 402,
+     "words": "RECOGNOSCENTE J.-P. MIGNE"
+    },
+    {
+     "line": 4,
+     "words": "1883 (title page of tomus secundus"
+    },
+    {
+     "line": 4290,
+     "words": "Lucz Holstenii sedulitati gratia est habenda"
+    },
+    {
+     "line": 4293,
+     "words": "Hoc itaque nos utimur exemplari"
+    },
+    {
+     "line": 4296,
+     "words": "principem editionem, Achilis Statii"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Theodorus's Easter letter, addressed to all the monasteries, calls everyone to the gathering, so as to fulfil the rules of 'our Father', who founded the common life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7212,
+     "words": "Ad omnia Monasteria de Pascha"
+    },
+    {
+     "line": 7232,
+     "words": "Pater noster, a quo"
+    },
+    {
+     "line": 7273,
+     "words": "sanctorum et Patris nostri regulas impleamus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This printing's two columns run into each other in the scanned text, mixed with footnotes and variant readings. Check wording against the page image before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "with the two columns of each page run together in places"
+    },
+    {
+     "line": 4567,
+     "words": "rit ad focum, quem propter calefacienda"
+    },
+    {
+     "line": 4632,
+     "words": "Ad principis editionis fidem capitulum istud"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor reports that some denied Jerome made this translation, because his list of church writers leaves Pachomius out. He rejects this: the list was written nearly thirteen years before the translation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4274,
+     "words": "ut illos adeo putem desipere"
+    },
+    {
+     "line": 4275,
+     "words": "quod Pachomium Hieronymus inter Ecclesiasticos"
+    },
+    {
+     "line": 4278,
+     "words": "subsecuta est post tredecim ferme annorum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Chapter 193, on the discipline of women, is cut short here with 'etc.' A note says Holstenius placed the rest among rules for virgins, trusting a manuscript that does not count it among Pachomius's precepts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6194,
+     "words": "De puellarum disciplina"
+    },
+    {
+     "line": 6205,
+     "words": "Reliqua hujus capituli alio in loco"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Jerome made the translation: the editor's Admonitio and Jerome's preface, lines 4235-4503"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the Pachomian originals and the Greek version were written: the editor's Admonitio and Jerome's preface, lines 4235-4503"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Jerome made the Latin",
+   "ref": "Preface 1-2",
+   "lines": [
+    4324,
+    4398
+   ],
+   "anchor": {
+    "line": 4335,
+    "words": "accepi libros ab homine Dei"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "Jerome's account of who sent the Pachomian books, why Latin monks needed them, how he dictated the translation from a Greek version, and his hope that Eustochium and his brothers would use it.",
+   "limit": "Jerome's own account of his work. What he says about an angel and about the first founders is what he reports, not independent proof."
+  },
+  {
+   "id": "p2",
+   "label": "How a Tabennesiot monastery is arranged",
+   "ref": "Preface 2-9",
+   "lines": [
+    4384,
+    4503
+   ],
+   "anchor": {
+    "line": 4391,
+    "words": "domo quadraginta plus minusve fratres habitent"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C12.S3",
+    "C7.S5",
+    "C7.S6",
+    "C12.S1",
+    "C12.S2"
+   ],
+   "establishes": "Houses of about forty under a head, rank by entry and not age, clothing and few possessions, meals and fasts, the Easter gathering, the August forgiveness and the secret alphabet.",
+   "limit": "Jerome's summary in his preface, not a rule text. The figure of nearly fifty thousand at Easter is his and is not checked here."
+  },
+  {
+   "id": "p3",
+   "label": "Gathering to pray",
+   "ref": "Precepts I-XI",
+   "lines": [
+    4524,
+    4607
+   ],
+   "anchor": {
+    "line": 4545,
+    "words": "Cumque audierit vocem tub"
+   },
+   "speaker": "the Rule",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "A trumpet calls the brothers; they go meditating on scripture, keep their places, work cords while sitting, and are corrected for talking, laughing or lateness.",
+   "limit": "A rule of conduct for one monastic network's assembly. It says what was required, not how well it was kept."
+  },
+  {
+   "id": "p4",
+   "label": "Care of sick brothers",
+   "ref": "Precepts XL-XLVII",
+   "lines": [
+    4832,
+    4878
+   ],
+   "anchor": {
+    "line": 4846,
+    "words": "Qui egrotaverit, a preposito domus"
+   },
+   "speaker": "the Rule",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "The house head takes a sick brother to the infirmary and gets him what he needs; those who fall ill while travelling eat apart, with plenty; visits need permission.",
+   "limit": "Rules for the community's own members, including those sent out on a journey, not care of outsiders."
+  },
+  {
+   "id": "p5",
+   "label": "Entering the monastery",
+   "ref": "Precept XLIX",
+   "lines": [
+    4899,
+    4927
+   ],
+   "anchor": {
+    "line": 4899,
+    "words": "Si quis accesserit ad ostium"
+   },
+   "speaker": "the Rule",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "An applicant waits outside some days, learns the Lord's Prayer and psalms, is tested on whether he can give up parents and property, and then takes the monk's habit.",
+   "limit": "The rule for joining this monastic life. It concerns becoming a monk, not becoming a Christian."
+  },
+  {
+   "id": "p6",
+   "label": "Guests, women visitors and family",
+   "ref": "Precepts LI-LV",
+   "lines": [
+    4934,
+    5023
+   ],
+   "anchor": {
+    "line": 4950,
+    "words": "precipueque feminas"
+   },
+   "speaker": "the Rule",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Visiting clergy and monks have their feet washed; laymen, the weak and women are lodged separately, women with greater honour and care; contact with relatives is controlled.",
+   "limit": "A rule for reception and for members' kin. The pages are split in two columns, so check the wording on the scan."
+  },
+  {
+   "id": "p7",
+   "label": "Learning to read",
+   "ref": "Precepts CXXXIX-CXL",
+   "lines": [
+    5632,
+    5647
+   ],
+   "anchor": {
+    "line": 5642,
+    "words": "Postea vero scribentur ei elementa"
+   },
+   "speaker": "the Rule",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "A newcomer gets twenty psalms and two of the Apostle's letters, or other scripture; non-readers are taught, even unwillingly; all must hold at least New Testament and Psalter.",
+   "limit": "A stated requirement in one monastic rule. It is not evidence of how many monks did read, or of Christians outside."
+  },
+  {
+   "id": "p8",
+   "label": "Faults and their penalties",
+   "ref": "Judgements CLX-CLXXVI",
+   "lines": [
+    5927,
+    6051
+   ],
+   "anchor": {
+    "line": 6023,
+    "words": "veritatem, viginti viri sancti"
+   },
+   "speaker": "the Rule",
+   "questions": [
+    "C7.S5",
+    "C8.S7"
+   ],
+   "establishes": "Graded warnings and penalties for slander, anger, false witness, disobedience and neglect; some offences bring beating, including for boys; negligent superiors can be demoted.",
+   "limit": "Discipline prescribed inside the community, not the church's penance in general. Columns and variant notes are mixed in the scan."
+  }
+ ]
+}

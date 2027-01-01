@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-mendacio-on-lying-csel-41-scan",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "Augustine, On Lying (CSEL 41 Latin scan)",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-mendacio-on-lying-csel-41-scan"
+ ],
+ "work_lines": [
+  21105,
+  23572
+ ],
+ "in_brief": "Augustine's early Latin inquiry into what a lie is and whether a kind or useful lie can ever be right. He weighs both sides and concludes that one must never lie. He later said he had wanted to remove the book as obscure, but kept it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine says in his Retractations that he wrote a book On Lying, and gives its opening words, which match this text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8875,
+     "words": "Item de mendacio scripsi librum,"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8953,
+     "words": "Hic liber sic incipit: Magna quaestio est de mendacio."
+    },
+    {
+     "line": 21107,
+     "words": "quaestio est de mendacio, quae nos in ipsis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "He says he had meant to remove this book as obscure and troublesome, and had not published it. Finding it still there at his review, he kept it for necessary points the later book lacks.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8940,
+     "words": "hunc quoque auferre statueram de opusculis meis"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8942,
+     "words": "propter quod eum nec edideram"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8945,
+     "words": "cum eum incolumem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "He later wrote Against Lying. He says that book openly attacks lying throughout, while much of this one is an inquiry that weighs both sides toward the same end.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8942,
+     "words": "deinde, cum postea scripsissem"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 8948,
+     "words": "propterea uero illius inscriptio est: contra mendacium,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Bardenhewer's 1924 handbook dates it to about 395. The Benedictine note in the English translation agrees, from its place as the last work in the first book of the Retractations.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 36996,
+     "words": "to have been written about"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 36997,
+     "words": "first book, which contains those which he wrote before he"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3174,
+     "words": "keit der Lüge, „De mendacio\""
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "An inquiry into a hard question: what a lie is and whether one is ever right. Augustine says he will seek with those who seek and asserts nothing rashly at the outset.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21112,
+     "words": "quam quaestionem tam sollicite"
+    },
+    {
+     "line": 21113,
+     "words": "ut quaeramus cum quaerentibus;"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He speaks to whoever reads, asking the reader to finish the whole book before finding fault, and not to look for fine style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21147,
+     "words": "sane quisquis legis, nihil reprehendas,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Much of the book voices arguments on both sides, including those for useful lies. A sentence taken alone may state a case Augustine goes on to question or reject.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21406,
+     "words": "nam qui hoc"
+    },
+    {
+     "line": 21447,
+     "words": "Contra illi, quibus placet numquam mentiendum,"
+    },
+    {
+     "line": 23204,
+     "words": "Haec certe omnis disputatio quamuis alternet"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "His closing judgement is that one must never lie at all. He sorts lies into eight kinds and rejects each, even one told to protect someone's bodily purity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23439,
+     "words": "Elucet itaque discussis omnibus nihil aliud"
+    },
+    {
+     "line": 22552,
+     "words": "Nam primum est ad euitandum capitale menda"
+    },
+    {
+     "line": 23493,
+     "words": "nec octauo genere"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "For him a lie is having one thing in mind and expressing another. The speaker is judged by what is in his own mind, not by whether the words turn out true.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21195,
+     "words": "unde etiam duplex cor"
+    },
+    {
+     "line": 21162,
+     "words": "Quapropter uidendum est, quid sit mendacium."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "He finds a false statement made with the will to deceive plainly a lie. Whether that is the only kind, and whether there is a lie without that will, he leaves open.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21240,
+     "words": "Quamquam subtilissime quaeratur, utrum, cum abest"
+    },
+    {
+     "line": 21399,
+     "words": "enuntiationem falsam cum uoluntate ad fallendum prolatam"
+    },
+    {
+     "line": 21401,
+     "words": "sed utrum hoc solum sit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Near the end he draws a conclusion that would admit a lie to protect bodily purity if it harms no one's faith or person, then argues past it to truth first.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23358,
+     "words": "XX. 41. Cottficitur ergo ex his omnibus haec sententia,"
+    },
+    {
+     "line": 23361,
+     "words": "pietatem neque innocentiam neque beniuolentiam, pro pudicitia"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin. Its author says he took little care over wording because the matter was needed quickly for daily life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21149,
+     "words": "eloquium noli quaerere; multum enim de"
+    },
+    {
+     "line": 21150,
+     "words": "de celeritate absoluendi tam necessarii"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Zycha's text in volume 41 of the Vienna corpus, 1900, with variants below the page. The file is an uncorrected scan; a machine-corrected transcription of the work is also held.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Title: Corpus scriptorum ecclesiasticorum Latinorum, vol. XXXXI"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1900"
+    },
+    {
+     "file": "augustine_de-mendacio-lat_zycha1900-csel41-tei.txt",
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Zycha says the manuscripts of this work are fairly numerous, especially late ones, but none is good enough to fix a sound text from its witness alone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1612,
+     "words": "codicum praesertim recentium hoc opusculum"
+    },
+    {
+     "line": 1613,
+     "words": "tamen nullus ea praestantia"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The English translation's note says some editions address this book to Consentius but the manuscripts do not. Zycha reports a Munich manuscript headed with Consentius's name. The note connects him with the later book.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 36998,
+     "words": "Some editions represent it as addressed to Consentius"
+    },
+    {
+     "line": 1619,
+     "words": "illud fol. 65 (,Liber Consentii de"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's scan lines 21105-23572, the Retractations entry (lines 8872-8953), and the English translation's introductory note (from line 36976)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the opening sections (scan lines 21105-21160) and the Retractations entry (lines 8872-8953)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What a lie is",
+   "ref": "sections 1-4",
+   "lines": [
+    21107,
+    21386
+   ],
+   "anchor": {
+    "line": 21162,
+    "words": "Quapropter uidendum est, quid sit mendacium."
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "He sets jokes aside and works out what makes a lie: saying otherwise than one holds in mind, with a will to deceive, and he tests hard cases.",
+   "limit": "An opening inquiry with puzzles left open as he goes; it is not yet his verdict on whether lying is ever allowed."
+  },
+  {
+   "id": "p2",
+   "label": "The case for useful lies, and the first answer",
+   "ref": "sections 5-6",
+   "lines": [
+    21387,
+    21479
+   ],
+   "anchor": {
+    "line": 21438,
+    "words": "si quis ad te confugiat, qui"
+   },
+   "speaker": "Augustine, setting out first one side and then the other",
+   "questions": [],
+   "establishes": "Defenders of useful lies cite Sarah, Jacob and the midwives and ask about saving a life or sparing the sick; the other side answers from the commandment and scripture.",
+   "limit": "Arguments reported for the sake of testing them. Neither paragraph alone is his conclusion."
+  },
+  {
+   "id": "p3",
+   "label": "Paul, Peter and Jewish observances",
+   "ref": "section 8",
+   "lines": [
+    21531,
+    21651
+   ],
+   "anchor": {
+    "line": 21619,
+    "words": "ex hac igitur libertate Paulus"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He argues Paul did not pretend when he kept Jewish rites or circumcised Timothy: such rites were then neither harmful to Jews nor needed by Gentiles, nor any longer saving, while Peter was rightly corrected.",
+   "limit": "Augustine's reading of Galatians and Acts, made to deny that the New Testament approves lying. It is a Latin Christian's view of Jewish practice, long after Paul."
+  },
+  {
+   "id": "p4",
+   "label": "May one lie to save a life?",
+   "ref": "section 9",
+   "lines": [
+    21652,
+    21772
+   ],
+   "anchor": {
+    "line": 21680,
+    "words": "quid? si ad te homo confugiat,"
+   },
+   "speaker": "Augustine, giving the argument of those who reject all lies",
+   "questions": [],
+   "establishes": "The argument: a lie kills the soul, so no one should lose eternal life to save another's bodily life; the same reasoning would otherwise excuse theft or adultery.",
+   "limit": "Set out as what defenders of truth say, within a debate; the section ends by asking what could justify a lie."
+  },
+  {
+   "id": "p5",
+   "label": "Bishop Firmus of Thagaste refuses to lie or betray",
+   "ref": "sections 22-24",
+   "lines": [
+    22376,
+    22551
+   ],
+   "anchor": {
+    "line": 22459,
+    "words": "Fecit hoc episcopus quondam Tbagastensis"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Augustine tells how Firmus, asked by imperial officers for a fugitive, would neither lie nor give him up, suffered torture, and at last won the man's pardon from the emperor.",
+   "limit": "A short story told as an example of refusing both lying and betrayal; Firmus suffers for shielding a hunted man. Augustine sets it before there were Christian emperors and gives no year or witness."
+  },
+  {
+   "id": "p6",
+   "label": "Eight kinds of lie",
+   "ref": "section 25",
+   "lines": [
+    22552,
+    22640
+   ],
+   "anchor": {
+    "line": 22552,
+    "words": "Nam primum est ad euitandum capitale menda"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "He ranks eight kinds, from lying in religious teaching, the worst, down to lies that harm nobody and protect someone from bodily defilement.",
+   "limit": "A ranking for discussion here; his rejection of all eight comes at the end of the book."
+  },
+  {
+   "id": "p7",
+   "label": "Reading commands through the saints' deeds",
+   "ref": "sections 26-30",
+   "lines": [
+    22641,
+    22821
+   ],
+   "anchor": {
+    "line": 22690,
+    "words": "Velut cum legimus in euangelio: accepisti alapam,"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "He reads commands such as turning the other cheek, swearing no oath and taking no thought for tomorrow by what Christ and the apostles actually did.",
+   "limit": "His method of reading in this argument, used to test whether scripture's examples ever allow a lie."
+  },
+  {
+   "id": "p8",
+   "label": "A concession, then never lie",
+   "ref": "sections 41-43",
+   "lines": [
+    23358,
+    23565
+   ],
+   "anchor": {
+    "line": 23439,
+    "words": "Elucet itaque discussis omnibus nihil aliud"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "He first allows a lie for bodily purity, then weighs truth above it and concludes that no lie is to be told, not even to lead someone to salvation.",
+   "limit": "His judgement in a book he later called hard to follow. It is one teacher's rule, not a report of how Christians behaved."
+  }
+ ]
+}

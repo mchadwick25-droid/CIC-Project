@@ -1,0 +1,17 @@
+{"file":"marsden_life-and-work-of-samuel-marsden_jb-marsden1913.txt","sha256":"8554ba641c7dd8e6be761b0877bc1059f3e9d927a809baf81dbb49f999244158","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":66768,"covered":0.928,"families":{"chapter":{"n":13,"missing":0,"resets":0,"quality":0.98,"clean":1.0,"median_words":4533,"ok":true}},"contents_lines":[]},"sections":[
+["contents",1,"CONTENTS",428,494,150,1,"f2367215b28c"],
+["chapter1",1,"CHAPTEE I.",497,976,3386,0,"86e58296b253"],
+["chapter2",1,"CHAPTER II.",979,1647,4637,0,"9979e8d4df65"],
+["chapter3",1,"CHAPTER III.",1650,2316,4614,0,"6f4c059719f7"],
+["chapter4",1,"CHAPTER IV.",2319,3021,4712,0,"d2435d5a79e4"],
+["chapter5",1,"CHAPTER V.",3024,4003,6836,0,"b56d10eb7762"],
+["chapter6",1,"CHAPTEE VI.",4006,4725,5197,0,"c07948e6b805"],
+["chapter7",1,"CHAPTER VII.",4728,6143,9470,0,"c0c66a0fb335"],
+["chapter8",1,"CHAPTER VIII.",6146,6738,4135,0,"9fb5259347f7"],
+["chapter9",1,"CHAPTER IX.",6741,7251,3464,0,"a5cf53550619"],
+["chapter10",1,"CHAPTER X.",7254,7868,4096,0,"bd1cd6344000"],
+["chapter11",1,"CHAPTER XI.",7871,8472,3919,0,"381b05097271"],
+["chapter12",1,"CHAPTER XII.",8475,9149,4452,0,"ece0db0cce05"],
+["chapter13",1,"CHAPTER XIII.",9152,9620,3032,0,"8ecb46821429"],
+["index",1,"INDEX",9623,10338,2313,1,"e0ee0747ad84"]
+]}

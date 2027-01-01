@@ -1,0 +1,474 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-the-gift-of-perseverance-de-dono-perseverantiae",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On the Gift of Perseverance",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-the-gift-of-perseverance-de-dono-perseverantiae"
+ ],
+ "work_lines": [
+  21641,
+  22740
+ ],
+ "in_brief": "Augustine's treatise of 428 or 429 to Prosper and Hilary, the second book of On the Predestination of the Saints. It argues that lasting in faith to the end is God's gift, and that predestination can be preached alongside exhortation and prayer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine of Hippo wrote it. In it he speaks of 'the books of my Confessions'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21657,
+     "words": "by aurelius augustin, bishop of hippo"
+    },
+    {
+     "line": 22529,
+     "words": "the books of my Confessions"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1887 volume dates it to 428 or 429.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21665,
+     "words": "a.d. 428 or 429"
+    },
+    {
+     "line": 666,
+     "words": "Written in 428 or 429"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Prosper and Hilary, whose report of what certain brethren were saying it quotes and answers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21663,
+     "words": "addressed to prosper and hilary"
+    },
+    {
+     "line": 21808,
+     "words": "these brethren will not have this perseverance so preached"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "It is the second book of On the Predestination of the Saints, though it is usually known by its own title.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21659,
+     "words": "Being the Second Book"
+    },
+    {
+     "line": 21680,
+     "words": "in the former book also I said some things"
+    },
+    {
+     "line": 1692,
+     "words": "usually known under the separate title of The Gift of Perseverance"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The 1887 introduction says Prosper and Hilary, two laymen, told Augustine of objectors at Marseilles and elsewhere in southern Gaul and asked for his help.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1681,
+     "words": "at Marseilles and elsewhere in Southern Gaul"
+    },
+    {
+     "line": 1682,
+     "words": "by two laymen with whom he had already had correspondence"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The 1887 editor calls the objectors' view semi-Pelagian. Augustine here calls them brethren and sets them apart from the Pelagians he calls heretics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1681,
+     "words": "until he could deal with semi-Pelagianism also"
+    },
+    {
+     "line": 21808,
+     "words": "these brethren will not have this perseverance"
+    },
+    {
+     "line": 22708,
+     "words": "and that our own brethren may have it more abundantly"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "An argument in two parts: first that lasting to the end is God's gift, then that teaching predestination does not undo preaching and exhortation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1700,
+     "words": "The first half of the treatise is devoted to this theme"
+    },
+    {
+     "line": 1703,
+     "words": "The second half of the book discusses the objections"
+    },
+    {
+     "line": 21672,
+     "words": "in the second part of this work"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is Augustine's side. The objections appear as his correspondents reported them and as he answers them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21808,
+     "words": "But you write that"
+    },
+    {
+     "line": 22518,
+     "words": "not necessary that the hearts of so many people"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He argues from scripture and leans heavily on Cyprian's book on the Lord's Prayer, also citing Ambrose and a Gregory as earlier witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21727,
+     "words": "blessed martyr Cyprian, which he wrote concerning this matter"
+    },
+    {
+     "line": 22455,
+     "words": "so holy and so laudably celebrated"
+    },
+    {
+     "line": 22486,
+     "words": "let us add also a third, the holy Gregory"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He points readers to his earlier works, among them the Confessions, the books to Simplicianus, the Retractations and On Rebuke and Grace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22529,
+     "words": "the books of my Confessions"
+    },
+    {
+     "line": 22552,
+     "words": "Of Rebuke and Grace"
+    },
+    {
+     "line": 22064,
+     "words": "in the first book of the Retractations"
+    },
+    {
+     "line": 22559,
+     "words": "of my episcopate, before the appearance of the Pelagian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Augustine says his writing has progressed, that he is revising his works, and that no one should follow him except where they see he has not erred.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22570,
+     "words": "except in those things in which he should see me not to have erred"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "He reports that Pelagius at Rome could not bear the words of the Confessions, 'Give what Thou commandest', when a fellow bishop quoted them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22532,
+     "words": "Pelagius at Rome, when they were mentioned in his presence"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Augustine wrote in Latin; this volume gives the Latin title as De Dono Perseverantiae. It prints an English translation revised against the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 668,
+     "words": "De Dono Perseverantiæ"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Nicene and Post-Nicene Fathers, series I, volume V (1887). Robert Ernest Wallis translated this work, and Benjamin Warfield revised the translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "asterisk above were translated by Dr. Wallis"
+    },
+    {
+     "line": 514,
+     "words": "THE TRANSLATION REVISED, AND AN INTRODUCTION PREFIXED"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The edition's note says many manuscripts call it On the Benefit of Perseverance, and that probably neither title is original. Prosper cites it simply as part of On the Predestination of the Saints.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21653,
+     "words": "In some editions and in many"
+    },
+    {
+     "line": 21653,
+     "words": "Probably neither title is authentic"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Who this Hilary was is disputed. The 1887 introduction thinks him probably the man who wrote from Sicily; Ussher calls him Hilary of Arles; the Cassian volume's editor says he was not.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1684,
+     "words": "not certain that this is the same Hilary"
+    },
+    {
+     "file": "ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864.txt",
+     "line": 28530,
+     "words": "Hilarius Arelatensis"
+    },
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 15694,
+     "words": "by one Hilary (a layman, not to"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the title page and argument, lines 21646-21674; the opening, lines 21678-21708; the ending, lines 22702-22740"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Perseverance to the end, and martyrdom",
+   "ref": "Chs. 1-2",
+   "lines": [
+    21678,
+    21708
+   ],
+   "anchor": {
+    "line": 21680,
+    "words": "the perseverance by which we persevere in Christ even to the end"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Perseverance to the end is God's gift; no one can be known to have it while still alive. He adds that dying for Christ is given to some saints, not all.",
+   "limit": "Augustine's definition for this argument. The remarks on martyrdom serve that argument and record no particular persecution."
+  },
+  {
+   "id": "p2",
+   "label": "The Lord's Prayer as a prayer to keep going",
+   "ref": "Chs. 3-7",
+   "lines": [
+    21709,
+    21770
+   ],
+   "anchor": {
+    "line": 21721,
+    "words": "scarcely anything else is understood to be prayed for but perseverance"
+   },
+   "speaker": "Augustine, quoting Cyprian at length",
+   "questions": [
+    "C4.S4",
+    "C7.S3"
+   ],
+   "establishes": "He reads the first four petitions of the Lord's Prayer as requests to persevere, following Cyprian, whose words on daily bread speak of receiving the Eucharist daily.",
+   "limit": "One reading of the prayer, drawn from Cyprian, who wrote earlier. It does not show how all churches prayed or how often they communicated."
+  },
+  {
+   "id": "p3",
+   "label": "Infants who die with or without baptism",
+   "ref": "Chs. 31-32",
+   "lines": [
+    22129,
+    22151
+   ],
+   "anchor": {
+    "line": 22137,
+    "words": "an infant expires some time before he can possibly be advantaged"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S7",
+    "C4.S3"
+   ],
+   "establishes": "He rejects judging infants by deeds they would have done. He holds that whether an infant is baptised in time rests with God, and that those not reborn go to eternal death.",
+   "limit": "A severe position held by Augustine in controversy, including against some who reject Pelagius. It is his teaching, not a report of what grieving parents were told."
+  },
+  {
+   "id": "p4",
+   "label": "Preaching predestination without giving offence",
+   "ref": "Chs. 57-61",
+   "lines": [
+    22587,
+    22635
+   ],
+   "anchor": {
+    "line": 22589,
+    "words": "must not be preached to congregations in such a way"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "He wants the doctrine preached with care: not so as to encourage sloth, and speaking of those who may fall away in the third person, not to hearers' faces.",
+   "limit": "His counsel to preachers in this dispute. It shows what he advised, not what was preached."
+  },
+  {
+   "id": "p5",
+   "label": "What to tell the congregation: do not despair",
+   "ref": "Ch. 62",
+   "lines": [
+    22636,
+    22660
+   ],
+   "anchor": {
+    "line": 22641,
+    "words": "far be it from you to despair of yourselves"
+   },
+   "speaker": "Augustine, giving words for a preacher",
+   "questions": [
+    "C4.S4",
+    "C4.S3"
+   ],
+   "establishes": "Hearers should ask daily for perseverance and hope they belong to God's people; no one can be certain of eternal life until this life is over.",
+   "limit": "A model address Augustine proposes. It is pastoral advice from one bishop."
+  },
+  {
+   "id": "p6",
+   "label": "The church's prayers show its faith",
+   "ref": "Chs. 63-65",
+   "lines": [
+    22661,
+    22701
+   ],
+   "anchor": {
+    "line": 22664,
+    "words": "when was not prayer made in the Church for unbelievers"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C7.S3"
+   ],
+   "establishes": "He argues that the church's prayers for unbelievers to believe and believers to endure show it has always held that these are God's gifts.",
+   "limit": "His argument from worship. The quoted prayer of the priest is evidence of what he knew; the claim about all ages is his conclusion."
+  },
+  {
+   "id": "p7",
+   "label": "Confessions, Pelagius and how his view developed",
+   "ref": "Chs. 52-53",
+   "lines": [
+    22516,
+    22541
+   ],
+   "anchor": {
+    "line": 22532,
+    "words": "nearly came to a quarrel with him who had mentioned them"
+   },
+   "speaker": "Augustine, first quoting an objection from Hilary's letter",
+   "questions": [],
+   "establishes": "He says works written before the Pelagians appeared already taught unearned grace, and tells how Pelagius objected to a line from the Confessions.",
+   "limit": "Augustine defending his own consistency. The incident at Rome reaches us here through his telling."
+  },
+  {
+   "id": "p8",
+   "label": "Christ as the clearest case of grace without merit",
+   "ref": "Ch. 67",
+   "lines": [
+    22713,
+    22731
+   ],
+   "anchor": {
+    "line": 22718,
+    "words": "no more eminent instance, I say, of predestination than the Mediator"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C1.S2",
+    "C4.S3"
+   ],
+   "establishes": "Christ's humanity was taken into one person with the Word without earlier merit; he is true God and true man, less than the Father as man, equal as God.",
+   "limit": "Augustine's own statement, used here to support predestination. It is compact and assumes the wider teaching on Christ."
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+{
+ "schema_version": 1,
+ "work_key": "arkhiv-iugo-zapadnoi-rossii-ch1-t6-akty-o-tserkovn/1-6-1883",
+ "file": "arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883.txt",
+ "title": "Archive of South-Western Russia, part 1, vol. 6: acts on church and religious relations, 1322-1648 (Kyiv, 1883)",
+ "row_ids": [
+  "arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883--acts-on-church-relations-the-1620-hierarchy-and-mohyla",
+  "arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883--acts-on-church-relations-the-brest-years"
+ ],
+ "work_lines": [
+  13,
+  50301
+ ],
+ "in_brief": "A Kyiv commission's collection of original documents on church and religious disputes in south-western Rus', chiefly after the Brest council of 1596. A long study by Orest Levitsky precedes them. Many of the disputes reach us as one side's complaint or protest. The scan is uneven.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names the Kyiv Temporary Commission for the examination of ancient acts as publisher of the series. The study before the documents is signed Orest Levitsky.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "ВРЕМЕННОЮ КОММИССТЕЮ"
+    },
+    {
+     "line": 7488,
+     "words": "Оресть ЛевицкИй"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume is dated 1883 on its title page. The acts in it open with a grant dated 8 December 1322 and the title page gives their end as 1648.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "(1322—1648 гг.). Томъ VI."
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1883"
+    },
+    {
+     "line": 7496,
+     "words": "1322 года, декабря 8."
+    },
+    {
+     "line": 47,
+     "words": "(1329—1648 гг.)."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "It is part 1, volume 6 of the Archive of South-Western Russia, printed in Kyiv at G. T. Korchak-Novitsky's press.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "Типографя Г. Т. Корчакъ-Новицкаго"
+    },
+    {
+     "line": 43,
+     "words": "АКТЫ О ЦЕРКОВНО-РЕЛИПОЗНЫХЪ ОТНОШЕНЯХЪ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The printing licence line reads 28 October 1888 in the scan, against the 1883 title page. The difference is not settled here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "28 октября 1888 года"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1883"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The documents are largely in the chancery Ruthenian of court books, with some Polish. The study is in Russian.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 27522,
+     "words": "Ницкимъ судею: а Михайлоиъ Гулевичомь"
+    },
+    {
+     "line": 28293,
+     "words": "Иустоп6 Ш, и Войеу 1азм"
+    },
+    {
+     "line": 278,
+     "words": "Въ русской исторической наук"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It gathers acts on government moves to bring in the church union, Orthodox resistance, both hierarchies, monasteries, brotherhoods, schools, persecutions, the Socinian sect and clergy life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "въ составъ предлагаемаго"
+    },
+    {
+     "line": 204,
+     "words": "настояпий томъ, съ одной"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The compiler says the volume's chief attention is the years from the Brest council of 1596 to Khmelnytsky's wars, linking it to earlier volumes on the union.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "настояпий томъ, съ одной"
+    },
+    {
+     "line": 201,
+     "words": "главное внимане составителя этого тома"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The study treats the Orthodox, then called Russian, faith as the banner of the Rus' population, and the spread of Catholic rites and doctrines as a cover for a foreign encroachment on their nationality.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145,
+     "words": "ная, или, какъ ее тогла называли, русская"
+    },
+    {
+     "line": 135,
+     "words": "подъ видомъ распространев1я обрядовъ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Levitsky calls the usual view, that the union was a Polish government's political measure, not simply wrong but one-sided, and studies its internal causes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 278,
+     "words": "Въ русской исторической наук"
+    },
+    {
+     "line": 292,
+     "words": "быть отнесенъь и вышеприведенный взглядъ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Documents are printed from court books with shelf numbers, such as the Lutsk land and castle books; some come from a Moscow ministry archive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27550,
+     "words": "Кипа земская Луцкая 1620"
+    },
+    {
+     "line": 30521,
+     "words": "Подличникь в5 Гл. Арх. Мин. Ин. Д."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Many of the disputes reach us as one party's complaint or protest, entered in court books. They show what was alleged, not what a court found.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 28550,
+     "words": "тестация отЪ них"
+    },
+    {
+     "line": 41602,
+     "words": "тая протестация до книгъ принята"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is uneven: Cyrillic is mostly readable but often misread, digits are unreliable, and Latin-letter Polish passages come through as garbled Cyrillic. Check page images.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the Polish and Latin passages in Latin type are garbled"
+    },
+    {
+     "line": 28293,
+     "words": "Иустоп6 Ш, и Войеу 1азм"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Levitsky argues that systematic persecution of Orthodox leaders by the Polish government before the union cannot be shown, against historians who use it to explain the union's success.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 381,
+     "words": "ссылка же на систематич"
+    },
+    {
+     "line": 383,
+     "words": "гдашней православной"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A 1597 register of court-book entries on Bishop Terletsky's lawsuits lists, under 23 October 1596, a protest made at the Brest synod. That entry only names the protest; it does not give its words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13689,
+     "words": "Церечень находящихся"
+    },
+    {
+     "line": 13848,
+     "words": "протестацыя на сеноде"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title page, preface and opening of the study, lines 13-300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The compiler's plan and view of the volume",
+   "ref": "Preface and opening of the study",
+   "lines": [
+    73,
+    302
+   ],
+   "anchor": {
+    "line": 212,
+    "words": "въ составъ предлагаемаго"
+   },
+   "speaker": "Orest Levitsky, the compiler",
+   "questions": [],
+   "establishes": "What the volume collects, why it centres on 1596 to the Khmelnytsky wars, and what the study asks about the union and the Socinians.",
+   "limit": "A nineteenth-century editor's framing with a strong national and Orthodox point of view; it is not evidence from the period."
+  },
+  {
+   "id": "p2",
+   "label": "Lutsk, January 1620: two sides protest",
+   "ref": "Documents of 14 and 24 January 1620",
+   "lines": [
+    27507,
+    27656
+   ],
+   "anchor": {
+    "line": 27558,
+    "words": "чинятъ велиыя притфсненя ушатамъ"
+   },
+   "speaker": "The servant of the Lutsk bishop; then Uniate clergy of Lutsk",
+   "questions": [],
+   "establishes": "The Uniate bishop's side protests a royal letter for a brotherhood opposed to the union; Uniate clergy complain the Orthodox take churches and attack them in sermons.",
+   "limit": "Both entries are the Uniate side's allegations; the headings are the editors'."
+  },
+  {
+   "id": "p3",
+   "label": "A royal order to arrest a consecrated bishop",
+   "ref": "Royal universal of 15 March 1621",
+   "lines": [
+    28244,
+    28368
+   ],
+   "anchor": {
+    "line": 28248,
+    "words": "поимкф и арестовани Топля Курцевича"
+   },
+   "speaker": "King of Poland, in an order entered in the Lutsk books",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The king orders the arrest of Ioil Kurtsevich, accusing him of plotting with a subject of the Ottoman sultan and taking consecration as bishop without royal leave while another bishop lived.",
+   "limit": "The crown's charge; the order calls the patriarch an impostor, which is the crown's claim."
+  },
+  {
+   "id": "p4",
+   "label": "Nuns driven from their house",
+   "ref": "Complaint of 14 June 1621",
+   "lines": [
+    28519,
+    28556
+   ],
+   "anchor": {
+    "line": 28520,
+    "words": "объ изгнани ихъ изъ обиталища"
+   },
+   "speaker": "The nuns Marta and Anastasia Vakrevsky, for themselves and other nuns, recorded by a court officer",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Nuns say an archimandrite had them beaten and thrown out of the dwelling they built from alms and friends' help at a church in Zhydychyn, and took their goods.",
+   "limit": "A complaint entered in the third person; the list of documents shows this abbot held office on condition of union with Rome."
+  },
+  {
+   "id": "p5",
+   "label": "The Kyiv brotherhood asks the tsar for help",
+   "ref": "Letter of 10 April 1625",
+   "lines": [
+    30528,
+    30621
+   ],
+   "anchor": {
+    "line": 30532,
+    "words": "съ просьбою 0 пособи для покрымя желФзомъ"
+   },
+   "speaker": "Members of the Kyiv Orthodox brotherhood",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The brotherhood thanks the tsar for sables and asks alms to roof and adorn their new church of the Epiphany, citing Patriarch Theophanes' blessing.",
+   "limit": "A request for money in formal courtly language to a foreign ruler."
+  },
+  {
+   "id": "p6",
+   "label": "Choosing the head of the Caves monastery",
+   "ref": "Complaint of 6 October 1627",
+   "lines": [
+    31975,
+    32159
+   ],
+   "anchor": {
+    "line": 31977,
+    "words": "многочисленнымь восннымъ отрядомъ прибыль"
+   },
+   "speaker": "Monks of the Kyiv Caves monastery",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Monks and gentry elect Peter Mohyla; a district governor arrives with armed men and presses his relative on them instead, and the monks refuse.",
+   "limit": "The monks' account of one contested election; the governor's side is not heard here."
+  },
+  {
+   "id": "p7",
+   "label": "An Orthodox bishop's protest of 1648",
+   "ref": "Protest of 20 February 1648",
+   "lines": [
+    41425,
+    41607
+   ],
+   "anchor": {
+    "line": 41430,
+    "words": "0 тяжкихъ притфененяхь"
+   },
+   "speaker": "Athanasius Puzyna, Orthodox bishop of Lutsk",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Puzyna alleges Uniate clergy bar Orthodox rites, attack a priest carrying the sacrament, hinder burials and seize churches, in Kobryn and other towns.",
+   "limit": "One bishop's formal protest, naming opponents; not a court finding."
+  },
+  {
+   "id": "p8",
+   "label": "The king acts on the Brest council's sentence",
+   "ref": "Royal letter of 24 December 1596",
+   "lines": [
+    12396,
+    12459
+   ],
+   "anchor": {
+    "line": 12427,
+    "words": "зъ епископами на соборе"
+   },
+   "speaker": "King Sigismund III, writing to the starosta of Lutsk",
+   "questions": [],
+   "establishes": "The king reports that the metropolitan and bishops at Brest anathematised the bishop of Lviv and Hryhorii Balaban, who would not take ordination. At the metropolitan's request he orders the Zhydychyn monastery taken from Hryhorii.",
+   "limit": "The crown's account, resting on the metropolitan's report. Balaban's lawyers later argued before the king that the church process against him broke the canons.",
+   "read_with": "The royal decree of 1597, lines 15440-15720"
+  }
+ ]
+}

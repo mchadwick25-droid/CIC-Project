@@ -1,0 +1,483 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-tours-history-of-the-franks-selections-bre/gregory-of-tours-history-of-the-franks-abridged-and-selectio",
+ "file": "gregory-tours_history-of-the-franks-selections_brehaut1916.txt",
+ "title": "Gregory of Tours, History of the Franks (abridged) with selections from his books of miracles",
+ "row_ids": [
+  "gregory-tours_history-of-the-franks-selections_brehaut1916--history-selections-and-miracles"
+ ],
+ "work_lines": [
+  838,
+  11860
+ ],
+ "in_brief": "Parts of the History of the Franks by Gregory, bishop of Tours, with a few miracle stories, in Ernest Brehaut's 1916 English. It is abridged, and square brackets mark sections Brehaut only summarizes. He reads Gregory as writing solely as a churchman, and warns of error and prejudice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book gives selections from the History by Gregory, bishop of Tours, translated with notes by Ernest Brehaut, and short selections from Gregory's books of miracles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "selections, translated with notes"
+    },
+    {
+     "line": 838,
+     "words": "BY GREGORY BISHOP OF TOURS"
+    },
+    {
+     "line": 11243,
+     "words": "SELECTIONS FROM THE EIGHT BOOKS OF MIRACLES"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Brehaut says the narrative comes down to 591 and the epilogue was written in 594. Gregory himself says he finished in the twenty-first year after his ordination.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "comes down to the year 591 and the epilogue was written in 594,"
+    },
+    {
+     "line": 11208,
+     "words": "I am finishing this work in the twenty-first year"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Gregory says letters were dying in the Gallic cities and no trained writer could be found, so he undertook to record the past for the future despite his rough speech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 842,
+     "words": "WITH liberal culture on the wane, or rather perishing in the Gallic"
+    },
+    {
+     "line": 855,
+     "words": "in order that it may come to the knowledge of the future ; and"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The History opens with a statement of faith and begins its reckoning at creation. It sets out to tell of struggles of kings, martyrs and churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 982,
+     "words": "As I am about to describe the struggles of kings with the heathen"
+    },
+    {
+     "line": 987,
+     "words": "total of past years from chronicles and histories and set forth clearly"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Brehaut judges that the History is written not from the standpoint of a Gallo-Roman or a Frank, but solely from that of a churchman, almost that of a bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 462,
+     "words": "of the Gallo-Roman or the Frank, but solely from that of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Brehaut warns that readers must allow largely for error and prejudice in Gregory's statements of fact, though he is often the sole authority for the events.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "historical record of great importance. The events which it relates"
+    },
+    {
+     "line": 72,
+     "words": "error and prejudice in his statements of fact. It is rather as an"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This 1916 New York English version is abridged. Brehaut says square brackets show where less significant sections are summarized. Brackets also enclose some words supplied within Gregory's sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1191,
+     "words": "square brackets indicate where less significant sections of the text have"
+    },
+    {
+     "line": 5,
+     "words": "New York, Columbia University Press, 1916"
+    },
+    {
+     "line": 854,
+     "words": "[have undertaken] to commemorate the past,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Gregory wrote in Latin, which Brehaut says breaks classical grammar in almost every way. The text here is Brehaut's English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 276,
+     "words": "Gregory's Latin presents many problems."
+    },
+    {
+     "line": 294,
+     "words": "is guilty of almost every conceivable barbarity."
+    },
+    {
+     "line": 1,
+     "words": "selections, translated with notes"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Brehaut says that for the earlier part Gregory depended on chronicles, histories, local annals and oral tradition. Gregory himself names Eusebius and Jerome for his reckoning of years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 437,
+     "words": "work he depended on various chronicles, histories and local annals,"
+    },
+    {
+     "line": 438,
+     "words": "and also on oral tradition."
+    },
+    {
+     "line": 1052,
+     "words": "As to the reckoning of this world, the chronicles of Eusebius,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Brehaut calls a \"system of superstition\" the greater and more real part of Gregory's religion, and compares it with that of savages. This is a 1916 editor's judgment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 623,
+     "words": "The system of superstition just outlined is the greater and more"
+    },
+    {
+     "line": 627,
+     "words": "live, local religion comparable with that of savages. By the side"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Gregory asks later bishops of Tours never to have his books destroyed or rewritten by selecting some passages and omitting others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11188,
+     "words": "ment, never cause these books to be destroyed or rewritten, selecting"
+    },
+    {
+     "line": 11189,
+     "words": "some passages and omitting others, but let them all continue in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This copy is damaged in Book II. Printed pages 39 and 40 are missing, between Clotilda's speech and the baptism of Clovis, and the sentence on his confessing the Trinity is garbled.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2380,
+     "words": "38 HISTORY OF THE FRANKS"
+    },
+    {
+     "line": 2425,
+     "words": "THE SECOND BOOK 41"
+    },
+    {
+     "line": 2440,
+     "words": "God in the Trinity^ and was baptized in the name of the Father,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "Gregory says he records the past so the future may know it, and was encouraged by hearing that few understand a rhetorician's learned words but many the common people's language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 855,
+     "words": "in order that it may come to the knowledge of the future ; and"
+    },
+    {
+     "line": 859,
+     "words": "by men of our day, that few understand the learned words of the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The held editors disagree on when Gregory died. Brehaut gives 594. Bruno Krusch, in the 1885 Latin edition, argues for 17 November 593 and against 594.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "the epilogue was written in 594,"
+    },
+    {
+     "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+     "line": 35400,
+     "words": "qui die 17. Novembris colitur, a. 593, Nov. 17. morti occubuisse videtur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Krusch puts the finishing of the second book of Martin's miracles in 581, not earlier, and the third in 587 or before. He holds that death stopped Gregory finishing the fourth.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+     "line": 35345,
+     "words": "a. 581, lihro altero confecto"
+    },
+    {
+     "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+     "line": 35376,
+     "words": "Tertio a. 587. vel"
+    },
+    {
+     "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+     "line": 35397,
+     "words": "morte impeditum esse, luce clarius intelligitur"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Brehaut says Gregory revised the earlier part and added chapters. Arndt, in the 1885 Latin edition, agrees, and rejects an older scholar's view that chapters missing from some manuscripts were a forger's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 431,
+     "words": "The earlier part of the work does not"
+    },
+    {
+     "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+     "line": 1419,
+     "words": "Gregorium post opus finitum lihros sex priores recognovisse"
+    },
+    {
+     "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+     "line": 1452,
+     "words": "capita, quae in liis desiderantnr, potms falsarii quam Gregorii esse, contendit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Gregory wrote each part: Brehaut's introduction, lines 64-476, and the end of Book X, lines 11144-11240"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gregory's reason for writing, and his statement of faith",
+   "ref": "First preface and opening of Book I",
+   "lines": [
+    838,
+    1051
+   ],
+   "anchor": {
+    "line": 997,
+    "words": "I believe, then, in God the Father omnipotent. I believe in"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C2.S3",
+    "C2.S5",
+    "C3.S8"
+   ],
+   "establishes": "How Gregory states his belief: Father, Son and Spirit, one essence; Arian teaching rejected; Nicaea accepted. Antichrist will come first, but the day is hidden from all.",
+   "limit": "One bishop's confession, set at the head of his own history. Lines 866-975 are the chapter list for Book I. The passage is Brehaut's English."
+  },
+  {
+   "id": "p2",
+   "label": "Clotilda urges Clovis, and Clovis is baptized",
+   "ref": "Book II, ch. 29-31",
+   "lines": [
+    2407,
+    2455
+   ],
+   "anchor": {
+    "line": 2408,
+    "words": "wished to consecrate him in baptism"
+   },
+   "speaker": "Gregory, narrating; Clotilda and Bishop Remi speaking",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Gregory's version: Clotilda, wanting their son baptized, argues against the gods. After a break in this copy, Clovis asks for baptism, confesses the Trinity, and is baptized and anointed, with many soldiers.",
+   "limit": "Gregory's account of events before his own lifetime. Printed pages 39-40 are missing, so Clotilda's speech breaks off. Some words are damaged, and Brehaut thinks the number baptized possibly exaggerated."
+  },
+  {
+   "id": "p3",
+   "label": "The Jews of Clermont: synagogue destroyed, then baptism or departure",
+   "ref": "Book V, ch. 11",
+   "lines": [
+    5483,
+    5540
+   ],
+   "anchor": {
+    "line": 5497,
+    "words": "Jews, urged to it by the devil, poured stinking oil on the head of"
+   },
+   "speaker": "Gregory, narrating; Bishop Avitus speaking",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "After one Jew poured stinking oil on a convert, a crowd levelled the synagogue. Avitus then told the Jews to believe or leave. More than five hundred were baptized; the rest left for Marseilles.",
+   "limit": "Told by a churchman who praises the bishop and credits his prayers. Avitus says he does not compel by force, but the choice he offered followed the destruction."
+  },
+  {
+   "id": "p4",
+   "label": "Dysentery, dead children and the burning of tax lists",
+   "ref": "Book V, ch. 34",
+   "lines": [
+    6198,
+    6256
+   ],
+   "anchor": {
+    "line": 6200,
+    "words": "dysentery seized upon nearly the whole of the Gauls"
+   },
+   "speaker": "Gregory, narrating; Queen Fredegunda speaking",
+   "questions": [
+    "C12.S4",
+    "C14.S1"
+   ],
+   "establishes": "Gregory describes an epidemic and grieves for children lost, with words from Job. Fredegunda, seeing her sons' illness as punishment, burns tax books and has King Chilperic burn the rest. Both sons die.",
+   "limit": "Fredegunda's speech is Gregory's telling, and he says she repented \"too late\". The talk of poison is what he says many asserted. The grief for the children is in his own voice."
+  },
+  {
+   "id": "p5",
+   "label": "A bishop accused: Gregory clears himself by oath",
+   "ref": "Book V, ch. 49",
+   "lines": [
+    6485,
+    6640
+   ],
+   "anchor": {
+    "line": 6598,
+    "words": "this, that masses were said at three altars and I cleared myself of"
+   },
+   "speaker": "Gregory, about his own trial",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Bishops met before King Chilperic over a charge that Gregory had slandered the queen. They said an inferior could not be believed against a bishop, and he cleared himself by oath after masses.",
+   "limit": "Gregory is the accused and tells it in his own favour. He says the oath was against the canons but done for the king's sake. The cleric Riculf's confession came under torture."
+  },
+  {
+   "id": "p6",
+   "label": "A king, a bishop and a Jew argue about God's Son",
+   "ref": "Book VI, ch. 5",
+   "lines": [
+    6879,
+    6913
+   ],
+   "anchor": {
+    "line": 6882,
+    "words": "Jew named Priscus came in who was on friendly terms with him"
+   },
+   "speaker": "Gregory, reporting King Chilperic, Priscus and himself",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Chilperic presses Priscus to accept the Son of God; Priscus answers that God never married or shared his power. Gregory argues and Priscus is not persuaded.",
+   "limit": "Reported by Gregory, one side of the argument. The editor cuts most of the debate, so neither side's case is here in full."
+  },
+  {
+   "id": "p7",
+   "label": "Tetradia before a synod: a beaten wife and her property",
+   "ref": "Book X, ch. 8",
+   "lines": [
+    10541,
+    10624
+   ],
+   "anchor": {
+    "line": 10543,
+    "words": "widow of Desiderius, from whom count Eulalius claimed the"
+   },
+   "speaker": "Gregory, narrating",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "A wife whose husband beat her and kept concubines took his goods and married another. A synod ordered fourfold repayment, declared her later children illegitimate, but let her enjoy her father's property if she paid.",
+   "limit": "One case and one synod, where leading men sat with the bishops. Gregory tells the husband's crimes at length but reports the ruling briefly. Tetradia was represented by a man named Agyn."
+  },
+  {
+   "id": "p8",
+   "label": "Gregory healed by dust from Martin's tomb",
+   "ref": "Miracles of St Martin, Book II, ch. 1",
+   "lines": [
+    11619,
+    11652
+   ],
+   "anchor": {
+    "line": 11648,
+    "words": "soon all pain was gone and I received health from the tomb. And"
+   },
+   "speaker": "Gregory, about himself",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "When a physician's medicine failed, Gregory drank dust from Martin's tomb in water. He says the pain soon went and he was well enough to dine that day.",
+   "limit": "Gregory's own testimony, as bishop of the city where that shrine stood. Brehaut chose these short extracts to illustrate Gregory's personality and point of view."
+  }
+ ]
+}

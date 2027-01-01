@@ -1,0 +1,387 @@
+{
+ "schema_version": 1,
+ "work_key": "synaxaire-arabe-jacobite-po1-thout-babeh-synaxaire/le-synaxaire-ethiopien-i-month-of-sane-with-french",
+ "file": "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907.txt",
+ "title": "The Ethiopian Synaxarium, part 1: the month of Sane (Guidi's Ge'ez and French)",
+ "row_ids": [
+  "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907--synaxaire-ethiopien-sane",
+  "synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907--synaxaire-ethiopien-sane--voice"
+ ],
+ "work_lines": [
+  27454,
+  36620
+ ],
+ "in_brief": "The Ethiopian church's calendar of saints for the month of Sane, in Ge'ez with a French translation, edited by Guidi. It gathers notices of saints, martyrs, patriarchs and feasts. The oldest manuscript he used may be late fifteenth century, and later copies add much. Some stories are told long after the events they describe.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A church calendar with notices and short verse salutes, day by day, for the month of Sane, on saints, martyrs, patriarchs and feasts. Its closing words call it a sacred reading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27612,
+     "words": "LE LIVRE DU SYNAXAIRE"
+    },
+    {
+     "line": 36509,
+     "words": "Fin de la lecturc scicree de Saue"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Guidi says the oldest manuscript he used is contemporary, or nearly, with the translation of the Arabic work into Ge'ez, and generally matches the Arabic fairly closely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27533,
+     "words": "Le premier de ces manuscrits (A), contemporain"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Guidi judges from the handwriting that his manuscript A may go back to the end of the fifteenth century, and seems to be the oldest known.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27520,
+     "words": "peut remonter a la fm du xy^ siecle"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Two eighteenth-century manuscripts often differ from A and from the Arabic, adding legends, commemorations and verse salutes. Guidi prints what they add in square brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27543,
+     "words": "Les deux autres manuscrits 0 et P"
+    },
+    {
+     "line": 27571,
+     "words": "Toutes les additions qui"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Some later layers are much younger: one bracketed commemoration, found only in manuscript P, tells of a woman tortured by Muslims in the time of Gran, whom the editor calls Abyssinia's conqueror.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31755,
+     "words": "sainte MagdalAwit, martyre du Christ"
+    },
+    {
+     "line": 31742,
+     "words": "Cette commemoration de Magdalawit se"
+    },
+    {
+     "line": 31764,
+     "words": "Muhammad ou Ahmad Gran"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Guidi says manuscript A does not derive directly from the Arabic text of two Vatican manuscripts, and that a few copies cannot show how the Arabic and Ethiopian calendars were formed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27540,
+     "words": "toutefois il ne derive pas immediatenient"
+    },
+    {
+     "line": 27552,
+     "words": "resoudre sur Texamen de peu de manuscrits"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The text is in Ge'ez, printed with a French translation that for Sane is almost entirely Desnoyers's work. Words in italics were added to make the French clearer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27586,
+     "words": "La traduction, pour le mois de Sane"
+    },
+    {
+     "line": 27587,
+     "words": "de M. Desnoyers et"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "In passages shared by all three manuscripts, Guidi follows the oldest, except for clear errors or gaps. His notes give the more important variants that the other two manuscripts share.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27566,
+     "words": "Dans les parties communes aux trois manuscrits"
+    },
+    {
+     "line": 27570,
+     "words": "de 0 et P, qui se trouvent egalement"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It speaks for the church under the patriarchs of Alexandria: one notice calls the monks of the Egyptian desert, Ethiopia and Nubia orthodox under patriarch Peter's government.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35035,
+     "words": "Nubie, tous ccux-la etant orthodoxes"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The text speaks as \"we\" who received from the fathers an order to keep an angel's feast yearly, so it seems addressed to a worshipping community that keeps these days.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31711,
+     "words": "avons recu Tordre de nos peres"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Guidi's note says the dates in parentheses give the original correspondence with the Western calendar, which in the editor's day ran thirteen days behind.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36555,
+     "words": "Rcmarquons que la correspondance mise enlre"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The scan is uncorrected OCR: the Ge'ez is garbled and the French has errors, so names, numbers and dates need checking against the page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27619,
+     "words": "PREMIER JOUR DE S.VNE"
+    },
+    {
+     "line": 36509,
+     "words": "Fin de la lecturc scicree de Saue"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Guidi says the fuller later version was already formed at least a century before the two eighteenth-century copies, and that a good part of its additions are translated from Arabic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27549,
+     "words": "duction de textes arabes"
+    },
+    {
+     "line": 27563,
+     "words": "seconde recension s'est bientot formee"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some notices look back from long after the events. The story of Patriarch Alexander, set under Constantine, says his church lasted until Muslim rule in Egypt.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30757,
+     "words": "elle subsista jusqu'au regne des musulmans"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Guidi's Avertissement and the opening notice, lines 27500-27900, and the closing lines 36460-36510"
+  },
+  {
+   "field": "place",
+   "looked_in": "Guidi's Avertissement, lines 27500-27600, and the opening and closing of the text"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A penitent turned away at the church door",
+   "ref": "3 Sane, Marta",
+   "lines": [
+    28060,
+    28176
+   ],
+   "anchor": {
+    "line": 28104,
+    "words": "mais le gardien de la poite de"
+   },
+   "speaker": "the compiler; Marta and a bishop speak within the story",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A prostitute is refused entry. The bishop asks her to burn her wealth; he cuts her hair and sends her to a convent, where she does penance twenty-five years.",
+   "limit": "A saint's legend held up as an example. It is not a record of church rules or of what penitents usually did."
+  },
+  {
+   "id": "p2",
+   "label": "An idol's feast turned into the feast of Michael",
+   "ref": "12 Sane",
+   "lines": [
+    30698,
+    30789
+   ],
+   "anchor": {
+    "line": 30747,
+    "words": "Si vous ecoutez mon conseil"
+   },
+   "speaker": "the compiler; speeches given to Patriarch Alexander",
+   "questions": [
+    "C11.S2",
+    "C13.S4"
+   ],
+   "establishes": "Alexandrians resist giving up an idol's yearly feast. Alexander proposes keeping the day for the angel Michael, breaking the idol, making the temple a church, and giving the sacrificed animals to the poor.",
+   "limit": "An explanation of a feast told long after Alexander. It shows how the calendar accounted for the day, not proven events."
+  },
+  {
+   "id": "p3",
+   "label": "Aphomia, her alms and the disguised devil",
+   "ref": "12 Sane",
+   "lines": [
+    30545,
+    30696
+   ],
+   "anchor": {
+    "line": 30545,
+    "words": "11 y avait une femme"
+   },
+   "speaker": "the compiler; Aphomia and Satan speak within the story",
+   "questions": [
+    "C13.S4",
+    "C13.S1",
+    "C10.S2",
+    "C8.S4"
+   ],
+   "establishes": "A widow keeps her husband's alms and feasts, refuses a second marriage urged by Satan in disguise, is defended by Michael, and leaves her fortune to the poor.",
+   "limit": "A moral tale attached to a feast. It shows what was praised, not how widows lived."
+  },
+  {
+   "id": "p4",
+   "label": "A patriarch chosen, and a king gives up his wives",
+   "ref": "12 Sane, Cyril the patriarch",
+   "lines": [
+    31310,
+    31377
+   ],
+   "anchor": {
+    "line": 31367,
+    "words": "Abba SAwiros dans le pays"
+   },
+   "speaker": "the compiler",
+   "questions": [
+    "C6.S1",
+    "C8.S4"
+   ],
+   "establishes": "Bishops and elders seek a patriarch for two months, until a monk's vision names one. His metropolitan in Ethiopia leads the king and officers to keep one wife each and do penance.",
+   "limit": "A brief notice in praise of the patriarch, not an independent account of the reform in Ethiopia."
+  },
+  {
+   "id": "p5",
+   "label": "Damian on the eucharist fast and the Trinity",
+   "ref": "18 Sane, Damian the patriarch",
+   "lines": [
+    32837,
+    32996
+   ],
+   "anchor": {
+    "line": 32898,
+    "words": "ct leur dit"
+   },
+   "speaker": "the compiler; Damian's words reported",
+   "questions": [
+    "C7.S2",
+    "C2.S3"
+   ],
+   "establishes": "Followers of Melitius at Macarius's monastery drink wine before communion, citing two cups. Damian expels those who persist; he writes that God is one essence in three persons, and breaks with Antioch's patriarch.",
+   "limit": "One side's account of two quarrels. The opponents' own case is given only as the writer reports it."
+  },
+  {
+   "id": "p6",
+   "label": "Moses the Black: from violence to monastic father",
+   "ref": "24 Sane, Moses the Black",
+   "lines": [
+    34625,
+    34836
+   ],
+   "anchor": {
+    "line": 34828,
+    "words": "les barbares qiii le tiicreiit"
+   },
+   "speaker": "the compiler; speeches given to Moses and others",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A violent, drunken slave seeks God, is baptised, fights old temptations, becomes a priest and abbot, and is killed by raiders. The writer draws the lesson of the power of penitence.",
+   "limit": "Hagiography with miracles. The patriarch's test remark about his dark colour and the writer's own wording, black slave, reflect their age."
+  },
+  {
+   "id": "p7",
+   "label": "George Mazahem, martyred under Muslim rule",
+   "ref": "19 Sane, George the younger",
+   "lines": [
+    33041,
+    33198
+   ],
+   "anchor": {
+    "line": 33142,
+    "words": "les Musulmans se reunirent"
+   },
+   "speaker": "the compiler; speeches given to George, his wife and others",
+   "questions": [
+    "C11.S4",
+    "C9.S1"
+   ],
+   "establishes": "Son of a Muslim father and Christian mother, he goes away to be baptised, and is later imprisoned, tortured and beheaded. His wife urges patience and warns him not to think himself like the martyrs.",
+   "limit": "A martyr's story told from the Christian side, with miracles. It cannot show how Muslim rulers generally treated converts."
+  }
+ ]
+}

@@ -1,0 +1,503 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel-nu",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Firmilian of Caesarea to Cyprian, against Stephen's letter (ANF Letter 74, also numbered 75)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel"
+ ],
+ "work_lines": [
+  39424,
+  40102
+ ],
+ "in_brief": "Firmilian, bishop of Caesarea in Cappadocia, answers a letter from Cyprian and backs him against Stephen of Rome on baptising those who come from heresy. The language is fierce. Benson in 1897 reads the Latin as a translation from Greek. Whether parts were added later has been disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is from Firmilian to Cyprian. The edition's heading calls Firmilian bishop of Caesarea in Cappadocia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39446,
+     "words": "1. Firmilianus to Cyprian, his brother in"
+    },
+    {
+     "line": 39429,
+     "words": "Firmilian, Bishop of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition's heading dates the letter to 256. Benson agrees, placing the reply before that winter. The writer himself says winter was pressing.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 39430,
+     "words": "Against the Letter of Stephen. a.d. 256."
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22172,
+     "words": "the winter of a.d. 256"
+    },
+    {
+     "line": 39550,
+     "words": "the winter season was pressing"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Firmilian replies to a letter Cyprian sent by the deacon Rogatian, and to what Stephen had said against baptising those who come from heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39447,
+     "words": "We have received by Rogatian, our beloved"
+    },
+    {
+     "line": 39552,
+     "words": "Stephen has said, as though the apostles forbade those who come from"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The edition's summary suspects Stephen had also written to Firmilian and others; a note, citing Eusebius, says he would not commune with them while they kept their view.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39438,
+     "words": "Chiefly for the Reason, as May Be Suspected"
+    },
+    {
+     "line": 39441,
+     "words": "To the effect that he would not hold communion with them"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to Cyprian, and its farewell reaches the bishops, clergy and brothers in Africa. Parts turn to speak to Stephen directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39446,
+     "words": "to Cyprian, his brother in"
+    },
+    {
+     "line": 40096,
+     "words": "are in Africa, and all the clergy, and all the brotherhood, farewell;"
+    },
+    {
+     "line": 40007,
+     "words": "Consider with what want of judgment you"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer takes Cyprian's side completely and attacks Stephen sharply for audacity and pride, and says Stephen deserves no more thanks for the good that resulted than Judas does.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39491,
+     "words": "audacity and pride, we bring a more lasting sadness"
+    },
+    {
+     "line": 39484,
+     "words": "For neither can Judas be"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Firmilian says he received Cyprian's writing as his own people's and committed it to memory by reading it often.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39527,
+     "words": "4. But we receive those things which you"
+    },
+    {
+     "line": 39529,
+     "words": "by frequent repetition have committed them to memory."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A letter, which Benson calls in effect an open letter: a restatement of the case, to a great extent an approving digest of two letters of Cyprian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22436,
+     "words": "It is in fact an 'open letter,' a"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22436,
+     "words": "digest with illustrations"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Benson judges the Latin plainly a translation from Greek. Harnack in 1904 agrees that the Greek original is lost and only a Latin translation remains.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22966,
+     "words": "The diction is manifestly that of a translation from Greek"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20318,
+     "words": "nicht mehr sein griechisches Originalschreiben"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20335,
+     "words": "angefertigte lateinische"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The letter comes down among Cyprian's letters. Benson says early printed editions lacked it, and Morel first printed it in 1564.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22476,
+     "words": "The Epistle did not appear in the Editio Princeps"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22492,
+     "words": "Morel first printed it"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Several writers before 1897 denied that the letter is genuine. Benson answers them, and Harnack in 1904 says its genuineness is now generally accepted.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22446,
+     "words": "Questionings of the genuineness of Firmilian's letter"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22977,
+     "words": "No literary document bears clearer stamp"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20308,
+     "words": "Seine Echtheit ist jetzt allgemein anerkannt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The edition's summary says the letter argues just as Cyprian's previous one does, but with a little more vehemence and harshness than becomes a bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39432,
+     "words": "The Argument of This Letter is Exactly the Same"
+    },
+    {
+     "line": 39433,
+     "words": "Written with a Little More Vehemence"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "It is Letter 74 in this Ante-Nicene Fathers volume, which notes that the Oxford edition numbers it 75.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39425,
+     "words": "Epistle LXXIV."
+    },
+    {
+     "line": 39426,
+     "words": "ed.: Ep. lxxv."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Ritschl argued that Cyprian or his party added parts to the letter. Benson rejects this. Harnack finds it mostly refuted but says insertions remain possible, though not provable.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22745,
+     "words": "Ritschl has undertaken to dissect"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20310,
+     "words": "M. E. hat Ernst"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20339,
+     "words": "Der Brief kann interpoliert sein"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Bracketed notes in this printing use the letter to argue against later papal claims. They are modern comment, not Firmilian's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39493,
+     "words": "Note the ignorance of these Oriental bishops"
+    },
+    {
+     "line": 39587,
+     "words": "Peter and Paul could not be quoted, then"
+    },
+    {
+     "line": 39875,
+     "words": "Stephen abolishes the Rock"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Who translated it is disputed. Benson says it was done under Cyprian's hand or eye; Harnack says perhaps by Cyprian or a like-minded person; von Soden in 1909 says hardly by Cyprian himself.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 22968,
+     "words": "a letter translated under Cyprian's hand or eye"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20334,
+     "words": "vorliegt, sondern nur eine vielleicht von Cyprian selbst"
+    },
+    {
+     "file": "vonsoden_ketzertaufstreit-rom-karthago-deu_1909.txt",
+     "line": 1016,
+     "words": "Schwerlich aber ist Cyprian selbst der"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where exactly it was written: the letter's heading, opening and close, lines 39424-39460 and 40063-40102"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Yearly meetings of elders and leaders",
+   "ref": "sec. 4",
+   "lines": [
+    39527,
+    39548
+   ],
+   "anchor": {
+    "line": 39540,
+    "words": "year by year we, the elders and prelates, assemble"
+   },
+   "speaker": "Firmilian",
+   "questions": [
+    "C6.S3",
+    "C7.S5"
+   ],
+   "establishes": "In his region elders and leaders meet yearly to settle weightier matters and seek repentance for the lapsed, without claiming to grant forgiveness of sins themselves.",
+   "limit": "One eastern bishop's account of practice in his own region."
+  },
+  {
+   "id": "p2",
+   "label": "Rome's customs and the apostles",
+   "ref": "secs. 5-6",
+   "lines": [
+    39549,
+    39600
+   ],
+   "anchor": {
+    "line": 39577,
+    "words": "concerning the celebration of Easter"
+   },
+   "speaker": "Firmilian",
+   "questions": [
+    "C6.S2",
+    "C6.S4",
+    "C7.S8"
+   ],
+   "establishes": "He denies that the apostles passed down Stephen's rule. Rome and Jerusalem, he notes, differ on Easter and other rites without breaking peace, as Stephen now does over heretics' baptism.",
+   "limit": "A hostile reading of Rome's claim by an opponent. Stephen's own letter is not here."
+  },
+  {
+   "id": "p3",
+   "label": "Baptism belongs to the Church alone",
+   "ref": "secs. 7-9",
+   "lines": [
+    39601,
+    39684
+   ],
+   "anchor": {
+    "line": 39638,
+    "words": "confirmed in Iconium"
+   },
+   "speaker": "Firmilian, answering arguments from Stephen's letter",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Heretics cannot baptise, lay on hands or ordain. A council at Iconium had already decided this, and naming the Trinity without the Spirit is not enough.",
+   "limit": "One side of the dispute; the other side's arguments appear only as he reports them."
+  },
+  {
+   "id": "p4",
+   "label": "The prophetess in Cappadocia",
+   "ref": "secs. 10-11",
+   "lines": [
+    39685,
+    39754
+   ],
+   "anchor": {
+    "line": 39703,
+    "words": "there arose among us on a sudden a certain woman"
+   },
+   "speaker": "Firmilian, recalling events of about twenty-two years before",
+   "questions": [
+    "C2.S4",
+    "C8.S2",
+    "C9.S1",
+    "C13.S2"
+   ],
+   "establishes": "After earthquakes and during a local persecution, a woman claiming to prophesy baptised many with the usual questions and celebrated the Eucharist with an invocation; an exorcist opposed her as demon-driven.",
+   "limit": "Her opponents' account, told to prove that correct words do not make baptism. Hartel's Latin says her Eucharist was \"without\" the accustomed words, and lists this translation's \"not without\" as a conjecture."
+  },
+  {
+   "id": "p5",
+   "label": "The enclosed garden, the one ark, sins forgiven",
+   "ref": "secs. 15-16",
+   "lines": [
+    39810,
+    39859
+   ],
+   "anchor": {
+    "line": 39848,
+    "words": "the power of remitting"
+   },
+   "speaker": "Firmilian",
+   "questions": [
+    "C6.S4",
+    "C3.S7"
+   ],
+   "establishes": "Those outside the Church will perish unless converted; power to forgive sins was given to the apostles, their churches and the bishops who succeeded them.",
+   "limit": "His theology of the Church, argued against Stephen. An editor's note here links it to Cyprian's own theory."
+  },
+  {
+   "id": "p6",
+   "label": "Against Stephen's appeal to Peter",
+   "ref": "sec. 17",
+   "lines": [
+    39860,
+    39892
+   ],
+   "anchor": {
+    "line": 39861,
+    "words": "indignant at this so open and manifest folly of Stephen"
+   },
+   "speaker": "Firmilian",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Stephen, he says, boasts that he holds the succession from Peter, yet by accepting heretics' baptism raises many other rocks and betrays unity.",
+   "limit": "Shows that Stephen's appeal to Peter was known and rejected by this writer. It is an opponent's report of the claim."
+  },
+  {
+   "id": "p7",
+   "label": "Those already received without baptism",
+   "ref": "secs. 21-22",
+   "lines": [
+    39941,
+    39978
+   ],
+   "anchor": {
+    "line": 39941,
+    "words": "What then, say they, will become of"
+   },
+   "speaker": "Firmilian, answering his opponents' question",
+   "questions": [
+    "C4.S5",
+    "C3.S7",
+    "C7.S1"
+   ],
+   "establishes": "Those who died after being received without Church baptism count as catechumens who had gained much; those still living should be baptised.",
+   "limit": "His answer to a hard pastoral case, from the rebaptising side."
+  },
+  {
+   "id": "p8",
+   "label": "Who is the schismatic",
+   "ref": "secs. 24-25",
+   "lines": [
+    40007,
+    40062
+   ],
+   "anchor": {
+    "line": 40022,
+    "words": "he is really the schismatic who has made himself an apostate"
+   },
+   "speaker": "Firmilian, addressing Stephen and then speaking of him",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He says Stephen has cut himself off by breaking with many churches, and even ordered that no one take the visiting African bishops into his house.",
+   "limit": "A heated charge in an open quarrel; Stephen's side of these events is not given."
+  }
+ ]
+}

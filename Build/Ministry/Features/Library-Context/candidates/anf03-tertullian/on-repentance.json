@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/on-repentance",
+ "file": "anf03_tertullian.xml",
+ "title": "On Repentance",
+ "row_ids": [
+  "anf03_tertullian--on-repentance"
+ ],
+ "work_lines": [
+  55926,
+  56920
+ ],
+ "in_brief": "Tertullian teaches that repentance must be real before baptism, and that after baptism there is one more chance only, shown by public self-humbling. This is Thelwall's English, with editors' notes. An editor calls the author severe. In On Modesty he says he has dropped a view he once shared.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as Tertullian's treatise, in S. Thelwall's translation.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 55934,
+     "words": "[Translated by the Rev. S."
+    },
+    {
+     "line": 1060,
+     "words": "1. De Pœnitentia."
+    },
+    {
+     "line": 1096,
+     "words": "1. De Pœnitentia."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "An editor's note reports that Erasmus doubted the treatise was genuine, partly because its style is comparatively pure, and refers readers to Kaye.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55957,
+     "words": "Erasmus doubted the genuineness of this"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A bracketed editor's note calls it a product of the author's best days and says it may be dated AD 192.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 55933,
+     "words": "product of our author’s best days, and may be dated"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It instructs people who know the Lord, and presses especially on young novices who are still preparing for baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56295,
+     "words": "given up to the Lord, as being all competitors"
+    },
+    {
+     "line": 56296,
+     "words": "is chiefly urgent in the case of those young"
+    },
+    {
+     "line": 56391,
+     "words": "so it is becoming that learners desire baptism"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A treatise on repentance: what it is, repentance before baptism, and a single further repentance after baptism, shown outwardly by public self-humbling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56413,
+     "words": "Chapter VII.—Of"
+    },
+    {
+     "line": 56557,
+     "words": "Chapter IX.—Concerning the Outward Manifestations"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer counts himself among sinners and among former pagans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55946,
+     "words": "mean which even we ourselves were in days gone by"
+    },
+    {
+     "line": 56166,
+     "words": "O sinner, like myself"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The writer answers people who say they may keep sinning if they honour God in heart, and those who put off repentance because baptism will pardon them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56269,
+     "words": "But some say that"
+    },
+    {
+     "line": 56305,
+     "words": "a presumptuous confidence in baptism"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editor calls the author severe on sin after repentance and says the church refused to press the underlying teaching so far.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56220,
+     "words": "the church refused to press it"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor sees in its strictness on a second repentance a possible seed of the author's later acceptance of Montanist discipline.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 56437,
+     "words": "led him to accept the discipline of Montanism."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The closing Elucidations are a later editor's argument about confession against Roman practice. They are not part of the treatise.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 56776,
+     "words": "Elucidations."
+    },
+    {
+     "line": 56811,
+     "words": "Since this date, so far as the West is"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The treatise is given in English; a translator's note quotes the Latin wording behind a phrase.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55942,
+     "words": "Offensa sententiæ pejoris;"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Thelwall's translation in Ante-Nicene Fathers volume 3, with editorial notes and four Elucidations after the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "Mr. Thelwall, the translator of the Third volume"
+    },
+    {
+     "line": 56776,
+     "words": "Elucidations."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Neander and Kaye both list it among works before Tertullian became a Montanist; Kaye says only \"probably\".",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1060,
+     "words": "1. De Pœnitentia."
+    },
+    {
+     "line": 1095,
+     "words": "I. Pre-Montanist (probably)."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In On Modesty, attacking an edict that pardoned repentant adulterers, Tertullian says he has dropped a view he once shared. The translator thinks that work's opening apparently refers to this treatise.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7208,
+     "words": "indictment against the Psychics",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    },
+    {
+     "line": 7209,
+     "words": "also which I myself formerly maintained with them",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    },
+    {
+     "line": 1096,
+     "words": "1. De Pœnitentia."
+    },
+    {
+     "line": 1097,
+     "words": "apparently in"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The library also holds a Latin text of this treatise, in Oehler's edition of 1853, as raw scan text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Content note: Contents per the volume's own Index",
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the treatise and notes, lines 55926-56772"
+  },
+  {
+   "field": "place",
+   "looked_in": "the treatise and notes, lines 55926-56772"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sins of body and of will",
+   "ref": "ch. 3",
+   "lines": [
+    56057,
+    56148
+   ],
+   "anchor": {
+    "line": 56122,
+    "words": "if these be excepted, there is no sinning"
+   },
+   "speaker": "Tertullian",
+   "questions": [],
+   "establishes": "Sins of flesh and spirit, deed and will, are equally answerable to God, and all need repentance.",
+   "limit": "One teacher's analysis of sin and guilt. He sets aside sins put down to chance, necessity or ignorance."
+  },
+  {
+   "id": "p2",
+   "label": "Repent once and do not go back",
+   "ref": "chs. 4-5",
+   "lines": [
+    56152,
+    56285
+   ],
+   "anchor": {
+    "line": 56229,
+    "words": "when once learned and undertaken by us ought"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "God promises pardon for every kind of sin through repentance, but returning to sin afterwards is contempt of God and favour to the devil.",
+   "limit": "A severe warning; chapter 7 goes on to allow one more repentance.",
+   "read_with": "Read with chapter 7 (p4)."
+  },
+  {
+   "id": "p3",
+   "label": "Baptism does not excuse delay",
+   "ref": "ch. 6",
+   "lines": [
+    56289,
+    56409
+   ],
+   "anchor": {
+    "line": 56372,
+    "words": "We are not washed in order that we"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Learners must give up sin before baptism, not treat the water as free pardon for sins still being enjoyed.",
+   "limit": "One teacher's counsel to candidates; it shows some did delay while counting on pardon."
+  },
+  {
+   "id": "p4",
+   "label": "One second repentance after baptism",
+   "ref": "ch. 7",
+   "lines": [
+    56413,
+    56489
+   ],
+   "anchor": {
+    "line": 56471,
+    "words": "In the vestibule He"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "After baptism God leaves one further repentance open, once only; a person who has sinned should not despair of it.",
+   "limit": "His teaching in this treatise; he speaks of it reluctantly, for fear of seeming to license sin."
+  },
+  {
+   "id": "p5",
+   "label": "God's willingness to forgive",
+   "ref": "ch. 8",
+   "lines": [
+    56494,
+    56553
+   ],
+   "anchor": {
+    "line": 56532,
+    "words": "That most gentle father, likewise"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C4.S4",
+    "C2.S2"
+   ],
+   "establishes": "From the letters to the churches and the lost coin, sheep and son, he argues that God gladly receives the returning sinner.",
+   "limit": "The welcome depends, in his account, on heartfelt repentance and confession."
+  },
+  {
+   "id": "p6",
+   "label": "Public confession and its humiliations",
+   "ref": "chs. 9-10",
+   "lines": [
+    56557,
+    56655
+   ],
+   "anchor": {
+    "line": 56584,
+    "words": "to bow before the feet of the"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "Second repentance is acted out: sackcloth, fasting, weeping, bowing before the presbyters, and asking all the brethren to plead with God. Most, he says, shun it or put it off.",
+   "limit": "It gives the discipline as he commends it; how often it was done this way is not shown."
+  },
+  {
+   "id": "p7",
+   "label": "Hell, and confession as the remedy",
+   "ref": "ch. 12",
+   "lines": [
+    56700,
+    56772
+   ],
+   "anchor": {
+    "line": 56707,
+    "words": "of eternal fire to be, when small vent-holes"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C7.S5"
+   ],
+   "establishes": "He urges the penitent to think of hell's eternal fire, with volcanoes as proof that the judgment is perpetual, and to use exomologesis to escape it.",
+   "limit": "Persuasion aimed at the hesitant; the volcano argument is his own illustration."
+  }
+ ]
+}

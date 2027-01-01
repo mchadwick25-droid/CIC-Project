@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "arkhiv-iugo-zapadnoi-rossii-ch1-t12-lvovskoe-stavr/1-12-1904",
+ "file": "arkhiv-iugo-zapadnoi-rossii_ch1-t12-lvovskoe-stavropigialnoe-bratstvo-prodolzhenie-1586-1881-rus_1904.txt",
+ "title": "Archive of South-Western Rus', part 1, volume 12: the Lviv Stauropegial brotherhood (continued)",
+ "row_ids": [
+  "arkhiv-iugo-zapadnoi-rossii_ch1-t12-lvovskoe-stavropigialnoe-bratstvo-prodolzhenie-1586-1881-rus_1904--lviv-stauropegial-brotherhood-continuation-1586-1881"
+ ],
+ "work_lines": [
+  1,
+  40028
+ ],
+ "in_brief": "A 1904 Kyiv volume on the Lviv Stauropegial brotherhood. A long Russian study is followed by printed records: member lists, inventories, accounts, court papers, letters and a book of remembrance. The study praises the brotherhood; the records are in several languages and unevenly scanned.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The opening study is signed A. Krylovsky. The records after it come from the brotherhood, its correspondents, courts and others, each with its own writer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6156,
+     "words": "А. Крыловсюи."
+    },
+    {
+     "line": 29058,
+     "words": "10. 1590 года, 12 1юня."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume was printed at Kyiv in 1904. Its subtitle gives the records' span as 1586 to 1881.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1904"
+    },
+    {
+     "line": 200,
+     "words": "пигальнаго братства (1586—1881 г.т.),"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a source edition with a study in front: the writer says he has supplied many documents with his research.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6150,
+     "words": "снабдили свое изслфдоваше"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The study sees the brotherhood's chief task as guarding the ancestral faith and the Russian nationality bound up with it, and it praises the brotherhood warmly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "праотцевской вЗры и тВено соединенной съ нею русской народности"
+    },
+    {
+     "line": 6117,
+     "words": "была свЪточемъ для всей Западной Руси"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The half-title calls the volume a continuation of the acts on the brotherhood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "относяплеся къ истори"
+    },
+    {
+     "line": 186,
+     "words": "пальнаго братства (продолженте)."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The study reports, quoting the charter, that in 1593 Patriarch Jeremiah made the brotherhood's new Dormition church his own stauropegion, free of local metropolitan and bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "Въ 1593 году патрархъ Теремя ПШ-ой"
+    },
+    {
+     "line": 470,
+     "words": "Успенскую церковь своею Ставропигею"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The study says the brotherhood's school existed from the second half of 1586, with the local bishop's blessing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2191,
+     "words": "половины 1586 года существовала"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The records have their own addressees: a metropolitan writes to a bishop in 1590, and in 1608 the brotherhood appeals to all Orthodox people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29058,
+     "words": "10. 1590 года, 12 1юня."
+    },
+    {
+     "line": 29293,
+     "words": "12. 1608 г. Окружное пославше"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The study is in Russian. The records include Ruthenian church and chancery language, Polish and Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: rus, pol"
+    },
+    {
+     "line": 30326,
+     "words": "Тепог аНесайотз: Катабаз"
+    },
+    {
+     "line": 29068,
+     "words": "Волею Божю Михайло, архиепископъ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is uncorrected scan text. The Russian reads fairly, but Polish and Latin passages are badly garbled and need checking against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "poor for the Polish accounts in Latin type"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Some letters are printed from the archive of Baron I. M. de Chaudoir at Ivnytsia; court papers come from Lviv's town records.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29152,
+     "words": "Из5 Архива Барона И. М. Де-Шодуаурз, находящиелося в5"
+    },
+    {
+     "line": 29928,
+     "words": "Львовский Маистратсвй архивь, Аба"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The volume runs past the brotherhood's Orthodox years. Its contents list a royal order of 1701 against a bishop's forcing people into union with Rome, and letters of 1708 on the brotherhood accepting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39007,
+     "words": "церкви, а старыхъ силою принудилъ принять"
+    },
+    {
+     "line": 39070,
+     "words": "къ приближенному нуншя съ извъщенемъ о принят брат:"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The funeral dispute is dated 1623 in the list of contents and 1625 in the heading over the document.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38798,
+     "words": "15. 1623 года. ДЪло"
+    },
+    {
+     "line": 29932,
+     "words": "14. 1625 года. ДЪло"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The study's writer says he has joined the testimony of the time to his own voice, and hopes these many documents justify publishing his work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6149,
+     "words": "чертали ихъ рукою слабою. Но къ своему голосу"
+    },
+    {
+     "line": 6152,
+     "words": "совершенствахъ нашего труда, надЪемся, служить"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The brotherhood's appeal of 1608 and Bishop Tysarovsky's letter of 1613 use abusive language about Jews, even while holding up their mutual help as an example to Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29381,
+     "words": "в. м. мусёли, прикладомъ невзрныхъ жидовъ"
+    },
+    {
+     "line": 29558,
+     "words": "клятых и по свфту розсЪяных Богу"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Older historians date the brotherhood's own exemption differently. Likowski gives Patriarch Joachim, 1586, but elsewhere credits Patriarch Jeremiah's visit. Pelesz gives Jeremiah's decree of 1593, but elsewhere 1586.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "likowski_unia-brzeska-pol_1907.txt",
+     "line": 3325,
+     "words": "lwowskie 1586 r., a potem bractwo"
+    },
+    {
+     "file": "likowski_unia-brzeska-pol_1907.txt",
+     "line": 3578,
+     "words": "wyniesieniem bractwa lwowskiego do"
+    },
+    {
+     "file": "likowski_unia-brzeska-pol_1907.txt",
+     "line": 4463,
+     "words": "wynosząc bractwa lwowskie i wileńskie"
+    },
+    {
+     "file": "pelesz_geschichte-der-union-bd2-deu_1880.txt",
+     "line": 7436,
+     "words": "vom Jahre 1593 zum Range der"
+    },
+    {
+     "file": "pelesz_geschichte-der-union-bd2-deu_1880.txt",
+     "line": 42321,
+     "words": "welche noch im Jahre 1586 der"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title leaves, lines 1-200; only the printing at Kyiv is given for the volume, and the records have their own places"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The study's verdict on the brotherhood",
+   "ref": "Editorial study, conclusion",
+   "lines": [
+    6087,
+    6156
+   ],
+   "anchor": {
+    "line": 6113,
+    "words": "построенный на началахъ христанскихъ"
+   },
+   "speaker": "A. Krylovsky",
+   "questions": [],
+   "establishes": "He sums up the school, printing press, charities, church worship and members' discipline as the brotherhood's services to the Orthodox church and Russian society.",
+   "limit": "A 1904 historian's praise, written from a committed Orthodox and Russian standpoint; it is not a voice from the period."
+  },
+  {
+   "id": "p2",
+   "label": "A metropolitan rebukes Bishop Gedeon, 1590",
+   "ref": "No. 10",
+   "lines": [
+    29058,
+    29153
+   ],
+   "anchor": {
+    "line": 29085,
+    "words": "посланцовъ твоих вдЪлал тогды"
+   },
+   "speaker": "Metropolitan Michael of Kyiv",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He reports complaints from the Lviv and Rohatyn brotherhoods that the bishop had people driven from church and others attacked, and warns him to stop.",
+   "limit": "One side's complaints as they reached the metropolitan, who twice adds 'if this is so'. The bishop's own answer is not part of this letter."
+  },
+  {
+   "id": "p3",
+   "label": "The brotherhood's appeal of 1608",
+   "ref": "No. 12",
+   "lines": [
+    29293,
+    29428
+   ],
+   "anchor": {
+    "line": 29325,
+    "words": "от давныхъ лЪть утяжени естесмо сутъ"
+   },
+   "speaker": "The Lviv brotherhood",
+   "questions": [
+    "C12.S6",
+    "C10.S6"
+   ],
+   "establishes": "They say Poles in Lviv shut them out of trades, worst since the church leaders' defection, tell how they built church, school and press, and ask help before a court case at the Sejm.",
+   "limit": "A fundraising appeal by the aggrieved party; its account of its opponents is its own. It speaks abusively of Jews."
+  },
+  {
+   "id": "p4",
+   "label": "Bishop Tysarovsky on unity and giving, 1613",
+   "ref": "No. 13",
+   "lines": [
+    29429,
+    29670
+   ],
+   "anchor": {
+    "line": 29616,
+    "words": "рый бы для нендзного датку до поспулства"
+   },
+   "speaker": "Bishop Jeremiah Tysarovsky of Lviv",
+   "questions": [
+    "C10.S6",
+    "C6.S1"
+   ],
+   "establishes": "He urges the townspeople to amend their lives, keep concord and contribute to the common fund for their legal case, warns of exclusion for those who break unity, and teaches honour for bishops.",
+   "limit": "A bishop's pastoral claim for his own office and a particular collection. The warning shows what he threatened, not what was done. It speaks abusively of Jews."
+  },
+  {
+   "id": "p5",
+   "label": "A dispute over the brotherhood's accounts, 1644",
+   "ref": "Nos. 16-17",
+   "lines": [
+    30186,
+    30429
+   ],
+   "anchor": {
+    "line": 30188,
+    "words": "чтобы они дали отчетъ"
+   },
+   "speaker": "A royal order in Polish, Roman Strilets's complaint in Latin, and the senior members' reply in Polish",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The king orders the senior members to account for money. Strilets, a former senior, charges that they gave no account and used church property for themselves; they answer that he never properly accounted either.",
+   "limit": "Charge and countercharge by litigants. The case runs on to line 30613, with further replies, a court ruling and an appeal. The Polish and Latin are badly scanned; details and outcome need the page images."
+  },
+  {
+   "id": "p6",
+   "label": "Why the dead are prayed for",
+   "ref": "No. 8, preface to the commemoration book",
+   "lines": [
+    26574,
+    26654
+   ],
+   "anchor": {
+    "line": 26596,
+    "words": "О молитв за усопшых старозаконныя доводы"
+   },
+   "speaker": "The brotherhood's commemoration book",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "It gathers reasons for praying for the dead from Tobit, Sirach, Maccabees and church writers: alms and offerings help the departed and the giver.",
+   "limit": "The book's own selection of authorities, briefly quoted; the scan has errors."
+  }
+ ]
+}

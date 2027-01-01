@@ -1,0 +1,20 @@
+{"file":"butler_analogy-of-religion_1736.txt","sha256":"40634f5eb82ce68c125e84fb8082f24c6f89669031b4deafa0ee7a8ec28984b9","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":110942,"covered":0.943,"families":{"chapter":{"n":15,"missing":0,"resets":1,"quality":1.0,"clean":0.87,"median_words":6444,"ok":true}},"contents_lines":[[1322,1415],[1324,1353],[1365,1402],[7187,7440],[8875,8989],[9191,9598]]},"sections":[
+["preface",1,"ADVERTISEMENT.",1266,1313,327,1,"69bf64c08ee2"],
+["contents",1,"CONTENTS.",1316,1428,291,1,"53956c70cb5e"],
+["introduction",1,"INTRODUCTION-",1431,1871,3639,1,"38095f85df8a"],
+["chapter1",1,"CHAP. I. / Of a Future Life.",1874,2659,6946,0,"4b0ae441fdf0"],
+["chapter2",1,"CHAP. ir.",2662,3192,4403,2,"35f35e37009a"],
+["chapter3",1,"CHAP. III. / Of the Moral Government of God.",3195,4237,8919,0,"4379ff661e2c"],
+["chapter4",1,"CHAP. IV.",4240,4593,2912,0,"e6493d6dbef5"],
+["chapter5",1,"CHAP. V.",4596,5600,8948,0,"42fc06329dec"],
+["chapter6",1,"CHAP. VI.",5603,6286,6015,0,"fa5abb077831"],
+["chapter7",1,"CHAP. VII.",6289,7069,6281,0,"f7aa82b3ccac"],
+["chapter1~2",1,"CHAP. I. / Of the Importance of Chrijiianitj.",7071,7858,6607,0,"4e51f451e504"],
+["chapter2~2",1,"C H A P. II.",7861,8177,2439,0,"bf95a7a1c36c"],
+["chapter3~2",1,"CHAP. III.",8180,8828,5562,2,"7cda56514ada"],
+["chapter4~2",1,"CHAP. IV.",8831,9171,2878,0,"6c4af3a08efb"],
+["chapter5~2",1,"CHAP. V.",9174,10036,7359,0,"f049892d2b9f"],
+["chapter6~2",1,"CHAP. VI.",10039,10876,7184,0,"dae6552a6126"],
+["chapter7~2",1,"CHAP. VII. / Of the particular Evidence for Chrift'tanity,",10879,12481,13619,0,"650b80964f64"],
+["chapter8",1,"CHAP. VIII.",12484,14218,14527,0,"f52dcc0f5c67"]
+]}

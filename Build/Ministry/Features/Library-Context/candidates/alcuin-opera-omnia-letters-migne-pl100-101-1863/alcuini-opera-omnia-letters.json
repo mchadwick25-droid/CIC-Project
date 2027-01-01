@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "alcuin-opera-omnia-letters-migne-pl100-101-1863/alcuini-opera-omnia-letters",
+ "file": "alcuin_opera-omnia-letters_migne-pl100-101_1863.txt",
+ "title": "Alcuin's works, Migne volume 101 (with some of his letters)",
+ "row_ids": [
+  "alcuin_opera-omnia-letters_migne-pl100-101_1863--alcuini-opera-omnia-letters"
+ ],
+ "work_lines": [
+  218,
+  124752
+ ],
+ "in_brief": "Latin works of Alcuin in Migne's volume 101: doctrine, liturgy, moral writings, saints' lives, poems and school books. It is not his letter collection, though several letters stand beside particular works.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "Migne's 1863 printing, Patrologia Latina volume 101, the second Alcuin volume, following the edition of Abbot Frobenius of Regensburg.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "PATROLOGLE LATINAE TOMUS CI"
+    },
+    {
+     "line": 363,
+     "words": "JUXTA EDITIONEM ILLUSTRISSIMI ET REVERENDISSIMI D. FROBENII"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "This volume is not Alcuin's collected letters. Its contents list gives doctrinal, liturgical and moral works, saints' lives, poems, school works, doubtful and wrongly ascribed works, and appendices, including letters on the adoptionist dispute.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 442,
+     "words": "ORUM pans QUARTA"
+    },
+    {
+     "line": 511,
+     "words": "ÜvenuUM rARs OcTAVA"
+    },
+    {
+     "line": 525,
+     "words": "rARS NONA, — Opp. SUPPOSITA"
+    },
+    {
+     "line": 542,
+     "words": "ad pleniorem Ado"
+    },
+    {
+     "line": 541,
+     "words": "Ap OrzRA B. ALCUINI APPENDICES"
+    },
+    {
+     "line": 124746,
+     "words": "FINIS TOMI CENTESIMI PRIMI"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The Alcuin letters met here come attached to particular works: dedications, prefaces and letters on doctrine or conduct, plus verse addressed to friends.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 839,
+     "words": "EPISTOLA NUNCUPATORM"
+    },
+    {
+     "line": 9003,
+     "words": "Non est cura fraternze salutis parvi pendenda"
+    },
+    {
+     "line": 48707,
+     "words": "Dilectissimo filio Widoni"
+    },
+    {
+     "line": 63141,
+     "words": "Ad. Aquilam (Arnonem) episcopi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The letters greet in the name of Alcuin, or Albinus. The volume also prints works ascribed to him only doubtfully, and others it classes as wrongly ascribed; check which part a text stands in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 842,
+     "words": "Domino glorioso Carolo imperatori augustissimo"
+    },
+    {
+     "line": 522,
+     "words": "Seripta alia nonnulla Alcuino dubitanter"
+    },
+    {
+     "line": 525,
+     "words": "rARS NONA, — Opp. SUPPOSITA"
+    },
+    {
+     "line": 17438,
+     "words": "EPISTOLA ALBINI MAGISTRI"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The appendix prints three letters the editor assigns to Angilbert, not Alcuin, on the strength of a note in a Salzburg manuscript.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 103472,
+     "words": "Tres sequentes epistolas descripsi ex cod. ms."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Those addressed include Charlemagne, Felix of Urgel, Elipandus of Toledo, a priest Oduinus, Count Wido and the boys of Saint Martin's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 842,
+     "words": "Domino glorioso Carolo imperatori"
+    },
+    {
+     "line": 8991,
+     "words": "AD FELICEM R,ERETICUM"
+    },
+    {
+     "line": 17438,
+     "words": "EPISTOLA ALBINI MAGISTRI"
+    },
+    {
+     "line": 48707,
+     "words": "Dilectissimo filio Widoni"
+    },
+    {
+     "line": 51551,
+     "words": "Desiderans vos, fitii charissimi"
+    },
+    {
+     "line": 48600,
+     "words": "AD ODUINUM PRESBYTERUM EPISTOLA"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editor marks the letter to Felix as 795 and the presentation of the books against him to Charlemagne as 800.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 8994,
+     "words": "(Anno 795.) Hortatur Felicem"
+    },
+    {
+     "line": 9438,
+     "words": "(Anno 800.) Commendat regis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Alcuin writes that the king's authority commanded him to answer a booklet by Felix, against what he calls new inventions of heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9460,
+     "words": "Vestra vero nulli contemnenda auctoritas"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "On the Spanish adoptionist dispute these letters speak as one side: Alcuin argues against Felix and Elipandus and reports Elipandus calling him falsifier and heretic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17195,
+     "words": "me falsarium clamans"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11,
+     "words": "Language: lat"
+    },
+    {
+     "line": 9000,
+     "words": "Viro venerando et in Christi charitate"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The general index cites a remark against burdening the Saxons with tithes at 'I, 51', meaning page 51 of Froben's first volume. This book opens at page 701, so the passage itself lies outside it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 121659,
+     "words": "Non erat decimarum exactione et rigore poenarum"
+    },
+    {
+     "line": 115273,
+     "words": "numeri Romani"
+    },
+    {
+     "line": 956,
+     "words": "705-706 LIBER PRIMUS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan text in two columns, with the editor's notes and variant readings mixed into the lines; check quotations against the page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "NOTE ON THIS TRANSCRIPTION"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The letter to Elipandus is dated 799 in a dissertation printed here, which reports that other scholars placed it before, or just after, the council of Frankfurt in 794.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24804,
+     "words": "Alcuinus cohortatoriam epistolam ad Elipan"
+    },
+    {
+     "line": 24816,
+     "words": "et D. Rivet"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The editor places the Trinity treatise for Charlemagne at Tours near the end of Alcuin's life, and takes the great assembly it mentions to be that of 802.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 604,
+     "words": "Scripsit Alcuinus"
+    },
+    {
+     "line": 616,
+     "words": "existimo de anno 802"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the letters were written: the title pages and the letters cited here, lines 839-940, 8990-9110 and 48600-48745"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dedication of the Trinity treatise to Charlemagne",
+   "ref": "Epistola nuncupatoria, De fide",
+   "lines": [
+    839,
+    941
+   ],
+   "anchor": {
+    "line": 847,
+    "words": "Dum dignitas imperialis a Deo ordinata"
+   },
+   "speaker": "Alcuin, addressing the emperor",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He says imperial dignity exists to rule and benefit the people, that an emperor should know and preach what pleases God, and offers the book at a gathering of God's priests and preachers.",
+   "limit": "A courtier's dedication in praise of his ruler; it states an ideal, not how decisions were actually made."
+  },
+  {
+   "id": "p2",
+   "label": "Letter urging Felix to return to the church",
+   "ref": "Letter to Felix, before the books against him",
+   "lines": [
+    8990,
+    9425
+   ],
+   "anchor": {
+    "line": 9003,
+    "words": "Non est cura fraternze salutis parvi pendenda"
+   },
+   "speaker": "Alcuin, to Felix of Urgel",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He addresses Felix as brother and revered father, pleads that care for a brother's salvation cannot be neglected, and asks him to leave the new teaching and keep the church's unity.",
+   "limit": "A persuasive appeal by an opponent, from one side; it shows his approach to Felix, not the dispute's outcome."
+  },
+  {
+   "id": "p3",
+   "label": "Letter to Elipandus of Toledo",
+   "ref": "Letter to Elipandus, before the books against him",
+   "lines": [
+    17438,
+    18012
+   ],
+   "anchor": {
+    "line": 17448,
+    "words": "multos colligere amicos gaudet"
+   },
+   "speaker": "Alcuin, to Elipandus",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He greets Elipandus as a beloved father, asks him not to admit new names into what was handed down, and argues against calling Christ adopted.",
+   "limit": "A courteous polemic from one side. For Elipandus's reply the editor refers the reader to volume 96."
+  },
+  {
+   "id": "p4",
+   "label": "How baptism is given, step by step",
+   "ref": "Letter to the priest Oduinus",
+   "lines": [
+    48600,
+    48688
+   ],
+   "anchor": {
+    "line": 48628,
+    "words": "Primo paganus catechumenus fit"
+   },
+   "speaker": "Alcuin, to a priest he had trained",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "The order runs from renouncing the devil, exorcism, salt, creed, scrutinies and anointing to triple immersion, white garments, chrism, communion and hands laid on by the chief priest.",
+   "limit": "One teacher's explanation of a rite; the editor's variants show the wording differs between manuscripts."
+  },
+  {
+   "id": "p5",
+   "label": "Advice to a count engaged in warfare",
+   "ref": "De virtutibus et vitiis, dedication to Count Wido",
+   "lines": [
+    48699,
+    48745
+   ],
+   "anchor": {
+    "line": 48710,
+    "words": "Memor sum petitionis tux et promissionis"
+   },
+   "speaker": "Alcuin, to Count Wido",
+   "questions": [],
+   "establishes": "Wido asked for short exhortations amid his warfare; Alcuin urges generous alms, fair judges and judgments and mercy as preparation for heaven.",
+   "limit": "Personal counsel to one nobleman, not a rule for all."
+  },
+  {
+   "id": "p6",
+   "label": "Lay people may enter the kingdom equally",
+   "ref": "De virtutibus et vitiis, closing address to Wido",
+   "lines": [
+    50575,
+    50596
+   ],
+   "anchor": {
+    "line": 50586,
+    "words": "Nec te laici habitus vel"
+   },
+   "speaker": "Alcuin, to Count Wido",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He tells Wido his lay condition need not frighten him: entry to God's kingdom is open equally to every sex, age and person according to merit.",
+   "limit": "A closing exhortation: entry and reward follow the merit of good work. It concerns the kingdom of God, not offices in church life."
+  },
+  {
+   "id": "p7",
+   "label": "Urging the boys of Saint Martin's to confess",
+   "ref": "De confessione peccatorum, ad pueros",
+   "lines": [
+    51519,
+    51673
+   ],
+   "anchor": {
+    "line": 51636,
+    "words": "Confessio tua medicina est"
+   },
+   "speaker": "Alcuin, to the pupils at Saint Martin's",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He asks their teachers to have them confess their sins, argues that God already knows them, and calls confession medicine for the soul's wounds.",
+   "limit": "Pastoral instruction to boys in one monastery school."
+  },
+  {
+   "id": "p8",
+   "label": "Almsgiving and the forgiveness of sins",
+   "ref": "De virtutibus et vitiis, ch. 17",
+   "lines": [
+    49606,
+    49668
+   ],
+   "anchor": {
+    "line": 49654,
+    "words": "ita eleemosyna exstinguit peccatum"
+   },
+   "speaker": "Alcuin, to Count Wido",
+   "questions": [
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "God's gifts are to be shared with those who have no land or wealth; alms and fasting win pardon for sins; alms also include forgiving an offender and correcting the erring.",
+   "limit": "Moral teaching in a handbook for one count. The editor says many sermons were later drawn from this book and wrongly credited to Augustine."
+  }
+ ]
+}

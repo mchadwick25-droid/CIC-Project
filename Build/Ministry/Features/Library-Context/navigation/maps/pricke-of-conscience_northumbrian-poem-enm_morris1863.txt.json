@@ -1,0 +1,14 @@
+{"file":"pricke-of-conscience_northumbrian-poem-enm_morris1863.txt","sha256":"f6aab6ee15e01e714bd04e0d1cccee2c7cfba1279d332e738d0f6cac02ea7d0b","extractor":"1.0","language":["enm"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":122544,"covered":0.645,"families":{"book":{"n":7,"missing":0,"resets":0,"quality":0.99,"clean":1.0,"median_words":8812,"ok":true}},"contents_lines":[[108,3194],[1137,3189],[2430,2445],[2563,2617],[2729,2861],[2909,3506],[3249,3267],[7083,7099],[16618,16652],[26007,26627],[28047,28086],[29154,29156],[30757,30795]]},"sections":[
+["preface",1,"PREFACE.",80,2938,9776,1,"f60f1d5c623a"],
+["contents",1,"TABLE OF CONTENTS.",2941,4246,6970,1,"889ac25e6b5c"],
+["book1",1,"[BOOK I.]",4249,5414,4891,0,"80bd94265298"],
+["book2",1,"[BOOK II.] THE GREATER AND THE LESSER WORLD.",5417,7326,8084,0,"8276171aca99"],
+["book3",1,"[BOOK III.] MAN SHOULD BE PREPARED FOR DEATH.",7329,8766,6340,0,"d42ca11699e8"],
+["book4",1,"[BOOK IV.] / THE PAINS OF PURGATORY.",8769,11343,10236,0,"ec6be0d250b1"],
+["book5",1,"[BOOK V.]",11346,16363,21329,0,"239b8b16b23e"],
+["book6",1,"[BOOK VI.] / THE PAINS OF HELL.",16366,18537,9540,0,"aeb33b072b9a"],
+["book7",1,"[BOOK VII.] / THE JOYS OF HEAVEN.",18540,22808,18602,0,"fdda820aca98"],
+["notes",1,"NOTES.",22811,24134,6164,1,"4d6b9a11a4cd"],
+["index",1,"INDEX.",24137,31081,20244,1,"f8174d336fe9"],
+["errata",1,"CORRIGENDA.",31084,31146,270,1,"68a03e05f02e"]
+]}

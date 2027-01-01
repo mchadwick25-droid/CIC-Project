@@ -1,0 +1,503 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-great-registrum-epistolarum-t2-pars2-libri/gregory-i-registrum-epistolarum-books-x-xiv-with-appendices",
+ "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt",
+ "title": "Gregory the Great's Register of Letters, Books X to XIV with appendices (Latin)",
+ "row_ids": [
+  "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895--registrum-epistolarum-books-x-xiv-latin"
+ ],
+ "work_lines": [
+  6062,
+  21540
+ ],
+ "in_brief": "Latin official letters of Gregory, bishop of Rome, dated by the editor from 599 to 604, with appendices that include other people's writing. He instructs, rules, rebukes, answers questions and counsels. The text is a rough scan with footnotes mixed in; check quotations against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The main body is letters headed in Gregory's name, as bishop of Rome, in Books X to XIV of his Register.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8303,
+     "words": "GREGORIUS  SERENO  EPISCOPO  MASSILDENSI."
+    },
+    {
+     "line": 11012,
+     "words": "GREGORIUS  ADILBERTO  REGI"
+    },
+    {
+     "line": 145,
+     "words": "GREGORII  I  PAPAE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Not every appendix is Gregory's own: they include letters of Pelagius II, one to Gregory and others to Istrian bishops, and an epitaph on Gregory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19756,
+     "words": "PELAGIU8  EPISCOPUS  DILECTO  PILIO  GREGORIO"
+    },
+    {
+     "line": 19838,
+     "words": "EPISTOLAE  PELAGII  lUNIORIS  PAPAE"
+    },
+    {
+     "line": 21489,
+     "words": "APPENDIX V.\nEPITAPHroM SANCTI GREGORII PAPAE."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "A monastery privilege in Appendix IV carries Gregory's name. Ewald assigned it to Gregory I; Hartmann, who finished the edition, has no doubt it is by Gregory II or Gregory III.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21458,
+     "words": "Ewdld  contendit  hoc  privHegium"
+    },
+    {
+     "line": 21460,
+     "words": "aut a Gregorio IL aut a Gregorio III. datum sit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Paul the Deacon says Gregory, while deacon, composed a letter of Pelagius to the Istrians. The editor will not affirm it, nor identify the letter with certainty.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20329,
+     "words": "Quam  beatus  Gregorius,  cum  esset  adhuc  diaconus,  conscripsit."
+    },
+    {
+     "line": 20330,
+     "words": "Sed  an  verum  sit,  quod  Paulus  tradit,  affirmare  non  ausim"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor dates the letters of Books X to XIV from September 599 to March 604.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6072,
+     "words": "599,  Sei)t.  Oct"
+    },
+    {
+     "line": 19579,
+     "words": "non  puduerit,    604,  Mart,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Those addressed include the emperor Phocas, rulers in England, patriarchs, bishops, church agents, abbots and lay women.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17001,
+     "words": "GREGORIUS  PHOCAE  AUGU8T0."
+    },
+    {
+     "line": 10721,
+     "words": "GREGORIUS  BERTAE  REGINAE  ANGLORUM."
+    },
+    {
+     "line": 6880,
+     "words": "GREGORIUS  EULOGIO  PATRIARCHAE  ALEXANDRINO."
+    },
+    {
+     "line": 9525,
+     "words": "GREGORIUS  RUSTICIANAE  PATRICIAE."
+    },
+    {
+     "line": 6286,
+     "words": "GREGORIUS  ROMANO  DEFENSORI  NOSTRO  SICILIAE."
+    },
+    {
+     "line": 12556,
+     "words": "Mellitum,  al>baiem  in  Franciis,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Letters answer particular business, such as a bishop's election at Milan, where Gregory refuses anyone chosen by non-Catholics, above all Lombards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8081,
+     "words": "Nam  nos  in  hominem,  qui  non  a  catholicis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These are working official letters: orders, rulings, rebukes, answers to questions, gifts and pastoral counsel, with a few other documents in the appendices.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12667,
+     "words": "Per  dilectissimos  meos  filios"
+    },
+    {
+     "line": 10658,
+     "words": "sine  verecimdia  memorare  non"
+    },
+    {
+     "line": 19614,
+     "words": "Gregorius  diaconus  sedis  cupostoliccLe"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Gregory writes from his own office. The editor notes he had been at odds with the emperor Maurice and agreed with Phocas in almost everything.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 17013,
+     "words": "vestrae  pietatis  ad  imperiale  fastigium  pervenisse  gaudemus"
+    },
+    {
+     "line": 17046,
+     "words": "Gregorius  m  omnxbua  fere"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The letters are in Latin. To the bishop of Alexandria Gregory complains of translators who render word for word and confuse the sense.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 7560,
+     "words": "gravem  hio*  interpretum  difficoltatem  patimor"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Monumenta Germaniae Historica edition, Berlin 1895, completed by Ludwig Hartmann after Paul Ewald's death, with part III's 1899 preface bound in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "POST  PAVLI  EWALDI  OBITVM"
+    },
+    {
+     "line": 178,
+     "words": "Vindobonae  Martio  mense  1899."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The Lateran register is known here through excerpted collections. The largest, which Ewald connected with Pope Hadrian I, has 686 letters across the whole Register.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "efficitur  ex  Registro  Lateranensi"
+    },
+    {
+     "line": 268,
+     "words": "collectionem  Hadrianam  continent,  686  epistulas"
+    },
+    {
+     "line": 670,
+     "words": "COLLECTIO  DUCENTARUM  EPISTULARUM"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The answers to Augustine's questions are missing from the main collections, and their genuineness, the editor says, is often disputed. Boniface was told they could not be found at Rome. The editor judges them genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12643,
+     "words": "an  genuina  sit,  saepe  dispuUxtur"
+    },
+    {
+     "line": 12704,
+     "words": "non  dubUo,  quin  genuina  sit"
+    },
+    {
+     "line": 202,
+     "words": "in  scrinio  Bomanae  aecclesiae,  ut  adfirmant  scriniarii"
+    },
+    {
+     "line": 12637,
+     "words": "JBdee  epistula  deett  in  collecHonibus  nostris"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The held English selection prints the answers to Augustine as Book XI, Epistle 64, following the Benedictine text, so its letter numbers differ from this edition's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7295,
+     "words": "epistle is given below as published",
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml"
+    },
+    {
+     "line": 7293,
+     "words": "Epistle LXIV.</span>",
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "A June 601 letter urges King Aethelberht to overthrow shrines; a July letter to Mellitus says the shrines should stand and only the idols be destroyed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11020,
+     "words": "idolorum  cultus  insequere,"
+    },
+    {
+     "line": 12593,
+     "words": "fana  idolorum  destrui  in  eadem  gente  minime  debeant"
+    },
+    {
+     "line": 11006,
+     "words": "Xenia  mittit.  601,  lun.  22."
+    },
+    {
+     "line": 12560,
+     "words": "circa  ecclesias  positis  comedant.  601,  hd.  18."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This text is a rough scan with footnotes mixed into the letters, and the Latin summaries above each letter are the editors', not Gregory's. Check quotations against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Second witness for quotation: nothing here is quotable until the passage is checked"
+    },
+    {
+     "line": 8294,
+     "words": "Oregorius  L  papa  Serenum,  episcopum  Massiliensem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a stated place of writing for the letters of Books X to XIV: title pages, lines 70-200, and the letters cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Keep the pictures, but do not adore them",
+   "ref": "Book XI, 10 (to Serenus of Marseilles)",
+   "lines": [
+    8292,
+    8506
+   ],
+   "anchor": {
+    "line": 8356,
+    "words": "quod  legentibus  scriptura,  hoc  idiotis  praestat  pictura"
+   },
+   "speaker": "Gregory, to the bishop of Marseilles",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Gregory praises Serenus for forbidding adoration of images and blames him for breaking them: pictures show the unlettered what readers get from writing.",
+   "limit": "One bishop of Rome's ruling to one bishop, after a local breaking of images had upset his people. It does not show what others held."
+  },
+  {
+   "id": "p2",
+   "label": "A bishop rebuked for teaching grammar",
+   "ref": "Book XI, 34 (to Desiderius)",
+   "lines": [
+    10642,
+    10707
+   ],
+   "anchor": {
+    "line": 10661,
+    "words": "quia  in  uno  se  ore  cum  lovis"
+   },
+   "speaker": "Gregory, to Desiderius, a bishop in Gaul",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Gregory has heard that Desiderius expounds grammar to some people, and says one mouth cannot hold praises of Jupiter with praises of Christ.",
+   "limit": "It answers a report, which a priest had denied; Gregory asks for the truth. It is one rebuke to a bishop, though he adds that such verses do not suit even a devout layman."
+  },
+  {
+   "id": "p3",
+   "label": "Rejoice at miracles, and fear pride",
+   "ref": "Book XI, 36 (to Augustine)",
+   "lines": [
+    10784,
+    10999
+   ],
+   "anchor": {
+    "line": 10846,
+    "words": "quia  Anglorum  animae  per  exteriorai'"
+   },
+   "speaker": "Gregory, to Augustine, bishop of the English",
+   "questions": [
+    "C13.S3",
+    "C4.S4"
+   ],
+   "establishes": "Hearing of the mission's success and miracles, Gregory warns against pride. He says we do not yet know if we are elect, yet surely hopes Augustine's sins are forgiven. Love is the sign of disciples.",
+   "limit": "Gregory reports miracles from afar; the letter is evidence of what he believed and advised, not of what happened."
+  },
+  {
+   "id": "p4",
+   "label": "Turn the shrines into churches",
+   "ref": "Book XI, 56 (to Mellitus)",
+   "lines": [
+    12554,
+    12664
+   ],
+   "anchor": {
+    "line": 12593,
+    "words": "fana  idolorum  destrui  in  eadem  gente  minime  debeant"
+   },
+   "speaker": "Gregory, to the abbot Mellitus, for Augustine",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Gregory advises keeping well-built shrines, removing idols, placing altars and relics, and replacing cattle sacrifices with feasts, because people climb by steps, not leaps.",
+   "limit": "An instruction for one mission, sent after a letter urging the king to overthrow shrines. Augustine, on the spot, is left to arrange it. It does not show how it was carried out.",
+   "read_with": "Book XI, 37 (to King Aethelberht)"
+  },
+  {
+   "id": "p5",
+   "label": "Answers on church custom, money and marriage",
+   "ref": "Book XI, 56a (to Augustine, first questions)",
+   "lines": [
+    12665,
+    12949
+   ],
+   "anchor": {
+    "line": 12727,
+    "words": "quattuor  debeant  fieri  portiones"
+   },
+   "speaker": "Gregory, answering Augustine's questions",
+   "questions": [
+    "C10.S6",
+    "C10.S3",
+    "C6.S6"
+   ],
+   "establishes": "Church income is split four ways; clergy live in common like the first believers; lower clerics may marry; good customs may come from any church; kin marriages are limited.",
+   "limit": "Answers for a new English church, given by Rome's bishop. The editor judges the letter genuine but says this is often disputed. Footnotes interrupt the text."
+  },
+  {
+   "id": "p6",
+   "label": "Purity, childbirth, communion and the marriage bed",
+   "ref": "Book XI, 56a (to Augustine, later questions)",
+   "lines": [
+    13083,
+    13375
+   ],
+   "anchor": {
+    "line": 13094,
+    "words": "Mulier  etenim'  praegnans  cur  non  debeat"
+   },
+   "speaker": "Gregory, answering Augustine's questions",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C8.S5"
+   ],
+   "establishes": "He sees no bar to baptising a pregnant woman, or a newborn at once if death threatens. A menstruating woman may take communion, though abstaining is praised. Pleasure in marital intercourse is not without fault.",
+   "limit": "One bishop's rulings in answer to questions from a mission. The editor judges the letter genuine but says this is often disputed. Gregory notes that customs differ among peoples. The scan carries many variant readings."
+  },
+  {
+   "id": "p7",
+   "label": "Do not force Jews from their feasts",
+   "ref": "Book XIII, 15 (to Paschasius of Naples)",
+   "lines": [
+    16020,
+    16053
+   ],
+   "anchor": {
+    "line": 16043,
+    "words": "Aut  cur  ludaeis,  qualiter"
+   },
+   "speaker": "Gregory, to the bishop of Naples",
+   "questions": [
+    "C11.S1",
+    "C11.S6"
+   ],
+   "establishes": "After Jews of Naples complain, Gregory orders that their festivals be left free, since winning people to faith needs reason and gentleness, not harshness.",
+   "limit": "One order for one city, on the report of those who complained. Its stated aim is still their conversion."
+  },
+  {
+   "id": "p8",
+   "label": "Answering rumours about marriage and baptism",
+   "ref": "Book XI, 27 (to the lady Theoctista)",
+   "lines": [
+    9673,
+    10230
+   ],
+   "anchor": {
+    "line": 10025,
+    "words": "religionis  causa  coniugia  debere  dissolvi"
+   },
+   "speaker": "Gregory, to Theoctista, named by the editors as the emperor's sister",
+   "questions": [
+    "C4.S5",
+    "C8.S4",
+    "C6.S5"
+   ],
+   "establishes": "Religion may not dissolve a marriage, though both spouses may agree on continence; baptism forgives all sins; repentance must last; forced anathemas bind. He condemns any who deny this, but says zealots wrongly accuse some.",
+   "limit": "The views are reported charges; Gregory says he never found them among the accused who came to him. They are not proof that anyone held them."
+  }
+ ]
+}

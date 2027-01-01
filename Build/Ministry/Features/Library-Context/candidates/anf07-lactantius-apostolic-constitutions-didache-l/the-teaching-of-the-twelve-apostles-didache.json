@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/the-teaching-of-the-twelve-apostles-didache",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "The Teaching of the Twelve Apostles (the Didache)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--the-teaching-of-the-twelve-apostles-didache"
+ ],
+ "work_lines": [
+  12512,
+  13217
+ ],
+ "in_brief": "A short manual: two ways of life and death, then directions on baptism, fasting, prayer, thanksgiving meals, travelling teachers, Sunday gathering, bishops and deacons, and the end. Author and place are unknown, and its date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Its title calls it the Lord's teaching through the twelve apostles. The editor says the text makes no claim of apostolic origin and finding the author is futile.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12692,
+     "words": "Teaching Through the Twelve Apostles to the Nations"
+    },
+    {
+     "line": 12619,
+     "words": "the text of the document makes no such claim"
+    },
+    {
+     "line": 12668,
+     "words": "All attempts to discover the author are"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1880s editor reports 120-160 (Bryennios, Harnack), 160-190 (Hilgenfeld) and 80-120 (English and American scholars), and himself suggests about 120.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12668,
+     "words": "Bryennios and Harnack assign, as the date, between 120 and 160"
+    },
+    {
+     "line": 12668,
+     "words": "may be regarded as of the same age, about 120"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Alexandria, Antioch, Jerusalem and other places have been proposed. The editor says the region cannot be determined; an editor of Eusebius says Syria and rejects Harnack's case for Egypt.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12668,
+     "words": "Even the region in and for which it was composed cannot be determined"
+    },
+    {
+     "line": 12670,
+     "words": "The document has been assigned to Alexandria, to Antioch, to Jerusalem"
+    },
+    {
+     "line": 18121,
+     "words": "dates from Syria, though this is denied by many writers",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "A note reports that, if the early date holds, the first part at least probably instructed Gentiles preparing for baptism; others widen it to Gentile Christians.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12694,
+     "words": "for the instruction of catechumens of Gentile birth"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a manual: chapters 1-6 on Christian duty, 7-10 and 14 on worship, 11-13 and 15 on officers and visitors, 16 on watchfulness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12598,
+     "words": "sets forth the duty of the Christian"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Much of it is practical rule: how to baptise, fast, pray and give thanks, and how to test travelling apostles and prophets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12910,
+     "words": "And concerning baptism"
+    },
+    {
+     "line": 13018,
+     "words": "But concerning the apostles and prophets"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editor holds that it reflects only a very small fraction of second-century Christians and is no authoritative witness to universal practice.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12674,
+     "words": "only a very small fraction of the Christians during the second century"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "It was found in Greek, with features the editor calls a transition from New Testament usage to later church Greek.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12602,
+     "words": "a period of transition from New-Testament usage"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Bryennios found it in 1873 in a manuscript dated 1056 and published it in 1883. The editor expects many minor corruptions, having no other Greek copy to compare.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12524,
+     "words": "In 1873 Philotheos Bryennios"
+    },
+    {
+     "line": 12627,
+     "words": "we cannot determine the purity of the text"
+    },
+    {
+     "line": 12585,
+     "words": "At the close of 1883 he published"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Eusebius lists 'Teachings of the Apostles' among spurious books. The editor thinks the found Greek text is substantially what Eusebius and Athanasius meant.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12621,
+     "words": "among the “spurious” works"
+    },
+    {
+     "line": 12625,
+     "words": "substantially the writing referred to by Eusebius and Athanasius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "It draws most on Matthew. Whether it used the Letter of Barnabas, was used by it, or shares a source with it was debated; the editor thinks a shared earlier source likeliest.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12602,
+     "words": "The Gospel of Matthew is most frequently used"
+    },
+    {
+     "line": 12633,
+     "words": "a common (earlier and unknown) source"
+    },
+    {
+     "line": 12633,
+     "words": "there remains a strong probability that"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Book VII of the Apostolic Constitutions holds more than half of it in the same order; the editor judges the Teaching the earlier.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12608,
+     "words": "which contain more than half the Teaching"
+    },
+    {
+     "line": 12633,
+     "words": "the priority of the Teaching"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English is by Isaac Hall and John Napier, first printed in 1884, slightly changed here; chapter headings and notes are the editor's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12676,
+     "words": "Professor Isaac H. Hall and Mr. John T. Napier"
+    },
+    {
+     "line": 12678,
+     "words": "The headings to the chapters have been inserted by the editor"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some lines are very hard to read. The clause in 11.11 on a prophet and the church's 'mystery' has rival renderings, neither very intelligible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13032,
+     "words": "neither is very intelligible"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "A fragment of an old Latin translation also survives. The editor says it supports the Greek copy in general, while its differences suggest many corruptions in the text.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12621,
+     "words": "The existence of an old Latin translation of the Teaching"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "An editor of Eusebius says chapters 1-6 rework an independent moral treatise called the Two Ways, probably of Jewish origin, later built into this church manual.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18107,
+     "words": "is a redaction of an independent moral treatise, probably of Jewish origin",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The two ways and the way of life",
+   "ref": "ch. 1",
+   "lines": [
+    12698,
+    12746
+   ],
+   "anchor": {
+    "line": 12702,
+    "words": "one of life and one of death"
+   },
+   "speaker": "The manual, in the Lord's name",
+   "questions": [
+    "C4.S1",
+    "C10.S2"
+   ],
+   "establishes": "Life means loving God and neighbour, loving enemies and giving to whoever asks, with a warning against taking without need.",
+   "limit": "A rule of conduct, not a record of behaviour. The saying about alms sweating in the hands is textually uncertain."
+  },
+  {
+   "id": "p2",
+   "label": "Forbidden acts, including abortion",
+   "ref": "ch. 2",
+   "lines": [
+    12747,
+    12785
+   ],
+   "anchor": {
+    "line": 12757,
+    "words": "thou shalt not murder a child by abortion"
+   },
+   "speaker": "The manual",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Among forbidden acts are sex with boys, magic, abortion and killing 'that which is begotten'.",
+   "limit": "A bare command, with no argument or penalty given here. 'That which is begotten' rests on an editor's change to the manuscript, which Schaff renders 'the new-born child'."
+  },
+  {
+   "id": "p3",
+   "label": "Sharing, children, slaves and confession",
+   "ref": "ch. 4",
+   "lines": [
+    12809,
+    12857
+   ],
+   "anchor": {
+    "line": 12827,
+    "words": "shalt share all things with thy brother"
+   },
+   "speaker": "The manual to 'my child'",
+   "questions": [
+    "C10.S3",
+    "C8.S3",
+    "C8.S7",
+    "C10.S2",
+    "C4.S7",
+    "C7.S5"
+   ],
+   "establishes": "Share with those in need, give as a ransom for sins, teach children the fear of God, confess transgressions in church. Masters must not command slaves in bitterness; slaves are to obey.",
+   "limit": "It addresses both masters and slaves and takes slavery as existing. These are rules, not evidence of practice."
+  },
+  {
+   "id": "p4",
+   "label": "How to baptise",
+   "ref": "ch. 7",
+   "lines": [
+    12908,
+    12928
+   ],
+   "anchor": {
+    "line": 12918,
+    "words": "pour out water thrice"
+   },
+   "speaker": "The manual",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Baptise in running water in the threefold name; other water or pouring thrice on the head is allowed if needed, after fasting.",
+   "limit": "One manual's directions. Whether the normal mode was immersion is the annotator's reading."
+  },
+  {
+   "id": "p5",
+   "label": "Fast days and the Lord's Prayer",
+   "ref": "ch. 8",
+   "lines": [
+    12929,
+    12953
+   ],
+   "anchor": {
+    "line": 12945,
+    "words": "Thrice in the day thus pray"
+   },
+   "speaker": "The manual",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "Fast on Wednesday and Friday, not on the 'hypocrites'' days, and pray the Lord's Prayer three times a day.",
+   "limit": "The 'hypocrites' are not named in these lines. The annotator adds that Monday and Thursday were the Jewish fast days."
+  },
+  {
+   "id": "p6",
+   "label": "Thanksgiving over cup and bread",
+   "ref": "chs. 9-10",
+   "lines": [
+    12954,
+    13007
+   ],
+   "anchor": {
+    "line": 12970,
+    "words": "let no one eat or drink of your Thanksgiving"
+   },
+   "speaker": "The manual's set prayers",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Set thanksgivings: first for the cup, then the broken bread, then after the meal for spiritual food and drink. Only the baptised may share; prophets may give thanks as they wish.",
+   "limit": "A note connects this meal with the love feast. These are one manual's set prayers, not a record of how every church gave thanks.",
+   "read_with": "ch. 14, lines 13081-13105"
+  },
+  {
+   "id": "p7",
+   "label": "Testing and supporting apostles and prophets",
+   "ref": "chs. 11-13",
+   "lines": [
+    13008,
+    13080
+   ],
+   "anchor": {
+    "line": 13020,
+    "words": "if he remain three days, he is a false prophet"
+   },
+   "speaker": "The manual",
+   "questions": [
+    "C6.S1",
+    "C2.S4",
+    "C10.S2"
+   ],
+   "establishes": "Travelling apostles and prophets are welcomed but known by conduct and by asking for money, though a prophet speaking in the Spirit must not be judged. Settled prophets and teachers deserve support.",
+   "limit": "Describes what these readers were to do; it does not show how common such visitors were elsewhere."
+  },
+  {
+   "id": "p8",
+   "label": "Sunday gathering, bishops, deacons and the end",
+   "ref": "chs. 14-16",
+   "lines": [
+    13081,
+    13177
+   ],
+   "anchor": {
+    "line": 13112,
+    "words": "Appoint, therefore, for yourselves, bishops and deacons"
+   },
+   "speaker": "The manual",
+   "questions": [
+    "C7.S6",
+    "C6.S1",
+    "C7.S5",
+    "C3.S8",
+    "C3.S6"
+   ],
+   "establishes": "Gather each Lord's day after confession and reconciliation, appoint bishops and deacons, and watch for a world-deceiver and the Lord's coming.",
+   "limit": "One manual's instructions. The note reads the limited resurrection in ch. 16 as a first resurrection."
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/letters-of-st-chrysostom-to-innocent-bishop-of-rome",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Two Letters of John Chrysostom to Innocent, Bishop of Rome",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--letters-of-st-chrysostom-to-innocent-bishop-of-rome"
+ ],
+ "work_lines": [
+  21816,
+  22168
+ ],
+ "in_brief": "Chrysostom, bishop of Constantinople, tells Innocent of Rome how Theophilus of Alexandria moved against him and how soldiers broke into the churches, and asks his help. A second, later letter thanks Innocent from exile. It is Chrysostom's side of the quarrel.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The first letter opens in the name of John, writing to the bishop Innocent. The volume presents the second as Chrysostom's too.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21826,
+     "words": "To my lord, the most reverend and divinely beloved"
+    },
+    {
+     "line": 21762,
+     "words": "The second was written, as we learn from the letter"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Both letters are to Innocent of Rome. The translator says copies of the first also went to the bishops of Milan and Aquileia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21766,
+     "words": "Copies of the first letter were addressed also to"
+    },
+    {
+     "line": 22098,
+     "words": "to innocent, bishop of rome, greeting in the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator dates the first letter to soon after Easter 404, before Chrysostom's final departure from Constantinople.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21758,
+     "words": "The first letter of St. Chrysostom seems to have"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "In the second letter Chrysostom says \"we\" are passing the third year of exile; the translator puts it probably near the end of 406.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22157,
+     "words": "passing the third year of our sojourn in exile exposed to famine,"
+    },
+    {
+     "line": 21762,
+     "words": "The second was written, as we learn from the letter"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The first letter asks Innocent to declare in writing that the proceedings held in John's absence are invalid and their authors liable to church penalties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22059,
+     "words": "that ye will signify by writing that these lawless transactions"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The first is a formal appeal carried by four bishops and two deacons; the second is a letter of thanks and encouragement sent by a presbyter and a deacon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21839,
+     "words": "Demetrius, Pansophius, Pappus and Eugenius to leave their own"
+    },
+    {
+     "line": 22129,
+     "words": "John the presbyter, and Paul the deacon, and we send a letter"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is the deposed bishop's own account. He calls Theophilus an enemy unfit to judge him and protests his readiness to be tried by an impartial tribunal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21890,
+     "words": "to a trial (for otherwise we would have presented ourselves any"
+    },
+    {
+     "line": 22071,
+     "words": "the accusers having appeared: yet if an impartial tribunal is"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The translator sees a growing tendency to appeal to Rome's authority, but says its bishop is not addressed as supreme judge: aid is sought as from an elder brother.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21770,
+     "words": "fifth century. On the one hand it illustrates the growing tendency"
+    },
+    {
+     "line": 21777,
+     "words": "the Bishop of Rome is in no sense addressed as a supreme"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Palladius's Dialogue also gives the first letter. Its 1921 translator doubts it is what Chrysostom actually wrote, since Palladius professes to give only the substance; Photius, he adds, hesitantly thought it genuine.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 1790,
+     "words": "This letter is given among the"
+    },
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 1799,
+     "words": "with some hesitation, thinks it is Chrysostom"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Stephens's notes quote Greek words from the first letter. The 1921 translator of Palladius suggests that Chrysostom possibly wrote it in Latin, and that Palladius freely translated it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 21989,
+     "words": "Churches were sometimes so called, more often,"
+    },
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 1794,
+     "words": "Chrysostom wrote in Latin, which Palladius has freely"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The text read here is W. R. W. Stephens's English with introduction and notes in Nicene and Post-Nicene Fathers volume 9 (1889).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21728,
+     "words": "rev. w. r. w. stephens,"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The first letter tells how Theophilus of Alexandria summoned and expelled John, and how, after his recall, soldiers broke into the churches on Easter Eve.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21885,
+     "words": "sent and summoned us to trial"
+    },
+    {
+     "line": 21942,
+     "words": "were again invited to the city, and to the Church"
+    },
+    {
+     "line": 21985,
+     "words": "a dense troop of soldiers, on the great Sabbath itself"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The volume's editor reports thirty-six bishops at the Oak deposing Chrysostom in 403 on charges he calls false, naming several. The letter says that after his recall he asked for the charges in vain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1417,
+     "words": "thirty-six bishops, all of them Egyptians except seven"
+    },
+    {
+     "line": 1421,
+     "words": "Among the twenty-nine charges were these"
+    },
+    {
+     "line": 21978,
+     "words": "that the formal bills of indictment, or the nature of the charges"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Theophilus comes to Constantinople",
+   "ref": "First letter, 1",
+   "lines": [
+    21826,
+    21887
+   ],
+   "anchor": {
+    "line": 21848,
+    "words": "of the Church in Alexandria, having been commanded to repair alone"
+   },
+   "speaker": "John (Chrysostom) to Innocent",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "John's account: Theophilus, told to come alone to answer charges, arrived with many Egyptian bishops, refused his hospitality, won over his clergy and then summoned John to trial.",
+   "limit": "One party's version of a bitter quarrel, written to win support. Theophilus's side is not given."
+  },
+  {
+   "id": "p2",
+   "label": "Refusing the judge, and removal by night",
+   "ref": "First letter, 2",
+   "lines": [
+    21889,
+    21930
+   ],
+   "anchor": {
+    "line": 21905,
+    "words": "belongs to Egypt should act as judge of those who are in Thrace,"
+   },
+   "speaker": "John (Chrysostom)",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "John says a bishop from Egypt should not judge those in Thrace, that he appealed to a synod, that Theophilus acted against him in his absence, and that he was expelled by night.",
+   "limit": "His own reading of church law. This was a first removal: the next lines tell of his recall and a second expulsion. The other side's legal case is not reported."
+  },
+  {
+   "id": "p3",
+   "label": "Soldiers in the churches at Easter",
+   "ref": "First letter, 3",
+   "lines": [
+    21981,
+    22026
+   ],
+   "anchor": {
+    "line": 21985,
+    "words": "a dense troop of soldiers, on the great Sabbath itself,"
+   },
+   "speaker": "John (Chrysostom)",
+   "questions": [
+    "C6.S8",
+    "C7.S1"
+   ],
+   "establishes": "On Easter Eve soldiers drove out clergy, women waiting for baptism fled unclothed, many women were wounded, and the city kept the festival outside the walls.",
+   "limit": "A vivid report by the injured party, who blames bishops and says the emperor did not intend it. It shows adults undressing for baptism in pools on Easter Eve only in passing."
+  },
+  {
+   "id": "p4",
+   "label": "What he asks Rome to do",
+   "ref": "First letter, 4",
+   "lines": [
+    22038,
+    22093
+   ],
+   "anchor": {
+    "line": 22052,
+    "words": "and it became lawful for any persons who desired it to enter"
+   },
+   "speaker": "John (Chrysostom)",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "He asks for a written declaration that the acts are invalid and for continued letters and love, warning that if such intrusions into distant dioceses become the custom, all will go to ruin.",
+   "limit": "Shows one eastern bishop appealing west for support. He says he will be tried by an impartial tribunal; the lines do not show what Rome itself claimed."
+  },
+  {
+   "id": "p5",
+   "label": "Thanks from the third year of exile",
+   "ref": "Second letter",
+   "lines": [
+    22101,
+    22166
+   ],
+   "anchor": {
+    "line": 22145,
+    "words": "become faint-hearted or despondent, when they consider the"
+   },
+   "speaker": "John (Chrysostom)",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "From a remote place beset by robbers, John thanks Innocent for his constancy, says nothing has yet been put right, and urges him not to give up.",
+   "limit": "A letter of gratitude and encouragement; its picture of Innocent's efforts is warm and general."
+  }
+ ]
+}

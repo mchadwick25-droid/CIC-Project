@@ -1,0 +1,495 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-de-dominica-oratione-lat-hartel1868-csel3/de-dominica-oratione-csel-3-latin-text-tei",
+ "file": "cyprian_de-dominica-oratione-lat_hartel1868-csel3-tei.txt",
+ "title": "On the Lord's Prayer (Cyprian), Latin text",
+ "row_ids": [
+  "cyprian_de-dominica-oratione-lat_hartel1868-csel3-tei--de-dominica-oratione-csel-3-latin-text-tei"
+ ],
+ "work_lines": [
+  105,
+  1398
+ ],
+ "in_brief": "Cyprian's Latin treatise teaches his community how to pray and explains the Lord's Prayer line by line, then joins prayer to good works and set hours. Older scholars held in the library date it about 251 to 252. It speaks harshly of Jews, and this transcription should be checked against the printed pages.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine names this work On the Lord's Prayer as the martyr Cyprian's and urges readers to study it. Hilary says Cyprian had spared him the need to comment on the prayer.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 21727,
+     "words": "treatise of the blessed martyr Cyprian, which he wrote concerning this matter"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1221,
+     "words": "Cyprianus vir sanctae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Benson (1897) reports a claim that the treatise is later than Cyprian, resting partly on likeness to Chromatius. He argues instead that Chromatius had studied Cyprian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16976,
+     "words": "It  has  been  contended  that  the  treatise"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16977,
+     "words": "than  Cyprian,  on  grounds  which"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bardenhewer suggests late 251 or early 252, mainly from its place in Pontius's list, for it holds few signs of date. Koch supports this from its themes; Benson sets it near On Unity.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1188,
+     "words": "Die  Schrift  De  dominica  oratione  ist  nicht  durch"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7343,
+     "words": "Die Schrift de dominica oratione wird von den"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7440,
+     "words": "den Vorgang des Pontius, sondern auch innere"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16391,
+     "words": "incline  me  to  place  this"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The writer addresses dearest brothers. He speaks as one of a gathered community that celebrates the divine sacrifices with God's priest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Euangelica praecepta, fratres dilectissimi"
+    },
+    {
+     "line": 193,
+     "words": "quando in unum cum fratribus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Scholars differ. Bardenhewer says no special events prompted it. Koch hears in it the aftermath of the Decian persecution and the quarrels over unity.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1188,
+     "words": "Die  Schrift  De  dominica  oratione  ist  nicht  durch"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7409,
+     "words": "die er während der Decischen Verfolgung"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7441,
+     "words": "sich hat. Sie stammt aus derselben Luft wie de lapsis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an address on prayer: how to approach God, then the Lord's Prayer clause by clause, then prayer joined to good works and kept at set hours.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "de diuina lectione discentes"
+    },
+    {
+     "line": 1202,
+     "words": "Orantes autem non infructuosis nec nudis precibus"
+    },
+    {
+     "line": 1309,
+     "words": "praeter horas antiquitus obseruatas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is a teacher's voice inside the Church. It holds that praying otherwise than Christ taught is not only ignorance but fault.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "aliter orare quam docuit non ignorantia sola sit sed et culpa"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "It speaks harshly of Jews: it says they killed Christ, can no longer call God Father, and have fallen from the promised kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 388,
+     "words": "quae uox Iudaeos etiam perstringit"
+    },
+    {
+     "line": 536,
+     "words": "de regno caelesti, sicut Iudaei quibus hoc primum promissum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This file is a Leipzig machine-corrected transcription of Hartel's 1868 Vienna edition (CSEL 3). It is not a fresh human edition, and odd spellings may be transcription errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Leipzig project's machine-corrected transcription of the printed edition"
+    },
+    {
+     "line": 597,
+     "words": "Yoluntas autem Dei est"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Footnotes survive here only as unaligned notes, and the manuscript key is missing. Check readings against the held scan of the printed pages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "keeps the variant-reading footnotes only as unaligned"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "For this work Hartel lists four manuscripts: the Seguier copy, which lacks the opening chapters, and those of Wurzburg, St Gall and Verona. The Verona book was lost; he knew its readings only through others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 9717,
+     "words": "S = codex Seguierianns"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 9718,
+     "words": "W = codex Wurzeburgensis"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 9720,
+     "words": "V = codex Veronensis"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 56,
+     "words": "libri perditi scripturas"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "In chapter 17 Hartel prints his own correction, 'unwilling to believe', where the Seguier, Wurzburg and St Gall manuscripts read 'believing'. Benson objects and keeps the manuscripts' reading.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 703,
+     "words": "credere nolentibus scripsi, credentibus SWG"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16619,
+     "words": "hoc  est  in  illis  credentibus.'  Hartel,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Cyprian worked with Tertullian's treatise On Prayer as a model. Benson judges that he used it very freely.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16442,
+     "words": "The  Essay  of  Tertullian  on  Prayer  has  been  the  model"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1199,
+     "words": "Tertullians    Abhandlung   De    oratione    ist"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Augustine later quoted it against Pelagian teaching, arguing that it shows people must ask God for what they need to live rightly.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 19210,
+     "words": "to read attentively the book of the blessed Cyprian"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 21727,
+     "words": "see how many years ago, and what sort of an antidote"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Benson calls Cyprian's 'your will be done in heaven and on earth' the Africans' own form. He says 'do not let us be led into temptation' takes over Tertullian's explanation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "fiat uoluntas tua in"
+    },
+    {
+     "line": 289,
+     "words": "et ne patiaris"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16630,
+     "words": "of  the  genuine  form  Cyprian  uses  the  Master's  gloss"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 17003,
+     "words": "reading  'As  in  heaven  so  in  earth'  while  the  Africans  explain  their  own"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the whole text, lines 105-1398, and the file header, lines 1-10"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How to stand and speak when praying",
+   "ref": "ch. 4-6",
+   "lines": [
+    167,
+    264
+   ],
+   "anchor": {
+    "line": 168,
+    "words": "cogitemus nos sub conspectu Dei stare"
+   },
+   "speaker": "The writer, Cyprian, teaching his community",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "Prayer should be quiet and modest, heard by God in the heart; Hannah and the tax collector are the examples.",
+   "limit": "Instruction on how people should pray, including in the assembly; it does not describe how they actually did."
+  },
+  {
+   "id": "p2",
+   "label": "Saying 'our Father' together, and who may say it",
+   "ref": "ch. 8-10",
+   "lines": [
+    295,
+    435
+   ],
+   "anchor": {
+    "line": 300,
+    "words": "publica est nobis"
+   },
+   "speaker": "The writer, Cyprian, teaching his community",
+   "questions": [
+    "C7.S3",
+    "C11.S1"
+   ],
+   "establishes": "The prayer is common, for the whole people; the reborn call God Father; the writer says Jews no longer can.",
+   "limit": "One Christian writer's theological argument. The words about Jews are polemic, not evidence of what Jews believed or did."
+  },
+  {
+   "id": "p3",
+   "label": "Staying holy after baptism",
+   "ref": "ch. 12",
+   "lines": [
+    456,
+    500
+   ],
+   "anchor": {
+    "line": 479,
+    "words": "quod esse coepimus perseueremus"
+   },
+   "speaker": "The writer, Cyprian, teaching his community",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Those sanctified in baptism sin daily and pray every day to persevere and be cleansed again.",
+   "limit": "This writer's reading of one petition; it is not a full account of how serious sins were dealt with."
+  },
+  {
+   "id": "p4",
+   "label": "Daily bread and daily Eucharist",
+   "ref": "ch. 18",
+   "lines": [
+    718,
+    762
+   ],
+   "anchor": {
+    "line": 726,
+    "words": "ne qui in Christo sumus et eucharistiam eius cottidie"
+   },
+   "speaker": "The writer, Cyprian, teaching his community",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Bread is read spiritually and plainly; it speaks of receiving the Eucharist daily and of exclusion from it for graver sin.",
+   "limit": "Shows this writer's teaching and assumption of daily reception; it cannot show how widely or how often others received."
+  },
+  {
+   "id": "p5",
+   "label": "Forgiveness, peace and the quarrelsome",
+   "ref": "ch. 23-24",
+   "lines": [
+    903,
+    971
+   ],
+   "anchor": {
+    "line": 905,
+    "words": "quod et ipsi debitoribus nostris dimittimus"
+   },
+   "speaker": "The writer, Cyprian, teaching his community",
+   "questions": [
+    "C14.S5",
+    "C4.S8"
+   ],
+   "establishes": "God's forgiveness is tied to forgiving others; even death for Christ cannot wash away unhealed discord with fellow Christians.",
+   "limit": "A forceful pastoral argument for unity from one writer. Koch and Benson link it to the schisms of the time; the quarrelsome person here is described in general terms."
+  },
+  {
+   "id": "p6",
+   "label": "Temptation and the adversary",
+   "ref": "ch. 25-26",
+   "lines": [
+    972,
+    1044
+   ],
+   "anchor": {
+    "line": 974,
+    "words": "nihil contra nos aduersarium posse"
+   },
+   "speaker": "The writer, Cyprian, teaching his community",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "The adversary has no power unless God permits it, whether to punish sin or to prove the faithful, as with Job.",
+   "limit": "Theology drawn from scripture texts by one writer, used to urge humility on those who might boast of confessing or suffering for the faith."
+  },
+  {
+   "id": "p7",
+   "label": "Attention in prayer, and prayer with alms",
+   "ref": "ch. 31-33",
+   "lines": [
+    1151,
+    1287
+   ],
+   "anchor": {
+    "line": 1155,
+    "words": "parat fratrum mentes dicendo"
+   },
+   "speaker": "The writer, Cyprian, teaching his community",
+   "questions": [
+    "C7.S3",
+    "C7.S4",
+    "C10.S2"
+   ],
+   "establishes": "Before the prayer the priest says 'Lift up your hearts' and the people answer; prayer should go with fasting and almsgiving.",
+   "limit": "The dialogue is mentioned in passing as known practice; the passage does not describe the whole service."
+  },
+  {
+   "id": "p8",
+   "label": "Set hours of prayer, morning, evening and night",
+   "ref": "ch. 34-36",
+   "lines": [
+    1288,
+    1398
+   ],
+   "anchor": {
+    "line": 1290,
+    "words": "tertiam sextam nonam sacramento scilicet trinitatis"
+   },
+   "speaker": "The writer, Cyprian, teaching his community",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Third, sixth and ninth hours, traced to Daniel and the three youths, are joined by morning, evening and night prayer, explained from scripture and from Christ as true sun and day.",
+   "limit": "Recommended practice with the writer's own symbolic reasons; it does not show how many kept these hours."
+  }
+ ]
+}

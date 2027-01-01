@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "rhc-historiens-occidentaux-t3-fulcher-robert-raymo/fulcher-of-chartres-historia-hierosolymitana-latin-rhc-occid",
+ "file": "rhc-historiens-occidentaux_t3-fulcher-robert-raymond-gesta-francorum-lat_academie1866.txt",
+ "title": "Fulcher of Chartres, History of Jerusalem (Latin)",
+ "row_ids": [
+  "rhc-historiens-occidentaux_t3-fulcher-robert-raymond-gesta-francorum-lat_academie1866--fulcher-of-chartres-historia-hierosolymitana-latin-rhc"
+ ],
+ "work_lines": [
+  24702,
+  37069
+ ],
+ "in_brief": "Fulcher's Latin history runs from the council of Clermont to 1127. He went with the expedition, became Baldwin's chaplain, and left the main army before Antioch. His editors say he wrote in stages and did not reach Jerusalem until late 1099.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Fulcher of Chartres names himself as the one who went with the other pilgrims and afterwards gathered these things for posterity, as his own eyes saw them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25176,
+     "words": "Quod  ego  Fulcherus*  Carnotensis,  cum  ceteris"
+    },
+    {
+     "line": 25177,
+     "words": "iens  peregrinis,  postea,  sicut  oculis  meis  perspexi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "He says he left the army short of Antioch to go aside with Count Baldwin, and that he was Baldwin's chaplain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25884,
+     "words": "ab  exercitu  ego  Fulcherius12"
+    },
+    {
+     "line": 25992,
+     "words": "capellanus  ipsius  Balduini  eram"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The 1866 preface puts his birth in 1058, from his own statements of his age; the 1921 translator says probably 1059. Both call him a priest, the preface following Guibert of Nogent.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1800,
+     "words": "Foucher  de  Chartres,  ainsi  nommé  du  lieu  de  sa  naissance"
+    },
+    {
+     "line": 1804,
+     "words": "Il  était  prêtre,  ainsi  que  le  dit  Guibert  de  Nogent"
+    },
+    {
+     "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+     "line": 637,
+     "words": "probably  at  Chartres  in  1059"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The editors say he was not at the siege of Antioch and came to Jerusalem only in winter 1099. His account of both captures is therefore not an eyewitness one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1874,
+     "words": "Foucher  n  assista  donc  pas  au  siège  d'Antioche"
+    },
+    {
+     "line": 1896,
+     "words": "Foucher  ne  vint  à  Jérusalem  que  dans  l'hiver  de  1099"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editors hold that he wrote in stages: a first part reaching 1105, a continuation to 1124, then three books ending in 1127. The 1921 translator also has it first appear in 1105.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 2032,
+     "words": "L'histoire  de  Foucher  de  Chartres  a  dû  être  écrite  à  plusieurs  reprises"
+    },
+    {
+     "line": 2090,
+     "words": "Cette  dernière  rédaction"
+    },
+    {
+     "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+     "line": 661,
+     "words": "friends.  It  first  appeared  in  1105"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The prologue says urging from some of his companions moved him to record the deeds of the Franks who went armed to Jerusalem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24716,
+     "words": "Unde  comparium  meorum"
+    },
+    {
+     "line": 24719,
+     "words": "dignum  ducens  memoriae  commendandum8"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The prologue says such deeds profit the living, who are stirred to follow God, and the dead, for whom the faithful who hear of them give alms and prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24707,
+     "words": "Placet  equidem  vivis,  prodest  etiam  mortuis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as a participant who sees the expedition as God's work: he sets it near the deeds of Israel and the Maccabees and calls its dead martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24731,
+     "words": "quot  millia  martyrum  in  hac  expeditione  beata  morte  finierunt"
+    },
+    {
+     "line": 24721,
+     "words": "Israeliticae  plebis  nec  Machabaeorum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "A year-dated history of the expedition and the kingdom, from the council of Clermont in 1095 to 1127, in Latin prose with some verses, divided into books and chapters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24795,
+     "words": "igitur  ab  Incarnatione  Domini  millesimo"
+    },
+    {
+     "line": 27633,
+     "words": "Ensibus  exemptis  currit  gens  nostra  per  urbem"
+    },
+    {
+     "line": 34032,
+     "words": "INCIPIT  LIBER  TERTIUS1"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Latin. The prologue calls its own style rustic but truthful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24718,
+     "words": "stilo  rusticano,  tamen  veraci"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The Academy's Recueil, Western Historians volume III (1866), prints the fullest three-book form, using a Marchiennes manuscript now at Douai as its base.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2090,
+     "words": "Cette  dernière  rédaction"
+    },
+    {
+     "line": 2092,
+     "words": "vant  de  l'excellent  manuscrit  de  l'abbaye  de  Marchiennes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors say an anonymous abridger knew only the first part, ending in 1105, and that no manuscript of that first stage survives.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 2037,
+     "words": "le  premier  abréviateur  de  Foucher"
+    },
+    {
+     "line": 2075,
+     "words": "nuscrit  ne  nous  est  resté  de  cette  première  partie"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editors say Guibert of Nogent knew the first part, rebuked Fulcher for credulity, and blamed him for not believing the discovery of the Holy Lance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2039,
+     "words": "Guibert12,  qui  écrivait  vers  1 1 1 2"
+    },
+    {
+     "line": 2074,
+     "words": "blâme  de  ne  pas  ajouter  foi  à  la  découverte  de  la  sainte  lance"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Urban's speeches appear as Fulcher wrote them up after the journey. They should not be taken as a word-for-word record of what was said at Clermont.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25177,
+     "words": "iens  peregrinis,  postea,  sicut  oculis  meis  perspexi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The 1866 editors think the detail Fulcher gives of the council of Clermont is enough to show that he saw it himself.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1819,
+     "words": "Les  détails  que  Foucher  de  Chartres  nous  donne  sur  le  concile"
+    },
+    {
+     "line": 1820,
+     "words": "un  témoin  oculaire  de  ce"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editors warn against confusing him with another Fulcher of Chartres, whom Raymond of Aguilers names as the first man up the walls of Antioch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1878,
+     "words": "ont  confondu  le  chapelain  de"
+    },
+    {
+     "line": 1880,
+     "words": "qui  monta  le  premier  sur  les  murs  d'Antioche"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editors' preface, lines 1797-2100; prologue, lines 24702-24769; end of the history, lines 37052-37069"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the history was written",
+   "ref": "Prologue",
+   "lines": [
+    24702,
+    24769
+   ],
+   "anchor": {
+    "line": 24707,
+    "words": "Placet  equidem  vivis,  prodest  etiam  mortuis"
+   },
+   "speaker": "Fulcher",
+   "questions": [
+    "C16.S1",
+    "C9.S2"
+   ],
+   "establishes": "Fulcher says he set down the Franks' deeds as far as he was able and saw with his own eyes, for the good of living and dead, and counts many of the dead as martyrs.",
+   "limit": "A participant's own frame for the war. The editors' variants show this prologue is missing from several manuscripts."
+  },
+  {
+   "id": "p2",
+   "label": "Urban's charge to the clergy at Clermont",
+   "ref": "Book I, ch. 1-2",
+   "lines": [
+    24791,
+    24931
+   ],
+   "anchor": {
+    "line": 24864,
+    "words": "videte  autem  ne  mercenarii  more  fungamini"
+   },
+   "speaker": "Pope Urban II, as Fulcher reports him, after Fulcher's account of Europe's disorders",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Before the call east, the reported speech warns bishops against acting as hirelings, against simony and against neglecting their flocks, and demands the Church's freedom from secular power.",
+   "limit": "Fulcher's later report of a papal speech, not a transcript. The other reports of Clermont should be read beside it."
+  },
+  {
+   "id": "p3",
+   "label": "The call to go east and the promise of remission",
+   "ref": "Book I, ch. 3",
+   "lines": [
+    24932,
+    25005
+   ],
+   "anchor": {
+    "line": 24989,
+    "words": "remissio  peccatorum  praesens  aderit"
+   },
+   "speaker": "Pope Urban II, as Fulcher reports him",
+   "questions": [
+    "C4.S7",
+    "C9.S4"
+   ],
+   "establishes": "The reported speech asks all ranks to aid eastern Christians against the Turks and offers remission of sins to those who die on the way, by land, sea or battle.",
+   "limit": "Fulcher's version of the speech. It speaks of those who die; wider claims about indulgences cannot rest on it alone."
+  },
+  {
+   "id": "p4",
+   "label": "Two popes in Rome",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    25067,
+    25181
+   ],
+   "anchor": {
+    "line": 25071,
+    "words": "Sed  Diabolus,  qui  ad  detrimentum  hominum10"
+   },
+   "speaker": "Fulcher",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Fulcher describes Urban and Guibert both presiding as pope, many people not knowing whom to obey, and judges Urban the juster.",
+   "limit": "Written by a supporter of Urban; Guibert's side is not heard."
+  },
+  {
+   "id": "p5",
+   "label": "The taking of Jerusalem and its slaughter",
+   "ref": "Book I, ch. 27-29",
+   "lines": [
+    27408,
+    27694
+   ],
+   "anchor": {
+    "line": 27572,
+    "words": "vestri  sanguine  peremptorum  usque  ad  bases  tinguerentur"
+   },
+   "speaker": "Fulcher",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "Fulcher tells the 1099 assault, the killing of those who took refuge, including women and children, the plunder of houses, and the worship at the Sepulchre that followed.",
+   "limit": "He was not there, by the editors' account. His figures, such as ten thousand beheaded, are a chronicler's and are not checked here."
+  },
+  {
+   "id": "p6",
+   "label": "Westerners become easterners",
+   "ref": "Book III, ch. 37",
+   "lines": [
+    35836,
+    35894
+   ],
+   "anchor": {
+    "line": 35869,
+    "words": "nostro  transvertit  Deus  Occidentem  in  Orientem"
+   },
+   "speaker": "Fulcher",
+   "questions": [
+    "C8.S4",
+    "C12.S2"
+   ],
+   "establishes": "Settlers now count themselves people of the East; some have married Syrians, Armenians or baptised Saracens, and several languages are shared. Fulcher presents this as God's marvel.",
+   "limit": "A settler's hopeful picture, urging that there is no reason to return west. It does not show how those ruled saw it."
+  },
+  {
+   "id": "p7",
+   "label": "The lance found at Antioch and the fire ordeal",
+   "ref": "Book I, ch. 18",
+   "lines": [
+    26319,
+    26440
+   ],
+   "anchor": {
+    "line": 26334,
+    "words": "quod  non  esset  illa  dominica  lancea4"
+   },
+   "speaker": "Fulcher",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Doubt arose whether the found lance was the Lord's; its finder walked through fire, was judged guilty by his burns and died, though Count Raymond kept the lance.",
+   "limit": "Fulcher's sceptical account; by his own telling he had left the army before Antioch. Variant forms of this chapter are printed below it.",
+   "read_with": "Raymond of Aguilers, ch. XVIII; Guibert, Book VII, ch. 34"
+  }
+ ]
+}

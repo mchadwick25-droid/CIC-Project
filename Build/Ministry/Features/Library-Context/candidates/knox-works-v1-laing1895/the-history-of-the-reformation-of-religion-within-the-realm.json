@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "knox-works-v1-laing1895/the-history-of-the-reformation-of-religion-within-the-realm",
+ "file": "knox_works-v1_laing1895.txt",
+ "title": "Knox's History of the Reformation in Scotland, Books First and Second",
+ "row_ids": [
+  "knox_works-v1_laing1895--history-of-the-reformation-books-first-and-second"
+ ],
+ "work_lines": [
+  1265,
+  13061
+ ],
+ "in_brief": "Knox's history of the Scottish Reformation up to the reverses of November 1559, in Scots, from Laing's edition. It is a committed Protestant account that quotes many documents. Laing dates its writing between 1559 and 1566.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Laing holds the History to be John Knox's, saying the passages once used to deny this are plain errors and interpolations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 724,
+     "words": "The doubts which were long entertained respecting Knox's share"
+    },
+    {
+     "line": 727,
+     "words": "author, consist of palpable errors and interpolations."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Laing argues part of Book Second was written in late 1559, the First and Fourth chiefly in 1566. He reports M'Crie's view of 1566 to 1568.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 786,
+     "words": "warranted to infer that this portion of the Second Book"
+    },
+    {
+     "line": 800,
+     "words": "the year 1566, when the First and Fourth Books were chiefly written"
+    },
+    {
+     "line": 812,
+     "words": "Dr. M'Crie states, that"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface to Book Second says it was written so that the Protestants' taking up the sword would not be slandered as sedition and rebellion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8159,
+     "words": "Least that Sathan by our long silence shall tak occasioun"
+    },
+    {
+     "line": 8163,
+     "words": "committ to writting the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The general preface says the first plan covered events from 1558 to Queen Mary's arrival; it was later decided to tell of earlier witnesses too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1303,
+     "words": "conteanyng thingis done frome the"
+    },
+    {
+     "line": 1310,
+     "words": "it was concluded, that"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses the Christian reader, to edify the present generation and posterity; Book Second also has other realms in view, enemies and brethren alike.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1280,
+     "words": "It is not unknowen, Christeane Reader"
+    },
+    {
+     "line": 1309,
+     "words": "to edifie this present"
+    },
+    {
+     "line": 8170,
+     "words": "alsweall our ennemeis as our"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a narrative history that copies in letters, petitions and public acts. The preface says it treats civil affairs only where religion is mixed in them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1322,
+     "words": "we to meddill no further then it hath Religioun mixed with it"
+    },
+    {
+     "line": 8484,
+     "words": "THE FORME OF THE LETTIR GEVIN IN PARLIAMENT"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is a committed Protestant account. The preface claims to speak plain truth without partiality, praising or blaming people as they stood for or against the cause.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1326,
+     "words": "thei be not offended that the sempill treuth be spokin"
+    },
+    {
+     "line": 1330,
+     "words": "Readar wonder, albeit that our style vary"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "In 1572 George Buchanan wrote that Knox's friends were considering softening some bitter words in the History. Laing says his manuscript shows they made no such changes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 840,
+     "words": "and thai ar in consultation to mitigat sum part the acerbite"
+    },
+    {
+     "line": 835,
+     "words": "It also serves to shew that no suppressions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The History is in sixteenth-century Scots. Laing keeps the old form and warns it may seem uncouth and need a glossary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1240,
+     "words": "At first sight, indeed, the language may appear"
+    },
+    {
+     "line": 8,
+     "words": "printed in its own sixteenth-century Scots spelling"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Laing's text follows a manuscript mostly written in 1566, which he judged made under Knox's eye. This printing reissues the 1846 edition in 1895.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 913,
+     "words": "during the Reformer's life, but under his immediate inspection"
+    },
+    {
+     "line": 3,
+     "words": "reissue of the Wodrow Society"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Vautrollier's London printing of 1586 or 1587 was seized and left unfinished; Laing says later popular reprints followed David Buchanan's interpolated text of 1644.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1150,
+     "words": "Vautrollier's unfinished and suppressed edition"
+    },
+    {
+     "line": 1225,
+     "words": "there are numerous modernized and spurious"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "It draws on other records: the Lollards' articles come from the Glasgow Register, and Wishart's trial is copied word for word from the Book of Martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1382,
+     "words": "the Articles following, as we have receaved thame"
+    },
+    {
+     "line": 4495,
+     "words": "The maner of his Accusatioun, Process, and Ansueris followis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Laing says Knox claimed care with facts but not with times and seasons, so the editor set out to confirm or correct his dates from contemporary documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1253,
+     "words": "Knox himself, on more than one occasion, states"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The documents and notes in the Appendix after Book Second are Laing's additions, not part of Knox's History.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1262,
+     "words": "I consider no apology to be"
+    },
+    {
+     "line": 13081,
+     "words": "INTERPOLATIONS AND VARIOUS READINGS IN THE EDITIONS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The preface to Book Second speaks as \"we\", the Protestants of Scotland, and says this means a great part of the nobility and barons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8164,
+     "words": "us, we say, are great parte of the Nobilitie and"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Laing's introductory notice, lines 703-860, and the two prefaces, lines 1274-1335 and 8159-8180"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Adam Wallace tried for reading and teaching the Bible",
+   "ref": "Book First",
+   "lines": [
+    6675,
+    6763
+   ],
+   "anchor": {
+    "line": 6697,
+    "words": "it is the dewitie of everie Christiane to seak"
+   },
+   "speaker": "Knox narrating; Adam Wallace answering his accusers",
+   "questions": [
+    "C5.S6b",
+    "C5.S1d",
+    "C3.S5"
+   ],
+   "establishes": "Wallace says every Christian should seek God's will in Scripture, asks that the Bible judge him, rejects purgatory and prayer to saints, and is burned.",
+   "limit": "A Protestant narrator's report of a trial, with speeches given directly. Wallace is one layman; the accusers' words come through hostile telling."
+  },
+  {
+   "id": "p2",
+   "label": "Knox is called to preach at St Andrews",
+   "ref": "Book First, 1547",
+   "lines": [
+    5452,
+    5522
+   ],
+   "anchor": {
+    "line": 5483,
+    "words": "a sermone had of"
+   },
+   "speaker": "Knox of himself in the third person, quoting John Rough",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The preacher, after private counsel, charges Knox publicly in the congregation's name; those present approve it; Knox bursts into tears and withdraws.",
+   "limit": "Knox's own account of his call, written years later. It shows one gathering's practice and its teaching on electing ministers."
+  },
+  {
+   "id": "p3",
+   "label": "Secret congregations before public reform",
+   "ref": "Book Second, opening",
+   "lines": [
+    8184,
+    8262
+   ],
+   "anchor": {
+    "line": 8231,
+    "words": "by commoun electioun, war eldaris"
+   },
+   "speaker": "The authors of Book Second, speaking as \"we\"",
+   "questions": [
+    "C6.S1",
+    "C7.S4"
+   ],
+   "establishes": "Protestants judged they could not attend Mass, met in towns for common prayer and scripture reading, and elected elders while they had no public ministers.",
+   "limit": "The movement's own telling of its beginnings, written to defend it against charges of sedition."
+  },
+  {
+   "id": "p4",
+   "label": "The burning of Walter Myln",
+   "ref": "Book Second",
+   "lines": [
+    8443,
+    8461
+   ],
+   "anchor": {
+    "line": 8455,
+    "words": "thare was castin together a great heape of stones"
+   },
+   "speaker": "The authors of Book Second",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "An aged man is burned at St Andrews in April 1558; people raise a heap of stones in his memory, which priests remove and others rebuild.",
+   "limit": "A short partisan account. The effect on popular feeling is the narrators' judgement."
+  },
+  {
+   "id": "p5",
+   "label": "Images broken and religious houses pulled down at Perth",
+   "ref": "Book Second, May 1559",
+   "lines": [
+    8767,
+    8833
+   ],
+   "anchor": {
+    "line": 8803,
+    "words": "the raschall multitude"
+   },
+   "speaker": "The authors of Book Second",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "After a sermon against idolatry, a clash at an altar leads to smashed images. A crowd the narrators call rascal attacks the friaries; these and the Charterhouse are wrecked, and spoil goes to the poor.",
+   "limit": "The reformers' own version: it puts the attack on the friaries on a crowd apart from earnest members, yet praises the restraint over spoil."
+  },
+  {
+   "id": "p6",
+   "label": "What the preachers taught about obeying rulers",
+   "ref": "Book Second, answer to the Regent's proclamation of August 1559",
+   "lines": [
+    11261,
+    11333
+   ],
+   "anchor": {
+    "line": 11270,
+    "words": "thay commend to God all Princeis"
+   },
+   "speaker": "The Congregation's lords, answering the Regent's proclamation in an address to the realm",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "They say preachers pray for rulers and teach obedience unless commands oppose God; nobles and people may restrain raging princes; preachers may rebuke rulers as the prophets did.",
+   "limit": "A political defence against an opponent in an armed quarrel. It reports the preaching as its supporters wished it understood."
+  },
+  {
+   "id": "p7",
+   "label": "Willock and Knox judge whether to suspend the Regent",
+   "ref": "Book Second, October 1559",
+   "lines": [
+    12184,
+    12264
+   ],
+   "anchor": {
+    "line": 12204,
+    "words": "yitt is not thair power so largelie extended"
+   },
+   "speaker": "John Willock and John Knox, as reported",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Willock says rulers' power is limited by God's word and they may be deposed; Knox agrees, with conditions on motive, loyalty to the sovereigns and her return if she repents.",
+   "limit": "Two preachers' judgement asked for by the lords in a particular crisis, as the reforming side records it."
+  },
+  {
+   "id": "p8",
+   "label": "Knox preaches on unanswered prayer after defeat",
+   "ref": "Book Second, Stirling, November 1559",
+   "lines": [
+    12809,
+    13056
+   ],
+   "anchor": {
+    "line": 12890,
+    "words": "God turned away his face from our prayaris"
+   },
+   "speaker": "Knox preaching, as reported in his History",
+   "questions": [
+    "C14.S1",
+    "C14.S2"
+   ],
+   "establishes": "On Psalm 80 he teaches that God may let his people be mocked to show their weakness; the chosen keep calling even when unheard; trust in great men was their fault.",
+   "limit": "A sermon to defeated allies, applied to their political and military setback, not to private grief. It is Knox's own report."
+  }
+ ]
+}

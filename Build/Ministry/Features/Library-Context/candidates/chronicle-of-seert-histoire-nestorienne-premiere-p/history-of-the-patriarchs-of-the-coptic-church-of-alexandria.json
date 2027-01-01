@@ -1,0 +1,464 @@
+{
+ "schema_version": 1,
+ "work_key": "chronicle-of-seert-histoire-nestorienne-premiere-p/history-of-the-patriarchs-of-the-coptic-church-of-alexandria",
+ "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+ "title": "History of the Patriarchs of Alexandria, Agathon to Michael I (Evetts's English)",
+ "row_ids": [
+  "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910--history-of-the-patriarchs-agatho-to-michael-i"
+ ],
+ "work_lines": [
+  297,
+  10707
+ ],
+ "in_brief": "Lives of Coptic patriarchs under Muslim rule, from Agathon to Michael I, printed with Evetts's English. The writer of the last life calls himself John, a deacon, and reports much that he saw. A preface credits an earlier stretch to George the archdeacon. The scan is damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "In the life of Michael I the writer calls himself \"writer of this history\" and elsewhere John, deacon and spiritual son of Moses, bishop of Wasim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6256,
+     "words": "Abba Michael ordered a priest who was his scribe, and me the sinner"
+    },
+    {
+     "line": 8768,
+     "words": "and I, his son John, the poor sinner and deacon"
+    },
+    {
+     "line": 10362,
+     "words": "bishop of Wasim, alone. So they sent to me, the sinner"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "A preface says that for events from Cyril's time down to Patriarch Alexander one may consult George, a monk and archdeacon, who wrote down to Caliph Sulaiman's time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4501,
+     "words": "And for the first history of events subsequent to that"
+    },
+    {
+     "line": 4531,
+     "words": "the monk, Abba George. For he wrote that history"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Before chapter XVIII the writer says \"we\" have added nothing to the facts down to Patriarch Theodore's death, the end of chapter XVII, and will now write chapter XVIII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4583,
+     "words": "But indeed the Lord Christ knows that we have added nothing"
+    },
+    {
+     "line": 4586,
+     "words": "the end of the seventeenth chapter"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "A note closing chapter XVI says histories of other patriarchs will follow, translated from documents in the Monastery of Saint Macarius, and that manuscripts were compared.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2492,
+     "words": "Hereafter will follow that which we have translated from the documents"
+    },
+    {
+     "line": 2501,
+     "words": "We have compared the manuscripts with one another"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Evetts judges that this closing note was apparently added in the time of Mauhub son of Mansur, one of the compilers of the history.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2503,
+     "words": "This note was apparently added in the time of Mauhub"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Chapter XVII calls the Roman emperor Anastasius \"still reigning\", and a note explains this means at the time of composing, so that passage was first written then.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2950,
+     "words": "Then after two years Anastasius was made prince"
+    },
+    {
+     "line": 2951,
+     "words": "the writer means at the time of composing the history"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The work speaks for the Coptic side against the Council of Chalcedon: it calls the council impure and its own patriarch's people orthodox.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "the impure Chalcedonian Council,in the person of Proterius"
+    },
+    {
+     "line": 451,
+     "words": "was an opponent of the orthodox Theodosians"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The part opens as the second division of the church's histories: six chapters holding the lives of fourteen patriarchs, with the acts of Muslim rulers and governors woven in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 341,
+     "words": "The second division of thc histories of the holy Church"
+    },
+    {
+     "line": 342,
+     "words": "lives of fonrtecn patriarchs"
+    },
+    {
+     "line": 403,
+     "words": "Now the Muslims wcre fighting against the Romans"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The narrative reads events as God's acts, with visions, voices and punishments; a hostile governor's fatal dropsy is told as God's vengeance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 717,
+     "words": "But al last the Lord took vengeance on Theodore"
+    },
+    {
+     "line": 605,
+     "words": "appeared to Abba Agathon one who said to him"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The writer of the preface addresses \"my brethren and my father\" and says they asked him for this account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4541,
+     "words": "brethren and my father, what you ask of me"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "He says he writes although it exceeds his power, because what he saw with his own eyes lays a debt on him; he adds what trusted older friends told him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4542,
+     "words": "since I saw that of which I have written with my own eyes"
+    },
+    {
+     "line": 4544,
+     "words": "besides what I heard from friends older than myself"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The edition prints an Arabic text with Evetts's English. In his first volume Evetts says some of the lives were written first in Coptic, without settling how many.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "ARABIC TBXT EDITED, TBAN8LATED AND ANNOTATED"
+    },
+    {
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt",
+     "line": 160,
+     "words": "Quelques-unes de ces biographies ont ete ecrites d’abord en copte"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "B. Evetts edited, translated and annotated the text; it was printed in Patrologia Orientalis, volume 5, at Paris by Firmin-Didot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "ARABIC TEXT EDITED, TRANSLATED, AND ANNOTATED"
+    },
+    {
+     "line": 244,
+     "words": "TOMUS QUINTUS"
+    },
+    {
+     "line": 278,
+     "words": "FIRMIN-DIDOT ET C'c, IMPBIMEURS-EDITEURS"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This scan garbles words, names and numbers, as in the heading that should date Agathon; check any date or quotation against a page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 336,
+     "words": "AGATHON, THE TIIIRTY-NINTH PATRIARCH. A. D. GG1-G77."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Evetts says the first part was compiled by Severus, a late tenth-century bishop of al-Ashmunein. From the seventh century the lives are real biographies by contemporaries, such as George the archdeacon and John the deacon.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "La premiere partie est une compilation faite",
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt"
+    },
+    {
+     "line": 155,
+     "words": "Nous avons ici une serie de vraies biographies ecrites",
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt"
+    },
+    {
+     "line": 163,
+     "words": "patriarche Melchite d’Alexandrie, vivait vers",
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "In his first volume Evetts says he bases the Arabic text on two Paris manuscripts, 301 and 302, adding the main variants from other manuscripts in London, the Vatican and Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "Le texte est base sur les mss. de la",
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages and opening, lines 297-440; preface to chapter XVIII, lines 4416-4590; ending, lines 10595-10707; for where John wrote"
+  },
+  {
+   "field": "date",
+   "looked_in": "preface, lines 4416-4590, and ending, lines 10595-10707, for when John wrote his part"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the history was put together and what its writer saw",
+   "ref": "Preface before chapter XVIII (Michael I)",
+   "lines": [
+    4416,
+    4590
+   ],
+   "anchor": {
+    "line": 4531,
+    "words": "the monk, Abba George. For he wrote that history"
+   },
+   "speaker": "The writer, unnamed here; we take him to be John the deacon",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "The writer names earlier church historians and George, and says he writes what he saw and heard from trusted elders.",
+   "limit": "His own account of his sources and honesty, in a Coptic anti-Chalcedonian history; it does not test them."
+  },
+  {
+   "id": "p2",
+   "label": "Agathon ransoms captives and hides from a hostile official",
+   "ref": "Chapter XV, Agathon",
+   "lines": [
+    397,
+    504
+   ],
+   "anchor": {
+    "line": 411,
+    "words": "many souls of them for sale, he bought them and set them free"
+   },
+   "speaker": "The narrator of the life of Agathon",
+   "questions": [
+    "C10.S4",
+    "C11.S4"
+   ],
+   "establishes": "Agathon buys captives offered for sale and frees them; a Chalcedonian with Yazid's diploma extorts money and licenses stoning him.",
+   "limit": "A later Coptic telling that sides with Agathon; the official's deeds are reported only from this side."
+  },
+  {
+   "id": "p3",
+   "label": "The amir cancels the bishops' choice and orders Isaac",
+   "ref": "Chapter XVI, Isaac",
+   "lines": [
+    1309,
+    1401
+   ],
+   "anchor": {
+    "line": 1372,
+    "words": "the Amir Abd al-Aziz was angry, and cancelled George's"
+   },
+   "speaker": "The narrator of the life of Isaac",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Bishops and laity choose a deacon without asking the amir; an archdeacon delays the rite, and the amir cancels the choice and orders Isaac appointed.",
+   "limit": "One disputed succession, told by a writer who holds that Isaac was God's choice."
+  },
+  {
+   "id": "p4",
+   "label": "Taxes, pressure to convert and marked hands under the caliphs",
+   "ref": "Chapter XVII, Alexander II",
+   "lines": [
+    3628,
+    3816
+   ],
+   "anchor": {
+    "line": 3661,
+    "words": "Omar commands saying, Those who wish to remain as they are"
+   },
+   "speaker": "The narrator of the life of Alexander II",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Reports Omar's order to follow Islam or leave, Yazid's attack on crosses and pictures, Hisham's fairness, and a governor's census and marking.",
+   "limit": "A Christian chronicle's judgment of these rulers; it praises Hisham as well as blaming others."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops and Alexandrian clergy quarrel and then agree on Michael",
+   "ref": "Chapter XVIII, Michael I",
+   "lines": [
+    5218,
+    5598
+   ],
+   "anchor": {
+    "line": 5343,
+    "words": "for it is we who elect the patriarch"
+   },
+   "speaker": "The narrator of chapter XVIII, reporting speeches by clergy and bishops",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Shows bishops, clergy, chief laymen and the Muslim governor in one election, with open argument over who chooses.",
+   "limit": "One contested election at Alexandria; the speeches are as this writer tells them."
+  },
+  {
+   "id": "p6",
+   "label": "Michael refuses a patriarch of Antioch backed by the government",
+   "ref": "Chapter XVIII, Michael I",
+   "lines": [
+    10207,
+    10545
+   ],
+   "anchor": {
+    "line": 10271,
+    "words": "canst thou break the canons, and accept the support of the government"
+   },
+   "speaker": "John the narrator, reporting others; two metropolitans and Michael speak",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Despite a decree, Michael refuses: he had signed that no bishop may become patriarch, and cites a ban on office gained by government favour.",
+   "limit": "One case, told by an ally of Michael; the rule is stated as these churchmen understood it."
+  },
+  {
+   "id": "p7",
+   "label": "In prison, Michael answers questions about dead infants and Satan",
+   "ref": "Chapter XVIII, Michael I",
+   "lines": [
+    6705,
+    6806
+   ],
+   "anchor": {
+    "line": 6714,
+    "words": "lyihg at the feet of tlie patriarch one night"
+   },
+   "speaker": "John asks; Patriarch Michael answers",
+   "questions": [
+    "C14.S1",
+    "C4.S2",
+    "C2.S7",
+    "C13.S1"
+   ],
+   "establishes": "Michael says God takes sinless infants to Paradise; he retells Satan's pride and fall, citing Gregory the Theologian.",
+   "limit": "One patriarch's answers as his attendant recalls them; the scan breaks up the infant answer at a page turn."
+  },
+  {
+   "id": "p8",
+   "label": "A hard journey, healings and a great earthquake",
+   "ref": "Chapter XVIII, Michael I",
+   "lines": [
+    6807,
+    6896
+   ],
+   "anchor": {
+    "line": 6847,
+    "words": "he healed many that were sick, merely by making the sign"
+   },
+   "speaker": "John the narrator, travelling with the patriarch",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "The writer says Michael healed the sick with the sign of the cross and cast out spirits while raising money in Upper Egypt, and that an earthquake ruined cities across the East.",
+   "limit": "A devoted companion's report of healings, with no outside witness offered in these lines. He tells the earthquake as God's wrath, partly on an informant's word."
+  }
+ ]
+}

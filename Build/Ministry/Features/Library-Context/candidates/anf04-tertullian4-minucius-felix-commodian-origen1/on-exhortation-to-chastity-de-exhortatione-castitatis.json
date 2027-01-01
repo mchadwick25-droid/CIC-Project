@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/on-exhortation-to-chastity-de-exhortatione-castitatis",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "Exhortation to Chastity (De exhortatione castitatis)",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--on-exhortation-to-chastity-de-exhortatione-castitatis"
+ ],
+ "work_lines": [
+  4899,
+  5713
+ ],
+ "in_brief": "Tertullian urges a widowed brother not to marry again. He argues that second marriage is a kind of fornication, that laymen share the clergy's rule of one marriage, and he quotes the prophetess Prisca. Objections to his view appear in the text and are answered.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Ante-Nicene edition prints it among Tertullian's works. The lists it takes from Neander and Kaye both include it, under the heading \"Montanist\"; Kaye's heading adds \"certainly\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4905,
+     "words": "On Exhortation to Chastity."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1075,
+     "words": "II. Montanist. 17–21. Adv. Marc."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1082,
+     "words": "27. De Ex. Cast."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1108,
+     "words": "II. Montanist (certainly)."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1137,
+     "words": "22. De Exhortatione Castitatis."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It addresses a \"brother\" whose wife has died and who is seriously thinking, the writer says, about \"the end of your lone life\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4915,
+     "words": "premission in peace of your wife"
+    },
+    {
+     "line": 4917,
+     "words": "about the end of your lone life"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer says the man needs counsel, because the claims of the flesh trouble faith, and urges him to stay unmarried.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4918,
+     "words": "Although, in cases of this kind, each individual"
+    },
+    {
+     "line": 4923,
+     "words": "faith has need of counsel from without"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a personal exhortation against marrying a second time, answering objections and adding examples, including pagan ones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5609,
+     "words": "To this my exhortation, best beloved brother"
+    },
+    {
+     "line": 5610,
+     "words": "there are added even heathenish examples"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The author ranks three kinds of holiness: virginity from birth, continence from baptism, and no further marriage after a spouse dies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4937,
+     "words": "The first species is, virginity from"
+    },
+    {
+     "line": 4942,
+     "words": "a third grade remains, monogamy"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He calls second marriage a kind of fornication, and grants that the same reasoning touches even first marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5398,
+     "words": "second marriage will have to be termed no other than a species of"
+    },
+    {
+     "line": 5431,
+     "words": "inasmuch as it, too,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He argues that lay people are priests too, so the rule of one marriage asked of clergy applies first to the laity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5308,
+     "words": "Are not even we laics priests?"
+    },
+    {
+     "line": 5342,
+     "words": "abstain from second marriage relates first to the laic"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He quotes \"the holy prophetess Prisca\" on purity, visions and voices as support for continence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5505,
+     "words": "the holy prophetess Prisca"
+    },
+    {
+     "line": 5509,
+     "words": "harmonious, and they see visions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The edition's footnote calls Prisca a Marcionite prophetess. Jerome, however, names Prisca alongside Montanus.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5505,
+     "words": "A Marcionite prophetess"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40049,
+     "words": "when Montanus was making a beginning with Prisca"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Oehler's 1853 preface, quoting an earlier judgment, says the passage on Prisca in chapter 10 is kept by the Agobardine manuscript and missing from the others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 297,
+     "words": "superstes nobis liber"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 299,
+     "words": "Exhort. Castit. cap. 10. de Prisca"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "A Latin text is held in Oehler's 1853 edition, as an optical scan with damaged words and notes mixed into the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 67424,
+     "words": "DE EXHORTATIONE CASTITATIS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The writer says he remembers some clergy removed from office for marrying twice. This is his own recollection, offered in support of his case.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5303,
+     "words": "I remember some removed from their office for digamy"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English here is the translation of S. Thelwall, printed in the Ante-Nicene series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4908,
+     "words": "Translated by the Rev. S."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The Ante-Nicene note says possibly about 204. Harnack (1904) puts it between 204 and 206/7; Monceaux (1901) puts it in the years 207 to 212.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4906,
+     "words": "[Written, possibly, circa a.d. 204.]"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 16622,
+     "words": "De  exhort.  cast."
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 17249,
+     "words": "La troisième période (207-212)"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 17343,
+     "words": "Exhortation à la Chasteté"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The translator contrasts chapter 9, which says even first marriage shares the essence of fornication, with To His Wife, where the author denies forbidding the union of man and woman.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5432,
+     "words": "But compare, or rather, contrast, herewith"
+    },
+    {
+     "line": 3874,
+     "words": "We do not indeed forbid the union of man"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "He quotes Leviticus as saying \"My priests shall not pluralize marriages\". The translator says he cannot find any such passage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5291,
+     "words": "My priests shall not pluralize marriages"
+    },
+    {
+     "line": 5292,
+     "words": "I cannot find any such passage"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work and its notes, lines 4899-5713"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God's will, his permission, and human choice",
+   "ref": "ch. 1-2",
+   "lines": [
+    4912,
+    5031
+   ],
+   "anchor": {
+    "line": 4996,
+    "words": "we ought not to lay to the"
+   },
+   "speaker": "The author, to a widowed brother",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "He argues that not everything God permits is what he wills; choosing against God's will comes from ourselves, and the devil only tests it.",
+   "limit": "One writer's argument aimed at remarriage; it discusses willing and sin, not every kind of evil."
+  },
+  {
+   "id": "p2",
+   "label": "Paul's permission read as less than God's command",
+   "ref": "ch. 3-4",
+   "lines": [
+    5035,
+    5194
+   ],
+   "anchor": {
+    "line": 5139,
+    "words": "a wide difference between a precept of God"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He argues that Paul's leave to marry again is only human advice, while his preference for continence carries the Spirit's authority.",
+   "limit": "A strict reading of 1 Corinthians 7 by one writer. He says others cling to Paul's words as leave to marry."
+  },
+  {
+   "id": "p3",
+   "label": "One marriage from creation, and laymen as priests",
+   "ref": "ch. 5-7",
+   "lines": [
+    5198,
+    5344
+   ],
+   "anchor": {
+    "line": 5308,
+    "words": "Are not even we laics priests?"
+   },
+   "speaker": "The author, answering objections",
+   "questions": [
+    "C6.S1",
+    "C6.S6",
+    "C8.S4"
+   ],
+   "establishes": "He argues from Adam and Eve and from priestly rules for single marriage. He says clergy must be once married, and that where no clergy sit, a layman offers and baptizes.",
+   "limit": "His case against remarriage, which shapes what he says about laity and clergy; it shows his argument, not the general church practice."
+  },
+  {
+   "id": "p4",
+   "label": "Second marriage likened to fornication",
+   "ref": "ch. 9",
+   "lines": [
+    5394,
+    5458
+   ],
+   "anchor": {
+    "line": 5398,
+    "words": "second marriage will have to be termed no other"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "He presses that remarriage is close to fornication, ranks virginity highest, and tells the man to be thankful for one marriage.",
+   "limit": "The sharpest form of his view, stated to argue for continence. He grants that the same reasoning counts against first marriage too."
+  },
+  {
+   "id": "p5",
+   "label": "Continence, prayer and a word from Prisca",
+   "ref": "ch. 10",
+   "lines": [
+    5462,
+    5514
+   ],
+   "anchor": {
+    "line": 5505,
+    "words": "the holy prophetess Prisca"
+   },
+   "speaker": "The author, quoting the prophetess Prisca",
+   "questions": [
+    "C2.S4",
+    "C8.S5"
+   ],
+   "establishes": "He says giving up marital relations sharpens prayer and spiritual life, and cites Prisca that purity brings visions and clear voices.",
+   "limit": "Shows how the writer used a New Prophecy saying; the Prisca lines have a narrow manuscript support, and the quotation is brief."
+  },
+  {
+   "id": "p6",
+   "label": "Excuses for remarriage, and harming the unborn",
+   "ref": "ch. 12",
+   "lines": [
+    5537,
+    5603
+   ],
+   "anchor": {
+    "line": 5589,
+    "words": "I think to us it is no more lawful to hurt"
+   },
+   "speaker": "The author, answering excuses",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "He answers the reasons given for remarrying, such as running a house and wanting children, and rejects ending a pregnancy with drugs.",
+   "limit": "Argument to a widower, with mockery of the wish for children; one writer's view of how Christians should weigh family.",
+   "read_with": "To His Wife, which the edition's note points to."
+  }
+ ]
+}

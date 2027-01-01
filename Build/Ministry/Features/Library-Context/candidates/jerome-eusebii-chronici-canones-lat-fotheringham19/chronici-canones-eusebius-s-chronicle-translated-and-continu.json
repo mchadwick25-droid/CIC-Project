@@ -1,0 +1,507 @@
+{
+ "schema_version": 1,
+ "work_key": "jerome-eusebii-chronici-canones-lat-fotheringham19/chronici-canones-eusebius-s-chronicle-translated-and-continu",
+ "file": "jerome_eusebii-chronici-canones-lat_fotheringham1923.txt",
+ "title": "Jerome's Chronicle: Eusebius translated into Latin and continued to 378",
+ "row_ids": [
+  "jerome_eusebii-chronici-canones-lat_fotheringham1923--chronici-canones-eusebius-translated-and-continued-by-jerome-latin"
+ ],
+ "work_lines": [
+  1891,
+  46473
+ ],
+ "in_brief": "Jerome put Eusebius's year-by-year tables of history into Latin, added material, and carried them on to 378 in his own words. The notices are short, he writes against the Arians, and he calls it a hurried work. The held scan is rough, so check dates and figures.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is Eusebius's Chronicle put into Latin by Jerome, who says he acted partly as translator and partly as writer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2272,
+     "words": "Sciendum etenim est me"
+    },
+    {
+     "line": 2274,
+     "words": "ptoris ex parte officio"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Jerome says that up to Troy he only translates the Greek. From Troy to Constantine's twentieth year he adds and mixes in material from Tranquillus and other historians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2311,
+     "words": "Itaque a Nino et ab Abraham"
+    },
+    {
+     "line": 2318,
+     "words": "quae de Tranquillo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Jerome says the part from Constantine's twentieth year to Valens's sixth consulship (378) is entirely his own. He reserves the rest of Gratian and Theodosius for a fuller history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2321,
+     "words": "psi: a Constantini autem"
+    },
+    {
+     "line": 2326,
+     "words": "meum est Quo fine"
+    },
+    {
+     "line": 2329,
+     "words": "sii latioris historiae stilo"
+    },
+    {
+     "line": 2,
+     "words": "continuing the Chronicle of Eusebius of Caesarea to 378"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface greets two friends, Vincentius and Gallienus, and asks them to read this hurried work as friends rather than judges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1891,
+     "words": "Eusebius Hieronimus"
+    },
+    {
+     "line": 2035,
+     "words": "animae meae, obsecro ut"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Jerome sets the work in an old custom of learned men turning Greek books into Latin to exercise their minds. He also says he added what Eusebius seemed to have passed over, especially Roman history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1897,
+     "words": "Vetus iste disertorum"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 46221,
+     "words": "It has long been the practice of learned men"
+    },
+    {
+     "line": 2277,
+     "words": "non nulla quae mihi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1892 English volume dates the translation to 381–82, and to 382 in its list of works. A Latin note in the Migne volume reports an argument that takes 380 as settled.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 46208,
+     "words": "translated by Jerome in the years 381–82"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 1877,
+     "words": "additions, vol. viii., Constantinople, 382"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 11969,
+     "words": "anno 380 Chronicon fuisse conscriptum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "The same 1892 English volume says Jerome made it at Constantinople, where he was staying for the council.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 46208,
+     "words": "at Constantinople, where he was staying for the Council"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a year-by-year table: columns of regnal years for different kingdoms, with short notices of events beside them, ending with sums of years back to Adam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 46204,
+     "words": "is a book of universal"
+    },
+    {
+     "line": 2225,
+     "words": "ut regnoram tramites"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 46296,
+     "words": "Here follows a long passage showing an arrangement"
+    },
+    {
+     "line": 46469,
+     "words": "Fiunt ab Adam usque ad xnn Valentis annum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Jerome writes against the Arians. He gives no dates for the Arian bishops of Antioch because he judges them enemies of Christ rather than bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45141,
+     "words": "idcirco tempora non digessi quod eos"
+    },
+    {
+     "line": 45142,
+     "words": "hostes potius Christi quam episcopos iudicem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This text is Jerome's Latin. The editor reports that Eusebius's Greek is lost, though much can be recovered from later writers, and that an incomplete Armenian version also survives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 178,
+     "words": "Textus Graecus deperditus est"
+    },
+    {
+     "line": 184,
+     "words": "Extat quoque uersio Armeniaca"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is J. K. Fotheringham's critical edition, published in London in 1923, with variant readings from many manuscripts. In the printed book, heavy type stands for words written in red in the manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1923"
+    },
+    {
+     "line": 1744,
+     "words": "eorum codicum discrepantiae"
+    },
+    {
+     "line": 1703,
+     "words": "his scripturam rubram repraesentari crede"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is a scan text. Variant readings are mixed in between the lines of the chronicle, and many numerals are misread, so check years and figures against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 44792,
+     "words": "xvnn anno Diodetiani mense"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Fotheringham accepts Jerome's own word that the Chronicle was a hurried work, dictated at speed to a secretary. He says Jerome never revised it by hand, and that Scaliger lists many startling errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1327,
+     "words": "Chronica Hieronymiana"
+    },
+    {
+     "line": 1328,
+     "words": "numquam prorsus sua"
+    },
+    {
+     "line": 1329,
+     "words": "Errores qui stuporem mouent non paucos"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Rufinus, writing against Jerome, says the Chronicle praised Melania and Jerome later erased her name from every copy. The notice stands here; Fotheringham says the erasure scarcely reached any manuscripts.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 49970,
+     "words": "he had narrated how she was the"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 49976,
+     "words": "name from all the copies of his work"
+    },
+    {
+     "line": 46246,
+     "words": "Melanius nobilissima mulierum Roma-"
+    },
+    {
+     "line": 1297,
+     "words": "Sed hanc auctoris correcturam uix in"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor reports that Schwartz held the Greek tables were altered by an unskilled hand before translation. Fotheringham rejects this and holds that Jerome translated genuine Eusebius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1506,
+     "words": "Canones ab imperito"
+    },
+    {
+     "line": 1684,
+     "words": "Haec igitur pro certis teneo"
+    },
+    {
+     "line": 1685,
+     "words": "Hieronymum Eusebium germanum interpretatum esse"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Schoene argued that Jerome changed the Chronicle's form and text by stages, in three editions. Fotheringham holds that he issued one, though he probably altered some readings, chiefly in the last pages.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1271,
+     "words": "Arguit Aluredus Schoene in Die Weltchronik"
+    },
+    {
+     "line": 1272,
+     "words": "Tres ponit editiones"
+    },
+    {
+     "line": 1324,
+     "words": "aliqua in ultimis praecipue paginis suorum exemplarium mutasse"
+    },
+    {
+     "line": 1325,
+     "words": "nouam editionem numquam protulit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date stated by Jerome or by Fotheringham: preface of Jerome, lines 1891-2343, and searches of Fotheringham's preface, lines 58-1790"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What Jerome translated and what he added",
+   "ref": "Jerome's preface, pp. 4–5",
+   "lines": [
+    2272,
+    2342
+   ],
+   "anchor": {
+    "line": 2274,
+    "words": "ptoris ex parte officio"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Jerome sorts the work into layers: pure translation, translation with added Roman material, and his own continuation. He names Tranquillus among his sources.",
+   "limit": "The author's own account of his method. It names one source and leaves the others general. It does not vouch for any single notice."
+  },
+  {
+   "id": "p2",
+   "label": "The death of Christ and outside notices",
+   "ref": "Reign of Tiberius, pp. 256–257",
+   "lines": [
+    40572,
+    40685
+   ],
+   "anchor": {
+    "line": 40586,
+    "words": "Iesus Christus secundum prophetias"
+   },
+   "speaker": "The chronicle in Jerome's Latin, quoting Phlegon and reporting Josephus",
+   "questions": [
+    "C1.S5"
+   ],
+   "establishes": "The entry dates the passion, quotes Phlegon on a great eclipse and an earthquake in Bithynia, and cites Josephus on voices in the temple at Pentecost.",
+   "limit": "A Christian chronicler's use of these writers, offered as agreeing with the Gospels. The cited words speak of an eclipse, earthquake and temple voices; the link to Jesus is the chronicler's."
+  },
+  {
+   "id": "p3",
+   "label": "Arius and the council of Nicaea",
+   "ref": "Reign of Constantine, p. 312",
+   "lines": [
+    44979,
+    44997
+   ],
+   "anchor": {
+    "line": 44992,
+    "words": "episcopus Alexander a quo Arrius presbyter"
+   },
+   "speaker": "The chronicle in Jerome's Latin",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Arius, put out of the church by Alexander of Alexandria, gathers many followers. A council of 318 bishops at Nicaea ends the heretics' devices by setting homoousios against them.",
+   "limit": "A brief partisan notice. It falls where Jerome says his additions are mixed into Eusebius, so the entry alone does not show which of them wrote it."
+  },
+  {
+   "id": "p4",
+   "label": "Constantine's baptism and the Arian ascendancy",
+   "ref": "Death of Constantine and after, pp. 316–317",
+   "lines": [
+    45287,
+    45359
+   ],
+   "anchor": {
+    "line": 45289,
+    "words": "pore ab Eusebio Nicomedensi episcopo"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Jerome says Constantine, baptized at the end of his life by Eusebius of Nicomedia, turned Arian, bringing lasting discord. Then Arians, backed by Constantius, pursued Athanasius and other opposing bishops with exile and prison.",
+   "limit": "A Nicene writer's judgement on two emperors. It shows how he saw imperial backing, and gives no voice to the other side."
+  },
+  {
+   "id": "p5",
+   "label": "Liberius of Rome exiled and returned",
+   "ref": "Reign of Constantius, p. 319",
+   "lines": [
+    45527,
+    45540
+   ],
+   "anchor": {
+    "line": 45536,
+    "words": "num cum Felice eiecti sunt, quia Liberius taedio"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Jerome says Rome's clergy swore to accept no other bishop, but many broke the oath when Arians installed Felix. Later they were expelled with him. Liberius, worn down by exile, subscribed to heresy and returned.",
+   "limit": "Jerome's compressed account and judgement of one Roman bishop. For the wording of what Liberius signed, other documents are needed.",
+   "read_with": "Hefele's History of the Councils, vol. 2, lines 14740-14800, which weighs this notice, argues for a lesser fault, and reports scholars who rejected it."
+  },
+  {
+   "id": "p6",
+   "label": "Ariminum, Seleucia and Gaul's refusal",
+   "ref": "Reign of Constantius, pp. 323–324",
+   "lines": [
+    45810,
+    45886
+   ],
+   "anchor": {
+    "line": 45810,
+    "words": "Synodus apud Ariminum et Scleuciam"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "Jerome says the ancient faith was condemned, betrayed first by ten envoys, then by all. In the name of peace and emperor, Arian fellowship stained nearly all churches. Gaul, through Hilary, condemned the deceit.",
+   "limit": "One side's verdict in a few one-line notices, not a record of the councils."
+  },
+  {
+   "id": "p7",
+   "label": "Julian's coaxing persecution and his death",
+   "ref": "Reign of Julian, pp. 324–325",
+   "lines": [
+    45893,
+    45975
+   ],
+   "anchor": {
+    "line": 45896,
+    "words": "ad idolorum cultum conuerso"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Jerome says Julian's persecution enticed more than it forced, and many Christians fell willingly. A law barred Christian teachers. Aemilianus was burned for overturning altars. Julian's death in Persia ended a threatened harsher persecution.",
+   "limit": "A Christian chronicler's summary. He lays Aemilianus's burning to a deputy governor. What Julian meant to do after the war is Jerome's claim, not a record of an order."
+  },
+  {
+   "id": "p8",
+   "label": "Bloodshed over the choice of Rome's bishop",
+   "ref": "Reign of Valentinian, pp. 326–327",
+   "lines": [
+    46055,
+    46089
+   ],
+   "anchor": {
+    "line": 46056,
+    "words": "Damasus, et post non multum temporis interuallum"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "After Damasus is ordained, some set up Ursinus. Ursinus and his people seize the Sicininum, Damasus's party flocks there, and men and women are killed.",
+   "limit": "A very compressed notice by one writer, giving the sequence of events only in outline."
+  }
+ ]
+}

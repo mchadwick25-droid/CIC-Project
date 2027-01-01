@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "dallet-histoire-de-l-eglise-de-coree-t2-fra-1874/dallet-histoire-de-l-eglise-de-coree-tome-2-1874",
+ "file": "dallet_histoire-de-l-eglise-de-coree-t2-fra_1874.txt",
+ "title": "Dallet's History of the Church of Korea, volume 2 (1874)",
+ "row_ids": [
+  "dallet_histoire-de-l-eglise-de-coree-t2-fra_1874--dallet-histoire-de-l-eglise-de-coree-tome-2-1874"
+ ],
+ "work_lines": [
+  135,
+  28320
+ ],
+ "in_brief": "The second volume of a French missionary's history of Korea's Catholics, covering 1831 to 1866 with a note on the years after. It rests largely on Bishop Daveluy's collected documents and quotes missionaries' and Korean Christians' letters. It writes from the Church's side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Charles Dallet of the Paris Foreign Missions Society, working from the letters and memoirs of the Korea mission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Charles Dallet"
+    },
+    {
+     "line": 166,
+     "words": "SOCIÉTÉ      DES      MISSIONS-ÉTRANGÈRES"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume was published in Paris in 1874 and printed at Le Mans in May of that year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "1874 (title page, read directly)"
+    },
+    {
+     "line": 3,
+     "words": "printed at Le Mans, Ed. Monnoyer, May 1874"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The second volume of a mission history. It runs from Korea's erection as a vicariate apostolic in 1831 to the killing of Bishop Berneux and his companions in 1866, then gives later news.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "érection  de  la  Corée  en  Vicariat"
+    },
+    {
+     "line": 9,
+     "words": "Tome 2 of 2"
+    },
+    {
+     "line": 27933,
+     "words": "Au mois de septembre 1868"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Dallet says most of the history was written from Bishop Daveluy's documents and notes, sent to France before a fire destroyed the Chinese and Korean originals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21707,
+     "words": "le feu prit à la maison épiscopale"
+    },
+    {
+     "line": 21713,
+     "words": "C'est avec les documents et les notes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Daveluy gathered material from books, translators, manuscripts and oral tradition, and travelled for three months to question surviving witnesses under oath about the 1801 persecution and earlier.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21666,
+     "words": "la tradition orale"
+    },
+    {
+     "line": 21674,
+     "words": "la foi du serment"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "For the first events of the 1839 persecution, Dallet says he does little more than copy Bishop Imbert's journal, completed from Daveluy's notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6408,
+     "words": "Mgr Imbert lui-même nous a laissé"
+    },
+    {
+     "line": 6410,
+     "words": "Nous ne faisons guère ici que le copier"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "A Korean letter of about 1825 reports barely a thousand believers. Dallet's footnote says the figure must be wrong, in the Chinese copy or the Latin translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "progrès de la doctrine chrétienne"
+    },
+    {
+     "line": 317,
+     "words": "une erreur de chiffres"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Dallet writes as a Catholic: every local church lives only through union with Rome, and he offers Korea's history as further proof.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 220,
+     "words": "ne vivent que par leur union avec"
+    },
+    {
+     "line": 223,
+     "words": "une nouvelle preuve de cette vérité"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He reads the persecution as a struggle with hell: God permitted hell to make a supreme effort, and Korea's church was drowned in blood but will rise again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27969,
+     "words": "permis à Tenfer de"
+    },
+    {
+     "line": 27973,
+     "words": "Mais elle sortira du tombeau"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Dallet addresses readers who need the Roman Propaganda congregation explained, and he prays the work will raise up many missionaries to take up the martyrs' inheritance.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "Nos lecteurs savent"
+    },
+    {
+     "line": 21719,
+     "words": "suscite de nombreux missionnaires"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is in French. Daveluy's material reached it as French translation of documents, so Korean Christians' words are read here at one or more removes.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: fra"
+    },
+    {
+     "line": 21705,
+     "words": "la traduction française des documents"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The volume reports more than two thousand victims by September 1868 and a rumour of eight thousand in 1870, and says these figures cannot be checked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27933,
+     "words": "Au mois de septembre 1868"
+    },
+    {
+     "line": 27937,
+     "words": "il est impossible"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held file is the uncorrected scan text of the Paris 1874 volume, with damaged characters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The history ends with a letter of Pius IX to the Korean Christians, dated 19 December 1866 (the scan reads 4866), printed in French and Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28023,
+     "words": "paroles  du  Vicaire  de  Jésus-Christ"
+    },
+    {
+     "line": 28124,
+     "words": "19  décembre  4866"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file's header says the volume runs from 1784. Its own narrative begins in 1831, after a short look back; the beginnings in 1784 are told in the first volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "lay beginnings in 1784"
+    },
+    {
+     "line": 194,
+     "words": "De  l'érection  de  la  Corée"
+    },
+    {
+     "line": 15463,
+     "words": "kap-tsin (1784)",
+     "file": "dallet_histoire-de-l-eglise-de-coree-t1-fra_1874.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Dallet summarises the 1839 royal proclamation with open contempt, calling it stupid nonsense. Bishop Daveluy, whom he quotes, said he could not get its full sense explained even by learned Koreans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10110,
+     "words": "un fatras intraduisible"
+    },
+    {
+     "line": 10131,
+     "words": "stupides inepties"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "opening of the volume, lines 196-480, and its close, lines 27895-28155"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Daveluy's records were gathered and saved",
+   "ref": "Part 2, Book IV, ch. 4",
+   "lines": [
+    21653,
+    21720
+   ],
+   "anchor": {
+    "line": 21706,
+    "words": "fut une inspiration du ciel"
+   },
+   "speaker": "Dallet, quoting Daveluy's letters",
+   "questions": [
+    "C16.S4",
+    "C16.S3"
+   ],
+   "establishes": "Daveluy collected documents and sworn testimony, could not write them up, and sent his notes with a French translation to France before the originals burned.",
+   "limit": "The author's account of his own main source. It concerns chiefly the history of the martyrs."
+  },
+  {
+   "id": "p2",
+   "label": "Korean Christians ask the Pope for priests",
+   "ref": "Part 2, Book I, ch. 1",
+   "lines": [
+    279,
+    409
+   ],
+   "anchor": {
+    "line": 289,
+    "words": "la lettre écrite vers 1825"
+   },
+   "speaker": "Korean Christians, in a letter Dallet says Augustin Niou wrote about 1825, signed with another name",
+   "questions": [
+    "C16.S5"
+   ],
+   "establishes": "They describe their suffering and isolation and ask for priests, and propose that help come by sea.",
+   "limit": "Quoted in French from a translation chain; Dallet gives the greater part. He disputes one figure in it."
+  },
+  {
+   "id": "p3",
+   "label": "A Korean envoy reports on the church",
+   "ref": "Part 2, Book I, ch. 3",
+   "lines": [
+    3180,
+    3235
+   ],
+   "anchor": {
+    "line": 3202,
+    "words": "vierges qui ont fait vœu"
+   },
+   "speaker": "Korean Christians answering a Chinese envoy, in Bishop Bruguière's account",
+   "questions": [
+    "C8.S1",
+    "C12.S3"
+   ],
+   "establishes": "They report several thousand Christians, some wholly Christian villages, many women vowed to virginity, prayer in families, catechists, and some virgins who keep schools for girls.",
+   "limit": "Answers given to the bishop's envoy in Peking through writing and reported second-hand; the speakers say they do not know the exact number, and the bishop goes on to speak of thirty or forty thousand."
+  },
+  {
+   "id": "p4",
+   "label": "A bishop tells his priests to give themselves up",
+   "ref": "Part 2, Book II, ch. 2",
+   "lines": [
+    8735,
+    8807
+   ],
+   "anchor": {
+    "line": 8745,
+    "words": "bonus pastor dat vitam"
+   },
+   "speaker": "Dallet, quoting Bishop Imbert's note and a Roman promoter of the faith",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Imbert told his two priests to surrender. Dallet says such acts break the general rule and this one was judged differently; a Roman official defended it, and Pius IX declared all three Venerable.",
+   "limit": "The defence comes from the Catholic cause for their recognition. It is a hard case, not a rule for Christians generally."
+  },
+  {
+   "id": "p5",
+   "label": "A royal proclamation, and the deaths of Cecilia and Elizabeth",
+   "ref": "Part 2, Book II, ch. 4",
+   "lines": [
+    10096,
+    10257
+   ],
+   "anchor": {
+    "line": 10158,
+    "words": "mère de Paul Tieng"
+   },
+   "speaker": "Dallet, quoting Daveluy on the proclamation",
+   "questions": [
+    "C9.S1",
+    "C8.S1",
+    "C8.S5"
+   ],
+   "establishes": "The king vows death for those who spread or lead the foreign doctrine. Cecilia, seventy-nine, dies in prison; her daughter Elizabeth, vowed to virginity and supporting her family by sewing, is beheaded.",
+   "limit": "A missionary history's account of martyrs, told to honour them. The proclamation is summarised by a hostile writer, not quoted in full."
+  },
+  {
+   "id": "p6",
+   "label": "A catechist's last letter to his family",
+   "ref": "Part 2, Book II, ch. 5",
+   "lines": [
+    11298,
+    11458
+   ],
+   "anchor": {
+    "line": 11299,
+    "words": "écrivit à ses parents une longue lettre"
+   },
+   "speaker": "John Ni, a Korean catechist, writing from prison, quoted by Dallet",
+   "questions": [
+    "C9.S2",
+    "C16.S5",
+    "C3.S1"
+   ],
+   "establishes": "Awaiting death, he speaks of his sins and hope, warns against hell and the flesh, grieves that survivors waver and apostatise, and urges prayer.",
+   "limit": "One man's letter, given in French and not complete: Dallet says he quotes the greater part."
+  },
+  {
+   "id": "p7",
+   "label": "Paul Tieng answers his judge",
+   "ref": "Part 2, Book II, ch. 2",
+   "lines": [
+    8133,
+    8160
+   ],
+   "anchor": {
+    "line": 8142,
+    "words": "d'avoir adopté toi-même la religion"
+   },
+   "speaker": "Dallet, reporting Paul Tieng and the criminal judge",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The judge asks why he follows a foreign religion; Paul answers that the true religion binds everyone, wherever it comes from, and is tortured.",
+   "limit": "Reported exchange in a Christian account; how it was recorded is not said here."
+  },
+  {
+   "id": "p8",
+   "label": "The toll after 1866",
+   "ref": "Conclusion",
+   "lines": [
+    27895,
+    27945
+   ],
+   "anchor": {
+    "line": 27933,
+    "words": "Au mois de septembre 1868"
+   },
+   "speaker": "Dallet, summarising news brought out by Korean Christians",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Communities are scattered and prominent Christians killed; he gives the 1868 count and the 1870 rumour and says they cannot be checked.",
+   "limit": "Second-hand news, gathered outside Korea after the priests had gone. Dallet allows that the figures may be exaggerated."
+  }
+ ]
+}

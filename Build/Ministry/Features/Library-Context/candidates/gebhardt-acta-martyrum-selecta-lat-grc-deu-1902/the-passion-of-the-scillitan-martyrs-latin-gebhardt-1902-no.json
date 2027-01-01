@@ -1,0 +1,364 @@
+{
+ "schema_version": 1,
+ "work_key": "gebhardt-acta-martyrum-selecta-lat-grc-deu-1902/the-passion-of-the-scillitan-martyrs-latin-gebhardt-1902-no",
+ "file": "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt",
+ "title": "The Passion of the Scillitan Martyrs (Latin)",
+ "row_ids": [
+  "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902--the-passion-of-the-scillitan-martyrs-latin-gebhardt-1902-no"
+ ],
+ "work_lines": [
+  1559,
+  1833
+ ],
+ "in_brief": "A very short Latin record of Christians heard before the proconsul Saturninus at Carthage, who refuse pardon on his terms and are beheaded. Robinson (1891) and Monceaux (1901) date it to 180. The accused answer briefly and mention letters of Paul.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A short account of a court hearing: exchanges between the proconsul and the accused, the sentence, the herald's proclamation and the executions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1567,
+     "words": "Saturninus proconsul dixit: Potestis indulgentiam"
+    },
+    {
+     "line": 1718,
+     "words": "decretum ex tabella recitauit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The text dates the hearing to 17 July (the sixteenth day before the Kalends of August), in the consulship of Praesens, for the second time, and Claudianus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1563,
+     "words": "Praesente bis et Claudiano consulibus, XVI."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Monceaux (1901) and Robinson (1891) date the deaths to 180. Corrupt consul names and two emperors in later versions had led to a date near 200.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 4952,
+     "words": "le 17 juillet 180",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 7149,
+     "words": "justified with the accession of fresh documents",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The hearing is set at Carthage, in the proconsul's court chamber (secretarium).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1564,
+     "words": "Karthagine in secretario"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The proconsul offers the emperor's pardon if they return to Roman ways; they refuse, and he sentences them to die by the sword.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1567,
+     "words": "Potestis indulgentiam"
+    },
+    {
+     "line": 1721,
+     "words": "oblata sibi facultate ad Romanorum morem redeundi"
+    },
+    {
+     "line": 1767,
+     "words": "gladio animaduerti placet"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The closing words honour the dead: they were beheaded at once for the name of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1776,
+     "words": "statim decollati sunt pro"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Robinson and Monceaux hold that the original was Latin and the Greek a translation; Robinson reports that Aubé and others held Greek was original.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7178,
+     "words": "at last the original Latin form of the Martyrdom",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 7166,
+     "words": "Aubé contended that the original document",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 5300,
+     "words": "En fin de compte, ce texte grec",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Several longer Latin recensions and a Greek version survive. Robinson published a shorter Latin form, found in a ninth-century British Museum manuscript, as the original.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7179,
+     "words": "I found in the British Museum a codex",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 7255,
+     "words": "almost every word of the ancient",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Gebhardt's 1902 edition says he used Usener's and Robinson's editions for this account.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "für die Passio der Scilitaner (IV)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The opening names six of the accused; the herald's list at the end names twelve.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1565,
+     "words": "Donata, Secunda, Vestia,"
+    },
+    {
+     "line": 1774,
+     "words": "Aquilinum, Laetantium, Januariam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Asked what is in their case, Speratus answers: books, and letters of Paul, a just man.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1714,
+     "words": "Libri et epistulae Pauli uiri iusti"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This copy is uncorrected scan text with letter misreadings, such as a garbled spelling of Caesar, and the facing Greek does not come through.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1666,
+     "words": "Honorem Caesari quasi Oaesari"
+    },
+    {
+     "line": 6,
+     "words": "the Greek acts come out as Latin-letter noise"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The second consul's name is printed here as Claudianus. Renier conjectured Condianus, consul with Praesens in 180. Robinson (1891) accepts this, though he keeps Claudianus in his text because all his witnesses have it.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1563,
+     "words": "Praesente bis et Claudiano consulibus"
+    },
+    {
+     "line": 7137,
+     "words": "wished to refer the Martyrdom to 180",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 7148,
+     "words": "conjecture of M. Renier has been completely",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 7348,
+     "words": "As to the second Consul, all our witnesses give",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Monceaux says the Latin versions give the martyrs' home town only in their titles. He accepts an old tradition that they came from Scillium in Proconsular Africa.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 4954,
+     "words": "Quant à la patrie des martyrs, elle n'est pas mentionnée dans",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 4995,
+     "words": "Sauf dans les titres",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 4961,
+     "words": "lui avaient été amenés de la ville de Scillium",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Monceaux (1901) calls these Acts the oldest document of Christian Africa and holds that their authenticity cannot be suspected. He notes they contain little beyond the questioning.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5052,
+     "words": "les Actes des martyrs Scillitains ne contiennent",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 5054,
+     "words": "nous le prix de ce document, le plus ancien de l'Afrique",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    },
+    {
+     "line": 5055,
+     "words": "c'est qu'on n'en peut suspecter l'authenticité",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the Latin text and facing page, lines 1559-1833; Gebhardt's preface, lines 120-300"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the Latin text, lines 1559-1833; Gebhardt's preface, lines 120-300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Speratus before the proconsul: innocence, emperor and taxes",
+   "ref": "chs. 1-6",
+   "lines": [
+    1559,
+    1660
+   ],
+   "anchor": {
+    "line": 1614,
+    "words": "Ego imperium huius"
+   },
+   "speaker": "Speratus and the proconsul Saturninus, reported by an unnamed narrator",
+   "questions": [
+    "C9.S1",
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Speratus says they have done no wrong. Told to swear by the emperor's genius, he answers that he does not recognise this world's empire but serves God, and pays tax on purchases.",
+   "limit": "One accused man's answers at one hearing. It does not state a general Christian teaching on government."
+  },
+  {
+   "id": "p2",
+   "label": "The others answer: Caesar's honour and God's fear",
+   "ref": "chs. 7-10",
+   "lines": [
+    1656,
+    1706
+   ],
+   "anchor": {
+    "line": 1666,
+    "words": "Honorem Caesari quasi Oaesari"
+   },
+   "speaker": "Saturninus, Speratus, Cittinus, Donata, Vestia and Secunda",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The accused refuse to give up their belief; Donata gives Caesar honour as Caesar but fear to God, and others affirm they are Christians.",
+   "limit": "Very brief replies in a court setting; they assert loyalty limits without arguing them. The scan garbles some letters."
+  },
+  {
+   "id": "p3",
+   "label": "Paul's letters, a refused delay, sentence and death",
+   "ref": "chs. 11-17",
+   "lines": [
+    1707,
+    1780
+   ],
+   "anchor": {
+    "line": 1714,
+    "words": "Libri et epistulae Pauli uiri iusti"
+   },
+   "speaker": "Saturninus, Speratus and Nartzalus, with the narrator",
+   "questions": [
+    "C5.S6",
+    "C9.S1",
+    "C3.S5"
+   ],
+   "establishes": "They have books and letters of Paul, refuse thirty days to think again, thank God at the sentence, and are beheaded.",
+   "limit": "It shows what one group had with them, not what every congregation owned. Nartzalus's hope of heaven is his own statement."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{"file":"ward-bernard_sequel-to-catholic-emancipation-v1_1915.txt","sha256":"3ef1cfe899f9e4320db772ea24beb0f35302ba5172ec62a942f8d6be7b7e565d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":119079,"covered":0.91,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":6786,"ok":true}},"contents_lines":[[571,722],[585,607],[4883,4888],[11700,11711],[12317,12323],[12341,12369],[12375,12392],[12522,12531],[12579,12614]]},"sections":[
+["preface",1,"PREFACE.",153,728,3941,1,"c13b966b0dc8"],
+["chapter1",1,"CHAPTER I. / AFTER EMANCIPATION.",730,1382,5714,0,"c144cb2dc0f9"],
+["chapter2",1,"CHAPTER II. / BISHOP BAINES AND THE BENEDICTINES: FOUNDATION OF / PRIOR PARK.",1385,2387,7609,0,"13394f68b487"],
+["chapter3",1,"CHAPTER III. / BISHOP BAINES AND THE BENEDICTINES (continued).",2390,3142,6162,0,"a952860f8b52"],
+["chapter4",1,"CHAPTER IV. / EARLY AGITATION FOR A HIERARCHY.",3145,3834,5901,0,"8bdaebf195fa"],
+["chapter5",1,"CHAPTER V. / DR. WISEMAN'S VISIT TO ENGLAND (1835-36).",3837,4626,6786,0,"8a314a499066"],
+["chapter6",1,"CHAPTER VI. / AUGUSTUS WELBY PUGIN.",4629,5537,7868,0,"2c033d6ffd70"],
+["chapter7",1,"CHAPTER VII. / PUGIN'S EARLY WORK.",5540,6531,8509,0,"ec455b9dea27"],
+["chapter8",1,"CHAPTER VIII. / EPISCOPAL NEGOTIATIONS.",6534,7136,4993,0,"4f3cdd9fd139"],
+["chapter9",1,"CHAPTER IX. / MISUNDERSTANDINGS WITH ROME.",7139,8030,7251,0,"d1d8af48416c"],
+["chapter10",1,"CHAPTER X. / CREATION OF EIGHT VICARIATES.",8033,8658,5280,0,"813c3b511816"],
+["chapter11",1,"CHAPTER XI. / APOLOGIA FOR THE VICARS APOSTOLIC.",8661,10300,13874,0,"03db517b2ce0"],
+["chapter12",1,"CHAPTER XII. / PRAYERS FOR THE CONVERSION OF ENGLAND.",10303,14316,28405,0,"05f4213e33b4"],
+["index",1,"INDEX.",14319,15962,6444,1,"ad42eaf4b09e"]
+]}

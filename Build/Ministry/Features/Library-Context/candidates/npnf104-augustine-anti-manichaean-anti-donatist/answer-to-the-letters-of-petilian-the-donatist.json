@@ -1,0 +1,466 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf104-augustine-anti-manichaean-anti-donatist/answer-to-the-letters-of-petilian-the-donatist",
+ "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+ "title": "Augustine's answer to the letters of Petilian, a Donatist bishop",
+ "row_ids": [
+  "npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist"
+ ],
+ "work_lines": [
+  15292,
+  19265
+ ],
+ "in_brief": "Three books in which Augustine answers Petilian, the Donatist bishop of Cirta. He argues that Christ, not the minister, gives baptism its force, that the Donatists have cut themselves off from the worldwide church, and that Christian rulers may act against schism. The second book quotes Petilian's letter and answers it piece by piece.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine, bishop of Hippo, wrote the three books; in the second he sets Petilian's words under Petilian's name and his own answers under his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15301,
+     "words": "BISHOP OF HIPPO,"
+    },
+    {
+     "line": 15764,
+     "words": "I will set down the words of his epistle under his name, and I"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The headnote dates the books about 400, 401 and 402, noting that some say 398 for the work. King's preface puts the second in 402. Bardenhewer (1924) places all three between 401 and 403.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15338,
+     "words": "Augustin places it some time after the treatise on Baptism"
+    },
+    {
+     "line": 15339,
+     "words": "The answer to this latter is Book Third"
+    },
+    {
+     "line": 10733,
+     "words": "the first in the year 400, before he was in possession of the whole letter, the remainder in 402"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1953,
+     "words": "zwischen  401  und  403"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Augustine says brethren at Constantina showed him a letter a Donatist bishop had sent to his presbyters, and he judged it needed refutation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15364,
+     "words": "the brethren brought before my notice a letter"
+    },
+    {
+     "line": 15365,
+     "words": "required refutation, lest the writer should seem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine later recalls answering part of the letter, then the whole. What he wrote before finding the whole reached Petilian, who replied angrily, so he added the third book.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10929,
+     "words": "in nostras manus uenerat, sed prior parua pars eius"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10936,
+     "words": "reperiremus, peruenit ad"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10937,
+     "words": "iratus respondere conatus est"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10941,
+     "words": "sic est additus eidem operi nostro liber tertius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The first book is addressed to the Catholics in Augustine's care. The third turns to everyone who has read Petilian's attack on him, readers of Donatus's party included.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15352,
+     "words": "Augustin, to the well-beloved brethren that belong to the care of our charge"
+    },
+    {
+     "line": 18225,
+     "words": "Hear therefore, all ye who have read his revilings"
+    },
+    {
+     "line": 18421,
+     "words": "being of the party of Donatus, have read the evil words"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is controversy: letter form in the first book, a mock dialogue in the second, and in the third an answer to Petilian's attacks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15350,
+     "words": "Written in the form of a letter addressed to the Catholics"
+    },
+    {
+     "line": 15764,
+     "words": "as though we were carrying on the discussion face to face"
+    },
+    {
+     "line": 18197,
+     "words": "In this book Augustin refutes the second letter"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is a Catholic bishop's polemic against the Donatists, whom he calls heretics and charges with schism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15356,
+     "words": "the sacrilegious error of the Donatist heretics"
+    },
+    {
+     "line": 15698,
+     "words": "We only lay to their charge the sin of schism"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Petilian speaks here only through Augustine. The second book sets out his letter, Augustine says, with nothing passed over; the third gives only what Augustine chooses to quote or report of his later reply.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15764,
+     "words": "I will set down the words of his epistle under his name, and I"
+    },
+    {
+     "line": 15765,
+     "words": "complain either that I have passed anything over"
+    },
+    {
+     "line": 15788,
+     "words": "Petilianus said:  \"For what we look to is the conscience of the giver"
+    },
+    {
+     "line": 18651,
+     "words": "Omitting, therefore, his revilings"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The translator says Augustine practically begs the point at issue by assuming that he, not the Donatists, is in the Catholic communion, but adds that the argument is conducted independently of this premise.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10717,
+     "words": "He practically begs the very point at issue"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Petilian charges Augustine with Manichaeism; Augustine says on his own conscience that he is not a Manichaean.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18418,
+     "words": "Herein Petilianus says that I am a Manichæan"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The headnote reports opponents' charges that Petilian became a Donatist by compulsion, took the title Paraclete and tried to keep his writings from them.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15339,
+     "words": "The opponents charged him with having become a Donatist"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The Latin title is Contra litteras Petiliani, and the volume prints an English translation. The headnote names Petilian as Donatist bishop of Cirta.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15309,
+     "words": "[contra litteras petiliani donatist"
+    },
+    {
+     "line": 15334,
+     "words": "Bishop of cirta."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is J. R. King's translation in the Nicene and Post-Nicene Fathers. A reviser says that changes were made to it for this edition and are not marked.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15315,
+     "words": "rev. j. r. king, m.a.,"
+    },
+    {
+     "line": 10697,
+     "words": "No changes made by the reviser have been indicated"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Augustine argues that Christ always gives the faith received in baptism, that the Donatists are separated from the communion of the whole world, and that kings can serve God by decrees defending Catholic unity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15418,
+     "words": "it is always Christ who gives faith"
+    },
+    {
+     "line": 15922,
+     "words": "we see you separated from the communion of the whole world"
+    },
+    {
+     "line": 17781,
+     "words": "have a service which they can render to the Lord"
+    },
+    {
+     "line": 17792,
+     "words": "when Christian kings make any decree against you in defence of Catholic unity"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "In the third book Augustine cites city records of Constantina and an inquiry before Zenophilus, to charge that the Donatist bishop Silvanus had handed over sacred books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19226,
+     "words": "as to the time of the information laid before Zenophilus"
+    },
+    {
+     "line": 19238,
+     "words": "your predecessors ordained Silvanus bishop"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "place",
+   "statement": "Augustine says he was in the church of Constantina when the letter was shown to him; in the second book he speaks of Hippo, \"where I am\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15361,
+     "words": "as I was in the church of Constantina"
+    },
+    {
+     "line": 17440,
+     "words": "at Hippo, where I am"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Whose conscience cleanses the one baptised",
+   "ref": "Book I, chapters 1-5",
+   "lines": [
+    15352,
+    15432
+   ],
+   "anchor": {
+    "line": 15418,
+    "words": "it is always Christ who gives faith"
+   },
+   "speaker": "Augustine, quoting Petilian",
+   "questions": [
+    "C4.S5",
+    "C6.S8"
+   ],
+   "establishes": "Petilian holds that cleansing depends on the giver's conscience. Augustine answers that no one can see it, and that Christ is always the Christian's origin, root and head.",
+   "limit": "Augustine's first answer, made from part of the letter only. Petilian's case is known here from the lines Augustine picks."
+  },
+  {
+   "id": "p2",
+   "label": "Who betrayed the sacred books",
+   "ref": "Book II, chapter 8",
+   "lines": [
+    15883,
+    15942
+   ],
+   "anchor": {
+    "line": 15901,
+    "words": "I did not deliver"
+   },
+   "speaker": "Petilian quoted, then Augustine",
+   "questions": [
+    "C6.S4",
+    "C6.S8"
+   ],
+   "establishes": "Petilian compares Catholic bishops with Judas for surrendering the scriptures. Augustine denies he did so, says records point instead to those who ordained the rival bishop, and appeals to the worldwide church.",
+   "limit": "Accusation and counter-accusation between rivals. These lines do not prove either side's records."
+  },
+  {
+   "id": "p3",
+   "label": "Compulsion, the laws, and the violence Augustine charges to the Donatists",
+   "ref": "Book II, chapter 84",
+   "lines": [
+    17417,
+    17456
+   ],
+   "anchor": {
+    "line": 17419,
+    "words": "No one is indeed to be compelled to embrace the faith"
+   },
+   "speaker": "Petilian quoted, then Augustine",
+   "questions": [
+    "C9.S5",
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Petilian rejects compulsion. Augustine says faith cannot be forced, but laws may restrain wrongdoing, and he lists violence he attributes to Donatists and their Circumcellions.",
+   "limit": "Augustine's defence of the laws, with his side's charges. Petilian speaks here only in the lines Augustine quotes, and the violence is told by his opponent."
+  },
+  {
+   "id": "p4",
+   "label": "What have you to do with the kings of this world?",
+   "ref": "Book II, chapters 92-93",
+   "lines": [
+    17592,
+    17812
+   ],
+   "anchor": {
+    "line": 17610,
+    "words": "what have you to do with the kings of this world"
+   },
+   "speaker": "Petilian quoted at length, then Augustine",
+   "questions": [
+    "C9.S3",
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Petilian says Christianity has found only envy in kings, and that Catholics incite them. Augustine answers that kings can serve God as no private person can, commanding against idols, blasphemy and schism.",
+   "limit": "Two opponents arguing over biblical kings and Roman emperors. It is polemic: what each side says about the emperors, Constantine and Julian among them, is a party's account, not an imperial record."
+  },
+  {
+   "id": "p5",
+   "label": "Infants also seek forgiveness",
+   "ref": "Book II, chapter 102",
+   "lines": [
+    17958,
+    17971
+   ],
+   "anchor": {
+    "line": 17967,
+    "words": "For whence else is it that one hastens even with infants"
+   },
+   "speaker": "Petilian quoted, then Augustine",
+   "questions": [
+    "C4.S2",
+    "C7.S1"
+   ],
+   "establishes": "Against Petilian, Augustine says no one but Christ comes to baptism free from sin, not even a one-day infant, and asks why else people hasten with infants to seek forgiveness.",
+   "limit": "A passing argument within a dispute about who may baptise. It takes the baptising of infants for granted and does not describe it."
+  },
+  {
+   "id": "p6",
+   "label": "Stay with the mixed church; let no one boast in men",
+   "ref": "Book III, chapters 2-4",
+   "lines": [
+    18225,
+    18308
+   ],
+   "anchor": {
+    "line": 18236,
+    "words": "Let no man glory in men"
+   },
+   "speaker": "Augustine, answering Petilian's attack on him",
+   "questions": [
+    "C14.S5",
+    "C6.S8",
+    "C6.S4"
+   ],
+   "establishes": "Augustine tells readers not to leave the church over bad members or over his own faults, to trust no man, and to keep discipline as healing chastisement, without uprooting the wheat with the tares.",
+   "limit": "Said against Donatist separation and against attacks on Augustine himself. It is not advice about leaving after abuse by a leader."
+  },
+  {
+   "id": "p7",
+   "label": "Love people while destroying errors",
+   "ref": "Book I, chapter 29",
+   "lines": [
+    15742,
+    15747
+   ],
+   "anchor": {
+    "line": 15742,
+    "words": "love men, while you destroy errors"
+   },
+   "speaker": "Augustine to his own people",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He asks his readers to preach and act with gentleness, to strive for truth without cruelty, and to pray for those they refute.",
+   "limit": "The closing words of the first book, to his own side. Elsewhere in the work he defends laws against the Donatists."
+  }
+ ]
+}

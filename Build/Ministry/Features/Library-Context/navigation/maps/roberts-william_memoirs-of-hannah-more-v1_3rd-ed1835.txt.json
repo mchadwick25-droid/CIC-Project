@@ -1,0 +1,13 @@
+{"file":"roberts-william_memoirs-of-hannah-more-v1_3rd-ed1835.txt","sha256":"7fa290e8d3f2c8c41d4adf292d2a3d04d88b2bd384c21a91d33c9115c52f6c7b","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":137636,"covered":0.851,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":47386,"ok":true},"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":12786,"ok":true}},"contents_lines":[[6352,6389]]},"sections":[
+["preface",1,"PREFACE.",192,2917,19894,1,"e4004f719eb9"],
+["part1",1,"PART I. / FROM A.D. 1745 TO A. D. 1779.",2920,9697,47386,0,"b12ba0cccfaf"],
+["part1/chapter1",2,"CHAPTER I.",2931,4463,10683,0,"51825d3a300e"],
+["part1/chapter2",2,"CHAPTER II.",4466,6933,17572,0,"403e36692b01"],
+["part1/chapter3",2,"CHAPTER III.",6936,8411,10615,0,"d7a7b45f66d7"],
+["part1/chapter4",2,"CHAPTER IV.",8414,9697,8503,0,"ce0a995dadb5"],
+["part2",1,"PART II. / FROM A. D. 1779 TO A. D. 1785.",9700,19380,69724,0,"e1ec2092594c"],
+["part2/chapter1",2,"CHAPTER I.",9711,11994,16754,0,"9c658b9e632d"],
+["part2/chapter2",2,"CHAPTER II.",11997,13757,12786,0,"c8997673fbe4"],
+["part2/chapter3",2,"CHAPTER III.",13760,17575,27591,0,"f15111d11c80"],
+["part2/chapter4",2,"CHAPTER IV.",17578,19380,12579,0,"088e766c4da4"]
+]}

@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-england-visitation-articles-injunctions/visitation-articles-and-injunctions-vol-ii-the-henrician-and",
+ "file": "church-of-england_visitation-articles-injunctions-v2-1536-1558_frere-kennedy1910.txt",
+ "title": "Church of England visitation articles and injunctions, 1536 to 1552 (Volume II, Henrician and Edwardian documents)",
+ "row_ids": [
+  "church-of-england_visitation-articles-injunctions-v2-1536-1558_frere-kennedy1910--henrician-and-edwardian-visitation-articles-and-injunctions-1536-1553"
+ ],
+ "work_lines": [
+  345,
+  16284
+ ],
+ "in_brief": "Orders and questions from Henry VIII's and Edward VI's governments and from bishops, printed by Frere and Kennedy in 1910. They show what was commanded or asked about in the Church of England, not how far people obeyed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume's Henrician and Edwardian part gathers royal injunctions, bishops' and college injunctions, and visitation articles, each a numbered set of orders or questions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "I First Royal Injunctions of Henry VIII"
+    },
+    {
+     "line": 174,
+     "words": "XXXVII Ridley's Articles for London Diocese"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Authority differs by document. Cromwell issued the 1538 royal set for the king; other sets come from bishops, such as Bonner of London in 1542.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1869,
+     "words": "the excellent -prince Henry, by the grace of God King of"
+    },
+    {
+     "line": 4137,
+     "words": "Injunctions made by the consent and authority of me, Edmund,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The documents before Mary's articles run from the royal injunctions of 1536 to Archbishop Holgate's injunctions for York Minster, given in August 1552.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "IN the name of God, Amen. In the year of our Lord God,"
+    },
+    {
+     "line": 16277,
+     "words": "Given at York the I5th day of the month of August"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1910 editors say the exact day of the 1536 injunctions is unknown. They place them after July 1536 and report that the Record Office copy gives August.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 352,
+     "words": "King's name, in 1536. The exa6t date is not known"
+    },
+    {
+     "line": 356,
+     "words": "the  copy  in  the  Record  Office  gives  August"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Audiences differ. The 1536 royal orders are laid on clergy with care of souls; the 1547 set is addressed to the king's subjects, clergy and laity alike.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 413,
+     "words": "these injunctions ensuing, to be kept and observed of the"
+    },
+    {
+     "line": 5688,
+     "words": "To all and singular his loving Subjects, as well of the Clergy"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Several sets were given at visitations. The editors say the 1547 royal injunctions were delivered in each deanery by the royal visitors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5679,
+     "words": "THESE Injunctions were administered in each deanery"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are commands and inquiries from those in authority. They show what was ordered or asked about, not how far parishes obeyed.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5691,
+     "words": "The King's most Royal Majesty, by the advice of his most"
+    },
+    {
+     "line": 11399,
+     "words": "Ridley's Articles for London Diocese."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "W. H. Frere and W. P. M. Kennedy edited the volume in 1910. Their introductions and footnotes are mixed into the pages with the old documents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "IV. H. FRERE, M.A., and W. P. M. KENNEDY, M.A."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editors name their copy-texts, often later printed collections. The royal orders of 1536 follow Burnet, those of 1538 Gee and Hardy, and those of 1547 Grafton's edition of that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 395,
+     "words": "[Transc.,  Burnet,  iv,  308.]"
+    },
+    {
+     "line": 1866,
+     "words": "[Transc.  Gee  and  Hardy,  p.  275.]"
+    },
+    {
+     "line": 5682,
+     "words": "[Transc. Grafton's Edition, 1547.]"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Most of the documents are in English. Some, such as Cranmer's injunctions for All Souls College, are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3610,
+     "words": "Injunctiones jactce Collegia"
+    },
+    {
+     "line": 3638,
+     "words": "Imprimis quum ex prescripto statutorum hujus Collegii,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The editors say the 1538 injunctions form the basis of the Edwardian and Elizabethan ones, and that the 1547 set rests on the Henrician injunctions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1864,
+     "words": "that they form the basis of the Edwardine and Elizabethan Injunctions"
+    },
+    {
+     "line": 5680,
+     "words": "They are based on the Henrician In"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editors warn that Wilkins's older collection confuses the royal injunctions of 1536 and 1538, so a date taken from it needs checking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 370,
+     "words": "as Wilkins does (Concilia, m, 813-815), leads to fatal mistakes."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Wilkins left out the 1536 order to provide a Bible in churches, following Cranmer's register. The 1910 editors hold the order genuine, since Bonner's register, Foxe and a printed copy have it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 380,
+     "words": "Wilkins,  following  Cranmer's  Register,  omits"
+    },
+    {
+     "line": 382,
+     "words": "is  no  doubt  that  this  is  a  genuine  order"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Foxe put Ridley's London visitation after November 1550. The editors place it in May 1550, citing Wriothesley's chronicle and the king's journal.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11408,
+     "words": "tion  caused  by  Foxe,  who  dates  it  after  November,  1550."
+    },
+    {
+     "line": 11410,
+     "words": "visitation  took  place  in  May."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The first royal orders, 1536",
+   "ref": "First Royal Injunctions of Henry VIII, 1536",
+   "lines": [
+    397,
+    890
+   ],
+   "anchor": {
+    "line": 512,
+    "words": "that the Bishop of Rome's usurped power and juris"
+   },
+   "speaker": "Thomas Cromwell, in the king's name",
+   "questions": [
+    "C6.S2",
+    "C8.S7",
+    "C5.S6b"
+   ],
+   "establishes": "Orders to preach against the Bishop of Rome's power, teach children the Lord's Prayer, Creed and Commandments in their own tongue, and provide Latin and English Bibles; richer absent clergy must give to the poor.",
+   "limit": "A royal command with the editors' notes mixed in. It shows what was required, not what was done. Wilkins's older printing lacks the Bible order."
+  },
+  {
+   "id": "p2",
+   "label": "Bible, sermons and images, 1538",
+   "ref": "Second Royal Injunctions of Henry VIII, 1538, items 1 to 17",
+   "lines": [
+    1868,
+    2323
+   ],
+   "anchor": {
+    "line": 1868,
+    "words": "In the name of God, Amen. By the authority and commission of"
+   },
+   "speaker": "Thomas Cromwell, as the king's vice-regent",
+   "questions": [
+    "C2.S8",
+    "C7.S4",
+    "C13.S5",
+    "C5.S6b"
+   ],
+   "establishes": "Orders on an English Bible in church, quarterly sermons, removal of abused images while others stay as books for the unlearned, parish registers, and fewer appeals to saints in processions.",
+   "limit": "A royal command of 1538, with editors' notes between the items. It allows some images and lights to remain."
+  },
+  {
+   "id": "p3",
+   "label": "Images and the English Bible under Edward",
+   "ref": "Royal Injunctions of Edward VI, 1547, items 1 to 7",
+   "lines": [
+    5704,
+    5915
+   ],
+   "anchor": {
+    "line": 5771,
+    "words": "Item, That such images as they know in any of their"
+   },
+   "speaker": "The Edwardian royal government, in the king's name",
+   "questions": [
+    "C2.S8",
+    "C13.S5",
+    "C5.S6b"
+   ],
+   "establishes": "Abused images are to be destroyed and only two altar lights kept; creed and commandments taught in English; an English Bible and Erasmus's Paraphrase set up and no licensed reader discouraged.",
+   "limit": "Official policy at the start of Edward's reign. Later documents in the same volume go further."
+  },
+  {
+   "id": "p4",
+   "label": "Holy days, quarrels and shrines",
+   "ref": "Royal Injunctions of Edward VI, 1547, items 24 to 28",
+   "lines": [
+    6222,
+    6321
+   ],
+   "anchor": {
+    "line": 6264,
+    "words": "For as much as variance and contention is a thing"
+   },
+   "speaker": "The Edwardian royal government, in the king's name",
+   "questions": [
+    "C7.S6",
+    "C7.S2",
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "How holy days are to be kept, work at harvest allowed, open quarrellers barred from communion until reconciled, and shrines and pictures of feigned miracles destroyed.",
+   "limit": "A royal order; the footnotes are the 1910 editors'. Obedience in any parish would need other evidence."
+  },
+  {
+   "id": "p5",
+   "label": "Bishop Bonner's orders for London",
+   "ref": "Bonner's Injunctions for London Diocese, 1542, items 1 to 11",
+   "lines": [
+    4137,
+    4338
+   ],
+   "anchor": {
+    "line": 4277,
+    "words": "such children of your parishioners as shall come to you for"
+   },
+   "speaker": "Edmund Bonner, bishop of London",
+   "questions": [
+    "C8.S7",
+    "C8.S4"
+   ],
+   "establishes": "Clergy must study scripture, teach children to read English, guard against secret or second unlawful marriages, reconcile quarrels, and keep alehouses closed to games during service.",
+   "limit": "One diocese in 1542. The editors quote Burnet's view that another hand probably drew them up and the king imposed them on Bonner.",
+   "read_with": "Editors' introduction, lines 4120-4135."
+  },
+  {
+   "id": "p6",
+   "label": "Altars taken down for a table",
+   "ref": "Ridley's Injunctions for London Diocese, 1550",
+   "lines": [
+    12054,
+    12285
+   ],
+   "anchor": {
+    "line": 12145,
+    "words": "Lord's board, after the form of an honest table"
+   },
+   "speaker": "Nicholas Ridley, bishop of London",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Ridley forbids mass-like gestures and altar lights, urges a table in place of altars, and forbids upholding purgatory, invocation of saints and images.",
+   "limit": "One bishop's orders for one diocese in 1550; the editors note he went beyond the rubric in places."
+  },
+  {
+   "id": "p7",
+   "label": "Preparing people and clergy in Gloucester",
+   "ref": "Hooper's Injunctions for Gloucester and Worcester, 1551-52, items 1 to 15",
+   "lines": [
+    13952,
+    14240
+   ],
+   "anchor": {
+    "line": 13961,
+    "words": "prayer, or religion unto the people necessary for salvation,"
+   },
+   "speaker": "John Hooper, bishop of Gloucester",
+   "questions": [
+    "C7.S2",
+    "C5.S6a",
+    "C12.S2"
+   ],
+   "establishes": "Doctrine must be proved from God's word, English services read so all can hear, clergy examined in Bible books, and communicants rehearse Commandments, Creed and Lord's Prayer. No one may defend transubstantiation or bodily presence.",
+   "limit": "One reforming bishop's demands. They imply what he thought was lacking, which is not a measured report."
+  },
+  {
+   "id": "p8",
+   "label": "Silencing the organ at York",
+   "ref": "Holgate's Injunctions for York Minster, 1552, items 19 to 26",
+   "lines": [
+    16153,
+    16235
+   ],
+   "anchor": {
+    "line": 16198,
+    "words": "payings of the organs,1 either at the Morning Prayer, the"
+   },
+   "speaker": "Robert Holgate, archbishop of York",
+   "questions": [
+    "C7.S4",
+    "C2.S8"
+   ],
+   "establishes": "Image tabernacles over the high altar are to be taken down and scripture painted there; organ playing at services is to cease, with the choir kept singing.",
+   "limit": "Orders for one cathedral church. The editors note the organ was back in use within thirty years."
+  }
+ ]
+}

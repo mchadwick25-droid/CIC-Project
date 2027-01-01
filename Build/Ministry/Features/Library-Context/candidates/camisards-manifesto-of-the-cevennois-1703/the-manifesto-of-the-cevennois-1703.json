@@ -1,0 +1,426 @@
+{
+ "schema_version": 1,
+ "work_key": "camisards-manifesto-of-the-cevennois-1703/the-manifesto-of-the-cevennois-1703",
+ "file": "camisards_manifesto-of-the-cevennois_1703.txt",
+ "title": "The Manifesto of the Cevennois (London, 1703)",
+ "row_ids": [
+  "camisards_manifesto-of-the-cevennois_1703--the-manifesto-of-the-cevennois-1703"
+ ],
+ "work_lines": [
+  12,
+  1186
+ ],
+ "in_brief": "An English pamphlet of 1703, translated from French, in which the Protestant people of the Cevennes justify taking up arms. It tells of persecution, appeals for help and ends with a prayer. The historian Antoine Court thought a sympathiser abroad wrote it in their name. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The pamphlet speaks as the people of the Cevennes, mostly as \"we\". The library's header for the file gives no personal author and no translator's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "People of the Cevennes have"
+    },
+    {
+     "line": 64,
+     "words": "our Fathers and wel have"
+    },
+    {
+     "line": 2,
+     "words": "no personal author named"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "The English is a translation: the pamphlet says it was done out of French. Antoine Court's history of the war prints long French extracts that match it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "Done out of French."
+    },
+    {
+     "line": 12411,
+     "words": "Nous _ voyons tous les préparaufs",
+     "file": "court-antoine_histoire-des-troubles-des-cevennes-t1-fra_1819.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The copy is a London printing, dated 1703 in the library's header. The closing imprint names a printer or seller, garbled in this uncorrected scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1185,
+     "words": "Printed and Sold by Feſeph Dewning"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1703"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "It speaks from within the rising: it tells of more than twenty years of sufferings and of Marshal Montrevel now threatening them with regular troops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 537,
+     "words": "above Twenty Mars"
+    },
+    {
+     "line": 657,
+     "words": "Twenty Years, without Power or Courage to defend"
+    },
+    {
+     "line": 732,
+     "words": "that the Mareſebal de Montrevet"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It justifies taking up arms after a party forced houses at Pont-de-Montvert to rescue prisoners facing hanging. The abbot who had seized them was killed there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 542,
+     "words": "the Abbot of Cee, who was Prior of Fe, Germain"
+    },
+    {
+     "line": 609,
+     "words": "they marched to Pont-de-Montvert"
+    },
+    {
+     "line": 627,
+     "words": "Defence ; a juſt one, if ever there was any"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A public vindication of an armed rising: history of loyalty, account of persecution, appeal for help, and a form of prayer at the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "bitants of the Cevennes to take up Arms"
+    },
+    {
+     "line": 822,
+     "words": "We therefore moſt humbly beleech all Kings"
+    },
+    {
+     "line": 939,
+     "words": "AFORM of PRAYER uſed by the Crvennair"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It opens \"My Lord\" under a damaged heading that names the Dauphin. It appeals to countrymen, to kings, princes and all Christians, and to French princes and parliaments, and hopes the Dauphin will read it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "the Dauphine"
+    },
+    {
+     "line": 822,
+     "words": "We therefore moſt humbly beleech all Kings"
+    },
+    {
+     "line": 840,
+     "words": "conjure our Princes and Parliaments"
+    },
+    {
+     "line": 855,
+     "words": "Remonſtrance fal! into the Hands of My Bord"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It gives the insurgents' case: they deny rebelling against their sovereign, call the government tyrannical and military, and claim a natural right to repel force with force.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 665,
+     "words": "This is neither the R-voie nor Rebedion of Subjects"
+    },
+    {
+     "line": 696,
+     "words": "TYRANNICAL and MILITARY Government"
+    },
+    {
+     "line": 483,
+     "words": "an unqueſtionable Ripht to oppoſe Force with Force"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It claims a faith older than the Reformation, saying the country was once filled with Waldensians and Albigensians of the same religion. This is the pamphlet's account of their past.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "filled with the Vaudozs and the Albigenſes"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The paragraph before the prayer calls the Cevennois \"these men\" and urges the Allies to protect them. It may have been added by another hand for English readers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 888,
+     "words": "This is the true, bur deplcrable Caſe of the poor"
+    },
+    {
+     "line": 899,
+     "words": "honourable, for the Allies in War with France, to give"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is uncorrected and damaged, with marginal notes run into the lines and some numbers unreadable. Check any wording or figure against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "Suſſerinps and cruel Perlecurions of 4 Years"
+    },
+    {
+     "line": 446,
+     "words": "here they ſuffered taken and lent to the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "It treats the repeal of Henry IV's Edict of Nantes, which it dates 1599, as a sacred promise broken, and names Louis XIV as having confirmed the edict himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 281,
+     "words": "Edict of Nantes was publickly repealed"
+    },
+    {
+     "line": 287,
+     "words": "Henry the Great, in the Year 1599"
+    },
+    {
+     "line": 420,
+     "words": "by Lewis XIV. himself"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Antoine Court says the manifesto was printed in Holland under the Camisards' name. Its author was not surely known, but nobody doubted, he says, that it came from a zealous supporter abroad.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12443,
+     "words": "fut le manifeste : imprimé en",
+     "file": "court-antoine_histoire-des-troubles-des-cevennes-t1-fra_1819.txt"
+    },
+    {
+     "line": 12452,
+     "words": "On ne connut point d’une manière",
+     "file": "court-antoine_histoire-des-troubles-des-cevennes-t1-fra_1819.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Court, who prints much of the manifesto, says its author tells the first events of the rising with much inaccuracy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12371,
+     "words": "Après que l'auteur a raconté avec",
+     "file": "court-antoine_histoire-des-troubles-des-cevennes-t1-fra_1819.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the whole pamphlet and its header, and Court's history volume 1, lines 11950-12470, for the name of a writer or translator"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Loyalty to the kings under Louis XIII and Louis XIV",
+   "ref": "Opening",
+   "lines": [
+    40,
+    167
+   ],
+   "anchor": {
+    "line": 84,
+    "words": "In the Year 1632. the Duke of Montmorancy"
+   },
+   "speaker": "The people of the Cevennes, as the pamphlet presents them",
+   "questions": [],
+   "establishes": "They say their fathers refused to join the Duke of Montmorency in 1632 and the Prince of Condé in 1651, and that in 1651 the Protestants saved the crown.",
+   "limit": "A self-presentation meant to clear the authors of rebellion; their reading of those wars."
+  },
+  {
+   "id": "p2",
+   "label": "The soldiers' violence to force conversion",
+   "ref": "Account of the dragonnades",
+   "lines": [
+    168,
+    278
+   ],
+   "anchor": {
+    "line": 205,
+    "words": "nor Cruelty which they practiſed not upon us, to force"
+   },
+   "speaker": "The people of the Cevennes, as the pamphlet presents them",
+   "questions": [
+    "C9.S1",
+    "C9.S5"
+   ],
+   "establishes": "A list of the tortures, assaults on women and denial of burial by which, they say, soldiers urged on by priests tried to make them abjure.",
+   "limit": "An account written to justify arms. It speaks for the victims, and offers no separate proof of single atrocities beyond pointing to other published accounts."
+  },
+  {
+   "id": "p3",
+   "label": "Repeal of the Edict of Nantes, flight, galleys, exile",
+   "ref": "After the Edict's four characters",
+   "lines": [
+    426,
+    478
+   ],
+   "anchor": {
+    "line": 427,
+    "words": "aſter the Cruelties they exerciſed upon us"
+   },
+   "speaker": "The people of the Cevennes, as the pamphlet presents them",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "They say churches were demolished and ministers banished; fugitives were caught, sent to the galleys, imprisoned or shipped to America, with many lost at sea.",
+   "limit": "The insurgents' side of the story. Marginal notes on the galleys are mixed into the lines of the scan and are hard to read."
+  },
+  {
+   "id": "p4",
+   "label": "Night assemblies led by unlearned preachers",
+   "ref": "Before the first fighting",
+   "lines": [
+    486,
+    535
+   ],
+   "anchor": {
+    "line": 495,
+    "words": "ing or Study, as were the Apoſtles of Chriſt"
+   },
+   "speaker": "The people of the Cevennes, as the pamphlet presents them",
+   "questions": [
+    "C6.S1",
+    "C7.S4"
+   ],
+   "establishes": "They say plain men without learning began preaching. Unarmed night assemblies read Scripture and prayed for the king, until troops ambushed people going home.",
+   "limit": "The insurgents' picture of their own worship as quiet and loyal."
+  },
+  {
+   "id": "p5",
+   "label": "Pont-de-Montvert and the first fighting",
+   "ref": "The first defence",
+   "lines": [
+    536,
+    628
+   ],
+   "anchor": {
+    "line": 542,
+    "words": "the Abbot of Cee, who was Prior of Fe, Germain"
+   },
+   "speaker": "The people of the Cevennes, as the pamphlet presents them",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "An abbot has worshippers hanged or seized; those who escaped go to free the rest, and he is killed leaping from a window. They then beat a regiment and call this their first defence.",
+   "limit": "One side's account of a killing and a battle, told to justify both. Antoine Court calls the manifesto's story of these beginnings inaccurate."
+  },
+  {
+   "id": "p6",
+   "label": "Why they will not lay down arms",
+   "ref": "Declaration and appeals",
+   "lines": [
+    665,
+    885
+   ],
+   "anchor": {
+    "line": 776,
+    "words": "And therefore we will not lay down our Arms, till"
+   },
+   "speaker": "The people of the Cevennes, as the pamphlet presents them",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "They claim nature's right to repel force, promise just reprisals on persecutors but no harm to others, set terms for disarming, pray for their enemies' pardon, and ask outside help.",
+   "limit": "A political declaration and appeal for foreign and French support. It shows how the rising was defended in print, not how fighters behaved."
+  },
+  {
+   "id": "p7",
+   "label": "The assemblies' form of prayer",
+   "ref": "Closing prayer",
+   "lines": [
+    939,
+    1183
+   ],
+   "anchor": {
+    "line": 1035,
+    "words": "other Mediator, no other Interceſſor, no other Patron"
+   },
+   "speaker": "A prayer the pamphlet says their assemblies use",
+   "questions": [
+    "C6.S4",
+    "C7.S3",
+    "C13.S5",
+    "C5.S1"
+   ],
+   "establishes": "The prayer confesses sin, pleads for deliverance, names Christ the only mediator and his blood the only purgatory, refuses to add to God's word, and prays for persecutors.",
+   "limit": "The pamphlet says the assemblies use it. That is the printed pamphlet's word, and Court thought the pamphlet itself came from a supporter abroad."
+  }
+ ]
+}

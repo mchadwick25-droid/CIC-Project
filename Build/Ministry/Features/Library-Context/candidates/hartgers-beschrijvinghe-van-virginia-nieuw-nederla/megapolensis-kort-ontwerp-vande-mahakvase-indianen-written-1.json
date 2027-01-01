@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "hartgers-beschrijvinghe-van-virginia-nieuw-nederla/megapolensis-kort-ontwerp-vande-mahakvase-indianen-written-1",
+ "file": "hartgers_beschrijvinghe-van-virginia-nieuw-nederlandt-with-megapolensis-nld_1651.txt",
+ "title": "Megapolensis's short account of the Mohawks (written 1644, printed by Hartgers 1651)",
+ "row_ids": [
+  "hartgers_beschrijvinghe-van-virginia-nieuw-nederlandt-with-megapolensis-nld_1651--kort-ontwerp-vande-mahakvase-indianen"
+ ],
+ "work_lines": [
+  2469,
+  2884
+ ],
+ "in_brief": "A Dutch minister in New Netherland describes the country and the Mohawks in 1644: their dress, customs, religion and government, and his struggle to learn their language so that he could preach to them. It is an outsider's account, often harsh. This Dutch scan is poor; a 1909 English translation is held.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The account is headed as the work of Johannes Megapolensis the younger, preacher there in New Netherland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2475,
+     "words": "Door  Johamem  Me^aplenfem  Juniorem"
+    },
+    {
+     "line": 2477,
+     "words": "Predikant  aldaer"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1909 editor says Kiliaen van Rensselaer sent him, a minister from North Holland, to his colony of Rensselaerswyck, where he arrived in August 1642 with his family.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7877,
+     "words": "Rensselaer  selected  the  writer",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    },
+    {
+     "line": 7887,
+     "words": "He  had  preached  thirteen  years  in  North",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    },
+    {
+     "line": 7892,
+     "words": "Orange  August  13,  1642.",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The heading says it was written in 1644. The 1909 editor gives the title of a 1644 printing, which says it was sent from New Netherland on 26 August 1644.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2475,
+     "words": "ven  in  't  Jaer  1644"
+    },
+    {
+     "line": 7927,
+     "words": "26  Augusti  1644  opgesonden  uyt",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Van der Donck, as the 1909 editor quotes him, says it came from letters the author wrote to friends, printed without his consent, as the author had told him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7917,
+     "words": "which  he  has  written  to  his  friends,  which  were  printed",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The 1909 editor reports a pamphlet printed at Alkmaar in 1644, of which only one copy, at Ghent, appeared to exist. The account was chiefly known through Hartgers's reprint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7924,
+     "words": "at  Alkmaar  in  1644  a  pamphlet",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    },
+    {
+     "line": 7933,
+     "words": "Of  this  tract  only  one  copy  appears  to  exist",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a short descriptive account. After the country, it turns to the native peoples: their stature, dress, manners, religion and government.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2473,
+     "words": "haer  Landt,  Stature ,  Dracht ,  Manieren  en  Magiftraten"
+    },
+    {
+     "line": 8391,
+     "words": "They  are  entire  strangers  to  all  religion",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    },
+    {
+     "line": 8484,
+     "words": "The  government  among  them  consists  of  the  oldest",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks as a Christian minister among Dutch colonists. He sets aside the colony's Christians and says his design is to describe the Indians only.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8148,
+     "words": "Christians — at  least  so  called",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    },
+    {
+     "line": 2477,
+     "words": "Predikant  aldaer"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He passes harsh judgments: in the English translation he calls the Mohawks very stupid as language informants, and slovenly and dirty. Read these as his judgments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8171,
+     "words": "but  as  they  are  very  stupid",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    },
+    {
+     "line": 8310,
+     "words": "They  are  very  slovenly  and  dirty",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He renders both Otskon and Othkon as 'Devil', yet explains that Mohawks calling themselves Othkon mean superior people. Handle his 'Devil' with care.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8340,
+     "words": "by  which  they  mean",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    },
+    {
+     "line": 8395,
+     "words": "They  worship  and  present  offerings  to  the  Devil",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It is written in Dutch and quotes Mohawk words and sentences. The writer says he is making a vocabulary of the Mohawk language and finds it very hard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2634,
+     "words": "©ocabulaer  banbe  Mahakuwaefche"
+    },
+    {
+     "line": 2817,
+     "words": "icïi  !jaer  fpjaeeïi  faï  honnen"
+    },
+    {
+     "line": 8164,
+     "words": "This  nation  has  a  very  difficult  language",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Hartgers's Amsterdam volume of 1651, mostly in black-letter type that the scan reads badly. The held English translation of 1909 was revised from Hartgers's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Poor OCR: a second witness only"
+    },
+    {
+     "line": 7947,
+     "words": "from  the  text  of  Hartgers,  by  Professor",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The 1909 editor says David Pietersen de Vries borrowed whole pages from this account. Where they share borrowed matter, they are not separate witnesses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7920,
+     "words": "thought  so  well  of",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    },
+    {
+     "line": 7921,
+     "words": "the  tract  that  he  borrowed  whole  pages  from  it",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The writer says a captured Jesuit was released and sent to France. The 1909 editor identifies the man as Father Isaac Jogues.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2713,
+     "words": "De  giefutit  (Dien  De  linchec  Duum"
+    },
+    {
+     "line": 8322,
+     "words": "The  Jesuit  whose  life  was  spared  was",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The 1909 editor says he began preaching to the Indians in 1643. In the 1644 account he says he intends in time to preach to them in their own country, once he knows their language.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7906,
+     "words": "He  began  preaching  to  the  Indians  in",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    },
+    {
+     "line": 8427,
+     "words": "that  I  intend  in  process  of  time  to  preach  the",
+     "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "a reason for writing stated by the author: the opening of the account, lines 2469-2500, its end, lines 2861-2884, and the 1909 editor's introduction, Jameson lines 7862-7962"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A minister struggles to learn Mohawk",
+   "ref": "On the peoples and their languages",
+   "lines": [
+    2619,
+    2648
+   ],
+   "anchor": {
+    "line": 2634,
+    "words": "©ocabulaer  banbe  Mahakuwaefche"
+   },
+   "speaker": "Megapolensis",
+   "questions": [],
+   "establishes": "He means in time to speak and preach in Mohawk, is compiling a word list, and cannot sort out tenses and persons from what informants tell him, with nobody able to help.",
+   "limit": "One newcomer's report on his own learning. The black-letter scan is badly damaged; read it beside the 1909 translation, Jameson lines 8153-8190.",
+   "read_with": "Jameson 1909 translation, lines 8153-8190"
+  },
+  {
+   "id": "p2",
+   "label": "Mohawk religion as the minister understood it",
+   "ref": "On their religion",
+   "lines": [
+    2786,
+    2808
+   ],
+   "anchor": {
+    "line": 2786,
+    "words": "bennen  gant^bccbjeemt  ban  alle"
+   },
+   "speaker": "Megapolensis, quoting Mohawk prayers",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "He says they have no religion, then describes a being held in God's place, offerings, a prayer to Aireskuoni confessing captives left uneaten, thanks for a cool wind, and their explanation of pain.",
+   "limit": "An outside Christian's account; naming their being the Devil is his. The longer prayer comes only in his Dutch rendering. Read with the translation, Jameson lines 8388-8413.",
+   "read_with": "Jameson 1909 translation, lines 8388-8413"
+  },
+  {
+   "id": "p3",
+   "label": "Mohawks ask why Christians do what the sermon forbids",
+   "ref": "On his preaching",
+   "lines": [
+    2807,
+    2823
+   ],
+   "anchor": {
+    "line": 2813,
+    "words": "Cö?iflenen  Dan  bermane"
+   },
+   "speaker": "Megapolensis, reporting what Mohawk listeners said",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "Some laugh at prayer; some are astonished. A few attend sermons, smoking, and ask what he wants. They approve his teaching Christians, but ask why so many Christians do what he forbids.",
+   "limit": "The listeners' words reach us only through the preacher. It shows what he met in one colony, not Mohawk opinion as a whole.",
+   "read_with": "Jameson 1909 translation, lines 8412-8441"
+  },
+  {
+   "id": "p4",
+   "label": "Government, gifts, and fewer murders than among Christians",
+   "ref": "On their government",
+   "lines": [
+    2861,
+    2881
+   ],
+   "anchor": {
+    "line": 2875,
+    "words": "öalf  foo  beeï  fcöeïmecpe"
+   },
+   "speaker": "Megapolensis",
+   "questions": [],
+   "establishes": "He says chiefs are generally the poorest because they must give, murder is avenged until settled by presents, and, without laws or punishments, there are not half as many villainies and murders as among Christians.",
+   "limit": "His comparison is an impression, set against murders at home despite severe laws; it is not a count. The same account describes great cruelty to war captives.",
+   "read_with": "Jameson 1909 translation, lines 8481-8521"
+  }
+ ]
+}

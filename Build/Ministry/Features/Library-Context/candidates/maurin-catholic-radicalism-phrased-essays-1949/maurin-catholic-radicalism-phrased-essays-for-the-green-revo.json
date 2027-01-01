@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "maurin-catholic-radicalism-phrased-essays-1949/maurin-catholic-radicalism-phrased-essays-for-the-green-revo",
+ "file": "maurin_catholic-radicalism-phrased-essays_1949.txt",
+ "title": "Catholic Radicalism: Peter Maurin's Easy Essays",
+ "row_ids": [
+  "maurin_catholic-radicalism-phrased-essays_1949--maurin-catholic-radicalism-phrased-essays-for-the-green"
+ ],
+ "work_lines": [
+  12,
+  25318
+ ],
+ "in_brief": "Peter Maurin's short essays from the Catholic Worker, published in book form in 1949 soon after his death, with Dorothy Day's introduction. They argue for works of mercy at personal sacrifice, houses of hospitality and farming communes, and against lending at interest and production for profit.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book gathers short essays set in brief phrased lines, first printed in the Catholic Worker, followed by interviews and radio questions with Maurin's answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "The essays in this book appeared in the CATHOLIC WORKER"
+    },
+    {
+     "line": 23444,
+     "words": "FOUR INTERVIEWS WITH"
+    },
+    {
+     "line": 24049,
+     "words": "PETER MAURIN ON THE AIR"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The essays are Peter Maurin's. Dorothy Day says they were his only original writings, though he also summarized hundreds of books for his students.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 290,
+     "words": "meant thousands of pages of phrased paragraphs, these essays"
+    },
+    {
+     "line": 291,
+     "words": "were his only original writings"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Day records Maurin's own account: born at Oultet in Languedoc, raised a peasant, five years teaching for the Christian Brothers, and in the United States from 1911.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "Where was he born? In the little town of Oultet"
+    },
+    {
+     "line": 183,
+     "words": "this country in 1911"
+    },
+    {
+     "line": 99,
+     "words": "myself taught school for the Christian Brothers"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "David Mason's foreword says the first six books follow the paper from May 1933 to December 1942. The volume is a first edition of August 1949.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 328,
+     "words": "during the first ten years of its publication"
+    },
+    {
+     "line": 336,
+     "words": "March 1941 to December 1942."
+    },
+    {
+     "line": 48,
+     "words": "First Edition August 1949"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Day says she met Maurin in December 1932 and that he urged her to start the Catholic Worker in 1933, where these essays were then used.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "I first met Peter in December, 1932"
+    },
+    {
+     "line": 197,
+     "words": "worker, which he urged me to start in 1933."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Maurin had died on 15 May 1949. Day's introduction, dated 29 June 1949, says they had hoped he would hold the book before he died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "May 15th, 1949"
+    },
+    {
+     "line": 310,
+     "words": "he could hold his work in his hands"
+    },
+    {
+     "line": 321,
+     "words": "June 29, 1949."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "One early essay was an address to unemployed people in September 1933, printed so that it could be sent to the American bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1086,
+     "words": "An address by Peter Maurin to the unemployed"
+    },
+    {
+     "line": 1089,
+     "words": "it might be sent to all the Bishops"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Maurin points to Catholic social teaching, especially the encyclicals of Leo XIII and Pius XI, as the guide for rebuilding society.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24149,
+     "words": "We will find them in the social teachings of the Catholic"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Day names Kropotkin, Eric Gill, Penty, Harold Robbins, Belloc and Chesterton as influences on him, and says he preferred the word anarchist to socialist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "Peter was influenced in his reading by Kropotkin and Eric"
+    },
+    {
+     "line": 253,
+     "words": "He preferred the word anarchist"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The book is in English. Maurin, born in France, told Day that his parents could not speak French, only a dialect like Catalan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "and father could not speak French"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Mason left out composite essays and some repeated paragraphs, marking omitted paragraphs with a figure and asterisks and listing where each can be found.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 373,
+     "words": "It has been necessary to omit from this collection some essays"
+    },
+    {
+     "line": 24212,
+     "words": "In order to avoid unnecessary repetition"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The essays often quote other writers inside Maurin's lines. A sentence attributed there to another author is Maurin's report of it.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 792,
+     "words": "ETHICS AND ECONOMICS"
+    },
+    {
+     "line": 796,
+     "words": "Lincoln Steffens says:"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is uncorrected scan text of the Catholic Worker's printing, with broken headings and stray characters, so wording should be checked against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 886,
+     "words": "CREA TING PROBLEMS"
+    },
+    {
+     "line": 923,
+     "words": "WHEN CIVILIZA TION DEC A YS"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The essays press for works of mercy at personal sacrifice, houses of hospitality and farming communes, and attack lending at interest and production for profit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7737,
+     "words": "To feed the hungry"
+    },
+    {
+     "line": 1236,
+     "words": "We need Houses of Hospitality"
+    },
+    {
+     "line": 6447,
+     "words": "Farming Communes"
+    },
+    {
+     "line": 1861,
+     "words": "and the Fathers of the Church"
+    },
+    {
+     "line": 1915,
+     "words": "to produce for profits"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "for any statement of doubt about which essays are Maurin's: introduction and foreword, lines 53-409"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Day sets out Maurin's programme",
+   "ref": "Introduction",
+   "lines": [
+    199,
+    317
+   ],
+   "anchor": {
+    "line": 231,
+    "words": "Alleviation oj the immediate needs"
+   },
+   "speaker": "Dorothy Day",
+   "questions": [
+    "C10.S4",
+    "C9.S4"
+   ],
+   "establishes": "His programme: mercy through voluntary poverty, discussion, parish houses of hospitality and farming communes. Day adds that he was a pacifist who said he would resist compulsory military training.",
+   "limit": "Day's account, written weeks after his death by his co-worker. It describes aims and reports some results in her own estimate."
+  },
+  {
+   "id": "p2",
+   "label": "Houses of hospitality",
+   "ref": "To the Bishops of the U.S.",
+   "lines": [
+    1082,
+    1392
+   ],
+   "anchor": {
+    "line": 1094,
+    "words": "The Duty of Hospitality"
+   },
+   "speaker": "Peter Maurin",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He calls the poor ambassadors of God, says tax-funded lodging is no true hospitality, and asks bishops for parish houses, citing early hospices.",
+   "limit": "A 1933 appeal. Its history of hospices and the Council of Carthage rests on his quoting a Catholic encyclopedia."
+  },
+  {
+   "id": "p3",
+   "label": "Usury and the money economy",
+   "ref": "Is Inflation Inevitable?",
+   "lines": [
+    1853,
+    2116
+   ],
+   "anchor": {
+    "line": 1861,
+    "words": "and the Fathers of the Church"
+   },
+   "speaker": "Peter Maurin",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "He says prophets and Fathers forbade interest, blames debt and depression on Calvin's legalizing it, and proposes outlawing interest while debtors repay one percent yearly.",
+   "limit": "His polemical argument from the 1930s. It asserts the history and does not show sources."
+  },
+  {
+   "id": "p4",
+   "label": "Feeding the poor and giving",
+   "ref": "Why Not Be a Beggar?",
+   "lines": [
+    7727,
+    7826
+   ],
+   "anchor": {
+    "line": 7737,
+    "words": "To feed the hungry"
+   },
+   "speaker": "Peter Maurin",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "God wants the needy fed and sheltered at personal sacrifice, and gifts to the poor go with the giver at death. Giving also helps business.",
+   "limit": "A short exhortation, not a rule of giving."
+  },
+  {
+   "id": "p5",
+   "label": "How churches should be built",
+   "ref": "Building Churches",
+   "lines": [
+    2642,
+    2794
+   ],
+   "anchor": {
+    "line": 2743,
+    "words": "Churches ought to be built"
+   },
+   "speaker": "Peter Maurin",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "He holds that churches should be built with donated money, materials and labour, not loans, and praises Chartres as the expression of a united people.",
+   "limit": "His ideal for his own day; the picture of medieval Chartres is his reading of it."
+  },
+  {
+   "id": "p6",
+   "label": "On the Jews",
+   "ref": "Let's Keep the Jews for Christ's Sake",
+   "lines": [
+    16872,
+    17162
+   ],
+   "anchor": {
+    "line": 17012,
+    "words": "The Jews were the chosen"
+   },
+   "speaker": "Peter Maurin",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He calls the Jews still God's chosen people, rejects unchristian treatment of them and Nazi racialism, and says America can shelter persecuted Jews.",
+   "limit": "A Catholic layman of 1939-41, generalizing; he denies Jews are a nation, race or religion and praises efforts to convert them. His papal history is his claim."
+  },
+  {
+   "id": "p7",
+   "label": "War and conscientious refusal",
+   "ref": "Peace Preparedness",
+   "lines": [
+    14949,
+    15133
+   ],
+   "anchor": {
+    "line": 15087,
+    "words": "Archbishop McNicholas says:"
+   },
+   "speaker": "Peter Maurin, quoting Archbishop McNicholas",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He argues that preparing for war brought war, and ends by quoting McNicholas asking whether American Christians will form a league of conscientious non-combatants.",
+   "limit": "Comment on the politics of 1938. The closing question is McNicholas's, as Maurin quotes him."
+  },
+  {
+   "id": "p8",
+   "label": "Ownership as stewardship",
+   "ref": "Peter Maurin on the Air",
+   "lines": [
+    24049,
+    24204
+   ],
+   "anchor": {
+    "line": 24085,
+    "words": "all wealth belongs to God"
+   },
+   "speaker": "Peter Maurin, answering radio questions",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He answers that all wealth belongs to God, owners are trustees for God's children, and workers and employers each have duties to the common good.",
+   "limit": "A 1937 broadcast interview as printed in the paper. It states principles, not results."
+  }
+ ]
+}

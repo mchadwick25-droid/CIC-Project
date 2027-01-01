@@ -1,0 +1,483 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/excerpts-of-theodotus",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Excerpts of Theodotus, or Selections from the Prophetic Scriptures",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--excerpts-of-theodotus",
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--excerpts-of-theodotus-2"
+ ],
+ "work_lines": [
+  3846,
+  4616
+ ],
+ "in_brief": "A string of short numbered notes on Scripture, baptism, fasting, knowledge and angels, printed here under Theodotus's name. Who made it is disputed: this volume's American editor rejects Clement of Alexandria, while other held works count it as Clement's. It is distinct from the Epitomes of Theodotus.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The American editor suggests the compiler was perhaps a Montanist with links to the Alexandrian school, and says which Theodotus, if any, is hard to tell.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3816,
+     "words": "of a Montanist, perhaps"
+    },
+    {
+     "line": 3818,
+     "words": "three or four named Theodotus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The American editor reports that Dupin appears to think Clement may have compiled it; the editor himself thinks it a corrupt or forged work borrowing Clement's name.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3821,
+     "words": "appears to think Clement may"
+    },
+    {
+     "line": 3826,
+     "words": "alike corrupt or forged documents"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The editor says the mention of \"our Pantænus\" is the only ground for linking the collection with Clement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3814,
+     "words": "The reference to “our Pantænus” gives"
+    },
+    {
+     "line": 4508,
+     "words": "Our Pantænus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a set of short numbered notes. Some later ones comment verse by verse on a psalm about the heavens declaring God's glory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3860,
+     "words": "I.  Those around"
+    },
+    {
+     "line": 4435,
+     "words": "The heavens declare the glory of"
+    },
+    {
+     "line": 4446,
+     "words": "considering the covenants the glory of God"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The notes praise the \"Gnostic\" as a believer whose life is pure and who joins knowledge to faith, while criticising some who call themselves Gnostics as envious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4225,
+     "words": "There are those calling themselves"
+    },
+    {
+     "line": 4239,
+     "words": "is no believing without elementary instruction"
+    },
+    {
+     "line": 4255,
+     "words": "The life of the Gnostic rule"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The text quotes or cites a Revelation of Peter, a \"Preaching\" of Peter and Enoch, alongside the Bible.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4351,
+     "words": "Wherefore also Peter, in the Revelation"
+    },
+    {
+     "line": 4575,
+     "words": "Saviour Himself is called Law and Word, as Peter"
+    },
+    {
+     "line": 4479,
+     "words": "And already Enoch"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "It argues against Tatian's reading of \"Let there be light\" and reports sayings of others, among them Heraclius, Hermogenes and Pantænus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4329,
+     "words": "Against Tatian"
+    },
+    {
+     "line": 4143,
+     "words": "But some, as Heraclius says"
+    },
+    {
+     "line": 4505,
+     "words": "Some say that He deposited the Lord’s body"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Some statements report another person's view, such as \"an ancient said\" or \"he said\", so not every sentence is the compiler's own teaching.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4422,
+     "words": "ancient said that the embryo is a living thing"
+    },
+    {
+     "line": 4337,
+     "words": "XXXIX.  And he said, too"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor warns that disjointed and contradictory fragments seem mixed into the collection as it is usually printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3819,
+     "words": "disjointed and contradictory"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The notes on the translation quote Greek readings and a Latin translator, so the text behind this English version is Greek.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4056,
+     "words": "The reading is"
+    },
+    {
+     "line": 4060,
+     "words": "and the Latin translator"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "William Wilson translated it for Ante-Nicene Fathers volume 8. The American editor added the title and says the extracts are somewhat abridged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3798,
+     "words": "Translated by the Rev. William Wilson"
+    },
+    {
+     "line": 3847,
+     "words": "I have prefixed this"
+    },
+    {
+     "line": 3849,
+     "words": "are themselves somewhat abridged"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "A note says these extracts, commonly called the Eclogues, lack certain passages that may have been interpolations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3855,
+     "words": "extracts commonly called the Eclogues"
+    },
+    {
+     "line": 3856,
+     "words": "they do not contain certain passages"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The introduction to Clement in Ante-Nicene Fathers volume 2 lists The Selections from the Prophetic Scriptures among Clement's own works, like his Hypotyposes in character.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 15030,
+     "words": "Of other numerous works of Clement"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 15035,
+     "words": "The Selections from the Prophetic Scriptures"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "Harnack in 1904 says Clement's authorship cannot be proved with certainty, but nothing speaks against it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1403,
+     "words": "Ursprung  dieser  Exzerpte"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1404,
+     "words": "nichts  spricht  gegen  denselben"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Harnack in 1904 favours the view that these notes are Clement's preparatory extracts for a book he never published, perhaps because he died.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1415,
+     "words": "erhaltenen  drei  Stücken  Vorarbeiten"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1419,
+     "words": "der  Tod  ihm  die  Ausarbeitung  verwehrt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "A separate work has a similar title: Epitomes of the Writings of Theodotus. The Clement volume calls it most likely abridged extracts made by Clement for his own use, giving insight into Gnosticism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 15057,
+     "words": "Preserved among Clement’s works is a fragment"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 15058,
+     "words": "Epitomes of the Writings of Theodotus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "editor's introductory notice (lines 3805-3841) and the notes on the text (3847-3857); the notice only calls the heresies it illustrates second-century (3834)"
+  },
+  {
+   "field": "audience",
+   "looked_in": "editor's introductory notice (lines 3805-3841) and the text's sections on writing and teaching (4189-4254)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Baptism as new birth by water and Spirit",
+   "ref": "sections VII-VIII",
+   "lines": [
+    3926,
+    3948
+   ],
+   "anchor": {
+    "line": 3927,
+    "words": "Now, regeneration is by water and spirit"
+   },
+   "speaker": "Unnamed compiler",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Rebirth is by water and Spirit. The Saviour, needing no baptism, was baptised to consecrate the water. Earthly water cleanses the body; the Spirit cleanses the unseen part.",
+   "limit": "One collection of disputed authorship. It gives a theology of baptism, not a description of the rite."
+  },
+  {
+   "id": "p2",
+   "label": "Why the righteous suffer",
+   "ref": "sections IX-XI",
+   "lines": [
+    3949,
+    3980
+   ],
+   "anchor": {
+    "line": 3955,
+    "words": "then, the affliction is sent in the person of a righteous man"
+   },
+   "speaker": "Unnamed compiler",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "God mixes fear with goodness like a physician. A righteous person's affliction may rebuke past sin, guard against future sin or serve as an example.",
+   "limit": "A compiler's explanation in one disputed collection. The report that the ancients welcomed bodily suffering is its own claim."
+  },
+  {
+   "id": "p3",
+   "label": "Fasting and prayer",
+   "ref": "sections XIV-XV",
+   "lines": [
+    4019,
+    4037
+   ],
+   "anchor": {
+    "line": 4019,
+    "words": "XIV.  Fasting, according to the signification"
+   },
+   "speaker": "Unnamed compiler",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Food makes no one more or less righteous; fasting is read as fasting from worldly things. Prayer is called stronger than faith in casting out a demon.",
+   "limit": "An allegorical reading in one disputed collection. It explains what fasting means; it is not evidence of when or how often people fasted."
+  },
+  {
+   "id": "p4",
+   "label": "God beyond conception, and free choice with grace",
+   "ref": "sections XXI-XXII",
+   "lines": [
+    4104,
+    4120
+   ],
+   "anchor": {
+    "line": 4111,
+    "words": "XXII.  Since the movement of the soul is"
+   },
+   "speaker": "Unnamed compiler",
+   "questions": [
+    "C4.S1",
+    "C4.S3",
+    "C2.S6"
+   ],
+   "establishes": "No conception matches God's worth. The soul moves itself; grace asks its willingness, and the Lord gives the good it wishes for.",
+   "limit": "Brief statements in a collection of uncertain authorship, not a developed doctrine of grace."
+  },
+  {
+   "id": "p5",
+   "label": "Why the elders did not write",
+   "ref": "section XXVII",
+   "lines": [
+    4189,
+    4224
+   ],
+   "anchor": {
+    "line": 4189,
+    "words": "Now the more ancient men"
+   },
+   "speaker": "Unnamed compiler",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The elders taught by voice and left writing to others; books confirm oral teaching for later readers and reach only those able to understand.",
+   "limit": "One writer's reflection on handing down teaching. It speaks of the elders in general terms."
+  },
+  {
+   "id": "p6",
+   "label": "Searching the parables of Scripture",
+   "ref": "section XXXII",
+   "lines": [
+    4269,
+    4283
+   ],
+   "anchor": {
+    "line": 4269,
+    "words": "XXXII.  Pythagoras thought"
+   },
+   "speaker": "Unnamed compiler",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Scripture speaks in parables, so its words must be searched carefully until the hidden meaning comes to light; this knowledge is called divine wisdom.",
+   "limit": "One collection's approach to reading, tied to its praise of knowledge (gnosis); it is not evidence of how believers in general read."
+  },
+  {
+   "id": "p7",
+   "label": "Exposed and aborted infants, and the unborn soul",
+   "ref": "sections XLI-L",
+   "lines": [
+    4347,
+    4434
+   ],
+   "anchor": {
+    "line": 4347,
+    "words": "Scripture says that infants which are"
+   },
+   "speaker": "Unnamed compiler, citing Peter's Revelation and an ancient",
+   "questions": [
+    "C8.S5",
+    "C3.S7",
+    "C13.S4"
+   ],
+   "establishes": "Exposed infants are given to a guardian angel who rears them. Peter's Apocalypse is cited for \"abortive infants\" sharing \"the better fate\", others gaining salvation only. An unnamed ancient calls the embryo living.",
+   "limit": "Rests on what the compiler calls Scripture, a Revelation of Peter and an unnamed ancient. Sections XLII to XLVII turn to other matters. The infants meant are exposed or aborted ones."
+  },
+  {
+   "id": "p8",
+   "label": "Rising to the angelic state",
+   "ref": "section LVII",
+   "lines": [
+    4546,
+    4572
+   ],
+   "anchor": {
+    "line": 4564,
+    "words": "is named,” are those from among"
+   },
+   "speaker": "Unnamed compiler",
+   "questions": [
+    "C3.S6",
+    "C13.S4"
+   ],
+   "establishes": "Humans made perfect rise toward the first-created angels, being taught a thousand years and then teaching others who follow.",
+   "limit": "A speculative account in one disputed collection; part of the passage gives no sure sense, the translator notes."
+  }
+ ]
+}

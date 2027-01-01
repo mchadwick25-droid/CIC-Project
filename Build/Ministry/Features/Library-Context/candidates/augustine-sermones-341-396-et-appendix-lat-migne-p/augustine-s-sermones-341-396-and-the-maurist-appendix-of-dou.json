@@ -1,0 +1,481 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-sermones-341-396-et-appendix-lat-migne-p/augustine-s-sermones-341-396-and-the-maurist-appendix-of-dou",
+ "file": "augustine_sermones-341-396-et-appendix-lat_migne-pl39.txt",
+ "title": "Augustine's Sermons 341-396, with the Appendix of doubtful sermons",
+ "row_ids": [
+  "augustine_sermones-341-396-et-appendix-lat_migne-pl39--augustine-s-sermones-341-396-and-the-maurist-appendix-of"
+ ],
+ "work_lines": [
+  227,
+  72546
+ ],
+ "in_brief": "Latin sermons in the Maurist edition of Augustine, on many subjects, with excerpts and a large Appendix of falsely ascribed sermons. From Sermon 364 the editors head a doubtful class, though they defend some sermons in it. Check each sermon's status before quoting it as Augustine's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Maurist edition prints Sermons 341 to 363 as Augustine's own sermons to the people, in its fourth class, on various subjects. He is titled bishop of Hippo.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "HIPPONENSIS EPISCOPI"
+    },
+    {
+     "line": 224,
+     "words": "CLASSIS IV. DE DIVERSIS."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "From Sermon 364 the editors head a class of doubtful sermons. They say those that seemed to reflect Augustine less are printed in smaller type.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10365,
+     "words": "Quos inter qui visi sunt minus referre Augustinum"
+    },
+    {
+     "line": 10370,
+     "words": "SERMO CCCLX1V"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The long Appendix holds sermons the edition calls supposititious, or falsely ascribed. Do not quote one as Augustine's without checking its status. Some are sermons of Caesarius of Arles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17571,
+     "words": "SERMONES SUPPOSITITIOS"
+    },
+    {
+     "line": 17581,
+     "words": "Ilis classibus inserti sunt Sermones Cassam episcopi Arelatensis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The sermon printed after Sermon 396 is headed as by the presbyter Eraclius, Augustine's disciple, preached with Augustine present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16292,
+     "words": "DISCIPULI S. AUGUSTINI"
+    },
+    {
+     "line": 16294,
+     "words": "IPSO PBJ3SENTE HABITUS"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Some pieces survive here only as excerpts from lost sermons, gathered from Eugippius, Bede, Florus and John, a Roman deacon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16451,
+     "words": "REPERTA- IN COLLECTANEIS EUGYPII"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editors report that Sermons 355 and 356 were cited early: the second in a synod at Carthage in 525, and both at the council of Aachen in 816.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5479,
+     "words": "secundus quidem ante mille et centum annos"
+    },
+    {
+     "line": 5487,
+     "words": "concilio, anno 816"
+    },
+    {
+     "line": 5910,
+     "words": "In carthaginensi synodo anni 525"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The heading of Sermon 357 places it at Carthage, about 10 May, just before the conference with the Donatists. The scan garbles the year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6437,
+     "words": "Apud Carthaginem habitus"
+    },
+    {
+     "line": 6438,
+     "words": "circiter lo diem maii"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "In Sermons 355 and 356 the preacher calls himself old. The editors tentatively place 356 soon after Epiphany, at the start of a year the scan garbles, before he named Eraclius his successor in 426.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5856,
+     "words": "per aetatem modo senui"
+    },
+    {
+     "line": 6083,
+     "words": "Homo sum senex"
+    },
+    {
+     "line": 6134,
+     "words": "sermo paulo post Epiphaniam habitus"
+    },
+    {
+     "line": 6136,
+     "words": "suum in episcopatu successo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Sermons 355 and 356 arise from the case of the presbyter Januarius, who lived in the clergy's common life yet died leaving a will for money he had kept.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5593,
+     "words": "Venit ad nos etiam"
+    },
+    {
+     "line": 5612,
+     "words": "tum fecit, hxredes instituit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Headings and openings show different hearers: the congregation on its clergy's life, young men, married people, and penitents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15392,
+     "words": "Ad juvenes ( c)."
+    },
+    {
+     "line": 15659,
+     "words": "Ad conjugatos"
+    },
+    {
+     "line": 15922,
+     "words": "Poenilentcs, poenilentes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Where Augustine preaches on the Donatists and Pelagians, he speaks as a Catholic bishop to his own hearers. He gives his side, not theirs, even when he quotes an opponent.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6737,
+     "words": "Nos autem Ecclesiam catholicam"
+    },
+    {
+     "line": 16644,
+     "words": "Objectio Pelagtanorum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "Most pieces are sermons to a congregation on scripture, feasts, conduct and church business. The Maurist editors set genuine, doubtful, fragmentary and supposititious material apart.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "Sermones dubii."
+    },
+    {
+     "line": 194,
+     "words": "Sermonum Fragmenta."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Sermon 393 was doubted: the Louvain editors hesitated and others judged it false or patched together. It also circulates under Ambrose and Caesarius, and a bracketed passage is missing from manuscripts of the Fifty Homilies.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15958,
+     "words": "Dubius erat Lovani ensibus"
+    },
+    {
+     "line": 15960,
+     "words": "Exstat etiam inter opuscula Ambrosii"
+    },
+    {
+     "line": 16039,
+     "words": "manuscriptis libris Homiliarum SO"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editors weigh authorship sermon by sermon. Erasmus thought Sermons 351 and 352 unlike Augustine; they defend both and cite Possidius's list. They also accept 396, once among spurious sermons of Fulgentius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3210,
+     "words": "qui hunc ct subsequentem tractatum"
+    },
+    {
+     "line": 16241,
+     "words": "Possiditis in Indice operum Augustini"
+    },
+    {
+     "line": 16246,
+     "words": "germanos Augustini sermones collocandus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is volume 39 of Migne's Latin Fathers, reprinting the Benedictine Maurist text. The held file is an uncorrected scan whose two columns are sometimes interleaved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "MONACHORUM ORDINIS SANCTI BENEDICTI"
+    },
+    {
+     "line": 149,
+     "words": "ACCURANTE J.-P.MIGNE"
+    },
+    {
+     "line": 9,
+     "words": "OCR interleaves columns at points"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "language",
+   "statement": "The sermons are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year for most individual sermons: headings and footnotes of Sermons 355-357, 361 and 392-396"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The clergy's common life and a presbyter's will",
+   "ref": "Sermon 355",
+   "lines": [
+    5458,
+    5862
+   ],
+   "anchor": {
+    "line": 5529,
+    "words": "Ego, quem Deo pro"
+   },
+   "speaker": "Augustine, preaching to his congregation",
+   "questions": [
+    "C10.S3",
+    "C10.S6",
+    "C6.S1"
+   ],
+   "establishes": "He recounts coming to Hippo, being made presbyter and then bishop, and his clergy holding no private property. He refuses some bequests and lets clerics who want property keep office.",
+   "limit": "His own account of one church household. The permission to keep property is reversed in the next sermon.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "The bishop reports on each cleric's property",
+   "ref": "Sermon 356",
+   "lines": [
+    5863,
+    6432
+   ],
+   "anchor": {
+    "line": 6014,
+    "words": "Diaconus Faustinus"
+   },
+   "speaker": "Augustine; the deacon Lazarus reads Acts 4",
+   "questions": [
+    "C10.S3",
+    "C10.S6",
+    "C8.S3"
+   ],
+   "establishes": "He goes through deacons and presbyters one by one, reports slaves to be freed, asks that gifts be shared, and now says a cleric keeping property will be struck off.",
+   "limit": "A bishop's public defence of his own house against rumour. Planned freeings show some of his clergy owned slaves; this is a report on particular men, not teaching on slavery.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Seeking peace with the Donatists without quarrelling",
+   "ref": "Sermon 357",
+   "lines": [
+    6433,
+    6710
+   ],
+   "anchor": {
+    "line": 6575,
+    "words": "Nemo suscipiat"
+   },
+   "speaker": "Augustine, at Carthage before the conference",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He asks his people to love peace, not quarrel with Donatists, bear insults, call them brothers, pray, fast and give hospitality to those arriving.",
+   "limit": "What one side's bishop urged at one moment. It shows neither how people behaved nor how Donatists saw it."
+  },
+  {
+   "id": "p4",
+   "label": "Food at tombs and the hope of resurrection",
+   "ref": "Sermon 361, chs. 5-9",
+   "lines": [
+    7780,
+    8003
+   ],
+   "anchor": {
+    "line": 7824,
+    "words": "Irrident etiam fidem asserentium"
+   },
+   "speaker": "Augustine, quoting mockers of the resurrection in order to answer them",
+   "questions": [
+    "C12.S5",
+    "C3.S6"
+   ],
+   "establishes": "He calls food offerings at tombs a pagan custom, points to what believers do for their own dead, and answers mockers with Christ's rising and buried seed that grows.",
+   "limit": "The mockers' words are not his view. He alludes to the believers' practice without describing it here."
+  },
+  {
+   "id": "p5",
+   "label": "Marriage, concubines and public penance",
+   "ref": "Sermon 392",
+   "lines": [
+    15657,
+    15916
+   ],
+   "anchor": {
+    "line": 15712,
+    "words": "Competentibus dico, Fornicari vobis non licet"
+   },
+   "speaker": "Augustine, to the congregation, especially married people and baptism candidates",
+   "questions": [
+    "C8.S4",
+    "C8.S2",
+    "C7.S5"
+   ],
+   "establishes": "He forbids concubines and marrying anyone whose former spouse lives, and calls adulterers to public penance. Wives are to serve husbands like slave women, yet insist on their fidelity.",
+   "limit": "It stands in the doubtful class, though the editors judge all of it his, joined from at least two sermons. It shows preaching, not behaviour."
+  },
+  {
+   "id": "p6",
+   "label": "Penance left to the deathbed",
+   "ref": "Sermon 393",
+   "lines": [
+    15917,
+    16070
+   ],
+   "anchor": {
+    "line": 15997,
+    "words": "Non praesumo"
+   },
+   "speaker": "A preacher to penitents; authorship was doubted",
+   "questions": [
+    "C4.S4",
+    "C7.S5",
+    "C4.S5"
+   ],
+   "establishes": "Penance granted to the dying is not refused, but the preacher will not promise safety; he urges change of life while healthy.",
+   "limit": "Its authorship is disputed, and some bracketed lines are absent from some manuscripts. Do not quote it as Augustine's without saying so."
+  },
+  {
+   "id": "p7",
+   "label": "Comforting a church whose bishop has died",
+   "ref": "Sermon 396",
+   "lines": [
+    16224,
+    16289
+   ],
+   "anchor": {
+    "line": 16273,
+    "words": "Vivat scptillus"
+   },
+   "speaker": "The preacher; the Maurist editors judge him to be Augustine",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "The preacher joins the mourners, says the dead bishop lives with God, asks them to keep his teaching, and calls their memory his true tomb.",
+   "limit": "One funeral address; the bishop is not named in these lines. The editors judge it genuine; it had been placed among spurious sermons of Fulgentius."
+  },
+  {
+   "id": "p8",
+   "label": "Temptation, prayer and grace against a Pelagian answer",
+   "ref": "Fragment, contra Pelagianos",
+   "lines": [
+    16459,
+    16663
+   ],
+   "anchor": {
+    "line": 16512,
+    "words": "Videte, obsecro vos"
+   },
+   "speaker": "Augustine, reporting and answering a Pelagian's reply relayed by Bishop Urbanus",
+   "questions": [
+    "C4.S1",
+    "C4.S3",
+    "C7.S3"
+   ],
+   "establishes": "He argues that the Lord's Prayer and the church's blessings ask God to keep people from sin; the will alone is not enough. He says the bishops who cleared Pelagius did not know his books.",
+   "limit": "An excerpt preserved by Eugippius. The opponent's view comes second-hand, through Urbanus, and is quoted to be refuted."
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-geneva-catechism-waterman1815/the-catechism-of-the-church-of-geneva",
+ "file": "calvin_geneva-catechism_waterman1815.txt",
+ "title": "Calvin's Catechism of the Church of Geneva (Waterman's 1815 English translation)",
+ "row_ids": [
+  "calvin_geneva-catechism_waterman1815--the-catechism-of-the-church-of-geneva"
+ ],
+ "work_lines": [
+  220,
+  4531
+ ],
+ "in_brief": "Calvin's question-and-answer instruction in the faith, the commandments, prayer, God's word and the sacraments, in an 1815 English translation from the Latin form dated 1545. It states Geneva's Reformed teaching. The longer footnotes and the appendix are not Calvin's, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1815 title page names John Calvin as author. In a 1564 farewell address recorded by the minister Pinant, Calvin says he composed the catechism in haste after returning from Strasbourg.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "BY THE REV. JOHN OALVIN"
+    },
+    {
+     "file": "calvin_letters-vol4_bonnet1858.txt",
+     "line": 17345,
+     "words": "On my return from Strasbourg, I composed the catechism"
+    },
+    {
+     "file": "calvin_letters-vol4_bonnet1858.txt",
+     "line": 17142,
+     "words": "On Friday, 28th April, 1564, taken down by (Pinant)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Sprott and Leishman (1868) note that Farel and Viret are said to have helped compile the catechism, but that Calvin speaks as if he were its only author.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868.txt",
+     "line": 16559,
+     "words": "Farel and Viret are said to have assisted in the compilation of it"
+    },
+    {
+     "file": "calvin_letters-vol4_bonnet1858.txt",
+     "line": 17351,
+     "words": "do you think I ever showed him a word of it"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Waterman and the 1845 translator of the Institutes both put this form of the catechism in 1545. Waterman says it superseded a shorter one published seven years before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "IN the prefatory addi-ess to liis Catechism of"
+    },
+    {
+     "line": 157,
+     "words": "priblished seven years brfure"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 1860,
+     "words": "in its improved form was originally published in 1545"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The full catechism came out in French before this Latin form. Kidd (1911) places the French in 1542; Sprott and Leishman (1868) say 1541. Both date the Latin 1545, after an earlier version.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 32373,
+     "words": "a second Catechism, known as Le"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 32375,
+     "words": "of 1545, as the Catechismus Genevensis"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 30134,
+     "words": "superseded by Le"
+    },
+    {
+     "file": "kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868.txt",
+     "line": 16558,
+     "words": "again in its complete form in French in 1541, and in Latin in 1545"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "By Waterman's report, Calvin's 1545 prefatory address spoke to the ministers of East Friesland. He published in Latin so that distant churches of different languages could share in Christ's teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "1545, Calvin observes, to the Ministers of East"
+    },
+    {
+     "line": 143,
+     "words": "That he published his Catechism in LatiUy"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "By Waterman's paraphrase, Calvin wanted churches that agreed in doctrine to share one form of instruction, to leave posterity a record of their teaching, and to restore the ancient practice of catechising.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "Churches should be agreed in one solemn"
+    },
+    {
+     "line": 147,
+     "words": "considered, a Catechism would afford to posterity"
+    },
+    {
+     "line": 158,
+     "words": "cienl practice ofcatechisin^"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is instruction in question and answer between a Minister and a Child, moving through faith (the Apostles' Creed), the Ten Commandments, prayer, God's word and the sacraments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "WHAT is the chief"
+    },
+    {
+     "line": 1647,
+     "words": "II. OF THE LAW."
+    },
+    {
+     "line": 2732,
+     "words": "III. OF PRAYER."
+    },
+    {
+     "line": 3555,
+     "words": "IV. OF THE WORD OF GOD."
+    },
+    {
+     "line": 3713,
+     "words": "OF THE SACRAMENTS."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The catechism builds its teaching on older texts: the Apostles' Creed, which it says all Christians have held, the Ten Commandments and the Lord's Prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 328,
+     "words": "It is contained in tlie Confession of"
+    },
+    {
+     "line": 1651,
+     "words": "What rule of life has God giv"
+    },
+    {
+     "line": 3040,
+     "words": "Our Lord Jesus Christ, being asked"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for Geneva's Reformed teaching. Among other things it rejects prayer to angels and departed saints, and denies that the Supper was instituted to offer Christ's body to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2804,
+     "words": "For God has not assigned"
+    },
+    {
+     "line": 4273,
+     "words": "ted for this end, that we should offer to God"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Geneva's church ordinances, in the 1576 revision, tell householders to send children and servants not yet admitted to the Supper to the set Catechism. Children must publicly recite its summary before admission.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735.txt",
+     "line": 789,
+     "words": "au Catechifme, qui eft le formulaire"
+    },
+    {
+     "file": "calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735.txt",
+     "line": 807,
+     "words": "pour fe paffer du Catechifme"
+    },
+    {
+     "file": "calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735.txt",
+     "line": 818,
+     "words": "admis à recevoir la S. Cene"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Writing to the Protector Somerset in 1548, Calvin urged that children be taught from a good catechism, saying the Church of God would never preserve itself without one.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_letters-vol2_bonnet1858.txt",
+     "line": 9088,
+     "words": "will never preserve itself without a Catechism"
+    },
+    {
+     "file": "calvin_letters-vol2_bonnet1858.txt",
+     "line": 9109,
+     "words": "THE PROTECTOR SOMERSET. [1548"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Waterman's appendix argues that Alexander Nowell's catechism, sanctioned for the English Church, is substantially Calvin's enlarged. He writes against authors who held that they were opposed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4548,
+     "words": "in substance the Catechism of Calvin"
+    },
+    {
+     "line": 5074,
+     "words": "tlie circumstance, that numerous writers"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "This English is translated from the Latin. Waterman says Calvin also published the catechism in French for the church of Geneva.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "TRANSLATED FKOM THE LATIIf"
+    },
+    {
+     "line": 176,
+     "words": "Calvin himself published"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Elijah Waterman's translation (Hartford, 1815) follows the Latin in volume 8 of the 1667 Amsterdam works, checked against a 1591 Leyden edition and two French copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "the TransLator has been anxious to give a literal"
+    },
+    {
+     "line": 113,
+     "words": "the 8th vol. of his works ; Amsterdam Editioa"
+    },
+    {
+     "line": 114,
+     "words": "The Ley den Edition of 1591"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The longer footnotes are not part of the dialogue. They speak of Calvin in the third person, quote his other works, and answer later writers such as Bishop Horsley on the Sabbath.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 899,
+     "words": "Calvin's opinion was that Christ suffered the"
+    },
+    {
+     "line": 2101,
+     "words": "never ceased to misrepresent Calvin"
+    },
+    {
+     "line": 3942,
+     "words": "Calvin, in this answer, alludes to both the modes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan output with many misread words. Check any quotation against the page images before using it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16,
+     "words": "OCR quality: Raw, uncorrected djvu OCR"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God's rule over weather, sickness, devils and the wicked",
+   "ref": "Questions 23-29",
+   "lines": [
+    411,
+    519
+   ],
+   "anchor": {
+    "line": 490,
+    "words": "God doth not influence them"
+   },
+   "speaker": "The Minister asking and the Child answering, a catechism form written by Calvin",
+   "questions": [
+    "C13.S1",
+    "C14.S1"
+   ],
+   "establishes": "All things, health and disease included, are under God's rule. Devils and the wicked move only as he permits and serve his will without meaning to. The answer offers this as peace of mind.",
+   "limit": "A catechism answer stating doctrine for learners. Its comfort rests on God's control of evil; it is a general teaching, not counsel to one sufferer."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christ died, and the descent into hell",
+   "ref": "Questions 55-72",
+   "lines": [
+    775,
+    1026
+   ],
+   "anchor": {
+    "line": 888,
+    "words": "What is to be understood, as to"
+   },
+   "speaker": "The Minister asking and the Child answering, a catechism form written by Calvin",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Christ bore the punishment due to sinners; the descent into hell means the agonies of his soul, as if forsaken by God.",
+   "limit": "Geneva's reading of the Creed. The footnote on the Creed's wording speaks of Calvin in the third person and is not part of the dialogue."
+  },
+  {
+   "id": "p3",
+   "label": "The Church as the elect, visible and invisible",
+   "ref": "Questions 92-105",
+   "lines": [
+    1213,
+    1356
+   ],
+   "anchor": {
+    "line": 1221,
+    "words": "The body and society of believers"
+   },
+   "speaker": "The Minister asking and the Child answering, a catechism form written by Calvin",
+   "questions": [
+    "C4.S3",
+    "C6.S4"
+   ],
+   "establishes": "The Church is those God has predestined to life; there is also a visible church known by signs, and those who break from Christ's body are cut off from hope while they stay apart.",
+   "limit": "Geneva's teaching on the Creed's words. Its subject is the elect, whom it says no sign or eye can pick out; the visible church is mentioned only in passing."
+  },
+  {
+   "id": "p4",
+   "label": "Faith, justification and good works",
+   "ref": "Questions 111-127",
+   "lines": [
+    1415,
+    1618
+   ],
+   "anchor": {
+    "line": 1522,
+    "words": "we embrace the promises of the gospel"
+   },
+   "speaker": "The Minister asking and the Child answering, a catechism form written by Calvin",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Faith is God's gift and justifies; works earn no favour by their own merit, yet God rewards them freely, and faith cannot be separated from them.",
+   "limit": "Reformed Geneva's teaching as set out for learners. The Minister's questions raise objections so that the Child can answer them; they are not an opponent's own case."
+  },
+  {
+   "id": "p5",
+   "label": "The Sabbath command and the weekly day",
+   "ref": "Questions 166-184",
+   "lines": [
+    2005,
+    2211
+   ],
+   "anchor": {
+    "line": 2035,
+    "words": "In so far as the observation"
+   },
+   "speaker": "The Minister asking and the Child answering, a catechism form written by Calvin",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The ceremonial rest ended with Christ; a set day remains for hearing the word, ordinances and common prayer, and relief for servants.",
+   "limit": "Geneva's teaching, not a record of how the day was kept. The footnote defending Calvin's view, including its words on the Lord's day, is a later note, not part of the catechism."
+  },
+  {
+   "id": "p6",
+   "label": "Prayer to God alone, from the heart",
+   "ref": "Questions 233-247",
+   "lines": [
+    2734,
+    2924
+   ],
+   "anchor": {
+    "line": 2804,
+    "words": "For God has not assigned"
+   },
+   "speaker": "The Minister asking and the Child answering, a catechism form written by Calvin",
+   "questions": [
+    "C7.S3",
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "Human help may be sought, but angels and departed saints are not to be prayed to; prayer needs heart and understanding, and unknown-language prayer is trifling with God.",
+   "limit": "Geneva's side of a disputed practice, not an account from those who prayed to saints."
+  },
+  {
+   "id": "p7",
+   "label": "Baptism, its meaning and why infants receive it",
+   "ref": "Questions 322-339",
+   "lines": [
+    3890,
+    4155
+   ],
+   "anchor": {
+    "line": 4063,
+    "words": "It is not necessary, that faith and"
+   },
+   "speaker": "The Minister asking and the Child answering, a catechism form written by Calvin",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptism signifies forgiveness and new birth, which it says are offered in it and received by believers; infants are baptized as Israel's children were circumcised.",
+   "limit": "The footnote on pouring and dipping is a later note, not part of the catechism. The argument for infants is Geneva's, not a report of early practice."
+  },
+  {
+   "id": "p8",
+   "label": "The Lord's Supper, who receives and who is refused",
+   "ref": "Questions 340-373",
+   "lines": [
+    4156,
+    4531
+   ],
+   "anchor": {
+    "line": 4326,
+    "words": "He effects this by the marvellous and"
+   },
+   "speaker": "The Minister asking and the Child answering, a catechism form written by Calvin",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Believers truly share Christ's substance by the Spirit, though his body is not enclosed in bread or cup; the publicly unworthy are refused, and private report is not enough without a church trial.",
+   "limit": "Doctrine and order as taught, not evidence of how often the Supper was held or how discipline worked in practice."
+  }
+ ]
+}

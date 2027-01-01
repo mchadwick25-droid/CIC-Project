@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/origen-s-commentary-on-the-gospel-of-matthew",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "Origen's Commentary on the Gospel of Matthew",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--origen-s-commentary-on-the-gospel-of-matthew"
+ ],
+ "work_lines": [
+  29618,
+  37853
+ ],
+ "in_brief": "Origen explains Matthew's Gospel late in his life, weighing plain and deeper senses. This volume prints two small fragments and books ten to fourteen. They treat, among much else, Peter and the keys, correcting a sinning brother, the bread of the Lord, and remarriage.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume presents these books as Origen's commentary on Matthew, in a section under John Patrick's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29561,
+     "words": "Origen’s Commentary"
+    },
+    {
+     "line": 29577,
+     "words": "about the same time as the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor, following Eusebius, says Origen was over sixty and so thinks 246 to 248 probable. A note to Eusebius also places the work toward the close of his life.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29576,
+     "words": "the Commentaries on the Gospel of Matthew were written"
+    },
+    {
+     "line": 29578,
+     "words": "sixty years of age, and may therefore be probably assigned to the"
+    },
+    {
+     "line": 37161,
+     "words": "The commentary on Matthew was written toward the close of",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Of twenty-five books, the editor says the first nine are lost except two fragments, ten to seventeen survive in Greek, and much of the rest in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29586,
+     "words": "Of the twenty-five books into which the work was"
+    },
+    {
+     "line": 29590,
+     "words": "extant in the Greek, and the greater part of the remaining books"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This volume prints the two early fragments and books ten to fourteen. Books fifteen to seventeen and the later Latin portion are not in it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29580,
+     "words": "In the portion here translated, books x.–xiv., he"
+    },
+    {
+     "line": 29621,
+     "words": "From the First Book"
+    },
+    {
+     "line": 29644,
+     "words": "From the Second"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The first fragment is preserved by Eusebius and the second in the Philocalia, a collection of extracts from Origen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29622,
+     "words": "of the Commentary on Matthew."
+    },
+    {
+     "line": 29649,
+     "words": "c. vi., is all that is"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The editor says the old Latin version contains some interpolations and many omissions, though it is otherwise mostly literal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29603,
+     "words": "referred to (p. 292) the old Latin version is often useful for"
+    },
+    {
+     "line": 29605,
+     "words": "many omissions. The omissions (cf. book xiii. 28, book xiv. 1, 3,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The editor notes that Origen sends readers to his own homilies on Luke and commentaries on John and Romans for fuller treatment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29583,
+     "words": "the exposition of them to his Homilies on Luke"
+    },
+    {
+     "line": 29585,
+     "words": "points to his Commentaries on John (book xvi. 20), and on Romans (book"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is an exposition that works through Matthew's words passage by passage, sometimes allowing that another explanation is reasonable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29751,
+     "words": "Exposition of the Parable."
+    },
+    {
+     "line": 29757,
+     "words": "them, even if there is reasonable ground for another explanation."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Origen holds that the Gospel's words are not simply plain: for those able to hear more sharply there are hidden things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29742,
+     "words": "reading that the letters of the Gospel are not absolutely simple as"
+    },
+    {
+     "line": 29746,
+     "words": "have the will and the power to hear them more acutely there are"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work was written in Greek: the editor speaks of books surviving in Greek and of a Latin version of it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 29588,
+     "words": "books x.–xvii., covering the portion from Matt."
+    },
+    {
+     "line": 29590,
+     "words": "extant in the Greek, and the greater part of the remaining books"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "Among much else, books ten to fourteen discuss Peter's keys, the bread of the Lord, correcting a sinning brother and remarriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32049,
+     "words": "“Bread of the Lord.”"
+    },
+    {
+     "line": 33372,
+     "words": "the “Keys” Are Given to Peter, and Every Peter."
+    },
+    {
+     "line": 36207,
+     "words": "Sinning Brother."
+    },
+    {
+     "line": 37624,
+     "words": "The Marriage of Church Dignitaries."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "editor's introduction, lines 29572-29615; opening of book ten, lines 29706-29750; end of book fourteen, lines 37800-37853; search for Ambrose in lines 29556-37857"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "editor's introduction, lines 29572-29615; opening of book ten, lines 29706-29750; end of book fourteen, lines 37800-37853"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The four Gospels and the order of their writing",
+   "ref": "Book I, fragment",
+   "lines": [
+    29620,
+    29637
+   ],
+   "anchor": {
+    "line": 29625,
+    "words": "which alone are uncontroverted in the Church of God under heaven, I"
+   },
+   "speaker": "Origen, as quoted by Eusebius",
+   "questions": [
+    "C1.S7"
+   ],
+   "establishes": "Origen says he learned by tradition that Matthew wrote first, in Hebrew, then Mark, Luke and John; these four alone are undisputed.",
+   "limit": "A short surviving extract; the order rests on tradition he received, not on his own research."
+  },
+  {
+   "id": "p2",
+   "label": "The harmony of all scripture",
+   "ref": "Book II, fragment",
+   "lines": [
+    29651,
+    29698
+   ],
+   "anchor": {
+    "line": 29678,
+    "words": "the harmony of God in the sacred Scriptures think that the Old is not"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2a",
+    "C5.S3a"
+   ],
+   "establishes": "He holds that apparent conflicts in scripture are not real, comparing the whole to one instrument whose strings sound different notes.",
+   "limit": "A statement of principle in a short fragment; it does not work through any particular difficulty."
+  },
+  {
+   "id": "p3",
+   "label": "The brothers of Jesus and Mary's virginity",
+   "ref": "Book X, ch. 17",
+   "lines": [
+    30585,
+    30651
+   ],
+   "anchor": {
+    "line": 30606,
+    "words": "brethren of Jesus were sons of Joseph by a former wife"
+   },
+   "speaker": "Origen",
+   "questions": [],
+   "establishes": "He reports that some make the brothers Joseph's sons by an earlier wife, to keep Mary virgin, and holds it fitting that Mary was first among women in virginity.",
+   "limit": "He cites others' tradition from the Gospel of Peter or Book of James and gives his own leaning."
+  },
+  {
+   "id": "p4",
+   "label": "What the bread of the Lord does for the eater",
+   "ref": "Book XI, ch. 14",
+   "lines": [
+    32046,
+    32175
+   ],
+   "anchor": {
+    "line": 32151,
+    "words": "word of God and prayer, are we deprived of any good thing, nor by"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He says the bread does not sanctify by its own nature; its benefit comes by the word said over it, to one who eats worthily.",
+   "limit": "Origen's answer to what simpler disciples may think; he also points beyond this symbolic body to the Word himself."
+  },
+  {
+   "id": "p5",
+   "label": "Peter, the rock and the keys",
+   "ref": "Book XII, ch. 11-14",
+   "lines": [
+    33188,
+    33444
+   ],
+   "anchor": {
+    "line": 33223,
+    "words": "letter of the Gospel to that Peter, but, as the spirit of the Gospel"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He applies the promise to every disciple who becomes like Peter, and says bishops' binding holds only if their lives fit the promise.",
+   "limit": "Origen's own reading of Matthew 16. He reports that some bishops claimed the keys for their judgements, but we hear of it only through his answer. Book XIII gives Peter a higher place.",
+   "read_with": "p7"
+  },
+  {
+   "id": "p6",
+   "label": "Was John the Baptist Elijah? Against transmigration",
+   "ref": "Book XIII, ch. 1-2",
+   "lines": [
+    34679,
+    34919
+   ],
+   "anchor": {
+    "line": 34709,
+    "words": "the soul is spoken of, lest I should fall into the dogma of"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He rejects the passing of souls into new bodies as foreign to the church and reads John as having Elijah's spirit and power.",
+   "limit": "His argument against those who held otherwise, whose case we hear only through him."
+  },
+  {
+   "id": "p7",
+   "label": "The sinning brother, binding and loosing",
+   "ref": "Book XIII, ch. 30-31",
+   "lines": [
+    36205,
+    36362
+   ],
+   "anchor": {
+    "line": 36246,
+    "words": "trivial transgressions. But the following seems to me to have"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C7.S5",
+    "C6.S2"
+   ],
+   "establishes": "He questions both leniency toward great sins and expulsion for small ones, and leaves the final fate of the censured to God. All who admonish three times may bind, but Peter's power is greater.",
+   "limit": "An interpretation of Matthew 18, not a description of any church's actual procedure."
+  },
+  {
+   "id": "p8",
+   "label": "Second marriage for leaders, and remarriage of women",
+   "ref": "Book XIV, ch. 22-23",
+   "lines": [
+    37623,
+    37722
+   ],
+   "anchor": {
+    "line": 37713,
+    "words": "more blessed. But now contrary to what was written, some even of"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C6.S6",
+    "C8.S4"
+   ],
+   "establishes": "He reflects on barring the twice-married from office, and reports that some church rulers allowed a woman to remarry while her husband lived.",
+   "limit": "He calls that practice contrary to scripture though not wholly without reason; he does not say where it happened."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-apocalypse-of-the-virgin",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The Apocalypse of the Virgin (of the Mother of God, concerning the punishments)",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-apocalypse-of-the-virgin"
+ ],
+ "work_lines": [
+  12271,
+  12735
+ ],
+ "in_brief": "Mary is shown the punishments of the dead by the archangel Michael, then pleads with God for sinners until those punished are granted rest at Pentecost. The introduction reports M. R. James's conjecture of a ninth-century date and his view that it is a late compilation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a tour of punishments: the archangel Michael shows the mother of God sinners in Hades and elsewhere, and she then pleads for mercy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12304,
+     "words": "concerning the chastisements and concerning things"
+    },
+    {
+     "line": 12334,
+     "words": "and she saw those who were chastised"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It tells of the mother of God in the third person under the title The Apocalypse of the Holy Mother of God Concerning the Chastisements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12298,
+     "words": "Mother of God Concerning the Chastisements"
+    },
+    {
+     "line": 12301,
+     "words": "The all-holy mother of God was about"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The ANF introduction reports that M. R. James conjecturally dates the original to the ninth century; the Bodleian manuscript used he assigns to the eleventh.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12287,
+     "words": "The original he conjecturally assigns to the"
+    },
+    {
+     "line": 12287,
+     "words": "eleventh century"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "James, as the introduction reports, regards it as a late and clumsy compilation based on the Assumption legends and the Apocalypse of Paul.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12288,
+     "words": "late and clumsy compilation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The introduction says its plea for the lost is shared with the Testament of Abraham, the Apocalypse of Paul, 4 Esdras and the Apocalypses of Baruch, Esdras and Sedrach.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12290,
+     "words": "main feature, intercession for the lost"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Andrew Rutherford translates James's text in Texts and Studies, published from a Bodleian manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10467,
+     "words": "Andrew Rutherford"
+    },
+    {
+     "line": 12285,
+     "words": "is made from the text as published by Mr. M."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The translator warns that the text is in many places so corrupt that he cannot be confident of the original's meaning in all cases.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12283,
+     "words": "that of Sedrach which follows, the text is in many places"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Its punishments uphold church order and devotion: they fall on those who reject the Trinity or Mary's title, sleep through Lord's day morning, or slight presbyters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12380,
+     "words": "to be the Mother of"
+    },
+    {
+     "line": 12458,
+     "words": "on the morning of the Lord"
+    },
+    {
+     "line": 12468,
+     "words": "do not rise up to the presbyter"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "It is hostile to Jews: it places \"the Jews who crucified our Lord\" in the outer fire, and Mary says she does not pray for \"the unbelieving Jews\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12603,
+     "words": "who crucified our Lord Jesus Christ"
+    },
+    {
+     "line": 12650,
+     "words": "for the unbelieving Jews, but for the Christians"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It gives great weight to Mary's intercession: because of her prayer, Michael's and the saints', the Lord grants those under punishment rest on the day of Pentecost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12719,
+     "words": "of the prayer"
+    },
+    {
+     "line": 12722,
+     "words": "grant you to have rest on the day of Pentecost"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "introduction and translation, lines 12271-12735"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "introduction and translation, lines 12271-12735"
+  },
+  {
+   "field": "language",
+   "looked_in": "introduction and translation, lines 12271-12735"
+  },
+  {
+   "field": "place",
+   "looked_in": "introduction and translation, lines 12271-12735"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mary asks to see the punishments",
+   "ref": "chs. I-IV",
+   "lines": [
+    12301,
+    12386
+   ],
+   "anchor": {
+    "line": 12334,
+    "words": "and she saw those who were chastised"
+   },
+   "speaker": "the narrator, Michael, Mary and the punished",
+   "questions": [
+    "C3.S1",
+    "C3.S7"
+   ],
+   "establishes": "Those who did not worship or believe in the Trinity, or confess Mary as Mother of God, are shown in torment and darkness.",
+   "limit": "One visionary work's picture, dated late by its introduction; it does not show what churches generally taught."
+  },
+  {
+   "id": "p2",
+   "label": "Clergy and church people punished",
+   "ref": "chs. XV-XX",
+   "lines": [
+    12484,
+    12553
+   ],
+   "anchor": {
+    "line": 12530,
+    "words": "they were called patriarchs and"
+   },
+   "speaker": "Michael, explaining to Mary",
+   "questions": [
+    "C6.S8",
+    "C3.S1",
+    "C6.S6",
+    "C8.S4"
+   ],
+   "establishes": "A greedy church steward, careless presbyters, an unworthy reader, unworthy patriarchs and bishops, presbyters' widows who remarried and an unchaste archdeaconess are each punished.",
+   "limit": "A vision of punishment, not a record of discipline or of real cases; the text is often corrupt."
+  },
+  {
+   "id": "p3",
+   "label": "The outer fire",
+   "ref": "ch. XXIII",
+   "lines": [
+    12570,
+    12616
+   ],
+   "anchor": {
+    "line": 12602,
+    "words": "is the outer fire"
+   },
+   "speaker": "narrator, the punishing angels, Mary and Michael",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C11.S1"
+   ],
+   "establishes": "The black river holds \"the Jews who crucified our Lord\" and refused baptism, the sexually immoral, poisoners and killers. Mary calls the flame everlasting; those cast into its darkness are forgotten by God.",
+   "limit": "Hostile anti-Jewish content in one late apocryphal work; never to be given as the church's general voice."
+  },
+  {
+   "id": "p4",
+   "label": "Mary pleads for sinful Christians",
+   "ref": "chs. XXIV-XXVI",
+   "lines": [
+    12617,
+    12661
+   ],
+   "anchor": {
+    "line": 12628,
+    "words": "let me also be chastised with the Christians"
+   },
+   "speaker": "Mary, Michael and God",
+   "questions": [
+    "C3.S7",
+    "C13.S5",
+    "C7.S7",
+    "C11.S1"
+   ],
+   "establishes": "Mary offers to suffer with baptised sinners, excludes unbelieving Jews from her prayer, and is promised that those calling her name are not forsaken.",
+   "limit": "Shows this work's devotion to Mary's intercession; one text, of late date by its editor's report."
+  },
+  {
+   "id": "p5",
+   "label": "The saints plead and rest is granted",
+   "ref": "chs. XXVII-XXX",
+   "lines": [
+    12662,
+    12735
+   ],
+   "anchor": {
+    "line": 12722,
+    "words": "rest on the day of Pentecost"
+   },
+   "speaker": "Mary, the saints and the Lord",
+   "questions": [
+    "C3.S2",
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "After Mary, Michael and the saints plead, the Son grants those under punishment rest at Pentecost.",
+   "limit": "The grant is a rest at Pentecost; the lines do not say the punishments end."
+  }
+ ]
+}

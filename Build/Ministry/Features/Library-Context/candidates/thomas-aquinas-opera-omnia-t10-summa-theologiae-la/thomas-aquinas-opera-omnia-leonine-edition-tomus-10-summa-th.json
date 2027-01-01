@@ -1,0 +1,400 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-aquinas-opera-omnia-t10-summa-theologiae-la/thomas-aquinas-opera-omnia-leonine-edition-tomus-10-summa-th",
+ "file": "thomas-aquinas_opera-omnia-t10-summa-theologiae-lat_leonine1899.txt",
+ "title": "Thomas Aquinas, Summa theologiae, second part of part two, questions 123 to 189 (Leonine edition, volume 10, Latin)",
+ "row_ids": [
+  "thomas-aquinas_opera-omnia-t10-summa-theologiae-lat_leonine1899--thomas-aquinas-opera-omnia-leonine-edition-tomus-10-summa-theolo"
+ ],
+ "work_lines": [
+  11,
+  110402
+ ],
+ "in_brief": "Thomas Aquinas's Latin questions on courage, temperance, special graces, the active and contemplative lives, and states of life, including the religious orders. Printed in Rome in 1899 with Cajetan's commentary, which is a different voice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives this as the work of Thomas Aquinas of the Order of Preachers, with Cardinal Cajetan's commentaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "THOMAE AQUINATIS ORDINIS PRAEDICATORUM"
+    },
+    {
+     "line": 83,
+     "words": "THOMAE DE VIO CAIETANI ORDINIS PRAEDICATORUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Articles open with arguments Thomas will answer, then a contrary text, his own answer (\"Respondeo\") and replies. The opening arguments are not his view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12464,
+     "words": "sic PROCEDiTUR. Videtur quod martyrium non sit actus maximae"
+    },
+    {
+     "line": 12510,
+     "words": "Respondeo dicendum quod de aliquo actu"
+    },
+    {
+     "line": 12561,
+     "words": "Ad primum ergo dicendum quod nuUus est actus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The Summa's opening prologue, printed in Tomus 4, says it sets out Christian teaching in a way suited to instructing beginners.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 867,
+     "words": "propositum nostrae intentionis"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 869,
+     "words": "congruit ad eruditionem incipientium"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The same prologue says beginners were hindered by useless questions, by material taught out of proper order, and by repetition that bred weariness and confusion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 873,
+     "words": "vitios , in his quae a diversis conscripta sunt"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 883,
+     "words": "secundum ordinem disciplinae"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 887,
+     "words": "fastidium et confusionem generabat"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "This volume holds questions 123 to 189 of the Secunda secundae, treating courage, temperance, special graces, the contemplative and active lives, and states of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "SECUNDA SECUNDAE SUMMAE THEOLOGIAE"
+    },
+    {
+     "line": 77,
+     "words": "A QUAESTIONE CXXIII AD QUAESTIONEM CLXXXIX"
+    },
+    {
+     "line": 11507,
+     "words": "UTRUM MARTYRIUM SIT ACTUS FORTITUDINIS"
+    },
+    {
+     "line": 30704,
+     "words": "UTRUM PECCATUM INTEMPERANTIAE SIT MAXIME EXPROBRABILE"
+    },
+    {
+     "line": 81839,
+     "words": "UTRUM GRATIA SERMONIS SAPIENTIAE"
+    },
+    {
+     "line": 82678,
+     "words": "UTRUM VITA CONVENIENTER DIVIDATUR PER ACTIVAM"
+    },
+    {
+     "line": 89075,
+     "words": "UTRUM PRAELATI ET RELIGIOSI SINT IN STATU PERFECTIONIS"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author, a member of the Order of Preachers, ranks highest the religious orders devoted to teaching and preaching, and puts purely contemplative orders second.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "ORDINIS PRAEDICATORUM"
+    },
+    {
+     "line": 103021,
+     "words": "Sic ergo summum gradum in religionibus"
+    },
+    {
+     "line": 103027,
+     "words": "Secundum autem gradum tenent"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The text is in Latin, the language of the articles and of the commentary printed with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12510,
+     "words": "Respondeo dicendum quod de aliquo actu"
+    },
+    {
+     "line": 12625,
+     "words": "IN articulo tertio eiusdem quaestionis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Heading notes on several articles about religious orders point to another work, abbreviated \"Cont. impugn. Relig.\", as a parallel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102287,
+     "words": "Cont. impugn. Relig., cap. rv"
+    },
+    {
+     "line": 100620,
+     "words": "Cont. impugn. Relig., cap. vii"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Tomus 10 of the Leonine Opera omnia, printed in Rome in 1899 by the Propaganda Fide press, with the text checked against Vatican manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "AD CODICES MANUSCRIPTOS VATICANOS EXACTA"
+    },
+    {
+     "line": 95,
+     "words": "S. C. DE PROPAGANDA FIDE"
+    },
+    {
+     "line": 95,
+     "words": "FIDE MDCCCXCIX"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The editor says his text differs from the Piana edition in 3,500 places, and that fewer than a third of these are noted under the articles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "Textus noster in hoc Decimo Volumine a Piano tribus"
+    },
+    {
+     "line": 231,
+     "words": "partem tertia minorem ad calcem Articulorum notavimus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor argues that the surviving manuscripts of this part reach Thomas's own copy only through one intermediate copy, already marked by errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 331,
+     "words": "pertingant ad autographum nisi uno apographo intermedio"
+    },
+    {
+     "line": 333,
+     "words": "lectiones erroneae, quae cum in autographo adesse non po"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Cajetan's long commentary follows the articles on the same pages. It is a later commentator's voice and must not be quoted as Thomas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12622,
+     "words": "Commentaria Cardinalis Caietani"
+    },
+    {
+     "line": 81,
+     "words": "CUM COMMENTARIIS"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan output, rated clean to fair. Letters are often garbled, so wording should be checked against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Extracted unaltered: the item's own djvu.txt"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: clean to fair"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "title page and editor's preface, lines 30-430"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page and editor's preface, lines 30-430"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Is martyrdom the most perfect act?",
+   "ref": "II-II q.124 a.3",
+   "lines": [
+    12454,
+    12621
+   ],
+   "anchor": {
+    "line": 12542,
+    "words": "inter omnes actus virtuosos, maxime de"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "As an act of courage, bearing death is not the best act; as a sign of love, martyrdom shows the perfection of charity most of all human acts.",
+   "limit": "A scholastic judgment. The first three arguments are objections, not Thomas's view. Lines after the replies can run into the editor's apparatus."
+  },
+  {
+   "id": "p2",
+   "label": "Is virginity higher than marriage?",
+   "ref": "II-II q.152 a.4",
+   "lines": [
+    43180,
+    43336
+   ],
+   "anchor": {
+    "line": 43252,
+    "words": "indubitanter virgi"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Thomas ranks virginity above married continence, against Jovinian, from Christ's example, Paul and reason, while saying a married person may be better than a particular virgin.",
+   "limit": "One theologian's teaching, by a member of a religious order. The opening arguments for equality are objections he answers."
+  },
+  {
+   "id": "p3",
+   "label": "May women speak with wisdom and knowledge in the church?",
+   "ref": "II-II q.177 a.2",
+   "lines": [
+    81835,
+    81944
+   ],
+   "anchor": {
+    "line": 81882,
+    "words": "publice alloquendo totam"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Women may use this gift privately, to one or a few, but not publicly to the whole church. Thomas gives three reasons and says prophecy knows no difference of sex.",
+   "limit": "States a restriction and its medieval grounds about women; it is not evidence of what women did. The Cajetan comment after it is not Thomas."
+  },
+  {
+   "id": "p4",
+   "label": "May an order be founded to preach and hear confessions?",
+   "ref": "II-II q.188 a.4",
+   "lines": [
+    102283,
+    102518
+   ],
+   "anchor": {
+    "line": 102442,
+    "words": "subvenire praelatis in tali"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [],
+   "establishes": "An order may fittingly be founded for preaching and hearing confessions, acting by the authority of bishops and other prelates to help them.",
+   "limit": "A member of the Order of Preachers defending work of this kind. It argues what is fitting, not how preaching was in fact licensed."
+  },
+  {
+   "id": "p5",
+   "label": "Which kind of religious order ranks highest?",
+   "ref": "II-II q.188 a.6",
+   "lines": [
+    102883,
+    103080
+   ],
+   "anchor": {
+    "line": 103008,
+    "words": "contemplata aliis"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [],
+   "establishes": "Orders for teaching and preaching rank first, because passing on what one has contemplated is greater than contemplating alone; contemplative orders come second, outward works third.",
+   "limit": "A ranking by a member of the Order of Preachers. The scan mixes two columns here, so read across carefully."
+  },
+  {
+   "id": "p6",
+   "label": "May religious live by begging?",
+   "ref": "II-II q.187 a.5",
+   "lines": [
+    100617,
+    100916
+   ],
+   "anchor": {
+    "line": 100837,
+    "words": "Et hoc modo men"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Begging is lawful for religious, as a discreet act of humility or from need or usefulness, and unlawful when done from greed or to live idly.",
+   "limit": "A defence of religious begging against stated objections. It gives the argument, not how religious actually begged."
+  }
+ ]
+}

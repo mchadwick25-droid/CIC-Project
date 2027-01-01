@@ -1,0 +1,485 @@
+{
+ "schema_version": 1,
+ "work_key": "patrick-writings-and-life-with-muirchu-eng-white19/patrick-confession-and-letter-to-the-soldiers-of-coroticus-e",
+ "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt",
+ "title": "Patrick's Confession and Letter to the soldiers of Coroticus, with the Lorica and Sayings",
+ "row_ids": [
+  "patrick_writings-and-life-with-muirchu-eng_white1920--patrick-confession-letter"
+ ],
+ "work_lines": [
+  1609,
+  3583
+ ],
+ "in_brief": "Patrick, a bishop in Ireland, writes late in life about himself in a Confession, and in a letter accuses soldiers who killed and carried off new Christians. White's 1920 English also prints an Irish prayer attributed to him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer of the Letter and Confession calls himself Patrick, a sinner; the Letter adds that he is a bishop in Ireland appointed by God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2842,
+     "words": "Patrick the sinner, unl^rned verily"
+    },
+    {
+     "line": 1678,
+     "words": "I, Patrick the sinner, am the most illiterate"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "White (1920) holds the Confession and Letter genuine on internal grounds; Duchesne (1910) likewise takes the two letters as a basis for Patrick's history.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "These documents bear the stamp of genuineness"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22831,
+     "words": "que des deux lettres de Patrice"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Dates differ. White accepts Bury's 389 to 461; Duchesne finds nothing closer than the fifth century for the mission; the Annals of Ulster record his death variously under 461, 491 and 492.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "a man who lived between a.d. 389 and a.d, 461"
+    },
+    {
+     "line": 502,
+     "words": "389, assigned to his birth by Prof. Bury"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 22984,
+     "words": "assigner une date précise"
+    },
+    {
+     "file": "annals-of-ulster_annala-uladh-v1-431-1056-gle-lat-eng_hennessy1887.txt",
+     "line": 1649,
+     "words": "Here some record the repose of Patrick"
+    },
+    {
+     "file": "annals-of-ulster_annala-uladh-v1-431-1056-gle-lat-eng_hennessy1887.txt",
+     "line": 2633,
+     "words": "Patrick, the Archbishop, died this year"
+    },
+    {
+     "file": "annals-of-ulster_annala-uladh-v1-431-1056-gle-lat-eng_hennessy1887.txt",
+     "line": 2638,
+     "words": "Patrick,  the  arch-apostle"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Patrick says he composed the Confession in Ireland. He speaks of his old age and calls it his confession before he dies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1829,
+     "words": "I myself, in mine old age, earnestly desire"
+    },
+    {
+     "line": 2771,
+     "words": "this is my confession"
+    },
+    {
+     "line": 2766,
+     "words": "composed in Ireland"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "White puts the Confession probably not earlier than 454; he reports Bury's conjecture that the raid behind the Letter took place in 459.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 646,
+     "words": "the close of his career, probably not earlier than"
+    },
+    {
+     "line": 2810,
+     "words": "Prof. Bury conjectures that the date"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "White sees two audiences for the Confession: kinsfolk in Britain and converts in Ireland. The Letter is for Coroticus's soldiers, to be read before all the people and Coroticus himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1779,
+     "words": "I wish my brethen and kinsfolk to know"
+    },
+    {
+     "line": 1632,
+     "words": "He wrote with two classes"
+    },
+    {
+     "line": 2855,
+     "words": "With mine own hand have I written and composed"
+    },
+    {
+     "line": 3185,
+     "words": "read in the presence of all the people"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Patrick tells how elders attacked him, urging an old sin against his work as bishop. White reads the Confession as his defence of his life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2129,
+     "words": "when I was assailed by not a few of my elders"
+    },
+    {
+     "line": 1629,
+     "words": "the Confession is an Apologia pro vita sua"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The Letter answers a raid: newly baptised Christians were killed or carried off, and an earlier letter asking for captives back was met with jeers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2866,
+     "words": "On the day following that on which the newly"
+    },
+    {
+     "line": 2889,
+     "words": "They jeered at them"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "White calls the Confession thankful acknowledgment of God's goodness, not penitence, and the Letter a manifesto and protest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1621,
+     "words": "confession has not here any penitential association"
+    },
+    {
+     "line": 2787,
+     "words": "It is a manifesto, a protest"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Both writings are Patrick's own first-person account. The Letter is his accusation against Coroticus and his soldiers, so it gives his side of the affair.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2848,
+     "words": "I am compelled by zeal for God"
+    },
+    {
+     "line": 3030,
+     "words": "by the orders of Coroticus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "He wrote in Latin, and says his speech had been turned into a tongue not his own, as his style shows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3178,
+     "words": "which I have set forth in Latin"
+    },
+    {
+     "line": 1803,
+     "words": "my speech and language is translated into a"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is N. J. D. White's English of 1920. Bible quotations follow the 1611 English Version where possible (Douay for the Apocrypha), so their wording may not show Patrick's own Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1674,
+     "words": "rendering of the Englbh Version of i6ii has"
+    },
+    {
+     "line": 119,
+     "words": "NEWPORT JDWHITE"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "White's 1918 Latin edition lists seven manuscripts. The Book of Armagh (807-846) has the Confession only, with five long omissions; a tenth-century Paris copy is, on the whole, the most satisfactory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "patrick_libri-sancti-patricii-lat_white1918.txt",
+     "line": 97,
+     "words": "A is a copy of the Confessio only"
+    },
+    {
+     "file": "patrick_libri-sancti-patricii-lat_white1918.txt",
+     "line": 148,
+     "words": "It is of the tenth century"
+    },
+    {
+     "file": "patrick_libri-sancti-patricii-lat_white1918.txt",
+     "line": 149,
+     "words": "most satisfactory of the seven MSS"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "White sees no reason to deny Patrick the Irish Lorica printed here, though its language is hard. He leaves to experts whether part of the third Saying is genuine.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3281,
+     "words": "does not seem to be any reason for denying"
+    },
+    {
+     "line": 3278,
+     "words": "precise meaning of many of the words"
+    },
+    {
+     "line": 979,
+     "words": "Whatever may be the decision of liturgical experts"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "White finds the Confession's statement of faith borrowed unmistakably from Victorinus of Pettau's commentary on the Apocalypse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5816,
+     "words": "borrowed unmistakably"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "White notes that the writer is often unable to express his meaning, and that what he tells of himself does not easily fit seventh-century traditions about him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 457,
+     "words": "writer is often unable to express his meaning"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Captured at sixteen and turned to God",
+   "ref": "Confession 1-2",
+   "lines": [
+    1678,
+    1723
+   ],
+   "anchor": {
+    "line": 1687,
+    "words": "I was then about sixteen years of age"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Patrick's account of his family, his capture to Ireland at about sixteen, and his turning to God there.",
+   "limit": "His own memory, written in old age and read through later faith; he calls his captivity deserved."
+  },
+  {
+   "id": "p2",
+   "label": "His statement of faith",
+   "ref": "Confession 4",
+   "lines": [
+    1733,
+    1772
+   ],
+   "anchor": {
+    "line": 1733,
+    "words": "Because there is no other God"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "Patrick confesses Father, Son and Holy Spirit, the Son existing with the Father before creation, and a coming judgment.",
+   "limit": "One bishop's summary of faith; White finds its wording borrowed from Victorinus of Pettau."
+  },
+  {
+   "id": "p3",
+   "label": "Constant prayer as a herdsman",
+   "ref": "Confession 16",
+   "lines": [
+    1924,
+    1953
+   ],
+   "anchor": {
+    "line": 1924,
+    "words": "tending flocks was my"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "As a captive herding flocks he prayed many times by day and night, outdoors in all weathers.",
+   "limit": "One man's remembered practice in captivity, not a rule for others."
+  },
+  {
+   "id": "p4",
+   "label": "The voice of the Irish and the praying Spirit",
+   "ref": "Confession 23-25",
+   "lines": [
+    2073,
+    2128
+   ],
+   "anchor": {
+    "line": 2082,
+    "words": "The Voice of the Irish"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C2.S4",
+    "C2.S6"
+   ],
+   "establishes": "Patrick relates night visions calling him back to Ireland and an experience of the Spirit praying within him.",
+   "limit": "His own report of dreams and inner experience, interpreted with Paul's words."
+  },
+  {
+   "id": "p5",
+   "label": "Converts, virgins and women in slavery",
+   "ref": "Confession 41-42",
+   "lines": [
+    2412,
+    2438
+   ],
+   "anchor": {
+    "line": 2433,
+    "words": "women who are kept in slavery suffer"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C8.S1",
+    "C8.S3",
+    "C8.S5"
+   ],
+   "establishes": "Chieftains' sons and daughters became monks and virgins; the virgins acted without their fathers' consent and met persecution. Enslaved women suffered most, yet many followed them.",
+   "limit": "Patrick speaks about these women; the passage is not in their own words. White uses 'Scottic' for the Irish."
+  },
+  {
+   "id": "p6",
+   "label": "Returned gifts, payments to kings, and seizure",
+   "ref": "Confession 48-53",
+   "lines": [
+    2531,
+    2623
+   ],
+   "anchor": {
+    "line": 2547,
+    "words": "and I returned them again to them"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C10.S6",
+    "C9.S1"
+   ],
+   "establishes": "He returned gifts, says he served without charge, paid kings and judges, and was once seized, plundered and put in irons.",
+   "limit": "A defence of his own conduct; his figures and claims are his own."
+  },
+  {
+   "id": "p7",
+   "label": "Newly baptised Christians killed and carried off",
+   "ref": "Letter 2-4",
+   "lines": [
+    2855,
+    2898
+   ],
+   "anchor": {
+    "line": 2866,
+    "words": "On the day following that on which the newly"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C7.S1",
+    "C9.S1"
+   ],
+   "establishes": "Men of Coroticus killed and seized people just baptised and anointed; a delegation asking for captives was mocked.",
+   "limit": "Patrick's angry accusation; it condemns the raiders and is not a neutral record."
+  },
+  {
+   "id": "p8",
+   "label": "Ransom custom and Christians sold",
+   "ref": "Letter 14-16",
+   "lines": [
+    3070,
+    3122
+   ],
+   "anchor": {
+    "line": 3070,
+    "words": "This is the custom of the Roman Gauls"
+   },
+   "speaker": "Patrick",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Christians in Roman Gaul pay to redeem baptised captives; Coroticus's side instead sells them, and Patrick grieves for them.",
+   "limit": "The Gallic custom is Patrick's report. His protest here is at the sale of free people and baptised Christians."
+  }
+ ]
+}

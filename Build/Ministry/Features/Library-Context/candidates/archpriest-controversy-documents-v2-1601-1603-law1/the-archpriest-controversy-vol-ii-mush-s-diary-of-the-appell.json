@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "archpriest-controversy-documents-v2-1601-1603-law1/the-archpriest-controversy-vol-ii-mush-s-diary-of-the-appell",
+ "file": "archpriest-controversy_documents-v2-1601-1603_law1898.txt",
+ "title": "The Archpriest Controversy, volume II: Mush's diary of the appeal at Rome (1602) and two other English narratives",
+ "row_ids": [
+  "archpriest-controversy_documents-v2-1601-1603_law1898--the-archpriest-controversy-vol-ii-mush-s-diary-of-the-appellants-affai"
+ ],
+ "work_lines": [
+  1158,
+  3070
+ ],
+ "in_brief": "Three English accounts of four Catholic priests' appeal to Rome in 1602 against the Archpriest set over them, led by John Mush's day-by-day diary. They are partisan, from the appealing side, and hostile to the Jesuits.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Three English accounts of four priests' mission to Rome: Mush's dated diary, a second narrative, and a third that the edition calls a narrative or fragment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1160,
+     "words": "A charte of their affayres in Rome. Mr. Mushe."
+    },
+    {
+     "line": 2396,
+     "words": "A Second Narrative."
+    },
+    {
+     "line": 2892,
+     "words": "3. A Third Narrative or Fragment."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The diary is headed with Mush's name. Law says Mush writes for all four priests, mostly naming himself in the third person, sometimes in the first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1160,
+     "words": "A charte of their affayres in Rome. Mr. Mushe."
+    },
+    {
+     "line": 243,
+     "words": "general introduction to what follows. In the first of these"
+    },
+    {
+     "line": 244,
+     "words": "tives, or \" A Chart of our Affairs,\" John Mush writes in the name"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Law calls the second narrative anonymous. He thinks it may be by Bluet, but more probably by Francis Barneby, who was later replaced in the deputation by Cecil.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "on the way to Rome, may have been written by Bluetr but more"
+    },
+    {
+     "line": 250,
+     "words": "probably by Francis Barneby, whose place in the deputation was"
+    },
+    {
+     "line": 251,
+     "words": "afterwards taken by Dr. Cecil. Of Barneby Bagshaw wrote (p. 184)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "A footnote to the third narrative says its handwriting closely resembles that of Dr. Gifford.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2923,
+     "words": "b November 1601. The handwriting here closely resembles that of Dr. Gifford."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The diary runs from the priests' arrival in Rome on 14 February 1602 to an entry for 19 October. The third narrative dates their departure from Rome to 28 October.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "1. Mush's Diary or \" A Charte of their Affayres in Rome,\" A.D. 1602 . . I"
+    },
+    {
+     "line": 1168,
+     "words": "The 14. being Thursday we arrived in Rome, alia Spada."
+    },
+    {
+     "line": 2390,
+     "words": "The 19 all but I were w4 S* George."
+    },
+    {
+     "line": 3061,
+     "words": "The 28 of Octobr they left"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The second narrative says that after Jesuits and their supporters charged the appealing priests with schism and disobedience, the Queen's council released some imprisoned priests to carry their appeal to Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2400,
+     "words": "After manie sclanders, detractions, threates, disgraces, letters,"
+    },
+    {
+     "line": 2429,
+     "words": "respectinge theire troubles & miserie graunted that foure or fyve"
+    },
+    {
+     "line": 2433,
+     "words": "to followe theire appeale to Rome there to seeke iustice"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These accounts come from the appealing side. They are sharply hostile to Robert Parsons and the Jesuits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1645,
+     "words": "Thus Parsons & his endeuoured to make vs odious to all men, by"
+    },
+    {
+     "line": 2793,
+     "words": "wfch him, for take awaye from him lying [and] libelling you spoyle"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Law says the dispute was obscured by party passion, with charges made on both sides regardless of proof. Read the accusations here as one side's case.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "obscured by the irrelevant issues raised by party spirit and passion."
+    },
+    {
+     "line": 413,
+     "words": "Charges were brought by the one side against the other regardless"
+    },
+    {
+     "line": 414,
+     "words": "of proof or probability. Nothing seems too base or treacherous to"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Thomas Graves Law edited these accounts from the Petyt manuscripts of the Inner Temple for the Camden Society, 1898. His footnotes mark later insertions and erasures.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "FROM THE PETYT MSS. OF THE INNER TEMPLE"
+    },
+    {
+     "line": 27,
+     "words": "THOMAS GRAVES LAW, LL.D."
+    },
+    {
+     "line": 1286,
+     "words": "• These words were inserted after the paragraph was written."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The narratives are in English of the period, with its spellings and many abbreviations; the diary gives dates by day of the month.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "I. The English narratives, or private memoranda of the"
+    },
+    {
+     "line": 1170,
+     "words": "The 15. we entred into Dusana at 10 A a by mounthe. The"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Law says the Latin narrative printed next is fuller and more important than Mush's on the audiences of the Pope and the French ambassador.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 256,
+     "words": "character. The narrative with which it begins is fuller and more"
+    },
+    {
+     "line": 257,
+     "words": "important than that of Mush in regard to the audiences of the Pope"
+    },
+    {
+     "line": 258,
+     "words": "and the French ambassador ; and it is supplemented by the several"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The manuscripts are damaged in places, with torn or illegible words. Editorial brackets fill some gaps, so check those words before quoting them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2531,
+     "words": "» MS. torn."
+    },
+    {
+     "line": 3067,
+     "words": "» The eorner of the last page is torn off."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Law says what is known of Bluet's dealings with the Queen comes from Bluet's own account to the two cardinals, and that the plan of the appeal was Bluet's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 380,
+     "words": "The plan was Bluet's, and therefore the old man, not the most"
+    },
+    {
+     "line": 387,
+     "words": "his dealings with the Queen. It is to his candid and graphic"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Law says the Queen's motives in freeing the priests may be variously interpreted. He rejects the view that she can be assumed to have wanted only to sow discord among the missionaries.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 367,
+     "words": "The motives of the Protestant Queen in setting free four priests"
+    },
+    {
+     "line": 372,
+     "words": "It cannot be assumed, however, that she was actuated solely by"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Law's introduction, lines 234-460, and the three narratives, lines 1158-3070"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The first papal audience: deposing power and toleration",
+   "ref": "Mush's diary, 5 March 1602",
+   "lines": [
+    1391,
+    1424
+   ],
+   "anchor": {
+    "line": 1397,
+    "words": "we were not obedient to the Sea Apostolike & the Arche p*"
+   },
+   "speaker": "John Mush, reporting Clement VIII",
+   "questions": [
+    "C9.S6",
+    "C6.S2"
+   ],
+   "establishes": "Mush reports the Pope saying he had heard much evil of them, that toleration would harm and persecution profited the church, and that he disliked their naming the deposed Queen.",
+   "limit": "A diarist's report of the Pope's words, not a papal text. About a dozen words are struck out in the manuscript."
+  },
+  {
+   "id": "p2",
+   "label": "The charge of schism is lifted",
+   "ref": "Mush's diary, 11 to 17 April 1602",
+   "lines": [
+    1594,
+    1660
+   ],
+   "anchor": {
+    "line": 1596,
+    "words": "to deliuer vnto vs his Ho: definition of or controuersy of Schisme"
+   },
+   "speaker": "John Mush, reporting cardinals Borghese and Arigone",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The cardinals say the Pope has declared the priests who delayed accepting the Archpriest free of schism and disobedience; Parsons disputes it, and the priests send word to England.",
+   "limit": "The appealing side's account of a ruling they had not yet seen in writing; their opponents contested it."
+  },
+  {
+   "id": "p3",
+   "label": "The English books and the heresy charge",
+   "ref": "Mush's diary, 1 to 10 May 1602",
+   "lines": [
+    1717,
+    1740
+   ],
+   "anchor": {
+    "line": 1723,
+    "words": "Also manye heretical propositions wch Parsons had drawen out or"
+   },
+   "speaker": "John Mush, reporting cardinals Borghese and Arigone and the priests' answers",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The cardinals show English books and propositions Parsons drew from them; the priests say no quotation is rightly given or heretical, and are told the Pope would examine before condemning.",
+   "limit": "One party's account of its own defence. The books were not known to the priests who answered, they say."
+  },
+  {
+   "id": "p4",
+   "label": "Refusing to be made friends",
+   "ref": "Mush's diary, 2 to 4 October 1602",
+   "lines": [
+    2206,
+    2263
+   ],
+   "anchor": {
+    "line": 2224,
+    "words": "then in Christian charitie we were bound, nor displease the"
+   },
+   "speaker": "John Mush",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Suspecting a plan to have them reconciled with Parsons before the Pope, the four are relieved when the audience lapses; they felt bound only to ordinary Christian charity.",
+   "limit": "Mush's own reading of Parsons's motives; it is not shown here that Parsons planned what he suspected.",
+   "read_with": "The second narrative's account of the same day, lines 2807-2864"
+  },
+  {
+   "id": "p5",
+   "label": "Last audience in the diary: blessed beads and indulgences",
+   "ref": "Mush's diary, 16 to 19 October 1602",
+   "lines": [
+    2353,
+    2390
+   ],
+   "anchor": {
+    "line": 2353,
+    "words": "The 16 we were w* his Ho: & had a verie frendly audience, he"
+   },
+   "speaker": "John Mush",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "The Pope grants most of their requests: beads, crosses and medals blessed with indulgences, a privileged altar in England wherever Mush's crucifix stands, and journey money. He refuses the request about Charnock.",
+   "limit": "Records what was granted to these priests; it says little about how indulgences were understood."
+  },
+  {
+   "id": "p6",
+   "label": "Pope Clement asks if the Queen sent them",
+   "ref": "Second narrative, first audience",
+   "lines": [
+    2617,
+    2662
+   ],
+   "anchor": {
+    "line": 2618,
+    "words": "he had hard maruelous ill reports of them that the Queene of"
+   },
+   "speaker": "The anonymous narrator, reporting Clement VIII and the priests",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The Pope says he has heard they were suborned and paid by the Queen; they answer that she only allowed some imprisoned priests to go, and that heretics would not need to seek justice.",
+   "limit": "A narrative from the appealing side, which reports both sides of the conversation. Its author is not certain."
+  },
+  {
+   "id": "p7",
+   "label": "Eight complaints against the Archpriest",
+   "ref": "Second narrative, on Blackwell",
+   "lines": [
+    2739,
+    2785
+   ],
+   "anchor": {
+    "line": 2752,
+    "words": "consult betweene the Card, and his ho: whether Mr Blackwell was"
+   },
+   "speaker": "The anonymous narrator",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "The writer says seven complaints were admitted as proved, Blackwell kept his office, neither side was pleased, and the Bull only hinted at his faults.",
+   "limit": "The appellants' account of the outcome; it assigns the softening to the Jesuits' influence. Compare the Latin records.",
+   "read_with": "The third narrative's closing summary, lines 3039-3065"
+  }
+ ]
+}

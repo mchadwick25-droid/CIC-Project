@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/homily-to-those-who-had-not-attended-the-assembly-on-rom-xii",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "Chrysostom's homily about those absent from church, and on feeding your enemy (Romans 12:20)",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--homily-to-those-who-had-not-attended-the-assembly-on-rom-xii"
+ ],
+ "work_lines": [
+  15855,
+  16697
+ ],
+ "in_brief": "A sermon in English scolding the hearers for not bringing absent Christians to church, then explaining Paul's saying about heaping coals of fire on an enemy's head, with David's sparing of Saul. It ends urging forgiveness. The volume's note says it was preached at Constantinople, date unknown.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as a homily of St. Chrysostom, translated by W. R. W. Stephens.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15860,
+     "words": "St. Chrysostom: Homily"
+    },
+    {
+     "line": 15870,
+     "words": "translated by"
+    },
+    {
+     "line": 15872,
+     "words": "rev. w. r. w. stephens,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume's note says the date of this homily cannot be determined.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15894,
+     "words": "The date of this Homily cannot be determined"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The volume's note says allusions to the imperial palace and guard, with other internal points, prove it was delivered at Constantinople.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15895,
+     "words": "the allusions which it contains to the Imperial palace and guard"
+    },
+    {
+     "line": 15897,
+     "words": "delivered at Constantinople."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is preached to those present, who are blamed for not helping the absent; fathers of families and those admitted to the mysteries are addressed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15899,
+     "words": "seem vexatious and burdensome, reproving those who are"
+    },
+    {
+     "line": 16109,
+     "words": "How many fathers at any rate are there here"
+    },
+    {
+     "line": 16298,
+     "words": "who hast been initiated into the mysteries"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "An earlier long appeal had not worked: the church was again short of members, though crowds came on festival days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15892,
+     "words": "I did no good as it"
+    },
+    {
+     "line": 15986,
+     "words": "How am I distressed, think you"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A sermon in two parts: a rebuke and appeal about attendance, then an explanation of Romans 12:20 with an example from David and a call to forgive.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15892,
+     "words": "I did no good as it"
+    },
+    {
+     "line": 16344,
+     "words": "But the reminder of the passage causes much perplexity"
+    },
+    {
+     "line": 16590,
+     "words": "Nevertheless David did not act even thus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is the voice of a preacher anxious for his flock, who holds that hearing is not enough: Christians must bring others and practise what they hear.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15912,
+     "words": "tender care of your brethren."
+    },
+    {
+     "line": 16246,
+     "words": "Hearing profits nothing unless it is accompanied by practice."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is an English translation. The volume counts Chrysostom among the Greek Fathers, and a footnote here explains one of his Greek phrases.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15992,
+     "words": "this signifies “members of the Church,” merely"
+    },
+    {
+     "line": 1742,
+     "words": "Chrysostom was the most fruitful author among the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This English stands in volume IX of Schaff's Nicene and Post-Nicene Fathers; its preface, dated 1889, says Stephens, aided by two friends, newly translated or thoroughly revised the translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 468,
+     "words": "The translations are entirely new, or thoroughly"
+    },
+    {
+     "line": 472,
+     "words": "pains, with the aid of two friends"
+    },
+    {
+     "line": 483,
+     "words": "New York, March, 1889."
+    },
+    {
+     "line": 15872,
+     "words": "rev. w. r. w. stephens,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The preacher refers back to a former discourse in which he urged hearers to fetch their neighbours from their houses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16238,
+     "words": "I exhorted you in my former"
+    },
+    {
+     "line": 16239,
+     "words": "Go, each of you to the houses of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The preacher uses Jewish Sabbath strictness to shame absent Christians while calling the Jewish observance useless and harmful; this is Christian polemic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16124,
+     "words": "not blush before the Jews who keep their sabbath"
+    },
+    {
+     "line": 16136,
+     "words": "not profit them, but rather does them harm"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The volume says of Chrysostom's sermons generally that he published some himself, but most were taken down by shorthand writers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1768,
+     "words": "He published some of his sermons himself, but most"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "how this particular homily came down: the homily's title pages and footnotes, lines 15855-16697, and the volume preface, lines 455-485"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Each Christian is salt, leaven and light for others",
+   "ref": "sections 1-2",
+   "lines": [
+    15969,
+    16032
+   ],
+   "anchor": {
+    "line": 16016,
+    "words": "what profit is a Christian when he benefits no one"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "He says those present share blame for absent members and must advise, exhort and bring back the one who has drifted, as salt, leaven and light.",
+   "limit": "A preacher's appeal about members who stayed away; strong wording such as dragging them in is rhetoric of exhortation."
+  },
+  {
+   "id": "p2",
+   "label": "Summer heat as an excuse; the church building",
+   "ref": "section 2",
+   "lines": [
+    16032,
+    16097
+   ],
+   "anchor": {
+    "line": 16090,
+    "words": "owing to the pavement floor"
+   },
+   "speaker": "Chrysostom, quoting excuses he has heard",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Absent members pleaded heat and crowding; he answers that the building, with its paved floor and great height, is cooler than the market place.",
+   "limit": "A glimpse of one congregation and building, reported in order to rebuke."
+  },
+  {
+   "id": "p3",
+   "label": "What the assembly gives those who come",
+   "ref": "sections 3-4",
+   "lines": [
+    16148,
+    16221
+   ],
+   "anchor": {
+    "line": 16155,
+    "words": "If you have the benefit of prayers"
+   },
+   "speaker": "Chrysostom",
+   "questions": [],
+   "establishes": "He says worship, the fathers' prayers, common prayer and Scripture arm people for daily life and train them to govern passions, a rule greater than the emperor's.",
+   "limit": "The preacher's case for attending; not an order of service."
+  },
+  {
+   "id": "p4",
+   "label": "Why Paul spoke of coals of fire",
+   "ref": "section 5",
+   "lines": [
+    16340,
+    16415
+   ],
+   "anchor": {
+    "line": 16389,
+    "words": "with a kind of bait, I mean the"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C5.S8"
+   ],
+   "establishes": "He explains that Paul used hope of punishment as bait to get the wronged person to feed an enemy, so that kindness would then end the anger.",
+   "limit": "One preacher's solution to a difficulty in Romans 12:20, a saying he later traces to Solomon.",
+   "read_with": "Section 6, where he adds that the threat is also meant to move the wrongdoer to make peace"
+  },
+  {
+   "id": "p6",
+   "label": "David spares Saul, who still means him harm",
+   "ref": "sections 6-7",
+   "lines": [
+    16497,
+    16630
+   ],
+   "anchor": {
+    "line": 16562,
+    "words": "again be his adversary; yet he preferred exposing himself to danger"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "He holds up David, who spared Saul knowing Saul would pursue him again, spoke of him with honour, tried to win his friendship, and at last chose exile over harming him.",
+   "limit": "A preacher's portrait of a biblical hero, used to shame hearers who avenge themselves. He says killing Saul in self-defence would still have earned credit for moderation."
+  },
+  {
+   "id": "p5",
+   "label": "Forgive even when your anger is just",
+   "ref": "section 7",
+   "lines": [
+    16630,
+    16688
+   ],
+   "anchor": {
+    "line": 16665,
+    "words": "even if we have been unjustly ill-treated"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "He urges reconciliation whether anger is just or unjust, ties God's forgiveness to ours, and warns that enmity unresolved at death brings judgment on both.",
+   "limit": "Exhortation from a sermon. Just before, he praises David for sparing Saul at continuing risk to himself, while granting that acting in self-defence would have been blameless.",
+   "read_with": "Sections 6-7, on David and Saul"
+  }
+ ]
+}

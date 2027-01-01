@@ -1,0 +1,23 @@
+{"file":"international-missionary-council_jerusalem-meeting-1928-v2_1928.txt","sha256":"7212873f257aff64f3c344d2c3c9c3457518b9fb9dc8edc55d6d17ce09de0f7f","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":71547,"covered":0.949,"families":{"part":{"n":4,"missing":0,"resets":0,"quality":0.85,"clean":1.0,"median_words":22711,"ok":true},"chapter":{"n":10,"missing":0,"resets":0,"quality":0.97,"clean":1.0,"median_words":2712,"ok":true},"appendix":{"n":4,"missing":0,"resets":0,"quality":0.99,"clean":1.0,"median_words":483,"ok":true}},"contents_lines":[[210,441],[213,444],[4864,4879],[5001,5033],[5164,5179],[5193,5310],[5404,5640],[5503,5611],[5531,5544],[5572,5599],[5630,6090],[5676,5686],[5694,5705],[5982,6036],[6062,6081],[6118,6143],[6434,6435],[6456,6525],[6539,6564],[6613,6647]]},"sections":[
+["contents",1,"TABLE OF CONTENTS",207,462,861,1,"743f822a4116"],
+["part1",1,"‘Part One / PRELIMINARY PAPER",465,4621,31270,0,"98da2bb1aab8"],
+["part1/chapter1",2,"CHAPTER I / RELIGIOUS EDUCATION",486,4621,31178,4,"d3fabf9ca99d"],
+["part2",1,"Part Two / COMMENTS FROM THE FIELD",4624,8490,22711,0,"4ecea3f991cc"],
+["part2/chapter2",2,"CHAPTER II / ALL-INDIA CONFERENCE ON RELIGIOUS / EDUCATION",4657,6741,11844,0,"da6e16d35ed0"],
+["part2/chapter2/appendix1",3,"APPENDIX I / A STATEMENT / BY THE REVEREND E. STANLEY JONES, D.D.",6319,6362,297,0,"c517acd8d8d0"],
+["part2/chapter2/appendix2",3,"APPENDIX II / SUGGESTIONS ON THE IMPORTANCE OF THE HISTORY / OF RELIGIONS FOR RELIGIOUS EDUCATION",6365,6442,483,0,"392813a8a0e3"],
+["part2/chapter2/appendix3",3,"APPENDIX III / SYLLABUSES FOR THE TEACHING OF COMPARA- / TIVE RELIGION",6445,6675,953,0,"c1a233e8dcfb"],
+["part2/chapter2/appendix4",3,"APPENDIX IV / THE GROWTH OF THE IDEA OF GOD",6678,6741,368,0,"8bf21c229bbe"],
+["part2/chapter3",2,"CHAPTER III / CEYLON CHRISTIAN COUNCIL",6744,7036,1991,0,"f496b4fd07fc"],
+["part2/chapter4",2,"CHAPTER IV / CHRISTIAN EDUCATION",7039,7695,3830,0,"7c902d18bddd"],
+["part2/chapter5",2,"CHAPTER V / PoE SNATIONAL CHRISTIAN, COUNCIL OF / JAPAN",7698,8099,2423,0,"d12328f3f281"],
+["part2/chapter6",2,"CHAPTER VI / CHRISTIAN EDUCATION’ IN VAFRICA",8102,8490,2499,0,"0a010d6eaa84"],
+["part3",1,"Part Three / THE COUNCIL'S DISCUSSION",8493,9589,7283,0,"f01fc28fe36c"],
+["part3/chapter7",2,"CHAPTER VII / CHRISTIAN RELIGIOUS EDUCATION",8521,8971,3038,0,"7fefe54800e1"],
+["part3/chapter8",2,"CHAPTER VIII / TEACHING METHODS OF JESUS",8974,9181,1398,0,"d6e08376bf42"],
+["part3/chapter9",2,"CHAPTER IX / SUMMARY OF THE COUNCIL'S / DISCUSS LOIN",9184,9589,2634,0,"7bbe831d464f"],
+["part4",1,"‘Part Four / THE COUNCIL'S STATEMENT",9592,10496,6624,0,"abeb759fa5b2"],
+["part4/chapter10",2,"CHAPTER X / RELIGIOUS EDUCATION",9609,10496,6571,0,"7f6b83cbe49d"],
+["bibliography",1,"BIBLIOGRAPHY",10499,10665,614,1,"43c631490669"],
+["index",1,"INDEX",10668,11497,1877,1,"b9385f45e748"]
+]}

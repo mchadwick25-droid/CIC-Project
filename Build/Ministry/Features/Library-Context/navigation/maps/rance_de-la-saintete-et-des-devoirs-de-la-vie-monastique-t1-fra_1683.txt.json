@@ -1,0 +1,18 @@
+{"file":"rance_de-la-saintete-et-des-devoirs-de-la-vie-monastique-t1-fra_1683.txt","sha256":"fc0cac913d38822bb33f92b41fd24b61013a6356cbb67e31258f96f771c2ce1b","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",13,13,12286]],"evidence":{"words":127944,"covered":0.957,"families":{"chapter":{"n":14,"missing":1,"resets":0,"quality":1.0,"clean":0.86,"median_words":8678,"ok":true}},"contents_lines":[[225,783],[266,825]]},"sections":[
+["preface",1,"AVERTISSEMENT.",63,266,1249,1,"f53583965222"],
+["contents",1,"Table des Chapitres",269,939,4166,1,"3d132f6d2176"],
+["chapter1",1,"CHAPITRE PREMIER. / Question Première.",941,1122,1030,0,"068720faf83c"],
+["chapter2",1,"CHAPITRE II.",1125,1320,1247,0,"b3cd5231723c"],
+["chapter3",1,"CHAPITRE III. / T)e l'Origine de la 'vie Solitaire.",1323,1612,2059,0,"2bde17c7d2fb"],
+["chapter4",1,"CHAPITRE IV.",1614,2784,8678,0,"de21e4072c33"],
+["chapter5",1,"CHAPITRE V.",2787,4823,15415,2,"8a83faef429c"],
+["chapter6",1,"CHAPITRE VI.",4826,5050,1508,0,"cbcb5feeba98"],
+["chapter7",1,"CHAPITRE VII. / De l ^mour de Dieu,",5053,6514,10882,0,"e1b7abc2484f"],
+["chapter8",1,"CHAPITRE VIII.",6516,8055,11049,0,"cd4d3418314c"],
+["chapter9",1,"CHAPITRE IX. / De la charité ^ des devo/rs des Supérieurs.",8058,9921,13934,0,"9e2d958e55c1"],
+["chapter10",1,"CHAPITRE X.",9924,10919,7150,0,"3f24ae1369c5"],
+["chapter11",1,"CHAPITRE XI. / De la Tarière,",10922,12283,9867,0,"5891a7120697"],
+["chapter12",1,"CHAPITRE XIL / De la T^enitence,",12286,16520,30932,0,"0efcf8183852"],
+["chapter14",1,"CHAPITRE XIV. / * ^Des lugcmens de Dieu,",16523,17332,5801,0,"706059442ecc"],
+["chapter15",1,"^ CHAPITRE XV. / De la ComponBion.",17334,17758,2882,0,"34c3239a61a3"]
+]}

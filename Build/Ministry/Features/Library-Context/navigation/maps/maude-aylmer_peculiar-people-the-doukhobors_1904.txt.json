@@ -1,0 +1,16 @@
+{"file":"maude-aylmer_peculiar-people-the-doukhobors_1904.txt","sha256":"5ad38e4c82798cadff4e676ece0d5932204b6b27f2114932333765c53b686d15","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":104987,"covered":0.967,"families":{"chapter":{"n":11,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":9995,"ok":true}},"contents_lines":[[115,192],[123,143],[149,188]]},"sections":[
+["preface",1,"PREFACE",58,115,339,1,"90e7b1ec692d"],
+["contents",1,"CONTENTS",118,197,229,1,"1c7acfbfb54e"],
+["chapter1",1,"CHAPTER I / A RUSSIAN EXODUS",199,2064,13401,0,"fb3a38f73d79"],
+["chapter2",1,"CHAPTER II / PREPARATIONS IN CANADA",2067,3449,10369,0,"8e86a3923353"],
+["chapter3",1,"CHAPTER III / SOURCES OF DOUKHOBORISM",3452,4722,9696,0,"02c2a9d289e4"],
+["chapter4",1,"CHAPTER IV / DOUKHOBOR HISTORY",4725,7362,20541,0,"90bc5f4da4c2"],
+["chapter5",1,"CHAPTER V / FIRST YEARS IN CANADA",7365,8705,10295,0,"4e355643b3ec"],
+["chapter6",1,"CHAPTER VI / THE DOUKHOBOR PILGRIMAGE",8708,9667,7412,0,"0aac15b77a3f"],
+["chapter7",1,"CHAPTER VII / MORE ABOUT THE PILGRIMAGE",9670,10181,4099,0,"915766bb7033"],
+["chapter8",1,"CHAPTER VIII / COMMUNISM",10184,11153,7508,0,"3a0e4b0fe56a"],
+["chapter9",1,"CHAPTER IX / A LETTER FROM TOLSTOY TO / THE CANADIAN DOUKHOBORS / DEAR BROTHERS AND SISTERS,",11156,11448,2487,0,"8cfd6f0423d0"],
+["chapter10",1,"CHAPTER X / A CRITICISM OF TOLSTOY",11451,12727,10567,0,"d5f48b3ff3f8"],
+["chapter11",1,"CHAPTER XI / CONCLUSION",12730,13500,5099,0,"eb3c808291aa"],
+["index",1,"INDEX",13503,14664,2877,1,"d7dad48b0efc"]
+]}

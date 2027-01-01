@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "cano-melchor-de-locis-theologicis-lat-gastius1563/cano-de-locis-theologicis-1563",
+ "file": "cano-melchor_de-locis-theologicis-lat_gastius1563.txt",
+ "title": "Melchor Cano, On the sources of theology (De locis theologicis, 1563)",
+ "row_ids": [
+  "cano-melchor_de-locis-theologicis-lat_gastius1563--cano-de-locis-theologicis-1563"
+ ],
+ "work_lines": [
+  75,
+  74200
+ ],
+ "in_brief": "Melchor Cano, a Dominican who had held a Salamanca chair, sets out in Latin the sources from which theologians draw their arguments, from Scripture and tradition to reason and history. Printed after his death, it lacks two planned books. The held scan is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title matter names Melchor Cano, Dominican, professor of theology, bishop of the Canaries, formerly holder of the chief chair at Salamanca.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "primarie cathedre in acade-"
+    },
+    {
+     "line": 160,
+     "words": "IN ACADEMIA SALMANTISXS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A treatise on the loci, the places from which a theologian draws arguments. Cano lists ten, running from Scripture and tradition through Church, councils and Rome to reason, philosophers and history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 488,
+     "words": "Primusigiturlocus e(t au&toritasfacrze"
+    },
+    {
+     "line": 539,
+     "words": "Poftremus denig; eft human"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Cano separates his subject from books of commonplaces on topics such as justification, grace, sin and faith. He says Lutherans, not only Philip but Calvin too, wrote such books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 458,
+     "words": "inis Lutheranis non modo Philippus /fed"
+    },
+    {
+     "line": 459,
+     "words": "Calainusetiam fecit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "A note to the reader says Cano left twelve books finished, and that two more are missing: death overtook him and he left them incomplete.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74185,
+     "words": "J etamen admonitum «oelim, duos buic operidee["
+    },
+    {
+     "line": 74191,
+     "words": "hbros quos author 7Horte prauentus veliquit tafeétos"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The opening plan announces fourteen books, including use of the sources in expounding Scripture and arguments proper against heretics, Jews, Muslims and pagans, though the title speaks of twelve.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "decim libros partiri conftitui"
+    },
+    {
+     "line": 297,
+     "words": "nam argumentis proprie aduerfum here"
+    },
+    {
+     "line": 162,
+     "words": "Libri duodecim. ."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "A censor's approval in the front matter is dated 1562. The host library's record gives 1563 for printing; the title-page year is cut off in this scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "M. D. LXIL"
+    },
+    {
+     "line": 5,
+     "words": "the title-page year is cut off in the OCR"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The censor, the Benedictine Rodrigo Vadillo, says readers owe the book to Archbishop Fernando Valdés of Seville, whom the author left as its heir and who saw it published.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78,
+     "words": "Roderici Vadilei Benedi&ini"
+    },
+    {
+     "line": 115,
+     "words": "Hifpalenfi Ferdinando"
+    },
+    {
+     "line": 116,
+     "words": "hutus operis przclari hrédé rcliquit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Cano writes as a Catholic scholastic against Lutherans and others, and defends the Council of Trent's decree on the Latin Bible and the authority of the Roman see.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8721,
+     "words": "Concilium T ridentint"
+    },
+    {
+     "line": 8798,
+     "words": "Latina editione habentur pro facris"
+    },
+    {
+     "line": 34989,
+     "words": "manifefté colligi"
+    },
+    {
+     "line": 458,
+     "words": "inis Lutheranis non modo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Cano recalls his teacher, brother Francisco de Vitoria, whose surname is garbled in this scan: delighted by Cano's talent, he feared Cano might boldly trample his master's footsteps.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55694,
+     "words": "feum hiBoriaL"
+    },
+    {
+     "line": 55698,
+     "words": "folità dicere audiui poftquá"
+    },
+    {
+     "line": 55704,
+     "words": "ptoris veftigia conculcarem"
+    },
+    {
+     "line": 105,
+     "words": "Francifci à Vi&oria difcipulü"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 431,
+     "words": "(ap. ultimum. Delocorum."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The preface addresses the reader and the work is framed for theologians: it says preaching's use of the sources is easy to state but left out as foreign to a school treatise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 285,
+     "words": "populari quis eorum fit vfus"
+    },
+    {
+     "line": 289,
+     "words": "neab Íchole infututo aliena videa"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held file is an uncorrected scan of the first edition, which the host record places at Salamanca. The title page and many words are badly garbled, so quotations need checking against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Salamanca: Mathias Gastius (the host record"
+    },
+    {
+     "line": 8,
+     "words": "is reproduced after this header unaltered"
+    },
+    {
+     "line": 9,
+     "words": "OCR poor: second witness"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Cano says modern scholars' labour has made older learning easier to grasp and arrange, and he judges it worthwhile to give theology its own sources from which to argue and refute.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "recentiorum inopia docendi facilitate"
+    },
+    {
+     "line": 215,
+     "words": "vopria ducat"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Cano wrote the books: title matter, censor's approval and preface, lines 14-300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The ten sources of theology set out",
+   "ref": "Book I, last chapter",
+   "lines": [
+    431,
+    568
+   ],
+   "anchor": {
+    "line": 488,
+    "words": "Primusigiturlocus e(t au&toritasfacrze"
+   },
+   "speaker": "Cano",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Theology argues first from authority and then from reason; the ten sources are listed, with unwritten traditions of Christ and the apostles second after Scripture.",
+   "limit": "One sixteenth-century Dominican's scheme. The scan is rough; check the wording of the list against page images."
+  },
+  {
+   "id": "p2",
+   "label": "Why the apostles left some things unwritten",
+   "ref": "Book III, on apostolic traditions",
+   "lines": [
+    14730,
+    14990
+   ],
+   "anchor": {
+    "line": 14885,
+    "words": "citur bifto. Apoftolorum traditionibus inhizreatur."
+   },
+   "speaker": "Cano, citing Hegesippus, Ignatius, Tertullian and others",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Cano gives reasons for unwritten apostolic teaching and says tradition serves better than Scripture against heretics, since they and Catholics dispute Scripture's meaning.",
+   "limit": "His argument for one side of a Reformation quarrel. His reports of early writers are his own and need checking in those writers."
+  },
+  {
+   "id": "p3",
+   "label": "When a general council can err",
+   "ref": "Book V, conclusions on councils",
+   "lines": [
+    25360,
+    25620
+   ],
+   "anchor": {
+    "line": 25372,
+    "words": "nec confirmatum eft, errare in fide"
+   },
+   "speaker": "Cano",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "A general council neither gathered nor confirmed by the pope can err in faith, nor is a papally gathered one safe without confirmation; one confirmed by papal authority gives certain assurance of Catholic doctrine.",
+   "limit": "A papal-party position argued in the schools; the examples from early councils are Cano's reading of them."
+  },
+  {
+   "id": "p4",
+   "label": "The Roman bishop as Peter's successor",
+   "ref": "Book VI",
+   "lines": [
+    34684,
+    35032
+   ],
+   "anchor": {
+    "line": 34687,
+    "words": "tendumeft, Romanum pontificem"
+   },
+   "speaker": "Cano",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Cano holds that Scripture does not itself reveal the Roman bishop's succession to Peter; it is known from histories and apostolic tradition, and Gospel promises to Peter apply to Rome.",
+   "limit": "Cano's Catholic argument against those he calls heretics; it is not a neutral account of early Roman history."
+  },
+  {
+   "id": "p5",
+   "label": "The Latin Vulgate in controversy",
+   "ref": "Book II, on the Latin edition",
+   "lines": [
+    8655,
+    8870
+   ],
+   "anchor": {
+    "line": 8798,
+    "words": "Latina editione habentur pro facris"
+   },
+   "speaker": "Cano, quoting the Council of Trent",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "Cano states conclusions that the old Latin version should settle disputes on faith and morals among Catholics, and quotes Trent's decree declaring it authentic.",
+   "limit": "It defends a church decree; the scan is damaged around the first conclusion, so read the page images before quoting."
+  },
+  {
+   "id": "p6",
+   "label": "False stories about saints",
+   "ref": "Book XI, on history",
+   "lines": [
+    53965,
+    54245
+   ],
+   "anchor": {
+    "line": 53993,
+    "words": "Ludouici querella. de hiftorij"
+   },
+   "speaker": "Cano, quoting a complaint by one Ludovicus and Pope Gelasius's rule",
+   "questions": [
+    "C13.S3",
+    "C16.S2"
+   ],
+   "establishes": "Cano agrees that inventing pious falsehoods harms belief in true accounts, faults writers who put feeling before truth, and reports why Rome did not read anonymous martyr accounts.",
+   "limit": "A scholar's complaint about some church histories; it does not reject saints' lives as such. Where he quotes others, keep their words apart from his."
+  },
+  {
+   "id": "p7",
+   "label": "Cano on learning from his teacher",
+   "ref": "Book XII, preface",
+   "lines": [
+    55688,
+    55770
+   ],
+   "anchor": {
+    "line": 55758,
+    "words": "laude perfe&tus. Memini de przceptore"
+   },
+   "speaker": "Cano",
+   "questions": [],
+   "establishes": "Cano honours his teacher Francisco de Vitoria, reports the teacher's worry about him, and holds that a theologian need not swear to any master's every word.",
+   "limit": "A personal recollection by the pupil. The scan garbles the surname here; the censor's approval in the front matter names Vitoria as his teacher."
+  }
+ ]
+}

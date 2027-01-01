@@ -1,0 +1,298 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v6-no4-january-1926/lady-surma-d-bait-mar-shimun-speech-at-the-association-s-ann",
+ "file": "christian-east_v6-no4-january-1926.txt",
+ "title": "Lady Surma's speech on the Assyrians at a London anniversary meeting, 1925",
+ "row_ids": [
+  "christian-east_v6-no4-january-1926--surma-speech-at-the-anniversary-1925"
+ ],
+ "work_lines": [
+  245,
+  351
+ ],
+ "in_brief": "Lady Surma d'Bait Mar Shimun, Regent of the Assyrians, speaking in London in 1925, thanks the English Church and asks England to do justice to her people, who she says are still refugees. The journal prints it in English from an interpretation of her Syriac.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The journal gives the speech to Lady Surma d'Bait Mar Shimun, styled Regent of the Assyrians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "Lady Surma d’Bait Mar Shimun, Regent of the Assyrians, delivered"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "She spoke in Syriac, and Fr. Heazell interpreted. The printed words are English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "her speech in Syriac, which was interpreted by Fr. Heazell"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The journal says it reprints the Church Times' summary of the speeches at King's College, so this may not be her speech in full.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 161,
+     "words": "We reprint the Church Times’ summary of the King’s College"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The meeting was on the evening of Wednesday 18 November 1925, during the Association's anniversary.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "Among these pleasing memorabilia the 1925 anniversary has a"
+    },
+    {
+     "line": 126,
+     "words": "Thus on Tuesday evening, Nov. 17th, we sang"
+    },
+    {
+     "line": 128,
+     "words": "self preaching to us a noteworthy sermon. On the Wednesday"
+    },
+    {
+     "line": 140,
+     "words": "fashion which was exquisitely beautiful. In the evening of the same"
+    },
+    {
+     "line": 637,
+     "words": "STREET, W., ON WEDNESDAY, Nov"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It was an open meeting at King's College, London, of the Anglican and Eastern Churches Association, chaired by Earl Beauchamp.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "day, Earl Beauchamp, K.G., presided at an open meeting in King’s"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "She speaks while a frontier line is in dispute, and says Turkish troops invaded Christian villages in Goyan two months before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "in the country south of the disputed frontier line"
+    },
+    {
+     "line": 309,
+     "words": "Only two months ago the Turkish troops invaded Christian"
+    },
+    {
+     "line": 311,
+     "words": "happened while the frontier line was being considered at the Geneva"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a public appeal: thanks to the English Church, a plea for justice from Britain, and a call to support refugees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 252,
+     "words": "We do not forget,’’ she said, “ that the English Church"
+    },
+    {
+     "line": 289,
+     "words": "We look to England to see that justice is done to our little nation."
+    },
+    {
+     "line": 321,
+     "words": "have recently made an appeal; and I ask all here to see that that"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She speaks for her own nation as an interested party, pressing the British government and public on its behalf.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 349,
+     "words": "T hope this meeting will help your Government in understanding"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The text is in The Christian East, volume VI, number 4, January 1926, in an uncorrected scan with stray marks and some misread letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "JANUARY, 1926. ] (Voi. VI.. No. 4,"
+    },
+    {
+     "line": 333,
+     "words": "Assynan Levies."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Her figure, that two-thirds of the nation were lost since 1915 to war, disease and famine, is her own claim, made in an appeal for help.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "But since 1915 two-thirds of our nation have been lost through"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "She says her people have been kept in suspense since the Armistice, and are still refugees and wanderers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 270,
+     "words": "our people have been kept in"
+    },
+    {
+     "line": 273,
+     "words": "suspense since the Armistice, and are still refugees and wanderers"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The journal's next number prints Canon Douglas's introduction of her: aunt of the Assyrians' young hereditary chieftain, who is also their Archbishop.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3451,
+     "words": "A report of the farewell given Lady Surma",
+     "file": "christian-east_v7-no1-april-1926.txt"
+    },
+    {
+     "line": 3600,
+     "words": "She is the aunt of the present",
+     "file": "christian-east_v7-no1-april-1926.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The next number also prints what it calls the verbatim text of her own broadcast of 17 February 1926. There she puts the scattered nation at perhaps under 100,000.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v7-no1-april-1926.txt",
+     "line": 3453,
+     "words": "her own speech and the words with which"
+    },
+    {
+     "file": "christian-east_v7-no1-april-1926.txt",
+     "line": 3460,
+     "words": "on February 17th"
+    },
+    {
+     "file": "christian-east_v7-no1-april-1926.txt",
+     "line": 3627,
+     "words": "less, perhaps, than 100,000"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Loss and exile since 1915",
+   "ref": "Speech: losses and refugees",
+   "lines": [
+    267,
+    307
+   ],
+   "anchor": {
+    "line": 267,
+    "words": "But since 1915 two-thirds of our nation have been lost through"
+   },
+   "speaker": "Lady Surma d'Bait Mar Shimun, through Fr. Heazell's interpretation",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "She says two-thirds of the nation were lost since 1915, her people are still refugees, and the Turk is squeezing them out of existence.",
+   "limit": "One leader's appeal in 1925; the figures and the blame are hers, given through an interpreter and a newspaper summary."
+  },
+  {
+   "id": "p2",
+   "label": "The appeal to England",
+   "ref": "Speech: Goyan, Iraq, the Levies and the mandate",
+   "lines": [
+    309,
+    351
+   ],
+   "anchor": {
+    "line": 337,
+    "words": "out the Turks. Is it for this that we are to be punished?"
+   },
+   "speaker": "Lady Surma d'Bait Mar Shimun, through Fr. Heazell's interpretation",
+   "questions": [],
+   "establishes": "She reports a Turkish invasion in Goyan and praises British order in Iraq. She says Assyrians fought beside Indian troops in the war and now serve under British officers. She asks England for justice.",
+   "limit": "Political advocacy before a British audience; it gives her side of a frontier question."
+  },
+  {
+   "id": "p3",
+   "label": "Thanks for the English mission",
+   "ref": "Speech: opening",
+   "lines": [
+    252,
+    265
+   ],
+   "anchor": {
+    "line": 262,
+    "words": "these priests and laymen have been greatly blessed by God"
+   },
+   "speaker": "Lady Surma d'Bait Mar Shimun, through Fr. Heazell's interpretation",
+   "questions": [],
+   "establishes": "She credits priests and laymen of the English Church's mission, over thirty years, with raising educated clergy and with village schooling among her people.",
+   "limit": "Courtesy and gratitude to hosts; it is not an assessment of the mission."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{"file":"miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt","sha256":"06d974cbb23455ea27ba7f71209015e6a1bc0a6f97fcf1d69539f9dae3062d93","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":131734,"covered":0.983,"families":{"chapter":{"n":15,"missing":0,"resets":0,"quality":1.0,"clean":0.93,"median_words":5519,"ok":true}},"contents_lines":[[236,417],[243,406]]},"sections":[
+["preface",1,"PREFACE",100,420,2160,1,"b98cd19924bc"],
+["chapter1",1,"CHAPTER I. / PREDISPOSING CAUSES.",423,845,3241,0,"d14b2056ba82"],
+["chapter2",1,"CHAPTER 11. / EDWARD IRVING.",848,1437,4462,2,"fff9a015f2be"],
+["chapter3",1,"CHAPTER III. / EARLY MEETINGS.",1440,2214,5110,0,"38df3d923e7c"],
+["chapter4",1,"CHAPTER IV. / EARLY PROPHESYINGS.",2217,2841,4927,0,"52e8f7b8bdfc"],
+["chapter5",1,"CHAPTER V. / PROPHESYINGS IN LONDON.",2844,3506,5165,0,"0e42b7a43232"],
+["chapter6",1,"CHAPTER VI. / TRIALS AND DIFFICULTIES.",3509,4369,7037,0,"d6de8ad7831e"],
+["chapter7",1,"CHAPTER VII. / ORGANIZATION.",4372,5345,7574,0,"ebc87396178f"],
+["chapter8",1,"CHAPTER VIII. / ORGANIZATION {cOliti?!Ucd) .",5348,6377,7841,0,"c3be5be5ea51"],
+["chapter9",1,"CHAPTER IX. / APOSTOLIC RULE.",6380,7227,6449,0,"66174a465f02"],
+["chapter10",1,"CHAPTER X. / APOSTOLIC JOURNEYS.",7230,7789,4315,0,"1a37d0a25b60"],
+["chapter11",1,"CHAPTER XI. / DISRUPTION OF THE TWELVE-FOLD UNITY.",7792,8455,5122,0,"4116e1063c28"],
+["chapter12",1,"CHAPTER XII. / LITURGICAL STUDIES,",8458,9240,5874,0,"07c58b5fff74"],
+["chapter13",1,"CHAPTER XIII. / THE GATHERING OF THE HARVEST.",9243,10020,6150,0,"8c1afef256bb"],
+["chapter14",1,"CHAPTER XIV. / THE LATTER DAYS OF THE APOSTLES.",10023,10957,7126,0,"6daa84c5292c"],
+["chapter15",1,"CHAPTER XV. / THE LATTER DAYS OF THE APOSTLES {Continued).",10960,16641,49052,4,"89fe8b9bec92"]
+]}

@@ -1,0 +1,365 @@
+{
+ "schema_version": 1,
+ "work_key": "seidemann-thomas-muenzer-eine-biographie-with-urku/seidemann-thomas-m-nzer-1842-with-the-beilagen-m-ntzer-s-let",
+ "file": "seidemann_thomas-muenzer-eine-biographie-with-urkunden-deu_arnold1842.txt",
+ "title": "Seidemann's life of Thomas Müntzer, with letters and documents (1842)",
+ "row_ids": [
+  "seidemann_thomas-muenzer-eine-biographie-with-urkunden-deu_arnold1842--seidemann-thomas-munzer-1842-with-the-beilagen-muntzer-s"
+ ],
+ "work_lines": [
+  13,
+  9414
+ ],
+ "in_brief": "An 1842 German biography of Thomas Müntzer built on Dresden archive files, with an appendix of documents by him and by others. The author denies Müntzer was great beside the Wittenberg reformers and calls him a victim of fanaticism. The scan is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The catalogue names Johann Karl Seidemann as author. The name cannot be read on the scanned title page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Johann Karl Seidemann (the host record; not readable on the title page)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated 1842 near Dresden, at a place that appears to be Eschdorf; the day and month are partly garbled.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 307,
+     "words": "efcbbbrf bei ©reSbcn"
+    },
+    {
+     "line": 308,
+     "words": "©ejtbt. 1842"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The scan reads the title-page year as 1849, against the 1842 of the preface and the catalogue. The digit may be a misreading.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "18 4 9."
+    },
+    {
+     "line": 4,
+     "words": "reads the title-page year as \"18 4 9\""
+    },
+    {
+     "line": 308,
+     "words": "©ejtbt. 1842"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The book is a life of Thomas Müntzer followed by an appendix of documents, which the author asks readers not to pass over.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "baf bie S3 ei lagen ni^t uberfe^en"
+    },
+    {
+     "line": 171,
+     "words": "Dorgejogcn, ciaS üttt."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The preface says the files on Müntzer in the Dresden state archive, seen with the ministry's permission, are almost all in original hands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "auf mein SJitten bie fflenuj^ung beö ^auptjlaa(darc()i\\)4"
+    },
+    {
+     "line": 163,
+     "words": "fafi nur Sigen^änbiged ent^eUf"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The book grew from long collecting for a history of Duke George the Bearded of Saxony; the author chose to treat the Müntzer material as a separate small work.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "d^efc^id^te ©eorgd bcd Sättigen"
+    },
+    {
+     "line": 164,
+     "words": "Me Uititid0lt(^teU flax"
+    },
+    {
+     "line": 172,
+     "words": "md f!(^) über SWunjer t>orfanb"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The author asks readers and reviewers to judge it as a biography, not as a history of the great Peasants' War, which he says he would not give.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 186,
+     "words": "nimlt4> Scfet mi^ iBeort^Uer fic^ mit mir"
+    },
+    {
+     "line": 189,
+     "words": "®ef(f)ic^te beö gropen bentfrifien SBauernfriegd"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author says he sees Müntzer differently from the usual view: no great figure beside the Wittenberg reformers, but made famous by opposing them from close by.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "8Bie aber fapte ic^ fWflnjem anf"
+    },
+    {
+     "line": 199,
+     "words": "eine großartige Orfc^eitnmg beit"
+    },
+    {
+     "line": 200,
+     "words": "tßittenbergem gegeitftber nii^t ifl"
+    },
+    {
+     "line": 202,
+     "words": "Dppolttion gegen bie ffiittenberger"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "At Müntzer's death the author calls him a lamentable victim of religious and political fanaticism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4934,
+     "words": "(So enbete iüKün^a' mit i^ib unb M^n"
+    },
+    {
+     "line": 4935,
+     "words": "ceiigiö^beiHofiiatifct^en gfanati^mud"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The appendix is not only Müntzer's own letters. It also prints letters by others, including Luther to Duke George and Duke John to Duke George.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9374,
+     "words": "boctoi: SRartinuö luf^cc."
+    },
+    {
+     "line": 9095,
+     "words": "Sodann ber Vettere efgen^dnbtg an ^erjog"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is in German. The appendix includes documents in German and in Latin, such as a 1520 Latin letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5493,
+     "words": "1520, 3. SottiiAr."
+    },
+    {
+     "line": 5516,
+     "words": "▼ale in Xqo letu datam 1520"
+    },
+    {
+     "line": 6,
+     "words": "Language: deu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held file is uncorrected scan text of a Fraktur print from Dresden and Leipzig, and is badly garbled. Check any wording against page images before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR poor (Fraktur): second witness."
+    },
+    {
+     "line": 3,
+     "words": "Publisher: Dresden and Leipzig: Arnoldische Buchhandlung"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "On Müntzer's early life the author is wary. He calls it an unbelievable tale that the counts of Stolberg had Müntzer's father hanged.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 337,
+     "words": "unglauOivurbige <Sa^c"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The author on his sources and aim",
+   "ref": "Preface",
+   "lines": [
+    154,
+    309
+   ],
+   "anchor": {
+    "line": 162,
+    "words": "über SRüttjer toor^anbnen ^Ictenfiücfe"
+   },
+   "speaker": "The biographer",
+   "questions": [],
+   "establishes": "He explains how archive files on Müntzer led to a separate biography, its limits, and why the appended documents matter.",
+   "limit": "One scholar's account of his method in the 1840s; it says nothing of Müntzer's own words."
+  },
+  {
+   "id": "p2",
+   "label": "Müntzer's 1521 statement at Prague",
+   "ref": "Appendix, document dated 1 November 1521",
+   "lines": [
+    6782,
+    6908
+   ],
+   "anchor": {
+    "line": 6784,
+    "words": "34l Sorna« ?Kuncjnf ton ©tofbergf bffennf"
+   },
+   "speaker": "Thomas Müntzer",
+   "questions": [
+    "C2.S4",
+    "C5.S2"
+   ],
+   "establishes": "Müntzer declares before the church that no monk or priest gave him a true account of faith. He presses that God's living word must be heard, not dead letters, and foretells a new church.",
+   "limit": "His own early protest, in a garbled scan. Its argument is polemical and needs the page images to be read closely."
+  },
+  {
+   "id": "p3",
+   "label": "Müntzer to his brothers on enduring expulsion",
+   "ref": "Appendix, letter of 19 March 1523",
+   "lines": [
+    7452,
+    7492
+   ],
+   "anchor": {
+    "line": 7456,
+    "words": "bitte euc^ bad t)r tu^ met}n« oortrei)«"
+   },
+   "speaker": "Thomas Müntzer",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He asks his dearest brothers not to take offence at his being driven out; such trials, he writes, empty the soul's depth and prepare it for the Spirit.",
+   "limit": "A private letter of one preacher under pressure; it shows his view of suffering, not a congregation's."
+  },
+  {
+   "id": "p4",
+   "label": "Müntzer's farewell letter to Mühlhausen",
+   "ref": "Appendix, letter of 17 May 1525, dictated",
+   "lines": [
+    8405,
+    8456
+   ],
+   "anchor": {
+    "line": 8409,
+    "words": "((S^iijiof Sauen bictirt.)"
+   },
+   "speaker": "Müntzer, dictating from captivity",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He accepts his death, blames self-seeking for the defeat, urges Mühlhausen not to anger the authorities or repeat the bloodshed at Frankenhausen, and asks that his wife receive his goods.",
+   "limit": "Dictated by a prisoner expecting death, after defeat; his words then may not match his earlier preaching."
+  },
+  {
+   "id": "p5",
+   "label": "A recorded statement of retraction before lords",
+   "ref": "Appendix, document of 17 May 1525",
+   "lines": [
+    8466,
+    8506
+   ],
+   "anchor": {
+    "line": 8491,
+    "words": "3cum onbern, tox^t er mantc^erlct) Optnton"
+   },
+   "speaker": "A record of Müntzer's requests, in the third person",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The record says he admits preaching against due obedience and errors on the sacrament against church order, wishes to die reconciled, and asks that his letter reach Mühlhausen.",
+   "limit": "A custody record in another's words, addressed to counts and knights. It cannot by itself show what he freely believed."
+  },
+  {
+   "id": "p6",
+   "label": "The biographer's account of the executions",
+   "ref": "Biography, end",
+   "lines": [
+    4880,
+    5000
+   ],
+   "anchor": {
+    "line": 4900,
+    "words": "foll er üor ^obe^anßji"
+   },
+   "speaker": "The biographer, with cited older reports",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He relates the executions at Mühlhausen, says Müntzer, forced or willing, took communion the Catholic way and reportedly could not pray the creed, and judges his end.",
+   "limit": "Partly from hostile and second-hand older accounts, told in 1842. Page breaks and scan damage cut some sentences."
+  }
+ ]
+}

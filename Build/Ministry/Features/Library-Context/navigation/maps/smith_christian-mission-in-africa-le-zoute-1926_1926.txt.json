@@ -1,0 +1,16 @@
+{"file":"smith_christian-mission-in-africa-le-zoute-1926_1926.txt","sha256":"9631c936c61a0d9b593c1d3c6e14a1ea81e896f1a9b53f3a56c8ec4e937cb4ea","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":82174,"covered":0.95,"families":{"chapter":{"n":11,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":3987,"ok":true}},"contents_lines":[[206,251],[5396,5557],[5687,5932],[6180,6216],[6501,6528],[8688,9046]]},"sections":[
+["preface",1,"PREFACE",154,207,430,1,"9c5f4cb03ac8"],
+["contents",1,"CONTENTS",210,257,185,1,"3e4e29fffbef"],
+["chapter1",1,"CHAPTER I / THE NEW AFRICA",260,604,2858,0,"bbef4197b58e"],
+["chapter2",1,"CHAPTER II / RETROSPECT",607,836,1920,0,"2c6f2af4dcdc"],
+["chapter3",1,"CHAPTER III / FACING THE FACTS",839,1410,4917,0,"5dfb34bbc93b"],
+["chapter4",1,"CHAPTER IV / THE CONFERENCE",1413,1919,4308,0,"244755325e1f"],
+["chapter5",1,"CHAPTER V / PREACHING THE GOSPEL TO AFRICANS",1922,2471,4851,0,"6f963f097150"],
+["chapter6",1,"CHAPTER VI / THE AFRICAN CHURCH",2474,2896,3609,0,"a4bf4fca620c"],
+["chapter7",1,"CHAPTER VII / EDUCATION",2899,3719,7183,0,"92980e59e060"],
+["chapter8",1,"CHAPTER VIII / TOWARDS A HEALTHY AFRICA",3722,4141,3774,0,"ccccefbefb45"],
+["chapter9",1,"CHAPTER IX / LAND AND LABOUR IN AFRICA",4144,4620,4023,0,"e9c24236611b"],
+["chapter10",1,"CHAPTER X / CO-OPERATION IN AND FOR AFRICA",4623,5071,3952,0,"0fc26ee1f029"],
+["chapter11",1,"CHAPTER XI / WHAT IT ALL MEANS TO US",5074,9742,36673,4,"613a6ad3b7f7"],
+["index",1,"INDEX",9745,10645,2913,1,"1b0fa23fa3ad"]
+]}

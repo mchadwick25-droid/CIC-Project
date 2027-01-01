@@ -1,0 +1,334 @@
+{
+ "schema_version": 1,
+ "work_key": "palamas-opera-omnia-pg151-grc-lat-migne1865/gregory-palamas-homilies-and-sermons-greek-with-latin-in-mig",
+ "file": "palamas_opera-omnia-pg151-grc-lat_migne1865.txt",
+ "title": "Gregory Palamas, homilies (Greek and Latin, Migne, Patrologia Graeca 151)",
+ "row_ids": [
+  "palamas_opera-omnia-pg151-grc-lat_migne1865--gregory-palamas-homilies-and-sermons-greek-with-latin-in"
+ ],
+ "work_lines": [
+  424,
+  12776
+ ],
+ "in_brief": "Gregory Palamas preaches, in places plainly to Thessalonians, on feasts, fasting, peace and the light of the Transfiguration. Migne reprints the Greek from a Jerusalem edition of 1857 with Latin beside it. The held scan is uncorrected, and some pages appear to be missing.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume's contents list gives these sermons and homilies to Gregory Palamas, metropolitan of Thessalonica.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "GREGORIUS PALAMAS THESSALONICENSIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The pieces are church homilies, several headed by their occasion, such as the second Sunday of Lent or the first week's Wednesday.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3805,
+     "words": "Secunda sancte quadragesime Dominica habita"
+    },
+    {
+     "line": 2499,
+     "words": "Ejusdem homilia exhortatoria ad jejunium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preacher addresses his hearers as brothers. In a fasting homily he calls the Thessalonians whom Paul addressed \"our ancestors\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5421,
+     "words": "Magnus Paulus Thessalonicensibus proavis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "In the first homily as held, he speaks of hatred and civil strife in the city, says he has now come to its people, and urges them to peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 514,
+     "words": "Verum mutoum superveniens odium"
+    },
+    {
+     "line": 617,
+     "words": "vos jam constituti sumus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "This is a bishop's preaching from one side of a dispute. In a Transfiguration homily he attacks learned opponents who take the light on Thabor to be created.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10732,
+     "words": "iuter nos Gracanica eruditione"
+    },
+    {
+     "line": 10737,
+     "words": "trausformationis, quod apostoli oculis viderunt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Migne prints the homilies in Greek with a Latin version beside it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Language: grc (Greek with parallel or following Latin translation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca, volume 151, printed at Paris in 1865, the second volume of Gregory's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "GREGORII TOMUS POSTERIOR"
+    },
+    {
+     "line": 237,
+     "words": "IN VIA DICTA THIBAUD"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The contents list says the forty-three homilies come from the Jerusalem edition of 1857, printed at the press of the Holy Sepulchre.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "Homilie quadraginta tres, ex editione Hierosolymitana"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A held copy of the 1857 Jerusalem edition calls itself forty-one homilies on its title page; Migne's list counts two sermons and forty-three homilies.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palamas_homiliae-41-grc_jerusalem1857.txt",
+     "line": 94,
+     "words": "Ὁμιλίαι tecoupdnovta χαὶ μία"
+    },
+    {
+     "line": 253,
+     "words": "Sermones duo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan passes from the contents list into a homily with no heading, apparently partway through it, so the opening seems to be missing.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 442,
+     "words": "Naw cum tria die"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Page numbers jump from the 430s to 451 just after Homily 35 begins, so most of that homily on the Transfiguration appears to be missing.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10905,
+     "words": "u eamdem venerandam Domiui"
+    },
+    {
+     "line": 10984,
+     "words": "451 GREGORII PALAMJE 42"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "The 1857 edition's contents list says the first homily, on peace, was spoken after the third day of his coming to Thessalonica.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palamas_homiliae-41-grc_jerusalem1857.txt",
+     "line": 32965,
+     "words": "Περί τῆς πρὸς ἀλλήλους εἰρήνης"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The volume's title page sets its authors under the fourteenth century, at the year 1350. That is a label for the volume, not a date for any homily.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "SAECULUM XIV. ANNUS 1350"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "A footnote to the homily on the cross says it and the one after it were first published by Chr. Frid. Matthaei. The note is damaged in the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4260,
+     "words": "primus cdidit Chr Frid"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "dates for the single homilies: the contents list and title pages, lines 160-420, and the opening homily, lines 424-745"
+  },
+  {
+   "field": "place",
+   "looked_in": "homily headings and the opening homily, lines 424-745"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A call to peace in a divided city",
+   "ref": "Homily 1, as held",
+   "lines": [
+    505,
+    731
+   ],
+   "anchor": {
+    "line": 617,
+    "words": "vos jam constituti sumus"
+   },
+   "speaker": "Gregory Palamas preaching",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Hatred turns a city against itself; the preacher says it lacked a shepherd proclaiming peace and urges hearers to forgive and return no evil.",
+   "limit": "One bishop's appeal to his own city, in general terms: it speaks of the better people brought down and a worse part ruling. The homily's opening and other pages are apparently lost."
+  },
+  {
+   "id": "p2",
+   "label": "A rebuke to people chatting in church",
+   "ref": "Homily 10, second Sunday of Lent",
+   "lines": [
+    4112,
+    4244
+   ],
+   "anchor": {
+    "line": 4160,
+    "words": "Timeamus et nos ne alienos sermones"
+   },
+   "speaker": "Gregory Palamas preaching",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He asks how long they will fill the house of prayer with idle talk, calls worship an offering made by words, and asks for changed conduct outside.",
+   "limit": "A preacher's complaint shows that talk in church happened and was opposed; it does not show how common it was. The 1857 edition shows that text is missing here just before this passage."
+  },
+  {
+   "id": "p3",
+   "label": "True fasting and sharing with the poor",
+   "ref": "Homily 13, fifth Sunday of Lent (numbered from the 1857 edition)",
+   "lines": [
+    5286,
+    5440
+   ],
+   "anchor": {
+    "line": 5408,
+    "words": "communes enim 'sunt ex communibus"
+   },
+   "speaker": "Gregory Palamas preaching",
+   "questions": [
+    "C7.S5",
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Fasting aims at cleansing the soul; he cites the Fathers as preferring one daily meal to long fasts; goods are common stores of God, and withholding them is condemned.",
+   "limit": "One preacher's teaching to his congregation, not a church rule. A page seems to be missing between the part on fasting and the part on sharing."
+  },
+  {
+   "id": "p4",
+   "label": "Why Christians keep the Lord's day",
+   "ref": "Homily 17, Sunday after Easter",
+   "lines": [
+    7139,
+    7372
+   ],
+   "anchor": {
+    "line": 7305,
+    "words": "Aliam insuper Dominics"
+   },
+   "speaker": "Gregory Palamas preaching",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He contrasts Sabbath and Lord's day, ties Sunday to the risen Christ's appearances, and urges that nobody miss the assembly through sloth or constant business.",
+   "limit": "A theological case in a sermon, including number reasoning. It states what he asks, not what hearers did."
+  },
+  {
+   "id": "p5",
+   "label": "The uncreated light on Mount Thabor",
+   "ref": "Homily 34, on the Transfiguration",
+   "lines": [
+    10692,
+    10958
+   ],
+   "anchor": {
+    "line": 10732,
+    "words": "iuter nos Gracanica eruditione"
+   },
+   "speaker": "Gregory Palamas preaching",
+   "questions": [
+    "C2.S6",
+    "C7.S3"
+   ],
+   "establishes": "Prayer and union with God open the sight of this light; it is uncreated, beyond sense and mind, and his opponents wrongly call it created.",
+   "limit": "Palamas's own side of a contested teaching. The opponents' view appears only as he reports it."
+  }
+ ]
+}

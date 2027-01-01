@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf110-chrysostom-homilies-matthew/homilies-on-the-gospel-of-st-matthew",
+ "file": "npnf110_chrysostom-homilies-matthew.xml",
+ "title": "Chrysostom's Homilies on the Gospel of Matthew",
+ "row_ids": [
+  "npnf110_chrysostom-homilies-matthew--homilies-on-the-gospel-of-st-matthew"
+ ],
+ "work_lines": [
+  1009,
+  50041
+ ],
+ "in_brief": "Sermons on Matthew by John Chrysostom, which an 1851 preface places at Antioch during his years as a presbyter. He explains the Gospel and presses moral change, often urging gifts to the poor. This English version has an archaic style and missing homily headings, and the sermons speak harshly of Jews.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition presents these as homilies on Matthew by St. John Chrysostom, whom its title page calls archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 499,
+     "words": "St. john Chrysostom,"
+    },
+    {
+     "line": 501,
+     "words": "archbishop of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "The 1851 Oxford preface says they were undoubtedly delivered at Antioch. In them the preacher tells hearers that their city first took the name of Christian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 535,
+     "words": "on St. Matthew were undoubtedly delivered at Antioch"
+    },
+    {
+     "line": 5302,
+     "words": "forasmuch as our city first"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1851 preface places them probably late in his years as a presbyter, but says little in them marks their period. The preacher speaks of Julian's time as within “our generation.”",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 536,
+     "words": "and probably in the latter part of the time"
+    },
+    {
+     "line": 542,
+     "words": "These, however, contain very little to mark the period to"
+    },
+    {
+     "line": 2883,
+     "words": "For so even in our generation"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "They were preached as a running series. The preacher asks hearers to read the coming passage beforehand, and elsewhere picks up an argument about almsgiving left unfinished three days earlier.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1490,
+     "words": "to take up beforehand that portion of the"
+    },
+    {
+     "line": 31004,
+     "words": "come then, let us resume again to-day that argument"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are sermons expounding Matthew. The 1851 preface says their main object is moral, usually ending by urging some virtue. It counts those on almsgiving among the most remarkable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 549,
+     "words": "His main object, however, is moral"
+    },
+    {
+     "line": 551,
+     "words": "particular passages, usually concluding with an eloquent exhortation"
+    },
+    {
+     "line": 553,
+     "words": "are on the subject of Alms-giving"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He addresses hearers standing before him, including people with wives, children and households who object that Scripture reading is for monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2124,
+     "words": "For, tell me, who of you that stand here"
+    },
+    {
+     "line": 2136,
+     "words": "of the monks, but I have both a"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He preaches that the Son is of the same substance with the Father, and attacks teachers such as Marcion and Paul of Samosata.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1182,
+     "words": "that He is only-begotten"
+    },
+    {
+     "line": 5108,
+     "words": "Shame upon Marcion, shame upon Paul of Samosata"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He speaks harshly of Jews, for instance calling them senseless and speaking of their cruelty at the crucifixion. Riddle, writing of the Homilies in general, credits him with no polemical purpose against them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6456,
+     "words": "The Jews were senseless, and had never any feeling of"
+    },
+    {
+     "line": 49010,
+     "words": "which above all shows the cruelty of the Jews"
+    },
+    {
+     "line": 863,
+     "words": "Probably the absence of any polemical purpose against the Jews aided"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This is an English translation by Sir George Prevost, made from Frederick Field's Greek text. The American editor calls its archaic style sometimes obscure and involved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 449,
+     "words": "in having the Greek text of Mr. Frederick Field"
+    },
+    {
+     "line": 510,
+     "words": "rev. sir george prevost"
+    },
+    {
+     "line": 434,
+     "words": "Even when obscure and involved"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The file reprints the Oxford translation (1843 to 1851) with M. B. Riddle's revisions and bracketed notes, prefaced 1888. Riddle judges the Greek text unusually secure for a patristic work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 426,
+     "words": "The Homilies on this Gospel formed three volumes of the"
+    },
+    {
+     "line": 455,
+     "words": "various readings. But in few patristic works"
+    },
+    {
+     "line": 475,
+     "words": "made in this volume are enclosed in brackets"
+    },
+    {
+     "line": 484,
+     "words": "Allegheny, Pa."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Riddle says others took down these homilies as delivered, so one cannot be sure how accurately the preacher quoted Scripture, how well he was reported, or what copyists changed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 909,
+     "words": "we know that the Homilies were taken down by"
+    },
+    {
+     "line": 911,
+     "words": "citations, how correctly they were reported"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Scripture quotations in the English often follow the Authorized Version, even where Chrysostom's text plainly differed. Check the notes before relying on a quoted verse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 941,
+     "words": "translation, owing to the habit of using the text of the Authorized"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This file lacks headings for printed Homilies 53, 54, 58 and 79, and its text is broken where 52 runs into 53. Its internal division numbers after 52 therefore differ from the printed numbers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32006,
+     "words": "Homily LV. Matt. XVI. 24"
+    },
+    {
+     "line": 34212,
+     "words": "Homily LIX. Matt. XVIII. 7"
+    },
+    {
+     "line": 31029,
+     "words": "not send them away fasting, lest they faint in the"
+    },
+    {
+     "line": 45104,
+     "words": "Homily LXXX."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Riddle judges that in explaining the Gospels Chrysostom does not discuss historical questions fully, and passes over or answers vaguely most questions of harmonising the accounts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 836,
+     "words": "In explaining the Gospels he fails to discuss the"
+    },
+    {
+     "line": 838,
+     "words": "distinct homiletical purpose. For the same reason he passes over most"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Riddle holds that Chrysostom stands for the Antioch reaction against allegorical reading. He thinks training under Diodorus probably did more than practical aims to keep him from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 643,
+     "words": "Chrysostom represents the Antiochian reaction against"
+    },
+    {
+     "line": 730,
+     "words": "training of Antioch under Diodorus, afterwards"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Riddle reports a sixth-century manuscript of these homilies, at Wolfenbüttel, which Tischendorf compared but Field did not include in his apparatus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 918,
+     "words": "Fortunately Tischendorf, who had access to a very ancient codex of the"
+    },
+    {
+     "line": 919,
+     "words": "The codex is of the sixth century"
+    },
+    {
+     "line": 923,
+     "words": "codex was not included in the apparatus criticus of Mr. Field"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year or span of years for the series: the American and Oxford prefaces, lines 411-594, and Riddle's introductory essay, lines 600-1005"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why four Gospels, and their differences",
+   "ref": "Homily I, sections 5-6",
+   "lines": [
+    1137,
+    1198
+   ],
+   "anchor": {
+    "line": 1156,
+    "words": "it may be said,"
+   },
+   "speaker": "Chrysostom, preaching, voicing an objector and answering",
+   "questions": [
+    "C5.S3a",
+    "C1.S7"
+   ],
+   "establishes": "He argues that four writers agreeing on the chief heads proves their truth, and that small differences over times or places clear them of collusion.",
+   "limit": "One preacher's apologetic answer. It shows how he met the charge of discrepancy, not that the differences are settled."
+  },
+  {
+   "id": "p2",
+   "label": "Scripture reading is not only for monks",
+   "ref": "Homily II, sections 9-11",
+   "lines": [
+    2124,
+    2242
+   ],
+   "anchor": {
+    "line": 2138,
+    "words": "what hath ruined all, your supposing that the reading of the divine"
+   },
+   "speaker": "Chrysostom, preaching, voicing a hearer and answering",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "He complains that no hearer could repeat a Psalm, rejects the excuse of family life, and says those in the world need Scripture more than monks.",
+   "limit": "A preacher's exhortation and reproach. It shows what he wanted of lay hearers, not how many could read or owned books."
+  },
+  {
+   "id": "p3",
+   "label": "Against wailing for the dead",
+   "ref": "Homily XXXI, sections 4-6",
+   "lines": [
+    20086,
+    20309
+   ],
+   "anchor": {
+    "line": 20145,
+    "words": "Why then disgrace the departed?"
+   },
+   "speaker": "Chrysostom, preaching, to mourners",
+   "questions": [
+    "C12.S5",
+    "C3.S6"
+   ],
+   "establishes": "He rebukes wailing and the bringing in of heathen women to sing dirges, says death is now sleep, and tells a parent the child will be recovered in greater glory.",
+   "limit": "Pastoral argument against customs some hearers evidently kept. It shows both his teaching and, through his complaint, something of local mourning."
+  },
+  {
+   "id": "p4",
+   "label": "The tares: heretics are not to be killed",
+   "ref": "Homily XLVI, section 1, on Matthew 13:24-30",
+   "lines": [
+    27699,
+    27749
+   ],
+   "anchor": {
+    "line": 27713,
+    "words": "said, to hinder wars from arising, and blood and slaughter. For it is"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "He reads the parable as forbidding the killing of heretics, while allowing that they be checked, silenced and their assemblies broken up.",
+   "limit": "One preacher's reading of one parable. It permits coercion short of death; it does not show what rulers or churches actually did."
+  },
+  {
+   "id": "p5",
+   "label": "Honour Christ's body by feeding the poor",
+   "ref": "Homily L, sections 3-5",
+   "lines": [
+    29843,
+    30033
+   ],
+   "anchor": {
+    "line": 29931,
+    "words": "do honor to Christ"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C10.S4",
+    "C7.S2",
+    "C10.S6",
+    "C7.S4"
+   ],
+   "establishes": "He says Christ's body is set before them at the table, and that clothing and feeding the poor comes before golden cups and rich cloths for it.",
+   "limit": "He says he does not forbid such offerings. It is exhortation to givers, not a church rule."
+  },
+  {
+   "id": "p6",
+   "label": "The church's list of widows and virgins",
+   "ref": "Homily LXVI (file division 63), sections 3-4",
+   "lines": [
+    38310,
+    38420
+   ],
+   "anchor": {
+    "line": 38345,
+    "words": "virgins; for indeed the list of them hath already reached unto the"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "He says the church, with a modest revenue, supports a list of three thousand widows and virgins, besides prisoners, the sick, strangers and daily callers.",
+   "limit": "His figures, and his rough shares of rich and poor in the city, are a preacher's estimates used to shame hearers into giving."
+  },
+  {
+   "id": "p7",
+   "label": "Who may not come to the table",
+   "ref": "Homily LXXXII (file division 78), sections 4-6",
+   "lines": [
+    46501,
+    46656
+   ],
+   "anchor": {
+    "line": 46588,
+    "words": "that minister. For it is necessary to address myself to you also"
+   },
+   "speaker": "Chrysostom, preaching, to communicants and to those who distribute",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He says they truly touch and eat Christ, and orders those who distribute to refuse open sinners, whatever their rank.",
+   "limit": "One preacher's charge to his own ministers. He speaks of notorious offenders, not hidden ones, and it does not show how often anyone was refused."
+  },
+  {
+   "id": "p8",
+   "label": "Church lands, and bishops as managers",
+   "ref": "Homily LXXXV (file division 81), sections 3-4",
+   "lines": [
+    47864,
+    47974
+   ],
+   "anchor": {
+    "line": 47897,
+    "words": "But now our bishops have gone beyond agents, and stewards"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C10.S6",
+    "C6.S8",
+    "C12.S3"
+   ],
+   "establishes": "He says the church holds fields, houses and mules because hearers would not give, and that bishops and priests are consumed by buying and selling.",
+   "limit": "His own complaint, and he lays the cause on his hearers' failure to give. The figure of one hundred thousand assembling is something he only supposes."
+  }
+ ]
+}

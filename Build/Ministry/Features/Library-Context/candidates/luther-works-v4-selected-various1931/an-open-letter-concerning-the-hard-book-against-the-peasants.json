@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/an-open-letter-concerning-the-hard-book-against-the-peasants",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "An Open Letter Concerning the Hard Book Against the Peasants (1525)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--open-letter-on-the-hard-book"
+ ],
+ "work_lines": [
+  12267,
+  13621
+ ],
+ "in_brief": "Luther answers critics of his harsh book against the peasants. He holds that rebellion deserves no mercy from the sword, that mercy belongs to God's kingdom, and that those who surrender should be spared. He also condemns lords who kill without restraint after victory.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Luther writes in the first person, defending the book he published against the peasants and naming his office of teacher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12378,
+     "words": "the little book that I published against the"
+    },
+    {
+     "line": 13059,
+     "words": "for in my office"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The letter is addressed to Caspar Mueller, Chancellor of Mansfeld, though Luther also speaks past him to the people criticising his book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12374,
+     "words": "To the honorable and wise Caspar Mueller"
+    },
+    {
+     "line": 12515,
+     "words": "I must warn those who criticize my book"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Luther says his book against the peasants raised complaints that it was unchristian and too hard, and that Mueller's letter asked for an explanation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12379,
+     "words": "so many complaints and questions"
+    },
+    {
+     "line": 12507,
+     "words": "You seek an explanation, how"
+    },
+    {
+     "line": 12512,
+     "words": "because you ask it, I"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Jacobs calls the date uncertain but concludes it was written after June 27, 1525, probably in early July. A letter of Spalatin's shows copies being sent out on August 1.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12311,
+     "words": "The date of its composition is uncertain"
+    },
+    {
+     "line": 12313,
+     "words": "was sending out copies of it on August 1st"
+    },
+    {
+     "line": 12338,
+     "words": "that it was written after June 27th"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Jacobs says the earlier tract came out before mid-May but spread widely only as the war ended. It then seemed to defend the lords' cruelties, and offended many of Luther's friends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12281,
+     "words": "was published before the middle of"
+    },
+    {
+     "line": 12283,
+     "words": "was practically at an end"
+    },
+    {
+     "line": 12295,
+     "words": "a defence of their cruelties"
+    },
+    {
+     "line": 12299,
+     "words": "but to many of his own"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This English is by Charles M. Jacobs, following Clemen's edition of the text, in volume four of the 1931 Philadelphia Edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12352,
+     "words": "The translation follows Clemen"
+    },
+    {
+     "line": 12358,
+     "words": "CHARLES M. JACOBS"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an open letter: a printed reply to Mueller's letter that takes critics' objections one after another and answers each.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12377,
+     "words": "obliged to answer your letter"
+    },
+    {
+     "line": 13041,
+     "words": "They say in the third place"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Editor's notes quote Luther's German words behind the English, for example noting that Luther says the Gospel's light \"sounded\" richly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12499,
+     "words": "which has sounded so richly"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Luther holds that rebellion is beyond mercy and that the sword must suppress it, while captives and those who surrender should be shown grace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13440,
+     "words": "rebellion is a crime that"
+    },
+    {
+     "line": 13458,
+     "words": "I did not teach, however, that mercy ought not to be shown"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He refers back to his own earlier writings on the revolt, saying his first advice was not followed when the rebellion was just beginning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13065,
+     "words": "If my first advice, given when the rebellion was just"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The language is extremely violent: he urges everyone able to hew, stab and slay the obstinate rebels as among mad dogs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12993,
+     "words": "let no one have mercy, but let every"
+    },
+    {
+     "line": 12994,
+     "words": "as though among mad dogs"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Many sentences in quotation marks are critics speaking. Luther agrees that the captured should be shown mercy; what he rejects is the charge that his book taught otherwise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12977,
+     "words": "are not talking about the obdurate"
+    },
+    {
+     "line": 12983,
+     "words": "conquered peasants, or of those who have surrendered"
+    },
+    {
+     "line": 13458,
+     "words": "I did not teach, however, that mercy ought not to be shown"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Luther separates God's kingdom of mercy from the worldly kingdom of wrath, and condemns lords who go on killing after their victory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12785,
+     "words": "God’s kingdom is a kingdom of grace and mercy"
+    },
+    {
+     "line": 13558,
+     "words": "the furious, raving, senseless tyrants"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He says rulers should strike rebel bands quickly even if innocent people are hit, and after victory show grace to the innocent and the guilty alike.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13549,
+     "words": "they ought quickly to smite the"
+    },
+    {
+     "line": 13554,
+     "words": "if they won, they were to show grace"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor notes that Mueller's letter, which Luther is answering, is lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12377,
+     "words": "obliged to answer your letter"
+    },
+    {
+     "line": 12406,
+     "words": "letter is lost"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Luther answers his critics",
+   "ref": "Opening",
+   "lines": [
+    12374,
+    12578
+   ],
+   "anchor": {
+    "line": 12378,
+    "words": "the little book that I published against the"
+   },
+   "speaker": "Luther",
+   "questions": [],
+   "establishes": "Luther says complaints that his book was unchristian and too hard forced him to answer. He calls the critics rebels at heart and says a rebel deserves force, not arguments.",
+   "limit": "His own account of his motive and a polemic against critics; it does not show what they actually intended."
+  },
+  {
+   "id": "p2",
+   "label": "Two kingdoms: mercy in one, the sword in the other",
+   "ref": "Two kingdoms",
+   "lines": [
+    12773,
+    12880
+   ],
+   "anchor": {
+    "line": 12778,
+    "words": "There are two king"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "God's kingdom is one of mercy; the world's kingdom uses wrath and the sword to restrain the wicked. Confusing them, he says, puts the devil in heaven and God in hell.",
+   "limit": "Luther's argument in defence of suppressing a revolt; the sharpness belongs to that dispute."
+  },
+  {
+   "id": "p3",
+   "label": "Captured peasants and obstinate ones",
+   "ref": "Objection on surrender",
+   "lines": [
+    12976,
+    13015
+   ],
+   "anchor": {
+    "line": 12977,
+    "words": "are not talking about the obdurate"
+   },
+   "speaker": "Luther, after stating the critics' objection",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Luther says his harsh words were aimed only at peasants who refused to surrender, and repeats that on those obstinate ones no one should have mercy.",
+   "limit": "His own defence of what his earlier book meant; the reader can test it against that book."
+  },
+  {
+   "id": "p4",
+   "label": "Were peasants forced to join excused?",
+   "ref": "Objection on compulsion",
+   "lines": [
+    13139,
+    13242
+   ],
+   "anchor": {
+    "line": 13139,
+    "words": "Not the smallest of the objections"
+   },
+   "speaker": "Luther, stating and rejecting the excuse",
+   "questions": [],
+   "establishes": "Luther rejects compulsion as an excuse, since no one can force the will; better to die than join. Only someone carried off bound and protesting aloud would keep his honor.",
+   "limit": "His judgement on people caught in one revolt; it is not a full teaching on the will."
+  },
+  {
+   "id": "p5",
+   "label": "Why a rebel differs from a murderer",
+   "ref": "Objection on rebellion",
+   "lines": [
+    13348,
+    13455
+   ],
+   "anchor": {
+    "line": 13349,
+    "words": "everyone who can shall hew and thrust"
+   },
+   "speaker": "Luther, after stating the objection",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "A murderer is left to the ruler's judgement, but a rebel attacks the ruler himself, so anyone able must strike him down unbidden.",
+   "limit": "An emergency rule for armed insurrection only, in Luther's own argument."
+  },
+  {
+   "id": "p6",
+   "label": "Faith, works, and bloodshed by rulers",
+   "ref": "Objection on salvation",
+   "lines": [
+    13487,
+    13557
+   ],
+   "anchor": {
+    "line": 13490,
+    "words": "that a man must obtain grace and salvation by faith alone"
+   },
+   "speaker": "Luther, after stating the objection",
+   "questions": [
+    "C4.S1",
+    "C9.S4"
+   ],
+   "establishes": "Charged with making bloodshed a way to salvation, he says only faith avails before God, while Christian rulers fighting rebels rightly do their office, even if innocent people are struck.",
+   "limit": "A short defence of one phrase; he points to other writings for the fuller account."
+  },
+  {
+   "id": "p7",
+   "label": "Against lords who kill after victory",
+   "ref": "Close",
+   "lines": [
+    13456,
+    13605
+   ],
+   "anchor": {
+    "line": 13558,
+    "words": "the furious, raving, senseless tyrants"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Luther says he never praised tyrants: the lords treating the surrendered savagely will have their reward, and face hell unless they repent.",
+   "limit": "It condemns excess after victory but does not withdraw the call to slay rebels who resist."
+  }
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-large-catechism-bente-dau1921/the-large-catechism-of-martin-luther",
+ "file": "luther_large-catechism_bente-dau1921.txt",
+ "title": "The Large Catechism of Martin Luther",
+ "row_ids": [
+  "luther_large-catechism_bente-dau1921--the-large-catechism-of-martin-luther"
+ ],
+ "work_lines": [
+  30,
+  4503
+ ],
+ "in_brief": "Luther's longer catechism, whose first edition the Weimar editors date to 1529, teaches the Ten Commandments, Creed, Lord's Prayer, Baptism and the Sacrament of the Altar, with pastors and preachers especially in view. Lutherans later accepted it as confessional. This English file lacks the infant baptism section found in another translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The file names Dr. Martin Luther as author, and its preface is headed as his exhortation to Christians, pastors and preachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "The Large Catechism by Dr. Martin Luther"
+    },
+    {
+     "line": 44,
+     "words": "Exhortation of Dr. Martin Luther to All Christians"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is F. Bente and W. H. T. Dau's English translation, printed in the 1921 Triglot Concordia, here as an ASCII electronic text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "Translated by F. Bente and W. H. T. Dau"
+    },
+    {
+     "line": 38,
+     "words": "Triglot Concordia: The Symbolical Books"
+    },
+    {
+     "line": 4507,
+     "words": "This text was converted to ASCII format"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A 1910 Weimar edition note says the first edition, titled Deudsch Catechismus, was printed by Georg Rhaw at Wittenberg in 1529. The 1923 translators of the Roman Catechism say it appeared in 1530.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 482,
+     "words": "in der erſten Ausgabe des Großen Katechismus"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 483,
+     "words": "gedruckt von Georg Rhaw in Wittenberg 1529"
+    },
+    {
+     "file": "council-of-trent_roman-catechism_mchugh-callan1923.txt",
+     "line": 1054,
+     "words": "1530 appeared Luther’s own larger catechism"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The work was issued in German: its first title was Deudsch Catechismus, and Luther speaks of what is correct in German, our mother-tongue.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 483,
+     "words": "„Deudſch Catechiſmus. Mart. Luther.“"
+    },
+    {
+     "line": 2840,
+     "words": "Therefore in genuine German, in our mother-tongue"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface speaks to all Christians but especially pastors and preachers. The text also tells fathers to examine their children and servants on it weekly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "but Especially to"
+    },
+    {
+     "line": 241,
+     "words": "Therefore it is the duty of every father of a family"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Luther says he presses the catechism because many pastors and preachers neglect it, some from high learning, others from laziness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "We have no slight reasons for treating the Catechism"
+    },
+    {
+     "line": 51,
+     "words": "many pastors and preachers are very negligent"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Luther calls it a sermon meant as instruction for children and the simple-minded, to teach what every Christian must know.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "This sermon is designed and undertaken that it might be an instruction"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It treats the Ten Commandments, the Creed and the Lord's Prayer, then Baptism and the Sacrament of the Altar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "Part First. The Ten Commandments."
+    },
+    {
+     "line": 2559,
+     "words": "Part Second. OF THE CREED."
+    },
+    {
+     "line": 2991,
+     "words": "Part Third. OF PRAYER."
+    },
+    {
+     "line": 3762,
+     "words": "OF BAPTISM. We have now finished"
+    },
+    {
+     "line": 4033,
+     "words": "OF THE SACRAMENT OF THE ALTAR."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "In the preface to his Small Catechism, printed in Jacobs's translation, Luther tells pastors to move on afterwards to the Large Catechism for fuller explanation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 18558,
+     "words": "begin anew with the Large Catechism"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "A 1910 Weimar editor says the praise of marriage under the sixth commandment in the Large Catechism rests on Luther's catechism sermon of 4 December 1528.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 3918,
+     "words": "ähnlich im Großen Katechismus bei der Auslegung des 6. Gebots"
+    },
+    {
+     "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+     "line": 3919,
+     "words": "auf Grund der Katechismuspredigt vom"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Luther writes as a teacher of his own reform, against practice under the papacy and against those he calls new spirits who mock Baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 451,
+     "words": "practicing and doing under the Papacy"
+    },
+    {
+     "line": 3841,
+     "words": "new spirits, to mock at Baptism"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Jacobs's edition notes that part of the prayer section, on prayer being for sinners too, was missing from the first edition and appears from 1530 on. This file prints it unmarked.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 23316,
+     "words": "which  ends  with  §  11,  is  wanting  in  the"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 23317,
+     "words": "found  in  the  editions  from  1530  on"
+    },
+    {
+     "line": 3044,
+     "words": "This is therefore to be understood and noted before everything else"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text places all outside Christianity, naming heathen, Turks, Jews, false Christians and hypocrites, in eternal wrath and damnation. Read such passages as Luther's judgement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2958,
+     "words": "These articles of the Creed, therefore, divide and separate us"
+    },
+    {
+     "line": 2960,
+     "words": "whether heathen, Turks, Jews, or false Christians"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This file passes from Baptism's benefit straight to the Sacrament of the Altar. Jacobs's translation also has sections on infant baptism and what Baptism signifies.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4028,
+     "words": "Let this suffice respecting the nature, blessing, and use of Baptism"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 24518,
+     "words": "Of Infant Baptism."
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 24657,
+     "words": "what baptism signifies"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The electronic text has slips, such as 'pain, and simple terms' and 'taketh His name in van'. It also sets many words in square brackets. Check wording before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "comprehended in short, pain, and simple terms"
+    },
+    {
+     "line": 740,
+     "words": "taketh His name in van"
+    },
+    {
+     "line": 49,
+     "words": "treating the Catechism so constantly [in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The Formula of Concord accepts Luther's Large and Small Catechisms as confessional, saying the churches of the Augsburg Confession had approved them and used them in churches, schools and families.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 28133,
+     "words": "Large  and  the  Small  Catechisms  of  Dr."
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 28139,
+     "words": "they  have  been  nnanimously  approved"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 28141,
+     "words": "publicly  used  in  churches,  schools"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface and short preface, lines 41-396; close of the work, lines 4440-4515; Weimar vol. 30/3 lines naming the Large Catechism"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What it means to have a god",
+   "ref": "Part First, First Commandment",
+   "lines": [
+    400,
+    520
+   ],
+   "anchor": {
+    "line": 407,
+    "words": "What does it mean to"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C13.S5",
+    "C4.S1"
+   ],
+   "establishes": "Luther defines a god as whatever the heart trusts, and names money, saints invoked for particular dangers, magic and reliance on one's own works as idolatry.",
+   "limit": "Luther's own teaching and polemic; his account of practice under the papacy is an opponent's description."
+  },
+  {
+   "id": "p2",
+   "label": "The holy day and why Christians keep Sunday",
+   "ref": "Part First, Third Commandment",
+   "lines": [
+    869,
+    970
+   ],
+   "anchor": {
+    "line": 892,
+    "words": "This commandment, therefore, according to its gross sense"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "Luther says outward rest was commanded to Jews alone; Christians keep Sunday, by old custom, for rest and above all to gather, hear God's Word, praise, sing and pray.",
+   "limit": "His teaching on what should be done; it does not report how widely people kept the day."
+  },
+  {
+   "id": "p3",
+   "label": "The Holy Spirit, the church and forgiveness",
+   "ref": "Part Second, Article III",
+   "lines": [
+    2756,
+    2937
+   ],
+   "anchor": {
+    "line": 2861,
+    "words": "there is upon earth a little holy group"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S4",
+    "C2.S4"
+   ],
+   "establishes": "The Spirit makes holy through the church, forgiveness, resurrection and eternal life; the church is a holy congregation gathered by the Word, outside which there is no forgiveness.",
+   "limit": "Luther's doctrine of the church, with polemic: he says that under the papacy, where Christ was not preached, there was no Christian church."
+  },
+  {
+   "id": "p4",
+   "label": "Who stands outside, and what the Creed gives",
+   "ref": "Part Second, close of the Creed",
+   "lines": [
+    2939,
+    2989
+   ],
+   "anchor": {
+    "line": 2958,
+    "words": "These articles of the Creed, therefore, divide and separate us"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C3.S7",
+    "C11.S5"
+   ],
+   "establishes": "Luther says those outside Christianity, though they worship one true God, cannot know God's mind toward them and remain under wrath; he contrasts Creed and Commandments.",
+   "limit": "One author's judgement, addressed to Christians being taught; it is not evidence of what those outsiders believed."
+  },
+  {
+   "id": "p5",
+   "label": "Why pray at all",
+   "ref": "Part Third, introduction to the Lord's Prayer",
+   "lines": [
+    2993,
+    3212
+   ],
+   "anchor": {
+    "line": 3011,
+    "words": "our duty to pray because of God's commandment"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Prayer is commanded, carries a promise, and has words given by Christ; worthiness is no condition. Luther rejects what he calls empty babbling.",
+   "limit": "His exhortation and his account of earlier praying; it shows what he urged, not how hearers prayed. Jacobs's edition notes that one stretch, on sinners being told to pray, was missing from the first edition."
+  },
+  {
+   "id": "p6",
+   "label": "What Baptism is, gives and requires",
+   "ref": "Part Fourth, Of Baptism",
+   "lines": [
+    3762,
+    4029
+   ],
+   "anchor": {
+    "line": 3796,
+    "words": "we must be baptized or we cannot be saved"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptism is water joined to God's word and command; it saves, is received by faith, and is God's work, not a human one.",
+   "limit": "Luther's side of a dispute, against people he calls new spirits. Infant baptism and the meaning of going under the water are treated in further sections that Jacobs's translation prints and this file lacks.",
+   "read_with": "Jacobs's 1911 Book of Concord, Large Catechism, Part IV, from the heading Of Infant Baptism"
+  },
+  {
+   "id": "p7",
+   "label": "The Sacrament of the Altar and how often to come",
+   "ref": "Part Fifth",
+   "lines": [
+    4033,
+    4368
+   ],
+   "anchor": {
+    "line": 4075,
+    "words": "It is the true body and blood of our Lord"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Luther holds that bread and wine are, by the word, Christ's true body and blood, received by faith for forgiveness. He urges frequent, uncoerced attendance, but calls long absentees no Christians.",
+   "limit": "His confessional position, argued against others; his remarks on long absence are a pastor's complaint, not a count."
+  },
+  {
+   "id": "p8",
+   "label": "Marriage, chastity and vows",
+   "ref": "Part First, Sixth Commandment",
+   "lines": [
+    1648,
+    1780
+   ],
+   "anchor": {
+    "line": 1746,
+    "words": "Therefore all vows of chastity out of the married state are condemned"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S5",
+    "C8.S4",
+    "C6.S6"
+   ],
+   "establishes": "Luther ranks marriage above every other estate, commanded generally with few exceptions. He says this commandment condemns chastity vows outside marriage and bids those bound by monastic vows leave and marry.",
+   "limit": "Polemic against priests, monks and nuns; his charges about their conduct are accusations, not evidence."
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{"file":"story_memoir-of-the-life-of-the-rev-robert-story_1862.txt","sha256":"b45ebd48eaed1b7d0f306024ee843d876d1680e424fa036cc565aa2664516f16","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",2,2,3718]],"evidence":{"words":136334,"covered":0.997,"families":{"part":{"n":4,"missing":0,"resets":0,"quality":1.0,"clean":0.75,"median_words":25110,"ok":true},"chapter":{"n":9,"missing":1,"resets":0,"quality":0.98,"clean":0.89,"median_words":11077,"ok":true},"appendix":{"n":7,"missing":0,"resets":0,"quality":1.0,"clean":0.86,"median_words":1457,"ok":true}},"contents_lines":[[161,217]]},"sections":[
+["contents",1,"TABLE OF CONTENTS.",152,224,177,1,"57448089cc53"],
+["part1",1,"PART I.",227,3702,25110,0,"669bd64fcb00"],
+["part2",1,"PART II.",3705,10619,52550,0,"a608c63683bd"],
+["part2/chapter1",2,"CHAPTER I. / JOHN CHALMERS—ISABELLA CAMPBELL—ENGLAND / —CHANGE OF VIEWS—PASTORAL ADDRESS— — / RETURN.",3718,5203,11516,0,"8bf7c59500a9"],
+["part2/chapter3",2,"CHAPTER ILI. / PASTORAL ADDRESS—PAROCHIAL LIFE—ISABELLA / CAMPBELL.",5206,7132,14668,0,"b205694ce646"],
+["part2/chapter4",2,"CHAPTER IV. / ROW CASE—SYNOD—ASSEMBLY.",7135,8216,8094,0,"24f8cf320ea8"],
+["part2/chapter5",2,"CHAPTER V. / MARY CAMPBELL—‘ GIFTS”—IRVING.",8219,10073,14137,0,"b4195a430583"],
+["part2/chapter6",2,"CHAPTER VI. / PERSONAL HISTORY.",10076,10619,4127,0,"6bd365583d3e"],
+["part3",1,"PART ITI.",10622,13793,23127,0,"a8f9e98521fb"],
+["part3/chapter1",2,"CHAPTER I. / PATRON AGE—VETO—GROWTH OF “ NON-INTRUSION” / PARTY.",10634,12103,10605,0,"d55c7e8fae0a"],
+["part3/chapter2",2,"CHAPTER II. / THE SECESSION AND THE SECEDERS.",12106,13793,12516,0,"7ee81782ae81"],
+["part4",1,"PART IV.",13796,18683,35114,0,"57bbf3913fff"],
+["part4/chapter1",2,"CHAPTER I. / AUTUMNAL—LAST YEARS.",13808,15208,10639,0,"d951fe22f958"],
+["part4/chapter2",2,"CHAPTER II. / THE CLOSE.",15211,18683,24468,0,"a7f8ba3e9a31"],
+["part4/chapter2/appendix1",3,"APPENDIX I. / LerrerR To DONALDSON.",15750,15994,2078,0,"1add73048b9e"],
+["part4/chapter2/appendix2",3,"APPENDIX II. / A FRAGMENT *",15997,16173,1553,0,"5ed59fd87352"],
+["part4/chapter2/appendix3",3,"APPENDIX ITI.",16176,16991,7211,0,"38fbd258e0bf"],
+["part4/chapter2/appendix4",3,"APPENDIX IV. / CHURCH AT ALBURY. MR. DRUMMOND'S ORDI- / NATION.",16994,17131,1362,0,"586c9bfc5759"],
+["part4/chapter2/appendix5",3,"APPENDIX V. / HINTS FOR THE CONSIDERATION OF HIS GRACE THE / DUKE OF ARGYLL, RESPECTING THE ERECTING / OF PROTESTING CHURCHES ON HIS ESTATES.",17134,17202,532,0,"3d1d9a4ddb1f"],
+["part4/chapter2/appendix6",3,"APPENDIX VI. / EXTRACT FROM A LETTER TO LADY MATILDA / MAXWELL,",17205,17315,983,0,"ca3b476efe54"],
+["part4/chapter2/appendix7",3,"APPENDIX VII. / EXTRACTS FROM LETTERS TO A FRIEND IN / ENGLAND.",17318,18683,7254,0,"a9491c85d9bb"]
+]}

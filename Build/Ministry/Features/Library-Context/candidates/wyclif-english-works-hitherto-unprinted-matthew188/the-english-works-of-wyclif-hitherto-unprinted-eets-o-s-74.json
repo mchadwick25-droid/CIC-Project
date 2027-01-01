@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-english-works-hitherto-unprinted-matthew188/the-english-works-of-wyclif-hitherto-unprinted-eets-o-s-74",
+ "file": "wyclif_english-works-hitherto-unprinted_matthew1880.txt",
+ "title": "English works of Wyclif not printed before (Matthew, 1880)",
+ "row_ids": [
+  "wyclif_english-works-hitherto-unprinted_matthew1880--the-english-works-of-wyclif-hitherto-unprinted-eets-o-s-74"
+ ],
+ "work_lines": [
+  161,
+  49178
+ ],
+ "in_brief": "Twenty-eight Middle English pieces printed by F. D. Matthew in 1880, attacking friars, prelates and worldly clergy and defending poor priests. Matthew holds them Wycliffite but not all surely Wyclif's. The scan text is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers twenty-eight numbered Middle English pieces, mostly polemical tracts on clergy, friars, church property, prayer, sacraments and the papacy, with F. D. Matthew's introduction, head-notes and apparatus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "I. Of the Leaven of Pharisees"
+    },
+    {
+     "line": 2764,
+     "words": "printed here. In the short head-notes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Matthew says he printed every tract in Shirley's catalogue that Arnold had left out, except where the evidence against Wyclif's authorship was strong.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2856,
+     "words": "omitted by Mr. Arnold, except when there is a strong balance"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Matthew cannot always decide whether Wyclif or a close associate wrote a tract. He holds the contents Wycliffite, even if not all Wyclif's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2798,
+     "words": "can safely affirm that the contents of this volume are Wyclifite"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Matthew calls De Officio Pastorali and De Papa undoubtedly genuine.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 2867,
+     "words": "are undoubtedly genuine"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "For some pieces Matthew doubts or cannot settle authorship. On the clergy holding property, he says no external evidence allows ascribing it to Wyclif.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30521,
+     "words": "No external evidence authorizes us to attribute this tract to Wyclif"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The pieces date from different times. Matthew inclines to date the programme of poor priests to 1377, and places Of Servants and Lords soon after the Wat Tyler riots.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 24046,
+     "words": "I am inclined to date it 1377"
+    },
+    {
+     "line": 20529,
+     "words": "It was written soon after the Wat Tyler"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The tracts attack friars, prelates and worldly clergy. Matthew warns that they give no impartial picture of friars or parish clergy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2827,
+     "words": "look here for a fair picture of friars or secular clergy"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Matthew reads the tract on why poor priests have no benefice as a full defence of the motives that led Wyclif to institute his company of poor priests.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 21719,
+     "words": "interest as a full statement and defence of the motives"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Matthew holds that Wyclif issued De Officio Pastorali in Latin and English forms meant to reach different classes of readers.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 33893,
+     "words": "intended to appeal to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The tracts are printed in Middle English, often with Latin headings or quotations; Matthew's introduction and notes are in modern English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3250,
+     "words": "Crist comandib to his disciplis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The text comes from fourteenth- and fifteenth-century manuscripts; the first twenty tracts rest on a Cambridge manuscript, Corpus Christi College 290, whose scribe Matthew found careless.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "tracts I. to XX. is founded on this MS."
+    },
+    {
+     "line": 298,
+     "words": "by a careless scribe"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This file is unchecked scan text: Middle English letters come out as stray symbols, and Matthew's side-notes run into the lines of the tracts.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "Body text unaltered including its own OCR errors"
+    },
+    {
+     "line": 3250,
+     "words": "Christ's com- Crist comandib"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Matthew says that reading more of Wyclif's Latin works while the book was printing made him lean more towards genuineness than most of his head-notes do.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2793,
+     "words": "to make me lean more"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the tracts were written: Matthew's head-notes to tracts I, IX, X, XII, XV-XIX and XXI-XXVIII, and his closing pages of the introduction, lines 2755-2940"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why poor priests refuse benefices",
+   "ref": "Tract XVI, chapters 1-3",
+   "lines": [
+    21775,
+    22438
+   ],
+   "anchor": {
+    "line": 21779,
+    "words": "Summe causes meuen summe pore"
+   },
+   "speaker": "The tract's writer, speaking for poor priests",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Three reasons for refusing a parish: fear of simony, of wasting goods owed to the poor, and of being kept from better work such as free preaching.",
+   "limit": "A reformer's polemic against prelates, lords and officials; its charges are not independent evidence. Matthew is unsure whether Wyclif or a poor priest wrote it."
+  },
+  {
+   "id": "p2",
+   "label": "Servants must serve, and rents stay due",
+   "ref": "Tract XV, opening section",
+   "lines": [
+    20616,
+    20819
+   ],
+   "anchor": {
+    "line": 20618,
+    "words": "First, S(3ruauntis schullen trewely"
+   },
+   "speaker": "The tract's writer, answering a charge against poor priests",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Servants and tenants must obey lords, even wicked or heathen ones, and pay rent and taxes; withholding tithes from bad priests is treated as a different case.",
+   "limit": "A defence of poor priests against a charge of stirring revolt. It speaks of servants and tenants under lords; the section on lords' duties follows these lines."
+  },
+  {
+   "id": "p3",
+   "label": "Is the church above the gospel?",
+   "ref": "Tract XVII, chapters 1-3",
+   "lines": [
+    22506,
+    22920
+   ],
+   "anchor": {
+    "line": 22506,
+    "words": "liis clerkis"
+   },
+   "speaker": "The tract's writer, stating opponents' arguments in order to answer them",
+   "questions": [
+    "C5.S1b",
+    "C5.S1d"
+   ],
+   "establishes": "The writer rejects claims that church authority stands above the gospel, answering arguments from other gospels and from Augustine's saying about believing the gospel.",
+   "limit": "The opponents' case is reported by their critic. The third and fourth arguments are answered after these lines. Matthew gives no sure judgment on authorship."
+  },
+  {
+   "id": "p4",
+   "label": "Why God's law should be in English",
+   "ref": "De Officio Pastorali, chapter 15",
+   "lines": [
+    35748,
+    35910
+   ],
+   "anchor": {
+    "line": 35754,
+    "words": "goddis lawe in english"
+   },
+   "speaker": "The writer, answering friars who call English scripture heresy",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "Argues that God's law should be taught in the best-known tongue, citing Pentecost, Jerome, the French Bible and the English Paternoster; faults in translating can be corrected.",
+   "limit": "One side of a live quarrel; what friars are said to hold comes from their opponent."
+  },
+  {
+   "id": "p5",
+   "label": "Is private confession to a priest needed?",
+   "ref": "Tract XXIII, Of Confession, early part",
+   "lines": [
+    28079,
+    28328
+   ],
+   "anchor": {
+    "line": 28177,
+    "words": "It were to wite oner in"
+   },
+   "speaker": "The writer of the tract",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Argues that private confession is not needed: Christ and the apostles did not use it, God forgives the contrite, and the law requiring it brings abuses.",
+   "limit": "One polemical treatment, which Matthew holds genuine and late. The argument continues after these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Against elaborate church song",
+   "ref": "Tract X, section on song",
+   "lines": [
+    18091,
+    18216
+   ],
+   "anchor": {
+    "line": 18091,
+    "words": "Also bi song"
+   },
+   "speaker": "The writer of the tract",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Holds that elaborate singing draws priests and people from studying and preaching God's law and from hearing the words; devotion, holy life and preaching are enough.",
+   "limit": "A polemic against a practice of its day, not a neutral account of worship. Matthew thinks it an early work of Wyclif's."
+  }
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "schema_version": 1,
+ "work_key": "stepanos-taron-histoire-universelle-deuxieme-parti/stepanos-of-taron-histoire-universelle-book-iii-tr-macler-19",
+ "file": "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917.txt",
+ "title": "Stepanos of Taron, Universal History, Book III (French translation by Macler, 1917)",
+ "row_ids": [
+  "stepanos-taron_histoire-universelle-deuxieme-partie-fra_macler1917--stepanos-of-taron-histoire-universelle-book-iii-tr-macler"
+ ],
+ "work_lines": [
+  1765,
+  15246
+ ],
+ "in_brief": "Stepanos of Taron's third book tells Armenian history under the Bagratids, with church, Byzantine and Muslim affairs, down to Armenian year 453. He says he wrote on the order of the catholicos Sargis. This is Macler's annotated French translation of 1917.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The history is by Stepanos of Taron, also called Asolik.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1464,
+     "words": "PAR ÉTIENNE ASOZIK DE TARÔN."
+    },
+    {
+     "line": 15244,
+     "words": "de l’histoire de Stéphanos Tarônétsi (Étienne de Tarôn)."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "His closing reckoning gives Armenian year 453, the fifteenth year of King Gagik and the thirteenth of Sargis. The translator's notes equate this with 1004-1005.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15157,
+     "words": "suivant notre ère arménienne 453 () ans; ce qui correspond à la"
+    },
+    {
+     "line": 15198,
+     "words": "453 KE. À. — 90 mars 1004"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Book III is a history arranged in chapters by reigns and pontificates. It takes up the Armenian Bagratid kingship, with Byzantine, Muslim and church affairs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1867,
+     "words": "tides); c'est pourquoi nous avons divisé la matière de notre histoire"
+    },
+    {
+     "line": 1688,
+     "words": "XXXIL  Pontificat du seigneur Sargis."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The preface sets the history in Christian providence, promising to avoid the errors of false philosophers, heretics and pagans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1786,
+     "words": "Nous tracerons, à la triple clarté de la Trinité, les récits, sans"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Macler holds that the history's first two parts are taken from older historians, while Asolik writes this third part himself, partly as a contemporary of its events.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1513,
+     "words": "aux historiens anciens; Asolik rédige"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Asolik says that in his youth he saw some of the aged monastic fathers himself and tasted their words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4346,
+     "words": "Dans notre jeunesse), nous avons vu nous-même quelques-uns"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The long reply to the metropolitan of Sebaste is not Asolik's own composition. He says vardapets answered the letters and that he reports one of those answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7801,
+     "words": "Nous avons cru devoir nous honorer en rapportant ici une de ces"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Frédéric Macler's annotated French translation of Book III, printed in Paris in 1917 as a doctoral thesis, completes Dulaurier's 1883 French of Books I and II.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "THÈSE COMPLÉMENTAIRE"
+    },
+    {
+     "line": 399,
+     "words": "sente traduction contient le livre HE, qui est le plus rmportant,"
+    },
+    {
+     "line": 397,
+     "words": "En 1883 parut la première partie de la traduction francaise"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The held text is a French translation from Armenian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "TRADUITE DE L’'ARMÉNIEN ET ANNOTÉE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Asolik addresses the one who ordered the work, offering it to him and to all the children of the Church, and asks his readers for prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15162,
+     "words": "grâces divines. C'est sur les ordres de celui-ci que, en me"
+    },
+    {
+     "line": 15232,
+     "words": "vous conjurant de vous souvenir de"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Macler says nothing certain is known of Asolik's birth or death; he reviews rival proposals and places his life in the later tenth and early eleventh century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 673,
+     "words": "de ce pays. On’ ne sait pour ainsi dire rien de précis sur Lazar"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The date of Ashot I's coronation is disputed. Asolik gives Armenian year 336 (887-888); Macler reports scholars who argue for 885 or for a date before the emperor Basil's death in August 886.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 515,
+     "words": "est le terminus ad quem pour le"
+    },
+    {
+     "line": 453,
+     "words": "pereur des Grecs Vasil et avec son consentement, en 336 de"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "In his closing words Stepanos says he wrote the book on the order of the lord Sargis, the catholicos.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15162,
+     "words": "grâces divines. C'est sur les ordres de celui-ci que, en me"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "He says he wrote 'these few words' of remembrance while staying with monks during Lent. The words follow his account of the monastery of Khladsor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3996,
+     "words": "M'étant trouvé auprès d'eux pendant le carême, c'est là que j'ai"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Macler lists nine manuscripts from Malkhasiants, whose 1885 edition of the text rests on a copy made in 1668.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "Le n° 8, le manuscrit d’Ezeants sur lequel"
+    },
+    {
+     "line": 377,
+     "words": "La deuxième édition fut donnée en 1885"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "A German translation of 1907 by Gelzer and Burckhardt is also held. Macler quotes Meillet's review: its errors are very numerous, and it must be checked against the original or at least Emin's Russian translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 416,
+     "words": "plète, mais elle n’est pas satisfaisante."
+    },
+    {
+     "line": 420,
+     "words": "Les fautes sont très nombreuses"
+    },
+    {
+     "line": 1,
+     "words": "Title: Des Stephanos von Taron armenische Geschichte",
+     "file": "stepanos-taron_armenische-geschichte-deu_gelzer-burckhardt1907.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the book as a whole was written: translator's introduction, lines 189-1100, and the closing discourse, lines 15098-15246"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why history is written, and how this one is divided",
+   "ref": "Book III, chs. 1-2",
+   "lines": [
+    1765,
+    1877
+   ],
+   "anchor": {
+    "line": 1786,
+    "words": "Nous tracerons, à la triple clarté de la Trinité, les récits, sans"
+   },
+   "speaker": "Stepanos of Taron",
+   "questions": [],
+   "establishes": "His stated frame: history told under the Trinity, with providence affirmed and the hope of resurrection held against its deniers; then its division into three parts by Armenia's three royal houses.",
+   "limit": "A rhetorical preface; Macler calls its text obscure and damaged."
+  },
+  {
+   "id": "p2",
+   "label": "The monastic houses and their life",
+   "ref": "Book III, ch. 7",
+   "lines": [
+    3810,
+    4348
+   ],
+   "anchor": {
+    "line": 3819,
+    "words": "brillaient de tout leur éclat en Arménie ; et dans une foule de"
+   },
+   "speaker": "Stepanos of Taron",
+   "questions": [
+    "C13.S3",
+    "C10.S3",
+    "C7.S5"
+   ],
+   "establishes": "Foundations such as Kamrtjadsor, its goods held in common as in Acts and its miracle-working cross; the monks' fasting, single daily meal and psalms; the solitaries and the learned vardapets.",
+   "limit": "Admiring account by a churchman; the miracles are reported in that spirit."
+  },
+  {
+   "id": "p3",
+   "label": "Rebaptism of those baptised in the Chalcedonian faith",
+   "ref": "Book III, ch. 7",
+   "lines": [
+    4350,
+    4365
+   ],
+   "anchor": {
+    "line": 4350,
+    "words": "Après un examen bien réfléchi, après avoir bien consulté les"
+   },
+   "speaker": "Stepanos of Taron, reporting the fathers' decision",
+   "questions": [
+    "C7.S1",
+    "C6.S5"
+   ],
+   "establishes": "Armenian fathers, on the order of the lord Anania, decided to baptise again those baptised in the faith of Chalcedon, and why.",
+   "limit": "The reasons state the Armenian side's account of Chalcedonian teaching."
+  },
+  {
+   "id": "p4",
+   "label": "A catholicos who leaned to Chalcedon",
+   "ref": "Book III, ch. 8",
+   "lines": [
+    4778,
+    4900
+   ],
+   "anchor": {
+    "line": 4782,
+    "words": "Vahanik, dans des lettres, ayant laissé voir le vif désir qu'il avait"
+   },
+   "speaker": "Stepanos of Taron",
+   "questions": [
+    "C6.S1",
+    "C6.S5"
+   ],
+   "establishes": "Monks and bishops met at Ani, chose another catholicos with the king's assent, and both sides spread excommunications until the two rivals died.",
+   "limit": "Told from the side that opposed Vahanik; he leaves the cause of Stepanos's death open."
+  },
+  {
+   "id": "p5",
+   "label": "Armenians moved and pressed at Sebaste",
+   "ref": "Book III, ch. 20",
+   "lines": [
+    7711,
+    7805
+   ],
+   "anchor": {
+    "line": 7724,
+    "words": "nombre{®. Cependant les pasteurs efféminés et le métropolite de"
+   },
+   "speaker": "Stepanos of Taron",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Basil II's transfer of Armenians to Macedonia, then the metropolitan of Sebaste's torture of Armenian priests and the death of their senior, Gabriel.",
+   "limit": "An Armenian account of a confessional quarrel with the Greek church."
+  },
+  {
+   "id": "p6",
+   "label": "An Armenian confession against the Greek charge of heresy",
+   "ref": "Book III, ch. 21",
+   "lines": [
+    8150,
+    8300
+   ],
+   "anchor": {
+    "line": 8274,
+    "words": "Instruits par eux‘, nous confessons leur foi et nous avons été"
+   },
+   "speaker": "Armenian vardapets, writing for catholicos Khachik",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "The reply confesses the Trinity and appeals to Nicaea, Constantinople and Ephesus as the faith in which its writers were baptised.",
+   "limit": "A polemical letter quoted in the history; its account of the councils carries errors that Macler notes."
+  },
+  {
+   "id": "p7",
+   "label": "Baptising the cross, water in the cup, and women as priests",
+   "ref": "Book III, ch. 21",
+   "lines": [
+    10885,
+    11251
+   ],
+   "anchor": {
+    "line": 10900,
+    "words": ": Pourquoi baptisez-vous ou corrompez-vous avec de l’eau le calice"
+   },
+   "speaker": "Armenian vardapets, writing for catholicos Khachik",
+   "questions": [
+    "C7.S2",
+    "C13.S5",
+    "C8.S2"
+   ],
+   "establishes": "The reply defends baptising the cross with water and wine, attacks the Greek practice of adding water to the eucharistic cup, and accuses the Greeks of giving priesthood to women and eunuchs.",
+   "limit": "One side's accusations in a quarrel. Macler calls part of it very obscure and says he found no other mention of women priests in the Greek church of that time."
+  },
+  {
+   "id": "p8",
+   "label": "The closing words",
+   "ref": "Final discourse",
+   "lines": [
+    15098,
+    15246
+   ],
+   "anchor": {
+    "line": 15154,
+    "words": "Adam jusqu’à nous, il s’est écoulé 6289 © ans; et depuis la"
+   },
+   "speaker": "Stepanos of Taron",
+   "questions": [],
+   "establishes": "His reckoning of years, the order of Sargis, and his plea that faults be excused because of pressing duties.",
+   "limit": "Conventional humility; the printed figures carry corrections in the notes."
+  }
+ ]
+}

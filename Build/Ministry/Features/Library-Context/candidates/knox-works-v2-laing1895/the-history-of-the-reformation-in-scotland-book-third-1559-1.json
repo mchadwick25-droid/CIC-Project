@@ -1,0 +1,473 @@
+{
+ "schema_version": 1,
+ "work_key": "knox-works-v2-laing1895/the-history-of-the-reformation-in-scotland-book-third-1559-1",
+ "file": "knox_works-v2_laing1895.txt",
+ "title": "Knox's History of the Reformation in Scotland, Books Third to Fifth (1559-1567)",
+ "row_ids": [
+  "knox_works-v2_laing1895--history-of-the-reformation-books-third-fourth-fifth"
+ ],
+ "work_lines": [
+  173,
+  22576
+ ],
+ "in_brief": "A committed Protestant history of Scotland from the war of 1559 to 1567, with documents, prayers and Knox's reported talks with Queen Mary. Laing credits Books Third and Fourth to Knox, but Book Fifth to an unknown hand working chiefly from his papers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Laing, the editor, holds that Knox wrote the History's first four books between 1559 and 1566.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18834,
+     "words": "HISTORY OF THE REFORMATION IN SCOTLAND were written by Knox"
+    },
+    {
+     "line": 18835,
+     "words": "the years 1559 and 1566"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Laing has no manuscript of Book Fifth. He thinks an unknown hand drew it chiefly from Knox's papers, and says it has no good claim to be an original authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18838,
+     "words": "Book, no manuscript copy has been discovered"
+    },
+    {
+     "line": 18950,
+     "words": "Although persuaded that the Fifth Book has been chiefly derived"
+    },
+    {
+     "line": 18951,
+     "words": "no well-founded"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface to Book Fourth speaks of May 1566 as the present, a time when good men were banished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10716,
+     "words": "1566, in Maij?"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Laing believes Knox wrote Book Fourth chiefly in 1566 and probably then revised Book Third. He reports M'Crie's later dates for Book Fourth.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 799,
+     "words": "in the year 1566, when the First and Fourth Books were chiefly written",
+     "file": "knox_works-v1_laing1895.txt"
+    },
+    {
+     "line": 812,
+     "words": "Dr. M'Crie states",
+     "file": "knox_works-v1_laing1895.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Book Fourth's preface asks why God's people are now scattered. It answers that many professed Protestants left God's word and came to defend the Queen's Mass.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10715,
+     "words": "this miserable dispersioun of Goddis"
+    },
+    {
+     "line": 10734,
+     "words": "Quenis Messe and hir Preastis will we"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Book Fourth addresses a 'gentle reader', and one passage says it is recorded so that later generations may know what happened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10633,
+     "words": "gentill Reidar, thou may clearlie see"
+    },
+    {
+     "line": 12732,
+     "words": "This we put in memorie, that the posteriteis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a narrative history that sets public acts, letters, prayers and reported conversations inside the story.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3463,
+     "words": "publick thankis war gevin unto God"
+    },
+    {
+     "line": 11059,
+     "words": "FORSAMEKLE as the Quenis Majestie hes understand"
+    },
+    {
+     "line": 11255,
+     "words": "thair reassoning was this"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The account is openly partisan. It calls the Mass an idol, the Roman church a harlot, and the Queen Regent's life unhappy for Scotland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10976,
+     "words": "preparatioun began to be maid for that idoll the Messe"
+    },
+    {
+     "line": 11490,
+     "words": "that Romane harlot"
+    },
+    {
+     "line": 2969,
+     "words": "sche fynischeit hir unhappy lyfe"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The talks with Queen Mary are the History's own report. At the first, it says, only Lord James was present, with two gentlewomen at the other end of the house.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11253,
+     "words": "none being present except the Lord James"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The Scots Confession of 1560 and the First Book of Discipline stand inside Book Third, where the History places them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3798,
+     "words": "within foure dayis presentit this CONFESSIOUN"
+    },
+    {
+     "line": 5286,
+     "words": "Commissioun and charge was gevin to Mr. Johne"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Laing's edition, reissued in 1895. It gives Book Fifth from the London print of 1644, first published by David Buchanan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18846,
+     "words": "first published in folio, in the year 1644, by DAVID BUCHANAN"
+    },
+    {
+     "line": 18947,
+     "words": "In the present edition, the text"
+    },
+    {
+     "line": 3,
+     "words": "reissue of the Wodrow Society"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Laing says the first four books reach us as Knox completed them, neither cut nor interpolated, except in the common printed editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18836,
+     "words": "completed by himself, without being either mutilated or interpolated"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Books Third and Fourth are in older Scots spelling. Book Fifth, taken from the London print, reads much closer to English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "AFTER this our dolorous departing"
+    },
+    {
+     "line": 20774,
+     "words": "there should be"
+    },
+    {
+     "line": 18947,
+     "words": "the text is given from that of London, 1644"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The History's details need checking against Laing's notes: for example, it dates the Queen Regent's death 9 June 1560, and Laing corrects this to 10 June.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2971,
+     "words": "was the nynt of"
+    },
+    {
+     "line": 2980,
+     "words": "Instead of the 9th of June, the Queen Regent died on the 10th"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "In Books I-IV Laing follows a manuscript he dates mostly to 1566, with some notes he judges in Knox's hand. He says Book Fourth's latter part was copied no earlier than late 1571.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 845,
+     "words": "there is every reason to believe that the most considerable part",
+     "file": "knox_works-v1_laing1895.txt"
+    },
+    {
+     "line": 852,
+     "words": "Some of these notes, as well as a number",
+     "file": "knox_works-v1_laing1895.txt"
+    },
+    {
+     "line": 853,
+     "words": "but the latter",
+     "file": "knox_works-v1_laing1895.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Who compiled Book Fifth was disputed. The 1732 editor thought David Buchanan probably its author; Laing rejects that, and also rejects Knox's secretary, Richard Bannatyne.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18937,
+     "words": "says, \"It seems"
+    },
+    {
+     "line": 18929,
+     "words": "notion that it was written or even compiled by David Buchanan"
+    },
+    {
+     "line": 18930,
+     "words": "can we attribute it to Knox's Secretary"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Laing's introductory notice to Book Fifth, lines 18830-18955; Book Third's opening, lines 173-200; Book Fourth's preface, lines 10629-10760"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Thanksgiving and the placing of ministers, 1560",
+   "ref": "Book Third",
+   "lines": [
+    3451,
+    3579
+   ],
+   "anchor": {
+    "line": 3566,
+    "words": "sua was Johne Knox appointit to Edinburgh"
+   },
+   "speaker": "The History's narrator, with the text of a public thanksgiving prayer",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "After the peace, commissioners placed ministers in chief towns, and superintendents were named for regions, to be elected unless the districts found abler men.",
+   "limit": "A summary of first arrangements by a participant's history; it does not show how each election went."
+  },
+  {
+   "id": "p2",
+   "label": "The Queen's first Mass and Knox's sermon",
+   "ref": "Book Fourth, 1561",
+   "lines": [
+    10967,
+    11246
+   ],
+   "anchor": {
+    "line": 10976,
+    "words": "preparatioun began to be maid for that idoll the Messe"
+   },
+   "speaker": "The History's narrator, with reported words of Protestants, courtiers and Knox",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Some Protestants cried that the priest should die; others guarded the chapel or urged patience. Knox preached that one Mass was more fearful than ten thousand armed enemies.",
+   "limit": "Partisan memory. The Protestants were divided. Knox's later regret at not doing more belongs to December 1565, as the passage says."
+  },
+  {
+   "id": "p3",
+   "label": "Knox and Queen Mary: resisting rulers and the true church",
+   "ref": "Book Fourth, 1561",
+   "lines": [
+    11249,
+    11604
+   ],
+   "anchor": {
+    "line": 11383,
+    "words": "as rycht Religioun tooke nather originall"
+   },
+   "speaker": "Knox and Queen Mary, as the History reports them",
+   "questions": [
+    "C9.S4",
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Knox argues that subjects need not follow a ruler's religion and may restrain a persecuting prince; Mary defends Rome; Knox says God's word, not either side, must judge.",
+   "limit": "One side's report of a private talk. It shows the position Knox's History sets out, not a settled view among all Protestants."
+  },
+  {
+   "id": "p4",
+   "label": "Free assemblies and ministers' support, 1561",
+   "ref": "Book Fourth",
+   "lines": [
+    12014,
+    12169
+   ],
+   "anchor": {
+    "line": 12087,
+    "words": "libertie of the Churche should stand"
+   },
+   "speaker": "The History's narrator, with Lethington, Ochiltree, Knox and others",
+   "questions": [
+    "C6.S7",
+    "C6.S3",
+    "C10.S6"
+   ],
+   "establishes": "Courtiers questioned whether assemblies could meet without the Queen's allowance and refused the Book of Discipline; barons asked for provision for ministers, who had lived on people's goodwill.",
+   "limit": "A quarrel told from the ministers' side. The Queen's position reaches us through courtiers whom the History calls her flatterers."
+  },
+  {
+   "id": "p5",
+   "label": "The thirds of benefices and ministers' poverty",
+   "ref": "Book Fourth",
+   "lines": [
+    12610,
+    12729
+   ],
+   "anchor": {
+    "line": 12615,
+    "words": "Johne Knox said, \"Weill, yf the end of this ordour"
+   },
+   "speaker": "The History's narrator, Knox preaching, and Secretary Lethington",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Ministers were assigned small stipends from a third of church livings and complained they could not live on them; Knox preached that the arrangement gave two parts to the Devil.",
+   "limit": "A complaint by the party affected. The stipend figures and motives are as this History gives them."
+  },
+  {
+   "id": "p6",
+   "label": "Lochleven: punishing those who hear Mass",
+   "ref": "Book Fourth, 1563",
+   "lines": [
+    15165,
+    15235
+   ],
+   "anchor": {
+    "line": 15196,
+    "words": "\"The Sweard of Justice,\" quod he"
+   },
+   "speaker": "Queen Mary and Knox, as the History reports them",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Knox argues that judges, and others where God commands, may lawfully punish those whom the law condemns, including Mass-goers, and that rulers and subjects owe each other duties.",
+   "limit": "Knox's argument in his own History. It defends punishment of Catholic worship; it is not evidence of how often that happened."
+  },
+  {
+   "id": "p7",
+   "label": "Praying for an idolatrous Queen",
+   "ref": "Book Fourth, June 1564",
+   "lines": [
+    17397,
+    17692
+   ],
+   "anchor": {
+    "line": 17531,
+    "words": "excessive maneir of prayer"
+   },
+   "speaker": "Secretary Lethington and Knox, as the History reports the debate",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Knox quotes his public prayer for the Queen's conversion and deliverance from idolatry, and defends praying it conditionally, 'if thy good pleasure be'.",
+   "limit": "The debate continues beyond these lines into whether rulers may be resisted. It shows Knox's practice as he states it."
+  },
+  {
+   "id": "p8",
+   "label": "Paul Methven's public repentance",
+   "ref": "Book Fifth",
+   "lines": [
+    21265,
+    21300
+   ],
+   "anchor": {
+    "line": 21279,
+    "words": "to proscribe to him"
+   },
+   "speaker": "The Fifth Book's compiler, an unknown hand in Laing's view",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The General Assembly ordered an excommunicated preacher to stand barefoot in sackcloth at church and confess before he could return to communion; he began, then left.",
+   "limit": "One severe case concerning a minister. Book Fourth, earlier, gives his offence. Book Fifth is not an original work of Knox, in Laing's judgement."
+  }
+ ]
+}

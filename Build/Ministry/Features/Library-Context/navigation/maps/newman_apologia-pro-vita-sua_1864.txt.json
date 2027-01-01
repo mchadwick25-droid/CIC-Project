@@ -1,0 +1,13 @@
+{"file":"newman_apologia-pro-vita-sua_1864.txt","sha256":"f22d3429730ba5728b1e4cc08e3473f3d59752c583e9465fb0afdef5accfae2d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":169396,"covered":0.665,"families":{"part":{"n":7,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":16059,"ok":true}},"contents_lines":[[718,757],[2941,2970],[2945,2978],[8748,8772],[17949,21845],[21964,22986]]},"sections":[
+["preface",1,"ADVERTISEMENT.",51,2935,21722,1,"c4b68a697115"],
+["contents",1,"CONTENTS.",2938,2978,98,1,"4940ca75b9e0"],
+["part1",1,"PART I. / MR. KINGSLEY'S METHOD OF DISPUTATION.",2981,3829,6261,0,"48ffd9321653"],
+["part2",1,"PART II. / TRUE MODE OF MEETING MR. KINGSLEY",3832,4681,6300,0,"990717c909bc"],
+["part3",1,"PART III. / HISTORY OF MY RELIGIOUS OPINIONS.",4684,6419,12348,0,"355babd1cef9"],
+["part4",1,"PART IV. / HISTORY OF MY RELIGIOUS OPINIONS.",6422,9203,19771,0,"678db2d5803b"],
+["part5",1,"PART V, / HISTORY OF MY RELIGIOUS OPINIONS",9206,12051,20415,0,"cbfc9734ef67"],
+["part6",1,"PART VI. / HISTORY OF MY RELIGIOUS OPINIONS.",12054,16303,31198,0,"37590f715cd2"],
+["part7",1,"PART VII. / GENERAL ANSWER TO MR. KINGSLEY.",16306,18381,16308,0,"45c9857f704c"],
+["appendix",1,"APPENDIX.",18384,22581,30472,1,"a8753fb48669"],
+["notes",1,"NOTE S.",22584,23261,4456,1,"58502d0cb350"]
+]}

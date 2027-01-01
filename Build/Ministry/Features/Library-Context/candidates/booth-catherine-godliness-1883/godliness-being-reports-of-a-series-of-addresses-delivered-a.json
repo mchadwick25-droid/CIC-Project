@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "booth-catherine-godliness-1883/godliness-being-reports-of-a-series-of-addresses-delivered-a",
+ "file": "booth-catherine_godliness_1883.txt",
+ "title": "Catherine Booth, Godliness: addresses given in London in 1881",
+ "row_ids": [
+  "booth-catherine_godliness_1883--godliness-being-reports-of-a-series-of-addresses-delivered"
+ ],
+ "work_lines": [
+  76,
+  6322
+ ],
+ "in_brief": "Reports of Catherine Booth's London addresses of 1881 on repentance, saving faith, charity, prayer, service and holiness, printed in an American edition. She presses hearers toward repentance and full surrender. She says the reports of her spoken words are imperfect.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The addresses are Catherine Booth's. The American volume adds a publishers' preface and an introduction by Daniel Steele, which are not her words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "MRS.  CATHERINE  BOOTH."
+    },
+    {
+     "line": 159,
+     "words": "Catherine  Booth."
+    },
+    {
+     "line": 92,
+     "words": "INTRODUCTION  BY  DANIEL  STEELE,  D.D."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The addresses were given during 1881; her preface is dated London, November 10, 1881. The American copyright entry is 1883.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "During  1881,"
+    },
+    {
+     "line": 161,
+     "words": "London , Nov,  10,  1881."
+    },
+    {
+     "line": 103,
+     "words": "Entered,  according  to  Act  oi  Congress,  in  the  year  1883,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The title page says the addresses were given at James's Hall, London. Her preface says most were first spoken at West End services; Chapters X and XII are headed as given in Exeter Hall.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "DELIVERED  AT  JAMES’S  HALL"
+    },
+    {
+     "line": 144,
+     "words": "West-End  services"
+    },
+    {
+     "line": 4870,
+     "words": "AN  ADDRESS  DELIVERED  IN  EXETER  HALL."
+    },
+    {
+     "line": 5228,
+     "words": "IN  EXETER  HALL."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "These are reports of revival addresses. She calls the reports imperfect, the words mostly unscripted, and the corrections often made in great haste.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "in  such  imperfect  reports  of"
+    },
+    {
+     "line": 148,
+     "words": "extemporaneous  utterances,  often  most  hurriedly"
+    },
+    {
+     "line": 79,
+     "words": "REPOSTS  OE  A SERIES  OF  ADDRESSES"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "She speaks to a live audience of churchgoers, seekers and the unconverted, and answers letters that hearers sent her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1191,
+     "words": "Here  again  I  am  going  to  answer  some  of  your  letters."
+    },
+    {
+     "line": 755,
+     "words": "as  some  of  you"
+    },
+    {
+     "line": 3273,
+     "words": "I  shall  try  to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "She speaks from inside the Salvation Army, presenting wholehearted surrender and holiness as the source of its power among the masses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4950,
+     "words": "How  is  it  that  wherever  we  go  as  an  organization"
+    },
+    {
+     "line": 4956,
+     "words": "Well,  it  is  the  whole-hearted"
+    },
+    {
+     "line": 6203,
+     "words": "the  Salvation  Army  is  not  going  to  be  that"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "She rejects telling the unrepentant to 'only believe', and calls such preaching a new gospel of the last sixty or seventy years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 949,
+     "words": "them; indeed,  it  has  only  been  within  the  last  sixty  or"
+    },
+    {
+     "line": 980,
+     "words": "ophical  as  it  is  unscriptural,  to  preach"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The publishers set it beside her earlier Aggressive Christianity, as its equal, and hope it will stir revival.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "Aggressive  Christianity,"
+    },
+    {
+     "line": 126,
+     "words": "Our  object  in  publishing  these  sermons"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Steele sets her teaching on faith beside Wesley's and William Taylor's, and compares her plain dealing with Finney's. These are his comparisons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "corresponds  with  William  Taylor"
+    },
+    {
+     "line": 276,
+     "words": "Finney’s  unsparing  exposure"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "In the last chapter she quotes Finney, that a person who wants to find God must come down from worldly show to do so.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5711,
+     "words": "As  dear  Finney  once  said"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held copy is an American edition. Its title page names the National Publishing Association for the Promotion of Holiness, Philadelphia; McDonald & Gill of Boston entered the copyright and sign the publishers' preface.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "PHILADELPHIA:"
+    },
+    {
+     "line": 97,
+     "words": "NATIONAL  PUBLISHING  ASSOCIATION  EOR  THE"
+    },
+    {
+     "line": 105,
+     "words": "MCDONALD  &  GILL"
+    },
+    {
+     "line": 131,
+     "words": "McDonald  &  Gill"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The addresses are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "In  presenting  another  volume  of  reports  of  my  Addresses"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is uncorrected scan output, with misread letters, running heads and page numbers inside sentences. Check a page image before quoting closely.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3248,
+     "words": "CONDITIONS  OF  EFFECTUAL  PEAYEE."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "The twelve chapters treat repentance, saving faith, charity (four chapters), prayer, the perfect heart, working for God, enthusiasm, hindrances to holiness, and holiness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 437,
+     "words": "Charity  and  Rebuke"
+    },
+    {
+     "line": 449,
+     "words": "Conditions  of  Effectual  Prayer"
+    },
+    {
+     "line": 476,
+     "words": "Hindrances  to  Holiness"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Some Christians disputed her holiness teaching. She reports a religious leader who said talk of being holy shows ignorance of oneself and Christ, and a minister who thought sanctification too big to get and keep.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5263,
+     "words": "I  heard  a  gentleman  saying,  a  few  days  ago"
+    },
+    {
+     "line": 6306,
+     "words": "A  minister  — a devoted,  good  man"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the reports were written down and prepared for print: the title page, prefaces and introduction, lines 73-415"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What repentance is, and that hearers can do it",
+   "ref": "Chapter I, Repentance",
+   "lines": [
+    576,
+    882
+   ],
+   "anchor": {
+    "line": 673,
+    "words": "Then  what  is  repentance"
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Repentance, she says, is renouncing sin in heart and purpose now, not merely conviction, sorrow or a promise to change later; hearers have power to will it, and Jesus supplies strength.",
+   "limit": "One evangelist's revival preaching, urging a decision. It rests on her reading of scripture and pastoral experience."
+  },
+  {
+   "id": "p2",
+   "label": "Who is told to believe",
+   "ref": "Chapter II, Saving Faith, first question",
+   "lines": [
+    919,
+    1059
+   ],
+   "anchor": {
+    "line": 933,
+    "words": "How  mark,  I answer,  not  to  all  sinners"
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "'Believe' is for the convicted and repenting, not everyone alike; head belief in the facts about Jesus is not saving faith.",
+   "limit": "A position argued against other preachers of her day, whose views appear only as she describes them."
+  },
+  {
+   "id": "p3",
+   "label": "How to believe",
+   "ref": "Chapter II, Saving Faith, third question",
+   "lines": [
+    1465,
+    1554
+   ],
+   "anchor": {
+    "line": 1517,
+    "words": "you  must  trust  first.  Mark,  not  believe  you  are  saved"
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Faith is trusting oneself to Christ as a patient to a doctor: not believing one is already saved, but that he saves now, before any feeling.",
+   "limit": "Practical counsel to seekers in a meeting, about coming to faith and knowing it. It bears on assurance at the start, not on later falling away."
+  },
+  {
+   "id": "p4",
+   "label": "A daughter's duty and her father's wishes",
+   "ref": "Chapter V, Charity and Conflict",
+   "lines": [
+    2372,
+    2429
+   ],
+   "anchor": {
+    "line": 2383,
+    "words": "I said,  “God  holds  you"
+   },
+   "speaker": "Catherine Booth, reporting talks with two women",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "God has one code for men and women; a woman answers to God as her brother does, and need not obey a parent against divine teaching.",
+   "limit": "A case about working for God against a father's wishes, not all family or church roles. Her argument takes for granted that a wife owes obedience to her husband before her parents."
+  },
+  {
+   "id": "p5",
+   "label": "Fear of being called an impudent woman",
+   "ref": "Chapter IX, How to Work for God with Success",
+   "lines": [
+    4664,
+    4702
+   ],
+   "anchor": {
+    "line": 4680,
+    "words": "said,  “ If  you  begin  preaching  they  will  call  you  an"
+   },
+   "speaker": "Catherine Booth, about herself",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "She says she long struggled against the fear of what would be said if she preached, then gave up her reputation to win souls.",
+   "limit": "A brief recollection used to urge others, told by herself; these lines give no date or place."
+  },
+  {
+   "id": "p6",
+   "label": "Money surrendered to God",
+   "ref": "Chapter IX, the fifth condition",
+   "lines": [
+    4724,
+    4762
+   ],
+   "anchor": {
+    "line": 4744,
+    "words": "must  give  up  your  money  as  an  end"
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Workers must stop treating money as an end and give it all to God, keeping some only to use for him. She calls having money an awful thing; unconsecrated, it eats into the soul.",
+   "limit": "Addressed to would-be workers for souls. She advises consecrating wealth, not that all must give up every possession."
+  },
+  {
+   "id": "p7",
+   "label": "Shouting, tears and feeling in religion",
+   "ref": "Chapter X, Enthusiasm and Full Salvation",
+   "lines": [
+    4872,
+    4948
+   ],
+   "anchor": {
+    "line": 4944,
+    "words": "We  have  glorious  feelings"
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "She defends crying out, singing and visible feeling as fitting and biblical, yet says feeling is not holiness; power lies in full surrender to God.",
+   "limit": "A defence of Salvation Army fervour by one of its own, given at Exeter Hall."
+  },
+  {
+   "id": "p8",
+   "label": "Holiness as being saved from sin",
+   "ref": "Chapter XII, first address",
+   "lines": [
+    5354,
+    5523
+   ],
+   "anchor": {
+    "line": 5356,
+    "words": "that  it  is  being  saved  from  sin"
+   },
+   "speaker": "Catherine Booth, including a correspondent's letters",
+   "questions": [],
+   "establishes": "Holiness means being saved from sin in act, purpose and thought; she cites a young woman who reports cleansed thoughts and argues purity is the gospel's aim.",
+   "limit": "The testimony is one correspondent's, as Booth reports it. The holiness claimed is contested by others she mentions."
+  }
+ ]
+}

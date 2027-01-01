@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/of-the-work-of-monks-de-opere-monachorum",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "Of the Work of Monks (Augustine to Aurelius of Carthage)",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--of-the-work-of-monks-de-opere-monachorum"
+ ],
+ "work_lines": [
+  40656,
+  42625
+ ],
+ "in_brief": "Augustine, asked by bishop Aurelius of Carthage, argues from Paul that monks who are able should work with their hands. He answers monks who lived on believers' gifts and cited the birds and lilies, allows exceptions, and closes with a pastoral appeal, also over long hair.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine says he wrote this book because Aurelius, the bishop of the church at Carthage, asked him to write on the matter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40691,
+     "words": "desired me to write somewhat of this matter"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "An editor's note puts this work next after On the Good of Marriage, of 401. The held Latin Retractations list it just before that book, and another held introduction dates both to 400.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 40695,
+     "words": "This work is placed in the Retractations next after"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 1295,
+     "words": "De opere monachorum liber"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 1296,
+     "words": "De bono coniugali liber"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2594,
+     "words": "against monastic idleness (400)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2595,
+     "words": "bono conjugali adv. Jovinianum (400)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Augustine says new monasteries at Carthage were divided: some monks worked for their living, others lived on believers' offerings, and lay supporters quarrelled, troubling the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40677,
+     "words": "had begun to be monasteries, some maintained themselves"
+    },
+    {
+     "line": 40685,
+     "words": "tumultuous contests, whereby the Church was troubled"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The book is addressed to Aurelius. Near the end Augustine turns to speak directly to the monks, and asks Aurelius to make it known to them if he approves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40703,
+     "words": "holy brother Aurelius, it was meet"
+    },
+    {
+     "line": 42299,
+     "words": "to address these same our sons and brethren"
+    },
+    {
+     "line": 42620,
+     "words": "make thou to be known to our brethren and sons"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is an argued treatise from scripture that states the opposing monks' case, answers it, and closes with a pastoral appeal.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40723,
+     "words": "seen, what is said by persons of that profession"
+    },
+    {
+     "line": 42605,
+     "words": "we not reprove, but ask and solemnly beseech"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Augustine writes as a churchman weighed down by disputes and duties. He says he would rather do some manual work daily, as well-run monasteries appoint, than hear lawsuits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42349,
+     "words": "that so far as it concerns mine own convenience"
+    },
+    {
+     "line": 42354,
+     "words": "have to hear these most annoying perplexities"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Augustine wrote in Latin: the Retractations extract quotes the book's opening words in Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40692,
+     "words": "This Book begins, “Jussioni tuæ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held English is H. Browne's translation in volume 3 of the first Nicene and Post-Nicene Fathers series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40664,
+     "words": "Translated by Rev. H. Browne"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The argument rests on Paul, above all the rule that anyone unwilling to work should not eat, and Paul's own labour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40709,
+     "words": "If any will not work, neither let him eat,"
+    },
+    {
+     "line": 40828,
+     "words": "to work corporal works which should have"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The non-working monks, who cited the Gospel's birds and lilies, are heard here only through Augustine. He reports their arguments in order to correct them and speaks sharply of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40724,
+     "words": "is meet to be said for their correction"
+    },
+    {
+     "line": 41916,
+     "words": "would altogether let their tongues lie idle"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Augustine first sets aside what work Paul did, then says scripture names it: tent-making. When Paul found time to work he calls hard to make out, though Paul says he worked day and night.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41362,
+     "words": "Suppose I do not know; nevertheless that he did bodily work"
+    },
+    {
+     "line": 41403,
+     "words": "hindered from preaching the Gospel, who can make out?"
+    },
+    {
+     "line": 41404,
+     "words": "that he wrought at hours of both day and night"
+    },
+    {
+     "line": 41753,
+     "words": "There also is said at"
+    },
+    {
+     "line": 41759,
+     "words": "of the same craft he abode with them, doing work"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The rule has exceptions. Augustine grants that gospel preachers and altar ministers may live by their ministry, and bears with the truly infirm and with monks who gave up property and cannot manage manual labour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41832,
+     "words": "For if they be evangelists, I confess, they have it"
+    },
+    {
+     "line": 41779,
+     "words": "He, namely, who shows a true infirmity"
+    },
+    {
+     "line": 41843,
+     "words": "then must we both believe their"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Augustine does not treat all long-haired monks alike. He attacks some as traders in a show of holiness, but says he reveres certain others and only begs them to stop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42462,
+     "words": "respect for certain long-haired brethren"
+    },
+    {
+     "line": 42470,
+     "words": "hawking about a venal"
+    },
+    {
+     "line": 42605,
+     "words": "we not reprove, but ask and solemnly beseech"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Retractations extract, lines 40672-40693, the editor's note at 40695-40697, the opening and the ending, lines 42411-42623"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The monks' case for not working",
+   "ref": "section 2",
+   "lines": [
+    40722,
+    40783
+   ],
+   "anchor": {
+    "line": 40726,
+    "words": "of this corporal work in which either husbandmen"
+   },
+   "speaker": "Non-working monks, as Augustine reports them",
+   "questions": [
+    "C5.S2b",
+    "C10.S7"
+   ],
+   "establishes": "Augustine reports their reading: the Gospel forbids worry over food and clothes, so Paul meant spiritual work such as teaching, comforting and praying.",
+   "limit": "This is the opposing side in Augustine's words. He rejects it in the sections that follow."
+  },
+  {
+   "id": "p2",
+   "label": "Paul's right to support, and why he declined it",
+   "ref": "sections 9-11",
+   "lines": [
+    41075,
+    41209
+   ],
+   "anchor": {
+    "line": 41091,
+    "words": "Nevertheless, we have not used this power"
+   },
+   "speaker": "Augustine, expounding Paul",
+   "questions": [
+    "C10.S6",
+    "C10.S7"
+   ],
+   "establishes": "Augustine argues that preachers may rightly live from their hearers, and that Paul instead worked so the Gospel would not seem to be for sale.",
+   "limit": "An exposition of Paul used in a dispute about monks. It does not report how clergy of Augustine's day were paid."
+  },
+  {
+   "id": "p3",
+   "label": "Work joined with prayer, psalms and reading",
+   "ref": "sections 20-21",
+   "lines": [
+    41647,
+    41748
+   ],
+   "anchor": {
+    "line": 41660,
+    "words": "even while working with their hands, say them"
+   },
+   "speaker": "Augustine, quoting the monks' excuse",
+   "questions": [
+    "C7.S3",
+    "C10.S7"
+   ],
+   "establishes": "Augustine says monks can sing and meditate while working, should have set times for learning, and should obey what they read.",
+   "limit": "His instruction for what monks ought to do. The mention of rowers and workmen's songs is a passing comparison."
+  },
+  {
+   "id": "p4",
+   "label": "Slaves, freedmen and peasants entering monasteries",
+   "ref": "section 25",
+   "lines": [
+    41840,
+    41885
+   ],
+   "anchor": {
+    "line": 41861,
+    "words": "of slaves, or also freed-men"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S3",
+    "C10.S7"
+   ],
+   "establishes": "Augustine says people from slavery, freed persons, peasants and craftsmen join monasteries. Refusing them is a grave sin, so they are admitted even when their motives are unclear.",
+   "limit": "One bishop's account, with a sharp judgement on those who will not work. It gives no numbers."
+  },
+  {
+   "id": "p5",
+   "label": "Rich and poor in the common life",
+   "ref": "sections 32-33",
+   "lines": [
+    42081,
+    42167
+   ],
+   "anchor": {
+    "line": 42151,
+    "words": "For all Christians make one commonwealth"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C10.S3",
+    "C10.S7",
+    "C10.S1"
+   ],
+   "establishes": "Augustine says those who gave up wealth do better to work too, but are owed support and may be given lighter tasks. The majority, who lived by labour before, must work or not eat.",
+   "limit": "The rule he argues for. It assumes monastic property is held in common; practice may have differed."
+  },
+  {
+   "id": "p6",
+   "label": "False monks who roam and sell",
+   "ref": "section 36",
+   "lines": [
+    42297,
+    42333
+   ],
+   "anchor": {
+    "line": 42309,
+    "words": "hawking about limbs of martyrs"
+   },
+   "speaker": "Augustine, addressing the monks",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Augustine complains of hypocrites dressed as monks who wander the provinces, some selling limbs of martyrs, 'if indeed of martyrs', and bring the name of monks into disrepute.",
+   "limit": "A complaint in a polemical appeal. It shows such charges and his concern, not how common the abuse was."
+  },
+  {
+   "id": "p7",
+   "label": "A bishop's day taken up with lawsuits",
+   "ref": "section 37",
+   "lines": [
+    42338,
+    42406
+   ],
+   "anchor": {
+    "line": 42354,
+    "words": "have to hear these most annoying perplexities"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Augustine says church custom leaves him no time for manual work, and that he must judge or settle other people's secular disputes.",
+   "limit": "His own account of his burden, offered to answer the charge that he asks of monks what he will not do."
+  },
+  {
+   "id": "p8",
+   "label": "Long hair, veils, and men and women",
+   "ref": "section 40",
+   "lines": [
+    42507,
+    42592
+   ],
+   "anchor": {
+    "line": 42571,
+    "words": "Have women not this renewal of mind"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Augustine affirms women share the renewal of mind in God's image, yet reads their veiling as a figure of desire, which the mind must rule.",
+   "limit": "His symbolic reading of Paul, made while rejecting monks' long hair. It is theology, not a record of women's lives."
+  }
+ ]
+}

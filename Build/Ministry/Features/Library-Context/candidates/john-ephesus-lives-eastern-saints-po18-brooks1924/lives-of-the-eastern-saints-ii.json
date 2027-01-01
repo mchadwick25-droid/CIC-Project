@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "work_key": "john-ephesus-lives-eastern-saints-po18-brooks1924/lives-of-the-eastern-saints-ii",
+ "file": "john-ephesus_lives-eastern-saints-po18_brooks1924.txt",
+ "title": "John of Ephesus, Lives of the Eastern Saints, part two (histories 24 to 49)",
+ "row_ids": [
+  "john-ephesus_lives-eastern-saints-po18_brooks1924--lives-of-the-eastern-saints-ii"
+ ],
+ "work_lines": [
+  31672,
+  39763
+ ],
+ "in_brief": "John of Ephesus's histories of holy people, mostly of his own time. He rejected the council of Chalcedon and says he saw much of what he tells. Brooks prints the Syriac with English. The writer is a committed insider, his dates are often loose, and the held scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Brooks publishes this as John of Ephesus's work. The writer speaks as a companion of many subjects; John of Tella admitted him and others of his convent to the diaconate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31672,
+     "words": "JOHN OF EPHESUS"
+    },
+    {
+     "line": 32040,
+     "words": "he was the first to admit onr meanness also"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The writer gives his own present as years 877 and 878 of the Greek era. Brooks thinks the work was written in 566 and enlarged in 567 and 568.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39011,
+     "words": "even to the present time which is the year eight hundred"
+    },
+    {
+     "line": 34834,
+     "words": "which is the year eight hundred and seventy-eight"
+    },
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 432,
+     "words": "been written in 566"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "These are histories of holy people, mostly from the writer's own time. He says his aim is the excellence of the saints' practices, not the story of the persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36405,
+     "words": "Standard of our work is not now raised to relate the story"
+    },
+    {
+     "line": 36406,
+     "words": "aims at describing the excellence of the practices of the saints"
+    },
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 427,
+     "words": "58 short lives or stories of hermits"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Turning to monks buried near Constantinople, the writer recalls how ancient memorials let later readers imitate the good, and says he records these men, whose practices he saw.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36541,
+     "words": "ancient traditions that men of ancient times"
+    },
+    {
+     "line": 36581,
+     "words": "a matter of right and religion"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer calls Chalcedon a schismatic synod of evil faith and says he was persecuted with the Amida monks. Brooks calls him a fervent Monophysite who shows little interest in theology.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31748,
+     "words": "partisans of the schismatic synod"
+    },
+    {
+     "line": 39223,
+     "words": "evil faith of the synod of Chalcedon"
+    },
+    {
+     "line": 36495,
+     "words": "having been under persecution"
+    },
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 761,
+     "words": "Though he was a fervent Monophysite, he shows little interest in theology"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He often claims to be an eyewitness. Some things he has from others: Susan's early life he says he learned by asking her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36273,
+     "words": "we were eye-witnesses and partakers"
+    },
+    {
+     "line": 32964,
+     "words": "as by inquiry we succeeded in Learning accuratelj"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "John wrote in Syriac, with many Greek words. This volume prints the Syriac with Brooks's English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31676,
+     "words": "SVRIAC TEXT EDITED AND TRANSI.ATED"
+    },
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 740,
+     "words": "knowledge of colloquial Greek"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This second part of Brooks's edition, in Patrologia Orientalis 18, runs from the twenty-fourth history to the forty-ninth. Volumes 17 and 19 hold the rest. The held file infers its year as 1924.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31693,
+     "words": "NeXT THE TWENTY-FOURTH HISTORY"
+    },
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 427,
+     "words": "58 short lives or stories of hermits"
+    },
+    {
+     "file": "john-ephesus_lives-eastern-saints-po19-mixed-issue_brooks1926.txt",
+     "line": 10489,
+     "words": "NEXT THE FIFTIETH HISTORY, CONCERNING THE SAME TWO BISHOPS"
+    },
+    {
+     "line": 8,
+     "words": "1924 (fascicule year inferred"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Brooks reports that one manuscript, British Museum Add. 14647, written in 688, held the whole work. It has gaps; other manuscripts contain some of the lives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 433,
+     "words": "one ms. only which contained the whole work"
+    },
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 477,
+     "words": "Several other mss. eontain some of the lives"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Of Thomas of Damascus and Elijah of Dara only small fragments survive, and history 37 is missing. Brooks says Mary's life depends on a paraphrasing manuscript, and Malkha's on a single other manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 686,
+     "words": "of Thomas of Damascus (26) and Elijah (30) we have only insignificant"
+    },
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 491,
+     "words": "for the life of Mary"
+    },
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 502,
+     "words": "contains the life of Malkha"
+    },
+    {
+     "line": 37286,
+     "words": "Ch. 37 is missing"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "Of the two bishops named John, he says he recorded them for the world's benefit and to make known God's grace to the church in its distress.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32863,
+     "words": "we have committed to the record"
+    },
+    {
+     "line": 32866,
+     "words": "in order to make known the graciousness"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "A separate, longer life of James survives under John's name. Brooks judges it spurious, so it should not be confused with the forty-ninth history here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 776,
+     "words": "spuriousness was clearly proved by Kleyn"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The writer says that thirty years earlier he had written about the Amida convents in another book, on the persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35781,
+     "words": "Since then thirty years ago also in another book about the persecution"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Brooks warns that John's dates and time spans are often loose or even wild, and corrects many of them in his notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "john-ephesus_lives-eastern-saints-po17_brooks1923.txt",
+     "line": 771,
+     "words": "His chronological statements are aften loose or even wild"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "His figures for his own mission differ: ninety-two churches and ten monasteries in one place, ninety-eight churches, twelve monasteries and seven former synagogues in another.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38067,
+     "words": "building ninctv-two rhurches and ten"
+    },
+    {
+     "line": 39044,
+     "words": "ninety-eight churches and twelve"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text. English words are often garbled and Syriac is unreadable in places, so check any quotation against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "the source is a raw OCR (djvu) text layer"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "John of Tella ordains clergy during the persecution",
+   "ref": "History 24",
+   "lines": [
+    31752,
+    32054
+   ],
+   "anchor": {
+    "line": 31920,
+    "words": "and performing the ordinations after carefnl"
+   },
+   "speaker": "The writer, John of Ephesus",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The other bishops, afraid of worse persecution, would not ordain openly. John of Tella took it on with their leave, required testimonies, and tested candidates in reading Scripture, repeating psalms and signing their names.",
+   "limit": "An admiring account of one bishop in one emergency, by a man he admitted to the diaconate. It is not a general rule for how clergy were chosen.",
+   "read_with": "c14"
+  },
+  {
+   "id": "p2",
+   "label": "Prayer, singing and vigils in the combined Amida convents",
+   "ref": "History 35",
+   "lines": [
+    35776,
+    36110
+   ],
+   "anchor": {
+    "line": 35889,
+    "words": "that never cease at all hours of the night and day"
+   },
+   "speaker": "The writer, John of Ephesus",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "The exiled monks kept set hours of prayer with singing, read Scripture through the day, and many added private weeping prayer and harsh vigils at night.",
+   "limit": "A member's own glowing memory, from his boyhood, of one monastic community in exile. Brooks's note thinks only some of the listed hours were common services. It does not show how lay people prayed.",
+   "read_with": "c13"
+  },
+  {
+   "id": "p3",
+   "label": "Susan, a woman ascetic in the Egyptian desert",
+   "ref": "History 27",
+   "lines": [
+    33148,
+    33697
+   ],
+   "anchor": {
+    "line": 33497,
+    "words": "I do not like to name a woman"
+   },
+   "speaker": "The writer, John of Ephesus, reporting Susan's words and a holy man's",
+   "questions": [
+    "C8.S1",
+    "C8.S2",
+    "C3.S1",
+    "C13.S2"
+   ],
+   "establishes": "Women from Susan's convent followed her to the desert. She spoke to visitors about judgment and torment, was said to master demons, rebuked a frightened holy man, and hid her face from men.",
+   "limit": "A man's report of her speech, shaped by his praise, not her own writing. One exceptional ascetic, not the ordinary life of women.",
+   "read_with": "c6"
+  },
+  {
+   "id": "p4",
+   "label": "Elijah and Theodore, traders who lived like monks",
+   "ref": "History 31",
+   "lines": [
+    34447,
+    34839
+   ],
+   "anchor": {
+    "line": 34486,
+    "words": "they having resolved to abstain entirely froin the evil practices"
+   },
+   "speaker": "The writer, John of Ephesus",
+   "questions": [
+    "C10.S2",
+    "C10.S4",
+    "C10.S7",
+    "C8.S3"
+   ],
+   "establishes": "Two lay traders refused oaths and false measures, shared income with the poor, and turned their house, with its servants and slaves, into a hospice keeping monastic discipline.",
+   "limit": "An exemplary household the writer stayed with, and set against his own shortcomings. Slaves appear in it as members who share its devotions; this is one home that had grown wealthy by trade."
+  },
+  {
+   "id": "p5",
+   "label": "Paul of Antioch organises care for the sick poor",
+   "ref": "History 46",
+   "lines": [
+    38580,
+    38824
+   ],
+   "anchor": {
+    "line": 38677,
+    "words": "But Paul the earnest in spiritual things, having"
+   },
+   "speaker": "The writer, John of Ephesus",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Paul organised people to carry the poor and sick by night, bathe them, mend their clothes and give them drink and coins. The work spread to other cities, with deaconries for men and women.",
+   "limit": "The writer's praise of one organiser. The spread he describes is his own report, and parts of the text have missing words."
+  },
+  {
+   "id": "p6",
+   "label": "The refugee community Theodora gathered in Constantinople",
+   "ref": "History 47",
+   "lines": [
+    38826,
+    39049
+   ],
+   "anchor": {
+    "line": 38868,
+    "words": "not fall short of the number of five hundred"
+   },
+   "speaker": "The writer, John of Ephesus",
+   "questions": [],
+   "establishes": "Hundreds of persecuted monks and solitaries from many lands lived in the palace of Hormisdas, supported by the empress Theodora; the writer says Justinian, though opposed to them, honoured them, even after her death.",
+   "limit": "An insider's picture of his own side. The claim about the emperor's respect rests on this writer.",
+   "read_with": "c5"
+  },
+  {
+   "id": "p7",
+   "label": "Deacons in the mission against paganism in Asia",
+   "ref": "History 43",
+   "lines": [
+    37983,
+    38084
+   ],
+   "anchor": {
+    "line": 38032,
+    "words": "abolish paganism, and overlhrow idolatry"
+   },
+   "speaker": "The writer, John of Ephesus",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "Four deacons worked with the writer in Asia to overthrow idols, uproot altars, destroy shrines and cut down trees, and to build churches and monasteries.",
+   "limit": "Told by a leader of the campaign, in praise of dead colleagues. It gives the campaigners' side, not the word of those whose shrines were destroyed.",
+   "read_with": "c15"
+  },
+  {
+   "id": "p8",
+   "label": "James, made bishop of Edessa, travels and ordains",
+   "ref": "History 49",
+   "lines": [
+    39441,
+    39763
+   ],
+   "anchor": {
+    "line": 39517,
+    "words": "at the instigation of the believing queen"
+   },
+   "speaker": "The writer, John of Ephesus",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The queen pressed for James to be made bishop. He then travelled on foot, ordaining clergy widely while hunted by opponents.",
+   "limit": "A partisan and heroic portrait. Distances, the trick played on pursuers and the hundred thousand ordinations, a figure he only says would not be far from the truth, rest on his word.",
+   "read_with": "c12"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{"file":"francke_nicodemus-against-fear-of-man_1801.txt","sha256":"d4614e2f15f6a3556622fa33dfcda1a4d46c899f1f465cc8f95b4093a4fd1013","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":35961,"covered":0.89,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":0.88,"median_words":2527,"ok":true}},"contents_lines":[[4372,4397]]},"sections":[
+["chapter1",1,"CHAP. L",544,664,1011,2,"5616c1785f4f"],
+["chapter2",1,"CHAP. 2.",667,815,981,0,"3a9aa113f46d"],
+["chapter3",1,"CHAP. 3, / Of the Signs and Effects which discover the",818,1299,3536,0,"e203346120ea"],
+["chapter4",1,"CHAP. 4. / Of the manifold Mischiefs caused by t/ie",1301,1648,2527,0,"e7b98d53995e"],
+["chapter5",1,"CHAP. 5.",1651,2684,9163,0,"a74129d4d849"],
+["chapter6",1,"CHAP. 6,",2687,3724,9286,0,"4b9b27282369"],
+["chapter7",1,"CHAP. 7.",3726,3979,2197,0,"9bec46538a2d"],
+["chapter8",1,"CHAP. 8.",3981,4354,3287,0,"ef2f6279819c"],
+["contents",1,"CONTENTS,",4357,4426,168,1,"47ebb3ece8bf"]
+]}

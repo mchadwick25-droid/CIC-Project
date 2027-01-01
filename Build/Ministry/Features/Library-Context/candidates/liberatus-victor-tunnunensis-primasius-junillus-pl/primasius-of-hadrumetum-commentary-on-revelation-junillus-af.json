@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "liberatus-victor-tunnunensis-primasius-junillus-pl/primasius-of-hadrumetum-commentary-on-revelation-junillus-af",
+ "file": "liberatus-victor-tunnunensis-primasius-junillus-pl68-lat_migne1866.txt",
+ "title": "Primasius on Revelation, and Junillus Africanus on the parts of God's law",
+ "row_ids": [
+  "liberatus-victor-tunnunensis-primasius-junillus-pl68-lat_migne1866--primasius-junillus"
+ ],
+ "work_lines": [
+  775,
+  72915
+ ],
+ "in_brief": "Two separate Latin works. Junillus passes on a Persian teacher's introductory rules for studying scripture, in question and answer. Primasius, bishop of Hadrumetum, explains Revelation in five books, drawing on Augustine and the Donatist Tyconius. The held scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "caution",
+   "statement": "This entry covers two separate works, Junillus's two short books near the start of the volume and Primasius's Revelation commentary much later, with other works between them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 988,
+     "words": "DE PARTIBUS DIVINiE LEGIS"
+    },
+    {
+     "line": 62636,
+     "words": "COMMENTARIORUM SUPER APOCALYPSIM B. JOANNIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The reprinted notice knows of no ancient mention that Junillus was a bishop, weighs reasons for and against, and says it does not grudge him the title.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 780,
+     "words": "incerlae urbis in Afi ica episcopus"
+    },
+    {
+     "line": 781,
+     "words": "cxsict apud velcres menlio"
+    },
+    {
+     "line": 841,
+     "words": "prxsulatus bonorem Junilio non invideo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The notice calls Primasius an African, bishop of Hadrumetum, also named Justinianopolis, in the province of Byzacena.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34937,
+     "words": "Primasius, gcntc Aler, Adrumeli urbis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The notice says Primasius went to Constantinople on church business and declined to attend the general council in 553. The scan damages the year of his arrival. Junillus says they met while Primasius was there.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 34943,
+     "words": "procurandas Constantinopolim circa an. 553 missi"
+    },
+    {
+     "line": 34951,
+     "words": "scepius licet advocalus, sy"
+    },
+    {
+     "line": 1003,
+     "words": "usque ad Conslanlinopolim peregrinaB"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Junillus calls his work two very short books of introductory rules, set out as though students ask and a teacher answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1028,
+     "words": "compulisti : unde in duos brevissimos libellos"
+    },
+    {
+     "line": 1031,
+     "words": "inlerrogantibus et magistro rcspondente"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Junillus says Primasius asked who among the Greeks studied scripture eagerly; on hearing of rules Junillus had read, he pressed him to share them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1006,
+     "words": "illo tuo nibil ante qnnesisli"
+    },
+    {
+     "line": 1026,
+     "words": "crudiri volentibus neccs<aria judicasti"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Junillus says the rules come from Paul, a Persian trained in the Syrian school at Nisibis, where scripture was taught in order by public teachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1009,
+     "words": "quemdam Paulum nomine, Persam genere"
+    },
+    {
+     "line": 1010,
+     "words": "Syrorum scbola in Nisibi urbe"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Primasius presents a commentary on John's Revelation in five books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62636,
+     "words": "COMMENTARIORUM SUPER APOCALYPSIM B. JOANNIS"
+    },
+    {
+     "line": 62712,
+     "words": "Extenditur autem hoc opus in libros quinque"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Primasius says he took up the explanation at the urging of Castorius, whom he addresses as a distinguished and religious man.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62643,
+     "words": "Tuis, vir illustris el rclgiose Casiori, suasionibus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Primasius says he added passages from Augustine and also took from the Donatist Tyconius what agreed with sound sense, cutting what was excessive or contrary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62650,
+     "words": "contentus invenlis, sed quanquam numero pauca"
+    },
+    {
+     "line": 62653,
+     "words": "sed eliam a Ticonio Donatista quonda"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Primasius writes as a Catholic against the Donatists: truth found in an opponent's book, he argues, belongs by right to the Catholic church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62653,
+     "words": "sed eliam a Ticonio Donatista quonda"
+    },
+    {
+     "line": 62680,
+     "words": "ila undecunque veritas"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The notice reports critics who faulted Junillus for leaving accepted books outside the canon; one, Simon, thought his text corrupted. A defender, Twells, answered that the views were Paul the Persian's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 879,
+     "words": "auclorcm invehilur Simonius"
+    },
+    {
+     "line": 899,
+     "words": "fuisse corruplum. Neque enim"
+    },
+    {
+     "line": 817,
+     "words": "non suas, sed Pauli cujusda"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "Junillus addresses Primasius, who he says judged the rules needful for all Christians wanting instruction. Primasius addresses Castorius and expects other studious readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 993,
+     "words": "Sanclo ac bealissimo cpiscopo Primasio Junilius"
+    },
+    {
+     "line": 1026,
+     "words": "crudiri volentibus neccs<aria"
+    },
+    {
+     "line": 62713,
+     "words": "rum lectio qualem sludiosis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Both works are in Latin. Junillus says he marked teacher and student with Greek letters so that copyists would not confuse them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1034,
+     "words": "Magistro M Graecam litteram"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The held text is Migne's Latin reprint, with older editors' notices and footnotes, in uncorrected scan text that interleaves columns and damages words and numbers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 374,
+     "words": "AD RIBLIOTHECAM LUGDUNENSEM RECENSITA INNUMERISQUE MENDIS"
+    },
+    {
+     "file": "liberatus-victor-tunnunensis-primasius-junillus-pl68-lat_migne1866.txt",
+     "line": 15,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "A footnote to the prologue quotes Cassiodorus, who says the African bishop Primasius had explained Revelation carefully in five books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62671,
+     "words": "Cissiodorus libro dc Divinis Lcciionibus"
+    },
+    {
+     "line": 62693,
+     "words": "episcopi 1'rimanii antislitis Africani"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date of writing for the Revelation commentary: the Primasius notice, lines 34935-34960, and the prologue, lines 62636-62730"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date of writing for Junillus's books: the notice, lines 768-985, and the preface, lines 993-1055"
+  },
+  {
+   "field": "place",
+   "looked_in": "where each work was written: the Junillus preface, lines 993-1055, and the Primasius prologue, lines 62636-62730"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Junillus explains where his rules came from",
+   "ref": "Preface",
+   "lines": [
+    993,
+    1055
+   ],
+   "anchor": {
+    "line": 1008,
+    "words": "que flagraret. Ad bsec ego respondi"
+   },
+   "speaker": "Junillus, writing to Primasius",
+   "questions": [],
+   "establishes": "Junillus recounts meeting Primasius at Constantinople, Paul the Persian's school at Nisibis, and his reluctant compiling of the rules in dialogue form.",
+   "limit": "The author's own account of his source; it does not show how closely he follows Paul. A footnote sits inside the lines."
+  },
+  {
+   "id": "p2",
+   "label": "Which books carry full authority, and which are disputed",
+   "ref": "Book I, ch. 1-7",
+   "lines": [
+    1059,
+    1325
+   ],
+   "anchor": {
+    "line": 1101,
+    "words": "piebantur, sicul lliercnynius caeleriquc"
+   },
+   "speaker": "A teacher answering a student",
+   "questions": [
+    "C5.S1a",
+    "C5.S2b"
+   ],
+   "establishes": "It sorts books by kind and by full, middle or no authority, notes Eastern doubt about Revelation, and limits how far allegory may set aside the narrative.",
+   "limit": "One manual's scheme, not a church ruling. Editor's footnotes disagreeing with it are mixed into these lines; the scan is rough."
+  },
+  {
+   "id": "p3",
+   "label": "How one knows the scriptures are inspired, and faith with reason",
+   "ref": "Book II, ch. 29-30",
+   "lines": [
+    2994,
+    3054
+   ],
+   "anchor": {
+    "line": 2998,
+    "words": "D. Unde probamus libros religionis nostrx divina"
+   },
+   "speaker": "A teacher answering a student",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "Grounds given include truthfulness, order, plain style, humble writers, power of preaching, fulfilled predictions and miracles; faith exceeds reason without being irrational.",
+   "limit": "A short schoolroom answer. The columns are out of order here, with part of another chapter between."
+  },
+  {
+   "id": "p4",
+   "label": "Primasius says whose work he used, including a Donatist's",
+   "ref": "Prologue",
+   "lines": [
+    62636,
+    62730
+   ],
+   "anchor": {
+    "line": 62650,
+    "words": "contentus invenlis, sed quanquam numero pauca"
+   },
+   "speaker": "Primasius, to Castorius",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "He names Augustine and Tyconius, says he cut and corrected the Donatist's work, and defends taking what is true from an opponent.",
+   "limit": "His own description of his method; it does not let a reader separate his words from borrowed ones in the commentary."
+  },
+  {
+   "id": "p5",
+   "label": "The thousand years, the bound devil and the reign of saints",
+   "ref": "Book V, on Revelation 20",
+   "lines": [
+    71233,
+    71665
+   ],
+   "anchor": {
+    "line": 71407,
+    "words": "eis. Cum dixisset alligato diabolo per mille annos"
+   },
+   "speaker": "Primasius expounding Revelation 20",
+   "questions": [
+    "C5.S5",
+    "C3.S8"
+   ],
+   "establishes": "He reads the thousand years as the present age or its remainder, the devil bound from deceiving the chosen nations, and the church already reigning with Christ.",
+   "limit": "One African commentator who says he drew on others. A short final persecution is still expected. Scan damage obscures some words."
+  }
+ ]
+}

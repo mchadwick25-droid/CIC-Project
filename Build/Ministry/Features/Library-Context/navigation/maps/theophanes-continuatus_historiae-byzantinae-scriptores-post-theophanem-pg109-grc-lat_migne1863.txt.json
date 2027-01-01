@@ -1,0 +1,9 @@
+{"file":"theophanes-continuatus_historiae-byzantinae-scriptores-post-theophanem-pg109-grc-lat_migne1863.txt","sha256":"553f98c92011f83661a71fb70c1e7d23d8168db29c688560219e4a17c0a604a2","extractor":"1.0","language":["grc","lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":487230,"covered":0.789,"families":{"book":{"n":6,"missing":0,"resets":0,"quality":0.93,"clean":0.83,"median_words":28438,"ok":true}},"contents_lines":[[262,376],[10903,10927],[11607,11729],[13494,13571],[14691,18361],[23337,23394],[32513,36082],[39281,41449],[41378,41415],[46371,46383],[56022,57708],[57691,68592],[63597,68963],[64017,64037],[67396,67417],[70788,83782],[71813,76107],[77470,77519],[88484,94573],[89950,90038]]},"sections":[
+["book1",1,"LIBER I. / LEONIS ARMENII IMPERIUM.",803,3744,15181,0,"7d0f3f4ac1e5"],
+["book2",1,"LIBER I1. / MICHAELIS AMORIENSIS IMPERIUM.",3747,7394,19246,0,"698453668a6e"],
+["book3",1,"LIBER III. = »",7395,13392,28438,0,"b39ef661f37b"],
+["book4",1,"LIBER IV. / MICHAELIS THEOPHILI FL IMPERIUM.",13395,24845,56742,0,"2589f48c5e96"],
+["book5",1,"LIB. v. — BASILIUS MACEDO.",24848,32061,36051,0,"2486cbf195df"],
+["book6",1,"LIBER VI. / ' MPERIUM LEON Is IMPERATORIS:.",32064,79219,228783,0,"6d6fc49a329e"],
+["notes",1,"NOTES",79222,102562,98702,5,"9427c5233797"]
+]}

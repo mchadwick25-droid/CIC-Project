@@ -1,0 +1,518 @@
+{
+ "schema_version": 1,
+ "work_key": "studia-biblica-et-ecclesiastica-v5-life-of-st-nino/the-life-of-st-nino-georgian-with-the-armenian-version-of-dj",
+ "file": "studia-biblica-et-ecclesiastica-v5-life-of-st-nino_wardrop1903.txt",
+ "title": "The Life of St Nino (Georgian), with the Armenian version ascribed to Djouansher",
+ "row_ids": [
+  "studia-biblica-et-ecclesiastica-v5-life-of-st-nino_wardrop1903--life-of-nino",
+  "studia-biblica-et-ecclesiastica-v5-life-of-st-nino_wardrop1903--life-of-nino--voice"
+ ],
+ "work_lines": [
+  190,
+  4800
+ ],
+ "in_brief": "English translations of the story of Nino, honoured as the apostle of Georgia, from her childhood to her death. It tells of healings, the fall of idols and King Mirian's baptism. Its manuscripts are far later than these events.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A saint's life of Nino, honoured as apostle of Georgia. It tells her birth, mission, healings, the fall of idols, the royal conversion and her death, with named narrators for some parts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 346,
+     "words": "The Conversion of King Mirian, and of all Georgia"
+    },
+    {
+     "line": 354,
+     "words": "the story of our holy and blessed Mother"
+    },
+    {
+     "line": 1131,
+     "words": "on the house of the idols, and broke them in little"
+    },
+    {
+     "line": 1777,
+     "words": "That healing art which is of man I know not"
+    },
+    {
+     "line": 1981,
+     "words": "Story told by the woman Sidonia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Life presents itself as what Nino told at her death to Salome of Ujarma, who wrote it down. Other parts speak as Abiathar and Sidonia. These are the story's own claims.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 356,
+     "words": "at the time of her death, related it to the believer Salome"
+    },
+    {
+     "line": 1330,
+     "words": "The words of Abiathar the priest"
+    },
+    {
+     "line": 1981,
+     "words": "Story told by the woman Sidonia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The preface says the oldest manuscript, in the Shatberdi collection, seems to be of the ninth or tenth century, copies a much older original, and is incomplete.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "to have been written in the ninth or tenth century"
+    },
+    {
+     "line": 230,
+     "words": "copy of a very much older"
+    },
+    {
+     "line": 231,
+     "words": "Unfortunately it is incomplete"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The main English text follows Sabinin's Georgian collection of 1882, with variants from the older manuscript in notes. The preface calls Sabinin's style slipshod and often obscure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "used for this translation"
+    },
+    {
+     "line": 210,
+     "words": "Wherever this differs materially"
+    },
+    {
+     "line": 204,
+     "words": "slipshod style and lack of punctuation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The volume also prints Rufinus's Latin account, the passage on Nino from the Conversion of Georgia, one from Moses of Chorene and Conybeare's English of the Armenian Djouansher version. The scan is uncorrected.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3258,
+     "words": "Ecclesiastical History, Bk"
+    },
+    {
+     "line": 3383,
+     "words": "Passage relating to Nino in the MS"
+    },
+    {
+     "line": 3557,
+     "words": "PASSAGE RELATING To NINO IN THE ARMENIAN"
+    },
+    {
+     "line": 3644,
+     "words": "THE ARMENIAN VERSION OF DJOUANSHER"
+    },
+    {
+     "line": 16,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The preface proposes Nino's arrival in Georgia in 324, King Mirian's baptism in 332 and her death in 338. Other writers it cites give other conversion dates.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 282,
+     "words": "Various dates are given for the Conversion"
+    },
+    {
+     "line": 291,
+     "words": "the following dates"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Conybeare holds that the Armenian version keeps an account written down before the end of the fifth century, though the translation itself could be as late as the thirteenth.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3656,
+     "words": "it was made not later"
+    },
+    {
+     "line": 3694,
+     "words": "we are probably entitled to assume"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Marjory and Oliver Wardrop translated the main text from Georgian. Conybeare translated Djouansher from an Armenian version of a Georgian writer's work. Rufinus is left in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "translated by Marjory and Oliver Wardrop"
+    },
+    {
+     "line": 196,
+     "words": "used for this translation"
+    },
+    {
+     "line": 3654,
+     "words": "That it is a translation of a Georgian"
+    },
+    {
+     "line": 3264,
+     "words": "Per idem tempus etiam Iberorum gens"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The narrator speaks as a Georgian Christian, calling Nino mother and enlightener of all Georgia. Pagan worship is told as error under the devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 354,
+     "words": "our holy and blessed Mother, the"
+    },
+    {
+     "line": 2023,
+     "words": "implanted in his heart the love of fire and idols"
+    },
+    {
+     "line": 1081,
+     "words": "because of the error of the land"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Within the story Nino asks that her life be written so that her hearers' children may hear of their faith. The opening tells it in an 'us' voice and gives her feast day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3106,
+     "words": "Bring writing"
+    },
+    {
+     "line": 3108,
+     "words": "your children may hear of your faith"
+    },
+    {
+     "line": 351,
+     "words": "festival is held on the fourteenth of January"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The preface calls Rufinus independent support, yet thinks the youth's healing was probably inserted from him. It says Rufinus seems first known in Georgia in the eleventh century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "independent authority of Rufinus"
+    },
+    {
+     "line": 272,
+     "words": "probably from Rufinus that the story of the healing"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Rufinus tells of an unnamed captive woman among the Iberians and says he had the account from Bacurius, a king of that people.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3266,
+     "words": "mulier quaedam captiva"
+    },
+    {
+     "line": 3377,
+     "words": "fidelissimus vir Bacurius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Moses of Chorene's account calls her Nune and has her ask St. Gregory what to do. The Georgian Life instead has King Mirian send to Constantine for priests.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3561,
+     "words": "woman named Nun"
+    },
+    {
+     "line": 3586,
+     "words": "St. Gregory to ask what he would have her do"
+    },
+    {
+     "line": 2100,
+     "words": "sent ambassadors to Greece"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The preface finds no essential disagreement among the versions. Conybeare thinks the Georgian faithfully handed down, yet dislocated at one point, and says scribes retouched the Georgian and Armenian differently on doctrine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "essential disagreement"
+    },
+    {
+     "line": 3699,
+     "words": "that the latter has been handed down with great fidelity"
+    },
+    {
+     "line": 3729,
+     "words": "Georgian text is dislocated"
+    },
+    {
+     "line": 3781,
+     "words": "scribes retouched"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The speeches, visions and royal letters come to us inside the narrative, not as separate documents. The preface itself calls the story a legend with numerous obscure points.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 336,
+     "words": "open to students fitted to explain the numerous obscure points"
+    },
+    {
+     "line": 3177,
+     "words": "Constantine the king, absolute sovereign"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Conybeare finds in the Armenian a rather primitive, 'perhaps Montanist' Christianity, and thinks it the type first brought to Georgia. This is his own reading, drawn from what each version adds or omits.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3754,
+     "words": "bring out the rather primitive"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Life was first composed: the preface, lines 190-340, and Conybeare's note, lines 3644-3800"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why the surviving redactions were composed: the preface, lines 190-340, Conybeare's note, lines 3644-3800, and the opening, lines 343-370"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "who composed or compiled the surviving Georgian text: the preface, lines 190-340, and the opening, lines 343-370"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Nino's vision of ten sayings",
+   "ref": "Vision by the river on the road north",
+   "lines": [
+    893,
+    996
+   ],
+   "anchor": {
+    "line": 925,
+    "words": "delivered to Moses, and he gave them to St. Nino to read"
+   },
+   "speaker": "The narrator, telling Nino's vision",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Nino pleads she is a woman, a stranger and unskilled; she receives ten sayings, including 'neither male nor female' and the sending of Mary Magdalene.",
+   "limit": "A vision within a late saint's life. A footnote says the oldest manuscript lacks this passage, which is filled in from later ones."
+  },
+  {
+   "id": "p2",
+   "label": "The feast of Armaz and the fall of the idols",
+   "ref": "The festival at Mtzkheta",
+   "lines": [
+    996,
+    1170
+   ],
+   "anchor": {
+    "line": 1039,
+    "words": "St. Nino saw standing a man made of copper"
+   },
+   "speaker": "The narrator, with Nino's prayer",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Describes the worship of Armaz, Gatzi and Gaim; Nino prays, a storm breaks the idols, and people argue which god did it.",
+   "limit": "A Christian telling of pagan worship, written against it. It is no witness from those who worshipped."
+  },
+  {
+   "id": "p3",
+   "label": "A sick boy and Queen Nana healed",
+   "ref": "The healings before the royal conversion",
+   "lines": [
+    1762,
+    1836
+   ],
+   "anchor": {
+    "line": 1777,
+    "words": "That healing art which is of man I know not"
+   },
+   "speaker": "The narrator, with words of Nino",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Nino says she knows no human medicine but Christ can cure; the boy and then the queen are healed, and the queen believes.",
+   "limit": "A miracle story told in praise of the saint. The preface thinks the boy's healing was probably taken from Rufinus."
+  },
+  {
+   "id": "p4",
+   "label": "King Mirian in the darkness",
+   "ref": "The hunt on Mount Tkhoti",
+   "lines": [
+    1988,
+    2141
+   ],
+   "anchor": {
+    "line": 2070,
+    "words": "Thou art a God above"
+   },
+   "speaker": "Sidonia as named narrator, with the king's words",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The king plans to kill the Christians, is lost in sudden darkness, calls on Nino's God, finds light, goes to her, and she teaches him to confess Christ.",
+   "limit": "The story's account of how the kingdom turned. The oldest manuscript has a gap for the hunt, filled from later ones. Moses of Chorene's passage in this volume speaks of dull weather, not a vision."
+  },
+  {
+   "id": "p5",
+   "label": "A Jewish priest's account of his conversion",
+   "ref": "The words of Abiathar",
+   "lines": [
+    1332,
+    1412
+   ],
+   "anchor": {
+    "line": 1385,
+    "words": "surely is not false, but that Man was from heaven"
+   },
+   "speaker": "Abiathar as named speaker, quoting a letter ascribed to Antioch Jews",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The letter has Jews confess they caused Jesus's death and lost their kingdom for it; Abiathar then learns from Nino and is baptised.",
+   "limit": "A Christian story putting these words in Jewish mouths. It shows how the text speaks of Jews, not what any Jews wrote."
+  },
+  {
+   "id": "p6",
+   "label": "Bishop, clergy and the baptism of king and people",
+   "ref": "The embassy to Constantine and its return",
+   "lines": [
+    2343,
+    2416
+   ],
+   "anchor": {
+    "line": 2396,
+    "words": "great haste to be baptized"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "A bishop, priests and deacons arrive; Nino baptises the king; priests and deacons baptise the queen, children and people; mountaineers, all but fifty of the city's Jews, and Peroz hold back.",
+   "limit": "The story's picture of a kingdom's baptism, with its own claims of eagerness and numbers. The oldest manuscript has only a short sentence here. The Armenian, Conybeare notes, lacks Nino baptising the king."
+  },
+  {
+   "id": "p7",
+   "label": "Nino refuses the sword; the king's officer uses it",
+   "ref": "Mission to the mountaineers",
+   "lines": [
+    2914,
+    2944
+   ],
+   "anchor": {
+    "line": 2918,
+    "words": "at the edge of the sword, and make my"
+   },
+   "speaker": "The narrator, quoting the king and Nino",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Nino answers that God commands no sword, yet the king's officer then uses it, casts down idols, and unbaptised people are heavily taxed.",
+   "limit": "One episode in a saint's life. It records both the refusal and the force. The Conversion of Georgia version has Nino herself going with the officer."
+  },
+  {
+   "id": "p8",
+   "label": "Nino's last days, death and burial",
+   "ref": "The deathbed at Bodbe",
+   "lines": [
+    3075,
+    3170
+   ],
+   "anchor": {
+    "line": 3106,
+    "words": "Bring writing"
+   },
+   "speaker": "The narrator, with questions from the royal women and Nino's reply",
+   "questions": [
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "Crowds tear and kiss her hem; she has her life written, receives communion and dies; her body cannot be moved and is buried at Bodbe.",
+   "limit": "A saint's death as her devotees told it. The dates given here differ from those in other versions in this volume."
+  }
+ ]
+}

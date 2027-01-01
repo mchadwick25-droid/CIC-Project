@@ -1,0 +1,12 @@
+{"file":"rosenius_believer-free-from-the-law_hult1923.txt","sha256":"481f622602a1c7beae755a99ddf948af12e50d03108c0e89c81f290554d51312","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":29734,"covered":0.875,"families":{"bare-roman":{"n":9,"missing":0,"resets":0,"quality":0.9,"clean":1.0,"median_words":2440,"ok":true}},"contents_lines":[[48,101],[183,308]]},"sections":[
+["contents",1,"CONTENTS",72,669,3650,1,"49b7e5006289"],
+["n1",1,"I.",672,796,758,0,"ac92b732dd23"],
+["n2",1,"II. / The Meaning of This Freedom",799,1116,2109,0,"44fb80a89f23"],
+["n3",1,"III. / Who Enjoy This Freedom?",1119,1450,2216,0,"ff2dbfee69fc"],
+["n4",1,"IV.",1453,1655,1395,0,"74591690e1e5"],
+["n5",1,"V. / Freedom and Remaining in Grace",1658,2219,3810,0,"5dfcee05b80f"],
+["n6",1,"VI. / Freedom and True Holiness",2222,2601,2664,0,"286db1416059"],
+["n7",1,"VII. / The Ground of This Glorious Freedom",2604,3368,5104,0,"fe65d69ccffd"],
+["n8",1,"VIII. / A Brief and Blessed Summary",3371,3953,3881,0,"9da1cde5fcd8"],
+["n9",1,"IX / The Final Application",3956,4586,4072,0,"eeabd4d67770"]
+]}

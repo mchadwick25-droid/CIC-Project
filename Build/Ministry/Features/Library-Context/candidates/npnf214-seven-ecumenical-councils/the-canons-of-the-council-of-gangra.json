@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canons-of-the-council-of-gangra",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The letter and canons of the Council of Gangra",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canons-of-the-council-of-gangra-2",
+  "npnf214_seven-ecumenical-councils--the-canons-of-the-council-of-gangra"
+ ],
+ "work_lines": [
+  8347,
+  9289
+ ],
+ "in_brief": "A council's letter to bishops in Armenia and its canons against the followers of Eustathius. They reject contempt for marriage, meat, married clergy and church gatherings, while still honouring virginity. The date is disputed. The text gives the judges' account of the accused.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The synodal letter is sent in the names of bishops assembled at Gangra, Eusebius first. The editor says the Greek text names thirteen and the Latin translations add others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8473,
+     "words": "Eusebius , Ælian, Eugenius,"
+    },
+    {
+     "line": 8433,
+     "words": "The names of thirteen bishops are given in the Greek"
+    },
+    {
+     "line": 8435,
+     "words": "The Latin translations add other names"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The letter is addressed to the bishops' fellow ministers in Armenia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8477,
+     "words": "to our most honoured lords and fellow-ministers in Armenia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The letter says the council met on church business, examined matters concerning Eustathius, found unlawful acts by his partisans, and issued definitions to remedy them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8479,
+     "words": "Forasmuch as the most Holy Synod"
+    },
+    {
+     "line": 8483,
+     "words": "unlawfully done by these very men who are partisans of Eustathius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor leaves the year undetermined between 325 and 381. He reports Pagi and Ffoulkes for 358, the Ballerini for 362-370 and Ceillier for after 376. Lauchert reports Braun's date of 343.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8371,
+     "words": "With regard to the date, there can be no doubt"
+    },
+    {
+     "line": 8380,
+     "words": "seems to argue from St. Basil"
+    },
+    {
+     "line": 8382,
+     "words": "theory has been urged by the Ballerini"
+    },
+    {
+     "line": 8387,
+     "words": "with Pagi, at"
+    },
+    {
+     "line": 8465,
+     "words": "As all the proposed new dates involve more or less"
+    },
+    {
+     "file": "lauchert_kanones-altkirchlichen-concilien-lat-grc_1896.txt",
+     "line": 1106,
+     "words": "Braun setzt sie auf Grund einer Angabe"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The editor holds that the condemned Eustathius was the well-known bishop of Sebaste. He reports that some writers thought another man was meant.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8395,
+     "words": "There does not seem to be any reasonable ground"
+    },
+    {
+     "line": 8406,
+     "words": "the statement of Baronius, Du Pin, and others"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Socrates says a synod at Gangra condemned Eustathius of Sebaste for practices close to those in the letter. Sozomen says many cleared Eustathius and blamed some of his disciples.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 9676,
+     "words": "Eustathius indeed was subsequently condemned by"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 9691,
+     "words": "Under the pretext of piety, he also"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 31865,
+     "words": "Many persons, however, justify him from this accusation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a synodal letter followed by twenty canons, each ending in anathema, and a closing statement of what the council approves, which the Greek scholiasts number as Canon XXI.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8472,
+     "words": "Synodical Letter of the Council of Gangra."
+    },
+    {
+     "line": 9261,
+     "words": "This is lacking in the ancient epitome"
+    },
+    {
+     "line": 9265,
+     "words": "Only the Greek Scholiasts number it as Canon XXI."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The council speaks as judge of the Eustathians. It says it condemns not ascetic life according to scripture but ascetic pretence that looks down on others, and it admires humble virginity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9238,
+     "words": "These things we write, not to"
+    },
+    {
+     "line": 9241,
+     "words": "both exalting themselves above those"
+    },
+    {
+     "line": 9244,
+     "words": "admire virginity accompanied by humility"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The editor refers to a Greek text of the letter and cites the Roman correctors, who measure a Latin version of the canons against the original Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8433,
+     "words": "The names of thirteen bishops are given in the Greek"
+    },
+    {
+     "line": 9091,
+     "words": "The Roman correctors advertize the reader that"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Percival's English volume prints a historical introduction, the letter, and the canons with the Ancient Epitome and, for most of them, notes by the editor or earlier commentators.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 410,
+     "words": "Henry R. Percival, M.A.,"
+    },
+    {
+     "line": 8355,
+     "words": "Historical Introduction."
+    },
+    {
+     "line": 8357,
+     "words": "The Canons with the Ancient Epitome"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Who presided is unsettled. The editor thinks the name was Eusebius, notes claims for Hosius, and reports another document that names a certain Dius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8423,
+     "words": "As to who was the president"
+    },
+    {
+     "line": 8436,
+     "words": "asserted that he presided as legate"
+    },
+    {
+     "line": 8454,
+     "words": "It remains only further to remark that the Libellus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Canon VI is obscure. The editor records differing translations of it and says he has left the obscurity of the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8755,
+     "words": "The meaning of this canon is very obscure"
+    },
+    {
+     "line": 8760,
+     "words": "I have translated literally and"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A note reports that the so-called Codex Ecclesiae Romanae, published by Quesnel, lacks Canon IV, on married presbyters, and so mentions only nineteen canons of Gangra.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8689,
+     "words": "The so-called Codex"
+    },
+    {
+     "line": 8693,
+     "words": "not Roman origin, has not this canon"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The letter charges the Eustathians with abhorring marriage, holding separate meetings and despising married presbyters. It says slaves left their masters and some of the group abhorred meat.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8486,
+     "words": "For, from their utter abhorrence of marriage"
+    },
+    {
+     "line": 8493,
+     "words": "treating the Church and its members with disdain"
+    },
+    {
+     "line": 8507,
+     "words": "certain of them abhor the eating"
+    },
+    {
+     "line": 8511,
+     "words": "contemning married presbyters"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charges against the Eustathians",
+   "ref": "Synodal letter",
+   "lines": [
+    8472,
+    8533
+   ],
+   "anchor": {
+    "line": 8486,
+    "words": "For, from their utter abhorrence of marriage"
+   },
+   "speaker": "The bishops assembled at Gangra, writing as a body to Armenia",
+   "questions": [
+    "C8.S5",
+    "C8.S3",
+    "C7.S5"
+   ],
+   "establishes": "The council accuses Eustathius's partisans of rejecting marriage, separate meetings, strange dress, slaves leaving and slighting masters, women in men's clothes, and irregular fasting.",
+   "limit": "Charges by those condemning the group. The letter itself says the accused had no common judgment among all of them."
+  },
+  {
+   "id": "p2",
+   "label": "Marriage, meat, slaves and married clergy",
+   "ref": "Canons I-IV",
+   "lines": [
+    8544,
+    8694
+   ],
+   "anchor": {
+    "line": 8640,
+    "words": "If any one shall teach a slave"
+   },
+   "speaker": "The council's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C8.S5",
+    "C8.S3",
+    "C6.S6"
+   ],
+   "establishes": "The council anathematizes condemning marriage, condemning believers who eat lawful meat, teaching a slave to despise and leave a master under pretext of piety, and calling a married presbyter's offering unlawful to share.",
+   "limit": "Canon II still excepts blood, strangled meat and idol offerings. Canon III upholds the master's claim against flight on grounds of piety. The New Testament texts beneath it are cited by Van Espen."
+  },
+  {
+   "id": "p3",
+   "label": "Offerings and who controls them",
+   "ref": "Canons VII-VIII",
+   "lines": [
+    8765,
+    8814
+   ],
+   "anchor": {
+    "line": 8780,
+    "words": "If anyone, except the bishop or"
+   },
+   "speaker": "The council's canons; Pope Symmachus quoted in the note",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Church offerings were to be given and received only through the bishop or the person he appointed to manage them.",
+   "limit": "The warning about diverting church wealth is Symmachus, in 504, quoted in the note, not the council."
+  },
+  {
+   "id": "p4",
+   "label": "Spouses, children, parents and women's dress and hair",
+   "ref": "Canons XIII-XVII",
+   "lines": [
+    8978,
+    9126
+   ],
+   "anchor": {
+    "line": 9041,
+    "words": "If anyone shall forsake his own"
+   },
+   "speaker": "The council's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C8.S5",
+    "C8.S7",
+    "C8.S2"
+   ],
+   "establishes": "Ascetic motives do not justify leaving a husband, neglecting children or forsaking parents. Women may not take men's dress or cut their hair, which Canon XVII ties to subjection.",
+   "limit": "Rules answering one movement. What the women themselves intended is known here only from the council and later commentators."
+  },
+  {
+   "id": "p5",
+   "label": "Fasts, martyr gatherings and what the council approves",
+   "ref": "Canons XVIII-XX and epilogue",
+   "lines": [
+    9130,
+    9259
+   ],
+   "anchor": {
+    "line": 9244,
+    "words": "admire virginity accompanied by humility"
+   },
+   "speaker": "The council's canons and closing statement, with commentators' notes",
+   "questions": [
+    "C7.S5",
+    "C13.S5",
+    "C8.S5",
+    "C10.S1"
+   ],
+   "establishes": "No fasting on Sunday, no scorning set fasts or martyr gatherings. The council praises humble virginity, honours marriage, does not condemn wealth used rightly, and praises giving to the poor.",
+   "limit": "The council's own statement of its balance, made in answer to opponents. The editor says the epilogue's genuineness is unquestioned."
+  }
+ ]
+}

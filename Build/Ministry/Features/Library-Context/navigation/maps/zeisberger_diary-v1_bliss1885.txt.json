@@ -1,0 +1,12 @@
+{"file":"zeisberger_diary-v1_bliss1885.txt","sha256":"e90f8287cbf877f519f7e0d7b158c393f13bd70dc0c72c3165755aaac8580ac7","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":185398,"covered":0.955,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":21788,"ok":true}},"contents_lines":[[5427,5452]]},"sections":[
+["preface",1,"PREFACE.",102,163,516,1,"6fd80016708d"],
+["introduction",1,"INTRODUCTION.",166,1209,7684,1,"5dfb06c61ae9"],
+["chapter1",1,"CHAPTER I. / Removal prom the Mdskinoum — Across the Wilderness to Upper / SaKD0SKY — JODRNET TO DETROIT — EeTURN TO SaNDUSKT.",1212,3683,21788,0,"17fac0c26fe7"],
+["chapter2",1,"CHAPTER II.",3686,7145,29455,0,"513c6ae7e400"],
+["chapter3",1,"CHAPTER III.",7148,9384,17435,0,"998a34ffd16a"],
+["chapter4",1,"CHAPTER IV.",9387,11075,12818,0,"5cb1cc65c94a"],
+["chapter5",1,"CHAPTER V.",11078,13000,15105,0,"12a9575aa396"],
+["chapter6",1,"CHAPTER VI.",13003,15950,24057,0,"9da8bb308e54"],
+["chapter7",1,"CHAPTER VII.",15953,19215,26442,0,"ed85c5744c56"],
+["chapter8",1,"CHAPTER VIII.",19218,22840,29988,0,"baeaf7900d22"]
+]}

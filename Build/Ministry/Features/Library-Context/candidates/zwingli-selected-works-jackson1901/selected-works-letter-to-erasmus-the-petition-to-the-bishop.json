@@ -1,0 +1,532 @@
+{
+ "schema_version": 1,
+ "work_key": "zwingli-selected-works-jackson1901/selected-works-letter-to-erasmus-the-petition-to-the-bishop",
+ "file": "zwingli_selected-works_jackson1901.txt",
+ "title": "Zwingli, Selected Works (Jackson, 1901), apart from the Sixty-Seven Articles",
+ "row_ids": [
+  "zwingli_selected-works_jackson1901--selected-works-letter-to-erasmus-the-petition-to-the-bishop"
+ ],
+ "work_lines": [
+  90,
+  10427
+ ],
+ "in_brief": "Jackson's 1901 English selection on the Zurich reform, 1522 to 1527: Zwingli's letter on the bishop's delegation, a petition for priests to marry, an account of the first disputation, a marriage ordinance, and Zwingli's reply to the Baptists. Jackson says Zwingli edited the disputation account, and the bishop's vicar objected to it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Five pieces: a letter, a petition for clerical marriage, a disputation record, a marriage ordinance, and a polemic. Jackson titles the polemic against \"Baptists\"; his note says he later preferred the literal \"Catabaptists\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "VISIT OF THE EPISCOPAL DELEGATION TO ZURICH"
+    },
+    {
+     "line": 285,
+     "words": "THE ACTS OF THE FIRST ZURICH DISPUTATION"
+    },
+    {
+     "line": 289,
+     "words": "REFUTATION OF THE TRICKS OF THE CATABAFTISTS"
+    },
+    {
+     "line": 291,
+     "words": "This is the literal rendering of the title of the Treatise"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The hands differ. The letter and polemic are Zwingli's; eleven names, his included, sign the petition; Erhart Hegenwald wrote the disputation account; the ordinance speaks for the Zurich councils.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "LETTER OF HULDREICH ZWINGLI TO ERASMUS"
+    },
+    {
+     "line": 1495,
+     "words": "BALTHASER FRACHSEL,"
+    },
+    {
+     "line": 1550,
+     "words": "by Erhart Hegenwald, a schoolmaster in Zurich"
+    },
+    {
+     "line": 1627,
+     "words": "For I was there myself and sat with them"
+    },
+    {
+     "line": 4821,
+     "words": "We, the Burgomaster, Council and the Great Council"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Jackson says Zwingli wrote the petition that eleven signed. In a note to the marriage ordinance he reports Bullinger's remark that Zwingli was the author of \"the order of the canonical court\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "petition (1522) which Zwingli wrote, to allow priests to marry"
+    },
+    {
+     "line": 4851,
+     "words": "Bullinger expressly remarks that Zwingli was the author"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Dates run from the April 1522 delegation, through the petition of 2 July 1522 and the ordinance of May 1525 (day damaged in the scan, apparently the 10th), to the polemic's preface, 31 July 1527.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 302,
+     "words": "OF APRIL, 1522, OF THE DELEGATES"
+    },
+    {
+     "line": 1492,
+     "words": "Einsiedeln, Switzerland, July 2d, 1522"
+    },
+    {
+     "line": 5027,
+     "words": "Given at Zurich on Wednesday"
+    },
+    {
+     "line": 5340,
+     "words": "ZURICH, July 31, 1527"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The disputation's date is printed three ways: 29 January 1523 in the council's mandate, its decision and the record's heading; 23 January in Jackson's introduction; 21 January in Faber's title, as Jackson quotes it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1514,
+     "words": "WORTHY CITY OF ZURICH ON THE 29TH DAY OF"
+    },
+    {
+     "line": 1545,
+     "words": "which was the 23d of January, 1523"
+    },
+    {
+     "line": 1692,
+     "words": "Day, the zgth day of the month of January"
+    },
+    {
+     "line": 3753,
+     "words": "Done the Thursday after Carolus"
+    },
+    {
+     "line": 1570,
+     "words": "uff den einen und"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The letter is addressed to Erasmus Fabricius, the petition to Bishop Hugo of Constance, the disputation account to Abbot Russinger, and the polemic to all ministers of the gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "ZWINGLI TO ERASMUS FABRICIUS"
+    },
+    {
+     "line": 938,
+     "words": "To the Most Reverend Father and Lord in Christ, Hugo of"
+    },
+    {
+     "line": 1558,
+     "words": "To the worthy ecclesiastical Lord and Father Sir John Jacob"
+    },
+    {
+     "line": 5037,
+     "words": "ZWINGLI TO ALL THE MINISTERS OF THE GOSPEL"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The Zurich councils called the disputation because preachers were accusing one another, and ordered complaints to be argued there in German from Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1671,
+     "words": "able time much dissension and trouble have arisen between those"
+    },
+    {
+     "line": 1692,
+     "words": "Day, the zgth day of the month of January"
+    },
+    {
+     "line": 1694,
+     "words": "and shall announce in German"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Jackson says Zwingli edited Hegenwald's account of the disputation. Faber, the vicar-general, objects in bracketed footnotes that he was misreported, and lines from a reforming satire answer him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1551,
+     "words": "His account was edited by"
+    },
+    {
+     "line": 2346,
+     "words": "Faber accuses Hegenwald of error"
+    },
+    {
+     "line": 1575,
+     "words": "they concocted a book"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Jackson says three accounts of the disputation exist. This volume translates the one he calls authentic and incorporates additions drawn by earlier editors from the other two.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1583,
+     "words": "accounts of this important debate supplemented one another"
+    },
+    {
+     "line": 1587,
+     "words": "upon by the editors of Zwingli's works"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The letter, petition and polemic were translated from Latin, by Preble, with Gilmore for the polemic. The disputation record and ordinance were translated from German by McLouth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "Translated from the original Latin by Mr. Henry Preble"
+    },
+    {
+     "line": 953,
+     "words": "Translated by Mr. Henry Preble from the"
+    },
+    {
+     "line": 1524,
+     "words": "Translated from the Zurich German by Lawrence A."
+    },
+    {
+     "line": 4851,
+     "words": "Translated from the original German"
+    },
+    {
+     "line": 5044,
+     "words": "Translated from the Latin by Henry"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Jackson chose the pieces from the Zurich edition of 1828 to 1842 for this 1901 volume. His 1912 volume prints the letter and petition again, with some names given differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "THIS volume presents a selection from the contents"
+    },
+    {
+     "line": 96,
+     "words": "edition now accessible, namely, that published in Zurich"
+    },
+    {
+     "file": "zwingli_latin-works-correspondence-vol1_jackson1912.txt",
+     "line": 393,
+     "words": "The volume contains the translation of the following articles"
+    },
+    {
+     "file": "zwingli_latin-works-correspondence-vol1_jackson1912.txt",
+     "line": 7559,
+     "words": "Balthasar Trachsel"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The polemic quotes Baptist writings to answer them. Zwingli says he put their articles faithfully and literally into Latin; this English was translated from his Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7250,
+     "words": "I therefore shall expose them to the world"
+    },
+    {
+     "line": 5044,
+     "words": "Translated from the Latin by Henry"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Jackson judges Zwingli's part in the persecution of the Baptists a serious blot on his reputation. He says the Baptist confession quoted here refutes Zwingli's charges of fanaticism and immorality.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5139,
+     "words": "The Confession of the Bernese"
+    },
+    {
+     "line": 5149,
+     "words": "is a serious blot upon his"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Jackson says the Baptists of Bern wrote the confession Zwingli answers. McGlothlin (1911) says Swabian and Swiss brethren drew it up at Schlatten am Randen in 1527, and that a copy is found in Bern.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5137,
+     "words": "the Confession of Faith written by the Baptists of"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 483,
+     "words": "The  earliest  were  a  set  of  seven  articles  drawn  up  by"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 510,
+     "words": "A  copy  is  also  found  in  Bern"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The polemic's preface is dated 31 July 1527 in this volume. Kidd's 1911 collection dates the same work 31 July 1531.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5340,
+     "words": "ZURICH, July 31, 1527"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 25472,
+     "words": "strophas  Elenchus',  31  July  1531"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "At the end of the disputation the councils decreed that Zwingli continue preaching until something better was made known to him, and that all preachers teach only what they could defend from Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3737,
+     "words": "that Master Ulrich Zwingli continue and"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Lent, fasting and eating meat",
+   "ref": "Letter to Erasmus Fabricius, answers 4 to 9",
+   "lines": [
+    684,
+    781
+   ],
+   "anchor": {
+    "line": 684,
+    "words": "4. I had nowhere taught that Lent ought not to be kept"
+   },
+   "speaker": "Zwingli, reporting his own answers before the Zurich council",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "Zwingli says he never taught that Lent should not be kept, but wishes it free. He argues from Mark 7 that meat does not defile, and says the meat-eaters stopped when warned about causing offence.",
+   "limit": "Zwingli's own report of his reply, sent to Erasmus Fabricius, whom he calls brother. The delegates' case appears only as he summarises it."
+  },
+  {
+   "id": "p2",
+   "label": "The Church outside which none is saved",
+   "ref": "Letter to Erasmus Fabricius, answer 10",
+   "lines": [
+    782,
+    804
+   ],
+   "anchor": {
+    "line": 794,
+    "words": "it is fixed beyond controversy that outside of that Church none"
+   },
+   "speaker": "Zwingli, answering the suffragan's appeal to stay in the Church",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "Zwingli agrees none is saved outside the Church, but identifies it as those in every nation who confess Christ, built on the rock that gave Peter his name.",
+   "limit": "A short answer in a dispute, as Zwingli reports it; he says he held back from attacking the suffragan's idea of the Church."
+  },
+  {
+   "id": "p3",
+   "label": "The petition's case for priests to marry",
+   "ref": "Petition to Bishop Hugo, July 1522",
+   "lines": [
+    1138,
+    1394
+   ],
+   "anchor": {
+    "line": 1270,
+    "words": "The first passage of all that makes us free"
+   },
+   "speaker": "Eleven preachers, Zwingli among them",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "The signers confess they have not kept chastity, say it is a gift not given to all, and argue from eight Scripture passages that priests may marry.",
+   "limit": "A petition by its own interested signers to their bishop. What it says of other clergy is their report, and the bishop's answer is not part of it."
+  },
+  {
+   "id": "p4",
+   "label": "Praying to the saints: the vicar and Zwingli",
+   "ref": "First disputation",
+   "lines": [
+    2430,
+    2511
+   ],
+   "anchor": {
+    "line": 2474,
+    "words": "To this Master Ulrich answered as folows"
+   },
+   "speaker": "The Constance vicar-general, then Zwingli",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "The vicar says he persuaded an imprisoned priest from Scripture to recant on the saints; Zwingli answers that Christ alone intercedes and asks for the passages.",
+   "limit": "One exchange in a longer argument, from an account that Jackson says Zwingli edited and that Faber, the vicar, disputes. Jackson's note says the priest recanted apparently as a result of torture."
+  },
+  {
+   "id": "p5",
+   "label": "Councils, and what is meant by the Church",
+   "ref": "First disputation, reply to Dr. Martin",
+   "lines": [
+    3348,
+    3431
+   ],
+   "anchor": {
+    "line": 3386,
+    "words": "I ask what is meant by \"Church?\""
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C6.S4",
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Zwingli would obey councils only where they agree with Scripture. He distinguishes the pope's church, which has erred, from all right Christians resting on God's word, a Church that cannot err.",
+   "limit": "Zwingli's polemical answer in a public dispute. It gives his view of the papal church, not that church's own account."
+  },
+  {
+   "id": "p6",
+   "label": "Who judges the meaning of Scripture",
+   "ref": "First disputation, Dr. Martin and Zwingli",
+   "lines": [
+    4183,
+    4274
+   ],
+   "anchor": {
+    "line": 4192,
+    "words": "I do not understand the Scriptures differently"
+   },
+   "speaker": "Dr. Martin of Tubingen, the Constance vicar-general, then Zwingli",
+   "questions": [
+    "C6.S3",
+    "C5.S2a",
+    "C1.S2"
+   ],
+   "establishes": "Zwingli says no human judge is needed: Scripture interpreted by Scripture, under the Spirit, settled the Arians, as when John 14:28 was read with John 10:30.",
+   "limit": "Zwingli's account of how the early fathers argued is his own claim in a debate, not a history of the councils."
+  },
+  {
+   "id": "p7",
+   "label": "Infant baptism: the first article and the reply",
+   "ref": "Polemic, Second Part, article on baptism",
+   "lines": [
+    7289,
+    7383
+   ],
+   "anchor": {
+    "line": 7289,
+    "words": "Catabaptists. First learn of baptism"
+   },
+   "speaker": "The Baptist article as Zwingli quotes it, then Zwingli's reply",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "The article keeps baptism for taught, penitent believers who ask for it, excluding infants. Zwingli challenges them to show Scripture for that limit, and points to circumcision, given mostly to those unable to ask.",
+   "limit": "A hostile opponent's quotation and answer, in Zwingli's Latin put into English. He reads justification by works into the article, calling it concealed. Jackson thinks he had earlier leaned toward ruling out infant baptism."
+  },
+  {
+   "id": "p8",
+   "label": "Election, faith and children who die",
+   "ref": "Polemic, Third Part, On Election",
+   "lines": [
+    9591,
+    9931
+   ],
+   "anchor": {
+    "line": 9593,
+    "words": "I am now compelled to treat of election"
+   },
+   "speaker": "Zwingli, quoting a Baptist objection",
+   "questions": [
+    "C4.S3",
+    "C3.S7"
+   ],
+   "establishes": "Zwingli holds that God's election is free and comes before faith, its fruit. In his opinion infants under the covenant are elect, and it is impious to condemn the infants of Christians or Gentiles.",
+   "limit": "One theologian's argument against Baptist opponents, built on his reading of Paul. He gives the point about covenant infants as his own opinion, sure to him, though he says not all may accept it."
+  }
+ ]
+}

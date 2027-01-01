@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "philostorgius-ecclesiastical-history-walford1855/ecclesiastical-history-surviving-only-as-photius-epitome",
+ "file": "philostorgius_ecclesiastical-history_walford1855.txt",
+ "title": "Philostorgius' Church History, as summarized by Photius",
+ "row_ids": [
+  "philostorgius_ecclesiastical-history_walford1855--ecclesiastical-history-surviving-only-as-photius-epitome",
+  "philostorgius_ecclesiastical-history_walford1855--ecclesiastical-history-surviving-only-as-photius-epitome-2",
+  "philostorgius_ecclesiastical-history_walford1855--ecclesiastical-history-surviving-only-as-photius-epitome-3"
+ ],
+ "work_lines": [
+  74,
+  506
+ ],
+ "in_brief": "A church history by Philostorgius, an admirer of Eunomius. It is lost, and this is mainly Photius' hostile summary, with some fragments. It tells the struggle that began with Arius from a Eunomian side, down to 425.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Philostorgius' own History is lost. The main text here is an epitome of it compiled by Photius, patriarch of Constantinople, translated by Edward Walford.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "The work itself is no longer extant; but we have an Epitome of it compiled by Photius"
+    },
+    {
+     "line": 24,
+     "words": "BY EDWARD WALFORD, M. A."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The epitome says Philostorgius' mother, Eulampia, came from a family holding the consubstantial faith, and that his father Carterius, a follower of Eunomius, won her over, and her relatives followed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "an only daughter, named Eulampia, who was the mother of Philostorgius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "His birth year differs between two witnesses printed here: Walford gives about 364; Quasten, quoted in the 2002 note, gives about 368.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "born of humble parentage about the year A. D. 364"
+    },
+    {
+     "line": 48,
+     "words": "Philostorgius was born about 368 at Borissus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Quasten, quoted in the 2002 note, says Philostorgius published the twelve books at Constantinople between 425 and 433.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "While at Constantinople he published between 425 and 433 a Church History"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It was a church history in twelve books, running from the quarrel of Arius and Alexander to the proclamation of Valentinian the younger; the books' first letters spelled the author's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "The History composed by this author was comprised in twelve books"
+    },
+    {
+     "line": 36,
+     "words": "from the beginning of the Arian schism down to the year AD. 425"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Quasten, quoted in the 2002 note, calls the History outwardly a continuation of Eusebius but really a late apology for the extreme Arianism of Eunomius.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "ostensibly a continuation of Eusebius but in reality a late apology"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Philostorgius admired Eunomius: the epitome says he wrote an encomium of him, came to Constantinople at twenty and saw him, and praised him to the skies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "he wrote an encomium in praise of Eunomius"
+    },
+    {
+     "line": 382,
+     "words": "when he was twenty years of age, he came to Constantinople and saw Eunomius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "We meet Philostorgius through a hostile summarizer. Photius judged the work a praise of heretics more than a history, and breaks into his report with insults and judgments such as \"falsely relates\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "PHILOSTORGIUS falsely relates, that after the general council"
+    },
+    {
+     "line": 132,
+     "words": "The impious contriver of lies asserts"
+    },
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 2730,
+     "words": "much a history as a panegyric of the heretics"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Quasten says the Epitome survives in manuscripts whose archetype is a fourteenth-century codex (Barocc. 142), with scattered fragments in other works, including Suidas and the Passion of Artemius.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "It survives in a number of manuscripts whose archetype is Cod. Barocc. 142"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Quasten judges that the remains show Philostorgius used good sources now lost, especially Arian documents, while calling the work biased and inaccurate.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "These remains show that Philostorgius used excellent sources no longer extant"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Walford's 1855 English translation, transcribed by Roger Pearse in 2002 without its indexes. It is older than the critical edition (Bidez, 1913) and the newly found fragments that the 2002 note lists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "This page contains Walford's text, omitting the indexes"
+    },
+    {
+     "line": 58,
+     "words": "BIDEZ, Philostorgius Kirchengeschichte: GCS 21 (1913)"
+    },
+    {
+     "line": 58,
+     "words": "New fragments: P. HESELER"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text behind this English is Greek: the translation marks places where lines of the Greek are missing, and a note calls the Greek hopelessly corrupt at one point.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "Here two lines of the Greek text are wanting"
+    },
+    {
+     "line": 908,
+     "words": "The Greek text is hopelessly corrupt here"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text has losses: pages at the end of Book X, the start of Book XI, and lines in Book XII. Bracketed words in such gaps come from Valesius' Latin version, not the Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 396,
+     "words": "Here four pages are wanting, and the 10th book is imperfect"
+    },
+    {
+     "line": 400,
+     "words": "The beginning of this book is wanting"
+    },
+    {
+     "line": 436,
+     "words": "about nine lines of the Greek text are wanting"
+    },
+    {
+     "line": 940,
+     "words": "are not in the Greek text of Philostorgius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The epitome says Philostorgius claimed to have seen the breaking of the Paneas statue, set under Julian. Walford dates another event of that reign to 362, before either birth year given here.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "This transaction Philostorgius declared that he witnessed with his own eyes"
+    },
+    {
+     "line": 36,
+     "words": "born of humble parentage about the year A. D. 364"
+    },
+    {
+     "line": 754,
+     "words": "In the year A. D. 362. The relics of St. Babylas"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The fragments after the Epitome differ in kind. The first is headed as Suidas' extract \"in the words of Philostorgius\"; the one on Leontius of Tripolis speaks of \"the impious Philostorgius\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 470,
+     "words": "AS GIVEN IN SUIDAS UNDER THOSE NAMES, IN THE WORDS OF PHILOSTORGIUS"
+    },
+    {
+     "line": 500,
+     "words": "This Leontius is claimed by the impious Philostorgius"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "basis": "editor",
+   "confidence": "Documented",
+   "statement": "Walford thinks Philostorgius widely informed, but too ready to believe portents and wonders. He notes that Gibbon used him with a caution about his Arian leanings and his partiality to Gallus.",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "He was rather inclined to credulity, in regard to portents"
+    },
+    {
+     "line": 40,
+     "words": "not however without a caution against his Arian predilections"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "translator's notice and 2002 note (lines 32-70), opening of the epitome (lines 82-108), end of Book XII and fragments (lines 440-506), Photius' Library codex 40"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Nicaea and those who signed",
+   "ref": "Book I, chs. 7-10",
+   "lines": [
+    98,
+    108
+   ],
+   "anchor": {
+    "line": 102,
+    "words": "all the bishops consented to the exposition of the faith made at Nicaea"
+   },
+   "speaker": "Philostorgius, reported by Photius",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "A Eunomian account of Nicaea: Alexander and Hosius prepared the outcome; only Secundus and Theon refused; others signed while secretly meaning \"like in substance\".",
+   "limit": "A later partisan's account, compressed and interrupted by Photius. It shows how this side remembered Nicaea, not independent proof of motives."
+  },
+  {
+   "id": "p2",
+   "label": "Ulfila, the Goths and their Bible",
+   "ref": "Book II, ch. 5",
+   "lines": [
+    120,
+    120
+   ],
+   "anchor": {
+    "line": 120,
+    "words": "translated into their vulgar tongue all the books of holy Scripture"
+   },
+   "speaker": "Philostorgius, reported by Photius",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "Reports that captives brought Christianity to the Goths, and that Ulfila wrote their language down and translated all Scripture except the Books of Kings.",
+   "limit": "Philostorgius claims Ulfila and his Goths shared his own views and praises Ulfila warmly. The account reaches us only through Photius."
+  },
+  {
+   "id": "p3",
+   "label": "Shared prayers until Aetius",
+   "ref": "Book III, chs. 13-14",
+   "lines": [
+    174,
+    176
+   ],
+   "anchor": {
+    "line": 176,
+    "words": "accustomed to communicate with them in prayers, hymns, and deliberations"
+   },
+   "speaker": "Philostorgius, reported by Photius",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Says Arians and Catholics shared prayers, hymns and deliberations but not \"the mystic sacrifice\", until Aetius urged a full break; also reports rival forms of the doxology.",
+   "limit": "A retrospective report, by a writer who admired Aetius, passed on by a hostile summarizer."
+  },
+  {
+   "id": "p4",
+   "label": "Constantinople: the emperor and the signatures",
+   "ref": "Book IV, ch. 12 to Book V, ch. 1",
+   "lines": [
+    230,
+    234
+   ],
+   "anchor": {
+    "line": 230,
+    "words": "ordered the whole of the bishops to assemble at Constantinople"
+   },
+   "speaker": "Philostorgius, reported by Photius",
+   "questions": [
+    "C2.S5",
+    "C6.S7"
+   ],
+   "establishes": "Shows this side's account of the Constantinople council: Aetius and Basil of Ancyra clash, Constantius expels Aetius and presses signatures, and depositions and exiles follow.",
+   "limit": "A partisan narrative of who won and why, heavily compressed. Names such as \"orthodox\" may carry Photius' judgment rather than Philostorgius'."
+  },
+  {
+   "id": "p5",
+   "label": "The statue of Christ at Paneas",
+   "ref": "Book VII, ch. 3",
+   "lines": [
+    266,
+    266
+   ],
+   "anchor": {
+    "line": 266,
+    "words": "paying to it due honour and respect, yet by no means adoring"
+   },
+   "speaker": "Philostorgius, reported by Photius",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Tells of a statue of Christ kept in a church with honour but without worship, then dragged down and broken under Julian.",
+   "limit": "Told through a ninth-century summary, so the wording on honour and worship may not be Philostorgius' own. That \"the heathen\" pulled the statue down rests on Valesius' emendation of the Greek, as Walford's note says.",
+   "read_with": "Walford's notes 107 and 108 (lines 730-732)"
+  },
+  {
+   "id": "p6",
+   "label": "Eunomians refuse others' baptism",
+   "ref": "Book X, chs. 1-4",
+   "lines": [
+    372,
+    378
+   ],
+   "anchor": {
+    "line": 378,
+    "words": "baptized not with trine immersion, but with one immersion only"
+   },
+   "speaker": "Philostorgius, reported by Photius",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Reports that Eunomians rejected the baptism and ordination of other Arians, and baptized with a single immersion into the Lord's death.",
+   "limit": "Concerns the Eunomian party only, in the period after it split from other Arians. Photius gives it on Philostorgius' testimony."
+  },
+  {
+   "id": "p7",
+   "label": "The killing of Hypatia",
+   "ref": "Book VIII, ch. 9",
+   "lines": [
+    310,
+    310
+   ],
+   "anchor": {
+    "line": 310,
+    "words": "she was torn in pieces by the Homoousian party"
+   },
+   "speaker": "Philostorgius, reported by Photius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Says Hypatia, daughter of Theon, surpassed her father in mathematics and astronomy and taught many others, and blames the \"Homoousian party\" for tearing her in pieces under Theodosius the younger.",
+   "limit": "A brief accusation by an opponent of that party, passed on by Photius, who calls him \"the impious writer\". It names a party, not particular people."
+  },
+  {
+   "id": "p8",
+   "label": "Why earthquakes happen",
+   "ref": "Book XII, chs. 9-10",
+   "lines": [
+    454,
+    456
+   ],
+   "anchor": {
+    "line": 456,
+    "words": "only happen by the will of God, for the purpose of converting sinners"
+   },
+   "speaker": "Philostorgius, reported by Photius",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Says earthquakes come from God's will, not from water or wind, to bring sinners to repentance.",
+   "limit": "One writer's reading of disasters in his own age, summarized by Photius. It addresses earthquakes and calamities, not all suffering."
+  }
+ ]
+}

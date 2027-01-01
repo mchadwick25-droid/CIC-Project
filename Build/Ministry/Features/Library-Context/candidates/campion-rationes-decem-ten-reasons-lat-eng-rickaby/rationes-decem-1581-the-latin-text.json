@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "campion-rationes-decem-ten-reasons-lat-eng-rickaby/rationes-decem-1581-the-latin-text",
+ "file": "campion_rationes-decem-ten-reasons-lat-eng_rickaby1914.txt",
+ "title": "Campion's Ten Reasons (1581), the Latin text",
+ "row_ids": [
+  "campion_rationes-decem-ten-reasons-lat-eng_rickaby1914--rationes-decem-latin"
+ ],
+ "work_lines": [
+  1245,
+  3628
+ ],
+ "in_brief": "Edmund Campion's Latin challenge to Oxford and Cambridge, with a letter to the Queen's councillors before it. He gives ten reasons for confidence that the Catholic side would win a disputation. It is sharp, one-sided controversy from 1581.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Latin Ten Reasons is Edmund Campion's. It follows a Latin letter to the Queen's councillors, in which he calls himself a priest of the Society of Jesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1247,
+     "words": "QVIBVS   FRETVS  B.   EDMVNDVS  CAMPIANVS"
+    },
+    {
+     "line": 1288,
+     "words": "Catholicae  sacerdotem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "A footnote says Campion wrote the letter to the councillors in English and someone else put it into Latin. The volume's introduction prints the English letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1278,
+     "words": "A  Beato  Edmundo  anglice  scripta,  ab  alio  latine  reddita"
+    },
+    {
+     "line": 356,
+     "words": "Whereas  I  have  come  out  of  Germanie"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Latin text closes with the place word Cosmopoli and the year 1581. Pollen puts the printing between about late April and the end of June that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3625,
+     "words": "Valete.  Cosmopoli  1581."
+    },
+    {
+     "line": 763,
+     "words": "up  to  London  on  the  28th  of  April"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Pollen, following Persons, says the book was printed secretly in a house belonging to Lady Stonor, in a wood twenty miles from London.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 664,
+     "words": "to  a  widow,  by  name  Lady  Stonor"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface and the ten reasons are addressed to the learned members of Oxford and Cambridge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1456,
+     "words": "EDMVNDVS  CAMPIANVS  DOCTISSIMIS  ACADEMICIS"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Campion says he wrote a statement of purpose in case of arrest. A friend's copy was passed around, adversaries answered it, and he now gives his reasons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1466,
+     "words": "Collegi  me,  ut  potui"
+    },
+    {
+     "line": 1476,
+     "words": "exemplum  eius  apud  amicum  deposui"
+    },
+    {
+     "line": 1482,
+     "words": "Responderunt  postulatis  meis  Hammerus  et  Charcus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a challenge to public disputation, set out under ten heads from Scripture and councils to history and witnesses of every kind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1548,
+     "words": "OBLATI  CERTAMINIS"
+    },
+    {
+     "line": 1555,
+     "words": "Rationum  capita."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Campion writes as a Catholic priest who says he is strictly forbidden to mix in the affairs of state.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1316,
+     "words": "severe  prohibitum  mihi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "It is sharp controversy. Campion calls Luther a shameful apostate and an unhappy monk, and reports opponents' teachings in order to refute them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1604,
+     "words": "flagitiosus  apostata  nominaret"
+    },
+    {
+     "line": 1947,
+     "words": "infelix  monachus  (Luther"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Pollen says Persons insisted that Campion's many references be checked again, and that this was done with help, especially from Thomas Fitzherbert.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 621,
+     "words": "pion  declared  that  he  was  sure  he  had  verified  them"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Pollen says no copy of the first printing was known for many years. Two then came to the Marquess of Bute, and a third belonged to Canon Gunning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 792,
+     "words": "For many years no example of the original"
+    },
+    {
+     "line": 796,
+     "words": "singular  good  fortune  of  the  late  Marquess  of  Bute"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This 1914 volume holds Pollen's introduction, the Latin text and Rickaby's English translation. It pictures the title page of the original edition, from the Stonyhurst copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "\"  DECEM  RATIONES,\"  NOW  AT  STONYHURST."
+    },
+    {
+     "line": 9,
+     "words": "Three parts in one volume"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Pollen says the government ordered replies to the book, and the controversy went on for years. He names William Charke, Meredith Hanmer, William Fulke and William Whitaker among the opponents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1014,
+     "words": "by  the  Protestant  Government,  which  gave  orders"
+    },
+    {
+     "line": 1234,
+     "words": "opponents  are  William  Charke,  Meredith  Hanmer"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The introduction and translation are by fellow Jesuits who admire Campion. Pollen calls him a martyr and says he was seized the week after publication and put to death on 1 December 1581.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1107,
+     "words": "publication  of  the  Decem  Rationes  was  the"
+    },
+    {
+     "line": 1109,
+     "words": "seized  the  very  next  week"
+    },
+    {
+     "line": 2,
+     "words": "Joseph Rickaby, S.J. (translator"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The letter to the councillors: his mission and offer to dispute",
+   "ref": "Epistola ad Consiliarios",
+   "lines": [
+    1251,
+    1452
+   ],
+   "anchor": {
+    "line": 1287,
+    "words": "1.  Profiteer   me"
+   },
+   "speaker": "Edmund Campion, in a Latin version by another",
+   "questions": [
+    "C9.S6",
+    "C9.S2"
+   ],
+   "establishes": "Campion states his order and charge, a ban on state matters, his request to dispute, and the Jesuits' resolve to bear crosses and Tyburn for England.",
+   "limit": "His own statement of purpose, here at one remove in Latin. It shows what he claimed, not how the government saw him. His English is printed at lines 351-512."
+  },
+  {
+   "id": "p2",
+   "label": "Which books are Scripture",
+   "ref": "Prima Ratio (Sacrae Litterae)",
+   "lines": [
+    1577,
+    1807
+   ],
+   "anchor": {
+    "line": 1637,
+    "words": "tarn  multis,  tarn  bonis"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C5.S1a",
+    "C5.S1b"
+   ],
+   "establishes": "He charges Protestants with cutting books from the Bible by appeal to the Spirit, and holds that the Church, as keeper of Scripture, upheld the whole canon.",
+   "limit": "A polemic. His account of what Lutherans, Calvinists and Anabaptists rejected needs checking against their own writings."
+  },
+  {
+   "id": "p3",
+   "label": "The words of the Supper and who decides their meaning",
+   "ref": "Secunda Ratio (Sententia)",
+   "lines": [
+    1808,
+    1896
+   ],
+   "anchor": {
+    "line": 1822,
+    "words": "corpus  meum.  Hie  est  calix  meus."
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C7.S2",
+    "C6.S4"
+   ],
+   "establishes": "He argues that 'this is my body' favours Catholics, and that when the two sides dispute the sense, the ancient Fathers should decide.",
+   "limit": "One disputant's case. The opponents' replies appear only as he reports them."
+  },
+  {
+   "id": "p4",
+   "label": "A visible Church",
+   "ref": "Tertia Ratio (Natura Ecclesiae)",
+   "lines": [
+    1897,
+    2006
+   ],
+   "anchor": {
+    "line": 1900,
+    "words": "Audito  iam  Ecclesiae  nomine"
+   },
+   "speaker": "Edmund Campion, with an imagined dialogue",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He argues that the Church of Scripture can be seen, and mocks a hidden Church whose members' names no one knows.",
+   "limit": "His construction of the Protestant position, including the invented answers, not their own words."
+  },
+  {
+   "id": "p5",
+   "label": "The authority of General Councils",
+   "ref": "Quarta Ratio (Concilia)",
+   "lines": [
+    2007,
+    2190
+   ],
+   "anchor": {
+    "line": 2135,
+    "words": "fregere  fidem,  inquiunt"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He holds councils from the apostles to Trent to be authoritative. He denies that the Council of Constance broke a promise of safety to Huss or Jerome of Prague, saying it gave none.",
+   "limit": "A partisan account. His version of Huss and Jerome of Prague is one side's and is not tested here."
+  },
+  {
+   "id": "p6",
+   "label": "The Church Fathers claimed as Catholic",
+   "ref": "Quinta Ratio (Patres)",
+   "lines": [
+    2191,
+    2494
+   ],
+   "anchor": {
+    "line": 2437,
+    "words": "Adolescentibus  nobis  ita  contigit."
+   },
+   "speaker": "Edmund Campion, quoting opponents' remarks on the Fathers",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He claims the Fathers for Catholic teaching, quotes hostile Protestant verdicts on them, and recalls John Jewel's appeal to the Fathers and the answers from Louvain.",
+   "limit": "The harsh quotations are chosen by an adversary. Check each against its source before repeating it."
+  },
+  {
+   "id": "p7",
+   "label": "No historian records Rome changing its faith",
+   "ref": "Septima Ratio (Historia)",
+   "lines": [
+    2559,
+    2665
+   ],
+   "anchor": {
+    "line": 2627,
+    "words": "Quando  igitur  hanc  fidem  tantopere"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He argues that no historian, friend or foe, records Rome departing from the faith Paul praised.",
+   "limit": "An argument from silence by one side. It lists historians without examining them here."
+  },
+  {
+   "id": "p8",
+   "label": "Who belongs to heaven and who to hell",
+   "ref": "Decima Ratio (Coelites, Damnati)",
+   "lines": [
+    3120,
+    3464
+   ],
+   "anchor": {
+    "line": 3242,
+    "words": "aut  nullum  coelum  esse,  aut  nostrorum"
+   },
+   "speaker": "Edmund Campion",
+   "questions": [
+    "C3.S7",
+    "C11.S1",
+    "C11.S4"
+   ],
+   "establishes": "He claims the early martyrs and saints for his own side, says heaven, if there is one, is theirs, and places Jews, pagans, Turks and heretics in hell as enemies of his Church.",
+   "limit": "A sweeping claim from a disputation piece of 1581, harsh toward others. Give it only as his view. The verses demanding the Church's gold are a persecutor's speech quoted from Prudentius."
+  }
+ ]
+}

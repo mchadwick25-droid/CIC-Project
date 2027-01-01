@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "lanterne-of-light-swinburn1917/the-lanterne-of-li3t-swinburn-s-edition-eets-151-middle-engl",
+ "file": "lanterne-of-light_swinburn1917.txt",
+ "title": "The Lantern of Light, an English Lollard tract (Swinburn's edition)",
+ "row_ids": [
+  "lanterne-of-light_swinburn1917--the-lanterne-of-li3t-swinburn-s-edition-eets-151-middle"
+ ],
+ "work_lines": [
+  719,
+  9624
+ ],
+ "in_brief": "An unsigned Middle English Lollard tract on Antichrist, the true church, church buildings and persecution. A copy figured in a heresy trial in 1415. It attacks Rome and the prelates sharply. Swinburn dates it about 1409-10.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Swinburn, the 1917 editor, says neither the book nor the record of John Claydon's trial gives any clue to who wrote it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 553,
+     "words": "It is impossible to say who the author"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Some earlier writers ascribed the tract to John Wyclif, who died in 1384. Swinburn reports this and rejects it, since she dates the tract later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "has been ascribed to John Wyclif"
+    },
+    {
+     "line": 177,
+     "words": "any evidence in support of the statement"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It existed by August 1415, when John Claydon was examined before Archbishop Chichele for owning a book called the Lanthorn of Light. Swinburn matches the trial's articles to this text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt",
+     "line": 42227,
+     "words": "one thousand four hundred and fifteen"
+    },
+    {
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt",
+     "line": 42321,
+     "words": "which book was intituled"
+    },
+    {
+     "line": 334,
+     "words": "articles given above can all be closely identified"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Swinburn reads its complaint about 'newe constituciouns' as meaning Archbishop Arundel's rules published in 1409, and suggests it was written about 1409-10.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1806,
+     "words": "pise newe constituciouns"
+    },
+    {
+     "line": 433,
+     "words": "newe constituciouns bi whos strengpe"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Swinburn judges it was written to encourage and strengthen an existing group in a time of persecution, not to put forward new theories of reform.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 607,
+     "words": "encourage and strengthen an already"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The writer addresses 'dear friends' and asks their prayers. The prologue speaks of some who seek the lantern of God's word in a time of darkness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 957,
+     "words": "Dere frendis helpe me"
+    },
+    {
+     "line": 889,
+     "words": "seeken fe lanterne"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a religious tract in chapters on Antichrist, on Christ's church, on the church building with good and evil people, and on the fiend's church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 728,
+     "words": "What is anticrist in general"
+    },
+    {
+     "line": 733,
+     "words": "What is pe chirche oonli proprid to God"
+    },
+    {
+     "line": 750,
+     "words": "pe fendis chirche"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is sharply hostile to the church authorities of its day: it calls the court of Rome the head of Antichrist and archbishops and bishops the body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1702,
+     "words": "court of Rome"
+    },
+    {
+     "line": 1705,
+     "words": "in archebischopis & bischopis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Swinburn calls it a Lollard tract, written from the Lollard point of view, setting out the main tenets of Wyclif's followers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "Ture Lanterne of Lizt is a Lollard tract"
+    },
+    {
+     "line": 142,
+     "words": "of the principal tenets of the followers of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It is in Middle English with Latin quotations. Swinburn identifies the dialect as East Midland.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "the East Midland Dialect"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Swinburn thinks its many quotations from church writers came mostly from collections, chiefly Gratian's Decretum, Peter Lombard's Sentences and the Glossa Ordinaria.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 622,
+     "words": "to have been the Decretum of Gratian"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Swinburn's Early English Text Society edition of 1917 is made from a British Museum manuscript, Harley 2324.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55,
+     "words": "EDITED FROM MS. HARL, 2324"
+    },
+    {
+     "line": 58,
+     "words": "EARLY ENGLISH TEXT SOCIETY"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Foxe reports that Claydon could not read; he had the book written by John Grime and heard a fourth of it read. His books were condemned and burned.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt",
+     "line": 42273,
+     "words": "did answer : \" One called"
+    },
+    {
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt",
+     "line": 42287,
+     "words": "that he could not read"
+    },
+    {
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt",
+     "line": 42407,
+     "words": "first condemned the books"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The fifteen articles from Claydon's trial are the examiners' summary. Swinburn says they added their own conclusions to the one on bread and wine: no passage here directly attacks transubstantiation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "the examiners have added their own conclusions"
+    },
+    {
+     "line": 352,
+     "words": "There is no passage in the text which directly attacks"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This machine-read copy mixes page numbers, side notes and footnotes into the Middle English and garbles some letters. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Nothing was corrected, re-spaced or retyped"
+    },
+    {
+     "line": 1702,
+     "words": "court of Rome"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "For where it was written: Swinburn's introduction, lines 136-710, and the prologue"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christendom divided, and a lantern in darkness",
+   "ref": "Prologue",
+   "lines": [
+    754,
+    955
+   ],
+   "anchor": {
+    "line": 766,
+    "words": "The unity of"
+   },
+   "speaker": "The tract's writer",
+   "questions": [
+    "C5.S1e"
+   ],
+   "establishes": "The writer laments broken unity and blames Antichrist, then presents God's word as the lantern that drives away darkness in the heart.",
+   "limit": "The opening of a partisan tract. Its picture of the times is one group's judgment, not a neutral report."
+  },
+  {
+   "id": "p2",
+   "label": "The true church as the gathering of the faithful",
+   "ref": "Chapter VI",
+   "lines": [
+    2125,
+    2329
+   ],
+   "anchor": {
+    "line": 2287,
+    "words": "gedering togidir of feipful soulis"
+   },
+   "speaker": "The writer, citing scripture and doctors",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The writer, quoting Lyra, says the church stands not in power or rank but in people who truly confess the faith. The church proper to God is the chosen number who will be saved.",
+   "limit": "One unnamed writer's teaching, built on scripture and quoted doctors. It covers only the first of his three churches, not the church building or the fiend's church."
+  },
+  {
+   "id": "p3",
+   "label": "Rich church buildings and the neglected poor",
+   "ref": "Chapter VII",
+   "lines": [
+    2986,
+    3144
+   ],
+   "anchor": {
+    "line": 3117,
+    "words": "breed of pore men"
+   },
+   "speaker": "The writer, quoting Jerome, William of St Amour and Bernard",
+   "questions": [
+    "C7.S4",
+    "C10.S6"
+   ],
+   "establishes": "The writer allows that God hears prayer in a church building, but condemns costly adornment, especially by friars and monks, as taking bread from the poor.",
+   "limit": "A polemic. The quoted authorities are reused for the tract's purpose."
+  },
+  {
+   "id": "p4",
+   "label": "Singing, chanting and the duty to preach",
+   "ref": "Chapter IX, on singers",
+   "lines": [
+    4436,
+    4568
+   ],
+   "anchor": {
+    "line": 4566,
+    "words": "aboute suche feyned syngyng"
+   },
+   "speaker": "The writer, quoting Augustine, Bernard, Gregory and Amos",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The writer commends singing from the heart to God, and attacks showy chant that pleases ears while preaching is neglected.",
+   "limit": "It does not reject all singing; the lines praise heartfelt song. The charges against clergy are the writer's."
+  },
+  {
+   "id": "p5",
+   "label": "Selling and buying sacraments, pardon and prayers",
+   "ref": "Chapter IX, on ministers of sacraments",
+   "lines": [
+    4569,
+    4760
+   ],
+   "anchor": {
+    "line": 4653,
+    "words": "haue here pis money"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C4.S7",
+    "C10.S6"
+   ],
+   "establishes": "The writer names seven sacraments, then condemns paying for baptism, absolution, masses, pardons and orders, as Peter cursed Simon.",
+   "limit": "An accusation from one side. The words 'have here this money' are put in the mouths of buyers. It is not a count of how common such payments were."
+  },
+  {
+   "id": "p6",
+   "label": "Images and true pilgrimage",
+   "ref": "Chapter XII, on pilgrimages",
+   "lines": [
+    6236,
+    6388
+   ],
+   "anchor": {
+    "line": 6239,
+    "words": "pe outrage of folis"
+   },
+   "speaker": "The writer, quoting Augustine and others",
+   "questions": [
+    "C2.S8",
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "Pilgrimage to adorned images is condemned; painted images may remind people of Christ and saints but are not to be worshipped; true pilgrimage is a Christian life.",
+   "limit": "One tract's teaching, argued against priests who profit from images. It keeps a limited use of pictures, and does not show what every Lollard held."
+  },
+  {
+   "id": "p7",
+   "label": "Summoned for reading God's law in English",
+   "ref": "Chapter XII",
+   "lines": [
+    7286,
+    7340
+   ],
+   "anchor": {
+    "line": 7291,
+    "words": "Goddis lawe in englische"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C5.S6b",
+    "C9.S5"
+   ],
+   "establishes": "The writer says people found reading scripture in English are summoned, pressed to give up their books, and threatened with prison and death.",
+   "limit": "A sufferer's-side account written to rally readers. It names no particular case here."
+  },
+  {
+   "id": "p8",
+   "label": "Joy in tribulation",
+   "ref": "Chapter XI",
+   "lines": [
+    5673,
+    5948
+   ],
+   "anchor": {
+    "line": 5673,
+    "words": "Of Ioye in tribulacioun"
+   },
+   "speaker": "The writer to fellow believers",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Christ's servants should expect persecution and rejoice; suffering is not to make them turn back, and Christ's own death is their pattern.",
+   "limit": "Encouragement and exhortation. It does not record how many suffered or how they actually bore it."
+  }
+ ]
+}

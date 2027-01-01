@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "morland-history-evangelical-churches-piemont-1658/the-ancient-manuscripts-of-the-valleys-as-printed-by-morland",
+ "file": "morland_history-evangelical-churches-piemont_1658.txt",
+ "title": "Old Waldensian manuscripts of the Piedmont valleys, as Samuel Morland printed them in 1658",
+ "row_ids": [
+  "morland_history-evangelical-churches-piemont_1658--the-ancient-manuscripts-of-the-valleys-in-morland-book-i"
+ ],
+ "work_lines": [
+  10107,
+  21942
+ ],
+ "in_brief": "Morland prints Waldensian discipline, a catechism, a poem, treatises and a pastor's letter from old manuscripts, with English beside them, and adds his own account of the pastors. He dates some texts very early and reads them as agreeing with Reformed churches. Later held scholarship disputes some of those dates and origins.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Book I, chapters V to VIII, give rules of church discipline, extracts from treatises including a catechism and a long poem, and Morland's account of the pastors with a pastor's letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10112,
+     "words": "Extracfted  out  of  divers  Authentick  Manufcripts"
+    },
+    {
+     "line": 10438,
+     "words": "ARTICLE  IV."
+    },
+    {
+     "line": 12756,
+     "words": "in  the  Year  1100.  Extraded  out  of  a"
+    },
+    {
+     "line": 21278,
+     "words": "particular  T>ifcourJe  concerning  the  Barbes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The texts are older writings, most without a named author. Morland says he gathered the originals of the Chapter VI texts and gave them to Cambridge. The essay on the pastors is his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12470,
+     "words": "true  Originals  of  all  which  were"
+    },
+    {
+     "line": 12523,
+     "words": "their  own  Language)  colleded  by  the  Authour  of  this"
+    },
+    {
+     "line": 21278,
+     "words": "particular  T>ifcourJe  concerning  the  Barbes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Morland says many were written some 420 or 550 years earlier, the rest probably far earlier. He dates the poem called the Noble Lesson to 1100 and the Antichrist treatise to 1120.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12465,
+     "words": "part  whereof  were  written  about  four"
+    },
+    {
+     "line": 12756,
+     "words": "in  the  Year  1100.  Extraded  out  of  a"
+    },
+    {
+     "line": 17840,
+     "words": "This  Book  concerning  the  Antichrist  is  extant"
+    },
+    {
+     "line": 17842,
+     "words": "in  the  Year  1 120.  and  therefore  written  before  Waldo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Montet in 1885 places the Noble Lesson in the fifteenth century. He reports Cambridge copies reading 1400, one with the figure 4 scraped away.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 6870,
+     "words": "plein quinzième siècle"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 6908,
+     "words": "Si l'on a gratté le chiffre 4"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "De Stefano in 1909 accepts the reading 1100 in the line, yet argues from the poem's contents that it was composed no earlier than the later fourteenth century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "waldensians_nobla-leicon-pro_destefano1909.txt",
+     "line": 4856,
+     "words": "tout en admettant que le texte portait bien la date"
+    },
+    {
+     "file": "waldensians_nobla-leicon-pro_destefano1909.txt",
+     "line": 4858,
+     "words": "partir de la seconde moitié"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Montet holds that the Antichrist treatise is of Hussite origin, and sets it beside writing by Lucas of Prague. This conflicts with Morland's early date.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8790,
+     "words": "d'origine hussite"
+    },
+    {
+     "line": 17842,
+     "words": "in  the  Year  1 120.  and  therefore  written  before  Waldo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The catechism opens like the Waldensian 'lesser questions' in a Dublin manuscript, which Montet prints beside the Bohemian Brethren's catechism and calls closely related. Which came first is disputed.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10438,
+     "words": "ARTICLE  IV."
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 11922,
+     "words": "Si tu fosses demanda qui sies tu"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8416,
+     "words": "sont étroitement apparentées"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8938,
+     "words": "la priorité appartiendrait plutôt au catéchisme"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Morland says Ireland's Lord Primate charged him, before he left for Savoy, to seek these writings, to answer Roman Catholic opponents and trace Reformed religion through earlier centuries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12487,
+     "words": "tern  of  piety,  the  late  Lord  Primate  of  Ireland"
+    },
+    {
+     "line": 12501,
+     "words": "great  weight  and  moment  for  (topping  the  Mouths"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Morland reads the texts as showing that the valleys' old doctrine and discipline matched the Reformed churches of his day. That is his argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12480,
+     "words": "It  is  fufficiently  evident  what  a"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Morland presents selections to readers of his English history. The texts address their own people: a catechism for the young, a poem opening 'O Brethren', a letter to congregations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10438,
+     "words": "ARTICLE  IV."
+    },
+    {
+     "line": 12815,
+     "words": "O  Brethren ,  give  ear  to"
+    },
+    {
+     "line": 21375,
+     "words": "An  Epiftle  of  the  ^arbe"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The texts are printed in the valleys' own language with Morland's English alongside. His catalogue also lists Latin treatises.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12523,
+     "words": "their  own  Language)  colleded  by  the  Authour"
+    },
+    {
+     "line": 12560,
+     "words": "A  Ldtin  Treatife  De  officiis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the London printing of 1658, in a scan that renders long s as f and runs the two columns in alternating blocks. Check exact wording against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1658"
+    },
+    {
+     "line": 7,
+     "words": "The OCR itself renders the 1658 long s as the letter f"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Montet says the Cambridge books were long catalogued as Spanish devotional works and thought lost, until the librarian Bradshaw identified them in 1862 as Morland's manuscripts.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 820,
+     "words": "C'est en 1862 que M. Bradshaw a"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Morland's list of early pastors includes names such as Peter Waldo and Peter de Bruys. Treat it as his reconstruction of a succession, not as a record of who held office.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21711,
+     "words": "Mr.  Arnoldo^  who  taught  about  the  year"
+    },
+    {
+     "line": 21722,
+     "words": "him  Waldenfes^  in  the  year  1 160"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Morland's note says Paul Perrin had procured the Antichrist treatise from the Waldenses of the Alps. Montet says its original is lost and that Perrin and Léger preserve long fragments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17840,
+     "words": "This  Book  concerning  the  Antichrist  is  extant"
+    },
+    {
+     "line": 17846,
+     "words": "of  whom  Mt*  Paul  Perrin  procured"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8787,
+     "words": "dont l'original est perdu"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where each text was composed: Morland's chapter headings and catalogue, lines 10107-10135 and 12454-12760, and the Antichrist note, lines 17836-17850"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How a man became a pastor",
+   "ref": "Book I, ch. V, article II",
+   "lines": [
+    10215,
+    10340
+   ],
+   "anchor": {
+    "line": 10242,
+    "words": "All  thofe  which  are  to  be  received"
+   },
+   "speaker": "The discipline's pastors, speaking as 'we'",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Candidates ask the people to receive them, memorise set Scriptures, are received with laying on of hands, live on alms, choose leaders and elders, and lose office for gross sin.",
+   "limit": "A rule as printed from one manuscript tradition, undated here by any sure evidence. It states what should happen, not what did."
+  },
+  {
+   "id": "p2",
+   "label": "A catechism on what the Church is",
+   "ref": "Book I, ch. V, article IV",
+   "lines": [
+    10929,
+    11240
+   ],
+   "anchor": {
+    "line": 10943,
+    "words": "Church  is  meant  all  the  Eled  of  God"
+   },
+   "speaker": "Question and answer between minister and child",
+   "questions": [
+    "C6.S4",
+    "C4.S3"
+   ],
+   "establishes": "The Church in substance is all God's elect, known to him; as ministry it is Christ's ministers and people. False ministers are known by their works and teaching. Two sacraments are named.",
+   "limit": "A catechism's set answers. Its date and relation to the Bohemian Brethren's catechism are disputed."
+  },
+  {
+   "id": "p3",
+   "label": "What the catechism rejects, and its view of Mary",
+   "ref": "Book I, ch. V, article IV",
+   "lines": [
+    11240,
+    11470
+   ],
+   "anchor": {
+    "line": 11400,
+    "words": "befide  Chrifl,  that  is  to  fay,  in  Saints"
+   },
+   "speaker": "Question and answer between minister and child",
+   "questions": [
+    "C13.S5",
+    "C7.S7",
+    "C3.S5"
+   ],
+   "establishes": "Trust in saints, relics, sacraments or purgatory is rejected as contrary to hope in Christ. Mary is full of grace for herself but does not pass it to others.",
+   "limit": "Polemical teaching for the young; it shows what these authors rejected, not how valley people practised."
+  },
+  {
+   "id": "p4",
+   "label": "The Noble Lesson on persecution and bought absolution",
+   "ref": "Book I, ch. VI, the Noble Lesson",
+   "lines": [
+    14853,
+    15262
+   ],
+   "anchor": {
+    "line": 14936,
+    "words": "Now  fuch  an  one  is  termed"
+   },
+   "speaker": "The anonymous poet, in Morland's English",
+   "questions": [
+    "C9.S1",
+    "C4.S7",
+    "C7.S5"
+   ],
+   "establishes": "One who will not curse, swear, lie or kill is called a Waldensian and held worthy of punishment. A dying man buys absolution, but no pope or prelate can pardon mortal sin; God alone does.",
+   "limit": "A verse sermon from within the group, composed at a disputed date. Its picture of priests is an opponent's."
+  },
+  {
+   "id": "p5",
+   "label": "What Antichrist is",
+   "ref": "Book I, ch. VII, article I",
+   "lines": [
+    17836,
+    18195
+   ],
+   "anchor": {
+    "line": 17849,
+    "words": "ANtkhrifl  is  a  Falfliood  worthy"
+   },
+   "speaker": "The anonymous treatise; the opening note is Morland's",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Antichrist is not one person but falsehood dressed as truth within the church, with its ministers and followers; it was at work in apostolic times, is now grown old and weakening.",
+   "limit": "Polemic from within the group. The 1120 date comes from Morland's opening note; Montet holds the treatise to be Hussite in origin."
+  },
+  {
+   "id": "p6",
+   "label": "Against purgatory",
+   "ref": "Book I, ch. VII, article II",
+   "lines": [
+    19651,
+    20265
+   ],
+   "anchor": {
+    "line": 19779,
+    "words": "Firft  then,  we  fay,  that  the  Souls"
+   },
+   "speaker": "An anonymous Waldensian treatise, speaking as 'we'",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The writers attack purgatory teaching and its profits, hold that the saved must be cleansed, and argue Scripture gives ways of purging in this life, by faith and repentance.",
+   "limit": "A controversial treatise, not a neutral report of Catholic teaching. The scan alternates the two languages."
+  },
+  {
+   "id": "p7",
+   "label": "Against praying to saints",
+   "ref": "Book I, ch. VII, article III",
+   "lines": [
+    20266,
+    20859
+   ],
+   "anchor": {
+    "line": 20385,
+    "words": "Secondly,  we  hold,  thzt  chrift"
+   },
+   "speaker": "An anonymous Waldensian treatise, speaking as 'we'",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "The writers deny that departed saints must be prayed to, call the practice a cause of idolatry, and define invocation as addressed to God alone, with Christ as mediator.",
+   "limit": "One side of a dispute. Its account of what simple people believed is the authors' complaint."
+  },
+  {
+   "id": "p8",
+   "label": "Old law and new: oaths, enemies and killing",
+   "ref": "Book I, ch. VI, the Noble Lesson",
+   "lines": [
+    14062,
+    14330
+   ],
+   "anchor": {
+    "line": 14264,
+    "words": "The  old  Law  biddeth  to  fight"
+   },
+   "speaker": "The anonymous poet, in Morland's English",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The poem sets Christ's law beside the old: swear not at all, leave vengeance to God, love enemies, pardon all, and none ought to kill or hate anyone.",
+   "limit": "Preaching in verse; it states an ideal and does not by itself show what members did about war or courts."
+  }
+ ]
+}

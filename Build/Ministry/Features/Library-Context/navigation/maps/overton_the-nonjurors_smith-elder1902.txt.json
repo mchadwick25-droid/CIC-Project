@@ -1,0 +1,16 @@
+{"file":"overton_the-nonjurors_smith-elder1902.txt","sha256":"1767983a338c6e567e4fcf34b92ca47b7d6c1c4cfd9a113986a5d540750eb103","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":167570,"covered":0.981,"families":{"chapter":{"n":11,"missing":0,"resets":0,"quality":0.85,"clean":1.0,"median_words":12746,"ok":true}},"contents_lines":[[135,169],[143,163],[2967,3008]]},"sections":[
+["preface",1,"PREFACE",82,135,405,1,"d8c366262040"],
+["contents",1,"CONTENTS",138,174,154,1,"50f0ac97fd56"],
+["chapter1",1,"CHAPTEE I / A GENEEAL INTRODUCTION",176,1101,7413,0,"e9533490c522"],
+["chapter2",1,"CHAPTEK II / THE DEPRIVED FATHEES",1104,3658,20899,0,"9b8478c6dbe4"],
+["chapter3",1,"CHAPTEK III / BISHOPS OF THE NEW CONSECRATION",3661,6639,24559,0,"670db3cb401d"],
+["chapter4",1,"CHAPTEE IV / THE NONJUBING CLEEGY",6642,9761,25421,0,"a8db91b30b59"],
+["chapter5",1,"CHAPTEE V / THE NONJUEING LAITY",9764,11945,17708,0,"a1aa4600fd61"],
+["chapter6",1,"CHAPTEK VI / NONJUEING MODES OF WOBSHIP",11948,13174,9647,0,"fcc151d7478c"],
+["chapter7",1,"CHAPTEE VII / THE LATER NONJUEOES",13177,14677,12153,0,"7e01e972b356"],
+["chapter8",1,"CHAPTER VIII / THE TWO IRREGULAR SUCCESSIONS",14680,16021,10461,0,"c5c925b1745e"],
+["chapter9",1,"CHAPTEE IX / THE NONJURORS AND GENERAL LITERATURE",16024,17676,13339,0,"e341f5828321"],
+["chapter10",1,"CHAPTEK X / THE NONJUEOES IN SCOTLAND",17679,19021,10775,0,"81f88b44c068"],
+["chapter11",1,"CHAPTEK XI / THE NONJUEOES AND THE EASTEEN CHUECH",19024,24028,11932,0,"9db618c3e718"],
+["index",1,"INDEX",24031,25061,2630,1,"91e06b517c91"]
+]}

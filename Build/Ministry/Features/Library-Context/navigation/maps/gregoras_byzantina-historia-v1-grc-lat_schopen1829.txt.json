@@ -1,0 +1,13 @@
+{"file":"gregoras_byzantina-historia-v1-grc-lat_schopen1829.txt","sha256":"15d673f352acc584277c229c971773c6d72fdeee1c8d0aa1c93c3a69cd37281a","extractor":"1.0","language":["grc","lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":287099,"covered":0.869,"families":{"book":{"n":11,"missing":0,"resets":0,"quality":0.93,"clean":1.0,"median_words":21921,"ok":true}},"contents_lines":[[2352,2371],[5816,5859],[6377,6454],[6497,6545],[25007,25016],[35244,35299],[35629,35774]]},"sections":[
+["book1",1,"LIBER PRIMUS.",5633,6780,8066,0,"a207a6922c1f"],
+["book2",1,"LIBER SECUNDUS. |",6781,8468,12602,0,"684114045db5"],
+["book3",1,". LIBER TERTIUS. .",8469,9888,10354,0,"ebee7ae2888a"],
+["book4",1,"LIBER QUARTUS.",9889,12582,19555,0,"e720536fbd5d"],
+["book5",1,"LIBER QUINTUS.",12583,14723,15164,0,"3e82dba2b942"],
+["book6",1,"LIBER SEXTUS.",14724,18046,24288,0,"f4fcf5fdfb9e"],
+["book7",1,"LIBER SEPTIMUS.",18047,22229,30340,0,"2e29abbf00b8"],
+["book8",1,"LIBER OCTAVUS.",22230,28614,48068,0,"f52142a5047b"],
+["book9",1,"LIBER NONUS.",28615,33306,34610,0,"106af699890c"],
+["book10",1,"LIBER DECIMUS.",33307,36762,25202,0,"12e3a7eca951"],
+["book11",1,"\" LIBER UNDECIMUS.",36763,39758,21238,0,"3cd3c8b86eaa"]
+]}

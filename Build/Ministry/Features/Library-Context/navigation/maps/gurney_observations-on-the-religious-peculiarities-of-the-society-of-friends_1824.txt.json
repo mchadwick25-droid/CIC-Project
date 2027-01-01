@@ -1,0 +1,16 @@
+{"file":"gurney_observations-on-the-religious-peculiarities-of-the-society-of-friends_1824.txt","sha256":"c819358ae394d84e8315d221ee8950aaa1d85cdfbc50f073b5a73bdf44d22037","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":113273,"covered":0.989,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":1.0,"clean":0.75,"median_words":7728,"ok":true}},"contents_lines":[[230,279],[234,285],[2915,3031],[6626,6996],[8887,9112]]},"sections":[
+["preface",1,"PREFACE.",76,224,966,1,"d836f7729591"],
+["contents",1,"CONTENTS. ''^*^*^^^^**^",227,300,179,1,"ea18c6a9aa66"],
+["chapter1",1,"CHAPTER I. / ON THE GROUNDS OF RELIGIOUS UNION WHICH / SUBSIST AMONG MANKIND IN GENERAL, AND MORE ESPECIALLY / AMONG TRUE CHRISTIANS.",303,1339,8951,0,"66741e6a2fbf"],
+["chapter2",1,"CHAPTER 11. / ON RELIGIOUS PECULIARITIES. — GENERAL OBSERVATIONS ON / THOSE OF THE SOCIETY OF FRIENDS.",1342,1616,2054,2,"b91591002f4b"],
+["chapter3",1,"CHAPTER 111. / ON THE PERCEPTIBLE INFLUENCE AND GUIDANCE OF THE / SPIRIT OF TRUTH.",1619,2498,7112,2,"992b8e00efda"],
+["chapter4",1,"CHAPTER IV. / ON THE DISUSE OF ALL TYPICAL RITES IN THE WORSHIP / OF GOJ).",2501,5135,21631,0,"809a87c542a0"],
+["chapter5",1,"CHAPTER V / ox THE NATURE AND CHARACTER OF THE CHRISTIAN / MINISTRY.",5138,6192,8718,2,"b264eac47fcc"],
+["chapter6",1,"CHAPTER VI. / ON THE SELECTION, PREPARATION, AND APPOINTMENT, OF THE / MINISTERS OF THE GOSPEL.",6195,7431,9998,0,"02ccf2553ce8"],
+["chapter7",1,"CHAPTER VII. / ON THE PECUNIARY UK M IINERATIOX OF THE MIMISTERS OF / THE GOSl'EL.",7434,8330,7505,0,"dc7e3aee824d"],
+["chapter8",1,"CHAPTER VIII. / ON THE MINISTRY OF WOMEN.",8333,8809,3785,0,"fd7f27a9465c"],
+["chapter9",1,"CHAPTER IX. / ON SILENT WORSHIP.",8812,9317,4144,0,"8ff6e261fa0b"],
+["chapter10",1,"CHAPTER X. / ON OATHS.",9320,10258,7728,0,"1e94097f0067"],
+["chapter11",1,"CHAPTER XI.",10261,11450,9685,0,"9c6aeafd368c"],
+["chapter12",1,"CHAPTER XII. / ON THE MORAL VIEWS OF FRIENDS. PLAINNESS OF SPEECH, / BEHAVIOUR, AND APPAREL.",11453,14083,20723,0,"1a4ccfa2c82c"]
+]}

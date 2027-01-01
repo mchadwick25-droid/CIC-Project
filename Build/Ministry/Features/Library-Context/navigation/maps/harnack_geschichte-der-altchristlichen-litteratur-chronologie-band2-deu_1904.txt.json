@@ -1,0 +1,11 @@
+{"file":"harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt","sha256":"2d20607795726de64041819f1f1c68243b52799f35a9cc5e5051d1a1ccc281fb","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":243565,"covered":0.816,"families":{"chapter":{"n":6,"missing":0,"resets":1,"quality":0.9,"clean":1.0,"median_words":17424,"ok":true}},"contents_lines":[[140,585],[142,156],[178,222],[247,310],[255,487],[333,353],[412,429],[454,485],[520,564],[591,5148],[1547,1678],[1769,1782],[1933,2000],[2049,2118],[2154,2422],[2523,2597],[2705,2716],[2769,2794],[2846,2857],[3216,3773]]},"sections":[
+["contents",1,"Inhalt.",131,585,2332,1,"d195e3729c72"],
+["chapter1",1,"Erstes Kapitel.",588,5443,39751,0,"ae6a3b706e07"],
+["chapter2",1,"Zweites Kapitel.",5446,7546,17159,0,"e7c50c8cefa4"],
+["chapter3",1,"Drittes Kapitel.",7549,9695,17424,0,"c7732a3d57b8"],
+["chapter4",1,"Viertes Kapitel.",9698,11295,12912,0,"5302286de340"],
+["chapter1~2",1,"Erstes Kapitel.",11298,18747,57243,0,"b0155490059a"],
+["chapter2~2",1,"Zweites Kapitel.",18750,25900,54145,0,"d811a68acb53"],
+["appendix",1,"ANHANG",25903,30988,39060,1,"be347c1dc88b"],
+["index",1,"Register.",30991,32249,3373,1,"b2bf52823a0d"]
+]}

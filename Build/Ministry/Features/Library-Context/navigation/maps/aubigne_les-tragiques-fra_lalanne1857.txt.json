@@ -1,0 +1,11 @@
+{"file":"aubigne_les-tragiques-fra_lalanne1857.txt","sha256":"a3e916f5f05fde03d9b8699b9f2fbdb92d8169014aae5364acf5c494d5407ceb","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":128540,"covered":0.74,"families":{"book":{"n":6,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":14597,"ok":true}},"contents_lines":[[1716,2220],[4020,4312],[4364,4374],[6418,6564],[7396,7529],[7858,8151],[9087,9100],[11047,11435],[12365,12426],[12540,12591],[12579,12937],[12630,12640],[12931,12942],[13041,13054],[13788,14032],[13965,13982],[14182,14240],[14225,14287],[14881,15215],[15454,15834]]},"sections":[
+["preface",1,"PREFACE.",2077,2826,3505,1,"2ce8743e6866"],
+["book1",1,"LIVRE PREMIER / MISERES.",2829,4997,13029,0,"7e49504f81ea"],
+["book2",1,"LIVRE SECOND. / PRINCES.",5000,7662,16448,0,"7680d89c42a5"],
+["book3",1,"LIVRE III. / LA CHAMBRE DORÉE.",7665,9474,10561,0,"3c37604206b6"],
+["book4",1,"LIVRE IV. / LES FEUX.",9477,11723,14597,0,"d11f8fb1af21"],
+["book5",1,"LIVRE V. / LES FERS.",11726,14434,16408,0,"145b16c19cbd"],
+["book6",1,"LIVRE VI. / VENGEANCES.",14437,18411,24090,0,"3fc47acc0069"],
+["glossary",1,"GLOSSAIRE.",18414,18674,404,1,"f9e36fafbbda"],
+["contents",1,"TABLE DES MATIÈRES.",18677,22236,16958,1,"22670b691dc8"]
+]}

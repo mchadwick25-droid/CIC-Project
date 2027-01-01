@@ -1,0 +1,519 @@
+{
+ "schema_version": 1,
+ "work_key": "pamphilus-apologia-pro-origene-rufinus-lat-lommatz/pamphilus-apologia-pro-origene-book-i-in-rufinus-s-latin-lom",
+ "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+ "title": "Pamphilus, Defence of Origen, Book I, in Rufinus's Latin",
+ "row_ids": [
+  "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846--apologia-pro-origene-book-1"
+ ],
+ "work_lines": [
+  13917,
+  21199
+ ],
+ "in_brief": "Book I of a defence of Origen, addressed to confessors in the mines. Photius says Pamphilus wrote it in prison with Eusebius; Jerome disputed Pamphilus's authorship. It answers accusations mostly with Origen's own words. Most of it is read here in Rufinus's Latin, which may not give Origen exactly.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Photius reports six books of defence: five written by Pamphilus in prison with Eusebius beside him, the sixth by Eusebius alone after the martyr's death. Eusebius himself calls it their joint work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 11437,
+     "words": "Read the Defence of Origen"
+    },
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 11440,
+     "words": "sixth is the work of Eusebius alone"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36976,
+     "words": "jointly on account of faultfinders"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Jerome disputed Pamphilus's authorship, giving the work at times to Eusebius or another. The introduction in the 1846 edition rejects this, citing Eusebius's own statement, and holds Pamphilus the chief author.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13522,
+     "words": "qui sex librorum capite"
+    },
+    {
+     "line": 13637,
+     "words": "Nullibi sibi constát sanetus doctor"
+    },
+    {
+     "line": 13664,
+     "words": "nis Defensione communi studio atque opera junctim fuisse"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Pamphilus wrote it in prison before his execution. The Eusebius translator has him arrested in the persecution's fifth year and dates his death February 310, against the commonly given 309.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 11439,
+     "words": "Pamphilus when in prison in the company of Eusebius"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 47123,
+     "words": "that Pamphilus was thrown into prison in the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 47127,
+     "words": "the year 310. The martyrdom of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "An introduction to Rufinus's works says Eusebius and Pamphilus composed the work during Pamphilus's imprisonment at Caesarea.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 44615,
+     "words": "Pamphilus during the latter’s imprisonment at Cæsarea"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface is addressed to confessors sentenced to the mines in Palestine. Photius says their chief was Patermythius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14112,
+     "words": "Praefatio ad Confessores ad metalla Palaestinae"
+    },
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 11503,
+     "words": "addressed to those who were condemned to the mines"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The preface says the confessors seem to think of Origen as some others do, and might believe his accusers. It aims to remove their suspicion and answer the attackers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14118,
+     "words": "Ni mirum, fratres, videmini mihi"
+    },
+    {
+     "line": 14629,
+     "words": "quoque ipsi in dubium veneritis"
+    },
+    {
+     "line": 14632,
+     "words": "primo quidem curare suspicionem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a defence built mainly from extracts of Origen's own works, joined by short comments in Pamphilus's name, with answers to nine listed accusations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14636,
+     "words": "defensionem paremus, sed ex"
+    },
+    {
+     "line": 17619,
+     "words": "Prima illa est, quod"
+    },
+    {
+     "line": 17686,
+     "words": "Ultima vero omnium est criminatio illa"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It speaks for Origen's admirers. It lets Origen answer in his own words, lest its writer's own account look like partiality, and draws chiefly on On First Principles, which accusers attacked most.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14640,
+     "words": "suspiciosum videri forte possit"
+    },
+    {
+     "line": 14699,
+     "words": "quos?) accusatores ejus quam"
+    },
+    {
+     "line": 14701,
+     "words": "hos enim asserunt maxime a"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Rufinus says Pamphilus is said to have written the book in Greek. Most of its first book is read here in Rufinus's Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13962,
+     "words": "in Graeco scripsisse traditur"
+    },
+    {
+     "line": 13924,
+     "words": "RUFINI PRAEFATIO !) AD MACHARIUM"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Rufinus translated the first book at Macarius's request. An English introduction to Rufinus dates this to the end of 397 or beginning of 398 and says the rest has perished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 44622,
+     "words": "The Apology for Origen has perished with the"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 44629,
+     "words": "in the end of 397 or the beginning of 398"
+    },
+    {
+     "line": 13962,
+     "words": "transferri tibi poposceris in"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Lommatzsch's 1846 Berlin text revises the Delarue edition and notes manuscript variants. The held file is an uncorrected scan, only a second witness, with the last page of Book I badly garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Berlin: Haude et Spener, 1846"
+    },
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only"
+    },
+    {
+     "line": 2,
+     "words": "edited after C. and C. V. Delarue"
+    },
+    {
+     "line": 13935,
+     "words": "Origenis contulimus cum sex"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In places the edition prints Origen's Greek where the Latin extract would stand, taken from the Philocalia, Eusebius, Epiphanius and other sources. The scan garbles much of this Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17404,
+     "words": "Graeca haecce, quae pertinent ad lib. IV."
+    },
+    {
+     "line": 18151,
+     "words": "Graeca haecce, et ipsa ad lib. IV."
+    },
+    {
+     "line": 19806,
+     "words": "Exstant graeca hujus loci verba"
+    },
+    {
+     "line": 8,
+     "words": "Readable Latin with OCR noise (garbled drop capitals, mangled chapter headings, Greek garbled)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The headings announcing each response are the editors' additions, and later charge numbers rest on two manuscripts' margins. Do not cite either as Pamphilus's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17770,
+     "words": "usque ad nonam, non comparent in Mss., sed e nostro"
+    },
+    {
+     "line": 17705,
+     "words": "Mss. nostri omittunt; quorum duo tantum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Rufinus's Latin may not give Origen exactly. A translator says he altered heterodox passages of On First Principles; a note in the 1846 edition suspects an anti-Arian addition at one Trinitarian extract from that work.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 45227,
+     "words": "altered many things which had a heterodox meaning"
+    },
+    {
+     "line": 18154,
+     "words": "quaedam de suo addidisse videtur in sua"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Rufinus's preface states his own faith in the Trinity and the raising of this same flesh, naming bishop John of Jerusalem as preaching it. He also attached an epilogue arguing Origen's books were tampered with.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14011,
+     "words": "Nos autem, sicut traditum est"
+    },
+    {
+     "line": 14061,
+     "words": "a sancto sacerdote ejus Joanne) praedicantur"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 45208,
+     "words": "Epilogue to Pamphilus the Martyr’s Apology for Origen"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 45224,
+     "words": "works had been adulterated by heretics"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Jerome blamed Rufinus, Didymus or another for changing passages on the Son and Spirit. At one extract the edition prints Greek, quoted by Justinian, ranking the Son below the Father, and says Rufinus softened it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16932,
+     "words": "Graeca haec exhibet imperator Justinianus"
+    },
+    {
+     "line": 16944,
+     "words": "ἐλάττων δὲ παρὰ"
+    },
+    {
+     "line": 16974,
+     "words": "Haec Rufinus quibusdam detractis"
+    },
+    {
+     "line": 16978,
+     "words": "tam Graece, quam Latine in bonam partem plerasque"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the confessors need a defence of Origen",
+   "ref": "Preface to the confessors",
+   "lines": [
+    14112,
+    14712
+   ],
+   "anchor": {
+    "line": 14445,
+    "words": "qui nec Graecam noverint linguam"
+   },
+   "speaker": "Pamphilus's preface, in the first person plural, to the confessors",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "It describes attacks on Origen and his readers, who are at once branded heretics. Some critics know no Greek or never read him; some former disciples curse him. It explains its method of answering.",
+   "limit": "A defender's picture of his opponents, in Rufinus's Latin. The critics are described in general terms and do not speak for themselves."
+  },
+  {
+   "id": "p2",
+   "label": "Origen's summary of the church's preaching",
+   "ref": "Catalogus ecclesiasticae praedicationis, from On First Principles I",
+   "lines": [
+    14715,
+    15217
+   ],
+   "anchor": {
+    "line": 14761,
+    "words": "servetur vero"
+   },
+   "speaker": "Origen, quoted; then Pamphilus's comment from about line 15121",
+   "questions": [
+    "C6.S4",
+    "C4.S3",
+    "C13.S1",
+    "C5.S2b",
+    "C3.S1"
+   ],
+   "establishes": "Origen lists what apostolic preaching handed down, including free will, judgment, the devil and scripture's hidden sense, and what it left open. Pamphilus says that on open points Origen explores rather than asserts.",
+   "limit": "One teacher's account of church teaching, chosen to defend him and passed through Rufinus's Latin. It is not a creed or a church decision."
+  },
+  {
+   "id": "p3",
+   "label": "Who counts as a heretic",
+   "ref": "Extracts from Origen on Titus",
+   "lines": [
+    15243,
+    15648
+   ],
+   "anchor": {
+    "line": 15249,
+    "words": "qualis sit qui haereticus"
+   },
+   "speaker": "Origen, quoted, with Pamphilus's comments",
+   "questions": [
+    "C6.S5",
+    "C11.S7"
+   ],
+   "establishes": "Origen counts as heretics those who set another God beside the God of the law, naming Marcion, Valentinus and Basilides, and those with false views of Christ or who deny free will.",
+   "limit": "Origen's definition as his defender presents it, in Latin. It shows the standard claimed for him, not one agreed by all churches."
+  },
+  {
+   "id": "p4",
+   "label": "The nine charges, and the Son born of God's substance",
+   "ref": "List of charges and first response",
+   "lines": [
+    17607,
+    18008
+   ],
+   "anchor": {
+    "line": 17619,
+    "words": "Prima illa est, quod"
+   },
+   "speaker": "Pamphilus, listing charges and answering through Origen's words",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "The charges concern the Son, allegory, history, resurrection, punishment and the soul. The first reply offers extracts that the Son is not a creature but shares the Father's substance.",
+   "limit": "The wording on shared substance reaches us through Rufinus, whose fidelity on such points is disputed. Charges are stated by a defender."
+  },
+  {
+   "id": "p5",
+   "label": "Christ had a real body that hungered and ate",
+   "ref": "Response to the fourth charge",
+   "lines": [
+    18378,
+    18693
+   ],
+   "anchor": {
+    "line": 18403,
+    "words": "quod evacuari, et repleri"
+   },
+   "speaker": "Origen, quoted, with a short opening and closing by Pamphilus",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "An extract the edition assigns to Origen on Galatians argues Christ's body was earthly: he hungered, tired, ate, slept, was circumcised and wounded. The Gospel events happened, and also carry a spiritual sense.",
+   "limit": "Origen's argument as selected to answer one charge. It is reasoning from scripture, not a report from witnesses."
+  },
+  {
+   "id": "p6",
+   "label": "The same persons will rise, in a changed body",
+   "ref": "Response to the seventh charge, resurrection",
+   "lines": [
+    19183,
+    19760
+   ],
+   "anchor": {
+    "line": 19300,
+    "words": "eosdem ipsos futuros esse homines dicimus"
+   },
+   "speaker": "Origen, quoted, with Pamphilus's linking comments",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Extracts call it unjust if the body that suffered for Christ went unrewarded. The same people rise, but in a different state; a principle holding the body's substance survives, and through it they rise.",
+   "limit": "Chosen to show Origen did not deny resurrection. It is his explanation in Latin, not a full account of what he taught."
+  },
+  {
+   "id": "p7",
+   "label": "Punishment as a cure by the soul's physician",
+   "ref": "Second response to the seventh charge, chapter VIII",
+   "lines": [
+    20033,
+    20289
+   ],
+   "anchor": {
+    "line": 20138,
+    "words": "medicum nostrum Deum volentem"
+   },
+   "speaker": "Origen, quoted, with Pamphilus's linking comments",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Sins gather like the makings of a fever, and conscience is pierced by their memory. God as physician may use fire on those who lost the soul's health. Pain will then be sharper.",
+   "limit": "Offered to show Origen did not deny punishment. The edition's note shows that On First Principles words the line on fire differently, calling this punishment a help."
+  },
+  {
+   "id": "p8",
+   "label": "Where souls come from, and souls passing between bodies",
+   "ref": "Chapters IX and X",
+   "lines": [
+    20291,
+    21199
+   ],
+   "anchor": {
+    "line": 20661,
+    "words": "quid periculi est alterum"
+   },
+   "speaker": "Pamphilus and quoted Origen on the last two charges",
+   "questions": [
+    "C3.S5",
+    "C6.S5"
+   ],
+   "establishes": "Pamphilus says churchmen disagree about the soul's origin, so differing is not heresy. Extracts then reject the passing of human souls into other bodies or animals.",
+   "limit": "A defender's case, with parts in damaged Greek and a garbled last page. Pamphilus says Origen sometimes argued the opposing side only to test it; a note quotes Jerome, who judged that discussion harshly."
+  }
+ ]
+}

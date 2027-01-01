@@ -1,0 +1,517 @@
+{
+ "schema_version": 1,
+ "work_key": "cyril-alexandria-three-epistles-grc-eng-pusey1872/the-three-epistles-of-cyril-second-and-third-letters-to-nest",
+ "file": "cyril-alexandria_three-epistles-grc-eng_pusey1872.txt",
+ "title": "Three letters of Cyril of Alexandria: two to Nestorius and one to John of Antioch (Pusey, 1872)",
+ "row_ids": [
+  "cyril-alexandria_three-epistles-grc-eng_pusey1872--three-epistles-cyrilline"
+ ],
+ "work_lines": [
+  382,
+  5452
+ ],
+ "in_brief": "Cyril of Alexandria urges Nestorius to confess one Christ and to call the Virgin Mother of God. A further letter from Cyril and his synod warns Nestorius and ends with twelve anathemas. A later letter welcomes peace with John of Antioch. Pusey prints Greek, Latin and English.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book holds Cyril's second and third letters to Nestorius, the third closing with twelve anathemas, and his letter to John of Antioch welcoming restored peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4223,
+     "words": "To the Most Pious and Devout fellow minister NESTORIUS"
+    },
+    {
+     "line": 5007,
+     "words": "have been annexed to this our Letter"
+    },
+    {
+     "line": 5116,
+     "words": "To my Lord, Beloved Brother and Fellow-minister John"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The second letter to Nestorius and the letter to John stand in Cyril's name, though Pusey says the second was also written in synod. The third comes from Cyril and the synod in Alexandria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4227,
+     "words": "Cerrain, as I learn"
+    },
+    {
+     "line": 4450,
+     "words": "fellow minister Nestorius Cyril and"
+    },
+    {
+     "line": 5116,
+     "words": "Fellow-minister John, Cyril"
+    },
+    {
+     "line": 501,
+     "words": "The former Letter to Nestorius as well as the latter was written"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Cyril did not write the confession inside the letter to John. Paul, he says, brought it as John's and his bishops' work. An NPNF editor says Theodoret first drew up the formula, later slightly modified.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5176,
+     "words": "had an irreprehensible confession of the Faith, and affirming that"
+    },
+    {
+     "line": 5177,
+     "words": "this had been composed both by your Holiness"
+    },
+    {
+     "line": 4413,
+     "words": "formula, slightly modified, which Theodoret himself had",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Pusey's 1881 note dates the third letter to 430. A 1925 chronology agrees, placing it before 7 December, and lists the second letter before the Roman council that condemned Nestorius.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5543,
+     "words": "In the final Letter which S. Cyril",
+     "file": "cyril-alexandria_five-tomes-against-nestorius-scholia-christ-is-one_pusey1881.txt"
+    },
+    {
+     "line": 5545,
+     "words": "430 to Nestorius were appended",
+     "file": "cyril-alexandria_five-tomes-against-nestorius-scholia-christ-is-one_pusey1881.txt"
+    },
+    {
+     "line": 750,
+     "words": "and Ad Clericos Con",
+     "file": "nestorius_bazaar-of-heracleides_driver-hodgson1925.txt"
+    },
+    {
+     "line": 818,
+     "words": "Cyril Ad Nestorium ITI (Synodical Letter), with",
+     "file": "nestorius_bazaar-of-heracleides_driver-hodgson1925.txt"
+    },
+    {
+     "line": 820,
+     "words": "December 7 Nestorius receives",
+     "file": "nestorius_bazaar-of-heracleides_driver-hodgson1925.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The NPNF Theodoret volume puts the formal peace that the letter to John welcomes in 433. Hefele reports Tillemont's view that the union was probably concluded in March 433.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 4410,
+     "words": "In 433 formal",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 2152,
+     "words": "Peace between Cyril and the",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 7587,
+     "words": "probably concluded in March 433",
+     "file": "hefele_history-of-the-councils-v3-431-451_clark1883.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In the second letter Cyril says some are slandering him to Nestorius. He urges care in teaching the people, since a multitude has been offended.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4227,
+     "words": "Cerrain, as I learn, are babbling"
+    },
+    {
+     "line": 4267,
+     "words": "the multitude of those grieved be so great"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The third letter is a further warning: Nestorius must give up his teaching within the term set in Celestine of Rome's letters, or have no place among the bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4519,
+     "words": "we do testify to thee in this third Letter too"
+    },
+    {
+     "line": 4525,
+     "words": "not so, aceerdineto_the-ordinance"
+    },
+    {
+     "line": 4527,
+     "words": "know that thou"
+    },
+    {
+     "line": 1460,
+     "words": "κατὰ τὴν ὁρισθεῖσαν προθεσμίαν"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is Cyril's side of a live quarrel. He urges one Christ and the title Mother of God, calls Nestorius's teaching a strange heresy, and says Rome's synod and his own have approved his letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4465,
+     "words": "and strange heresy among the people"
+    },
+    {
+     "line": 4559,
+     "words": "all of us have consented to the Letters"
+    },
+    {
+     "line": 4415,
+     "words": "were they bold to call the holy Virgin Mother of God"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The third letter quotes statements, which Pusey's summary assigns to Nestorius, in order to reject them, such as revering the thing worn for the wearer's sake.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4728,
+     "words": "And we refuse to say of Christ"
+    },
+    {
+     "line": 4439,
+     "words": "adding to this the denial of what it is not, citing by word"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The letters are printed in Greek, with Latin versions and an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc (mixed: Greek text with facing English translation"
+    },
+    {
+     "line": 565,
+     "words": "The Latin version of the two former Epistles"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Pusey edited the Greek from several manuscripts, using also a Syriac version (seventh-century manuscript) for the letter to John. He says the Latin of the Nestorius letters is believed to be Marius Mercator's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 515,
+     "words": "collated for this edition by the"
+    },
+    {
+     "line": 560,
+     "words": "early and very literal version"
+    },
+    {
+     "line": 3246,
+     "words": "versio Syriaca in Mus. Brit. Cod. add. 14557"
+    },
+    {
+     "line": 565,
+     "words": "The Latin version of the two former Epistles"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This file is raw scan: Greek and English are often damaged, and a reader's scribbles intrude. After Cyril's text comes a different book, Delitzsch's Latin study of the Psalms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4525,
+     "words": "not so, aceerdineto_the-ordinance"
+    },
+    {
+     "line": 5538,
+     "words": "PSALMOSeILLUSTRANDOS"
+    },
+    {
+     "line": 5559,
+     "words": "FRANCISCUS DELITZSCH"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Pusey reports that the second letter to Nestorius was read and approved at Ephesus, and that it and the letter to John were read with approval at Chalcedon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 452,
+     "words": "The former of the two Letters to Nestorius was read"
+    },
+    {
+     "line": 456,
+     "words": "the last Letter of S. Cyril and the"
+    },
+    {
+     "line": 465,
+     "words": "the former Epistle to Nestorius, and"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Pusey says Ephesus approved the third letter. The NPNF editor says this has been disputed, since the surviving Acts record no acceptance, though he reports arguments that it happened.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 456,
+     "words": "the last Letter of S. Cyril and the"
+    },
+    {
+     "line": 15871,
+     "words": "learned as to whether St. Cyril",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    },
+    {
+     "line": 15897,
+     "words": "do not recite",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Pusey's 1881 note says John of Antioch and his bishops misunderstood the twelve anathemas, thinking they contained the error of Apollinaris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5550,
+     "words": "tioch,  and  his  suffragans  in  Cilicia",
+     "file": "cyril-alexandria_five-tomes-against-nestorius-scholia-christ-is-one_pusey1881.txt"
+    },
+    {
+     "line": 5552,
+     "words": "that they contained Apollinarian error",
+     "file": "cyril-alexandria_five-tomes-against-nestorius-scholia-christ-is-one_pusey1881.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "audience",
+   "statement": "Two letters are addressed to Nestorius, called a fellow minister; the third to John of Antioch, called brother and fellow minister.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4223,
+     "words": "To the Most Pious and Devout fellow minister NESTORIUS"
+    },
+    {
+     "line": 5116,
+     "words": "To my Lord, Beloved Brother and Fellow-minister John"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the second letter to Nestorius and the letter to John were written: Pusey's preface, lines 444-592, and both English letters, lines 4223-4429 and 5100-5452"
+  },
+  {
+   "field": "date",
+   "looked_in": "a firm year for the second letter to Nestorius: preface, lines 444-592; English text, lines 4223-4429; Greek heading, line 693, month and indiction only; the 1925 Nestorius chronology, lines 700-800, whose date column is detached in the scan"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "One Christ, God made flesh, and Mary Mother of God",
+   "ref": "Second letter to Nestorius",
+   "lines": [
+    4208,
+    4429
+   ],
+   "anchor": {
+    "line": 4413,
+    "words": "This does the declaration of the exact Faith"
+   },
+   "speaker": "Cyril, writing to Nestorius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The Word united flesh and soul to himself; the one Christ was born, suffered and rose in that flesh; so the Virgin is called Mother of God.",
+   "limit": "Cyril's case against Nestorius, who is not heard here. The heading summary at the start is the editor's, not Cyril's."
+  },
+  {
+   "id": "p2",
+   "label": "A final warning, with Rome and Alexandria agreed",
+   "ref": "Third letter to Nestorius, opening",
+   "lines": [
+    4450,
+    4567
+   ],
+   "anchor": {
+    "line": 4516,
+    "words": "Lo then together with the holy Synod"
+   },
+   "speaker": "Cyril and the synod in Alexandria",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "Silence is no longer possible; Nestorius must abandon his teaching, anathematize it in writing and on oath, and hold what the writers hold.",
+   "limit": "An ultimatum from one party, naming Rome's synod as its partner. It does not show how Nestorius or others answered.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p3",
+   "label": "The Eucharist as the Word's own life-giving flesh",
+   "ref": "Third letter to Nestorius, on the Unbloody Service",
+   "lines": [
+    4769,
+    4815
+   ],
+   "anchor": {
+    "line": 4803,
+    "words": "tendered partakers of the Holy Flesh"
+   },
+   "speaker": "Cyril and the synod in Alexandria",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The writers say they receive in the churches not common flesh, nor a sanctified man's, but the Word's own flesh, which gives life.",
+   "limit": "One Alexandrian synod's account, argued as part of a dispute about Christ. It is not a description of the whole rite."
+  },
+  {
+   "id": "p4",
+   "label": "All the Gospel sayings belong to one Christ",
+   "ref": "Third letter to Nestorius, on the words of the Saviour",
+   "lines": [
+    4817,
+    5004
+   ],
+   "anchor": {
+    "line": 4817,
+    "words": "And the words of our Saviour in the Gospels we apportion neither"
+   },
+   "speaker": "Cyril and the synod in Alexandria",
+   "questions": [
+    "C1.S2",
+    "C1.S3"
+   ],
+   "establishes": "Both the divine and the human sayings are said by one; he offered his own body for us and not for himself, being without sin; the Virgin is Mother of God.",
+   "limit": "A rule of reading set against Nestorius. The English footnotes and page headings are the editor's, not the letter's."
+  },
+  {
+   "id": "p5",
+   "label": "The twelve anathemas",
+   "ref": "Third letter to Nestorius, anathemas 1-12",
+   "lines": [
+    5005,
+    5093
+   ],
+   "anchor": {
+    "line": 5009,
+    "words": "1. If any one confess not that Emmanuel"
+   },
+   "speaker": "Cyril and the synod in Alexandria",
+   "questions": [
+    "C6.S5",
+    "C1.S2"
+   ],
+   "establishes": "Twelve condemnations of positions on Mary, the union in Christ, his worship, the Spirit, his priesthood, his life-giving flesh and his suffering.",
+   "limit": "Terms put to Nestorius by one side; John of Antioch's party objected to them. Whether Ephesus formally approved them is disputed."
+  },
+  {
+   "id": "p6",
+   "label": "Peace restored and the Easterners' confession",
+   "ref": "Letter to John of Antioch, first part",
+   "lines": [
+    5116,
+    5235
+   ],
+   "anchor": {
+    "line": 5211,
+    "words": "We confess therefore our Lord Jesus Christ"
+   },
+   "speaker": "Cyril; the quoted confession is from John and his bishops",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Cyril welcomes Paul's embassy, says the emperors called them to peace, and accepts a confession of two natures, one Christ, and Mary Mother of God.",
+   "limit": "Cyril's telling of the settlement. The quoted confession, with its two natures, is the Easterners' wording, though Cyril says he and his churches think the same."
+  },
+  {
+   "id": "p7",
+   "label": "Cyril answers charges about Christ's body and suffering",
+   "ref": "Letter to John of Antioch, second part",
+   "lines": [
+    5235,
+    5452
+   ],
+   "anchor": {
+    "line": 5321,
+    "words": "But them that say there was a mixture or confusion"
+   },
+   "speaker": "Cyril, writing to John",
+   "questions": [
+    "C1.S2",
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "He denies that Christ's body came from heaven or that Godhead and flesh were mixed, claims to follow the Fathers, above all Athanasius, and allows no word of the Nicene Creed to be changed.",
+   "limit": "Cyril's self-defence against people he calls fault-finders. His report of garbled copies of Athanasius's letter is his own claim."
+  }
+ ]
+}

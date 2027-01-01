@@ -1,0 +1,19 @@
+{"file":"paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt","sha256":"7910b724780e5132f92ea38e36a8644aded24e71949c3210b78298c592f5d629","extractor":"1.0","language":["fra","grc"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":229712,"covered":0.994,"families":{"book":{"n":4,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":46738,"ok":true},"chapter":{"n":12,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":17569,"ok":true}},"contents_lines":[[2732,2737],[14583,16677],[28241,32676],[32593,32840],[32599,32614],[32645,32747],[32648,32691],[32682,32965],[32737,32753],[32763,32775],[32766,32781],[32846,32897]]},"sections":[
+["preface",1,"AVANT-PROPOS",53,292,1268,1,"053db8ca13bf"],
+["book1",1,"LIVRE I / LES SOURCES DE L’HISTOIRE DE / PAUL DE SAMOSATE",295,6248,46738,0,"9a6e4b1f690d"],
+["book1/chapter1",2,"CHAPITRE I / LES SOURCES AUTHENTIQUES",302,2723,18670,0,"6f8f67355563"],
+["book1/chapter2",2,"CHAPITRE II / DOCUMENTS APOCRYPHES OU SUSPECTS",2726,6248,28058,0,"0d2eeb8f8634"],
+["book2",1,"LIVRE II / L’HISTOIRE DE PAUL DE SAMOSATE",6251,15640,76948,0,"58214648aeba"],
+["book2/chapter1",2,"CHAPITRE I / LE MILIEU ANTIOCHIEN",6260,8151,15167,0,"2e7e3646a8af"],
+["book2/chapter2",2,"CHAPITRE II / LES DÉBUTS DE PAUL DE SAMOSATE",8154,10398,18455,0,"b3acc097264d"],
+["book2/chapter3",2,"CHAPITRE III / LES CONCILES D’ANTIOCHE",10401,12383,16358,0,"0eddb2a155c4"],
+["book2/chapter4",2,"CHAPITRE IV / LES DISCUSSIONS CONCILIAIRES / LA QUESTION DU CONSUBSTANTIEL",12386,14469,17569,0,"3fb05fa7dadf"],
+["book2/chapter5",2,"CHAPITRE V / APRES LE CONCILE",14472,15640,9388,0,"0f9868cc3e64"],
+["book3",1,"LIVRE III / LA DOCTRINE DE PAUL DE SAMOSATE",15643,20798,34689,0,"1072e5c09d5c"],
+["book3/chapter1",2,"CHAPITRE I / LES FRAGMENTS DE PAUL DE SAMOSATE",15652,18985,20530,0,"752abef727f6"],
+["book3/chapter2",2,"CHAPITRE II / LA THEOLOGIE DE PAUL DE SAMOSTAE",18988,20798,14148,0,"7b712aa35d9f"],
+["book4",1,"LIVRE IV / LES SURVIVANCES DU SAMOSATENISME",20801,33186,69997,0,"1c5566baf9ef"],
+["book4/chapter1",2,"CHAPITRE I / LES PAULINIENS",20807,23078,17860,0,"ac7c62ebfac3"],
+["book4/chapter2",2,"CHAPITRE II / LE NESTORIANISME ET PAUL DE SAMOSATE",23081,25321,17471,0,"51b31df7c8e4"],
+["book4/chapter3",2,"CHAPITRE III / LE SOUVENIR DE PAUL DE SAMOSATE DANS LES / TEMPS MODERNES",25324,33186,34660,0,"ec8439e5a07f"]
+]}

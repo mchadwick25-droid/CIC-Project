@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "work_key": "nejedly-prameny-k-synodam-strany-prazske-a-taborsk/prameny-k-synod-m-strany-pra-sk-a-t-borsk-sources-for-the-sy",
+ "file": "nejedly_prameny-k-synodam-strany-prazske-a-taborske-ces_1900.txt",
+ "title": "Taborite priests' answers from the synod disputes of 1443-1444 (in Nejedlý's sources)",
+ "row_ids": [
+  "nejedly_prameny-k-synodam-strany-prazske-a-taborske-ces_1900--prameny-k-synodam-strany-prazske-a-taborske-sources-for-the"
+ ],
+ "work_lines": [
+  2228,
+  5576
+ ],
+ "in_brief": "Czech and Latin papers from the quarrel of 1443-1444 between the Taborite priests and the Prague masters, mainly over Christ's presence in the sacrament. The priests answer reports, confess their faith and lodge complaints. A later Brethren work, printed among them, mixes in other voices.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The Taborite pieces here include a Czech reply to reports about them (no. XXI), a Czech statement of faith on the sacrament (XXV) and Latin complaints against Prague masters (XXVI).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2230,
+     "words": "Kněží Táborští odpírají zprávám o nich po zemi"
+    },
+    {
+     "line": 4930,
+     "words": "Viera knézi Táborských o velebné svátosti oltářnie"
+    },
+    {
+     "line": 5216,
+     "words": "Sic actum est in Montibus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "No. XXI speaks for the Taborite priests but says one of them alone wrote the attacked treatises. A footnote identifies him as Mikuláš Biskupec of Pelhřimov.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2325,
+     "words": "neb jedna osoba z knězi těch, ta toliko jest ty traktáty psala"
+    },
+    {
+     "line": 2358,
+     "words": "Mikuláš Biskupec z Pelbrimova"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "No. XXV is written in the first person plural, as the confession of the Taborite priests on the sacrament of the altar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4933,
+     "words": "my kněží Táborští, nechtiece v zlém domnění lidu"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Nejedlý dates no. XXI to August 1443, and nos. XXV and XXVI to January 1444.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 967,
+     "words": "Odpis kněží Táborských na předešlé žaloby"
+    },
+    {
+     "line": 1064,
+     "words": "XXV. 1444, Jan. Víra kněží Táborských"
+    },
+    {
+     "line": 1072,
+     "words": "XXVI. 1444., Jan. Žaloby kněží Táborských"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "No. XXI answers accounts that opponents were circulating about the disputes at the Kutná Hora meeting, so that one side would not be condemned unheard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2235,
+     "words": "nepřietelé a protivníci kněží"
+    },
+    {
+     "line": 2265,
+     "words": "Aby však pravda v tom lépe a pravějie poznána byla"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "No. XXV says the priests confess their faith openly so as not to remain under evil suspicion among the people of the kingdom, and asks the opposing side to do the same.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4933,
+     "words": "my kněží Táborští, nechtiece v zlém domnění lidu"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "No. XXI is addressed to whoever will see or hear it. Nejedlý says no. XXV was submitted to the land diet in Prague.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2310,
+     "words": "buď všem známo, ktož toto písmo uzřie neb uslyšie"
+    },
+    {
+     "line": 1064,
+     "words": "XXV. 1444, Jan. Víra kněží Táborských, podaná sněmu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "These papers give one side of a dispute, chiefly over Christ's presence in the sacrament, with Jan of Rokycany and Jan Příbram. Nejedlý reports that the land diet condemned the Taborites on 31 January 1444.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 669,
+     "words": "spor vznesen na sněm pražský: ten 31. ledna 1444"
+    },
+    {
+     "line": 664,
+     "words": "cana s Tábory"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Nos. XXI and XXV are in fifteenth-century Czech; the complaints in no. XXVI are mainly in Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2235,
+     "words": "nepřietelé a protivníci kněží"
+    },
+    {
+     "line": 1067,
+     "words": "Zde vydávám český text traktátu"
+    },
+    {
+     "line": 5216,
+     "words": "Sic actum est in Montibus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Nejedlý says the Czech text of no. XXV survives only in a Wrocław university manuscript, while Höfler had printed a Latin text in the Taborite chronicle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1065,
+     "words": "Latinský text vydal v Chronicon Taboritarum"
+    },
+    {
+     "line": 1067,
+     "words": "Zde vydávám český text traktátu"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "No. XXIII is a Brethren writer's work of 1524. Nejedlý says Lukáš gives Rokycana's paragraphs, the Taborite reply, then his own judgement. Those judgements are not Taborite statements.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1022,
+     "words": "Spis ten se v původním znění nezachoval"
+    },
+    {
+     "line": 1025,
+     "words": "odpor Táborů, na konec"
+    },
+    {
+     "line": 1030,
+     "words": "otiskuju zde celý Trialog v plném"
+    },
+    {
+     "line": 1037,
+     "words": "Lukáš spis svůj skončil"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "No. XXI quotes each of the opponents' charges before answering it. The quoted charge must not be read as the Taborites' own view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2270,
+     "words": "Ti tehdy nadepsaní protivníci na počátku píši"
+    },
+    {
+     "line": 2318,
+     "words": "Druhé protivníci píší"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "No. XXV argues from the Gospels and Paul and from church writers, among them Jerome, Bernard, Ambrose, John Chrysostom and Dionysius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4952,
+     "words": "Ježíš vzal jest chléb a dobrořečil i lámal"
+    },
+    {
+     "line": 4955,
+     "words": "neb píše S. Jeroným"
+    },
+    {
+     "line": 5002,
+     "words": "Neb píše S. Ambrož"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Nejedlý's Prague edition of 1900 does not reprint the long Latin Taborite defence (XXIV) or the reply to the diet's verdict (XXVIII); it refers readers to Höfler.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4917,
+     "words": "XXIV. Spis Jcněší Táborských podaný sněmu"
+    },
+    {
+     "line": 6088,
+     "words": "XXVIII. Odpověd Táborů, na rozsudek sněmu"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Nejedlý prints no. XXI from a Wrocław manuscript, with one paragraph supplied from a later Herrnhut copy. He rejects Palacký's view that it was the text put to the diet in January 1444.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 971,
+     "words": "pokládal jej však za původní text"
+    },
+    {
+     "line": 983,
+     "words": "zjistil jsem v archive Ochranovském"
+    },
+    {
+     "line": 2850,
+     "words": "Celý odstavec tento"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "No. XXVI prints only a selection of the complaints. In its part C, Rokycana's own answers and quotations from Hus stand beside the charges, so check who speaks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1103,
+     "words": "otiskuju jen začátek"
+    },
+    {
+     "line": 1101,
+     "words": "Rokycana sám přidává tu odpovědi"
+    },
+    {
+     "line": 5472,
+     "words": "Sed circa Montes noluit respondere"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Taborite priests state what they hold about Christ in the sacrament",
+   "ref": "No. XXI, opening and first article",
+   "lines": [
+    2228,
+    2316
+   ],
+   "anchor": {
+    "line": 2312,
+    "words": "věříme, věřili srae i věřiti mieníme"
+   },
+   "speaker": "Taborite priests, quoting and answering their opponents",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "They accept the first half of the Prague formula, hold back on the second until proved, and say the body born of Mary is there sacramentally, spiritually, powerfully and truly.",
+   "limit": "A self-defence by one party in August 1443, by the editor's date. Its account of the opponents and of the council is partisan."
+  },
+  {
+   "id": "p2",
+   "label": "Whether Christ in the sacrament is to be worshipped as God",
+   "ref": "No. XXI, second article",
+   "lines": [
+    2318,
+    2378
+   ],
+   "anchor": {
+    "line": 2329,
+    "words": "Než aby lidé z toho sobě nebrali"
+   },
+   "speaker": "Taborite priests, defending one of their number",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "They separate worship due to Christ's divine person, which they say Christians should give in the sacrament, from the lesser honour due to his created body.",
+   "limit": "Explains one priest's disputed wording. The footnote's references and variants are the editor's, not the Taborites'."
+  },
+  {
+   "id": "p3",
+   "label": "Eating and drinking, not keeping and displaying the sacrament",
+   "ref": "No. XXI, fourth article",
+   "lines": [
+    2438,
+    2474
+   ],
+   "anchor": {
+    "line": 2453,
+    "words": "že zostavovati svátost do"
+   },
+   "speaker": "Taborite priests, with one member's statement",
+   "questions": [
+    "C7.S2",
+    "C7.S8"
+   ],
+   "establishes": "They say the sacrament is to be held in due honour and eaten and drunk devoutly; one of them says keeping it overnight and showing it for worship was not the early church's custom.",
+   "limit": "The claim about the early church is that priest's argument, resting on the writers he names. It is not independent evidence of early practice."
+  },
+  {
+   "id": "p4",
+   "label": "The priests offer to be corrected if proved wrong",
+   "ref": "No. XXI, closing",
+   "lines": [
+    2876,
+    2881
+   ],
+   "anchor": {
+    "line": 2876,
+    "words": "Při těch všech věcech kněžie Táborští"
+   },
+   "speaker": "Taborite priests together",
+   "questions": [],
+   "establishes": "They declare they will correct anything they said or wrote that is shown to be against the faith and the holy gospel.",
+   "limit": "A closing declaration in a polemical paper. It states a condition for submission, not that any point was conceded."
+  },
+  {
+   "id": "p5",
+   "label": "Confession of faith on bread, wine and Christ's presence",
+   "ref": "No. XXV, first three articles",
+   "lines": [
+    4925,
+    5072
+   ],
+   "anchor": {
+    "line": 4945,
+    "words": "Najprv věříme, že chléb a víno"
+   },
+   "speaker": "Taborite priests",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "By the words' power the bread and wine are Christ's true body and blood, yet the sacrament's matter stays bread and wine. He is there sacramentally, spiritually, powerfully and truly, not in fleshly being.",
+   "limit": "A statement put to a diet under accusation. Where it describes the opponents' teaching, it is the Taborites' account of it."
+  },
+  {
+   "id": "p6",
+   "label": "Both kinds for all the baptised, infants included",
+   "ref": "No. XXV, fourth article",
+   "lines": [
+    5074,
+    5122
+   ],
+   "anchor": {
+    "line": 5074,
+    "words": "Čtvrté věříme a držíme, že přijímánie"
+   },
+   "speaker": "Taborite priests",
+   "questions": [
+    "C7.S2",
+    "C7.S8"
+   ],
+   "establishes": "They hold that Christ commanded both kinds for all the baptised able to receive, and that the early church kept this. They will give it to small children even at the cost of death.",
+   "limit": "The Taborite priests' position and their reading of the Gospels and early custom. The sidenote on Příbram is a marginal note, not the confession."
+  },
+  {
+   "id": "p7",
+   "label": "Honour due to Christ in the sacrament, and its limit",
+   "ref": "No. XXV, fifth article and close",
+   "lines": [
+    5124,
+    5207
+   ],
+   "anchor": {
+    "line": 5124,
+    "words": "Páté věříme, že osoba božská a tak Kristus"
+   },
+   "speaker": "Taborite priests",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "They say the divine person of Christ is to be honoured as God in the sacrament, being everywhere present, but his natural body as distinct from the godhead is due a lower honour.",
+   "limit": "Scholastic argument from the confession of one party; it cites church writers and glosses on canon law in support."
+  },
+  {
+   "id": "p8",
+   "label": "Complaint that Rokycana used secular power to summon priests",
+   "ref": "No. XXVI, complaints against Rokycana, first article",
+   "lines": [
+    5429,
+    5455
+   ],
+   "anchor": {
+    "line": 5433,
+    "words": "citauit et citari fecit"
+   },
+   "speaker": "Taborite priests, as complainants (Latin)",
+   "questions": [
+    "C9.S5",
+    "C6.S3"
+   ],
+   "establishes": "The Taborite side charges that Rokycana, backed by secular lords, summoned people not under his jurisdiction. Church causes, they argue, should be settled by spiritual men, as in the apostles' councils.",
+   "limit": "An accusation by opponents, not a finding. The editor prints only the beginning of this set of complaints."
+  }
+ ]
+}

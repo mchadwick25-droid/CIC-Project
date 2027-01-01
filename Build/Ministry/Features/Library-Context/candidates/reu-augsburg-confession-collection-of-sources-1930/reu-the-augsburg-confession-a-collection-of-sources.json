@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "reu-augsburg-confession-collection-of-sources-1930/reu-the-augsburg-confession-a-collection-of-sources",
+ "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+ "title": "The Augsburg Confession: a collection of sources, with a historical introduction (M. Reu, 1930)",
+ "row_ids": [
+  "reu_augsburg-confession-collection-of-sources_1930--reu-the-augsburg-confession-a-collection-of-sources"
+ ],
+ "work_lines": [
+  197,
+  44161
+ ],
+ "in_brief": "A 1930 source book by the Lutheran professor M. Reu: his history of the Augsburg Confession, then documents on its background, text, defence and spread, including opponents' replies. Most are in English. The parallel forms of the Confession itself are in German.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "M. Reu, a theology professor at Wartburg Seminary in Dubuque, wrote the historical introduction and gathered the sources. The scan misprints his name on the title page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 403,
+     "words": "M. REU. Wartburg Seminary, December 15, 1930."
+    },
+    {
+     "line": 215,
+     "words": "Professor of Theology"
+    },
+    {
+     "line": 253,
+     "words": "The collection of sources is designed to bring together"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Several translators made the English. Reu names Mattes, Bodensieck, Hertel and Kracher, and says H. E. Jacobs allowed use of his translations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 338,
+     "words": "My good friend the Rev. Dr. J. C. Mattes"
+    },
+    {
+     "line": 355,
+     "words": "Besides them my former pupil"
+    },
+    {
+     "line": 361,
+     "words": "I have still to express my gratitude"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Reu signed the preface on December 15, 1930. The documents themselves are much older, chiefly from the years around the Diet of Augsburg.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 403,
+     "words": "M. REU. Wartburg Seminary, December 15, 1930."
+    },
+    {
+     "line": 577,
+     "words": "The Oldest Form of the Confession, May 31, 1530"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Reu says that even publications of the Jubilee year showed ignorance of recent research, so he resolved late in 1930 to prepare this book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "As a lack of acquaintance with the latest investigations"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a historical introduction in three chapters, followed by a numbered collection of source documents on the Confession's background, text, defence and influence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "title of “New Studies in the Augsburg Confession.” The three"
+    },
+    {
+     "line": 253,
+     "words": "The collection of sources is designed to bring together"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Reu offers the book to his own Church, the Lutheran Church, hoping for readers still warm with love for the Augsburg Confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "attempt the preparation of a volume that would provide our"
+    },
+    {
+     "line": 399,
+     "words": "And now I offer this work to the Church"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Reu writes as a committed Lutheran: in the Mainz copy behind the Book of Concord's German text he sees nothing but a merciful guidance of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "attempt the preparation of a volume that would provide our"
+    },
+    {
+     "line": 7128,
+     "words": "but a merciful guidance of God"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Most documents appear in English from German or Latin originals. The four parallel forms of the Augsburg Confession are printed in German, the June 25 form in antiquated spelling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "Almost all of these documents were available in German or"
+    },
+    {
+     "line": 291,
+     "words": "All four have been printed in German"
+    },
+    {
+     "line": 295,
+     "words": "slightly modernized form, but the text of June 25th"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Reu says the Latin and German originals handed to the Emperor have not been recovered and are probably lost; the text is known through copies.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6791,
+     "words": "The two original manuscripts containing the Latin and the"
+    },
+    {
+     "line": 6793,
+     "words": "They probably are lost"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Reu warns that punctuation and capital letters have errors, because the printer was closing and proof reading was done in undue haste.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "The reader will find some inaccuracies in punctuation and"
+    },
+    {
+     "line": 396,
+     "words": "printery was ordered to close on December 31"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Not every document is given whole: parts of the 1528 Instruction for the Visitors are only summarised, in the book's own words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11669,
+     "words": "Concerning the Ten Commandments. In this section directions are given"
+    },
+    {
+     "line": 11680,
+     "words": "Concerning true Christian Prayer. A long section tells how men"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The book also prints the other side, including a legate's advice to the Emperor, the draft and final Catholic Confutation, and the Diet's Recess.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31440,
+     "words": "41. THE REPRESENTATIONS OF THE LEGATE,"
+    },
+    {
+     "line": 32576,
+     "words": "45. FIRST DRAFT OF THE CONFUTATION"
+    },
+    {
+     "line": 33680,
+     "words": "48. CONFUTATIO PONTIFICIA, AUGUST 3, 1530"
+    },
+    {
+     "line": 35747,
+     "words": "51. THE RECESS OF AUGSBURG"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the 1930 printing by Wartburg Publishing House, Chicago. The held file is scanned text, and its page headings and columns interrupt the reading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "A Collection of Sources with an Historical Introduction"
+    },
+    {
+     "line": 220,
+     "words": "Wartburg Publishing House"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Reu takes the Mainz manuscript to be an exact copy of the lost German original of June 25, 1530, relying on proof Ficker published that same year.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6783,
+     "words": "exact reproduction of the lost German edition of June 25"
+    },
+    {
+     "line": 6883,
+     "words": "we know that the Mainz manuscript is a true copy of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Reu says Melanchthon's official 1531 edition already made extensive unauthorised changes, and that the altered edition of 1540, the Variata, included changes touching doctrine.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6898,
+     "words": "that Melanchthon made some very extensive, unauthorized changes"
+    },
+    {
+     "line": 6936,
+     "words": "real changes or modifications which are of a dogmatic nature"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a place of writing for the whole book: title page and preface, lines 195-405"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Visitors: preach repentance along with faith",
+   "ref": "No. 1, Instruction for the Visitors, 1528, Concerning Doctrine",
+   "lines": [
+    11590,
+    11668
+   ],
+   "anchor": {
+    "line": 11606,
+    "words": "Concerning Doctrine. Among other things we find that the chief"
+   },
+   "speaker": "The visitation commissioners, instructing Saxon pastors",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Pastors must preach repentance as well as forgiveness, since forgiveness preached alone makes people secure; faith in Christ justifies.",
+   "limit": "One territory's instruction to its pastors in 1528, two years before the Confession. It shows what was ordered, not what was preached."
+  },
+  {
+   "id": "p2",
+   "label": "Visitors: the Lord's Supper, both kinds, and who may receive",
+   "ref": "No. 1, Instruction for the Visitors, Body and Blood",
+   "lines": [
+    11728,
+    11869
+   ],
+   "anchor": {
+    "line": 11732,
+    "words": "First; That they believe that in the bread the true Body of Christ"
+   },
+   "speaker": "The visitation commissioners, instructing Saxon pastors",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "They teach Christ's true body and blood are present, order both kinds preached without coercion, and bar open sinners and the unexamined.",
+   "limit": "An official 1528 instruction for Electoral Saxony. Part of the section on giving one kind to the weak is only summarised."
+  },
+  {
+   "id": "p3",
+   "label": "The Lutheran estates offer their Confession and appeal to a council",
+   "ref": "No. 36, Brueck's Preface, June 23, 1530",
+   "lines": [
+    19688,
+    19838
+   ],
+   "anchor": {
+    "line": 19736,
+    "words": "offer, in this matter of religion, the Confession of our preachers"
+   },
+   "speaker": "The undersigned Electors and Princes to the Emperor, in the preface headed as Brueck's",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "They offer to confer in charity and, failing agreement, to defend their cause in a free general Christian council, keeping their earlier appeal.",
+   "limit": "A formal diplomatic text addressed to the Emperor. It states the signers' position, not the other estates'."
+  },
+  {
+   "id": "p4",
+   "label": "Protest at Speyer: each must answer to God himself",
+   "ref": "Protestation of the Evangelical Minority, April 19, 1529",
+   "lines": [
+    40808,
+    40950
+   ],
+   "anchor": {
+    "line": 40940,
+    "words": "the glory of God and the salvation of our souls, every man must"
+   },
+   "speaker": "The Evangelical minority at the Diet of Speyer",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "They refuse to accept a majority annulling a unanimous decree, since in matters of salvation each must answer to God himself.",
+   "limit": "A protest by one party at one Diet, argued partly from law. It is not a general statement of religious freedom for all."
+  },
+  {
+   "id": "p5",
+   "label": "Luther: the Emperor cannot judge against Scripture",
+   "ref": "No. 47, Luther to Elector John, July 9, 1530",
+   "lines": [
+    33487,
+    33606
+   ],
+   "anchor": {
+    "line": 33491,
+    "words": "Luther’s Letter to the Elector John, of Saxony"
+   },
+   "speaker": "Martin Luther, writing to Elector John of Saxony",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Luther advises that the Emperor may be accepted as judge only with the reservation that he pass no judgment against clear Scripture.",
+   "limit": "Private advice from Luther to his prince during the Diet. It is counsel, not the Elector's decision."
+  },
+  {
+   "id": "p6",
+   "label": "The Catholic reply on original sin, faith and works",
+   "ref": "No. 48, Confutatio Pontificia, Articles II to VI",
+   "lines": [
+    33744,
+    33926
+   ],
+   "anchor": {
+    "line": 33861,
+    "words": "To Article VI. Their Confession in the sixth article"
+   },
+   "speaker": "The reply given in the Emperor's name to the Lutheran estates",
+   "questions": [
+    "C4.S1",
+    "C4.S2"
+   ],
+   "establishes": "It accepts original sin as damning those not reborn, rejects parts of the Lutheran definition, defends merit by grace, and denies justification by faith alone.",
+   "limit": "The opposing side's official answer, in Jacobs's translation; Reu calls it an imperial decision. It reports Lutheran teaching in order to judge it."
+  },
+  {
+   "id": "p7",
+   "label": "The Recess: a deadline, a print ban, Anabaptists",
+   "ref": "No. 51, Recess of Augsburg, September 22, 1530",
+   "lines": [
+    35747,
+    35884
+   ],
+   "anchor": {
+    "line": 35751,
+    "words": "WHEREAS His Imperial Majesty has convoked"
+   },
+   "speaker": "The Diet's decree, in the Emperor's name",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "It declares the Lutheran confession refuted, gives them until April 15 to decide on conforming in disputed articles, meanwhile bans new religious books in their lands, and demands joint action against Anabaptists.",
+   "limit": "The Emperor's and majority's side. It records what was commanded, not whether it was obeyed. Reu reports that the Lutheran estates protested at once against the claim that they had been refuted."
+  },
+  {
+   "id": "p8",
+   "label": "Reu on the changing texts of the Confession",
+   "ref": "Historical Introduction, chapter 3, the editions",
+   "lines": [
+    6737,
+    6912
+   ],
+   "anchor": {
+    "line": 6737,
+    "words": "But which form of the Augsburg Confession was"
+   },
+   "speaker": "M. Reu, the editor",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Reu says the originals are probably lost, unauthorised printings appeared, and Melanchthon's official edition differs, in places greatly, from the text presented.",
+   "limit": "A 1930 scholar's account, relying on research of that date and on named German scholars. Later findings are outside it."
+  }
+ ]
+}

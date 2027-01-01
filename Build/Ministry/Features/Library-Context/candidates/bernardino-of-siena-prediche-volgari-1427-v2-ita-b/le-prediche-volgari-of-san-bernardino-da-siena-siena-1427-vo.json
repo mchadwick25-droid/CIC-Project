@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "bernardino-of-siena-prediche-volgari-1427-v2-ita-b/le-prediche-volgari-of-san-bernardino-da-siena-siena-1427-vo",
+ "file": "bernardino-of-siena_prediche-volgari-1427-v2-ita_banchi1884.txt",
+ "title": "Bernardino of Siena's vernacular sermons at Siena, 1427, volume 2 (sermons 16 to 30)",
+ "row_ids": [
+  "bernardino-of-siena_prediche-volgari-1427-v2-ita_banchi1884--le-prediche-volgari-of-san-bernardino-da-siena-siena-1427"
+ ],
+ "work_lines": [
+  72,
+  21063
+ ],
+ "in_brief": "Sermons sixteen to thirty of Bernardino's 1427 preaching in Siena's main square, in Italian, as a listener took them down. They cover love of neighbour, party strife, government and justice, marriage, widows, prayer and the Virgin Mary, and he often speaks straight to the crowd.",
+ "claims": [
+  {
+   "id": "c11",
+   "field": "authorship",
+   "statement": "The title page gives these as the vernacular sermons of Saint Bernardino of Siena.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "LE PREDICHE VOLGARI"
+    },
+    {
+     "line": 36,
+     "words": "SAN BERNARDINO"
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This volume holds sermons sixteen to thirty of Bernardino's cycle preached in the Piazza del Campo at Siena in 1427, in Italian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "NELLA PIAZZA DEL CAMPO"
+    },
+    {
+     "line": 21064,
+     "words": "INDICE DEI SECONDO VOLUME"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The prologue in the first volume says a cloth shearer, Benedetto di maestro Bartolomeo, wrote the sermons on wax tablets as Bernardino preached, then copied them onto paper.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1251,
+     "words": "uno che si chiamò Benedetto di maestro Bartolomeo",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt"
+    },
+    {
+     "line": 1263,
+     "words": "scriveva in tavole di cera collo stile",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The cycle belongs to 1427. The first volume says it began on 15 August; an editor's note here puts the sermon on government on 1 September.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1259,
+     "words": "E agosto, il dì deli Assunzione",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt"
+    },
+    {
+     "line": 1069,
+     "words": "Questa predica fu fatta nel primo di settembre"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "In the sermon on government Bernardino says the city's new lords took office that morning. A note explains that a new Signoria, Siena's governing body, entered on a two-month term that day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1039,
+     "words": "Egli so’ stamane entrati i"
+    },
+    {
+     "line": 1069,
+     "words": "Questa predica fu fatta nel primo di settembre"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Bernardino speaks straight to the people in front of him, women and men separately, for instance asking women to knot a thread to remember what he tells them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "quando voi venite alla predica, recatevi del filo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He speaks as a preacher rebuking his city, above all for party division. In the sixteenth sermon he calls the wearing of party badges worship of the devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 178,
+     "words": "ma stamane noi diremo solo delle parti"
+    },
+    {
+     "line": 208,
+     "words": "ogni insegna che si porta"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The sermons are in Italian with Sienese forms of speech, and the editor's notes record where other manuscripts read differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3970,
+     "words": "più alla sa"
+    },
+    {
+     "line": 145,
+     "words": "questo ha detto il frate a me"
+    },
+    {
+     "line": 147,
+     "words": "Gli altri Codd. invece"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The text is Luciano Banchi's edition, printed at Siena in 1884. His notes mark sermons that Milanesi had published earlier.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "LUCIANO BANCHI"
+    },
+    {
+     "line": 91,
+     "words": "È la quinta delle dieci prediche pubblicate dal Milanesi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He teaches from Scripture and also cites church law and doctors, and tells animal stories to make a point.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1374,
+     "words": "Va’, legge nel Decreto"
+    },
+    {
+     "line": 1380,
+     "words": "ode questa novella"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The record is a listener's copy of spoken preaching. The prologue's claim that he missed no word is an admirer's. A note ends the sixteenth sermon by saying heavy rain stopped the preaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 978,
+     "words": "perchè fu stroppiato da una grossa"
+    },
+    {
+     "line": 1255,
+     "words": "non lassando nissuna parola che",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Banchi says the listener's original has not survived. He knew four fifteenth-century manuscripts, three in Siena and one in Palermo, took one at Siena as his text and noted the main differences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 640,
+     "words": "archetipo non ci è pervenuto",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt"
+    },
+    {
+     "line": 641,
+     "words": "Io ne conosco quattro",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt"
+    },
+    {
+     "line": 725,
+     "words": "Elessi ancor io quel Codice come testo",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Banchi, quoting Bernardino's own words in sermon 23, says the 1427 preaching arose because the pope and Siena's bishop, by then a cardinal, had heard of the city's divisions and wanted him to go.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 432,
+     "words": "sentito le divisioni vostre",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Banchi found almost all the Bible references in the manuscripts wrong, perhaps through the copyists. He corrects them or gives the proper reading in his notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 757,
+     "words": "trovai quasi tutte errate",
+     "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt"
+    },
+    {
+     "line": 8044,
+     "words": "Non Isaia, ma"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The index lists sermons on love of neighbour, government, marriage, widows, party strife, justice in office, asking God for things, and the Virgin Mary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21064,
+     "words": "INDICE DEI SECONDO VOLUME"
+    },
+    {
+     "line": 21181,
+     "words": "domandare a Dio"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Party badges and the devil",
+   "ref": "Sermon XVI, opening",
+   "lines": [
+    72,
+    480
+   ],
+   "anchor": {
+    "line": 178,
+    "words": "ma stamane noi diremo solo delle parti"
+   },
+   "speaker": "Bernardino, as taken down by a listener",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He calls bearing Guelf or Ghibelline emblems for party's sake a way of worshipping the devil, and warns of harm to Siena. He exempts the arms of a family, lord, city or king as such.",
+   "limit": "A preacher's attack on factions, not a count of who joined or why. The sermon continues beyond these lines."
+  },
+  {
+   "id": "p2",
+   "label": "How rulers should judge",
+   "ref": "Sermon XVII",
+   "lines": [
+    992,
+    1378
+   ],
+   "anchor": {
+    "line": 1069,
+    "words": "Questa predica fu fatta nel primo di settembre"
+   },
+   "speaker": "Bernardino, as taken down by a listener",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Those in office need humility, justice and mercy, and must give each person his due without bending for hope, fear, love or hatred.",
+   "limit": "Preaching to a new government: an ideal set before officials, not a report of how Siena was governed."
+  },
+  {
+   "id": "p3",
+   "label": "Friendship between husband and wife",
+   "ref": "Sermon XIX, opening",
+   "lines": [
+    3974,
+    4460
+   ],
+   "anchor": {
+    "line": 3977,
+    "words": "Come il marito die amare la donna"
+   },
+   "speaker": "Bernardino, as taken down by a listener",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Husband and wife should love one another as neighbours; lasting love needs usefulness, delight and virtue, and marrying for a dowry brings weak friendship.",
+   "limit": "One friar's counsel, with his assumptions about what makes a wife useful. No wife speaks here."
+  },
+  {
+   "id": "p4",
+   "label": "Widows and their daughters",
+   "ref": "Sermon XXII",
+   "lines": [
+    7915,
+    8320
+   ],
+   "anchor": {
+    "line": 7924,
+    "words": "Onora le vedove, le"
+   },
+   "speaker": "Bernardino, as taken down by a listener",
+   "questions": [
+    "C8.S4",
+    "C8.S7"
+   ],
+   "establishes": "He calls a widow who keeps herself well half a religious, asks citizens to protect widows and their goods, and urges close watch over daughters.",
+   "limit": "His ideal and warnings for widows, not their own account. The advice about daughters is very strict."
+  },
+  {
+   "id": "p5",
+   "label": "Usurers and office",
+   "ref": "Sermon XXV",
+   "lines": [
+    13180,
+    13232
+   ],
+   "anchor": {
+    "line": 13202,
+    "words": "niuno usurario non vada a uffìzio"
+   },
+   "speaker": "Bernardino, as taken down by a listener",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "He says whoever backs a usurer is bound to make restitution, praises a rule keeping usurers out of office, then says he knows no one who is neither a usurer nor a backer of one.",
+   "limit": "Sharp preaching rhetoric, not a count of lenders. The scan garbles some words."
+  },
+  {
+   "id": "p6",
+   "label": "How to ask God for something",
+   "ref": "Sermon XXVI",
+   "lines": [
+    13858,
+    14240
+   ],
+   "anchor": {
+    "line": 13861,
+    "words": "Come e che si de\" domandare a Dio"
+   },
+   "speaker": "Bernardino, as taken down by a listener",
+   "questions": [
+    "C7.S3",
+    "C7.S7"
+   ],
+   "establishes": "Prayer should ask for what saves the soul, with faith and perseverance, directed to God, to Christ as man, and to Mary and the heavenly court.",
+   "limit": "Bernardino's teaching, strongly Marian. It does not show how listeners actually prayed."
+  }
+ ]
+}

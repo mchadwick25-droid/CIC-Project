@@ -1,0 +1,370 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf104-augustine-anti-manichaean-anti-donatist/concerning-the-nature-of-good-against-the-manichaeans",
+ "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+ "title": "On the Nature of Good, against the Manichaeans",
+ "row_ids": [
+  "npnf104_augustine-anti-manichaean-anti-donatist--concerning-the-nature-of-good-against-the-manichaeans",
+  "npnf104_augustine-anti-manichaean-anti-donatist--concerning-the-nature-of-good-against-the-manichaeans-2"
+ ],
+ "work_lines": [
+  9302,
+  9983
+ ],
+ "in_brief": "A short, tightly argued book in which Augustine says that God is the highest good, that every nature is good because God made it, and that evil is the corruption of measure, form and order. It then attacks Manichaean teaching with long quotations from Mani's writings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine lists the book among his own works in the Retractations. In it he writes as a Catholic Christian and recalls a report he heard in Rome.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9708,
+     "words": "Liber de natura boni aduersus Manicheos est"
+    },
+    {
+     "line": 9365,
+     "words": "For we Catholic Christians worship God"
+    },
+    {
+     "line": 9945,
+     "words": "as I heard in Rome from a certain Catholic Christian"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor's preface dates it after 404, about 405, since the Retractations places it after the book against Felix. The volume's contents list says 404; one title page reads circa 495.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 638,
+     "words": "A.D. 404. Translated by Dr. Newman."
+    },
+    {
+     "line": 9315,
+     "words": "circa A.D. 495."
+    },
+    {
+     "line": 9332,
+     "words": "c. a.d. 405."
+    },
+    {
+     "line": 9336,
+     "words": "Written after the year 404."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a treatise in short chapters. It argues that God is the highest good and evil a corruption of measure, form or order, then cites Scripture, attacks Manichaean texts and ends in prayer.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9345,
+     "words": "The highest good, than which there is no higher, is God"
+    },
+    {
+     "line": 9375,
+     "words": "which is nothing else than corruption, either of the measure"
+    },
+    {
+     "line": 9956,
+     "words": "Augustin Prays that the Manichæans May Be Restored"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The treatise aims to bring the point to people who cannot grasp that every nature is good and so posit a second, evil nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9356,
+     "words": "But for the sake of those who, not being able to understand"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It was written against the Manichaean claim that there is a nature of evil that God did not make.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9356,
+     "words": "in another nature of wicked spirit and mortal body"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues against the Manichaeans from within the Catholic faith, calling their accounts blasphemies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9843,
+     "words": "according to the Catholic faith, and wholesome doctrine"
+    },
+    {
+     "line": 9444,
+     "words": "they would not be filled with so great blasphemies"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "It quotes at length from Manichaean writings, the Thesaurus and the Fundamental Epistle, which the editor calls its most damaging part for them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9337,
+     "words": "are the long extracts from Mani"
+    },
+    {
+     "line": 9905,
+     "words": "in the seventh book of their"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The charges about what the Elect do rest partly on hearsay: Augustine reports that some are said to have confessed, and that he heard this in Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9945,
+     "words": "That they do this some are said to have confessed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Augustine says the Manichaeans reply that such practices belong to a splinter group that left their Elect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9946,
+     "words": "some enemy or other has withdrawn from their number"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The Retractations says the book shows that God is unchangeable and the highest good, that all other natures come from him and are good as natures, and what evil is and where it comes from.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9708,
+     "words": "ubi ostenditur"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9710,
+     "words": "atque ab illo esse ceteras naturas"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9711,
+     "words": "in quantum naturae sunt, bonas esse"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Its Latin title is De natura boni contra Manichaeos; the volume gives an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9332,
+     "words": "[De Natura Boni Contra Manichæos.]"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is A. H. Newman's translation in the Nicene and Post-Nicene Fathers, with a note on the date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9319,
+     "words": "albert h. newman, d.d., ll.d.,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the headnote and work, lines 9302-9983"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the headnote and work, and the Retractations entry"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God the highest good; every nature from him is good",
+   "ref": "Chapters 1-3",
+   "lines": [
+    9343,
+    9368
+   ],
+   "anchor": {
+    "line": 9346,
+    "words": "every nature, so far as it is nature, is good"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "God alone is unchangeable; everything made from nothing is changeable but good, because measure, form and order come from him.",
+   "limit": "A philosophical argument against Manichaean dualism, in Augustine's own terms. It is not preaching to ordinary believers."
+  },
+  {
+   "id": "p2",
+   "label": "What evil is: corruption of measure, form and order",
+   "ref": "Chapters 4-7",
+   "lines": [
+    9373,
+    9402
+   ],
+   "anchor": {
+    "line": 9375,
+    "words": "what is evil, which is nothing else than corruption"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S7",
+    "C4.S3"
+   ],
+   "establishes": "Evil is not a thing but the spoiling of a good nature. Rational spirits are corrupted willingly in sin and unwillingly in punishment.",
+   "limit": "Augustine's definition, argued against the Manichaeans. It is a general account of evil, not a word to someone who is suffering."
+  },
+  {
+   "id": "p3",
+   "label": "The forbidden tree was good; using it wrongly was evil",
+   "ref": "Chapters 34-37",
+   "lines": [
+    9771,
+    9810
+   ],
+   "anchor": {
+    "line": 9797,
+    "words": "it is evil to use amiss that which is good"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S7",
+    "C4.S3"
+   ],
+   "establishes": "Sin is deserting what is better, not reaching for an evil nature. God forbade the tree to teach obedience and turns even sinners' misdeeds to order.",
+   "limit": "Augustine's reading of Genesis within an argument against the Manichaeans."
+  },
+  {
+   "id": "p4",
+   "label": "Eternal fire is not an evil nature",
+   "ref": "Chapters 38-39",
+   "lines": [
+    9815,
+    9836
+   ],
+   "anchor": {
+    "line": 9825,
+    "words": "fire is eternal, not as God is eternal"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Augustine says the fire that torments the impious is good as a nature but an evil torment to the damned, and is called eternal because it has no end.",
+   "limit": "One writer's brief statement, made to defend the goodness of creation. It does not describe how hell was preached."
+  },
+  {
+   "id": "p5",
+   "label": "Devil, evil angels and the power to harm",
+   "ref": "Chapters 32-33",
+   "lines": [
+    9717,
+    9764
+   ],
+   "anchor": {
+    "line": 9755,
+    "words": "evil angels also were not constituted evil by God"
+   },
+   "speaker": "Augustine, citing Scripture",
+   "questions": [
+    "C13.S1",
+    "C2.S7"
+   ],
+   "establishes": "Angels became evil by sinning; all power to harm comes from God, and the Devil's use of it tests the good and punishes the wicked.",
+   "limit": "A string of Scripture proofs for one point of argument, not a full account of the devil."
+  },
+  {
+   "id": "p6",
+   "label": "Manichaean writings quoted and what Augustine draws from them",
+   "ref": "Chapters 44-47",
+   "lines": [
+    9901,
+    9950
+   ],
+   "anchor": {
+    "line": 9906,
+    "words": "they call a certain writing of Manichæus"
+   },
+   "speaker": "Augustine, quoting Mani's Thesaurus and Fundamental Epistle",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Augustine quotes a passage on souls released through desire, and one on Adam's making, and argues these books lead to shameful practice by the Elect.",
+   "limit": "Hostile selection and inference. The practice charged is partly hearsay and, by Augustine's own report, denied by Manichaeans."
+  },
+  {
+   "id": "p7",
+   "label": "A closing prayer for the Manichaeans",
+   "ref": "Chapter 48",
+   "lines": [
+    9956,
+    9983
+   ],
+   "anchor": {
+    "line": 9979,
+    "words": "we must not despair of men as long as"
+   },
+   "speaker": "Augustine, praying",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He prays that Manichaeans may repent and receive forgiveness through baptism or penitence. Even those who knowingly stay for worldly gain are not despaired of while they live, if they turn to God when rebuked.",
+   "limit": "A prayer at the end of a polemic. It states Augustine's hope, not how converts were received."
+  }
+ ]
+}

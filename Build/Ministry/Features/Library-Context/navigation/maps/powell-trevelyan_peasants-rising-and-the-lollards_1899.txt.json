@@ -1,0 +1,11 @@
+{"file":"powell-trevelyan_peasants-rising-and-the-lollards_1899.txt","sha256":"f785f0691af8e9bd0a6ef6ef1cc8f020c4c3f8fb10262babe235e56f6648be8e","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":22807,"covered":0.791,"families":{"section":{"n":5,"missing":0,"resets":0,"quality":0.99,"clean":1.0,"median_words":3990,"ok":true}},"contents_lines":[[269,625],[371,393],[2764,2787]]},"sections":[
+["preface",1,"PREFACE",60,85,222,1,"173a34cfe6ea"],
+["introduction",1,"INTRODUCTION",88,365,2337,1,"92ef6d3a08fa"],
+["contents",1,"CONTENTS",368,399,92,1,"1e97b72c4392"],
+["section1",1,"SECTION I. / EXTKACTS AND TRANSCEIPTS OF DOCUMENTS / RELATING TO PEASANTS' RISING AND / OTHER SOCIAL DISTURBANCES IN",402,1428,5986,0,"0a7500ebaa5d"],
+["section2",1,"SECTION II. / INQUISITIONS CONCERNING JOHN NORTHAMPTON / LATE MAYOR OF LONDON",1431,1938,3769,0,"384f14354b92"],
+["section3",1,"SECTION III. / DOCUMENTS RELATING TO LOLLAEDS",1941,2581,4212,0,"e3b2c97477df"],
+["section4",1,"SECTION IV. / RETURN AS TO FOREIGN CLERGY IN ENGLAND",2584,3316,2533,0,"aa0ca03c08ea"],
+["section5",1,"SECTION V. / TABLE SHOWING THE CHANGE OF PERSONNEL / OF THE COUNTY MEMBERS IN THE / HOUSE OF COMMONS, TEMP. R. II.",3319,5262,1532,0,"61fc9e3a8724"],
+["index",1,"INDEX",5264,6513,2067,1,"5e56919364b3"]
+]}

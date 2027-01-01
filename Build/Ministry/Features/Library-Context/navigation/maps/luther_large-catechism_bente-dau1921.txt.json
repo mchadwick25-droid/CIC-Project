@@ -1,0 +1,11 @@
+{"file":"luther_large-catechism_bente-dau1921.txt","sha256":"371da4a37a0918ef1a6728b65e64c51baad0a48bbceb5f9976d57442d2eb1a64","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":48425,"covered":0.93,"families":{"part":{"n":5,"missing":0,"resets":0,"quality":0.88,"clean":1.0,"median_words":6550,"ok":true},"article":{"n":3,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":876,"ok":true}},"contents_lines":[]},"sections":[
+["preface",1,"Preface",41,393,3263,1,"974058766540"],
+["part1",1,"Part First. The Ten Commandments.",397,2557,23548,0,"b9a270ec2fbe"],
+["part2",1,"Part Second. OF THE CREED.",2559,2989,4619,0,"5051cf9ae92b"],
+["part2/article1",2,"Article I. / I believe in God the Father Almighty, Maker of heaven and earth.",2594,2682,981,0,"9299fb4b57b2"],
+["part2/article2",2,"Article II.",2684,2754,771,0,"c406e04d8343"],
+["part2/article3",2,"Article III.",2756,2989,2485,0,"97743bffd4a4"],
+["part3",1,"Part Third. OF PRAYER.",2991,3758,8482,0,"a296834ef7bd"],
+["part4",1,"Part Fourth. / OF BAPTISM.",3760,4029,2932,0,"a533a442a9eb"],
+["part5",1,"[Part Fifth.] / OF THE SACRAMENT OF THE ALTAR.",4031,4523,5450,0,"22e35e829b9c"]
+]}

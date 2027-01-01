@@ -1,0 +1,561 @@
+{
+ "schema_version": 1,
+ "work_key": "commodian-carmina-lat-dombart-csel15/the-instructions-of-commodianus-instructiones",
+ "file": "commodian_carmina-lat_dombart-csel15.txt",
+ "title": "The Instructions of Commodian (verse lessons against the gods and for Christians)",
+ "row_ids": [
+  "commodian_carmina-lat_dombart-csel15--the-instructions-of-commodianus-instructiones"
+ ],
+ "work_lines": [
+  1368,
+  8554
+ ],
+ "in_brief": "Two books of short Latin acrostic poems by Commodian, a convert from paganism. They attack the pagan gods, argue with Jews, and lecture Christians on conduct. When and where he wrote is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The last piece says the curious learned will find the writer's name in it. Its first letters, read backwards, give 'Commodianus mendicus Christi'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8545,
+     "words": "Curiositas docti inueniet nomen in isto"
+    },
+    {
+     "line": 24469,
+     "words": "die von hinten nach vorn gelesenen Anfangsbuchstaben",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The poet says he long went astray, frequenting pagan temples while his parents knew no better, and left them through reading the law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1581,
+     "words": "Ego similiter erraui tempore multo"
+    },
+    {
+     "line": 1585,
+     "words": "Abstuli me tandem inde legendo de lege"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Disputed. Dombart dates the author to the mid third century, the English series' editor to 240, Brewer to 458–466. Harnack allows 260 to about 350, probably soon after Diocletian's persecution.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "nam quin media fere parte tertii"
+    },
+    {
+     "line": 19606,
+     "words": "240.] Our author seems",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    },
+    {
+     "line": 1614,
+     "words": "zwischen 458 und 466",
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt"
+    },
+    {
+     "line": 24899,
+     "words": "die Gedichte Commodiaiis sind der",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "His homeland is uncertain. The English series' editor says he seems a North African bishop; Harnack finds Africa possible, the bishop's title very doubtful; Brewer makes him a layman in southern Gaul.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "ubi natus sit uel uitam degerit"
+    },
+    {
+     "line": 19607,
+     "words": "seems to have been a North-African bishop",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    },
+    {
+     "line": 24529,
+     "words": "daß er Bischof war, ist sehr prekär",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 1615,
+     "words": "Südgallien als die Heimat",
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt"
+    },
+    {
+     "line": 272,
+     "words": "Er gehörte nicht dem Klerus",
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Two books of eighty short verse pieces, built as acrostics, each under a heading. They attack the pagan gods and then instruct Jews, pagans and Christians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "Commodiani Instructiones per litteras"
+    },
+    {
+     "line": 24472,
+     "words": "zwei Büchern und 80 Gedichten",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 1368,
+     "words": "COMMODIANI INSTRVCTIONES"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Headings address pagans, Jews, judges and the rich, and in the second book catechumens, the faithful, penitents, women, clergy and pastors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4611,
+     "words": "Inprobi semper"
+    },
+    {
+     "line": 5526,
+     "words": "Credentes in Christo derelictis idolis omnes"
+    },
+    {
+     "line": 6667,
+     "words": "Matrona uis esse Christiana"
+    },
+    {
+     "line": 7656,
+     "words": "Pastor si confessus fuerit"
+    },
+    {
+     "line": 3969,
+     "words": "Intuite dicta Salomonis"
+    },
+    {
+     "line": 4094,
+     "words": "Gens sine pastore"
+    },
+    {
+     "line": 5738,
+     "words": "PAENITENTIBVS. Paenitens es factus"
+    },
+    {
+     "line": 3897,
+     "words": "DIVITES HVMILES ESTOTE"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The opening says he grieves for the crowd of citizens who perish seeking empty gods, and so, now well taught, he instructs the ignorant in the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1587,
+     "words": "Testifico Dominum: doleo pro ciuica turba"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as a moral corrector who denies being a teacher: the law itself teaches. Addressing penitents, he calls himself one of them and says he once felt the terror of ruin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7279,
+     "words": "Non sum ego doctor"
+    },
+    {
+     "line": 5812,
+     "words": "Namque fatebor enim unum me ex uobis adesse"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Gennadius, a later church writer, says Commodian came to faith through reading Christian books, wrote against pagans, knew Christian literature too little, and taught poverty well.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42426,
+     "words": "while he was engaged in secular",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 165,
+     "words": "Gennadius autem capite"
+    },
+    {
+     "line": 186,
+     "words": "quasi uersu aduersus paganos"
+    },
+    {
+     "line": 42438,
+     "words": "especially a voluntary love",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Dombart holds that the poet followed Cyprian closely, with traces of Tertullian, Minucius Felix, Hermas and Virgil. Gennadius says he followed Lactantius too; Dombart denies this, Harnack thinks it probable.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 210,
+     "words": "Cyprianus fuit"
+    },
+    {
+     "line": 295,
+     "words": "Hermae pastorem"
+    },
+    {
+     "line": 285,
+     "words": "Tertullianeae et Minucianae lectionis"
+    },
+    {
+     "line": 368,
+     "words": "Vergilianae quoque et lectionis"
+    },
+    {
+     "line": 205,
+     "words": "At Lactantium aetate non prio"
+    },
+    {
+     "line": 24889,
+     "words": "es ist wahrscheinlich, daß Commodian",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin verse whose roughness Dombart thinks kept scholars from printing it for a long time after printing began.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 221,
+     "words": "nimiam, opinor, et sermonis"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Dombart worked from an eleventh-century manuscript then at Cheltenham, full of faults, and two seventeenth-century paper copies. Rigault first printed the whole in 1649.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 490,
+     "words": "Mediomontanus (Middlehillensis) aetatem"
+    },
+    {
+     "line": 517,
+     "words": "foedissimis scatet"
+    },
+    {
+     "line": 539,
+     "words": "Praeter codicem Cheltenhamensem"
+    },
+    {
+     "line": 248,
+     "words": "anno 1649 Tulli Leucorum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Dombart's 1887 Latin edition in raw scan text with notes mixed into the verse. A corrected transcription is also held, and Wallis's English prose version.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was corrected, re-spaced or retyped"
+    },
+    {
+     "line": 9,
+     "words": "Machine-corrected TEI transcriptions"
+    },
+    {
+     "line": 19619,
+     "words": "following prose version",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The English version reads 'for two hundred years', a phrase used to date the poet. Brewer says it comes from an early copy, while the manuscript reads differently.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1828,
+     "words": "cur anni dicentes"
+    },
+    {
+     "line": 19710,
+     "words": "two hundred years",
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+    },
+    {
+     "line": 561,
+     "words": "annis ducentis anstatt anni dicentes",
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Dombart reports that a decree under Pope Gelasius listed Commodian's works as apocryphal and disapproved them. He says readers found things in them that clashed with the rule of faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "apocrypha uocantur"
+    },
+    {
+     "line": 157,
+     "words": "a regula fidei"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The last piece is headed 'Nomen Gasei'. Brewer takes this as 'the man from Gaza'; Harnack rejects Gaza and thinks Gasei was the poet's real, Semitic name.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8425,
+     "words": "NOMEN GASEI. Incolae caelorum futuri"
+    },
+    {
+     "line": 8283,
+     "words": "der Mann von Gaza",
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt"
+    },
+    {
+     "line": 24581,
+     "words": "Man hat das auf die Stadt Gaza",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 24589,
+     "words": "der Verfasser hieß also wirklich",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "a particular event behind the collection: Dombart's preface, lines 143-260, and the opening piece, lines 1575-1595"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Words to catechumens: leave all, guard against sin",
+   "ref": "Book II, piece 5 (To catechumens)",
+   "lines": [
+    5524,
+    5586
+   ],
+   "anchor": {
+    "line": 5539,
+    "words": "In baptismo tibi genitali"
+   },
+   "speaker": "Commodian, to catechumens",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Converts who have left idols are told to give up everything for Christ and avoid grave sins; baptism forgives, and a catechumen who sins is penalised.",
+   "limit": "One writer's counsel. The line on what baptism forgives rests on the editor's correction of differing copies; do not build doctrine on its exact wording."
+  },
+  {
+   "id": "p2",
+   "label": "Penitents urged to weep, pray and seek help",
+   "ref": "Book II, piece 8 (To penitents)",
+   "lines": [
+    5738,
+    5866
+   ],
+   "anchor": {
+    "line": 5740,
+    "words": "Paenitens es factus: noctibus diebusque precare"
+   },
+   "speaker": "Commodian, to a penitent",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "A penitent should pray night and day, stay near 'the mother', seek a physician for a deep wound, and humble himself in sackcloth and dust.",
+   "limit": "Exhortation by one who counts himself among them, not a church rule. Several lines rest on the editor's corrections of damaged copies."
+  },
+  {
+   "id": "p3",
+   "label": "Real martyrdom is won by good deeds in peace",
+   "ref": "Book II, pieces 21-22",
+   "lines": [
+    7097,
+    7282
+   ],
+   "anchor": {
+    "line": 7099,
+    "words": "Martyrium, fili, quoniam desideras"
+   },
+   "speaker": "Commodian, to one who wishes to be a martyr",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He praises the wish but says many err in thinking blood alone conquers the enemy; first overcome evil by right living and daily fight against desire.",
+   "limit": "One author's view, in lines that speak of peacetime. It does not reject martyrdom under persecution."
+  },
+  {
+   "id": "p4",
+   "label": "Visit the sick poor with help, not empty words",
+   "ref": "Book II, piece 30 (Visiting the sick)",
+   "lines": [
+    7791,
+    7896
+   ],
+   "anchor": {
+    "line": 7848,
+    "words": "Verbis opus non est uisitare sed benefactis"
+   },
+   "speaker": "Commodian, to Christians",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "A sick poor brother or sister should be visited with food or money, women helping women, because words are not enough and God will repay.",
+   "limit": "An exhortation; it does not show how often this was done or by what organisation."
+  },
+  {
+   "id": "p5",
+   "label": "Do not mourn children as pagans do",
+   "ref": "Book II, pieces 32-33",
+   "lines": [
+    7965,
+    8104
+   ],
+   "anchor": {
+    "line": 7967,
+    "words": "Filiorum casus licet et dolum cordis relinquat"
+   },
+   "speaker": "Commodian, to bereaved parents and those planning funerals",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "He forbids black clothes and wild lament, allows grief of heart, points to the resurrection, and criticises the wish for a funeral procession.",
+   "limit": "Teaching against a practice he says some followed. The editor brackets words in the line about praying for them, so check that line before using it."
+  },
+  {
+   "id": "p6",
+   "label": "Gossip in church while the reader and priest speak",
+   "ref": "Book II, piece 35 (On idle talk)",
+   "lines": [
+    8169,
+    8298
+   ],
+   "anchor": {
+    "line": 8275,
+    "words": "Sacerdos Domini cum"
+   },
+   "speaker": "Commodian, rebuking members of the congregation",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He complains that people chat and gossip while the reader reads and when the priest calls 'Lift up your hearts' and prayer should be silent; God's house is for prayer.",
+   "limit": "A scold's picture of misbehaviour; it shows these parts of worship in his setting, not the whole order of service. The scan is rough."
+  },
+  {
+   "id": "p7",
+   "label": "Against being half Jew and half pagan",
+   "ref": "Book I, piece 37",
+   "lines": [
+    4484,
+    4607
+   ],
+   "anchor": {
+    "line": 4486,
+    "words": "Quid? medius Iudaeus"
+   },
+   "speaker": "Commodian, to a pagan who takes up Jewish ways",
+   "questions": [
+    "C11.S1",
+    "C11.S2"
+   ],
+   "establishes": "He attacks people who attend Jewish teaching yet still go to idols, calling both teacher and pupil blind, and telling them to ask what the law says.",
+   "limit": "Hostile polemic. It shows his alarm at mixed practice, not what Jews of his place taught or did."
+  },
+  {
+   "id": "p8",
+   "label": "The first resurrection and the thousand years",
+   "ref": "Book II, piece 3 (The first resurrection)",
+   "lines": [
+    5325,
+    5405
+   ],
+   "anchor": {
+    "line": 5327,
+    "words": "De caelo descendit ciuitas in anastase prima"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C3.S6",
+    "C3.S8"
+   ],
+   "establishes": "A city comes down from heaven; the faithful rise with martyrs who overcame Antichrist, live without death or pain, and marry and have children for a thousand years.",
+   "limit": "One writer's picture of an earthly thousand years, stated without argument. It does not show how widely others held it."
+  }
+ ]
+}

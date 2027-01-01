@@ -1,0 +1,543 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-de-lapsis-lat-hartel1868-csel3-tei/de-lapsis-csel-3-latin-text-tei",
+ "file": "cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt",
+ "title": "On the Lapsed (Cyprian), Latin text",
+ "row_ids": [
+  "cyprian_de-lapsis-lat_hartel1868-csel3-tei--de-lapsis-csel-3-latin-text-tei-2",
+  "cyprian_de-lapsis-lat_hartel1868-csel3-tei--de-lapsis-csel-3-latin-text-tei"
+ ],
+ "work_lines": [
+  109,
+  1401
+ ],
+ "in_brief": "Cyprian's Latin address after persecution, dated to 251. He honours those who stood firm, mourns the many who gave way, rejects easy readmission to communion, and calls the fallen to confession, long repentance and good works. The held transcription has errors, so quotations need checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Hartel prints it as Cyprian's. The Life by Pontius, listing what would have been lost had Cyprian died earlier, asks who would have taught penitence to the lapsed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 8644,
+     "words": "THASCI CAECILI CYPRIANI"
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 40681,
+     "words": "quis doceret paenitentiam lapsos"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Letter 54 says Cyprian sent his correspondents, Roman confessors to Harnack, tracts he had lately read where he was: they censure and heal the lapsed, and treat Church unity. Harnack names this work.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 7286,
+     "words": "MAXIMO PRESBVTERO ITEM VRBANO"
+    },
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 7394,
+     "words": "lectis libellis quos hic"
+    },
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 7396,
+     "words": "ubi lapsis nec censura deest"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20605,
+     "words": "verfaßten 54. Brief die beiden Schriften"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It belongs to 251: Bardenhewer (1914) says the first half, Benson (1897) by the end of March, Harnack (1904) before May's council. Benson reports and rejects Pearson's date of November.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 946,
+     "words": "noch in der ersten Hälfte des Jahres 251"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 8845,
+     "words": "edition, for the treatise was out by the"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20617,
+     "words": "Maikonzil des J. 251"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 11630,
+     "words": "To postpone with Bp. Pearson"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Harnack, tentatively, and Koch (1926) hold it was composed before Cyprian came back from hiding; Bardenhewer places it just after the Decian persecution ended or soon after his return.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20613,
+     "words": "bereits in der allerletzten Zeit des"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 4707,
+     "words": "noch vor seiner Rückkehr verfaßt haben"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 945,
+     "words": "bald nach dem Wiedereintreffen des Bischofs"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Benson thinks parts were spoken and others written for readers; our text is an edition published months later, opening included. Koch instead uses the first chapter to date composition after the persecution.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 11636,
+     "words": "other parts never can have been so"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 11638,
+     "words": "the edition published some"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 4664,
+     "words": "Gefallenen: das eine geht aus De lapsis c. 1"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Peace has returned to the Church. The writer welcomes the confessors who held firm, then mourns that very many gave up their faith at the enemy's first threats.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Pax ecce, dilectissimi fratres"
+    },
+    {
+     "line": 124,
+     "words": "Confessores praeconio boni nominis claros"
+    },
+    {
+     "line": 303,
+     "words": "maximus fratrum numerus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "It also attacks a new danger: communion being loosely granted to the fallen, a peace the writer calls false, dangerous to givers and useless to receivers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 604,
+     "words": "sub misericordiae titulo malum fallens"
+    },
+    {
+     "line": 606,
+     "words": "laxatur incautis conmunicatio"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "It addresses the brothers, speaks directly to confessors and later to the fallen. Bardenhewer calls it a pastoral letter to the whole Carthaginian congregation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "repugnastis fortiter saeculo"
+    },
+    {
+     "line": 1242,
+     "words": "rogamus uos ut pro uobis"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 943,
+     "words": "Hirtenschreiben, an die ganze"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "A pastoral address mixing thanksgiving, lament, argument from scripture, warning stories and a call to confession, long penance and good works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "dandae laudes Deo et beneficia"
+    },
+    {
+     "line": 958,
+     "words": "Praesente ac teste me ipso"
+    },
+    {
+     "line": 1117,
+     "words": "Confiteantur singuli quaeso uos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The writer speaks as a pastor wounded in his flock's wound. He says he does not mean to weigh the fallen down, but to rouse them to make amends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "quando plus pastor in gregis sui"
+    },
+    {
+     "line": 583,
+     "words": "nec hoc eo dico, ut fratrum causas onerem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "This is one side of a live quarrel. Those granting easy peace, and the fallen who pleaded torture, are heard here only as the writer reports or imagines them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 540,
+     "words": "potest rogare talis et dicere"
+    },
+    {
+     "line": 649,
+     "words": "pacem putant esse quam quidam"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin, and quotes scripture in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Pax ecce, dilectissimi fratres"
+    },
+    {
+     "line": 1124,
+     "words": "reuertimini, inquit, ad me"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Hartel's 1868 critical Latin text (CSEL 3) in a machine-corrected Leipzig transcription; its footnotes are kept but not tied to the lines they annotate.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "printed edition: Vienna, Gerold, 1868"
+    },
+    {
+     "line": 8,
+     "words": "Leipzig project's machine-corrected"
+    },
+    {
+     "line": 9,
+     "words": "not tied to the lines they annotate"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The transcription has errors: chapter 5 reads 'ratio nentatas' and chapter 36 'si neris', where the scanned printed page has 'ratio ueritatis' and 'si ueris'. Check quotations.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "ratio nentatas"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 8759,
+     "words": "ratio ueritatis"
+    },
+    {
+     "line": 1351,
+     "words": "si neris paenitentiae"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 9673,
+     "words": "si ueris paenitentiae"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Hartel cites four manuscripts here, including Seguier, Würzburg and Verona. He dates Seguier to the sixth or seventh century, and calls the Verona book lost, known through a collation and editors' notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 8647,
+     "words": "codei Wiirzeburgensis"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 8649,
+     "words": "codei Veronensis"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 47,
+     "words": "codex olim Seguierianus"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 48,
+     "words": "saec. VI— VII"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 56,
+     "words": "libri perditi scripturas"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Augustine, in On Faith and Works, cites it as Cyprian's letter on the lapsed, noting that it counts marriage with unbelievers among the faults that provoked God.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_de-fide-et-operibus-lat_zycha1900-csel41-tei.txt",
+     "line": 2092,
+     "words": "in epistula de lapsis, cum deplorando"
+    },
+    {
+     "file": "augustine_de-fide-et-operibus-lat_zycha1900-csel41-tei.txt",
+     "line": 2096,
+     "words": "iungere cum infidelibus"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Honour for confessors, the steadfast and those who withdrew",
+   "ref": "ch. 2-3",
+   "lines": [
+    124,
+    199
+   ],
+   "anchor": {
+    "line": 172,
+    "words": "primus est uictoriae titulus"
+   },
+   "speaker": "Cyprian, addressing his people",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Confessors are praised first; those who stood without suffering share the praise; a cautious withdrawal is called a second step to glory. A day had been fixed for denying.",
+   "limit": "One leader's ranking. Benson (1897) reads it partly as a defence of flight while Cyprian's own retirement was still criticised."
+  },
+  {
+   "id": "p2",
+   "label": "Why it happened: long peace and lax living",
+   "ref": "ch. 5-7",
+   "lines": [
+    238,
+    344
+   ],
+   "anchor": {
+    "line": 242,
+    "words": "Dominus probari familiam suam uoluit"
+   },
+   "speaker": "Cyprian, addressing his people",
+   "questions": [
+    "C14.S1",
+    "C6.S8"
+   ],
+   "establishes": "The writer reads the persecution as God testing a church corrupted by long peace: greed, loose morals, and very many bishops leaving their people for worldly business.",
+   "limit": "A preacher's indictment of his own church to explain disaster, not a count of misconduct."
+  },
+  {
+   "id": "p3",
+   "label": "How people fell: rushing to sacrifice, children, property",
+   "ref": "ch. 8-12",
+   "lines": [
+    345,
+    536
+   ],
+   "anchor": {
+    "line": 347,
+    "words": "ante aciem multi uicti"
+   },
+   "speaker": "Cyprian, addressing his people",
+   "questions": [
+    "C9.S2",
+    "C9.S1",
+    "C10.S1"
+   ],
+   "establishes": "Some hurried to sacrifice unforced; infants were carried or dragged along; love of property kept many from withdrawing. The rich are pointed to the Lord's call to sell and give.",
+   "limit": "His grieved, rhetorical account of what many did; the motives and numbers are his judgement."
+  },
+  {
+   "id": "p4",
+   "label": "Those broken by torture, and the physician's duty",
+   "ref": "ch. 13-14",
+   "lines": [
+    537,
+    601
+   ],
+   "anchor": {
+    "line": 549,
+    "words": "potest cito proficere ad ueniam"
+   },
+   "speaker": "Cyprian, addressing his people",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "One who yielded only to long torture has a plea that may soon win pardon, as Castus and Aemilius were pardoned and later stood firm. Those who fell before any torture need firm treatment.",
+   "limit": "The torture victim's speech is composed by the writer. The passage weighs how far a fall can be excused; it is one leader's judgement."
+  },
+  {
+   "id": "p5",
+   "label": "No easy peace: communion, God's pardon and the martyrs",
+   "ref": "ch. 15-20",
+   "lines": [
+    602,
+    856
+   ],
+   "anchor": {
+    "line": 685,
+    "words": "solus Dominus misereri potest"
+   },
+   "speaker": "Cyprian, addressing his people",
+   "questions": [
+    "C4.S4",
+    "C7.S5",
+    "C7.S2",
+    "C13.S5"
+   ],
+   "establishes": "Communion before penance and confession is condemned; only the Lord forgives sins against him; martyrs' merits weigh at the judgment, but their requests cannot override the Gospel.",
+   "limit": "One side of a dispute over who may restore the fallen; the other side is not heard in its own words.",
+   "read_with": "Ch. 29, which speaks of remission made through the priests, and ch. 36, where God may count what martyrs ask and priests do"
+  },
+  {
+   "id": "p6",
+   "label": "Warning stories of the unfit at the eucharist",
+   "ref": "ch. 24-26",
+   "lines": [
+    927,
+    1027
+   ],
+   "anchor": {
+    "line": 958,
+    "words": "Praesente ac teste me ipso"
+   },
+   "speaker": "Cyprian, addressing his people",
+   "questions": [
+    "C7.S2",
+    "C13.S3"
+   ],
+   "establishes": "Stories of punishment after sacrificing. An infant girl, fed bread and wine left from a sacrifice, could not keep down the cup; the writer says he was present for this one.",
+   "limit": "Told as warnings. They show what was taught and believed, and that a small child was given the cup. Koch (1926) thinks the chapter 24 stories may rest on clergy reports."
+  },
+  {
+   "id": "p7",
+   "label": "Certificates, secret thoughts and confession to priests",
+   "ref": "ch. 27-29",
+   "lines": [
+    1028,
+    1148
+   ],
+   "anchor": {
+    "line": 1029,
+    "words": "libellis tamen conscientiam"
+   },
+   "speaker": "Cyprian, addressing his people",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "Those who took certificates without sacrificing still denied, though their guilt is less; people who only considered it are praised for confessing even that to God's priests; all should confess while still alive.",
+   "limit": "A teaching on degrees of fault at one crisis, from one leader."
+  },
+  {
+   "id": "p8",
+   "label": "What real repentance looks like, and its hope",
+   "ref": "ch. 30-36",
+   "lines": [
+    1149,
+    1401
+   ],
+   "anchor": {
+    "line": 1315,
+    "words": "orare oportet inpensius et rogare"
+   },
+   "speaker": "Cyprian, addressing his people",
+   "questions": [
+    "C7.S5",
+    "C4.S4",
+    "C4.S7",
+    "C10.S2"
+   ],
+   "establishes": "Feasting and finery are rejected as signs of no repentance; long prayer, fasting, mourning and almsgiving are urged; God can pardon the penitent and arm them again.",
+   "limit": "Exhortation, not a fixed schedule of penance; its teaching that good works and alms cleanse sin is one leader's, voiced in one crisis."
+  }
+ ]
+}

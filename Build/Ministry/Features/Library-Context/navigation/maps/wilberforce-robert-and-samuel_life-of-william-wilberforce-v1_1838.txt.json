@@ -1,0 +1,13 @@
+{"file":"wilberforce-robert-and-samuel_life-of-william-wilberforce-v1_1838.txt","sha256":"172299bb0f277d890b4fa6d48490c9e6b49ff1e56fab9cdbad94caba69fece1f","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":109173,"covered":0.939,"families":{"chapter":{"n":9,"missing":0,"resets":0,"quality":0.99,"clean":0.89,"median_words":11117,"ok":true}},"contents_lines":[[213,317],[15447,15452]]},"sections":[
+["preface",1,"PREFACE.",206,415,1004,1,"044063dc1971"],
+["chapter1",1,"CHAPTER I. / Birth — Parentage — ^Education .",419,866,3307,0,"b605f5c1cfe5"],
+["chapter2",1,"CHAPTER 11.",870,2083,8707,2,"80a2aad40efa"],
+["chapter3",1,"CHAPTER III.",2087,2933,4954,0,"5ac1b8876ebb"],
+["chapter4",1,"CHAPTER IV.",2937,4714,13528,0,"a0d34a1db3f3"],
+["chapter5",1,"CHAPTER V.",4718,5688,7114,0,"dd939405f14e"],
+["chapter6",1,"CHAPTER VI.",5692,7680,14307,0,"6374bc54e83a"],
+["chapter7",1,"CHAPTER VII.",7684,10993,21932,0,"e7746e738689"],
+["chapter8",1,"CHAPTER VIII.",10998,12917,14251,0,"6c3728e23f6b"],
+["chapter9",1,"CHAPTER IX. / DECEMBER 1791 TO DECEMBER 1792.",12921,14850,14431,0,"b2da7d248635"],
+["appendix",1,"APPENDIX.",14854,15593,4981,1,"e45676945c4a"]
+]}

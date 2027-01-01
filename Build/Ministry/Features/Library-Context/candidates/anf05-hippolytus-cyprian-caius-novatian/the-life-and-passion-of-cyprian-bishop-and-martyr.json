@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/the-life-and-passion-of-cyprian-bishop-and-martyr",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "The Life and Passion of Cyprian, bishop and martyr",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--the-life-and-passion-of-cyprian-bishop-and-martyr"
+ ],
+ "work_lines": [
+  27656,
+  28305
+ ],
+ "in_brief": "A short life of Cyprian of Carthage, printed as by his deacon Pontius. It praises his conversion, charity, service as bishop, exile and execution. The writer was a devoted companion, so read it as honouring him rather than weighing him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints the work as by Pontius the Deacon.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27661,
+     "words": "By Pontius the Deacon."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Jerome's catalogue says Pontius, Cyprian's deacon, shared his exile until Cyprian's death and left a notable volume on his life and death.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40833,
+     "words": "deacon of Cyprian, sharing his"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40834,
+     "words": "a notable volume"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "In 1913 Harnack said no surviving manuscript he knew names Pontius. The name rests on Jerome, and Harnack saw no reason to doubt it.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 332,
+     "words": "des Pontius als Verfasser verzeichnet"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 357,
+     "words": "verlässigkeit wir aber zu bezweifeln nicht den geringsten Grund"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The writer speaks as one of Cyprian's own circle, chosen as a household companion to share the exile.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28055,
+     "words": "For on that day whereon we first abode"
+    },
+    {
+     "line": 28057,
+     "words": "chosen me among his household companions to a voluntary exile"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Harnack in 1913 counted twenty-three manuscripts. He says most of them break off in chapter 15, where the proconsular Acts of the martyrdom take over.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 264,
+     "words": "23 Handschriften"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 293,
+     "words": "die meisten Handschriften"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 295,
+     "words": "weil hier die Acta proconsularia eintreten"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The work was written after the martyrdom it narrates. Harnack argued for A.D. 259, hardly more than a year later, and called this the prevailing view of his day.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28277,
+     "words": "His passion being thus accomplished"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 380,
+     "words": "irren, wenn man das Jahr 259 als Jahr der Abfassung feststellt"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 381,
+     "words": "(dies ist auch die herrschende Ansicht)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It is addressed to people eager to hear about Cyprian, and also means to keep his example for later generations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27692,
+     "words": "you also are"
+    },
+    {
+     "line": 27676,
+     "words": "but that to our posterity also this incomparable and lofty"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The writer says it would be hard if lay and catechumen martyrs had their sufferings recorded while a bishop and martyr like Cyprian was passed over.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27678,
+     "words": "assuredly be hard that, when our fathers have given such honour even to"
+    },
+    {
+     "line": 27683,
+     "words": "of such a priest and such a martyr as Cyprian should be passed over"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The writer calls it a brief narrative of Cyprian's life and deeds. It praises him throughout and passes over his life before his conversion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27674,
+     "words": "well to prepare this brief and compendious narrative"
+    },
+    {
+     "line": 27706,
+     "words": "pursuits previously, and liberal arts may have imbued his mind"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "Harnack calls it the first Christian biography. Bardenhewer in 1914 calls it less a biography than a eulogy meant to edify, but trusts its historical statements.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 391,
+     "words": "erste christliche Biographie wohl den Anspruch erheben kann"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 213,
+     "words": "Biographie als vielmehr ein Panegyrikus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "A devoted companion writes to honour Cyprian, and defends his going into hiding during persecution against the thought that it was fear.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27906,
+     "words": "wish to be assured that the cause of his withdrawal was not fear?"
+    },
+    {
+     "line": 28295,
+     "words": "Between joy at his passion, and grief at still remaining"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work was written in Latin, which Harnack prints from Hartel's text; this is an English translation.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 407,
+     "words": "Cyprianus religiosus antistes ac testis dei gloriosus"
+    },
+    {
+     "line": 27634,
+     "words": "to give exact expression in another language"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers English in the Cyprian volume, whose title page names Ernest Wallis as translator; bracketed footnotes add editorial comment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27378,
+     "words": "[Translated by the Rev. Ernest Wallis,"
+    },
+    {
+     "line": 27666,
+     "words": "[Here put for the chief in the sacerdocy."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Harnack argued from the line count in an early list that the surviving text has had no large additions or cuts since the fourth century.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 326,
+     "words": "geschlossen, daß die uns überlieferte Vita seit dem 4. Jahrhundert"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "For Cyprian's answers to the proconsul the writer points to existing Acts that relate them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28003,
+     "words": "replied to the interrogation of the proconsul, there are Acts which"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The Life says a presbyter converted Cyprian and, dying, commended his wife and children to him. This English names the presbyter Caecilius; Hartel's and Harnack's Latin read Caecilianus.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 27803,
+     "words": "by name Cæcilius, and in age as"
+    },
+    {
+     "line": 27810,
+     "words": "when he was departing from this world, and his"
+    },
+    {
+     "file": "harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+     "line": 763,
+     "words": "laudabilis memoriae Caeciliani et aetate tunc et honore presbyteri"
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 40509,
+     "words": "Caeciliani et aetate tunc et honore presbyteri"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Life, lines 27656-28305, and Harnack's pages on date and transmission, lines 300-425"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cyprian's first steps: continence and giving to the poor",
+   "ref": "ch. 2",
+   "lines": [
+    27701,
+    27749
+   ],
+   "anchor": {
+    "line": 27731,
+    "words": "relief of the indigence of the poor"
+   },
+   "speaker": "Pontius",
+   "questions": [
+    "C10.S2",
+    "C8.S5"
+   ],
+   "establishes": "Says Cyprian, new in the faith, held continence above all and sold whole estates to relieve the poor, with a speed remarkable in a beginner.",
+   "limit": "An admirer's praise, set out to show Cyprian as a marvel. It reports one man's conduct, not what was asked of converts."
+  },
+  {
+   "id": "p2",
+   "label": "Made bishop while still a newcomer",
+   "ref": "chs. 5-6",
+   "lines": [
+    27815,
+    27871
+   ],
+   "anchor": {
+    "line": 27819,
+    "words": "the office of the priesthood and the degree of"
+   },
+   "speaker": "Pontius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Says Cyprian was chosen by God's judgment and the people's favour while still a neophyte, tried to give way to seniors, and met some resistance.",
+   "limit": "A friendly account that reads the choice as God's work. The reasons of those who resisted are not given here."
+  },
+  {
+   "id": "p3",
+   "label": "Why Cyprian withdrew from persecution",
+   "ref": "chs. 7-8",
+   "lines": [
+    27872,
+    27937
+   ],
+   "anchor": {
+    "line": 27909,
+    "words": "It was indeed that fear"
+   },
+   "speaker": "Pontius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Defends Cyprian's hiding as obedience to God, not fear: the church needed him through persecution and schism, and he suffered later.",
+   "limit": "A defence by a follower. It shows the withdrawal was open to a charge of fear, but does not give the critics' own words."
+  },
+  {
+   "id": "p4",
+   "label": "Plague: help for enemies as well as fellow Christians",
+   "ref": "chs. 9-10",
+   "lines": [
+    27938,
+    27999
+   ],
+   "anchor": {
+    "line": 27958,
+    "words": "first of all urged the benefits of mercy"
+   },
+   "speaker": "Pontius, quoting Cyprian briefly",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "Describes a deadly plague and says Cyprian taught his people to care for those outside as well as their own, giving money or labour.",
+   "limit": "A praising summary, not a record of what each member did. The speech is given in Pontius's words with a short quotation."
+  },
+  {
+   "id": "p5",
+   "label": "Exile and the dream that foretold his death",
+   "ref": "chs. 12-13",
+   "lines": [
+    28044,
+    28136
+   ],
+   "anchor": {
+    "line": 28062,
+    "words": "appeared to me"
+   },
+   "speaker": "Pontius, quoting Cyprian's account of his dream",
+   "questions": [],
+   "establishes": "Reports Cyprian's dream at Curubis of a sentence of death delayed a day, which Pontius reads as a year before the martyrdom.",
+   "limit": "The reading of one day as one year is Pontius's own explanation after the event."
+  },
+  {
+   "id": "p6",
+   "label": "The arrest, and the people keeping watch",
+   "ref": "ch. 15",
+   "lines": [
+    28161,
+    28199
+   ],
+   "anchor": {
+    "line": 28184,
+    "words": "The whole people in the meantime"
+   },
+   "speaker": "Pontius",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Narrates the arrest, the delay of one night in the officer's house, and the crowd of Christians keeping watch at the door.",
+   "limit": "Told by a companion who reads each turn as providence. The proconsul's reasons for delay are only guessed."
+  },
+  {
+   "id": "p7",
+   "label": "Sentence and execution",
+   "ref": "chs. 16-19",
+   "lines": [
+    28200,
+    28303
+   ],
+   "anchor": {
+    "line": 28260,
+    "words": "having with his own hands"
+   },
+   "speaker": "Pontius",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Gives the sentence against Cyprian, the walk to the place of death, and says he was the first bishop in Africa to die a martyr.",
+   "limit": "A devotional account of a public execution. The claim about earlier bishops is Pontius's own statement."
+  }
+ ]
+}

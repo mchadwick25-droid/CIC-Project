@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "craft-of-dying-book-of-the-craft-of-dying-and-othe/the-book-of-the-craft-of-dying-and-other-early-english-tract",
+ "file": "craft-of-dying_book-of-the-craft-of-dying-and-other-early-english-tracts_comper1917.txt",
+ "title": "The Book of the Craft of Dying and other early English tracts on death",
+ "row_ids": [
+  "craft-of-dying_book-of-the-craft-of-dying-and-other-early-english-tracts_comper1917--the-book-of-the-craft-of-dying-and-other-early-english-tracts-concerning-death-ed-f-m-m-comper",
+  "craft-of-dying_book-of-the-craft-of-dying-and-other-early-english-tracts_comper1917--the-book-of-the-craft-of-dying-and-other-early-english-tracts-concerning-death-ed-f-m-m-comper-2"
+ ],
+ "work_lines": [
+  47,
+  8228
+ ],
+ "in_brief": "A 1917 book of old English writings on dying well, put into modern spelling by Frances Comper. It holds a deathbed manual, shorter versions and related pieces. The manual speaks from within the medieval Western church to lay and religious readers. The editor's opening essays are modern.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "Frances M. M. Comper edited these tracts from British Museum and Bodleian manuscripts and printed books, in modern spelling, with a preface by George Congreve, published in 1917.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "TAKEN FROM MANUSCRIPTS AND PRINTED BOOKS IN THE"
+    },
+    {
+     "line": 115,
+     "words": "NOW FIRST DONE INTO MODERN SPELLING"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1917"
+    },
+    {
+     "line": 124,
+     "words": "REV. GEORGE CONGREVE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The contents are a deathbed manual, two abridgments, a chapter by Suso, pieces from other books including Rolle's, and The Lamentation of the Dying Creature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "Ture Book or THE Crarr oF Dyinc"
+    },
+    {
+     "line": 216,
+     "words": "A Chapter from the Oxozocim Sarrentiz"
+    },
+    {
+     "line": 224,
+     "words": "A Chapter from Tue Form or Livine"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The editor calls The Craft of Dying a translation of an older Latin treatise on the art of dying whose author is unknown.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "The first, The Craft of Dying, is a translation of"
+    },
+    {
+     "line": 3632,
+     "words": "author of the older Latin original is unknown"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor bases her text on Bodleian manuscript 423, which she thinks the earliest of three there and probably from the mid-fifteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3618,
+     "words": "This transcription has been taken"
+    },
+    {
+     "line": 3624,
+     "words": "dating probably from the middle of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The first abridgment says William Caxton translated it from French into English. The editor reads its date as 1490.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5217,
+     "words": "translated out of the French into"
+    },
+    {
+     "line": 5238,
+     "words": "is 1490, that is to say the year before his death"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The Bodleian copy of the shorter Caxton tract has no date, printer's name or place; the editor infers it was probably issued in 1491. Her appendix reports a 1496 reprint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5662,
+     "words": "date, printer’s name, or place"
+    },
+    {
+     "line": 5668,
+     "words": "in 1491, the year of his death"
+    },
+    {
+     "line": 8218,
+     "words": "tract reprinted by Wynkyn de Worde in 1496"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The editor says the author of the Lamentation is unknown, gives little weight to a catalogue's \"perhaps by Hampole\", and judges it later than the volume's other treatises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8177,
+     "words": "author is unknown"
+    },
+    {
+     "line": 8177,
+     "words": "The catalogue says"
+    },
+    {
+     "line": 8187,
+     "words": "leads us to think that it is of later date"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "The editor says the Tower of All Towers fragment comes from Douce manuscript 322 and that she could not trace the book it names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6840,
+     "words": "is taken from the Douce MS. 322"
+    },
+    {
+     "line": 6842,
+     "words": "I have not been able to"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The Craft of Dying says knowing how to die matters for every good Christian, lay and religious, though religious should study it more.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1761,
+     "words": "profitable generally, to"
+    },
+    {
+     "line": 1975,
+     "words": "every day continually, should study"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The Craft of Dying says it was drawn up to teach and comfort those at the point of death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1756,
+     "words": "the Craft of Dying, is drawn and contained a short"
+    },
+    {
+     "line": 1757,
+     "words": "manner of exhortation, for teaching and comforting"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The Craft of Dying speaks from within the medieval Western church: the dying should believe holy writ, obey the statutes of the church of Rome and die in them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2049,
+     "words": "fully to obey"
+    },
+    {
+     "line": 2050,
+     "words": "the statutes of the church of Rome"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The wording is older English in modern spelling; the editor's footnotes explain words whose sense has changed, and the tracts quote Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "NOW FIRST DONE INTO MODERN SPELLING"
+    },
+    {
+     "line": 1831,
+     "words": "Always means"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The introductory note speaks of the grim reality of death in recent years. That is the 1917 editor's reflection, not the old tracts' own teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1634,
+     "words": "But the grim reality of death"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This scanned text has misread letters, especially in Latin lines and headings, so check wording against the page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "Oxozocim Sarrentiz"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The Craft of Dying had been ascribed to Rolle, and its Latin original to Gerson. The editor allows Rolle may possibly have translated it, but gives reasons against Gerson.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3630,
+     "words": "has been ascribed to Richard Rolle"
+    },
+    {
+     "line": 3631,
+     "words": "possibly have been translated by him"
+    },
+    {
+     "line": 3633,
+     "words": "suggested that it was written by Jean le Charlier de Gerson"
+    },
+    {
+     "line": 3640,
+     "words": "there is nothing in it which corre"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "The shorter Caxton tract is not printed whole. The editor gives only the parts that bear on death and lists the prayer and other pieces she left out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5685,
+     "words": "Only those parts of the Tract which have any reference"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why a good death is nothing to dread",
+   "ref": "The Craft of Dying, ch. 1",
+   "lines": [
+    1802,
+    1997
+   ],
+   "anchor": {
+    "line": 1823,
+    "words": "furthermore the death, doubtless, of all sinful men"
+   },
+   "speaker": "The treatise's author, citing scripture and other writers",
+   "questions": [
+    "C4.S4",
+    "C4.S1"
+   ],
+   "establishes": "A sinner's death is acceptable to God if he dies in true repentance and the faith of the church; death should be taken willingly.",
+   "limit": "One Latin-derived manual's teaching. The promise carries conditions: contrition, faith and charity of the church."
+  },
+  {
+   "id": "p2",
+   "label": "Despair at the deathbed",
+   "ref": "The Craft of Dying, ch. 2, second temptation",
+   "lines": [
+    2137,
+    2260
+   ],
+   "anchor": {
+    "line": 2250,
+    "words": "Furthermore, that no sinful man should in no"
+   },
+   "speaker": "The treatise's author, citing Bernard and Augustine",
+   "questions": [
+    "C4.S4",
+    "C4.S8"
+   ],
+   "establishes": "However great the sins, no one should despair; where there is no time or speech to confess, heartfelt contrition with the will to confess is enough. Only despair stands outside healing.",
+   "limit": "Pastoral counsel against despair. It assumes confession is owed where there is time and speech."
+  },
+  {
+   "id": "p3",
+   "label": "Questions put to the dying",
+   "ref": "The Craft of Dying, ch. 3",
+   "lines": [
+    2517,
+    2600
+   ],
+   "anchor": {
+    "line": 2562,
+    "words": "Believest thou verily that thou mayest not be"
+   },
+   "speaker": "A questioner and the sick person, in set answers",
+   "questions": [
+    "C4.S1",
+    "C1.S3",
+    "C4.S4"
+   ],
+   "establishes": "The dying are asked to repent, trust only Christ's death, and set it between themselves and judgment.",
+   "limit": "A set form credited here to Anselm. The book calls it enough for religious and devout people, then gives seven fuller questions for all. It shows what was to be asked, not what people said."
+  },
+  {
+   "id": "p4",
+   "label": "Telling the sick the truth, and late repentance",
+   "ref": "The Craft of Dying, ch. 5",
+   "lines": [
+    2966,
+    3156
+   ],
+   "anchor": {
+    "line": 3055,
+    "words": "pentance that is deferred, and had in a man"
+   },
+   "speaker": "The treatise's author, citing Gregory, Augustine and the Chancellor of Paris",
+   "questions": [
+    "C4.S4",
+    "C7.S5",
+    "C13.S5"
+   ],
+   "establishes": "Spiritual care comes before bodily medicine; false hope of recovery endangers souls; repentance left to the end is seldom sufficient; a crucifix or holy image and holy water are to be by the sick.",
+   "limit": "Advice to those attending the sick. It is a norm, with the author's complaint that people often do otherwise."
+  },
+  {
+   "id": "p5",
+   "label": "Learning to die by imagining the other world",
+   "ref": "The Tower of All Towers chapter",
+   "lines": [
+    6583,
+    6727
+   ],
+   "anchor": {
+    "line": 6705,
+    "words": "Then, if thou wilt wit what is ate and what is"
+   },
+   "speaker": "The unnamed author of the chapter",
+   "questions": [
+    "C3.S1",
+    "C3.S5"
+   ],
+   "establishes": "This life is a passing; the reader is to send the heart in thought into hell, purgatory and heaven.",
+   "limit": "A short fragment from a book the editor could not trace. She notes that one manuscript omits part of this passage."
+  },
+  {
+   "id": "p6",
+   "label": "Four things to keep in mind",
+   "ref": "The chapter taken from Rolle's Form of Living",
+   "lines": [
+    6762,
+    6835
+   ],
+   "anchor": {
+    "line": 6829,
+    "words": "sins. They shall burn in the fire of hell with the"
+   },
+   "speaker": "The heading ascribes it to Richard Hampole (Rolle)",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Life is short, death uncertain, an account is due; joy lasts for God's lovers, and hell's fire evermore for others.",
+   "limit": "An extract of a longer work, addressed to one devout person."
+  },
+  {
+   "id": "p7",
+   "label": "The dying creature's plea and Mary's answer",
+   "ref": "The Lamentation of the Dying Creature",
+   "lines": [
+    7587,
+    7698
+   ],
+   "anchor": {
+    "line": 7596,
+    "words": "Almighty God, whose mercies cannot be had but by"
+   },
+   "speaker": "The Dying Creature, then Faith, Hope and Charity, who report the Virgin's reply",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "Faith, Hope and Charity report that the Virgin is ready to mediate, and urge confession, contrition and satisfaction.",
+   "limit": "A dramatic allegory by an unknown author. Its speakers are personified figures."
+  }
+ ]
+}

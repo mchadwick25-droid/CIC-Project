@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "dirk-philips-enchiridion-kolb1910/enchiridion-or-hand-book-a-hand-book-of-the-christian-doctri",
+ "file": "dirk-philips_enchiridion_kolb1910.txt",
+ "title": "Enchiridion, or Hand Book of the Christian Doctrine and Religion (Dirk Philips)",
+ "row_ids": [
+  "dirk-philips_enchiridion_kolb1910--enchiridion-or-hand-book-a-hand-book-of-the-christian"
+ ],
+ "work_lines": [
+  1369,
+  27897
+ ],
+ "in_brief": "A collection of Dirk Philips's confessions, admonitions and treatises on doctrine, baptism, the supper, ministers, church order, separation and the ban. It states one Anabaptist teacher's positions against critics. It is held in Kolb's 1910 English translation, with garbled scanning in the front matter.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Kolb's preface names the author as Bishop Dietrich or Dirck (Theodore) Philip, a contemporary and co-worker of Menno Simons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1297,
+     "words": "the works of Bishop Dietrich or Dirck (Theodore)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Menno Simons, answering a critic, says that he and Dirk (Dietrich Philip) are of the same mind, and trusts they will remain so.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43629,
+     "words": "Dirk  (Dietrich  Philip)  and  we  are  of  the",
+     "file": "menno-simons_complete-works_funk1871.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "Kolb says the book was originally written and published in Dutch, and later appeared in German and French.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1308,
+     "words": "numerous editions in the Dutch"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This English text is Kolb's 1910 translation, described as made from the German and compared with the Dutch, aiming at the original's exact thought.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1248,
+     "words": "Translated from the German and carefully"
+    },
+    {
+     "line": 1313,
+     "words": "to present as faithfully as possible the exact thought"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A collected handbook: confessions of faith, then separate books and admonitions, letters to the church, a reply to Sebastian Franck, and treatises on marriage and the ban.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27899,
+     "words": "TABLE OF CONTENTS"
+    },
+    {
+     "line": 24554,
+     "words": "ago by Sebastian Franck has come into my hands"
+    },
+    {
+     "line": 25883,
+     "words": "ALSO A POSTHUMOUS TREATISE"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The treatise on Christian matrimony closes as written and completed on 7 March 1568.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27404,
+     "words": "Written and completed the 7th day of March,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "One admonition in the collection is dated 5 February 1558; the parts were therefore not all written at one time.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13627,
+     "words": "February 5, 1558."
+    },
+    {
+     "line": 27404,
+     "words": "Written and completed the 7th day of March,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The opening preface asks everyone who professes faith in Christ to read the confession. It was written because many want to know the writers' beliefs, while others revile their faith without really knowing it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1369,
+     "words": "Inasmuch as many people for good and scriptural"
+    },
+    {
+     "line": 1383,
+     "words": "every one who professes faith in Christ and the gospel"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "A vindication was written because the writers were reproached as an Anabaptist sect, attacked by learned opponents and persecuted, and felt bound to explain their separation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8679,
+     "words": "we are greatly reproached by the world"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The reply to Sebastian Franck was written because several bishops and brethren sent Dirk a book by Franck and asked him to answer it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24555,
+     "words": "This book is sent to me by several bishops and"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The opening confession asks readers to measure and judge it by Holy Scripture as the only guide and authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1385,
+     "words": "read this our confession impartially, and measure"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Dirk holds that Christ's flesh was not formed from Mary, though he was conceived in her. The contents page calls the opposite what the world maintains.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6472,
+     "words": "it is impossible for the flesh of Christ to be formed"
+    },
+    {
+     "line": 27984,
+     "words": "How the flesh of Christ is not of Mary"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scanned front matter is severely garbled, and the body carries OCR errors; check any quotation against the printed page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "Provenance note: OCR QUALITY FLAG"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The book writes as the voice of a persecuted group and judges other churches as false; its accounts of opponents are polemic, not their own statements.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8679,
+     "words": "we are greatly reproached by the world"
+    },
+    {
+     "line": 21289,
+     "words": "Thus must the true Christians here be persecuted"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "One title page and the ban treatise's own heading name Dietrich Philip alone. Another title page adds S. G., whose share is unclear. Menno credits Philip with an argument found in the treatise.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25883,
+     "words": "ALSO A POSTHUMOUS TREATISE"
+    },
+    {
+     "line": 27418,
+     "words": "G. AND DIETRICH PHILIP."
+    },
+    {
+     "line": 27443,
+     "words": "BY DIETRICH PHILIP."
+    },
+    {
+     "line": 27659,
+     "words": "Christians must not use the ban in the manner that"
+    },
+    {
+     "line": 62973,
+     "words": "Dietrich  Philip  that  we  should",
+     "file": "menno-simons_complete-works_funk1871.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "A translator's note says Philip used the Froschauer translation of the Bible, which at one verse stays closer to the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4865,
+     "words": "In the Froschauer translation used by Philip"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "translator's preface, opening preface, Franck reply foreword and the dated endings at lines 13620 and 27404"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "translator's preface and title pages; no account of the Dutch printings beyond the preface's mention"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Baptism is for believers, not infants",
+   "ref": "Book One, Of the Baptism of our Lord Jesus Christ",
+   "lines": [
+    2046,
+    2524
+   ],
+   "anchor": {
+    "line": 2364,
+    "words": "Inasmuch as infants know, understand and"
+   },
+   "speaker": "Dirk Philips",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C4.S2"
+   ],
+   "establishes": "Baptism is inward by the Spirit and outward with water, for those who repent and believe. Infants are innocent, original sin not being counted against them unto damnation, and baptism is not for them.",
+   "limit": "One Anabaptist teacher's argument against infant baptism; the chapters that follow carry the dispute further."
+  },
+  {
+   "id": "p2",
+   "label": "The Supper's words taken in their spiritual significance",
+   "ref": "Book One, Our Confession concerning the Lord's Supper",
+   "lines": [
+    4767,
+    5337
+   ],
+   "anchor": {
+    "line": 4880,
+    "words": "must be taken in their spiritual significance"
+   },
+   "speaker": "Dirk Philips",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Bread and wine are a memorial of Christ's death; 'This is my body' is to be taken spiritually, and believers partake of Christ by faith.",
+   "limit": "His confession against other readings of the supper; the footnote on Philip's Bible version is the translator's."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's flesh came from heaven, not from Mary",
+   "ref": "Book Two, Of the Incarnation",
+   "lines": [
+    6244,
+    6476
+   ],
+   "anchor": {
+    "line": 6472,
+    "words": "it is impossible for the flesh of Christ to be formed"
+   },
+   "speaker": "Dirk Philips",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Christ is truly God and truly man, conceived in Mary by the Holy Ghost; but his flesh is the bread from heaven and could not be formed from Mary's seed.",
+   "limit": "This author's argued view, set against what he says the world thinks. In the preface just before this passage he says the world brands his people heretics and Jews."
+  },
+  {
+   "id": "p4",
+   "label": "Churches must choose and ordain preachers",
+   "ref": "Book Five, Of the Sending of Preachers or Teachers",
+   "lines": [
+    11345,
+    11535
+   ],
+   "anchor": {
+    "line": 11421,
+    "words": "present time must choose and ordain preachers"
+   },
+   "speaker": "Dirk Philips",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Present-day Christians must choose and ordain preachers as the apostles and church did, because a church cannot be gathered or kept without true teachers.",
+   "limit": "His defence of his group's right to call ministers, answering objections; it is a claim about authority, not a record of procedures."
+  },
+  {
+   "id": "p5",
+   "label": "A new birth that bears fruit",
+   "ref": "Book Nine, Regeneration and the New Creature",
+   "lines": [
+    16178,
+    16443
+   ],
+   "anchor": {
+    "line": 16217,
+    "words": "4:13; Rom. 9:30). In short, an orthodox"
+   },
+   "speaker": "Dirk Philips",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Profession is not enough: one who has come to discretion must be born again by God's word and Spirit, becoming conformed to Christ in obedience.",
+   "limit": "A warning against others who talk of rebirth; the passage is one teacher's doctrine, not a testimony of experience."
+  },
+  {
+   "id": "p6",
+   "label": "Marks and ordinances of the church",
+   "ref": "Book Eleven, The Church of God",
+   "lines": [
+    20561,
+    21247
+   ],
+   "anchor": {
+    "line": 20814,
+    "words": "The third ordinance is the washing of feet of the"
+   },
+   "speaker": "Dirk Philips",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Christ's church is known by pure doctrine and called ministers, scriptural baptism and supper, footwashing, separation, love and keeping his commandments.",
+   "limit": "The author's own test for telling the true church from what he calls sects and antichristian churches."
+  },
+  {
+   "id": "p7",
+   "label": "The persecuted church persecutes no one",
+   "ref": "Book Eleven, the seventh ordinance",
+   "lines": [
+    21248,
+    21418
+   ],
+   "anchor": {
+    "line": 21291,
+    "words": "Christians persecute no one on account of his faith."
+   },
+   "speaker": "Dirk Philips",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "True Christians must suffer, but persecute nobody for faith; no church may force consciences with the sword, and the ban is its only discipline.",
+   "limit": "A persecuted group's principle, stated against those who justify killing heretics. His picture of the persecutors is an opponent's."
+  },
+  {
+   "id": "p8",
+   "label": "Shunning reaches even a husband or wife",
+   "ref": "The Evangelical Ban and Shunning",
+   "lines": [
+    27418,
+    27887
+   ],
+   "anchor": {
+    "line": 27804,
+    "words": "Christians must also temporarily shun their"
+   },
+   "speaker": "Dirk Philips, named in the heading; the title page adds an S. G.",
+   "questions": [
+    "C14.S7",
+    "C8.S4"
+   ],
+   "establishes": "Excommunicated members are to be shunned, spouses included, until they repent, though helped in need. The marriage bond, it says, is not broken or dissolved except during the separation.",
+   "limit": "A posthumously issued treatise arguing a disputed rule; it gives the case for shunning, not the experience of those shunned."
+  }
+ ]
+}

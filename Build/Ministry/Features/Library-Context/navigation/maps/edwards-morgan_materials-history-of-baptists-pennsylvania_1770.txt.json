@@ -1,0 +1,16 @@
+{"file":"edwards-morgan_materials-history-of-baptists-pennsylvania_1770.txt","sha256":"dd0d110ee2c4febb956f5690fc3cb2f6a2882c3375c4d0c711601c312ddb4380","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":37608,"covered":0.93,"families":{"part":{"n":4,"missing":0,"resets":0,"quality":0.99,"clean":0.75,"median_words":1484,"ok":true},"appendix":{"n":7,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":1531,"ok":true}},"contents_lines":[[600,638],[5795,5865]]},"sections":[
+["preface",1,"ADVERTISEMENT.",214,391,1241,1,"bdac25c2998c"],
+["part1",1,"PART I.",394,2460,13719,0,"406d9b305541"],
+["part2",1,"PART II. / Treats of the keithian Baptijls.",2461,2683,1484,0,"df1541b707f4"],
+["part3",1,"PART I1L / 'Treats of the f event h day baptifts.",2685,2835,955,0,"6a8cf4a7bd9c"],
+["part4",1,"PART IV.",2837,5594,18826,0,"f1821269808d"],
+["part4/appendix1",2,"APPENDIX I.",4247,4276,155,0,"fdfd53cce81a"],
+["part4/appendix2",2,"APPENDIX II.",4278,4289,60,0,"d97f386674d8"],
+["part4/appendix3",2,"APPENDIX III.",4291,4517,1558,0,"f0bc1b6ae4e8"],
+["part4/appendix4",2,"APPENDIX IV.",4519,4740,1505,0,"eda5ea0a2362"],
+["part4/appendix5",2,"APPENDIX V.",4742,4987,1901,0,"38582569077c"],
+["part4/appendix6",2,"APPENDIX VI.",4989,5217,1758,0,"d13cebde9041"],
+["part4/appendix7",2,"APPENDIX VII.",5219,5594,2475,0,"130a19650b49"],
+["appendix",1,"APPENDIX",5596,5724,808,1,"445530cfbbe7"],
+["errata",1,"E R R A T A.'",5726,5980,381,1,"614b2bc79589"]
+]}

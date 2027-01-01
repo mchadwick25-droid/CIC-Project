@@ -1,0 +1,379 @@
+{
+ "schema_version": 1,
+ "work_key": "lactantius-de-opificio-de-ira-carmina-lat-brandt-c/fragments-of-lactantius",
+ "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+ "title": "Fragments of Lactantius's lost works",
+ "row_ids": [
+  "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1--fragments-of-lactantius"
+ ],
+ "work_lines": [
+  11021,
+  11167
+ ],
+ "in_brief": "Brandt gathers short pieces of Lactantius's lost writings, mostly known because later authors quoted or reported them. They touch on the Galatians' name, comedy metres, the Holy Spirit and the emotions. The scan breaks off partway.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Brandt prints these as fragments of lost books, grouped as letters to Probus, letters to Demetrianus, and pieces whose place is uncertain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11021,
+     "words": "LIBRORVM PERDITORVM FRAGMENTA."
+    },
+    {
+     "line": 11095,
+     "words": "EX EPISTVLIS AD DEMETRIANVM."
+    },
+    {
+     "line": 11133,
+     "words": "INCEETAE SEDIS FRAGMENTA."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Most pieces are given as Lactantius's by those who preserve them: Jerome and Rufinus name him, and a note in the manuscript's margin names him beside the excerpt on the emotions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11032,
+     "words": "Lactantii nostri"
+    },
+    {
+     "line": 11065,
+     "words": "Firmianus ad Probum de metris comoediarum"
+    },
+    {
+     "line": 11139,
+     "words": "lactantius de motibus animi"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39901,
+     "words": "Rande die Bemerkung: Laclantius de"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The pieces reach us through others: Jerome, the grammarian Rufinus, and an Ambrosian manuscript of church excerpts, once at Bobbio, of the eighth or ninth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11027,
+     "words": "Hieronymus, Comment in epist ad Galat"
+    },
+    {
+     "line": 11064,
+     "words": "RufinuSy Camment in metra Terent"
+    },
+    {
+     "line": 11137,
+     "words": "Fragmentum codicis excerptarum ecclesiasticorum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Brandt's note says Muratori first published the piece on the emotions, in 1740.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11146,
+     "words": "edidit Muratorius, Antiquität. ItaL III (1740)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Jerome's list in this volume names letters to Probus, to Severus and to his pupil Demetrianus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11193,
+     "words": "Ad Probura epistularum libros"
+    },
+    {
+     "line": 11222,
+     "words": "Ad Senerum epistularum Ubros duos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Damasus told Jerome that many of the letters were very long and rarely discussed Christian teaching, and that short ones, on metres, geography and philosophers, suited schoolmen.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11308,
+     "words": "plurimae epistulae eins usque ad mille spatia uersuum"
+    },
+    {
+     "line": 11309,
+     "words": "raro de nostro dogmate disputant"
+    },
+    {
+     "line": 11318,
+     "words": "scholasticis magig sint apta quam nobis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "In the piece Rufinus quotes, Lactantius is answering a question Probus had asked about the metres of comedies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11066,
+     "words": "dicit: nam quod de metris comoediarum requisisti, et"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "On the Holy Spirit these pieces give Jerome's report, not Lactantius's own words. Jerome calls the view a Jewish error and detestable.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11117,
+     "words": "tius in libris suis et maxime in epistulis"
+    },
+    {
+     "line": 11124,
+     "words": "superior sententia"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Jerome cites an eighth book to Demetrianus, though his list gives two. Brandt records Vallarsi's suggestion to read \"second\"; Monceaux (1905) and a note in Migne's Jerome explain it by a collection of eight books.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11106,
+     "words": "et Firmianus in octauo ad Demetrianum epistularum"
+    },
+    {
+     "line": 11110,
+     "words": "octthio] altero cani"
+    },
+    {
+     "line": 11223,
+     "words": "nnm auditorem suum epistularum libros duos"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 25482,
+     "words": "constituèrent de bonne heure un grand recueil"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 59104,
+     "words": "lectionem omnium Firmiani Epistolarum octo libris"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Brandt leaves open whether the piece on the emotions came from the letters or from the books to Asclepiades.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11145,
+     "words": "fragmentum (aut epistularum aut librorum ad Asclepiadem)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held Latin scan breaks off inside the piece on the emotions and resumes at page 160; the held English translation carries the piece further.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11143,
+     "words": "salubriter sunt insiti, ut per eos ordinate et rationabiliter"
+    },
+    {
+     "line": 11158,
+     "words": "160 Lactanti fragmenta"
+    },
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 10804,
+     "words": "For these affections of the mind being restrained"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The held American English prints four fragments: on the emotions, two on metres, and one on the Galatians. Jerome's two reports about the Holy Spirit are not among them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 10804,
+     "words": "these motions or affections of the mind"
+    },
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 10802,
+     "words": "Fragments of Lactantius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The pieces are in Latin, apart from a few badly scanned Greek lines on page 160.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11139,
+     "words": "lactantius de motibus animi"
+    },
+    {
+     "line": 11162,
+     "words": "oicoopdvtov xÖGfiov xal"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Brandt's 1893 edition (CSEL 27), held as uncorrected scan text with his notes and variant readings mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "title page MDCCCLXXXXIII"
+    },
+    {
+     "line": 8,
+     "words": "nothing was corrected, re-spaced or retyped"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Brandt's note on the Greek lines at page 160 says it is uncertain whether an anonymous writer gave them as his own or as Lactantius's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11165,
+     "words": "an ut Laetantiana anonymnu"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Harnack (1904) says the piece on the emotions cannot be dated, though he sees no reason to doubt that it is genuine.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 23710,
+     "words": "Das  Fragment  aus  der  Schrift  De  motibus  animi"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 23711,
+     "words": "ist  nicht  datierbar"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "date",
+   "statement": "Monceaux (1905) thinks the letters to Probus were probably written at Nicomedia before Lactantius became a Christian, and those to Demetrianus after.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 25459,
+     "words": "Selon toute apparence, c’est aussi à Nicomédie, avant sa"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 25464,
+     "words": "Epistulae ad Probum, en quatre livres"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 25469,
+     "words": "Lactance était déjà chrétien, quand il écrivit les deux livres de"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jerome reports Lactantius on the Holy Spirit",
+   "ref": "Fragments III-IV",
+   "lines": [
+    11095,
+    11125
+   ],
+   "anchor": {
+    "line": 11107,
+    "words": "adserunt spiritum sanctum saepe patrem,"
+   },
+   "speaker": "Jerome, reporting and rejecting Lactantius's view",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "According to Jerome, Lactantius, especially in letters to Demetrianus, denied the Spirit a substance of his own, referred the name to the Father or the Son, and took it to show the holiness of both.",
+   "limit": "A later critic's summary, not a quotation. It shows Jerome's reading of one writer, whose view he rejects."
+  },
+  {
+   "id": "p2",
+   "label": "The emotions are made by God for good use",
+   "ref": "Fragment V",
+   "lines": [
+    11133,
+    11143
+   ],
+   "anchor": {
+    "line": 11142,
+    "words": "initio hominis existunt conditi et naturae humanae utiliter"
+   },
+   "speaker": "An excerpt; a note in the manuscript's margin names Lactantius",
+   "questions": [],
+   "establishes": "Fear, love, anger, pity and other movements of the mind were made by God with human nature, usefully, to be governed in order and by reason.",
+   "limit": "A short excerpt of uncertain source, cut off mid-sentence in this scan."
+  }
+ ]
+}

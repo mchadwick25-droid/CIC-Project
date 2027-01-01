@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "peeters-histoires-monastiques-georgiennes-in-anale/life-of-john-and-euthymius-life-of-george-the-hagiorite-lati",
+ "file": "peeters_histoires-monastiques-georgiennes-in-analecta-bollandiana-36-37-lat-fra_1917-1919.txt",
+ "title": "Lives of John and Euthymius and of George the Hagiorite, Georgian monks of Athos (Peeters's Latin)",
+ "row_ids": [
+  "peeters_histoires-monastiques-georgiennes-in-analecta-bollandiana-36-37-lat-fra_1917-1919--life-of-john-and-euthymius-life-of-george-the-hagiorite"
+ ],
+ "work_lines": [
+  414,
+  8997
+ ],
+ "in_brief": "Two Georgian saints' lives in Peeters's Latin. The first tells of John and Euthymius at the Georgian monastery on Mount Athos, and its quarrel with Greek monks. The second, by a disciple, follows George the Hagiorite as translator, teacher of orphans and defender of Georgian church practice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title of the Life of John and Euthymius names George, a priest and monk, as writer. Peeters takes him for George the Hagiorite, whose own Life says he wrote Euthymius's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 699,
+     "words": "Georgio presbytero et monacho"
+    },
+    {
+     "line": 600,
+     "words": "raison de melire en doute que cetle Vise soit"
+    },
+    {
+     "line": 4507,
+     "words": "magni Euthymii vitam conscripsit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Life of George the Hagiorite is by a disciple of his, who travelled with him and tells parts of the story as \"we\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7863,
+     "words": "Postridie ad palatium accersiti"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Peeters, less certainly, identifies this disciple with a George, priest and monk, who names himself in a manuscript note. Another scholar read the name as Gregory; Peeters blames a misread abbreviation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4123,
+     "words": "Haec ego indignus presbyter"
+    },
+    {
+     "line": 4147,
+     "words": "La lecon « Grégoire » adoptée par M. Khakhanov"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Peeters dates the Life of John and Euthymius to about 1045, partly because it says nothing of later events.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 643,
+     "words": "dale, au début: de son gouvernement"
+    },
+    {
+     "line": 657,
+     "words": "que celle-ci fut. écrite vers. 1045"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Peeters reasons that the Life of George was written some years after 1066, and no later than 1072, when King Bagrat IV died.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3996,
+     "words": "L'auteur a conduit son. récit jusqu'à l'an-"
+    },
+    {
+     "line": 4007,
+     "words": "marquée par. l'année. 1072"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "A recluse named George, on the Wonderful Mountain near Antioch, asked for the life and death of George the Hagiorite to be written down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4176,
+     "words": "rogaverat ut sancti patris nostri Georgii Hagioritae vita"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Life of George opens with a letter to George the recluse. Peeters calls him the saint's teacher, and thinks he had taught the author too.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4174,
+     "words": "Epistula' ad Georgium soripta, inclusum clarissimum"
+    },
+    {
+     "line": 3906,
+     "words": "qui avait été le maitre de S. Georges"
+    },
+    {
+     "line": 3955,
+     "words": "celus-ci, disciple de Georges le. Reclus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A memorial near the end of the Life of John and Euthymius gives the Georgian side of a struggle with Greek monks over the Athos monastery, so that later Georgians would not forget it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3469,
+     "words": "ne tanta mala quibus nos Graeci affecerant"
+    },
+    {
+     "line": 3472,
+     "words": "communi consilio una congregati atque unanimi sententia"
+    },
+    {
+     "line": 3726,
+     "words": "ad nostrae gentis posteros transmi-"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The disciple's Life of George praises him as a translator of church books, a teacher of orphans, and a defender of the Georgian church before the patriarch of Antioch and the emperor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6272,
+     "words": "Epistulas catholicas"
+    },
+    {
+     "line": 7339,
+     "words": "Hi omnes in unum coetum collecti unaque congregati"
+    },
+    {
+     "line": 6604,
+     "words": "Atque unus ex duodecim sanctis"
+    },
+    {
+     "line": 7771,
+     "words": "nos et vos pane fermentato"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "Both works praise holy men as patterns to imitate. The Life of John and Euthymius calls itself also a discourse on their approved ways.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 698,
+     "words": "de probatis eorum moribus, conscripta"
+    },
+    {
+     "line": 4500,
+     "words": "quae posteris forma et exem-"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "Peeters rates both Lives, above all George's, as very serious evidence for Athos and for the political and religious history of the time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 391,
+     "words": "comme deux documents de tres. sérieuse"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The Lives were written in Georgian. What is held here is Peeters's Latin translation, so the wording is his, not the authors'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3869,
+     "words": "racontés en langue géorgienne"
+    },
+    {
+     "line": 321,
+     "words": "traduits. in angustia temporum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Peeters translated in wartime, with many interruptions. He revised the work carefully but would not promise it shows no trace of those conditions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "in angustia temporum"
+    },
+    {
+     "line": 324,
+     "words": "nous n'oserions pas répondre que"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "For John and Euthymius, Peeters's main text rests on a manuscript the monk Michael signed in 1074. Peeters warns that it is a copy, not made under the author's eye.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 479,
+     "words": "qui stgnait son ouvrage en. l'année. 1074"
+    },
+    {
+     "line": 668,
+     "words": "qu'il ne: travatllatt. pat 'sous le regard"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "For the Life of George, Peeters says no one has managed to see the older manuscript once reported at the Athos monastery. His main text rests on a copy of 1733.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3879,
+     "words": "doit étre bien gardé"
+    },
+    {
+     "line": 3891,
+     "words": "un exemplaire. daté de 1733"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The Life of John and Euthymius tells of two Jewish disputants struck dumb after insulting the faith: one is healed and becomes Christian, the other dies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2141,
+     "words": "extemplo mutus ille factus"
+    },
+    {
+     "line": 2187,
+     "words": "factus est ac postridie animam edidit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction to the two Lives, lines 300-720 and 3823-4100"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Euthymius, healed as a child, begins translating into Georgian",
+   "ref": "Life of John and Euthymius, §§23-24",
+   "lines": [
+    1785,
+    1878
+   ],
+   "anchor": {
+    "line": 1843,
+    "words": "terra ex gravi librorum inopia laborat"
+   },
+   "speaker": "The biographer, quoting Euthymius's father John",
+   "questions": [],
+   "establishes": "John says Georgia badly lacked books, and tells Euthymius to translate. A healing vision of the Mother of God first gave the boy fluent Georgian.",
+   "limit": "A saint's life telling of its own community's founder, in Peeters's Latin. The healing is told as a wonder."
+  },
+  {
+   "id": "p2",
+   "label": "Euthymius disputes with two learned Jews",
+   "ref": "Life of John and Euthymius, §§29-30",
+   "lines": [
+    2128,
+    2188
+   ],
+   "anchor": {
+    "line": 2132,
+    "words": "Iudaeus quidam erat in lege peri"
+   },
+   "speaker": "The biographer",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "How this Life told Christian-Jewish argument: each Jew is pressed, insults the faith, and is struck dumb at the saint's word. One is healed and becomes Christian; the other dies next day.",
+   "limit": "A Christian hagiographer's account only; no Jewish voice survives in it beyond what he reports."
+  },
+  {
+   "id": "p3",
+   "label": "Meals, wine and discipline in the Georgian house on Athos",
+   "ref": "Life of John and Euthymius, §§41-44",
+   "lines": [
+    2418,
+    2556
+   ],
+   "anchor": {
+    "line": 2498,
+    "words": "vino numquam"
+   },
+   "speaker": "The biographer",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "House discipline under Euthymius: beating and penance for quarrels, silent common meals, wine for the brothers. He himself fasted on bread and water three days a week, and tasted their food to check it.",
+   "limit": "One monastery's customs as an admiring biographer tells them; it does not speak for lay people or other houses."
+  },
+  {
+   "id": "p4",
+   "label": "The Georgian monks' account of their struggle with the Greeks",
+   "ref": "Life of John and Euthymius, §§82-89",
+   "lines": [
+    3469,
+    3768
+   ],
+   "anchor": {
+    "line": 3505,
+    "words": "Quandoquidem divina gratia et misericordia impulsi"
+   },
+   "speaker": "The Georgian brothers, writing in the first person plural",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "They say two heads, both named George, favoured the Greek monks. They record insults, beatings and appeals, two judgements by emperors in their favour, and a curse on anyone who betrays the house.",
+   "limit": "One party's memorial in a live quarrel. The Greek monks are not heard."
+  },
+  {
+   "id": "p5",
+   "label": "George answers the patriarch of Antioch on Georgia's church",
+   "ref": "Life of George the Hagiorite, §§50-52",
+   "lines": [
+    6538,
+    6702
+   ],
+   "anchor": {
+    "line": 6604,
+    "words": "Atque unus ex duodecim sanctis"
+   },
+   "speaker": "The biographer, reporting George and the patriarch of Antioch",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Told that no apostle reached Georgia, so it should obey Antioch, George answers that Andrew converted it and Simon is buried there. Peter's see, he adds, should obey Andrew's.",
+   "limit": "A Georgian disciple's account of a win for his side. The apostolic mission is George's argument, not proof of it."
+  },
+  {
+   "id": "p6",
+   "label": "George gathers and teaches eighty orphans",
+   "ref": "Life of George the Hagiorite, §§64-68",
+   "lines": [
+    7246,
+    7448
+   ],
+   "anchor": {
+    "line": 7334,
+    "words": "necdum tamen ab infantia admodum distantes"
+   },
+   "speaker": "The biographer",
+   "questions": [
+    "C8.S7",
+    "C10.S4"
+   ],
+   "establishes": "After plague and famine George took in children and others, freed some from slavery, and taught them scripture and then other learning, class by class.",
+   "limit": "Admiring account by a disciple; the figure of eighty includes some adults and old people."
+  },
+  {
+   "id": "p7",
+   "label": "George explains leavened and unleavened bread to the emperor",
+   "ref": "Life of George the Hagiorite, §§76-78",
+   "lines": [
+    7731,
+    7830
+   ],
+   "anchor": {
+    "line": 7771,
+    "words": "nos et vos pane fermentato"
+   },
+   "speaker": "The biographer, reporting Emperor Constantine Ducas and George",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "George says Greeks and Georgians use leavened bread and mixed wine for set reasons, yet Romans, using unleavened bread and pure wine, also keep right faith.",
+   "limit": "A Georgian view in a disciple's telling. George also calls Armenian faith perverse. Peeters thinks the words George credits to John Chrysostom are probably not his."
+  },
+  {
+   "id": "p8",
+   "label": "George as translator, and his list of books",
+   "ref": "Life of George the Hagiorite, §§42-44",
+   "lines": [
+    6204,
+    6345
+   ],
+   "anchor": {
+    "line": 6272,
+    "words": "Epistulas catholicas"
+   },
+   "speaker": "The biographer",
+   "questions": [],
+   "establishes": "The disciple praises George's translations, made largely at night, his revision of older versions, and lists Bible readings, service books and Fathers among them.",
+   "limit": "A disciple's praise and list; it does not show how widely the books were copied or read."
+  }
+ ]
+}

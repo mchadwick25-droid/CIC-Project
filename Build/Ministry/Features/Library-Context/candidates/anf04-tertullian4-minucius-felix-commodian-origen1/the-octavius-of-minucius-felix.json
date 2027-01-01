@@ -1,0 +1,472 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/the-octavius-of-minucius-felix",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "The Octavius of Minucius Felix",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--the-octavius-of-minucius-felix"
+ ],
+ "work_lines": [
+  17185,
+  19526
+ ],
+ "in_brief": "A Latin dialogue by Minucius Felix. The pagan Caecilius attacks the Christians, Octavius answers him, and Caecilius yields. Minucius narrates and sits between them as arbiter. Its date is disputed, and the translator warns that the text is often corrupt.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is The Octavius of Minucius Felix. The narrator sits as arbiter, and both other speakers address him as Marcus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17187,
+     "words": "The Octavius of"
+    },
+    {
+     "line": 17268,
+     "words": "good man, my brother Marcus"
+    },
+    {
+     "line": 17350,
+     "words": "Although to you, Marcus my brother"
+    },
+    {
+     "line": 17334,
+     "words": "arbitrator, and"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translator reports Jerome's statement that Minucius was an advocate at Rome before his conversion, and says very little else is known of him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17120,
+     "words": "Minucius Felix is said by"
+    },
+    {
+     "line": 17124,
+     "words": "Very little else is known, however, of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator says the date is keenly disputed: about 166 if Tertullian borrowed from Minucius, or early third century if Minucius borrowed from Tertullian's Apology.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17131,
+     "words": "The date of its composition is still a matter of keen"
+    },
+    {
+     "line": 17139,
+     "words": "Octavius was written probably about the year 166"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The American editor holds that Minucius drew on Tertullian, and so dates him no earlier than 205. He calls the modern discussion perhaps not yet settled.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17050,
+     "words": "It turns upon the doubt as to his place with respect to"
+    },
+    {
+     "line": 17063,
+     "words": "The modern discussion of the matter is"
+    },
+    {
+     "line": 17059,
+     "words": "he could not have written before"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The American editor suggests it was probably written at Cirta in Africa, because the pagan speaker calls Fronto 'our Cirtensian'. The story itself is set at Ostia.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19001,
+     "words": "probably written in Cirta,"
+    },
+    {
+     "line": 17247,
+     "words": "agreed to go to that very pleasant city Ostia"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Minucius writes recalling Octavius, who has died, and especially the discourse by which Octavius converted Caecilius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17203,
+     "words": "when he departed"
+    },
+    {
+     "line": 17219,
+     "words": "discourse of his, wherein by very weighty arguments he"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a dialogue set as a remembered debate: the pagan Caecilius speaks, the Christian Octavius replies, and Caecilius then accepts providence, God and the Christians' way of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17321,
+     "words": "the matter is"
+    },
+    {
+     "line": 17943,
+     "words": "And thus Octavius began:"
+    },
+    {
+     "line": 19499,
+     "words": "substance of the question, I both confess concerning providence"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author writes as a convert from the old religion. The pagan case reaches the reader inside his Christian book, where it is answered and given up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17214,
+     "words": "after the gloom had been dispersed, I emerged from the abyss of"
+    },
+    {
+     "line": 17352,
+     "words": "being carefully informed in both kinds of life, you have rejected the"
+    },
+    {
+     "line": 19523,
+     "words": "After these things we departed, glad and cheerful"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The charges of incest, infant killing and worshipping an ass's head are spoken by the pagan Caecilius as reports he has heard. Octavius later rejects them as false.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17624,
+     "words": "these things, would intelligent report speak"
+    },
+    {
+     "line": 17640,
+     "words": "Now the story about the initiation of young novices is"
+    },
+    {
+     "line": 18860,
+     "words": "them false rumours are both sown and cherished"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The American editor treats the work as Latin, among the earliest Christian writing in that language, and praises its Ciceronian style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17042,
+     "words": "Minucius Felix gives to Christian thought its earliest clothing in"
+    },
+    {
+     "line": 17047,
+     "words": "a disciple of Cicero and a precursor of Lactantius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the English translation by Robert Ernest Wallis in Ante-Nicene Fathers volume 4, with bracketed and footnoted remarks added to it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17030,
+     "words": "Translated by the Rev. Robert Ernest"
+    },
+    {
+     "line": 17178,
+     "words": "[Dr. Wallis, the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The translator says one manuscript survives, where the work stands as the eighth book of Arnobius. Balduinus identified the real author in 1560.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17157,
+     "words": "Only one manuscript"
+    },
+    {
+     "line": 17165,
+     "words": "appears in the ms. as the eighth book of Arnobius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The translator warns that the text is very uncertain and often certainly corrupt, so many passages seem confused and some hopelessly obscure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17155,
+     "words": "the text as we have it is"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "An ANF footnote makes the author chief magistrate of Cirta from 210 to 217. Harnack in 1904 reports the Cirta inscriptions as naming Marcus Caecilius Natalis, perhaps, but doubtfully, the dialogue's pagan speaker.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17656,
+     "words": "discovery goes to show that our author was the chief"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18420,
+     "words": "einen M. Caecilius Natalis in den JJ. 210"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18550,
+     "words": "doch bleibt die Identität zweifelhaft"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Harnack in 1904 argued that Minucius wrote a considerable time after Tertullian, most likely between the emperors Maximinus Thrax and Decius. He admits that most critics then thought otherwise.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18515,
+     "words": "Minucius hat nach Tertullian geschrieben"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18547,
+     "words": "daß er zwischen Maximinus Thrax"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 18369,
+     "words": "Die große Menge der Kritiker"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The American editor notes that Minucius is blamed for using little Scripture. He replies that Octavius could hardly have used it against a scoffing pagan opponent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19134,
+     "words": "for not introducing more Scripture"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the American editor's and translator's notices (lines 17040-17181), chapter I (17191-17224) and the closing chapter (19512-19526)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The pagan case: secret meetings and rumoured crimes",
+   "ref": "chs. VIII-IX",
+   "lines": [
+    17550,
+    17670
+   ],
+   "anchor": {
+    "line": 17582,
+    "words": "of a reprobate, unlawful, and desperate faction"
+   },
+   "speaker": "Caecilius, the pagan opponent, as written by Minucius",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The accusations the dialogue puts in a pagan's mouth: a secretive faction of the unlearned and women, worship of a crucified man and an ass's head, infant murder, incest and shameful feasts.",
+   "limit": "An opponent's charges, set down by a Christian author to be answered, and partly given as hearsay. They are not evidence of what Christians did.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p2",
+   "label": "God known from the order of the world",
+   "ref": "chs. XVII-XVIII",
+   "lines": [
+    18002,
+    18171
+   ],
+   "anchor": {
+    "line": 18036,
+    "words": "look into the things which are below and around, than that there is"
+   },
+   "speaker": "Octavius, the Christian speaker",
+   "questions": [
+    "C2.S1",
+    "C2.S6"
+   ],
+   "establishes": "Octavius argues from sky, seasons, sea and the human body that one God governs all, cannot be seen or measured, and needs no other name.",
+   "limit": "One Christian speaker's argument to a pagan in a literary debate. It reasons from nature, earthly kingdoms and common speech."
+  },
+  {
+   "id": "p3",
+   "label": "Demons behind images and oracles, driven out by Christians",
+   "ref": "chs. XXVI-XXVII",
+   "lines": [
+    18700,
+    18811
+   ],
+   "anchor": {
+    "line": 18792,
+    "words": "concerning themselves, as often as they are driven by us from bodies by"
+   },
+   "speaker": "Octavius, the Christian speaker",
+   "questions": [
+    "C13.S2",
+    "C11.S2"
+   ],
+   "establishes": "Octavius says demons lurk in statues and oracles, disturb bodies and minds, and confess and leave bodies when Christians command them by the one true God.",
+   "limit": "A debater's claim in a polemic against pagan worship. It states what Christians are presented as believing and doing, not an observed case."
+  },
+  {
+   "id": "p4",
+   "label": "Octavius answers the charges of infant blood and incest",
+   "ref": "chs. XXVIII-XXXI",
+   "lines": [
+    18815,
+    19047
+   ],
+   "anchor": {
+    "line": 18826,
+    "words": "Believe us ourselves when penitent, for we"
+   },
+   "speaker": "Octavius, the Christian speaker",
+   "questions": [
+    "C9.S1",
+    "C8.S5"
+   ],
+   "establishes": "Speaking as 'we', he says converts once believed the rumours and tortured Christians into denial. He rejects the charges, condemns exposure and abortion, and describes single marriage and sober meals.",
+   "limit": "A defence against slander, so it shows Christians at their best. The counter-charges against pagans are polemic.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p5",
+   "label": "No temples, altars or images of God",
+   "ref": "ch. XXXII",
+   "lines": [
+    19051,
+    19106
+   ],
+   "anchor": {
+    "line": 19059,
+    "words": "worship, if we have not temples and altars?"
+   },
+   "speaker": "Octavius, the Christian speaker",
+   "questions": [
+    "C7.S4",
+    "C2.S8"
+   ],
+   "establishes": "Octavius says Christians make no image of God and build him no temple. A pure mind, justice and rescuing people from danger are their sacrifices.",
+   "limit": "An apologist's answer to the charge of secrecy. It speaks for the Christians this author knows or presents, not for every church or time."
+  },
+  {
+   "id": "p6",
+   "label": "Resurrection, burial and the fire of punishment",
+   "ref": "chs. XXXIV-XXXV",
+   "lines": [
+    19150,
+    19270
+   ],
+   "anchor": {
+    "line": 19195,
+    "words": "who is so foolish or so brutish as"
+   },
+   "speaker": "Octavius, the Christian speaker",
+   "questions": [
+    "C3.S1",
+    "C3.S6",
+    "C3.S2",
+    "C12.S5"
+   ],
+   "establishes": "He argues the body can be raised, says Christians prefer burial in the earth, and describes punishing fire with no measure or end.",
+   "limit": "Argument aimed at a pagan, leaning on philosophers and poets. Notes mark some wording as doubtful, and the American editor takes the line about being 'nothing after death' as argument, not the author's belief."
+  },
+  {
+   "id": "p7",
+   "label": "Poverty, suffering, martyrdom and staying from the shows",
+   "ref": "chs. XXXVI-XXXVIII",
+   "lines": [
+    19274,
+    19466
+   ],
+   "anchor": {
+    "line": 19337,
+    "words": "How beautiful is the spectacle to God when"
+   },
+   "speaker": "Octavius, the Christian speaker",
+   "questions": [
+    "C4.S3",
+    "C14.S1",
+    "C9.S2",
+    "C12.S1",
+    "C10.S1",
+    "C11.S3"
+   ],
+   "establishes": "He answers that the mind is free and fate is God's foreseeing judgement; poverty and pain are training; martyrs' endurance is victory. Christians avoid the shows, sacrificial leavings and crowning the dead.",
+   "limit": "An idealised reply to pagan mockery, praising endurance in general terms. A footnote says some have taken the chapter as a sign of persecution at the time of writing."
+  }
+ ]
+}

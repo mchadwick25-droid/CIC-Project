@@ -1,0 +1,12 @@
+{"file":"machen_christianity-and-liberalism_1923.txt","sha256":"7a2f9c004e3a8c7100c57bd1ba8412278d2a0e299777ee57f4ba444d6e2a8436","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":62705,"covered":0.958,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":8801,"ok":true}},"contents_lines":[]},"sections":[
+["preface",1,"PREFACE",137,157,156,1,"3953eafe4c37"],
+["contents",1,"CONTENTS",163,205,46,1,"8dbaa0b9d895"],
+["chapter1",1,"CHAPTER I / INTRODUCTION",208,1092,5169,0,"120e3f52aeec"],
+["chapter2",1,"CHAPTER II / DOCTRINE",1095,3138,12434,0,"c8a5364e3446"],
+["chapter3",1,"CHAPTER III / GOD AND MAN",3141,3879,4895,0,"78fb5bc15d1b"],
+["chapter4",1,"CHAPTER IV / THE BIBLE",3882,4435,3397,0,"28e15d493702"],
+["chapter5",1,"CHAPTER V / CHRIST",4438,6583,12541,0,"12504b644aa6"],
+["chapter6",1,"CHAPTER VI / SALVATION",6586,8801,13700,0,"908055ea5e66"],
+["chapter7",1,"CHAPTER VII / THE CHURCH",8804,10066,7914,0,"929d2720e870"],
+["index",1,"INDEX",10075,10997,2348,1,"264cc15165f7"]
+]}

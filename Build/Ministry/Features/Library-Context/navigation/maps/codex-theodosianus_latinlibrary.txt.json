@@ -1,0 +1,14 @@
+{"file":"codex-theodosianus_latinlibrary.txt","sha256":"5c1be53ad10486d26079d97cb7ca6a50ddc426f769d315757f55d313ced14f01","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":239958,"covered":1.0,"families":{"book":{"n":12,"missing":0,"resets":0,"quality":0.85,"clean":1.0,"median_words":13324,"ok":true}},"contents_lines":[]},"sections":[
+["book1",1,"LIBER PRIMUS",10,398,11802,0,"3791d7673596"],
+["book2",1,"LIBER SECUNDUS",399,805,13324,0,"f404827547ce"],
+["book3",1,"LIBER TERTIUS",806,1085,10335,0,"9f13cbc29b33"],
+["book4",1,"LIBER QUARTUS",1086,1393,10890,0,"8cf2a4d5a1cf"],
+["book5",1,"LIBER QUINTUS",1394,1606,7586,0,"f4480b26e950"],
+["book6",1,"LIBER SEXTUS",1607,2212,18679,0,"30b8e301a81a"],
+["book7",1,"LIBER SEPTIMUS",2213,2719,15027,0,"d0cd42c1311d"],
+["book8",1,"LIBER OCTAVUS",2720,3314,19524,0,"bcfa6cd1ad97"],
+["book9",1,"LIBER NONUS",3315,4045,23551,0,"0f5f4ac06f81"],
+["book10",1,"LIBER DECIMUS",4046,4459,12276,0,"675aae2d5f36"],
+["book11",1,"LIBER UNDECIMUS",4460,5242,26602,0,"ca649e535d1c"],
+["book12",1,"LIBER DUODECIMUS",5243,7502,70359,0,"ee37bc1abfb3"]
+]}

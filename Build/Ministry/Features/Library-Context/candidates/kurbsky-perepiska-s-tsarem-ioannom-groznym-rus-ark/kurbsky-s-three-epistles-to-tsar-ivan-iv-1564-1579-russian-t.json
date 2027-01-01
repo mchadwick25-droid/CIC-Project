@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "work_key": "kurbsky-perepiska-s-tsarem-ioannom-groznym-rus-ark/kurbsky-s-three-epistles-to-tsar-ivan-iv-1564-1579-russian-t",
+ "file": "kurbsky_perepiska-s-tsarem-ioannom-groznym-rus_arkheograficheskaia-kommissiia1914.txt",
+ "title": "Prince Kurbsky's three letters to Tsar Ivan IV, 1564 to 1579 (Russian)",
+ "row_ids": [
+  "kurbsky_perepiska-s-tsarem-ioannom-groznym-rus_arkheograficheskaia-kommissiia1914--kurbsky-s-three-epistles-to-tsar-ivan-iv-1564-1579-russian"
+ ],
+ "work_lines": [
+  517,
+  12139
+ ],
+ "in_brief": "Letters in old Russian from a prince who had gone over to the Polish king, accusing Tsar Ivan of killing and persecuting his own people and calling him to repent. They give one side of a bitter quarrel. The tsar's replies are printed between them. Whether the letters are genuine is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters carry Prince Andrei Kurbsky's name; the short and long answers are headed or signed as his.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9071,
+     "words": "КРАТКОЕ ОТВЪЩАН1Е КНЯЗЯ АНДРЕЯ КУРБЬСКАГО"
+    },
+    {
+     "line": 11655,
+     "words": "Андрзи Курбеюми княжа на Ковлю"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A heading in two manuscripts, given in the editors' notes, says Kurbsky left Yuriev for King Sigismund Augustus in the year 7072 (1563-1564) and wrote to the tsar from Poland.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "Въ лЪто 7072 князь Андреи княжь Михаиловь сынъ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The long answer is dated at Polotsk, the third day after King Stephen took it; an editors' note gives 31 August 1579. The postscript follows a victory at Sokol, noted as September 1579.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11648,
+     "words": "Писано во преславномъ граде По-"
+    },
+    {
+     "line": 11704,
+     "words": "Полоциз взипз Стефаноме Баторель"
+    },
+    {
+     "line": 11754,
+     "words": "81-г0 августа 1579"
+    },
+    {
+     "line": 12147,
+     "words": "взять 95-20 сентября 1579 года"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The first letter is dated at Wolmar, a town of King Sigismund Augustus; the later dated parts are written at Polotsk, then King Stephen's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 833,
+     "words": "Писано Волмере??, граде"
+    },
+    {
+     "line": 12134,
+     "words": "Писано въ Полотцку государя"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "They are addressed to Tsar Ivan. Near its close the first says the writer will have it laid in his own grave, as he goes with the tsar to God's judgement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 830,
+     "words": "во гробъ ‘со собою 3! повелю"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The first letter protests the tsar's killing of commanders and others, and the writer's own loss of everything and flight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 550,
+     "words": "темъ предалъ еси"
+    },
+    {
+     "line": 610,
+     "words": "Но вкупВ всЪ реку конечне?: всего"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The long answer says a reply to the tsar's earlier letter had long been ready but could not be sent, because the tsar had closed the Russian land.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10427,
+     "words": "возмогохъ послати, непохвального ради"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These are polemical letters: a first letter, a short answer, and a long answer to the tsar's second letter, with a later postscript. The tsar's letters are printed between them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9071,
+     "words": "КРАТКОЕ ОТВЪЩАН1Е КНЯЗЯ АНДРЕЯ"
+    },
+    {
+     "line": 9666,
+     "words": "На ВОУЮ СТИСтОЮ отощан"
+    },
+    {
+     "line": 11658,
+     "words": "пророцы плакали и рыдали"
+    },
+    {
+     "line": 966,
+     "words": "Послане царя Тоанва Васильевича"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The long answer inserts two chapters from Cicero's book called Paradoxes, to argue that forced flight is not treason.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10484,
+     "words": "А всяко посылаю ти двЪ главы"
+    },
+    {
+     "line": 10540,
+     "words": "ГИ ЦЫЦЕРОВЫ“. ГЛАГОЛЕМЫЯ"
+    },
+    {
+     "line": 463,
+     "words": "вольное бЪгство не есть измзна"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The writer speaks as a wronged exile now serving the Polish king, naming him his sovereign; it is one side of a quarrel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12134,
+     "words": "Писано въ Полотцку государя"
+    },
+    {
+     "line": 834,
+     "words": "ря3* моего, Августа УКигиманта"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The letters are in sixteenth-century Russian with heavy Church Slavonic forms, printed in the old spelling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 912,
+     "words": "кати, о царю! Въ закон Господни"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The Imperial Archaeographic Commission's 1914 volume is a separate printing from its edition of Kurbsky's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "отдЪльными оттисками нфкоторыя изъ сочиненй"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors print from a list of later manuscript copies, mostly in seventeenth-century hands, with an archive copy as base text for some letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "№ 18, прежний № 80/2). Въ ЛИСТЪ, 454 лл.; скоропись"
+    },
+    {
+     "line": 102,
+     "words": "списокъ положенъ въ основане текста"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan runs two columns and variant readings into one another, so sentences break off and resume. Check wording against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 517,
+     "words": "ЭПИСТОЛТА 1 ПЕРВАЯ КНЯЗЯ АНДРЕЯ"
+    },
+    {
+     "line": 558,
+     "words": "Тоанну Васильевичю всеа Росс листь"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The library's header to this file warns that scholars contest the authenticity and dating of the correspondence, citing Keenan (1971), and that this 1914 edition does not discuss the dispute.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The authenticity and dating of this correspondence are contested in scholarship"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "the arguments for and against authenticity: title pages, manuscript list and contents summary, lines 11-516"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The first letter's charges against the tsar",
+   "ref": "First letter, opening",
+   "lines": [
+    517,
+    700
+   ],
+   "anchor": {
+    "line": 541,
+    "words": "Про 15 что, царю, сильныхъ во Из-"
+   },
+   "speaker": "Kurbsky, to Tsar Ivan",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Kurbsky accuses the tsar of killing the strong in Israel, shedding blood in churches and persecuting the loyal, and recounts his own service and losses.",
+   "limit": "An exile's accusation in his own cause; it is not an independent record of what the tsar did."
+  },
+  {
+   "id": "p2",
+   "label": "God's judgement, the saints and the grave",
+   "ref": "First letter, close",
+   "lines": [
+    771,
+    866
+   ],
+   "anchor": {
+    "line": 782,
+    "words": "престанно *° вошяти со слезами на тя"
+   },
+   "speaker": "Kurbsky, to Tsar Ivan",
+   "questions": [
+    "C3.S1",
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "He says he will cry to the Trinity against the tsar, calls on the Mother of God and saints, names a holy ancestor's healing relics, and appeals to judgement.",
+   "limit": "One layman's devotion and threat inside a political letter; it does not show wider teaching or practice."
+  },
+  {
+   "id": "p3",
+   "label": "The short answer: leaving judgement to Christ",
+   "ref": "Short answer",
+   "lines": [
+    8937,
+    9155
+   ],
+   "anchor": {
+    "line": 9094,
+    "words": "тамо глаголати, предъ маестатомъ"
+   },
+   "speaker": "Kurbsky, to Tsar Ivan",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "He mocks the tsar's long letter, declines to answer it word by word, leaves the matter to Christ's judgement, and says knightly men should not quarrel like slaves.",
+   "limit": "His own stated reason for restraint, set beside sharp accusations in the same lines."
+  },
+  {
+   "id": "p4",
+   "label": "Doubting the tsar's repentance; defending Sylvester",
+   "ref": "Long answer, opening",
+   "lines": [
+    9669,
+    10040
+   ],
+   "anchor": {
+    "line": 9962,
+    "words": "ные, многими лЪфты застарЪвиияся"
+   },
+   "speaker": "Kurbsky, to Tsar Ivan",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He refuses to act as the tsar's confessor, questions his repentance, and praises the priest Sylvester as a confessor who rebuked him and held back his rage.",
+   "limit": "A partisan portrait of Sylvester by the tsar's opponent; the tsar is answered, not heard, here."
+  },
+  {
+   "id": "p5",
+   "label": "Forced oaths, flight and burning churches",
+   "ref": "Long answer, self-defence",
+   "lines": [
+    10146,
+    10262
+   ],
+   "anchor": {
+    "line": 10163,
+    "words": "Господню словеси: «аще же°, рече 8,"
+   },
+   "speaker": "Kurbsky, answering the tsar's charges",
+   "questions": [
+    "C9.S2",
+    "C9.S4"
+   ],
+   "establishes": "He argues a forced oath's sin lies on the forcer and Christ bids the persecuted flee; confesses burning Vitebsk and its churches at the tsar's command; says he refused to march with the Perekop tsar.",
+   "limit": "His self-defence against charges of treason and sacrilege. He admits raiding Russian land for the Polish king, and that one church burned, he says without his knowledge."
+  },
+  {
+   "id": "p6",
+   "label": "Pagan philosophers put Christians to shame",
+   "ref": "Long answer, after the Cicero chapters",
+   "lines": [
+    11036,
+    11106
+   ],
+   "anchor": {
+    "line": 11042,
+    "words": "поганске вилосоеи, по естественному"
+   },
+   "speaker": "Kurbsky, to Tsar Ivan",
+   "questions": [
+    "C11.S3",
+    "C4.S6"
+   ],
+   "establishes": "He says pagan philosophers reached truth and wisdom by natural law, as the Apostle says, while Christians fall short even of that.",
+   "limit": "A rhetorical use of Romans against his opponent, not a worked-out teaching on who is saved."
+  },
+  {
+   "id": "p7",
+   "label": "A last call to repent",
+   "ref": "Postscript, close",
+   "lines": [
+    11993,
+    12139
+   ],
+   "anchor": {
+    "line": 12051,
+    "words": "и воспряни! Н"
+   },
+   "speaker": "Kurbsky, to Tsar Ivan",
+   "questions": [
+    "C4.S4",
+    "C4.S3"
+   ],
+   "establishes": "He urges the tsar to remember his first days, rise and repent: it is not too late, since the free will God gave for repentance lasts until death.",
+   "limit": "A plea joined to heavy accusations; it states his view of repentance and will in passing."
+  }
+ ]
+}

@@ -1,0 +1,504 @@
+{
+ "schema_version": 1,
+ "work_key": "sulpicius-severus-libri-qui-supersunt-chronica-vit/chronica-vita-martini-epistulae-dialogi-csel-1-latin",
+ "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+ "title": "Sulpicius Severus: the Chronicle, the Life of Martin, the Letters and the Dialogues (Halm's Latin edition)",
+ "row_ids": [
+  "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1--chronica-vita-martini-epistulae-dialogi-latin"
+ ],
+ "work_lines": [
+  497,
+  12236
+ ],
+ "in_brief": "Latin works of Sulpicius Severus: a short sacred history reaching to his own day, a Life of Martin of Tours, three letters, and Dialogues. The Chronicle takes the Nicene side against the Arians. The books on Martin admire him and report wonders, which one speaker says were already doubted. An English translator warns of many inaccuracies in the Chronicle's first part.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Halm, the 1866 editor, judges that apart from the Chronicle only the books on Martin seem to survive from Severus. He prints seven further letters bearing Severus's name in an appendix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 281,
+     "words": "Praeter chronicorum libros non alii Sulpidi Seueri"
+    },
+    {
+     "line": 447,
+     "words": "Restat ut de appendice septem epistolarum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 519,
+     "words": "Res a mundi eiordio sacria litteris editas"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Halm's Latin edition, Vienna 1866, is volume 1 of the Vienna corpus. He counts two Dialogues but keeps the received numbering of three. The held file is uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Corpus Scriptorum Ecclesiasticorum Latinorum vol. I"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1866"
+    },
+    {
+     "line": 485,
+     "words": "Scripsi Monachii mense Augusto a. 1866"
+    },
+    {
+     "line": 291,
+     "words": "sed eum non constitisse nisi duobus dialogis"
+    },
+    {
+     "line": 8,
+     "words": "Google's scan notice and OCR errors remain as scanned"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Chronicle's preface says many had urged Severus, wishing to learn sacred history through brief reading. It aims to teach the unlearned and to convince the learned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 521,
+     "words": "multis id a me et studiose"
+    },
+    {
+     "line": 536,
+     "words": "usurpasse, ut et imperitos docerem et litteratos coiiuincerem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "For the Chronicle, Severus says he condensed the sacred books and also used secular historians to fix dates, keep the sequence and supply what was missing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 533,
+     "words": "tempora continuandamque seriem usum esse historicis"
+    },
+    {
+     "line": 537,
+     "words": "aeramtameu ea qnae de sacris uoluminibus breuiata"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Chronicle counts 372 years from the crucifixion to Stilicho's consulship, and says the quarrel after Priscillian's execution had then run fifteen years. Its English translator puts its end at A.D. 400.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4730,
+     "words": "a quo tempore usqne iu Stiliconem consulem"
+    },
+    {
+     "line": 6004,
+     "words": "bellum eiarserat, quod iam per"
+    },
+    {
+     "line": 443,
+     "words": "down to the year",
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The third Dialogue says Martin lived sixteen more years after an event at Trier, so that Dialogue was written after Martin's death.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11929,
+     "words": "sedecim postea uiiit annos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Chronicle writes against the Arians from the Nicene side. At Ariminum it calls \"ours\" the bishops of Aquitaine, Gaul and Britain; Halm notes that editors disputed how far \"ours\" reaches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5397,
+     "words": "sed id nostris, id est Aquitanis"
+    },
+    {
+     "line": 5071,
+     "words": "Arriana prorupit totumqne orbem"
+    },
+    {
+     "line": 5418,
+     "words": "htdntit, al recte monttil de Frato"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "On the Priscillian affair Severus rejects the heresy, yet says accused and accusers alike displease him, and judges the accuser bishop Ithacius very harshly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5891,
+     "words": "mihi tam reos quam accusatores dispUcere"
+    },
+    {
+     "line": 5669,
+     "words": "tum primum infamis illa G-nosticorum baeresis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The Life of Martin opens by telling Desiderius that the author had meant to keep the book private, but could not refuse his repeated requests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6053,
+     "words": "Deaiderio fratri karisBimo"
+    },
+    {
+     "line": 6061,
+     "words": "saepins negare non potui"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The scan of Halm's preface breaks into a notice, apparently about Severus, that Pelagians deceived him in old age and he kept silence until death. The English translator finds no ground for a heresy charge.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 470,
+     "words": "hic in senectute sna a Pelagianis"
+    },
+    {
+     "line": 376,
+     "words": "It is stated by some ancient writers that Sulpitius ultimately",
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml"
+    },
+    {
+     "line": 380,
+     "words": "seems to us that there is no ground for any such conclusion",
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Life reports wonders, including a dead man raised. Severus says he questioned Martin and witnesses and wrote only what was ascertained; a speaker in the Dialogues reports someone calling much of it false.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6178,
+     "words": "neqne me quicquam nisi conpertum et probatum"
+    },
+    {
+     "line": 10050,
+     "words": "te in illo libro tuo plura mentitum"
+    },
+    {
+     "line": 6515,
+     "words": "uidet defunctum paulatim membris"
+    },
+    {
+     "line": 7493,
+     "words": "partim ab ipso, in quantum ille interrogari potnit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The Dialogues are conversations among Sulpicius, Postumianus, returned from the East after three years, and Gallus, a disciple of Martin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8410,
+     "words": "ego et Gallus conuenissemus"
+    },
+    {
+     "line": 8413,
+     "words": "ab Oriente , quo se ante triennium patriam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The English translator warns that Severus is not always a trustworthy authority, finds very many inaccuracies in the Chronicle's first part, and thinks he often seems too ready to accept miracles.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 448,
+     "words": "Unfortunately, however, Sulpitius is not always a trustworthy",
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml"
+    },
+    {
+     "line": 389,
+     "words": "We may often feel that he is over-credulous in",
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Halm traces the Chronicle's first printing to one Vatican manuscript. For the Life and Dialogues he prefers a seventh-century Verona manuscript, copied from a book of 519.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "editionem principem non"
+    },
+    {
+     "line": 324,
+     "words": "uetustissimus , qui in bibliotheca capituli Veronensis"
+    },
+    {
+     "line": 327,
+     "words": "apographum est Hbri a. 519 conscripti"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Halm says one manuscript family omits the Antichrist passage in the Dialogues and the other lacks the sharp attack on Brictio, so the books on Martin were altered long ago.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 398,
+     "words": "autem libros iam pridem interpolatos esse"
+    },
+    {
+     "line": 400,
+     "words": "Antichristo (Dial. U c 14) deletus est"
+    },
+    {
+     "line": 402,
+     "words": "contra in altera desideratur uehemens"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Halm's preface, lines 196-490; Chronicle preface, lines 519-545; Life preface, lines 6053-6180"
+  },
+  {
+   "field": "date",
+   "looked_in": "a stated year of composition for each work: Halm's preface, lines 196-490, and the Chronicle's ending, lines 5990-6013"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "who wrote the seven appendix letters: Halm's preface, lines 447-485, where the scanned text seems to jump"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The council of Ariminum and the bishops who refused imperial rations",
+   "ref": "Chronica II.41-44",
+   "lines": [
+    5387,
+    5604
+   ],
+   "anchor": {
+    "line": 5397,
+    "words": "sed id nostris, id est Aquitanis"
+   },
+   "speaker": "Severus narrating as historian",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C10.S6"
+   ],
+   "establishes": "An emperor summons and pressures a council; Aquitanian, Gallic and British bishops refuse public provisions, three poor Britons excepted; the holdouts finally yield to a formula with a hidden catch.",
+   "limit": "A later Nicene account, hostile to the Arians. The author cites bishop Gavidius for one detail. It is one western telling of the council."
+  },
+  {
+   "id": "p2",
+   "label": "Priscillian: the condemnation, the appeal to the emperor, the executions",
+   "ref": "Chronica II.46-51",
+   "lines": [
+    5665,
+    6013
+   ],
+   "anchor": {
+    "line": 5891,
+    "words": "mihi tam reos quam accusatores dispUcere"
+   },
+   "speaker": "Severus narrating as historian",
+   "questions": [
+    "C6.S5",
+    "C9.S5",
+    "C6.S8"
+   ],
+   "establishes": "Bishops take a heresy case to secular judges; Priscillian and others are executed; Martin protests that a secular judge should not try a church cause; the quarrel outlasts the deaths.",
+   "limit": "Severus calls Priscillian's teaching heresy and repeats rumours about him. He is also Martin's admirer and hostile to Ithacius."
+  },
+  {
+   "id": "p3",
+   "label": "Martin the soldier: the shared cloak and the refusal to fight",
+   "ref": "Vita Martini 2-4",
+   "lines": [
+    6182,
+    6357
+   ],
+   "anchor": {
+    "line": 6337,
+    "words": "pugnare mihi non licet"
+   },
+   "speaker": "Severus as biographer; Martin speaks to Julian",
+   "questions": [
+    "C9.S4",
+    "C10.S4"
+   ],
+   "establishes": "Martin gives half his cloak to a naked poor man and sees Christ wearing it. Baptised, he stays a soldier in name nearly two years, then tells Julian that Christ's soldier may not fight.",
+   "limit": "An admiring biography with a vision in it. It shows how Severus presented Martin; it is not a general church rule on military service."
+  },
+  {
+   "id": "p4",
+   "label": "Martin made bishop of Tours, and life at his monastery",
+   "ref": "Vita Martini 9-10",
+   "lines": [
+    6574,
+    6707
+   ],
+   "anchor": {
+    "line": 6674,
+    "words": "nemo ibi quiequam proprrum"
+   },
+   "speaker": "Severus as biographer",
+   "questions": [
+    "C6.S1",
+    "C10.S3",
+    "C10.S7"
+   ],
+   "establishes": "Crowds demand Martin as bishop while a few bishops scorn his appearance. At his monastery about eighty disciples hold goods in common and do not buy or sell; the younger ones copy books.",
+   "limit": "Describes one bishop's election and one community, as told by its admirer."
+  },
+  {
+   "id": "p5",
+   "label": "Martin destroys rural temples and a sacred pine",
+   "ref": "Vita Martini 13-15",
+   "lines": [
+    6792,
+    6957
+   ],
+   "anchor": {
+    "line": 6792,
+    "words": "templum antiquissiaum diruissetis"
+   },
+   "speaker": "Severus as biographer",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "Martin demolishes temples and shrines in Gaul against village resistance; Severus tells of wonders that follow, and of churches and monasteries built on the sites.",
+   "limit": "Told as miracle and triumph by Martin's admirer. It is not the villagers' account, and the conversions are his claim."
+  },
+  {
+   "id": "p6",
+   "label": "The quarrel over Origen at Alexandria",
+   "ref": "Dialogus I.6-7",
+   "lines": [
+    8715,
+    8939
+   ],
+   "anchor": {
+    "line": 8886,
+    "words": "etiam diabolom redempturus"
+   },
+   "speaker": "Postumianus, reporting his voyage to the East",
+   "questions": [
+    "C3.S3",
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Bishops ban Origen's books, citing a passage holding that the devil would be redeemed; his defenders blame heretical insertions. A prefect is brought in and monks are scattered. Postumianus regrets the harshness.",
+   "limit": "One traveller's report inside a literary dialogue. It is not a text of Origen or of the synod. The scan prints one page twice."
+  },
+  {
+   "id": "p7",
+   "label": "Martin, the emperor Maximus and the bishops at Trier",
+   "ref": "Dialogus III.11-13 (Halm's second Dialogue)",
+   "lines": [
+    11741,
+    11931
+   ],
+   "anchor": {
+    "line": 11929,
+    "words": "sedecim postea uiiit annos"
+   },
+   "speaker": "Gallus, a disciple of Martin",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "To save men under threat and have tribunes recalled from Spain, Martin shares communion once with Ithacius's party. He grieves over it, and afterwards avoids all synods.",
+   "limit": "A disciple's account told to defend Martin, including an angel's visit. It overlaps the Chronicle's Priscillian story from a different angle."
+  },
+  {
+   "id": "p8",
+   "label": "Martin's death and funeral",
+   "ref": "Epistula III",
+   "lines": [
+    8105,
+    8392
+   ],
+   "anchor": {
+    "line": 8290,
+    "words": "Abrahae me sinus recipit"
+   },
+   "speaker": "Severus, writing to Bassula; he says he is at Toulouse",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Martin's disciples beg him not to leave them; he dies on ashes and sackcloth. A great crowd, said to include about two thousand monks, escorts his body with hymns, grief and joy mixed.",
+   "limit": "Severus was not at the death; he relays what was reported to him. It is a consoling and exalting letter."
+  }
+ ]
+}

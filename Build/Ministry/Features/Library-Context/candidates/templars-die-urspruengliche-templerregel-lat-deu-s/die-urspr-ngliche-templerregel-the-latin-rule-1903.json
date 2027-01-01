@@ -1,0 +1,393 @@
+{
+ "schema_version": 1,
+ "work_key": "templars-die-urspruengliche-templerregel-lat-deu-s/die-urspr-ngliche-templerregel-the-latin-rule-1903",
+ "file": "templars_die-urspruengliche-templerregel-lat-deu_schnuerer1903.txt",
+ "title": "The Latin Rule of the Templars, as edited by Schnürer (1903)",
+ "row_ids": [
+  "templars_die-urspruengliche-templerregel-lat-deu_schnuerer1903--die-urspr-ngliche-templerregel-the-latin-rule-1903"
+ ],
+ "work_lines": [
+  7339,
+  9018
+ ],
+ "in_brief": "The Latin rule for the knights of the Temple, linked in its prologue to a council at Troyes. It orders prayer, food, dress, arms, obedience and admission. Schnürer argued that it joins the council's text to later Jerusalem changes; scholars he cites disagreed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "Gustav Schnürer's study and edition, The Original Templar Rule, was published at Freiburg in 1903; the Latin text is its fifth section.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "Die urfpriingliche Cemplerregel."
+    },
+    {
+     "line": 45,
+     "words": "Freiburg im Breisgau."
+    },
+    {
+     "line": 7294,
+     "words": "Sünrfter Abfhnritt."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Schnürer reports two Latin manuscripts: Paris, Latin 15045, from the end of the twelfth century, and Munich, Latin 2649, from the late thirteenth or early fourteenth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "Bibliotheque nationale, Fonds latin ms. 15045"
+    },
+    {
+     "line": 534,
+     "words": "Cod. lat. 2649, aus dem Ende"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A monastic-style rule for a knighthood: a prologue, chapter headings and seventy-two chapters in this edition, on prayer, food, dress, arms, obedience and admission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7339,
+     "words": "Prefatio regule commilitonum Christi."
+    },
+    {
+     "line": 7465,
+     "words": "Ineipiunt capitula regule commilitonum Christi."
+    },
+    {
+     "line": 9013,
+     "words": "72. De preceptis."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The prologue says a council met at Troyes on Saint Hilary's feast in 1128, heard the order's way of life from Master Hugh, approved what seemed good and avoided what seemed absurd.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7366,
+     "words": "sancti Hilarii anno millesimo centesimo vigesimo octavo"
+    },
+    {
+     "line": 7369,
+     "words": "singula capitula ex ore ipsius predicti magistri Hugonis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "In the prologue John Michaelensis says he was the humble scribe of this page, by order of the council and of the abbot of Clairvaux, to whom the task had been entrusted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7402,
+     "words": "ego Iohannes Michaelensis presentis pagine"
+    },
+    {
+     "line": 7403,
+     "words": "ac venerabilis abbatis Clare vallis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The prologue speaks to those who give up their own will to serve the true king, and urges men of secular knighthood to join.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7342,
+     "words": "Omnibus in primis sermo"
+    },
+    {
+     "line": 7346,
+     "words": "Hortamur itaque vos, qui usque nunc miliciam secularem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Schnürer assigns a first redaction to the Troyes council of January 1128, edited by Bernard, and a second to Patriarch Stephen of Jerusalem in the first half of 1130.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7278,
+     "words": "Die erite Redaktion ftammt von dem Konzil von Troyes"
+    },
+    {
+     "line": 7288,
+     "words": "Der Batriarh Stephan von Jerufalem war es"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Scholars he cites disagreed: Curzon held the Latin to be a later redaction, and Prutz argued the French text was older than the Latin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 398,
+     "words": "Gurzon Sieht ebenfalls"
+    },
+    {
+     "line": 405,
+     "words": "daß der franzöfiihe Tert der als urjprünglich geltenden Regel älter"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Schnürer marks words taken from Saint Benedict's Rule with italic type and cites its chapters in the notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7317,
+     "words": "aus der DBenediktinerregel entnommenen"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Schnürer printed the council's parts in larger type and the Jerusalem revision in smaller type. The plain text file loses this, so his study must be consulted for which parts he gives to each.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7309,
+     "words": "daß die dem Konzil don Troges zugemwiejenen Tertftüde in größeren Typen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The rule is in Latin and the surrounding study in German. The German, printed in Fraktur, is badly garbled in the scan; line numbers, variant readings and page headings are mixed into the Latin.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Latin text is Roman type and readable; the German study is Fraktur and garbled"
+    },
+    {
+     "line": 7375,
+     "words": "Prefatio (vgl. oben"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The rule is legislation speaking as \"we\": it commands, forbids and advises the brothers, so it shows what was required of them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8049,
+     "words": "Hoc autem prohibemus, ut nulli immoderatam abstinentiam"
+    },
+    {
+     "line": 9016,
+     "words": "Omnia superiora precepta et quecunque"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Schnürer concludes that the Latin rule is the source of the French version, which he calls a considerably later translation made in the West. Prutz had argued the French was older.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7269,
+     "words": "Die lateiniihe Tempflerregel ift die Borlage"
+    },
+    {
+     "line": 405,
+     "words": "daß der franzöfiihe Tert der als urjprünglich geltenden Regel älter"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: a new knighthood and the council of Troyes",
+   "ref": "Prologue (Prefatio)",
+   "lines": [
+    7339,
+    7462
+   ],
+   "anchor": {
+    "line": 7342,
+    "words": "Omnibus in primis sermo"
+   },
+   "speaker": "the prologue, in the name of the council, with John Michaelensis as scribe",
+   "questions": [
+    "C9.S4",
+    "C6.S9"
+   ],
+   "establishes": "Secular knights are urged to join; a knighthood that had plundered instead of defending the poor and churches is said to revive here. The council's members are named.",
+   "limit": "The founders' own account, in the council's name. Its picture of other knights is exhortation, and Schnürer holds that the text was revised after the council."
+  },
+  {
+   "id": "p2",
+   "label": "Divine office and prayers for a dead brother",
+   "ref": "Chapters 1-3",
+   "lines": [
+    7682,
+    7752
+   ],
+   "anchor": {
+    "line": 7711,
+    "words": "Quid agitur pro fratribus defunctis."
+   },
+   "speaker": "the rule",
+   "questions": [
+    "C7.S3",
+    "C3.S5"
+   ],
+   "establishes": "Brothers hear the office; those absent say set numbers of Lord's Prayers. For a dead brother there is a Mass, a hundred Lord's Prayers within seven days, and a poor person fed for forty days.",
+   "limit": "Rules for members of one order; they do not show ordinary lay practice.",
+   "read_with": "Chapters 5-6 on temporary knights and offerings."
+  },
+  {
+   "id": "p3",
+   "label": "Eating together, meat and fasting",
+   "ref": "Chapters 8-13",
+   "lines": [
+    7831,
+    7929
+   ],
+   "anchor": {
+    "line": 7860,
+    "words": "In hebdomada namque, nisi natalis"
+   },
+   "speaker": "the rule",
+   "questions": [
+    "C12.S1",
+    "C7.S5"
+   ],
+   "establishes": "Brothers eat together, asking for things quietly, with a holy reading; they share bowls in pairs, normally eat meat three times a week, and take one Lenten meal on Fridays for part of the year.",
+   "limit": "What the rule prescribes, not a record of what was eaten.",
+   "read_with": "Chapter 19, which forbids immoderate abstinence."
+  },
+  {
+   "id": "p4",
+   "label": "Dress: white for knights, black or brown for others",
+   "ref": "Chapters 20-24",
+   "lines": [
+    8053,
+    8143
+   ],
+   "anchor": {
+    "line": 8059,
+    "words": "alba vestimenta concedimus"
+   },
+   "speaker": "the rule",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Professed knights are granted white clothing as a sign of chastity; squires and servants must wear black, or whatever cheap cloth of one colour can be had; clothing must avoid arrogance and excess.",
+   "limit": "What the rule orders. Its charge that false brothers in white had brought the order into disrepute is the order's own account."
+  },
+  {
+   "id": "p5",
+   "label": "Hunting forbidden, fighting unbelievers, and a new kind of religious life",
+   "ref": "Chapters 44-49",
+   "lines": [
+    8493,
+    8585
+   ],
+   "anchor": {
+    "line": 8579,
+    "words": "admisceretis et sic religio per militiam armata procedat"
+   },
+   "speaker": "the rule",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Hawking and hunting are forbidden, except for lions. The brothers must lay down their lives for one another and wipe out unbelievers hostile to Christ. This armed religious life may strike an enemy without guilt.",
+   "limit": "The order's own statement of its calling, not every Christian's view. Schnürer moved the sentence on unbelievers here; both manuscripts have it in chapter 46."
+  },
+  {
+   "id": "p6",
+   "label": "Married brothers, sisters and women",
+   "ref": "Chapters 53-54",
+   "lines": [
+    8638,
+    8660
+   ],
+   "anchor": {
+    "line": 8654,
+    "words": "periculosum est coadunare"
+   },
+   "speaker": "the rule",
+   "questions": [],
+   "establishes": "Married men may join on conditions, leaving their share of property to the order at death and not wearing white or living in one house with the celibate; no more sisters are to be received.",
+   "limit": "Regulation for a military order; its warning about women reflects the framers' view.",
+   "read_with": "Chapter 70 on not kissing women."
+  },
+  {
+   "id": "p7",
+   "label": "Receiving new members and boys",
+   "ref": "Chapters 56-60",
+   "lines": [
+    8672,
+    8785
+   ],
+   "anchor": {
+    "line": 8676,
+    "words": "Probate spiritus"
+   },
+   "speaker": "the rule",
+   "questions": [],
+   "establishes": "A layman is to be tested, hear the rule, and serve a probation whose length the master sets; boys are not to be received until old enough to bear arms.",
+   "limit": "Rules of entry only; they do not show how often they were kept."
+  },
+  {
+   "id": "p8",
+   "label": "Keeping women at a distance",
+   "ref": "Chapter 70",
+   "lines": [
+    8990,
+    9001
+   ],
+   "anchor": {
+    "line": 8993,
+    "words": "Periculosum esse credimus"
+   },
+   "speaker": "the rule",
+   "questions": [],
+   "establishes": "Brothers are not to look long at a woman's face or kiss any woman, even mother or sister.",
+   "limit": "A rule for the brothers of one military order; it shows what was required of them, not how it was kept.",
+   "read_with": "Chapters 53-54."
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "clare-assisi-processo-di-canonizzazione-in-archivu/the-process-of-canonization-of-clare-of-assisi-italian-versi",
+ "file": "clare-assisi_processo-di-canonizzazione-in-archivum-franciscanum-historicum-13-ita-lat_lazzeri1920.txt",
+ "title": "The process of canonization of Clare of Assisi, in its old Italian version (Lazzeri 1920)",
+ "row_ids": [
+  "clare-assisi_processo-di-canonizzazione-in-archivum-franciscanum-historicum-13-ita-lat_lazzeri1920--the-process-of-canonization-of-clare-of-assisi-italian"
+ ],
+ "work_lines": [
+  30720,
+  38415
+ ],
+ "in_brief": "Sworn testimony about Clare of Assisi, taken in November 1253 from sisters of San Damiano and townspeople. It survives in a fifteenth-century Italian translation, not the Latin record. Witnesses answer questions about her life and how they knew it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are sworn depositions for a canonization inquiry. Witnesses state what they saw or heard about Clare's life, and are asked how they know it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33925,
+     "words": "giurarono de dire la veri"
+    },
+    {
+     "line": 33954,
+     "words": "data como sapeva le dicte cose"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Pope Innocent IV wrote to Bishop Bartholomew of Spoleto, telling him to inquire into Clare's life, conversion, conduct and miracles and send the sworn testimony under seal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33724,
+     "words": "como papa lunocentio mand"
+    },
+    {
+     "line": 33816,
+     "words": "che recerchi de la vita, conversione"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Lazzeri dates the papal letter to 18 October 1253 and the depositions to 24 to 29 November 1253, a few months after Clare's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30787,
+     "words": "18 ottobre 1253, Innocenzo IV"
+    },
+    {
+     "line": 30877,
+     "words": "fu fatto in sei giorni"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The speakers are named witnesses: sisters of San Damiano first, among them Clare's sister Beatrice, then people of Assisi who had known her before she entered religious life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33869,
+     "words": "madonna Pacifica de Gelfutio de Assise"
+    },
+    {
+     "line": 36524,
+     "words": "Sora Beatrice de messere Fa"
+    },
+    {
+     "line": 30868,
+     "words": "Ugolino di Pietro Giraldone"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Lazzeri notes that witnesses were questioned on the holiness of her life, at home and in the monastery, not on miracles after death. These are admirers testifying for canonization.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31190,
+     "words": "Dei miracoli suoi dopo la morte i testimoni non vengono"
+    },
+    {
+     "line": 31192,
+     "words": "rendere testimonianza della santit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Lazzeri says a canonization process was meant for the Roman Curia, not for general reading; after serving the bull it passed to the archive.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30947,
+     "words": "destinato per se stesso"
+    },
+    {
+     "line": 30951,
+     "words": "alia Curia Romana"
+    },
+    {
+     "line": 30990,
+     "words": "fatto per la divulgazione"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Lazzeri concludes that this is neither the Latin original nor a copy of it, but a fifteenth-century translation into Umbrian Italian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31094,
+     "words": "testo 1’ originale latino"
+    },
+    {
+     "line": 31096,
+     "words": "umbro- italiana quattrocentesca"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Lazzeri knew a single manuscript, from the monastery of Santa Chiara Novella in Florence, then in the private Landau library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33626,
+     "words": "unico codice cho si conosca dei nostro Processo"
+    },
+    {
+     "line": 33653,
+     "words": "viene dal monastero di 8. Chiara Novella"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Lazzeri says the depositions are complete but the Process is not: the miracles after death are missing, except one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31256,
+     "words": "Sono complete senza dubbio le diverse testi"
+    },
+    {
+     "line": 31259,
+     "words": "salvo uno, operati dalla Santa"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Lazzeri judges the depositions faithfully translated, since their Latin would have been simple, though he finds the translated papal bull weaker than its Latin.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31307,
+     "words": "versione rimane assai inferiore"
+    },
+    {
+     "line": 31342,
+     "words": "presunzione il voler dire"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Lazzeri says the Franciscan who wrote the Latin Legend of Clare was told to draw on the acts of this Process, and did use them.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31003,
+     "words": "imponendogli di rifarsi dagli Atti"
+    },
+    {
+     "line": 30993,
+     "words": "quasi subito seguito dalla Leggenda dei Santo"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Lazzeri first published the text in 1920 in Archivum Franciscanum Historicum, with an introduction and appendices; the held file is uncorrected scan text with misread accents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30749,
+     "words": "eorum historiam et vices describit"
+    },
+    {
+     "line": 30748,
+     "words": "in italicam linguam versa primum editurus"
+    },
+    {
+     "line": 8,
+     "words": "the Italian is clean to fair, with accents misread"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "The sisters testified in the monastery of San Damiano, one of them in its infirmary. The townspeople testified in the church of San Paolo in Assisi.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30845,
+     "words": "va personalmente al monas tero di S. Damiano"
+    },
+    {
+     "line": 30852,
+     "words": "trovandosi ella nell’ infermeria"
+    },
+    {
+     "line": 30865,
+     "words": "pone il suo tribunale nella chiesa di S. Paolo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Lazzeri's appendices add a letter, unknown until then, in which the Assisi sisters announced Clare's death to other sisters, and a corrected text of her canonization bull.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30753,
+     "words": "In Appendicibus primum epistola huousque ignota"
+    },
+    {
+     "line": 30755,
+     "words": "dein Bulla Canonizationis eiusdem Sanctae"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sister Pacifica on Clare's youth, entry and life",
+   "ref": "Testimony I, nos. 1-12",
+   "lines": [
+    33938,
+    34111
+   ],
+   "anchor": {
+    "line": 33949,
+    "words": "de la sua conversione"
+   },
+   "speaker": "Sister Pacifica de Gelfutio, neighbour and relative of Clare, in the translator's third person",
+   "questions": [
+    "C8.S1",
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "Pacifica tells of Clare's care for the poor, her mother's pilgrimages, night prayer, fasting until Francis and the bishop intervened, spinning while ill and serving sick sisters.",
+   "limit": "One sister's sworn memory, told for canonization and passed through a fifteenth-century Italian translation."
+  },
+  {
+   "id": "p2",
+   "label": "Sister Benvenuta on humility, fasting, prayer and the sacrament",
+   "ref": "Testimony II, nos. 1-11",
+   "lines": [
+    34286,
+    34447
+   ],
+   "anchor": {
+    "line": 34359,
+    "words": "una certa veste de coio de porcho"
+   },
+   "speaker": "Sister Benvenuta of Perugia, who entered in the same year as Clare",
+   "questions": [
+    "C7.S5",
+    "C8.S5",
+    "C7.S2",
+    "C7.S3"
+   ],
+   "establishes": "Benvenuta describes menial service, rough hidden garments, Lenten fasting, rising at midnight to pray, frequent confession and trembling reception of the sacrament.",
+   "limit": "What one companion says she saw and heard; she distinguishes some things she only heard. It is praise of one woman's practice."
+  },
+  {
+   "id": "p3",
+   "label": "The oil jar found full",
+   "ref": "Testimony I, no. 15",
+   "lines": [
+    34156,
+    34217
+   ],
+   "anchor": {
+    "line": 34168,
+    "words": "trov6 pieno de olio"
+   },
+   "speaker": "Sister Pacifica, under questioning",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Pacifica says Clare washed an empty jar and set it out for a friar, who found it full. She reports that Clare, and the friar too, said they did not know who had filled it.",
+   "limit": "A miracle as one witness recalled it about forty years later, with the questions that tested how she knew."
+  },
+  {
+   "id": "p4",
+   "label": "Soldiers in the cloister and Clare's refusal of property",
+   "ref": "Testimony II, nos. 20-22",
+   "lines": [
+    34596,
+    34644
+   ],
+   "anchor": {
+    "line": 34600,
+    "words": "certi Saracini montati su nel muro"
+   },
+   "speaker": "Sister Benvenuta",
+   "questions": [
+    "C7.S3",
+    "C10.S1"
+   ],
+   "establishes": "Benvenuta says soldiers she calls Saracens came over the wall and left after Clare prayed, and that neither Gregory nor the Bishop of Ostia could make her accept possessions.",
+   "limit": "Her testimony to events she places in wartime; the leaving of the soldiers is credited to prayer by the witness."
+  },
+  {
+   "id": "p5",
+   "label": "Sister Filippa on the sisters' fear and the two sieges",
+   "ref": "Testimony III, nos. 18-19",
+   "lines": [
+    34885,
+    34939
+   ],
+   "anchor": {
+    "line": 34934,
+    "words": "fecese portare de la cenere"
+   },
+   "speaker": "Sister Filippa de Leonardo de Gislerio",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Filippa says Clare offered to be placed before the attackers, prayed, and later put ashes on her own and the sisters' heads to pray for besieged Assisi.",
+   "limit": "One sister's sworn account; her link between prayer and the army's departure is her belief as testified."
+  },
+  {
+   "id": "p6",
+   "label": "Clare's last words, the Pope's visit and the sealed Rule",
+   "ref": "Testimony III, nos. 20-32",
+   "lines": [
+    34941,
+    35134
+   ],
+   "anchor": {
+    "line": 34991,
+    "words": "Io pario a 1’ anima mia"
+   },
+   "speaker": "Sister Filippa",
+   "questions": [
+    "C4.S4",
+    "C12.S4"
+   ],
+   "establishes": "Filippa reports Clare speaking to her own soul, a last confession, the Pope's visit, her own visions, and her wish to kiss the sealed Rule before dying.",
+   "limit": "A companion's memory of a death three months earlier; the vision of Francis is Clare's telling as Filippa relates it."
+  },
+  {
+   "id": "p7",
+   "label": "Sister Beatrice on her sister's leaving home",
+   "ref": "Testimony XII, nos. 1-5",
+   "lines": [
+    36522,
+    36577
+   ],
+   "anchor": {
+    "line": 36566,
+    "words": "prese li panni de lo altare"
+   },
+   "speaker": "Sister Beatrice, Clare's own sister",
+   "questions": [
+    "C8.S1",
+    "C12.S6"
+   ],
+   "establishes": "Beatrice says Francis preached to Clare, she sold her inheritance and part of Beatrice's for the poor, and held the altar cloths when relatives tried to take her.",
+   "limit": "Beatrice says she saw some things and heard others from Clare and others; she entered the monastery years later."
+  },
+  {
+   "id": "p8",
+   "label": "Ranieri of Assisi on Clare's refusal to marry",
+   "ref": "Testimony XVIII",
+   "lines": [
+    37253,
+    37323
+   ],
+   "anchor": {
+    "line": 37268,
+    "words": "epsa mai non volse adeonsentire"
+   },
+   "speaker": "Ranieri de Bernardo of Assisi, whose wife was Clare's relative",
+   "questions": [
+    "C8.S4",
+    "C8.S1",
+    "C12.S6"
+   ],
+   "establishes": "Ranieri says relatives, and he himself, urged the young Clare to marry; she refused, preached contempt of the world to him, and had her hair cut.",
+   "limit": "One townsman's recollection; it shows family pressure in one noble household, and part of it he says was common knowledge."
+  }
+ ]
+}

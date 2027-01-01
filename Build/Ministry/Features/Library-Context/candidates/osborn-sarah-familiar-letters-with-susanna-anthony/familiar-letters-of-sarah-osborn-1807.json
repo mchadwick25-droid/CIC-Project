@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "osborn-sarah-familiar-letters-with-susanna-anthony/familiar-letters-of-sarah-osborn-1807",
+ "file": "osborn-sarah_familiar-letters-with-susanna-anthony_1807.txt",
+ "title": "Sarah Osborn's letters in the Familiar Letters of Osborn and Susanna Anthony (1807)",
+ "row_ids": [
+  "osborn-sarah_familiar-letters-with-susanna-anthony_1807--familiar-letters-of-sarah-osborn-1807"
+ ],
+ "work_lines": [
+  30,
+  6036
+ ],
+ "in_brief": "Private letters of Sarah Osborn of Newport, mostly to her friend Susanna Anthony, printed in 1807 mixed with Anthony's own. They tell of fears, comforts, prayer, illness and hardship. The book prints them undated and says many are lost.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the letters to two Newport women, Mrs. Sarah Osborn and Miss Susanna Anthony. Headings tell their letters apart. Letter LXX is instead a minister's answer to Anthony's questions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "Mrs.  SARAH     OSBORN"
+    },
+    {
+     "line": 39,
+     "words": "Miss  SUSANNA  ANTHONY"
+    },
+    {
+     "line": 92,
+     "words": "From  Mrs.  0.  to  Miss  S  A."
+    },
+    {
+     "line": 5301,
+     "words": "An  Answer,  to  the  ^lestions,  in  the  last  Letter"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The opening notice says the letters were written between 1740 and 1779, but none is dated in print: many had no date and others were illegible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "inexpedient,  to"
+    },
+    {
+     "line": 69,
+     "words": "between  the  years  1740,  and  1779"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The notice says the letters are not arranged as a regular correspondence, since they were not written in that order. Many are lost, and more would have been printed had the price been higher.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "THE  following  Letters  are  not  arrang"
+    },
+    {
+     "line": 64,
+     "words": "Many  intervening  letters  are  loft"
+    },
+    {
+     "line": 73,
+     "words": "Many  more  might"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "According to the notice, the letters were written in the confidence of friendship, with no suspicion that they would ever appear in public.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "in  the  confidence  of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The opening notice hopes the letters will win the approval of the pious and in some degree promote the Redeemer's interest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "they  obtain  the  approbation  of  the  Pious"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Osborn asks that the two keep up this way of conversing by letter, to quicken and revive their souls, as chances to talk face to face fail.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "way  of  converfmg  together"
+    },
+    {
+     "line": 841,
+     "words": "depriving  us  of  opportunities  t9  converfe"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Besides Anthony, Osborn's printed letters go to others: the Rev. Mr. Hopkins, another minister called Mr. J., a deacon, and a lady in England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3389,
+     "words": "From  Mrs.  0.  to  the  Re^.  Mr.  Hopkins"
+    },
+    {
+     "line": 5418,
+     "words": "From  Mrs,  0.  to  the  Eev,  Mr.  J"
+    },
+    {
+     "line": 5677,
+     "words": "From  Mrs.  0,  t&  Deacon"
+    },
+    {
+     "line": 5899,
+     "words": "From  Mrs.  0.  to  a  Lady  in  England"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These are private devotional letters: reports of spiritual fears and comforts, counsel to a friend, requests for prayer, and news of illness and hardship.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "of  late,  been  tinder  diftr effing"
+    },
+    {
+     "line": 831,
+     "words": "This  letter  will  inform  you"
+    },
+    {
+     "line": 880,
+     "words": "we  may  have  a  joyful  meeting"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Osborn writes as one who believes she was chosen from eternity, redeemed, called and justified, and who calls herself unworthy of it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1276,
+     "words": "Were  we  chofen  from  eternity"
+    },
+    {
+     "line": 1271,
+     "words": "One  fo  ungrateful,  fo  vile"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The printed book's footnotes mention a Female Society that kept a fast and gave an afternoon to prayer. Osborn writes of its solemn day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1918,
+     "words": "On  cur  fylemn  day"
+    },
+    {
+     "line": 3381,
+     "words": "devoted  to  |)ra/er,  by  the  Female"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Osborn's letters are in English, printed with the long s of the period, which the scan often reads as f.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "My  very  dear  and  lovely  friend"
+    },
+    {
+     "line": 247,
+     "words": "I  have  of  late,  been"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the 1807 Newport printing from the office of the Newport Mercury. The held file is uncorrected scan text with many misread letters and page headings mixed in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "Kewport,   Cr»  i»J    printed  at  the  office"
+    },
+    {
+     "line": 53,
+     "words": "the  newport  mercury."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The letters are printed undated, with names often cut to initials or dashes. Their order in the book is not a safe guide to when things happened.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "of thefe,  were  without  date"
+    },
+    {
+     "line": 61,
+     "words": "Letters  are  not  arrang"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "A few of Osborn's letters carry clues to their time. One recalls British ships firing on Newport; another answers a letter of March 29, 1769.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5420,
+     "words": "ring  on  the  tovjn^  by  the  British"
+    },
+    {
+     "line": 5681,
+     "words": "Yours,  of  March  29, 1769"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The Library also holds Osborn's Memoirs, compiled by Samuel Hopkins and published in 1799, where she names Susa Anthony as her dear friend.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "osborn-sarah_memoirs-compiled-from-her-diaries_hopkins1799.txt",
+     "line": 1,
+     "words": "Memoirs of the Life of Mrs. Sarah Osborn"
+    },
+    {
+     "file": "osborn-sarah_memoirs-compiled-from-her-diaries_hopkins1799.txt",
+     "line": 6276,
+     "words": "dear  friend,  Sufa  Anthony"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and opening notice, lines 30-85, and Osborn's letter headings; the headings name places for only some letters"
+  },
+  {
+   "field": "edition",
+   "looked_in": "title page and opening notice, lines 30-85, for the name of whoever gathered and chose the letters"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Fear of falling, and recovery",
+   "ref": "Letter III",
+   "lines": [
+    234,
+    299
+   ],
+   "anchor": {
+    "line": 247,
+    "words": "of  late,  been  tinder  diftr effing"
+   },
+   "speaker": "Sarah Osborn",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Osborn tells of fearing she would fall into sin through sloth in private duties, then of being held up, and warns against brooding on one's own vileness.",
+   "limit": "One woman's account of her own state to a close friend; scan damaged."
+  },
+  {
+   "id": "p2",
+   "label": "To a friend who is growing weaker",
+   "ref": "Letter XIII",
+   "lines": [
+    825,
+    925
+   ],
+   "anchor": {
+    "line": 858,
+    "words": "neverthelefs,  I  cannot  be"
+   },
+   "speaker": "Sarah Osborn",
+   "questions": [
+    "C3.S6",
+    "C8.S1"
+   ],
+   "establishes": "Osborn faces Anthony's possible death, wrestles with submitting to it, hopes to meet at Christ's right hand, and begs to be allowed her friend's manuscripts afterwards.",
+   "limit": "Written when she expected the loss; a footnote says her hands were then bad."
+  },
+  {
+   "id": "p3",
+   "label": "Afflictions traced as God's dealings",
+   "ref": "Letter XXVI",
+   "lines": [
+    1729,
+    1842
+   ],
+   "anchor": {
+    "line": 1759,
+    "words": "he will  take  away  the  hulband  of  my  youth"
+   },
+   "speaker": "Sarah Osborn",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Osborn reads her losses of husband, father and brother, her only son, and money troubles as God's ways of drawing her back to himself.",
+   "limit": "Her own reading of her own life, not a general teaching. The losses are named in a line or two each, without dates or circumstances."
+  },
+  {
+   "id": "p4",
+   "label": "News to a friend away, and a fast day",
+   "ref": "Letter XXVIII",
+   "lines": [
+    1888,
+    1941
+   ],
+   "anchor": {
+    "line": 1918,
+    "words": "On  cur  fylemn  day"
+   },
+   "speaker": "Sarah Osborn",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Osborn says Anthony was remembered on the society's solemn day, praises a Mrs. P. for praying as never before, and looks to being together in heaven.",
+   "limit": "A short glimpse of a women's society from one member; the footnote calling it a fast is the book's."
+  },
+  {
+   "id": "p5",
+   "label": "Urging a preacher on trial to stay",
+   "ref": "Letter XLIV",
+   "lines": [
+    3389,
+    3542
+   ],
+   "anchor": {
+    "line": 3389,
+    "words": "From  Mrs.  0.  to  the  Re^.  Mr.  Hopkins"
+   },
+   "speaker": "Sarah Osborn",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "While Mr. Hopkins preached on trial in Newport, Osborn grieved that he might leave, prayed that God's people would resolve to support the gospel and its ministers, and hoped he would be her minister.",
+   "limit": "One supporter's plea; those who hold back appear only as she describes them."
+  },
+  {
+   "id": "p6",
+   "label": "Under fire from British ships, and after",
+   "ref": "Letter LXXI",
+   "lines": [
+    5416,
+    5674
+   ],
+   "anchor": {
+    "line": 5478,
+    "words": "when  the  bullets  were  whift"
+   },
+   "speaker": "Sarah Osborn",
+   "questions": [
+    "C14.S1",
+    "C3.S8"
+   ],
+   "establishes": "Osborn recalls the firing on Newport, resting on God in life or death, then a hard winter and error in the church. She awaits Satan bound and Christ's reign, unsure of living to see it.",
+   "limit": "Her own recollection and interpretation. It follows an earlier letter that, because of her condition, a friend wrote down for her."
+  },
+  {
+   "id": "p7",
+   "label": "Spiritual pride and a woman's correspondence",
+   "ref": "Letter LXXII",
+   "lines": [
+    5675,
+    5896
+   ],
+   "anchor": {
+    "line": 5720,
+    "words": "fore  have  been  my  trials"
+   },
+   "speaker": "Sarah Osborn",
+   "questions": [
+    "C8.S1",
+    "C4.S4",
+    "C14.S8"
+   ],
+   "establishes": "Answering a deacon's caution, Osborn tells of her long fight with pride, her trials over corresponding with her superiors, why she keeps writing, and her fear of falling.",
+   "limit": "We have her reply only; the deacon's letter, dated by her March 1769, is known through it."
+  },
+  {
+   "id": "p8",
+   "label": "On the death of her uncle and cousin",
+   "ref": "Letter LXXIII",
+   "lines": [
+    5897,
+    5979
+   ],
+   "anchor": {
+    "line": 5912,
+    "words": "I  mourn,  with  your  honored  mother"
+   },
+   "speaker": "Sarah Osborn",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "To a kinswoman in England, Osborn pictures her uncle and cousin now in glory and hopes for a speedy and joyful meeting.",
+   "limit": "A letter of condolence; it shows one believer's hope about particular people she judged faithful."
+  }
+ ]
+}

@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "leo-assisi-scripta-fratris-leonis-lat-lemmens1901/scripta-fratris-leonis-socii-s-p-francisci-lemmens-1901",
+ "file": "leo-assisi_scripta-fratris-leonis-lat_lemmens1901.txt",
+ "title": "Writings of Brother Leo, companion of Francis (edited by Lemmens, 1901)",
+ "row_ids": [
+  "leo-assisi_scripta-fratris-leonis-lat_lemmens1901--scripta-fratris-leonis-socii-s-p-francisci-lemmens-1901"
+ ],
+ "work_lines": [
+  95,
+  3993
+ ],
+ "in_brief": "Latin texts that the 1901 editor gives to Brother Leo: a life of Brother Giles with his sayings, and two short collections about Francis on poverty and his Rule. Leo's authorship of the Giles life was disputed by Sabatier in 1902.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor, Leonard Lemmens, presents these as writings of Brother Leo, a companion of Francis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "plura scripsit, quae olim magni aestimata et"
+    },
+    {
+     "line": 109,
+     "words": "resplenduit frater Leo, ejus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Lemmens gives the Life of Giles to Leo: Salimbene says Leo wrote one, and a fourteenth-century manuscript's summary of it names Leo.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "fiiit unas de Iribus specialibus sociis"
+    },
+    {
+     "file": "salimbene_from-st-francis-to-dante_coulton1907.txt",
+     "line": 5357,
+     "words": "Giles, whose life Brother Leo,"
+    },
+    {
+     "line": 201,
+     "words": "Expliciunt in compendio verha el vita"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Sabatier in 1902 says Lemmens went too fast: the pages he identified as Leo's Life of Giles are only a summary of Leo's work at fourth or fifth remove.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "actus-beati-francisci_actus-beati-francisci-et-sociorum-eius-lat_sabatier1902.txt",
+     "line": 5201,
+     "words": "Il y a quelque temps le T. R. P. Lemmens,"
+    },
+    {
+     "file": "actus-beati-francisci_actus-beati-francisci-et-sociorum-eius-lat_sabatier1902.txt",
+     "line": 5205,
+     "words": "quelques pâles et insigniflanles pages"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "For the two pieces on Francis, the volume reports that the manuscript headings name Leo, and that Ubertino of Casale and Angelo Clareno quote them as his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3106,
+     "words": "frater Leo ejus socius"
+    },
+    {
+     "line": 3044,
+     "words": "teslimonium perhibuit, hoc allerum opusculum"
+    },
+    {
+     "line": 3037,
+     "words": "Verba, quae scripsit socius beati Francisci"
+    },
+    {
+     "line": 3013,
+     "words": "Hucusque verba sancli Leonis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Lemmens, citing Wadding, says Leo died in 1271.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "anno 1271 (AVadd.)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The texts look back. The Life narrates Giles's death, fifty-two years after he joined Francis; the Intention speaks of matters after Francis's death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2394,
+     "words": "vestimento religionis, revolutis quinquaginta duobus"
+    },
+    {
+     "line": 3712,
+     "words": "trarii beato Francisco in vila sua, nunc post mortem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Lemmens reports that Sabatier gave the whole Speculum perfectionis to Leo. Lemmens answers that it is a later compilation of the second generation, though much in it is Leo's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 400,
+     "words": "Sabatier primus fratri Leoni attribuit"
+    },
+    {
+     "line": 444,
+     "words": "tiquis fr. Leoni attributas"
+    },
+    {
+     "line": 525,
+     "words": "Leone jam absolula esl"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The Life of Giles says it was written to stir devotion and build up souls, drawing on his companions and on what the writer heard from Giles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1423,
+     "words": "Ad excilandara devotionem nostram"
+    },
+    {
+     "line": 1429,
+     "words": "dificationem animarum licet indignus scribere curavi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The Intention sets out Francis's mind on poverty and books, and complains that ministers removed much from the Rule against his will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3112,
+     "words": "norius confirmavit cum bulla, de qua regula multa"
+    },
+    {
+     "line": 3291,
+     "words": "tamen removeri de regula illud"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The volume holds a saint's life followed by sayings, then two short gatherings of stories and words of Francis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1419,
+     "words": "Hic incipit vita et quaedam verba sancti fratris"
+    },
+    {
+     "line": 2972,
+     "words": "Liber de Inlentione Sancti Francisci"
+    },
+    {
+     "line": 3033,
+     "words": "Verba, quae scripsit frater Leo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The Intention speaks as one of those who were with Francis, and defends a strict poverty against brothers who opposed him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3211,
+     "words": "Nos, qui cum ipso fiiimus, respondemus"
+    },
+    {
+     "line": 3695,
+     "words": "Nos vero, qui cum ipso fuimus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The texts are Latin; the editor's preface and introductions are also in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1423,
+     "words": "Ad excilandara devotionem nostram"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Printed at Quaracchi in 1901 by Lemmens; for the Life of Giles he follows mainly one St Isidore manuscript, noting other readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "AD CLARAS AQUAS (QUARACCHI)"
+    },
+    {
+     "line": 39,
+     "words": "BONAVENTURAE 1901"
+    },
+    {
+     "line": 1441,
+     "words": "Sequimur praecipue codicem A,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "In the Words of Francis, Lemmens omits three manuscript stories that Ubertino and Clareno lack, and prints a last paragraph on privileges taken from Clareno.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3094,
+     "words": "Loco ultimae paragraphi habenlur in codice 1/73 tres"
+    },
+    {
+     "line": 3068,
+     "words": "E conlra in codice 1/73 deest paragraphus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Lemmens says Leo's writings disappeared about the mid-fourteenth century, having passed into compilations without his name. Ubertino had already heard that Leo's rolls were scattered, perhaps lost.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "multum adliibita, circa medium"
+    },
+    {
+     "line": 136,
+     "words": "plane in plures compilationes omisso ejus"
+    },
+    {
+     "line": 3088,
+     "words": "dolore audivi illos Rolulos fuisse"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held scan is badly damaged in places, notably around the story of the novice and the psalter; check the page image before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3526,
+     "words": "Franciscus rernanihs irSSSf cbepit considerare"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editor's preface and introductions (lines 95-260 and 2797-3100) and the openings of the texts, for where Leo wrote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Giles joins Francis and gives away his cloak",
+   "ref": "Life of Giles, chs 1-2",
+   "lines": [
+    1460,
+    1575
+   ],
+   "anchor": {
+    "line": 1552,
+    "words": "Demus sibi ^ mantellum tuum"
+   },
+   "speaker": "The writer of the Life, quoting Francis and Giles",
+   "questions": [
+    "C10.S2",
+    "C10.S1"
+   ],
+   "establishes": "Giles comes to Francis after hearing that Bernard gave away his goods; at Francis's word he gives his cloak to a poor woman, and receives the habit that day.",
+   "limit": "A saint's life told for devotion; its link to Leo is disputed."
+  },
+  {
+   "id": "p2",
+   "label": "Giles earns his bread by manual work",
+   "ref": "Life of Giles, chs 3-5",
+   "lines": [
+    1577,
+    1667
+   ],
+   "anchor": {
+    "line": 1628,
+    "words": "panem amore Dei"
+   },
+   "speaker": "The writer of the Life",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "On his travels Giles carries water and gathers olives for bread, even as a cardinal's guest; the writer says Francis taught the brothers this in his Rule and testament.",
+   "limit": "One brother's way of life as a saint's life praises it, not a survey of how all Franciscans lived."
+  },
+  {
+   "id": "p3",
+   "label": "A night of rapture and attacks by the devil",
+   "ref": "Life of Giles, chs 6-7",
+   "lines": [
+    1678,
+    1771
+   ],
+   "anchor": {
+    "line": 1715,
+    "words": "Et quia inimicus humani generis semper"
+   },
+   "speaker": "The writer of the Life, reporting Giles",
+   "questions": [
+    "C13.S1",
+    "C2.S6"
+   ],
+   "establishes": "Giles feels his soul leave his body and see heavenly secrets. Later a devil terrifies him and prayer frees him; he asks Francis about such terror. Another time holy water frees him.",
+   "limit": "Reported experiences of one man, told to show his holiness."
+  },
+  {
+   "id": "p4",
+   "label": "Giles argues that a creature can choose",
+   "ref": "Life of Giles, ch. 12",
+   "lines": [
+    1971,
+    2058
+   ],
+   "anchor": {
+    "line": 2020,
+    "words": "esse hominis post creationem, cui Deus dedit"
+   },
+   "speaker": "Giles, in debate with a guardian, as the writer reports",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Giles answers that after creation God gave man free will, so he can merit or lose merit, and acts out a damned soul's regret to show it.",
+   "limit": "One friar's reply in a conversation, not a settled teaching of the order."
+  },
+  {
+   "id": "p5",
+   "label": "A minister's books and the clause about taking nothing",
+   "ref": "Intention of the Rule, nos. 5-6",
+   "lines": [
+    3231,
+    3309
+   ],
+   "anchor": {
+    "line": 3273,
+    "words": "Vos Fratres iMinores ab hominibus"
+   },
+   "speaker": "Francis and a minister, as reported by the writer",
+   "questions": [
+    "C10.S1",
+    "C12.S2"
+   ],
+   "establishes": "Francis tells a minister with costly books that brothers should have only tunic, cord and breeches, with shoes in need; ministers had the Gospel clause removed, and he insisted the Gospel be kept.",
+   "limit": "The writer's account from the strict side; the ministers' motives are given as he saw them.",
+   "read_with": "The novice and the psalter, lines 3311-3330 and 3440-3545, where the scan is partly damaged."
+  },
+  {
+   "id": "p6",
+   "label": "A companion complains that the order has declined",
+   "ref": "Intention of the Rule, no. 13",
+   "lines": [
+    3563,
+    3659
+   ],
+   "anchor": {
+    "line": 3640,
+    "words": "Meum officium est spiritnale"
+   },
+   "speaker": "A companion, then Francis, as the writer reports them",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "A companion says early poverty is fading; Francis says he gave up office through illness, will correct by word and example, and refuses to be an executioner like worldly powers.",
+   "limit": "Reported speech in a text defending strict observance; the scan has damaged words."
+  },
+  {
+   "id": "p7",
+   "label": "Making the Rule, and ministers who object",
+   "ref": "Words of Francis, no. 4",
+   "lines": [
+    3800,
+    3870
+   ],
+   "anchor": {
+    "line": 3849,
+    "words": "Tunc audita est vox Christi"
+   },
+   "speaker": "A third-person narrator who names Leo among those present; Francis, Elias and Christ speak",
+   "questions": [],
+   "establishes": "Ministers fear the new Rule will be too harsh; Francis turns to Christ, and a voice says the Rule is Christ's and must be kept to the letter without gloss.",
+   "limit": "A story of a heavenly voice told in support of a literal Rule; it names Leo as a character."
+  },
+  {
+   "id": "p8",
+   "label": "No papal privilege for preaching",
+   "ref": "Words of Francis, no. 6",
+   "lines": [
+    3943,
+    3992
+   ],
+   "anchor": {
+    "line": 3950,
+    "words": "Quibus ipse respondit cum"
+   },
+   "speaker": "Francis, as reported; Ubertino's note closes the passage",
+   "questions": [],
+   "establishes": "Brothers ask for a papal privilege to preach freely; Francis refuses and tells them to win prelates by humility, reverence and holy lives.",
+   "limit": "Missing from the manuscript; Lemmens takes it from Clareno. Ubertino, whose note closes it, says Leo wrote these words."
+  }
+ ]
+}

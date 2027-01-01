@@ -1,0 +1,433 @@
+{
+ "schema_version": 1,
+ "work_key": "nikon-replies-against-streshnev-and-ligarides-palm/the-replies-of-the-humble-nicon-against-the-questions-of-str",
+ "file": "nikon_replies-against-streshnev-and-ligarides_palmer1871.txt",
+ "title": "The Replies of Patriarch Nikon to Streshnev's questions and Ligarides' answers (Palmer's English)",
+ "row_ids": [
+  "nikon_replies-against-streshnev-and-ligarides_palmer1871--the-replies-of-the-humble-nicon-against-the-questions-of"
+ ],
+ "work_lines": [
+  1841,
+  31590
+ ],
+ "in_brief": "Patriarch Nikon of Moscow answers, point by point, a boyar's questions about his conduct and the replies given to them by Paisius Ligarides, metropolitan of Gaza. He defends his withdrawal and argues that the priesthood stands above the tsar. William Palmer, an open partisan of Nikon, translated it from a Russian manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading presents these as the replies of the patriarch Nikon to the boyar Streshnev's questions and to the answers of Paisius Ligarides, metropolitan of Gaza.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1841,
+     "words": "REPLIES OF THE HUMBLE NICON, BY THE MERCY OF GOD"
+    },
+    {
+     "line": 1844,
+     "words": "GAZA, PAISIUS LIGARIDES"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The work takes the questions in order, quoting from each and from Ligarides' answer. The nineteenth has no reply under its own heading, but Nikon quotes and answers Ligarides' words on it under the eighteenth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2390,
+     "words": "I, REPLY AGAINST THE First QUESTION AND ANSWER"
+    },
+    {
+     "line": 7756,
+     "words": "So the Nineteenth Question and Answer are passed over without"
+    },
+    {
+     "line": 7059,
+     "words": "The rod of Moses was of hazel"
+    },
+    {
+     "line": 1206,
+     "words": "a bishop must superintend, a labourer must work, The rod of Moses"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The questions concern Nikon's conduct as patriarch, among them his withdrawal, his continuing to ordain afterwards, and who may call a council to judge him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1044,
+     "words": "Question IV, Nicon, after abdicating the patriarchate, still ordains,"
+    },
+    {
+     "line": 3783,
+     "words": "Question of Simeon Streshnef"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The replies recount events of July in the Russian year 7171 and mention a sheet recently printed in 1663. Palmer reads one passage as alluding to December 1664, so the writing may run that late.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30168,
+     "words": "In the year 7171, July 18"
+    },
+    {
+     "line": 28706,
+     "words": "by the breadth of the eagle in a sheet"
+    },
+    {
+     "line": 11319,
+     "words": "Alluding to his own coming to Moscow, Dee, 18"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Nikon writes in his own defence after withdrawing, and attacks both men sharply, calling them children of the devil at the outset.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1852,
+     "words": "farther on, But know that ye are of your father the devil, and"
+    },
+    {
+     "line": 2987,
+     "words": "on this account, giving place to wrath, I testified; but I swore"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Nikon holds that the priesthood is far greater than the empire and that the tsar is not, and cannot be, head of the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8112,
+     "words": "this reason: the priesthood is a vastly greater thing than the"
+    },
+    {
+     "line": 8074,
+     "words": "But the Tsar neither is nor ean be the head of the Church"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The replies address Streshnev and Ligarides directly, and at points also anyone else who may hear.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2856,
+     "words": "Twill tell thee, and all who may hear, that T did)"
+    },
+    {
+     "line": 1852,
+     "words": "farther on, But know that ye are of your father the devil, and"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Nikon argues largely from scripture and church canons with their glosses. Palmer notes that the canons, as Nikon quotes them and the Kormchaya prints them, are commonly the abridged ones glossed by Aristin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1956,
+     "words": "This and the other canons, and the glosses on them, as quoted by Nicon,"
+    },
+    {
+     "line": 1957,
+     "words": "are commonly, though not always"
+    },
+    {
+     "line": 3785,
+     "words": "But there is nowhere any"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This is William Palmer's English; his notes compare it with the Russian manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1092,
+     "words": "In the Russian ms. this Question and Answer and Nicon's Reply"
+    },
+    {
+     "line": 224,
+     "words": "Translated from the Muss"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Palmer reports a gap in the manuscript that he could not fill. He also says errors in the printed Kormchaya, the manuscript and his own translation spoil Nikon's quotation about speaking evil of an emperor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6350,
+     "words": "Vere there is an omission in the Ms, which cannot be filled up"
+    },
+    {
+     "line": 33784,
+     "words": "curious error in the printed Kormehay, and xome other errors in the Ms,"
+    },
+    {
+     "line": 33785,
+     "words": "Replies and in the English translation, which make"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Palmer is a committed advocate: he presents Nikon as a champion of church rights against the state, comparable to Becket or Gregory VII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 442,
+     "words": "duced a champion of ecclesiastical rights, holding the"
+    },
+    {
+     "line": 808,
+     "words": "indirectly and eyentrally, toa lay papacy"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Palmer published the replies first, by themselves, as a complete statement of Nikon's case, hoping to add further documents later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 994,
+     "words": "In publishing the Replies of Nieon by themsclyes we"
+    },
+    {
+     "line": 1011,
+     "words": "instructed by it, And, as the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is an uncorrected scan; for instance the twenty-sixth reply is headed XXXVI. Check quotations against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16047,
+     "words": "XXXVI. Repiy orn REFUTATION AGAINST THE TWENTY-SIXTH"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Palmer reports that Russian writers disagreed over Nikon: his disciple Shusherin wrote as if of a saint, while the historian Solovieff called him proud, cruel and covetous. Palmer rejects Solovieff's view.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 489,
+     "words": "Ile writes as if"
+    },
+    {
+     "line": 530,
+     "words": "Nicon was a coarse, unspiritual man"
+    },
+    {
+     "line": 554,
+     "words": "will accept, unless he be also malicious"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The other side can be read in Ligarides' own history of Nikon's condemnation, which Palmer also translated. Palmer says a synod with two Greek patriarchs later condemned Nikon and removed him from the priesthood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "which condemned Nicon, degraded him even from the"
+    },
+    {
+     "file": "ligarides_history-of-the-condemnation-of-patriarch-nikon_palmer1873.txt",
+     "line": 1,
+     "words": "History of the Condemnation of the Patriarch Nicon, written by Paisius Ligarides"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Palmer writes from the Roman Catholic side and treats the Eastern churches as in schism. He says, though, that reports of Nikon turning to Rome had no foundation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 770,
+     "words": "the unity of the Church, mn ignorance of the authority"
+    },
+    {
+     "line": 773,
+     "words": "tional Christianity, and only madertally in schism"
+    },
+    {
+     "line": 871,
+     "words": "Under all these stories and reports there was no founda"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "translator's preface, contents, opening reply and the passages listed; Nikon's withdrawal to Voskresensk is mentioned but not stated as the place of writing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he left the chair, and whether that was abdication",
+   "ref": "Reply to Question V",
+   "lines": [
+    2846,
+    2990
+   ],
+   "anchor": {
+    "line": 2987,
+    "words": "on this account, giving place to wrath, I testified; but I swore"
+   },
+   "speaker": "Nikon",
+   "questions": [],
+   "establishes": "He accepted office only on the tsar's promise to keep gospel and canons; the tsar broke it, so he left. His quoted note to the tsar, he argues, was no abdication.",
+   "limit": "Nikon's own account of a disputed event, written in self-defence. The other side appears only in the words he quotes to answer."
+  },
+  {
+   "id": "p2",
+   "label": "Who may call a council",
+   "ref": "Replies to Questions VIII and IX",
+   "lines": [
+    3780,
+    3857
+   ],
+   "anchor": {
+    "line": 3786,
+    "words": "such canon as that kings or emperors should convoke synods"
+   },
+   "speaker": "Nikon",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "No canon lets emperors summon councils, he says; bishops assemble themselves, and earlier emperors asked rather than commanded. A council called against the canons is no council, and he names some that rulers ordered.",
+   "limit": "One side's reading of the canons in a quarrel over a council held against him."
+  },
+  {
+   "id": "p3",
+   "label": "The priest sits higher than the king",
+   "ref": "Reply to Question XX",
+   "lines": [
+    7997,
+    8116
+   ],
+   "anchor": {
+    "line": 8112,
+    "words": "this reason: the priesthood is a vastly greater thing than the"
+   },
+   "speaker": "Nikon",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Christ gave the power to bind and loose to the apostles and bishops, and priests anoint kings. The tsar governs earthly things and bodies; he is a member of the Church, not its head.",
+   "limit": "Nikon's high claim for the priesthood, made in his own case against Ligarides, whose answer called care of the Church the tsar's chief care."
+  },
+  {
+   "id": "p4",
+   "label": "Should a bishop strike or punish?",
+   "ref": "Reply to Question XXIII",
+   "lines": [
+    10297,
+    10404
+   ],
+   "anchor": {
+    "line": 10391,
+    "words": "cisely it was done by us. By concert with the Tsar we had our"
+   },
+   "speaker": "Nikon",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Nikon quotes canons against bishops striking, with a gloss excusing a measured blow for wrongdoing in church. Officers punished by agreement with the tsar, he says; he may have struck some himself, and would again.",
+   "limit": "The accused defends his own conduct; it is not testimony from those he punished."
+  },
+  {
+   "id": "p5",
+   "label": "Church privileges do not come from the tsar",
+   "ref": "Reply to Question XXIV",
+   "lines": [
+    10960,
+    11024
+   ],
+   "anchor": {
+    "line": 11003,
+    "words": "We acknowledge no other lawgiver but Christ, who gave to his"
+   },
+   "speaker": "Nikon",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Priestly authority comes from Christ, not from royal grant; Nikon says the tsar has seized rule over the church and its property and taxes the clergy.",
+   "limit": "A polemical charge by one party against the tsar; the Replies are not an impartial record of the tsar's measures."
+  },
+  {
+   "id": "p6",
+   "label": "Reproving a ruler is not reviling him",
+   "ref": "Reply to Question XXVII",
+   "lines": [
+    31013,
+    31140
+   ],
+   "anchor": {
+    "line": 31132,
+    "words": "but he who with just cause reproyes a king or a prince does not"
+   },
+   "speaker": "Nikon, quoting Streshnev, Ligarides and a gloss on the canon",
+   "questions": [],
+   "establishes": "Ligarides had written that reviling the emperor could merit death. Nikon answers from the canon's gloss: reviling a ruler is forbidden to all, but just reproof deserves no punishment, and bishops may give it.",
+   "limit": "Nikon's reading of one canon, defending his own words about the tsar. The imperial law he quotes threatens death for speaking evil of the emperor; Palmer says the quotation is faulty and reverses the law."
+  }
+ ]
+}

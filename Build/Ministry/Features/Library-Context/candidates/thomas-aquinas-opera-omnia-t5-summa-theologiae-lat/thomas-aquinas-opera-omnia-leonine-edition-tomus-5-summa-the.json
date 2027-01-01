@@ -1,0 +1,429 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-aquinas-opera-omnia-t5-summa-theologiae-lat/thomas-aquinas-opera-omnia-leonine-edition-tomus-5-summa-the",
+ "file": "thomas-aquinas_opera-omnia-t5-summa-theologiae-lat_leonine1889.txt",
+ "title": "Thomas Aquinas, Summa of Theology, First Part, questions 50-119 (Leonine edition, volume 5)",
+ "row_ids": [
+  "thomas-aquinas_opera-omnia-t5-summa-theologiae-lat_leonine1889--thomas-aquinas-opera-omnia-leonine-edition-tomus-5-summa-theolog"
+ ],
+ "work_lines": [
+  106,
+  100734
+ ],
+ "in_brief": "Thomas Aquinas's Latin textbook of theology, First Part, questions 50 to 119, argued article by article with objections and replies. The scan also holds Cajetan's commentary, mixed into the same file.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title matter gives the work as the First Part of the Summa of Theology of Saint Thomas Aquinas of the Order of Preachers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "SANCTI  THOMAE  AQUINATIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The Prologue, printed in volume four, says the whole work is meant to suit the instruction of beginners.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 870,
+     "words": "gruit ad eruditionem incipientium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "That Prologue says novices are hindered by too many useless questions, poor teaching order, and wearying repetition in other writings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 880,
+     "words": "tiplicationem ' inutilium quaestionum"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 883,
+     "words": "tur secundum ordinem disciplinae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "An article asks a question, states objections, cites a contrary authority, answers, and then replies to the objections.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91824,
+     "words": "non custodiantur ab angelis"
+    },
+    {
+     "line": 91851,
+     "words": "Sed contra est quod dicitur in Psalmo"
+    },
+    {
+     "line": 91855,
+     "words": "Respondeo dicendum quod, secundum rationem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The opening objections of an article are positions to be answered. The author's own view follows \"Respondeo dicendum\" and in the replies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52857,
+     "words": "homo non sit liberi arbitrii"
+    },
+    {
+     "line": 52896,
+     "words": "Respondeo dicendum quod homo est"
+    },
+    {
+     "line": 52931,
+     "words": "Ad pmmum ergo dicenduji"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The argument openly works with Scripture and earlier writers, among them Augustine, John Damascene, Dionysius and Aristotle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31100,
+     "words": "Augustinus ab aliis expositoribus dissentit"
+    },
+    {
+     "line": 187,
+     "words": "Sed Damascenus dicit ibidem"
+    },
+    {
+     "line": 33316,
+     "words": "Dionysius dicit, tv cap."
+    },
+    {
+     "line": 52885,
+     "words": "Philosophus dicit, in III Elliic"
+    },
+    {
+     "line": 91851,
+     "words": "Sed contra est quod dicitur in Psalmo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31103,
+     "words": "dicuntur septem dies, sunt unus dies"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is volume five of the Leonine edition, Rome 1889, holding the First Part, questions 50 to 119, with Cardinal Cajetan's commentary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "TOMUS  QUINTUS"
+    },
+    {
+     "line": 32,
+     "words": "A    QUAESTIONE  L  AD   QUAESTIONEM   CXIX"
+    },
+    {
+     "line": 3,
+     "words": "Publisher: Rome"
+    },
+    {
+     "line": 48,
+     "words": "EX TYPOGRAPHIA POLYGLOTTA"
+    },
+    {
+     "line": 4,
+     "words": "1889 (title page)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The title page says the text was checked against Vatican manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "AD  CODICES  MANUSCRIPTOS  VATICANOS  EXACTA"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Cardinal Cajetan of the same order wrote the commentary printed with the text. His closing note, dated at Rome, gives 2 May 1507; volume four's preface confirms the year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "THOMAE DE VIO CAIETANI ORDINIS PRAEDICATORUM"
+    },
+    {
+     "line": 100711,
+     "words": "tam divini operis praesumptuosa expositio"
+    },
+    {
+     "line": 574,
+     "words": "die secunda Maii",
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held scan mixes Cajetan's commentary, manuscript variants and index pages with Thomas's text. Check that a sentence is Thomas's before quoting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31583,
+     "words": "Commentaria Cardinalis Caietani"
+    },
+    {
+     "line": 100737,
+     "words": "EORUM QUAE IN HOC VOLUMINE CONTINENTUR"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is rough in places: letters are swapped or lost, and article headings are garbled. Verify wording against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89856,
+     "words": "UTROM ANGELI POSSINT FACERE MIRACULA"
+    },
+    {
+     "line": 33278,
+     "words": "UTRUM ANIiVIA HUMANA SIT CORRUPTIBILIS"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "In volume four's preface the editors say the author's own copy is lost, and that they mostly kept the reading common in the better printed editions even against the manuscripts.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 425,
+     "words": "postquam excidit codex",
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt"
+    },
+    {
+     "line": 478,
+     "words": "communiter receptam, ubique fere retinuimus",
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "title matter, lines 12-105; index, lines 100735 to the end"
+  },
+  {
+   "field": "place",
+   "looked_in": "title matter, lines 12-105"
+  },
+  {
+   "field": "uncertainty",
+   "looked_in": "title matter, lines 12-105"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Are the six days one day?",
+   "ref": "Prima pars, q. 74, a. 2",
+   "lines": [
+    31051,
+    31240
+   ],
+   "anchor": {
+    "line": 31051,
+    "words": "UTRUM OMNES ISTI DIES SINT UNUS DIES"
+   },
+   "speaker": "The author, reporting Augustine and other expositors; opening arguments are objections",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "He sets Augustine's single day against other expositors' seven days. He finds them far apart on the words of Genesis, less so on how things were produced, and answers arguments without ruling against either.",
+   "limit": "A medieval theologian's handling of Genesis, reporting two older readings. The scan is damaged here; check wording."
+  },
+  {
+   "id": "p2",
+   "label": "Is the human soul perishable?",
+   "ref": "Prima pars, q. 75, a. 6",
+   "lines": [
+    33278,
+    33445
+   ],
+   "anchor": {
+    "line": 33278,
+    "words": "UTRUM ANIiVIA HUMANA SIT CORRUPTIBILIS"
+   },
+   "speaker": "The author; opening arguments for a perishable soul are answered",
+   "questions": [],
+   "establishes": "He argues the human soul cannot perish, unlike animal souls; he takes the Ecclesiastes comparison of man and beast as the voice of the foolish, true only of the body.",
+   "limit": "A philosophical argument from the soul's nature. On the soul after death it says only that it will understand in another way, a point he takes up later."
+  },
+  {
+   "id": "p3",
+   "label": "Does man have free choice?",
+   "ref": "Prima pars, q. 83, a. 1",
+   "lines": [
+    52852,
+    53050
+   ],
+   "anchor": {
+    "line": 52857,
+    "words": "homo non sit liberi arbitrii"
+   },
+   "speaker": "The author; the five opening objections are answered",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "He holds that man has free choice because he is rational, yet God is the first cause moving the will, and free choice does not suffice without God's help.",
+   "limit": "One article on natural free choice; predestination has its own question, 23, in volume four. The scan is badly damaged in the replies to the third, fourth and fifth objections."
+  },
+  {
+   "id": "p4",
+   "label": "Should woman have been made at the first creation?",
+   "ref": "Prima pars, q. 92, a. 1",
+   "lines": [
+    70292,
+    70468
+   ],
+   "anchor": {
+    "line": 70301,
+    "words": "UTRUM MUUER DEBUERIT"
+   },
+   "speaker": "The author; the three opening objections are answered",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He says woman was needed for generation; is deficient by particular nature but intended by universal nature; and was subject to man even before sin, not slavishly, because reason is stronger in man.",
+   "limit": "His medieval view resting on Aristotelian biology and his reading of Genesis. The scan is damaged in places; check wording."
+  },
+  {
+   "id": "p5",
+   "label": "The image of God in every human being",
+   "ref": "Prima pars, q. 93, a. 4",
+   "lines": [
+    71721,
+    71830
+   ],
+   "anchor": {
+    "line": 71721,
+    "words": "UTRUM IMAGO DEI INVENIATUR IN QUOUBET HOMINE"
+   },
+   "speaker": "The author; the three opening objections are answered",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He holds the image lies in all people by natural capacity, more in the just and fully in the blessed; woman shares it in intellectual nature.",
+   "limit": "He adds a secondary respect in which he finds the image in man and not woman; read both parts."
+  },
+  {
+   "id": "p6",
+   "label": "Can angels work miracles?",
+   "ref": "Prima pars, q. 110, a. 4",
+   "lines": [
+    89856,
+    89990
+   ],
+   "anchor": {
+    "line": 89856,
+    "words": "UTROM ANGELI POSSINT FACERE MIRACULA"
+   },
+   "speaker": "The author; opening arguments for angelic miracles are answered",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "He defines a miracle as something done beyond the order of all created nature, so only God does miracles. Wonders worked by other powers unknown to us are miracles only from our standpoint.",
+   "limit": "A definition within his theology, not testimony about any event. The scan is damaged in the replies."
+  },
+  {
+   "id": "p7",
+   "label": "Guardian angels",
+   "ref": "Prima pars, q. 113, aa. 1-2",
+   "lines": [
+    91818,
+    92188
+   ],
+   "anchor": {
+    "line": 91818,
+    "words": "UTRUM HOMINES CUSTODIANTUR AB ANGELIS"
+   },
+   "speaker": "The author; the opening objections are answered",
+   "questions": [
+    "C13.S4"
+   ],
+   "establishes": "He argues that angels are set to guard human beings, and that each person has one angel as guardian.",
+   "limit": "Theological argument drawing on a Psalm and Jerome, not a report of popular devotion. The scan mixes in another column near the end of the second article."
+  },
+  {
+   "id": "p8",
+   "label": "Is tempting the devil's own work?",
+   "ref": "Prima pars, q. 114, a. 2",
+   "lines": [
+    93387,
+    93500
+   ],
+   "anchor": {
+    "line": 93387,
+    "words": "UTRUM TENTARE SITPROPRIUM DIABOLI"
+   },
+   "speaker": "The author; the opening objections are answered",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "He says the devil always tempts to harm, explores a person's weak point, and can incline but not force the will.",
+   "limit": "His theological account; God, flesh and world are said to tempt in other senses."
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-scotland-scottish-liturgy-1637-book-of-c/church-of-scotland-scottish-liturgy-1637-ed-cooper-1904",
+ "file": "church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904.txt",
+ "title": "The Scottish Prayer Book of 1637, edited by James Cooper (1904)",
+ "row_ids": [
+  "church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904--church-of-scotland-scottish-liturgy-1637-ed-cooper-1904"
+ ],
+ "work_lines": [
+  47,
+  23956
+ ],
+ "in_brief": "The prayer book Charles I ordered for Scotland, often called Laud's Liturgy, with James Cooper's 1904 introduction and notes. Cooper says Scottish bishops supplied its distinctive features. It holds the proclamation, preface and services, including communion, baptism and burial.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A Book of Common Prayer for the Church of Scotland, with daily prayer, litany, communion, baptism, catechism, marriage, sickness and burial services.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2893,
+     "words": "THE  CONTENTS  OF  THIS   BOOK."
+    },
+    {
+     "line": 2931,
+     "words": "13  The  Order  of  the  Ministration  of  the  Holy  Communion,"
+    },
+    {
+     "line": 2942,
+     "words": "17  Visitation  of  the  Sick."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book's title page reads Edinburgh, printed by Robert Young, 1637; the royal proclamation in it is dated 20 December 1636.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2885,
+     "words": "Printed  by  Robert  Young,  Printer  to  the"
+    },
+    {
+     "line": 3000,
+     "words": "Given  under  our  Signet,  at  Edinburgh^  the  Twentieth"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The King's proclamation commands all subjects in Scotland to conform to this form of worship, and every parish to get two copies by Easter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2979,
+     "words": "command  and  charge  all  our  subjects,  both"
+    },
+    {
+     "line": 2993,
+     "words": "have  special  care  that  every  Parish,  betwixt  and  Pasch  next,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface says the King wanted one form of common prayer in his dominions, carrying on James's purpose, and ordered a book like that of England and Ireland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3036,
+     "words": "King  James  of  blessed  memory,  his  care,  to  work"
+    },
+    {
+     "line": 3043,
+     "words": "gave  order,  soon  after  his"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Cooper says bishops John Maxwell of Ross and James Wedderburn of Dunblane took the chief part with Laud in preparing it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 535,
+     "words": "The  Scottish  bishops  who  took  the  chief  part,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Cooper argues that the features marking it off from other Anglican books came from Scotland, and that Laud suggested and revised but did not compose it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 464,
+     "words": "of  Common  Prayer.  All  these  features  were  of"
+    },
+    {
+     "line": 469,
+     "words": "English  Primate  had  a  potent  hand  in  it."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Cooper reports that opponents called it popish and Laud's, and he calls the charge of popery groundless.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "gether, calling  it  a"
+    },
+    {
+     "line": 373,
+     "words": "and  able  pens  to  swell  the  cry,  as  cruel  as  it  was"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Cooper, writing in 1904, defends the book's content yet judges that it was brought into the Church of Scotland unconstitutionally.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 375,
+     "words": "groundless  this  charge  was,  a  candid  perusal  of  the"
+    },
+    {
+     "line": 777,
+     "words": "There  can  be  no  doubt,  I  fear,  that  the  Scottish"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Cooper says the book was read once only, in St Giles, Edinburgh, on 23 July 1637. Yet he later says the Service-Book was in use in Bishop Maxwell's cathedral at Fortrose until March 1638.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "use  of  the  Church  of  Scotland,  and  read  once  only,"
+    },
+    {
+     "line": 582,
+     "words": "Cathedral  at  Fortrose"
+    },
+    {
+     "line": 596,
+     "words": "March  1638.  He  was  one  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "A letter of Laud to Wedderburn, April 1636, printed by Cooper, says the King approved certain alterations and that the printing must follow the books sent.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1041,
+     "words": "April  20th  1636. — I  have  received  other  letters  from  you,"
+    },
+    {
+     "line": 1097,
+     "words": "So  in  the  printing  of  your  Liturgy,  you  are  to  follow  the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "It is in English. Cooper says all its Scripture passages, including the Psalter, were to come from the King James translation of 1611.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 508,
+     "words": "prelates,  and,  not  least,  the  King.  All  the  passages"
+    },
+    {
+     "line": 512,
+     "words": "taken  from  that  Translation  of  the  Bible  set  forth  in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Cooper's 1904 text draws on the 1712 reprint, later editions and two original copies; a footnote says the spelling was modernized.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 932,
+     "words": "Of  all  of  these  I  have  made  use  in  preparing  the"
+    },
+    {
+     "line": 942,
+     "words": "Bath,  1847.     Text  only  :  as  in  the  present  edition,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Cooper's notes show it following the English Prayer Book, with changes; the preface says it was thought unfitting to vary much from England's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19367,
+     "words": "The  Table  of  Contents  is  the  same  as  in  the  Prayer-Book"
+    },
+    {
+     "line": 3061,
+     "words": "fitting  to  vary  much  from  theirs,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The volume mixes the 1637 text with Cooper's 1904 introduction, appendices and notes, and page headings run through it. Check whose words a line is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1033,
+     "words": "APPENDIX    TO   THE    INTRODUCTION."
+    },
+    {
+     "line": 19316,
+     "words": "Title-Page,  Contents,  Proclamation,  and  Preface."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Cooper says the book's introduction set off the riot linked with Jenny Geddes, then a rising, the National Covenant and the 1638 Glasgow Assembly, but that discontent over the Act of Revocation lay deeper.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "the  discontent  which  this  Act  had  caused"
+    },
+    {
+     "line": 238,
+     "words": "Jenny  Geddes,  that  explosion  took  place"
+    },
+    {
+     "line": 829,
+     "words": "the  powerful  committees  called"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Cooper says no attempt seems to have been made to restore it in 1661-62. It was reprinted in 1712, and altered forms led to the Scottish Episcopal communion office of 1764.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 861,
+     "words": "so  speedily  cast  out.  No  attempt  seems"
+    },
+    {
+     "line": 875,
+     "words": "though  a  reprint  of  it"
+    },
+    {
+     "line": 884,
+     "words": "Scottish  (Episcopal)  Communion  Office"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who made the book: Cooper's case for its Scottish origin",
+   "ref": "Introduction, pp. xiii-xv",
+   "lines": [
+    382,
+    492
+   ],
+   "anchor": {
+    "line": 464,
+    "words": "of  Common  Prayer.  All  these  features  were  of"
+   },
+   "speaker": "James Cooper, editor, 1904, quoting Laud",
+   "questions": [],
+   "establishes": "Cooper answers charges that Laud made the changes, using Laud's own statements that Scottish bishops urged and supplied the main differences from the English book.",
+   "limit": "An advocate's defence that leans on Laud's self-defence. It is not the Covenanters' account. Footnotes are mixed into the text."
+  },
+  {
+   "id": "p2",
+   "label": "The royal proclamation ordering its use",
+   "ref": "A Proclamation",
+   "lines": [
+    2955,
+    3003
+   ],
+   "anchor": {
+    "line": 2977,
+    "words": "OUR  WILL  IS,  and  We  charge  you  straitly,  and  command,"
+   },
+   "speaker": "Charles I, in a proclamation",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The King commands this as the only form of public worship, orders offenders censured and punished, and requires parishes to obtain copies by Easter.",
+   "limit": "A statement of royal will. It does not show that any parish obeyed."
+  },
+  {
+   "id": "p3",
+   "label": "Preface: why a set form, and why like England's",
+   "ref": "The Preface",
+   "lines": [
+    3010,
+    3098
+   ],
+   "anchor": {
+    "line": 3010,
+    "words": "The  Church  of  Christ  hath  in  all  ages  had  a"
+   },
+   "speaker": "The preface of the 1637 book",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Argues that a set, considered liturgy keeps unity and guards worship from sudden fancies, and answers the objection that it copies England's book.",
+   "limit": "The case made for the book by its own side. Part of one page is badly scanned."
+  },
+  {
+   "id": "p4",
+   "label": "Who may be kept from the Lord's Table",
+   "ref": "Communion, opening rubrics",
+   "lines": [
+    14686,
+    14724
+   ],
+   "anchor": {
+    "line": 14694,
+    "words": "And  if  any  of  those  be  an  open  and  notorious  evil-liver,"
+   },
+   "speaker": "The book's rubrics",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Intending communicants give their names; open evil-livers and those in hatred are kept back until repentant or reconciled, while a forgiving party is admitted.",
+   "limit": "A rule as printed. It does not show how often it was applied."
+  },
+  {
+   "id": "p5",
+   "label": "The prayer of consecration and the words of delivery",
+   "ref": "Holy Communion",
+   "lines": [
+    15509,
+    15658
+   ],
+   "anchor": {
+    "line": 15528,
+    "words": "Hear  us,  O  merciful  Father,  we  most  humbly"
+   },
+   "speaker": "The book's prayers and rubrics",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Asks that the bread and wine 'may be unto us' Christ's body and blood, offers a sacrifice of praise, and gives both kinds to kneeling people.",
+   "limit": "The wording alone does not settle what was believed about presence; it was disputed. The book was rejected in Scotland."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism of infants",
+   "ref": "Ministration of Baptism",
+   "lines": [
+    15842,
+    16009
+   ],
+   "anchor": {
+    "line": 15885,
+    "words": "Dearly  beloved,  forasmuch  as  all  men  be  conceived"
+   },
+   "speaker": "The book's rubrics and prayers",
+   "questions": [
+    "C7.S1",
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "Says all are born in sin, asks new birth by water and the Spirit for the children, prefers Sunday baptism before the congregation, and allows home baptism in need.",
+   "limit": "The order this book laid down. It does not show how Scottish parishes actually baptized."
+  },
+  {
+   "id": "p7",
+   "label": "Burial of the dead",
+   "ref": "Order for the Burial of the Dead",
+   "lines": [
+    17738,
+    17806
+   ],
+   "anchor": {
+    "line": 17792,
+    "words": "Forasmuch  as  it  hath  pleased  Almighty  God  of  his"
+   },
+   "speaker": "The book's rubrics and prayers",
+   "questions": [
+    "C3.S6",
+    "C12.S5"
+   ],
+   "establishes": "The minister meets the body, reads of resurrection, and commits it to the ground in hope of eternal life and a changed body.",
+   "limit": "A printed rite, not a report of Scottish funeral custom. The long reading that follows is outside these lines."
+  },
+  {
+   "id": "p8",
+   "label": "Laud's answer on 'that they may be unto us'",
+   "ref": "Note H, quoting Laud",
+   "lines": [
+    22104,
+    22167
+   ],
+   "anchor": {
+    "line": 22108,
+    "words": "importance  : — \"  They  say  the  corporal  presence  of  Christ's"
+   },
+   "speaker": "Laud, quoted by Cooper against Baillie's charge",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Laud denies that the prayer teaches a bodily presence. He says 'to us' implies a real yet spiritual use by those who receive rightly, not transubstantiation or a bodily presence in the elements.",
+   "limit": "One side of a quarrel, given by a sympathetic editor. Baillie, the critic, appears only as quoted and answered."
+  }
+ ]
+}

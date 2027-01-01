@@ -1,0 +1,20 @@
+{"file":"institute-for-government-research_problem-of-indian-administration_1928.txt","sha256":"556e1bcd7f44d4601f63289545cfa4195aaacd2864a5af5beb8d68b343e02b0f","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":355118,"covered":0.952,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":0.97,"clean":1.0,"median_words":72932,"ok":true},"chapter":{"n":14,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":19343,"ok":true}},"contents_lines":[[174,372],[553,1146],[631,701],[825,907],[1329,1345],[2098,2478],[2535,2585],[2634,8892],[5696,5702],[5704,5726],[5738,5788],[5790,5966],[5982,6008],[6010,6030],[6036,6098],[6102,6138],[6146,6188],[6261,6275],[6283,6289],[6291,6297]]},"sections":[
+["contents",1,"CONTENTS",545,2585,3930,1,"842ba252ef93"],
+["part1",1,"PART I. / GENERAL",2588,13733,72932,0,"d1243dd27316"],
+["part1/chapter1",2,"CHAPTER I / GENERAL SUMMARY OF FINDINGS AND / RECOMMENDATIONS",2598,5023,19343,0,"75ab82bd222d"],
+["part1/chapter2",2,"CHAPTER II / RECOMMENDATIONS FOR IMMEDIATE ACTION",5026,5199,1219,0,"a8dc34cb63fc"],
+["part1/chapter3",2,"CHAPTER III / FOREWORD TO THE DETAILED REPORT",5202,7773,11414,0,"8ddcf06def6c"],
+["part1/chapter4",2,"CHAPTER IV / A GENERAL POLICY FOR INDIAN AFFAIRS",7776,9087,11240,0,"cd8a98056d59"],
+["part1/chapter5",2,"CHAPTER V / ORGANIZATION OF THE FEDERAL INDIAN WORK",9090,11103,16839,0,"999bfc00d6ae"],
+["part1/chapter6",2,"CHAPTER VI / PERSONNEL ADMINISTRATION",11106,11837,6186,0,"c121af95ac43"],
+["part1/chapter7",2,"CHAPTER VII / STATISTICS AND RECORDS",11840,13733,6683,0,"cb61c4a87a87"],
+["part2",1,"PART II. DETAILED REPORT",13736,56593,265113,0,"9557cf5957c6"],
+["part2/chapter8",2,"CHAPTER VIII / HEALTH",13742,24197,61588,0,"af8a5c3342fc"],
+["part2/chapter9",2,"CHAPTER IX / EDUCATION",24200,28200,34110,0,"20d6e76c4532"],
+["part2/chapter10",2,"CHAPTER X / GENERAL ECONOMIC CONDITIONS",28203,38574,46675,0,"e41780c2debb"],
+["part2/chapter11",2,"CHAPTER XI / FAMILY AND COMMUNITY LIFE AND THE / ACTIVITIES OF WOMEN",38577,45522,49199,0,"7c4ecbf73b01"],
+["part2/chapter12",2,"CHAPTER XII / THE MIGRATED INDIANS",45525,51499,30101,0,"5a3ee3090d03"],
+["part2/chapter13",2,"CHAPTER XIII / LEGAL ASPECTS OF THE INDIAN PROBLEM",51502,54867,28832,0,"f31a5fad50c3"],
+["part2/chapter14",2,"CHAPTER XIV / MISSIONARY ACTIVITIES AMONG THE INDIANS",54870,56593,14603,0,"db8c1e44b08c"],
+["index",1,"INDEX",56596,59910,10662,1,"4c73e4e17eed"]
+]}

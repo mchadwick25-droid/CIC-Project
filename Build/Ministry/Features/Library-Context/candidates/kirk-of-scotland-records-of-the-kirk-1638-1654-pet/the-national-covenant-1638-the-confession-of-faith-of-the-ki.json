@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "kirk-of-scotland-records-of-the-kirk-1638-1654-pet/the-national-covenant-1638-the-confession-of-faith-of-the-ki",
+ "file": "kirk-of-scotland_records-of-the-kirk-1638-1654_peterkin1838.txt",
+ "title": "The National Covenant of Scotland (1638)",
+ "row_ids": [
+  "kirk-of-scotland_records-of-the-kirk-1638-1654_peterkin1838--national-covenant-1638"
+ ],
+ "work_lines": [
+  975,
+  1525
+ ],
+ "in_brief": "Scotland's 1638 covenant renews an older confession that rejects Roman Catholic teaching, recites Acts of Parliament, and binds signers to resist recent church innovations while pledging loyalty to the King. Peterkin prints it from what he calls authenticated records. Whether the older confession excluded bishops was disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a sworn covenant in three parts: an older confession rejecting Roman Catholic teaching, a list of Acts of Parliament, and a new mutual band signed in 1638.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1001,
+     "words": "EE All and every one of us underwritten"
+    },
+    {
+     "line": 1145,
+     "words": "Like as many Acts of Parlament, not onely in"
+    },
+    {
+     "line": 1398,
+     "words": "Wee Noblemen, Barons,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Its heading says the confession was subscribed by the King and household in 1580, by all ranks in 1581 and 1590, and now again in 1638.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 981,
+     "words": "The Confession of Faith, subscribed at first by"
+    },
+    {
+     "line": 984,
+     "words": "all rankes, in the yeere 1581"
+    },
+    {
+     "line": 991,
+     "words": "and now subscribed in the yeere 1 638"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Editor Peterkin says Henderson and Johnston of Warriston composed the 1638 document, revised by Balmerino, Rothes and Loudon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 784,
+     "words": "composed by Henderson and Johnston of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Peterkin says its chief model was a Confession framed under King James VI's direction, to which a bond was later added. The 1638 leaders added mutual defence and rejection of recent innovations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 872,
+     "words": "had chiefly in view was a “ Confession” framed"
+    },
+    {
+     "line": 875,
+     "words": "and to which there was subsequently added a bond,"
+    },
+    {
+     "line": 894,
+     "words": "terians superadded to it an obligation to defend each"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The band names the danger to reformed religion, the King's honour and public peace from innovations and evils set out in the subscribers' earlier supplications and protests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1401,
+     "words": "especially at this time, the danger of the true"
+    },
+    {
+     "line": 1404,
+     "words": "innovations and evils generally contained and"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "A protest of June 1638, printed in the same volume, says that after a proclamation approved the innovations and banned meetings, the supplicants had to renew the covenant.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11489,
+     "words": "Thereafter in the Moneth of March, finding that"
+    },
+    {
+     "line": 11494,
+     "words": "w'ee were necessitate to renew the nationall"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Peterkin says it was first sworn at Edinburgh on 28 February 1638; the Glasgow Assembly also names February. Laing and Cook, he notes, give 1 March, and a protest of June 1638 speaks of March.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1533,
+     "words": "on the 28th of February 1638."
+    },
+    {
+     "line": 1565,
+     "words": "Both IMr Laing and Dr Cook say it was the 1st"
+    },
+    {
+     "line": 1567,
+     "words": "Rothes’ Relation, and the minutes of"
+    },
+    {
+     "line": 5939,
+     "words": "confession of Faith renewed in Februar, 1638"
+    },
+    {
+     "line": 11489,
+     "words": "Thereafter in the Moneth of March, finding that"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "Peterkin describes the first signing in Greyfriars church and churchyard in Edinburgh, with copies then sent to towns and parishes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1534,
+     "words": "course of spectators assembled in the Greyfriars’"
+    },
+    {
+     "line": 1585,
+     "words": "They were transmitted through all the provincial"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The signers swear before God and the whole world. The band speaks for noblemen, barons, gentlemen, burgesses, ministers and commons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1007,
+     "words": "mth our hands, and constantly affirm, before God"
+    },
+    {
+     "line": 1398,
+     "words": "Wee Noblemen, Barons,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It is strongly anti-Roman, calling the pope the Roman Antichrist, while the signers also pledge to defend the King's person and authority in the cause of true religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1042,
+     "words": "Antichrist upon the Scriptures of God"
+    },
+    {
+     "line": 1464,
+     "words": "power, with our meanes and lives, stand to the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "In December 1638 the Glasgow Assembly ruled that the confession had abjured bishops' government and the Five Articles of Perth, and ordered a statement saying so added to later subscriptions.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5955,
+     "words": "that by the confession of Faith, the five articles of"
+    },
+    {
+     "line": 5964,
+     "words": "Covenant, shall subscribe the same with these words"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Whether the older confession excluded bishops was disputed. Baillie reports that the King's Commissioner could not get the Council to record that bishops existed in 1581, and some judges refused to sign in that sense.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1729,
+     "words": "upon him. The Council had subscribed the King’s"
+    },
+    {
+     "line": 1731,
+     "words": "year. His declaration, that Episcopacy was then"
+    },
+    {
+     "line": 1734,
+     "words": "could not be gotten concluded in a Council act"
+    },
+    {
+     "line": 1737,
+     "words": "fused ; with a protestation, that the exposition of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The text is in the English and Scots forms of its time, with spellings such as Kirk, Parlament and yeere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 981,
+     "words": "The Confession of Faith, subscribed at first by"
+    },
+    {
+     "line": 983,
+     "words": "yeere of God 1580"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the copy Peterkin printed in 1838 inside his Introduction, from what he calls the authenticated records. The held text is raw scan text and closes with '&c.', without signatures.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 963,
+     "words": "ment, as it appears in the authenticated records,"
+    },
+    {
+     "line": 1525,
+     "words": "with our hands all the premisses,” &c."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "By the Assembly's account, the King's Commissioner Hamilton printed a declaration that the confession was meant to defend bishops' government, not abjure it. The Assembly called this contrary to the confession's true meaning.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5995,
+     "words": "And that the Marques of Ham"
+    },
+    {
+     "line": 5999,
+     "words": "fession of Faith, is no wayes to abjure, but to de"
+    },
+    {
+     "line": 6005,
+     "words": "which is directly repugnant to"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Peterkin is not a neutral editor. He holds that the people of Scotland were fully justified in adopting the Covenant.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 938,
+     "words": "adopting the Covenant, the people of Scotland were"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The confession: what is affirmed and what is rejected",
+   "ref": "Confession of 1580/81, as renewed",
+   "lines": [
+    1001,
+    1143
+   ],
+   "anchor": {
+    "line": 1040,
+    "words": "and Kirk of Scotland ; but, in special!, we detest"
+   },
+   "speaker": "The subscribers, in the words of the older confession",
+   "questions": [
+    "C6.S2",
+    "C5.S1d",
+    "C7.S2",
+    "C3.S5",
+    "C13.S5",
+    "C3.S7",
+    "C4.S5"
+   ],
+   "establishes": "The signers ground their faith only on God's written word. They reject papal authority, transubstantiation, purgatory, absolute need of baptism, the pope's judgement on infants who die unbaptised, calling on saints, and relics.",
+   "limit": "A polemical list of what the signers rejected, in their own hostile terms. It is not a fair statement of Catholic teaching."
+  },
+  {
+   "id": "p2",
+   "label": "The Acts against Catholics and their worship",
+   "ref": "Acts of Parliament recited",
+   "lines": [
+    1145,
+    1210
+   ],
+   "anchor": {
+    "line": 1157,
+    "words": "tion of the Acts of Parlament, reported in Act 5,"
+   },
+   "speaker": "The covenant text, citing Acts of Parliament",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The covenant recites laws to punish priests and Catholics, those who say or hear Mass, those who bring in erroneous books and, for a second offence, those who keep saints' days and like rites.",
+   "limit": "A summary of laws as the signers cite them. It does not show how far they were enforced."
+  },
+  {
+   "id": "p3",
+   "label": "The coronation oath to maintain true religion",
+   "ref": "Acts on the King's oath",
+   "lines": [
+    1326,
+    1368
+   ],
+   "anchor": {
+    "line": 1340,
+    "words": "K. Charles, That all Kings and Princes at their"
+   },
+   "speaker": "The covenant text, citing statute",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "By statute rulers must swear to serve God, keep true religion and sacraments, abolish false religion and root out heretics convicted by the church; the text says Charles observed this in 1633.",
+   "limit": "The signers' reading of the law, set out to support their cause."
+  },
+  {
+   "id": "p4",
+   "label": "The band: why the signers reject the innovations",
+   "ref": "Band of 1638",
+   "lines": [
+    1370,
+    1445
+   ],
+   "anchor": {
+    "line": 1411,
+    "words": "forbearing the practice of all novations already"
+   },
+   "speaker": "The 1638 subscribers",
+   "questions": [],
+   "establishes": "They agree to defend true religion and to refrain from the new practices until free Assemblies and Parliaments have tried them. They judge the innovations contrary to God's word and the confessions.",
+   "limit": "The subscribers' own case in a live dispute with the Crown."
+  },
+  {
+   "id": "p5",
+   "label": "The band: loyalty, mutual defence and godly living",
+   "ref": "Band of 1638, close",
+   "lines": [
+    1445,
+    1525
+   ],
+   "anchor": {
+    "line": 1476,
+    "words": "one of us in particular. And that wee shall"
+   },
+   "speaker": "The 1638 subscribers",
+   "questions": [],
+   "establishes": "They swear to stand by the King in defence of religion and by one another, to treat harm to one as harm to all, and to live godly lives as those who renewed their covenant.",
+   "limit": "What the signers promised. It is not evidence of how they later behaved."
+  }
+ ]
+}

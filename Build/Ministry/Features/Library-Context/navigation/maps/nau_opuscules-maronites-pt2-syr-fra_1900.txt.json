@@ -1,0 +1,7 @@
+{"file":"nau_opuscules-maronites-pt2-syr-fra_1900.txt","sha256":"c67b7e29d2b32ab64dfc7aef24fde7063e13cc8c71415f750d27a940b346f735","extractor":"1.0","language":["syr","fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":40755,"covered":0.756,"families":{"chapter":{"n":5,"missing":0,"resets":0,"quality":0.98,"clean":1.0,"median_words":8308,"ok":true}},"contents_lines":[]},"sections":[
+["chapter1",1,"CHAPITRE PREMIER / OCCASION ET BUT DE CETTE HISTOIRE.",1267,1370,1010,0,"0cf92a0d4bf1"],
+["chapter2",1,"CHAPITRE DEUXIEME / SEVERE ET ZACHARIE A ALEXANDRIE.",1373,2301,8322,0,"34a5aa7da7d4"],
+["chapter3",1,"CHAPITRE TROISIEME / SEVERE ET ZACHARIE A BEYROUTH",2304,3190,8294,0,"950ec8780727"],
+["chapter4",1,"CHAPITRE QUATRIÈME / SÉVÈRE SE FAIT MOINE, PUIS DEVIENT PATRIARCHE D ANTIOCIIE.",3193,4135,8580,0,"3b15cffb2ec1"],
+["chapter5",1,"CHAPITRE CINQUIÈME (Ij",4138,4729,4620,0,"e48edbaf33f9"]
+]}

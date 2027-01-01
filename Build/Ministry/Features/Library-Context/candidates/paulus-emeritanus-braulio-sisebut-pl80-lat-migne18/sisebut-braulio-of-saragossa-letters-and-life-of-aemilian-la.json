@@ -1,0 +1,463 @@
+{
+ "schema_version": 1,
+ "work_key": "paulus-emeritanus-braulio-sisebut-pl80-lat-migne18/sisebut-braulio-of-saragossa-letters-and-life-of-aemilian-la",
+ "file": "paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863.txt",
+ "title": "King Sisebut and Braulio of Saragossa: letters, saints' lives and related texts (Latin)",
+ "row_ids": [
+  "paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863--merida-fathers-braulio"
+ ],
+ "work_lines": [
+  29215,
+  57800
+ ],
+ "in_brief": "Seventh-century Latin writing from Visigothic Spain: King Sisebut's letters and Life of Desiderius, and Bishop Braulio's letters and Life of Aemilian. A martyr passion is only doubtfully Braulio's. Other authors stand between the two parts in this rough scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "King Sisebut's part holds an exchange with the patrician Caesarius, letters to bishops, a new monk and Lombard rulers, and a Life of the martyred bishop Desiderius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29399,
+     "words": "PATRICII AD. SISEBUTUM REGEM"
+    },
+    {
+     "line": 29407,
+     "words": "Sisebuto regi Casarius"
+    },
+    {
+     "line": 30380,
+     "words": "Desiderii disposui"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Braulio's part holds letters with their replies, a Life of Aemilian with a hymn, and a passion of the Saragossa martyrs printed under his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52345,
+     "words": "BRAULIONIS EPISCOPI CJESARAUGUSTANI"
+    },
+    {
+     "line": 56237,
+     "words": "VITA S. /EMILIANI CONFESSORIS"
+    },
+    {
+     "line": 57450,
+     "words": "ACTA DE MARTYRIBUS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The printed notices say Sisebut reigned eight and a half years, up to 621, and Braulio was bishop about twenty years, under kings Sisenand, Chintila, Tulga and Chindasvinth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29255,
+     "words": "regnum Gothorum octo cum dimidio annis"
+    },
+    {
+     "line": 51531,
+     "words": "Habuit. sacerdotium"
+    },
+    {
+     "line": 51533,
+     "words": "Duravit in regimine temporibus Sisenandi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Braulio names himself bishop of Saragossa in the letter that sends the Life of Aemilian to the priest Fronimian, whom he calls his brother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56255,
+     "words": "germano Fronimiano"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Braulio says his late brother bishop John and Fronimian asked for the Life; his notes went missing and turned up much later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56261,
+     "words": "Joannis episcopi"
+    },
+    {
+     "line": 56297,
+     "words": "notitia illa dia prodita"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Braulio wrote the Life briefly and plainly so that it could be read at the mass on the saint's feast, and not be hard for less learned people to understand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56311,
+     "words": "ut possit in missae"
+    },
+    {
+     "line": 56454,
+     "words": "minus eruditis facerem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Braulio names four witnesses for Aemilian's miracles: the priests Citonatus, Sofronius and Gerontius, and a religious woman, Potamia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56496,
+     "words": "lios ego quatuor de"
+    },
+    {
+     "line": 56273,
+     "words": "Sofronii et Gerontii"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Sisebut writes as a catholic king: in the Lombard letter he laments that Arianism infects kin of his own blood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30008,
+     "words": "nostri Ariana contagione"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Sisebut says he set out to write the martyr Desiderius's life so that people now and later might imitate it and be built up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30375,
+     "words": "Pro imitatione presentium"
+    },
+    {
+     "line": 30380,
+     "words": "Desiderii disposui"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "authorship",
+   "statement": "Whether Braulio wrote the passion of the Saragossa martyrs is uncertain: the printed notes report scholars who think so, and one later editor who will not decide and leans elsewhere.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 51870,
+     "words": "cui consentit Joannes"
+    },
+    {
+     "line": 51814,
+     "words": "de Braulione tamen ejus passionis auctore"
+    },
+    {
+     "line": 51809,
+     "words": "Acta seu passionem innumerabilium martyrum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Migne reprints earlier collections, naming Florez for Sisebut's and Braulio's letters and Mabillon for the Life of Aemilian. A footnote says Florez headed Braulio's letters from the ninth on as unpublished before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29274,
+     "words": "(Flurez, Espaiia Sagrada, tom. VII.)"
+    },
+    {
+     "line": 56246,
+     "words": "Mabill. Act, SS. Ben."
+    },
+    {
+     "line": 52748,
+     "words": "Huic et sequentibus epistolis Floresius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "These works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Language: lat"
+    },
+    {
+     "line": 56311,
+     "words": "sancti Vita brevem conscripsi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This is uncorrected scan text in interleaved columns with editors' notes mixed in, and other authors' works stand between Sisebut's part and Braulio's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30917,
+     "words": "NOTITIA HISTORICA IN DBERTICHRAMNUM"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The printed notice counts Fronimian as Braulio's brother by birth, but a footnote argues that he was not, because the headings of Braulio's other letters to him do not say so.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 51713,
+     "words": "Legionensi Codice de quo mox"
+    },
+    {
+     "line": 56255,
+     "words": "germano Fronimiano"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The printed notice reports a dispute over which Aemilian Braulio described: Castilians say the saint of the monastery called de la Cogulla, Aragonese a hermit whose relics lie at Torre-la-Paja.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 51687,
+     "words": "Castellanorum"
+    },
+    {
+     "line": 51691,
+     "words": "sacra pignora in oppido Torre-la-Paja"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Whole phrases in Sisebut's Life of Desiderius also stand in Paul of Emerita's account of Bishop Masona, printed in the same volume. One may have drawn on the other, or both on a shared source.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30407,
+     "words": "inimica elatio virtutibus extulit"
+    },
+    {
+     "line": 10788,
+     "words": "non illum cunctis inimica elatio"
+    },
+    {
+     "line": 30773,
+     "words": "erat frons torva, truces oculi"
+    },
+    {
+     "line": 10892,
+     "words": "cujus erat frons torva, truces oculi"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A Visigothic king argues the Trinity to the Lombard court",
+   "ref": "Sisebut, letter 8",
+   "lines": [
+    29940,
+    30286
+   ],
+   "anchor": {
+    "line": 30249,
+    "words": "Pater, inquiunt, major me est"
+   },
+   "speaker": "Sisebut",
+   "questions": [
+    "C1.S2",
+    "C2.S3",
+    "C6.S7"
+   ],
+   "establishes": "Sisebut urges Adaloald, whom he calls baptised catholic, and Theodelinda to bring their people from Arianism, answering 'the Father is greater' by Christ's two natures.",
+   "limit": "A ruler's plea as one side of the quarrel; the Arian arguments are reported in order to be answered. The scan is rough."
+  },
+  {
+   "id": "p2",
+   "label": "The martyrdom of Desiderius and the end of his enemies",
+   "ref": "Sisebut, Life of Desiderius",
+   "lines": [
+    30679,
+    30912
+   ],
+   "anchor": {
+    "line": 30731,
+    "words": "Desiderium moribus nostris infestum"
+   },
+   "speaker": "Sisebut, with speeches by the people and Desiderius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The bishop rebukes Theuderic and Brunhild, is condemned, asks his people to let him go, and is killed; both rulers meet grim ends.",
+   "limit": "A saint's life by a king of another realm, written to edify, with hostile portraits and judgment on the persecutors."
+  },
+  {
+   "id": "p3",
+   "label": "Why Braulio cannot send martyrs' relics",
+   "ref": "Braulio, letter 9",
+   "lines": [
+    52700,
+    52760
+   ],
+   "anchor": {
+    "line": 52734,
+    "words": "nullius martyrum me ita"
+   },
+   "speaker": "Braulio",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Asked for apostles' relics, Braulio says he has no martyr relics he can identify: his predecessors, pressed to give them away, removed the labels and stored them together. About seventy are kept in use.",
+   "limit": "One church's practice as its bishop states it. The words saying whether the requested relics are among the seventy are garbled in this scan."
+  },
+  {
+   "id": "p4",
+   "label": "Comfort to two bereaved women",
+   "ref": "Braulio, letter to Hojo and Eutrocia",
+   "lines": [
+    53542,
+    53641
+   ],
+   "anchor": {
+    "line": 53572,
+    "words": "quoniam quos hic amittimus"
+   },
+   "speaker": "Braulio",
+   "questions": [
+    "C3.S6",
+    "C12.S5"
+   ],
+   "establishes": "A bishop consoles by resurrection: those lost here will be seen again there, if we believe rightly; he sets seven days as enough for mourning.",
+   "limit": "Pastoral consolation to particular people; the seven days is his counsel, not a recorded rule."
+  },
+  {
+   "id": "p5",
+   "label": "A bishop and a king over who gets the archdeacon",
+   "ref": "Braulio and Chindasvinth, letters 31-33",
+   "lines": [
+    54482,
+    54611
+   ],
+   "anchor": {
+    "line": 54524,
+    "words": "ut non separes eum"
+   },
+   "speaker": "Braulio and King Chindasvinth, each in his own letter",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Braulio begs to keep his archdeacon Eugenius; the king insists he become bishop of the king's church, and Braulio sends him.",
+   "limit": "One appointment; the king presents it as God's will, and Braulio yields while still asking for him back."
+  },
+  {
+   "id": "p6",
+   "label": "How Braulio gathered and wrote a saint's life",
+   "ref": "Life of Aemilian, preface",
+   "lines": [
+    56369,
+    56515
+   ],
+   "anchor": {
+    "line": 56496,
+    "words": "lios ego quatuor de"
+   },
+   "speaker": "Braulio",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He weighs silence against telling, names his witnesses, prefers plain truth to eloquence and leaves out widely known everyday wonders.",
+   "limit": "The author's own account of his method; it does not by itself confirm the miracles."
+  },
+  {
+   "id": "p7",
+   "label": "A priest accused of wasting church goods",
+   "ref": "Life of Aemilian, chapters 5-6",
+   "lines": [
+    56656,
+    56728
+   ],
+   "anchor": {
+    "line": 56705,
+    "words": "praefato episcopo, ad eum videlicet ob damna"
+   },
+   "speaker": "Braulio",
+   "questions": [
+    "C10.S6",
+    "C10.S4"
+   ],
+   "establishes": "Aemilian, ordained against his wishes, shares church goods with the needy; clerics complain of losses and the angry bishop removes him.",
+   "limit": "Told to praise the saint: the accusers are called the worst of clerics, and the bishop is said to be driven by envy."
+  },
+  {
+   "id": "p8",
+   "label": "Driving out demons, and a haunted house",
+   "ref": "Life of Aemilian, chapters 12-17",
+   "lines": [
+    56817,
+    56924
+   ],
+   "anchor": {
+    "line": 56905,
+    "words": "salem esorcizat et aqua commiscet"
+   },
+   "speaker": "Braulio",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "Stories of deliverance of a deacon, servants, a couple and a senator's house, with fasting, the cross and blessed salt and water.",
+   "limit": "Miracle accounts from a saint's life; they show what the author and his witnesses told, not a set rite."
+  }
+ ]
+}

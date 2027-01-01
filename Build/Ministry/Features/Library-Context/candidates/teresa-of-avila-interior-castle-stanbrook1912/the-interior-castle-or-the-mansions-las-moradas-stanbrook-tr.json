@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "teresa-of-avila-interior-castle-stanbrook1912/the-interior-castle-or-the-mansions-las-moradas-stanbrook-tr",
+ "file": "teresa-of-avila_interior-castle_stanbrook1912.txt",
+ "title": "The Interior Castle, or The Mansions (Teresa of Avila)",
+ "row_ids": [
+  "teresa-of-avila_interior-castle_stanbrook1912--interior-castle"
+ ],
+ "work_lines": [
+  1631,
+  14511
+ ],
+ "in_brief": "Teresa of Jesus, a Carmelite nun, wrote this treatise on prayer in 1577 under obedience, for her Sisters. It pictures the soul as a castle with God at its centre and prayer as the way in. This is an English translation from her manuscript, with an editor's notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise names its author as Teresa of Jesus, a Carmelite nun, writing for her Sisters and daughters, the Discalced Carmelite nuns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1639,
+     "words": "This treatise, styled the Interior Castle, was written"
+    },
+    {
+     "line": 1641,
+     "words": "for her Sisters and Daughters"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The text says she began it on Trinity Sunday 1577 in the Toledo convent and finished at Avila on the eve of St Andrew that year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1689,
+     "words": "So I begin this work on the Feast of the Blessed"
+    },
+    {
+     "line": 14505,
+     "words": "I finished writing this book in the convent of St."
+    },
+    {
+     "line": 14506,
+     "words": "Joseph of Avila, 1577, on the Vigil of St. Andrew"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Zimmerman dates the work 2 June to 29 November 1577 and says a five-month break left about four weeks of actual writing.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "on June 2, 15 77, Trinity Sunday, and completed"
+    },
+    {
+     "line": 467,
+     "words": "But there was a long interruption"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "She writes under obedience. The person who asked her thinks the nuns need someone to solve their difficulties about prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1644,
+     "words": "Rarely has obedience laid upon me so difficult a task"
+    },
+    {
+     "line": 1709,
+     "words": "He who bids me write this, tells me that the nuns"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Zimmerman says the command came from Jerome Gratian and from Alonzo Velasquez, a canon of Toledo, while the Carmelite reform was in serious trouble.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 503,
+     "words": "in this case, came from Father"
+    },
+    {
+     "line": 506,
+     "words": "Alonzo Velasquez, canon of Toledo"
+    },
+    {
+     "line": 520,
+     "words": "The whole work of the Reform seemed on the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "She says she is writing only to her Sisters and that the idea of anyone else benefiting would be absurd.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1715,
+     "words": "I am writing only to my Sisters"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a treatise on prayer that pictures the soul as a castle of many rooms, with God in the central one and prayer as the way in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1759,
+     "words": "I thought of the soul as resembling a castle"
+    },
+    {
+     "line": 2017,
+     "words": "9. As far as I can understand, the gate by which"
+    },
+    {
+     "line": 2018,
+     "words": "to enter this castle is prayer and meditation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She tells of \"a person\" she knew who received visions. A footnote on one such passage says the two are the same person, and Zimmerman says the book really records her own experiences.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11002,
+     "words": "I knew a person to"
+    },
+    {
+     "line": 11093,
+     "words": "She and I were so very intimate"
+    },
+    {
+     "line": 11103,
+     "words": "In fact, one and the same person"
+    },
+    {
+     "line": 1415,
+     "words": "While ostensibly dealing with general facts"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "She writes as a loyal Roman Catholic, submits her writing to learned men and the Church, and prays for light to be given to the Lutherans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1692,
+     "words": "all my writings to the judgment of those learned men"
+    },
+    {
+     "line": 14486,
+     "words": "His Church, to give light to the Lutherans"
+    },
+    {
+     "line": 14499,
+     "words": "is through my ignorance ; I submit in all things to the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Zimmerman says Gratian and Diego de Yanguas made many corrections to the manuscript. Luis de Leon, editing it for the 1588 printing, says he restored her wording, keeping only a few changes she made herself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 702,
+     "words": "particularly the former, made numerous"
+    },
+    {
+     "line": 829,
+     "words": "reason I have left out the additions, and have"
+    },
+    {
+     "line": 1048,
+     "words": "After the publication of the Interior Castle, in"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This Stanbrook translation was made from the 1882 photographic edition of her own manuscript. Zimmerman says he compared it word for word with the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1539,
+     "words": "has been made directly from this autograph"
+    },
+    {
+     "line": 1547,
+     "words": "Having compared word"
+    },
+    {
+     "line": 1514,
+     "words": "a photo-lithographic edition of"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The footnotes and index are Zimmerman's, with few exceptions. In this scan they sit between Teresa's lines, so check whose voice a sentence is.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1551,
+     "words": "notes — with few exceptions— as well as for the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Zimmerman says the manuscript now divides chapters only by figures. The chapter summaries printed here have come down to us separately, and he judges them her genuine work.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1502,
+     "words": "contained the headings of the chapters"
+    },
+    {
+     "line": 1509,
+     "words": "otherwise than the genuine work of the author"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "Zimmerman's introduction calls her a classic in her own language. This file is an English translation; the introduction gives the Spanish title of the 1882 edition as El Castillo Ynterior.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1545,
+     "words": "she’ is a classic in her"
+    },
+    {
+     "line": 1539,
+     "words": "has been made directly from this autograph"
+    },
+    {
+     "line": 1519,
+     "words": "El Castillo Ynterior"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Zimmerman sees Thomas Aquinas's teaching behind the book chapter by chapter; she had not studied it, but her confessors knew it well.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1453,
+     "words": "we can follow, chapter by chapter, the influence"
+    },
+    {
+     "line": 1455,
+     "words": "Teresa had never studied it herself, but her"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "She expects to repeat her earlier works. Zimmerman says the book covers much the same ground as her Life and Relations, in better order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1675,
+     "words": "not already been put forth in my other works"
+    },
+    {
+     "line": 1404,
+     "words": "cover much the same ground as her Life"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A woman told to write for women",
+   "ref": "Prologue",
+   "lines": [
+    1638,
+    1730
+   ],
+   "anchor": {
+    "line": 1711,
+    "words": "he thinks that"
+   },
+   "speaker": "Teresa, to her nuns",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A Carmelite woman writes under obedience for her Sisters, was told women understand one another's language best, and belittles her own skill.",
+   "limit": "Her own account in a preface submitted to learned men; the modest tone is part of how she presents herself and is not a measure of her ability."
+  },
+  {
+   "id": "p2",
+   "label": "The castle and its gate",
+   "ref": "First Mansions, ch. 1",
+   "lines": [
+    1751,
+    2055
+   ],
+   "anchor": {
+    "line": 2017,
+    "words": "9. As far as I can understand, the gate by which"
+   },
+   "speaker": "Teresa, to her nuns",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Prayer and meditation are the gate into the castle of the soul. Spoken or silent, it is prayer only if the mind takes part, though practised people may pray devoutly without thinking it all through.",
+   "limit": "One sixteenth-century nun's teaching for her convents. Zimmerman's footnotes are mixed into the lines."
+  },
+  {
+   "id": "p3",
+   "label": "Love much rather than think much",
+   "ref": "Fourth Mansions, ch. 1",
+   "lines": [
+    4272,
+    4511
+   ],
+   "anchor": {
+    "line": 4307,
+    "words": "essential to think much as to love much"
+   },
+   "speaker": "Teresa, to her nuns",
+   "questions": [
+    "C7.S3",
+    "C14.S8"
+   ],
+   "establishes": "Love is a firm will to please God, not sweet feeling. A wandering imagination need not stop prayer; she tells of her own troubling thoughts and head noises.",
+   "limit": "Advice about distraction in contemplative prayer, from her own experience. It is not advice about illness in general."
+  },
+  {
+   "id": "p4",
+   "label": "Union with God's will shown in love of neighbour",
+   "ref": "Fifth Mansions, ch. 3",
+   "lines": [
+    6389,
+    6777
+   ],
+   "anchor": {
+    "line": 6618,
+    "words": "I think the most certain sign that we keep these"
+   },
+   "speaker": "Teresa, to her nuns",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Those denied special favours can still be united to God's will. The surest sign is real love for others, such as giving up devotions to care for a sick sister.",
+   "limit": "Written for nuns living together. It concerns growth in union with God, not a general statement on how anyone is saved."
+  },
+  {
+   "id": "p5",
+   "label": "Testing words that seem to come from God",
+   "ref": "Sixth Mansions, ch. 3",
+   "lines": [
+    8181,
+    8612
+   ],
+   "anchor": {
+    "line": 8215,
+    "words": "At times, indeed very often, this may be only a"
+   },
+   "speaker": "Teresa, to her nuns",
+   "questions": [
+    "C2.S4",
+    "C2.S6"
+   ],
+   "establishes": "Heard words may be imagination, the devil or God. She gives signs for telling them apart, rejects what disagrees with Scripture, and wants a learned confessor consulted before acting on weighty matters.",
+   "limit": "One teacher's rules, resting on her experience and her age's ideas of melancholy and the devil. Treat her language about sick persons as period language."
+  },
+  {
+   "id": "p6",
+   "label": "Do not leave behind the humanity of Christ",
+   "ref": "Sixth Mansions, ch. 7",
+   "lines": [
+    10466,
+    10952
+   ],
+   "anchor": {
+    "line": 10466,
+    "words": "You may fancy that one who has enjoyed such"
+   },
+   "speaker": "Teresa, to her nuns",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Against advice to pass beyond everything bodily, she insists the advanced still need Christ's life and Passion, and admits she once went wrong here.",
+   "limit": "She says she has been contradicted, so this was disputed. It is her side of the argument."
+  },
+  {
+   "id": "p7",
+   "label": "Prayer is for good works and service",
+   "ref": "Seventh Mansions, ch. 4",
+   "lines": [
+    14022,
+    14422
+   ],
+   "anchor": {
+    "line": 14063,
+    "words": "10. This is the aim and end of prayer, my daughters"
+   },
+   "speaker": "Teresa, to her nuns",
+   "questions": [
+    "C7.S3",
+    "C8.S2"
+   ],
+   "establishes": "The highest prayer should bear good works. Nuns who cannot teach or preach can still serve God by prayer and by love toward their companions.",
+   "limit": "Addressed to enclosed nuns within her setting's limits on women; not a general case about women's ministry. Section 19 calls the Jews a wicked nation: her hostile words, not a fact to repeat."
+  }
+ ]
+}

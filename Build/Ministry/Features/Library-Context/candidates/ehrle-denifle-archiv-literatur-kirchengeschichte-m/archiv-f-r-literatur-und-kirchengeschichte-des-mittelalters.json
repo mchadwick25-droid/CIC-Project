@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "ehrle-denifle-archiv-literatur-kirchengeschichte-m/archiv-f-r-literatur-und-kirchengeschichte-des-mittelalters",
+ "file": "ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd1-deu-lat_1885.txt",
+ "title": "Archive for the Literature and Church History of the Middle Ages, volume 1 (1885)",
+ "row_ids": [
+  "ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd1-deu-lat_1885--archiv-fur-literatur-und-kirchengeschichte-des-mittelalters"
+ ],
+ "work_lines": [
+  260,
+  34087
+ ],
+ "in_brief": "A learned journal volume of 1885 edited by Denifle and Ehrle: German studies around printed documents, mostly Latin. Franciscan readers will find Angelo of Clareno's defence and letter extracts, and testimony against friars in Todi. Other articles treat papal books, Joachim's followers and early Dominican rules.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This 1885 volume is a scholarly journal of text editions and studies, with longer articles and shorter notices on several subjects, not one work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 372,
+     "words": "Textpublikationen und Studien"
+    },
+    {
+     "line": 486,
+     "words": "Mittheilungen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Ehrle wrote on the papal treasury and library, Henry of Ghent and the Spirituals; Denifle on the Eternal Gospel, the Dominican constitutions, Abelard and a Benedictine study house.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "der Bibliothek und des Archivs der"
+    },
+    {
+     "line": 422,
+     "words": "Die Constitutionen des Prediger-Ordens vom J. 1228 von Denifle"
+    },
+    {
+     "line": 475,
+     "words": "ticellen von Ehrle"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume appeared in Berlin in 1885. The documents in it are far older, among them Dominican constitutions of 1228 and a Spiritual Franciscan's letter Ehrle dates to 1317.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "BERLIN WEIDMANNSCHE BUCHHANDLUNG. 1885."
+    },
+    {
+     "line": 422,
+     "words": "Die Constitutionen des Prediger-Ordens vom J. 1228"
+    },
+    {
+     "line": 27485,
+     "words": "Clarino 1317 an Papst Johann XXII"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Ehrle says his study of medieval scholasticism led him to trace where some Vatican manuscripts came from, and so to the old inventories of the popes' books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 528,
+     "words": "legten mir den Wunsch"
+    },
+    {
+     "line": 529,
+     "words": "sehr wichtiger Handschriften der Vaticana"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Ehrle separates the Spiritual Franciscans, who strove for strict observance, from the party that arose in 1321 over Christ's poverty. Among Spirituals too, he says, one group's errors should not be charged to another.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27368,
+     "words": "Bis 1321 drehte sich der Streit"
+    },
+    {
+     "line": 27395,
+     "words": "Geschichte der Spiritnalen läuft von nun an"
+    },
+    {
+     "line": 27467,
+     "words": "Die Fehlgriffe und Irrthümer der einen"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The editors write in German and print the medieval documents, many in Latin. The held file is an uncorrected scan with misread letters, so quotations need checking against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "German studies with Latin documents"
+    },
+    {
+     "line": 9,
+     "words": "with occasional umlaut and accent errors"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Ehrle prints Angelo of Clareno's defence from a Florence manuscript once owned by the Strozzi. He knew no second version to repair its many damaged places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27806,
+     "words": "Leider ist bisher keine weitere Becension"
+    },
+    {
+     "line": 27808,
+     "words": "Schäden des codex Strozzianus auszubessern"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Ehrle gives only extracts from Angelo's letters, choosing what served his purpose out of a book mostly filled with ascetic exhortation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29649,
+     "words": "Ich habe aus den rein ascetischen"
+    },
+    {
+     "line": 29652,
+     "words": "Zweck geeignet schien"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Angelo's defence is a party's own account. Ehrle treats it as a firm starting point because its author and date are known and Angelo had witnessed most of what he tells.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27489,
+     "words": "Zeuge der von ihm erzählten Begebenheiten"
+    },
+    {
+     "line": 27490,
+     "words": "Da wir den Auetor und die Abfassungszeit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Who wrote the history of the seven tribulations was disputed: it was usually given to Angelo. Some scholars were inclined to deny this, but in Ehrle's view without enough proof.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8706,
+     "words": "Als Verfasser der historia wurde wenigstens"
+    },
+    {
+     "line": 8713,
+     "words": "sie ihm abzusprechen"
+    },
+    {
+     "line": 8714,
+     "words": "genflgende Beweise beizubringen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Denifle reports that the papal commission at Anagni led Alexander IV to condemn the Introductorius to Joachim's writings, while Joachim's own works were left unchallenged for the time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5200,
+     "words": "Das Resultat der Sitzungen war die Verdammung"
+    },
+    {
+     "line": 5201,
+     "words": "Die Werke Joachims blieben"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Denifle says the Dominican constitutions of 1228 survive in one manuscript, whose scribe took in not a few rulings of 1236 without marking them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9346,
+     "words": "nur in einer Hs. auf uns gekommen sind"
+    },
+    {
+     "line": 9347,
+     "words": "zu wünschen übrig lässt"
+    },
+    {
+     "line": 9348,
+     "words": "nicht wenige"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Ehrle's Todi article rests on an inquisitor's records of 1329 and 1330 in the Vatican archive, which survive there as copies of the original notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8823,
+     "words": "Am meisten Ausbeute bieten die Prozessacten"
+    },
+    {
+     "line": 8861,
+     "words": "nur die Abschriften der Originalauf"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Denifle warns that the Paris professors' thirty-one 'errors' must no longer be read as extracts from the Eternal Gospel, or used to describe the teaching of Joachim or Gerard.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5124,
+     "words": "Die 31 Errores dürfen von nun an nicht mehr als Auszüge"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is the first volume of the journal, edited by Denifle and Ehrle and published in Berlin by Weidmann in 1885. The held file comes from a Google scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Franz Ehrle S.J., Erster Band"
+    },
+    {
+     "line": 6,
+     "words": "BERLIN WEIDMANNSCHE BUCHHANDLUNG. 1885."
+    },
+    {
+     "line": 9,
+     "words": "Google scan; the Google boilerplate pages"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title pages, publisher's prospectus and contents, lines 110-520; opening of Ehrle's first article, lines 527-600"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who the Spirituals were, and who the Fraticelli",
+   "ref": "Ehrle, Die Spiritualen, pp. 511-515",
+   "lines": [
+    27349,
+    27530
+   ],
+   "anchor": {
+    "line": 27467,
+    "words": "Die Fehlgriffe und Irrthümer der einen"
+   },
+   "speaker": "Franz Ehrle",
+   "questions": [],
+   "establishes": "Two phases: the long quarrel over strictness and poverty in the order, and from 1321 the dispute over the poverty of Christ. The Spirituals formed several groups, not one party.",
+   "limit": "An 1885 historian's framework, offered before the documents he then prints. He says himself the names do not fit the history exactly."
+  },
+  {
+   "id": "p2",
+   "label": "Angelo of Clareno answers the charges",
+   "ref": "Epistola excusatoria to John XXII",
+   "lines": [
+    27810,
+    28453
+   ],
+   "anchor": {
+    "line": 27868,
+    "words": "heresim me habuisse semper"
+   },
+   "speaker": "Angelo of Clareno",
+   "questions": [
+    "C6.S5",
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Angelo denies apostasy and heresy, affirms the Roman church, tells of imprisonment and pursuit by fellow friars, and asks the pope for a way to keep his vow.",
+   "limit": "One side's plea to a pope, in damaged Latin. The charges and wrongs are as Angelo tells them."
+  },
+  {
+   "id": "p3",
+   "label": "Counsel on conscience in a time of interdict",
+   "ref": "Angelo to Philip of Majorca, manuscript leaves 106b-107b",
+   "lines": [
+    30007,
+    30058
+   ],
+   "anchor": {
+    "line": 30032,
+    "words": "artare conscientiam super his"
+   },
+   "speaker": "Angelo of Clareno",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Asked about a man afraid to attend services because of an interdict, Angelo finds absolution from the curia useful, but warns against binding consciences tightly amid conflicting opinions, and urges contrition and confession.",
+   "limit": "An extract from one private letter of spiritual advice, to Philip of Majorca. Ehrle's long footnote on other letters breaks into the text."
+  },
+  {
+   "id": "p4",
+   "label": "Holding to poverty without attacking the pope",
+   "ref": "A letter of Angelo, manuscript leaves 83a-91b",
+   "lines": [
+    30070,
+    30262
+   ],
+   "anchor": {
+    "line": 30144,
+    "words": "debemus contra ipsum quiequam"
+   },
+   "speaker": "Angelo of Clareno",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He reports foretellings he ascribes to Francis and holds that whoever calls evangelical poverty heresy is condemned before God, a pope included. Yet he urges obedience, quiet witness and no writing against the pope.",
+   "limit": "A partisan letter. A margin note in an old hand names Philip of Majorca; Ehrle dates it after August 1329. The prophecies are Angelo's report."
+  },
+  {
+   "id": "p5",
+   "label": "The Todi inquiry: welcoming the emperor and his pope",
+   "ref": "Ehrle, Ludwig der Bayer, pp. 158-164",
+   "lines": [
+    8822,
+    9215
+   ],
+   "anchor": {
+    "line": 8949,
+    "words": "porrexit crucem"
+   },
+   "speaker": "Witnesses before the inquisitor, recorded by a notary; Ehrle introduces",
+   "questions": [
+    "C6.S5",
+    "C9.S6"
+   ],
+   "establishes": "Witnesses describe friars preaching that John XXII was no pope and townsmen welcoming Ludwig and his antipope; then come the questions put to the accused.",
+   "limit": "These lines are accusation testimony and the questions drawn up for the accused. Ehrle prints extracts, and a note says the conclusion follows."
+  },
+  {
+   "id": "p6",
+   "label": "What the commission at Anagni did about Joachim's followers",
+   "ref": "Denifle, the Eternal Gospel, pp. 88-91",
+   "lines": [
+    5156,
+    5250
+   ],
+   "anchor": {
+    "line": 5200,
+    "words": "Das Resultat der Sitzungen war die Verdammung"
+   },
+   "speaker": "Heinrich Denifle",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "A papal commission tested literal extracts from the Introductorius and Joachim's works. The Introductorius was condemned, Joachim's works not then; a later council at Arles forbade their use.",
+   "limit": "An editor's short account introducing the Latin record that follows. It does not set out what Joachim taught about the end."
+  },
+  {
+   "id": "p7",
+   "label": "Daily life under the first Dominican rule",
+   "ref": "Constitutions of 1228, first distinction",
+   "lines": [
+    10722,
+    10910
+   ],
+   "anchor": {
+    "line": 10846,
+    "words": "omnes in ecclesia breviter et succincte"
+   },
+   "speaker": "The Dominican constitutions",
+   "questions": [
+    "C12.S1",
+    "C7.S5"
+   ],
+   "establishes": "Rising for matins, short hours so that study is not hindered, when the brothers eat once or twice, the long fast from September to Easter, and meals.",
+   "limit": "A rule for friars, stating what was ordered, not what was done. Denifle's notes trace much of the wording to the Premonstratensian rule; notes and German headings are mixed into the Latin."
+  }
+ ]
+}

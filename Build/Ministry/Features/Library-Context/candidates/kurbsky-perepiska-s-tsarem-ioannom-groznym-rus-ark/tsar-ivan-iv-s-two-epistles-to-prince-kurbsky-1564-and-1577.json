@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "kurbsky-perepiska-s-tsarem-ioannom-groznym-rus-ark/tsar-ivan-iv-s-two-epistles-to-prince-kurbsky-1564-and-1577",
+ "file": "kurbsky_perepiska-s-tsarem-ioannom-groznym-rus_arkheograficheskaia-kommissiia1914.txt",
+ "title": "Tsar Ivan IV's two epistles to Prince Kurbsky (1564 and 1577)",
+ "row_ids": [
+  "kurbsky_perepiska-s-tsarem-ioannom-groznym-rus_arkheograficheskaia-kommissiia1914--tsar-ivan-iv-s-two-epistles-to-prince-kurbsky-1564-and-1577"
+ ],
+ "work_lines": [
+  969,
+  9644
+ ],
+ "in_brief": "Two polemical letters in the tsar's name answering Prince Kurbsky, who wrote from Volmar. They defend autocracy as God-given and inherited, and accuse Kurbsky, Sylvester, Adashev and the boyars. They are one side of a quarrel, in a 1914 Russian edition from copies. Their authenticity is contested.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Both epistles speak in the name of Tsar Ivan Vasilyevich, and the 1914 Commission edition prints them as the tsar's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9209,
+     "words": "Иванъ Васильевичъ всеа Русш"
+    },
+    {
+     "line": 1065,
+     "words": "ЦАРЕВО ГОСУДАРЕВО"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The first epistle is dated 5 July in the year 7072 from creation, which corresponds to 1564.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8917,
+     "words": "въ лёта 7072-го"
+    },
+    {
+     "line": 8918,
+     "words": "юля въ 5 день"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The second is dated in the year 7086 from creation. The editors note an added heading in a copy made for N. G. Ustryalov that puts it in September 1577.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9638,
+     "words": "7086 года, государств!я нашего"
+    },
+    {
+     "line": 9271,
+     "words": "1577, въ Сентябр"
+    },
+    {
+     "line": 172,
+     "words": "царя Ивана Васильевича, списанная для Н. Г. Устрялова"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The first answers Kurbsky's letter written from Volmar. The tsar charges him with treason and with breaking his oath on the cross.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 977,
+     "words": "ЧТО ОНЪ ПИСАЛЪ ИЗЪ ГРАДА"
+    },
+    {
+     "line": 1024,
+     "words": "НА КРЕСТОПРЕСТУПНИКОВЪ ЕГО"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Kurbsky is the addressee, but one heading of the first epistle directs it to the whole Russian realm against Kurbsky and his companions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1022,
+     "words": "ВСЕ ЕГО РОСИСКОЕ ЦАРСТВО"
+    },
+    {
+     "line": 1026,
+     "words": "КНЯЗЯ АНДРЕЯ КУРБЪОКАГО СЪ ТО"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are polemical letters that answer Kurbsky's words point by point and argue from scripture, biblical history and church writers.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1700,
+     "words": "А еще писалъ еси"
+    },
+    {
+     "line": 1630,
+     "words": "никая же бо владычества"
+    },
+    {
+     "line": 4174,
+     "words": "Израиля изъ работы"
+    },
+    {
+     "line": 5417,
+     "words": "въ Богослони тезоименитыи Григор"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The tsar presents his autocracy as Orthodox, inherited from his forefathers by God's will, and not seized from anyone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1150,
+     "words": "восхитихомъ ни подъ кимъ же цар"
+    },
+    {
+     "line": 1000,
+     "words": "починъ отъ великого князя Влади"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "His account of Sylvester, Adashev and the boyars is one side of a bitter quarrel. He accuses them of leaving him sovereign in name only.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9355,
+     "words": "сняли: словомъ язъ"
+    },
+    {
+     "line": 1980,
+     "words": "лише словомъ быль государь"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The Imperial Archaeographic Commission issued this 1914 book at Petrograd as a separate printing from its edition of Kurbsky's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "Извлечено изъ"
+    },
+    {
+     "line": 175,
+     "words": "Сочиневй князя Курбскаго"
+    },
+    {
+     "line": 179,
+     "words": "издается отдЪльною книжкою"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The first epistle is printed in more than one redaction, partly in facing columns that differ in wording. Passages found once may recur in another version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "Послане редакции Ш"
+    },
+    {
+     "line": 236,
+     "words": "редакщя Ти П лишь на нечетныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The preface lists the manuscripts used. Those whose script it describes are mostly in seventeenth-century hands, so the printed text rests largely on later copies.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "454 лл.; скоропись"
+    },
+    {
+     "line": 128,
+     "words": "скоропись ХУП вЪка"
+    },
+    {
+     "line": 95,
+     "words": "издается по сл5дующимъ рукописямъ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The letters are in sixteenth-century Russian with much Church Slavonic, printed in the old orthography.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 981,
+     "words": "Богь нашь Троица, иже прожде"
+    },
+    {
+     "line": 1630,
+     "words": "никая же бо владычества"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan mixes facing columns, footnotes and running heads, and misreads letters and numerals. Quote only after checking page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1022,
+     "words": "СЛАЕЕ-—ВСЕ ЕГО РОСИСКОЕ ЦАРСТВО"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The volume also prints Kurbsky's short answer to the first epistle and his long answer to the second, so the exchange can be read in order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9071,
+     "words": "КРАТКОЕ ОТВЪЩАН1Е КНЯЗЯ АНДРЕЯ"
+    },
+    {
+     "line": 10452,
+     "words": "сю отпись на нынешнюю"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The first epistle closes as given from the throne city of Moscow. The second closes as written in the city of Volmar, in what the tsar calls his Livonian patrimony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8916,
+     "words": "престольнаго града Москвы"
+    },
+    {
+     "line": 9636,
+     "words": "Писанъ въ нашеи отчинз"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The library's header to this file warns that scholars contest the authenticity and dating of the whole correspondence, citing Keenan (1971), and that this 1914 edition does not discuss the dispute.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The authenticity and dating of this correspondence are contested in scholarship"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "the preface and contents summary, lines 94-515, for the arguments for and against authenticity"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Autocracy from God and his forefathers",
+   "ref": "First epistle, opening",
+   "lines": [
+    969,
+    1180
+   ],
+   "anchor": {
+    "line": 1103,
+    "words": "не восхитихомъ ни подъ кимъ же царь"
+   },
+   "speaker": "Tsar Ivan IV, writing against Kurbsky",
+   "questions": [],
+   "establishes": "The tsar opens with the Trinity and traces Russian rule from Vladimir through his forefathers to himself, saying he seized nothing that was not his.",
+   "limit": "A ruler's own claim for his authority, in a letter of attack; two column versions differ in wording."
+  },
+  {
+   "id": "p2",
+   "label": "War, submission to rulers and the servant Shibanov",
+   "ref": "First epistle, early part",
+   "lines": [
+    1380,
+    1480
+   ],
+   "anchor": {
+    "line": 1453,
+    "words": "не усрамашися раба своего Васьки"
+   },
+   "speaker": "Tsar Ivan IV, writing against Kurbsky",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He defends war against Germans and Lithuanians, cites Paul on submitting to authorities, asks why Kurbsky would not suffer under him, and holds up the servant Vaska Shibanov as a reproach.",
+   "limit": "The tsar's reading of Paul, used against an opponent who had fled. The two columns are interleaved here."
+  },
+  {
+   "id": "p3",
+   "label": "The tsar answers on killings and his right to execute",
+   "ref": "First epistle, early part",
+   "lines": [
+    1598,
+    1699
+   ],
+   "anchor": {
+    "line": 1694,
+    "words": "а пожаловати есмя своихъ"
+   },
+   "speaker": "Tsar Ivan IV, writing against Kurbsky",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He repeats Kurbsky's charge that he killed his commanders and shed their blood in churches. He denies it, and says he is free to reward his own servants and free to execute them.",
+   "limit": "The charge is quoted to be rejected. The tsar's denial is not evidence of what happened."
+  },
+  {
+   "id": "p4",
+   "label": "Heavenly intercessors, and why priests should not rule",
+   "ref": "First epistle, against Sylvester (third redaction)",
+   "lines": [
+    1950,
+    2132
+   ],
+   "anchor": {
+    "line": 1978,
+    "words": "понеже съ попомъ съ Селивер"
+   },
+   "speaker": "Tsar Ivan IV, writing against Kurbsky",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "He names archangels, prophets, apostles, martyrs and others as Christian intercessors. He accuses Kurbsky's side of ruling with the priest Sylvester, and argues from Moses, Aaron and Eli that priests should not do kings' work.",
+   "limit": "A political argument from the Old Testament by an injured party; it is not a church ruling. The two columns are interleaved here."
+  },
+  {
+   "id": "p5",
+   "label": "The rise and fall of Sylvester and Adashev",
+   "ref": "First epistle, later part",
+   "lines": [
+    4983,
+    5286
+   ],
+   "anchor": {
+    "line": 4998,
+    "words": "пряхъ попа Сели"
+   },
+   "speaker": "Tsar Ivan IV, writing against Kurbsky",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The tsar tells how he raised Adashev, took the priest Sylvester as spiritual guide, says Sylvester seized power, and describes banishing Adashev's circle while Sylvester left of his own will.",
+   "limit": "His retrospective and hostile account; footnotes and variant readings interrupt the text."
+  },
+  {
+   "id": "p6",
+   "label": "Second epistle: confession of sin and grievances",
+   "ref": "Second epistle, first half",
+   "lines": [
+    9188,
+    9458
+   ],
+   "anchor": {
+    "line": 9355,
+    "words": "сняли: словомъ язъ"
+   },
+   "speaker": "Tsar Ivan IV, writing against Kurbsky",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "The tsar calls himself a great sinner who does not despair of mercy, then accuses Sylvester, Adashev and Kurbsky's circle of taking his power and wronging his household.",
+   "limit": "Self-abasement and accusation stand side by side in one letter; the grievances are his alone."
+  },
+  {
+   "id": "p7",
+   "label": "Second epistle: the dynasty, victories and Volmar",
+   "ref": "Second epistle, second half",
+   "lines": [
+    9458,
+    9644
+   ],
+   "anchor": {
+    "line": 9539,
+    "words": "щаго креста, побЪдившая Амалика"
+   },
+   "speaker": "Tsar Ivan IV, writing against Kurbsky",
+   "questions": [],
+   "establishes": "He defends his birthright against those wanting Prince Vladimir on the throne, says the life-giving cross now takes German towns, notes that he has reached Volmar, and tells Kurbsky to think on his soul.",
+   "limit": "Triumphal claims made during a campaign; they show how the tsar framed success, not the course of the war."
+  }
+ ]
+}

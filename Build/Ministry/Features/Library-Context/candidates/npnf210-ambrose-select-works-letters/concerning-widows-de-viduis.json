@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf210-ambrose-select-works-letters/concerning-widows-de-viduis",
+ "file": "npnf210_ambrose-select-works-letters.xml",
+ "title": "On Widows (Ambrose)",
+ "row_ids": [
+  "npnf210_ambrose--concerning-widows-de-viduis"
+ ],
+ "work_lines": [
+  38761,
+  40334
+ ],
+ "in_brief": "Ambrose's treatise in praise of widowhood, dated by its introduction soon after his books on virgins. He advises widows against remarrying without forbidding it, and urges them to hospitality, prayer and giving.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Ambrose wrote this work. It opens by saying he has already treated virgins in three books, and Jerome quotes it by name as Ambrose's book On Widows.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38826,
+     "words": "Since I have"
+    },
+    {
+     "line": 38827,
+     "words": "treated of the honour of virgins in three books"
+    },
+    {
+     "line": 9885,
+     "words": "book of the holy Ambrose",
+     "file": "npnf206_jerome-principal-works.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction dates the treatise not long after the books on virgins, that is, soon after 377. The volume's chronological table lists both works under 377.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38802,
+     "words": "The treatise was written not long after that"
+    },
+    {
+     "line": 636,
+     "words": "St. Ambrose writes the three books"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The introduction says a widow in Ambrose's diocese, with daughters married or of age to marry, was thinking of remarrying. He wrote partly for her, partly so none would think he had advised it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38777,
+     "words": "A certain widow who had several daughters, some married"
+    },
+    {
+     "line": 38780,
+     "words": "partly that it might not be supposed that he had"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The work addresses his brethren and then widows, sometimes as 'my daughters', and at times speaks to one widow he does not name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38828,
+     "words": "brethren, that a treatise concerning widows"
+    },
+    {
+     "line": 39335,
+     "words": "Strive to equal her, my daughters"
+    },
+    {
+     "line": 39764,
+     "words": "I confess that I advised you to change your"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A treatise of exhortation in praise of widowhood, argued from biblical examples such as the widow of Sarepta, Anna, Naomi, Judith and Deborah. It urges widows to hospitality, prayer and giving.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38905,
+     "words": "But how holy was that widow, who, when pinched"
+    },
+    {
+     "line": 39012,
+     "words": "of fourscore years, from her youth was a herald"
+    },
+    {
+     "line": 39364,
+     "words": "Naomi seem to you of small account"
+    },
+    {
+     "line": 39431,
+     "words": "by the devotion of the mind, such as was in her who was named"
+    },
+    {
+     "line": 39530,
+     "words": "tedious to include all, consider some, and especially Deborah"
+    },
+    {
+     "line": 39000,
+     "words": "the practice of hospitality and"
+    },
+    {
+     "line": 39729,
+     "words": "instant in supplications, persist in prayers"
+    },
+    {
+     "line": 39303,
+     "words": "not hesitate to cast into the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Ambrose ranks widowhood above a second marriage. He says this is counsel and not command. He does not forbid second marriages, but does not approve of often repeated ones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39901,
+     "words": "This, however, I say as a counsel, we do"
+    },
+    {
+     "line": 39903,
+     "words": "For I do not forbid second marriages, only I do not"
+    },
+    {
+     "line": 39906,
+     "words": "second, but do not approve of often repeated marriages"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "It is a companion to Concerning Virgins: Ambrose says widows should follow virgins in order, since the Apostle joins the two.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38828,
+     "words": "brethren, that a treatise concerning widows should come in order"
+    },
+    {
+     "line": 38830,
+     "words": "since the voice of the Apostle has"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "A note in the chapter on eunuchs says some words seem to have been lost from the text at that point.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40069,
+     "words": "will, that is, not of necessity"
+    },
+    {
+     "line": 40070,
+     "words": "which were made eunuchs of men"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "A note says Ambrose seems to misread the purpose of a Roman law penalising celibacy and widowhood, which the note takes to be aimed at licentious living.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 40217,
+     "words": "reference would seem to be to the"
+    },
+    {
+     "line": 40219,
+     "words": "Ambrose seems to imply, to check celibacy"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Ambrose treats Deborah as a widow and as Barak's mother. A note says Jerome doubted both, and thinks Jerome probably right that she was not Barak's mother.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39547,
+     "words": "judgment they might be ruled. And so one widow both ruled many"
+    },
+    {
+     "line": 39542,
+     "words": "judge, as indeed seems conclusive from the Scriptural account, but"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the English translation by H. de Romestin, with two assistants, in the second series of the Nicene and Post-Nicene Fathers, volume 10.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "The Rev. H. De Romestin"
+    },
+    {
+     "line": 287,
+     "words": "Ambrose: Select Works and"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the introduction and opening, lines 38769-38868, and the translator's preface, lines 341-370"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The widow of Sarepta and the common earth",
+   "ref": "Ch. 1",
+   "lines": [
+    38855,
+    38914
+   ],
+   "anchor": {
+    "line": 38887,
+    "words": "property when this world is common"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C10.S2",
+    "C10.S3"
+   ],
+   "establishes": "Ambrose praises the widow who gave all her food to the prophet, and asks why people call the fruits of a common earth private.",
+   "limit": "A moral appeal within praise of widows and hospitality; it does not show that people actually held goods in common."
+  },
+  {
+   "id": "p2",
+   "label": "What makes a widow indeed",
+   "ref": "Ch. 2",
+   "lines": [
+    38932,
+    39019
+   ],
+   "anchor": {
+    "line": 38981,
+    "words": "Nor in truth is any one excluded from the"
+   },
+   "speaker": "Ambrose, expounding Paul",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Following 1 Timothy, Ambrose lists a widow's duties of family, prayer, hospitality and mercy, and says a twice-married woman widowed again is not shut out.",
+   "limit": "An ideal drawn from scripture; it does not describe how widows in Milan were enrolled or supported."
+  },
+  {
+   "id": "p3",
+   "label": "The widow's two mites",
+   "ref": "Ch. 5",
+   "lines": [
+    39257,
+    39350
+   ],
+   "anchor": {
+    "line": 39277,
+    "words": "Why do you, rich woman, boast yourself"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Ambrose holds that a gift is measured by what remains to the giver, rebukes a rich woman's boasting, and urges widows to works of mercy.",
+   "limit": "Preaching on a gospel story; it also reads the two coins symbolically as the two Testaments."
+  },
+  {
+   "id": "p4",
+   "label": "Deborah, a woman who judged and led",
+   "ref": "Ch. 8",
+   "lines": [
+    39523,
+    39630
+   ],
+   "anchor": {
+    "line": 39549,
+    "words": "There were many judges in Israel, but no woman before was a judge"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Ambrose praises Deborah as judge, prophet and leader of armies. He says her deeds were recorded so that women should not be held back by the weakness of their sex.",
+   "limit": "Praise of a biblical figure to encourage widows, not a ruling on church office. He also reads the story as the Church's spiritual victory."
+  },
+  {
+   "id": "p5",
+   "label": "Asking apostles, angels and martyrs to pray",
+   "ref": "Ch. 9",
+   "lines": [
+    39684,
+    39732
+   ],
+   "anchor": {
+    "line": 39716,
+    "words": "The angels must be entreated for us, who have"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C13.S5",
+    "C13.S4",
+    "C7.S7"
+   ],
+   "establishes": "Ambrose tells widows to seek the prayers of the apostles, to entreat angels and martyrs as intercessors, and to persist in their own prayer.",
+   "limit": "One bishop's encouragement to widows; it shows what he urged, not how widely such prayer was made."
+  },
+  {
+   "id": "p6",
+   "label": "Second marriage: advised against, not forbidden",
+   "ref": "Ch. 11",
+   "lines": [
+    39892,
+    39971
+   ],
+   "anchor": {
+    "line": 39913,
+    "words": "It is then lawful to marry, but it is"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Ambrose counsels widows not to remarry, calls marriage a bond and even a servitude for both partners, and says no woman should carry a burden of continence beyond her strength.",
+   "limit": "His counsel and his reading of Paul. He aims warnings at those who demand more than people can bear."
+  },
+  {
+   "id": "p7",
+   "label": "Against self-mutilation for chastity",
+   "ref": "Ch. 13",
+   "lines": [
+    40059,
+    40126
+   ],
+   "anchor": {
+    "line": 40101,
+    "words": "ought, as many suppose, to"
+   },
+   "speaker": "Ambrose",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Ambrose argues against men who castrate themselves to escape lust. He calls it a sign of weakness and says the Church gathers those who conquer, not those who are defeated.",
+   "limit": "His argument, which he offers while declining at first to give his own opinion and pointing to earlier decisions. A note says some words are lost from this chapter."
+  }
+ ]
+}

@@ -1,0 +1,383 @@
+{
+ "schema_version": 1,
+ "work_key": "john-chrysostom-homily-martyr-lucian-grc-lat-migne/in-sanctum-lucianum-martyrem",
+ "file": "john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50.txt",
+ "title": "Sermon on the holy martyr Lucian",
+ "row_ids": [
+  "john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50--in-sanctum-lucianum-martyrem"
+ ],
+ "work_lines": [
+  14765,
+  15755
+ ],
+ "in_brief": "John Chrysostom's sermon praising Lucian, a presbyter of Antioch who died for his faith. It was preached the day after a feast of the Lord's baptism. It tells of torture by hunger and Lucian's repeated answer, \"I am a Christian\", and urges hearers to follow his example. Only the Latin translation is readable here.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Migne's edition prints this as John Chrysostom's sermon on the martyr Lucian; the editor's notes treat Chrysostom as its preacher.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14882,
+     "words": "qui fame et cruciatibus multis, ut ait"
+    },
+    {
+     "line": 14779,
+     "words": "S. Luciaso panegyrin habuisse Chrysostomum postridie"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The sermon was preached the day after a feast of the Lord's baptism: yesterday the Lord was baptised in water, today his servant in blood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15287,
+     "words": "Martyrium est Baptismus, — Neri itaque"
+    },
+    {
+     "line": 15289,
+     "words": "yero servus sanguine baptizatur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Migne's editorial notice dates it to 7 January 387, after Epiphany. The scan reads 587 in one place and 387 in another.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14768,
+     "words": "Hanc concionem habitam esse septima die Januarii anni 587"
+    },
+    {
+     "line": 14877,
+     "words": "homilia incidit in annum Christi 387"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Antioch is the likely place. A note printed in this volume takes a manuscript heading and the sermon's opening as evidence that Lucian's feast was kept there on 7 January in Chrysostom's day.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 61724,
+     "words": "describunt, sed Chrysostomi tamen etate 7 Januarii"
+    },
+    {
+     "line": 61725,
+     "words": "bratam fuisse ipsius festivitatem Antiochize"
+    },
+    {
+     "line": 5598,
+     "words": "duodecim annorum, quibus Antiochiz concionatus est"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preacher honours Lucian on his commemoration, and first complains that the large crowd of the previous day's feast has shrunk.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15167,
+     "words": "est; nhempe vubi festum prcteriit , simul etiam"
+    },
+    {
+     "line": 15280,
+     "words": "recipit , cum ad ejus memoriam convenit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A sermon in praise of a martyr, headed a panegyric. It tells of Lucian's torture by hunger and his repeated answer \"I am a Christian\", then urges the hearers to live by his example.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14782,
+     "words": "HOMILIA PANEGYRICA"
+    },
+    {
+     "line": 15336,
+     "words": "Fame torgquetur Lucianus ; idolothyta respuit."
+    },
+    {
+     "line": 15438,
+     "words": "es? Christianus sum, ait; Quam artem profiteris ?"
+    },
+    {
+     "line": 15722,
+     "words": "Moralis exhortatio. —Hzee itaque nos etiam cum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It addresses a church gathering, contrasting those present, who came to honour the martyr, with those who stayed away after the festival.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15270,
+     "words": "quanto illi damno mutctandi. Nain vos quidem"
+    },
+    {
+     "line": 15284,
+     "words": "sic istos sanctos quis suscipit, sicut et vos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is a preacher's praise of an admired martyr, meant to move hearers to imitate him. Its account of his sufferings serves that purpose and is not a court record.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15279,
+     "words": "mercedem martyris accipiet. Tum vero quis martyrem"
+    },
+    {
+     "line": 15725,
+     "words": "quoque tropeum erigamus. Famem contempsit ille:"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Migne's note reads \"314, vel 342\" in this scan for the year of Lucian's death, evidently damaged. The 1890 Eusebius edition gives 311 or 312, under Maximinus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14883,
+     "words": "accidit anno 314, vel 342, in persecutione"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 43945,
+     "words": "Lucian, however, was imprisoned and put to death during the persecution"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Eusebius and Jerome say Lucian, a presbyter of Antioch, died at Nicomedia under Maximinus. Eusebius adds that he first defended his teaching before the ruler, then was imprisoned.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 48022,
+     "words": "after delivering before the ruler an apology for the doctrine"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40995,
+     "words": "a man of great talent, presbyter"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40999,
+     "words": "Epistles</i> to various people are extant. He was put to death at"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Migne's editor denies the Arian claim to Lucian: Arius and Eusebius of Nicomedia were his disciples but left his teaching. The 1890 Eusebius edition's introduction says Arius learned Arianism's essentials from him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14884,
+     "words": "annuntiat. Hunc Ariani"
+    },
+    {
+     "line": 14887,
+     "words": "Verum illi a Luciani doctrina, simulque a fide Catholica"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 1682,
+     "words": "but that he learned"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca volume 50 (1862), with Fronton du Duc's Latin translation, which the editor says he corrected in very few places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14891,
+     "words": "Interpretatio Latina est Frontonis Ducei, quam paucissimis in locis emendavimus."
+    },
+    {
+     "line": 9,
+     "words": "Print Basis: Paris: Migne, Patrologiae Cursus Completus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Only the Latin translation can be read in this file; the Greek printed beside it is unrecoverable from the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Language: lat (Greek unrecoverable in OCR"
+    },
+    {
+     "line": 14891,
+     "words": "Interpretatio Latina est Frontonis Ducei"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The edition's note says the text was compared with two manuscripts; in one of them it follows the homily on the Baptism of Christ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14791,
+     "words": "Collata cum Codicibus Reg. 2343, et Colbertin. 970"
+    },
+    {
+     "line": 14792,
+     "words": "(quo postremo habetur post Homiliam de Baptismo Christi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is damaged: words are missing from the Latin opening, and misread letters are common. Migne's notice quotes the opening sentence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15167,
+     "words": "est; nhempe vubi festum prcteriit"
+    },
+    {
+     "line": 14769,
+     "words": "liam De baptismo Christi recitavit, ipsum concionis hujus initium"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Fronton du Duc's note says this sermon confirms what the Acts of Lucian, printed by Surius, tell of fourteen days' hunger and of idol food set before him.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 61733,
+     "words": "discipulis denuntiavit, ut est in Actis apnd Surium"
+    },
+    {
+     "line": 61734,
+     "words": "in quibus ea, que de 14 dierum fame, deque porrectis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a direct statement of where it was preached: the editor's notices, lines 14765-14779 and 14874-14891, Fronton du Duc's note, lines 61698-61750, and the sermon's Latin, lines 15164-15755"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The thinned crowd and what the church gathering gives",
+   "ref": "Sermon, section 1 (Latin)",
+   "lines": [
+    15164,
+    15285
+   ],
+   "anchor": {
+    "line": 15275,
+    "words": "enim is Qui recipit prophetam in nomine prophele"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C14.S7",
+    "C10.S2",
+    "C13.S5"
+   ],
+   "establishes": "He rebukes those who left after the feast, praises the church as refuge, says alms outlast riches, and says attending, praising and imitating a martyr is receiving him.",
+   "limit": "One preacher's appeal to one gathering. The scan loses the opening words, and a printed footnote interrupts the Latin."
+  },
+  {
+   "id": "p2",
+   "label": "Martyrdom as baptism, and Lucian's torture by hunger",
+   "ref": "Sermon, section 2 (Latin)",
+   "lines": [
+    15287,
+    15428
+   ],
+   "anchor": {
+    "line": 15336,
+    "words": "Fame torgquetur Lucianus ; idolothyta respuit."
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C4.S5"
+   ],
+   "establishes": "Martyrdom is called a baptism that washes sins with one's own blood. The devil, he says, starved Lucian, then set food offered to idols before him, which Lucian refused.",
+   "limit": "A sermon's account, preached, on its editor's dating, about seventy-five years after the death; the devil's scheming and Lucian's inner thoughts are the preacher's telling."
+  },
+  {
+   "id": "p3",
+   "label": "\"I am a Christian\", and confessing faith among pagans",
+   "ref": "Sermon, section 3 and closing exhortation",
+   "lines": [
+    15430,
+    15755
+   ],
+   "anchor": {
+    "line": 15438,
+    "words": "es? Christianus sum, ait; Quam artem profiteris ?"
+   },
+   "speaker": "The preacher, reporting Lucian's replies to his torturer",
+   "questions": [
+    "C9.S2",
+    "C11.S2"
+   ],
+   "establishes": "Lucian answers every question with \"I am a Christian\" and dies with that confession. Hearers are told to train in peacetime, to profess faith confidently among prominent pagans, and to mock pagan errors.",
+   "limit": "Lucian's words reach us through a later preacher. Garbled Greek pages interrupt the Latin partway through the passage."
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf106-augustine-sermon-mount-harmony-gospels-hom/the-harmony-of-the-gospels-de-consensu-evangelistarum",
+ "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+ "title": "Augustine, The Harmony of the Gospels",
+ "row_ids": [
+  "npnf106_augustine-sermon-mount-harmony-gospels-homilies--the-harmony-of-the-gospels-de-consensu-evangelistarum"
+ ],
+ "work_lines": [
+  3212,
+  9331
+ ],
+ "in_brief": "Augustine defends the four Gospels against charges that they disagree. The translator says the work's great object is to answer pagan attacks. Book I answers people who honour Christ as a wise man but reject the Gospels his disciples wrote. The other books compare the accounts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine says in his Retractations that he wrote these four books on the agreement of the evangelists.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10154,
+     "words": "E VANGE LIST ARVM LIBRI QVATTVOR"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10156,
+     "words": "Per eosdem annos, quibus paulatim libros de trinitate"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Retractations says he wrote it in the years when he was gradually dictating his books on the Trinity.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10156,
+     "words": "Per eosdem annos, quibus paulatim libros de trinitate"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The translator Salmond assigns it to about 400, no earlier than the close of 399, reasoning from its mention of idols being destroyed under imperial authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3356,
+     "words": "Its composition is assigned to about the year 400"
+    },
+    {
+     "line": 3358,
+     "words": "not earlier than the close of 399"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says he wrote it because some slandered the evangelists as disagreeing with one another.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10195,
+     "words": "propter eos, qui tamquam dissentientibus calumniantur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The translator says the work's great object is to defend the Gospel against pagan attacks, which were helped at times by some of Augustine's heretical opponents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3362,
+     "words": "to vindicate the Gospel against the critical assaults"
+    },
+    {
+     "line": 3362,
+     "words": "aided by some of Augustin’s heretical antagonists"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Book I opposes people who honour, or pretend to honour, Christ as very wise but reject the Gospels, because his disciples wrote them and, they think, wrongly made him God.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10196,
+     "words": "quorum primus liber aduersus illos conscriptus est"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10199,
+     "words": "non ab illo illa conscripta sunt, sed ab eius discipulis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The work has four books: Book I defends the Gospels' authority, and the rest compare the accounts, Book IV taking passages peculiar to Mark, Luke or John.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3366,
+     "words": "The plan of the work is laid out in four great divisions"
+    },
+    {
+     "line": 3367,
+     "words": "which have no proper parallels in Matthew"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine holds that a writer who gives the speaker's meaning in other words has not departed from the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5016,
+     "words": "a useful principle, and one particularly worthy"
+    },
+    {
+     "line": 5017,
+     "words": "ascertain what is the mind and intention"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The translator says Augustine usually resolves differing accounts by supposing separate similar events or sayings repeated more than once.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3377,
+     "words": "by supposing different instances of the same circumstances"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work was written in Latin, under the title De Consensu Evangelistarum; this is an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10265,
+     "words": "Hoc opus sic incipit: Inter omnes diuinas auctoritates"
+    },
+    {
+     "line": 3242,
+     "words": "De Consensu Evangelistarum"
+    },
+    {
+     "line": 3223,
+     "words": "the rev. s. d. f. salmond"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "S. D. F. Salmond translated it; M. B. Riddle edited it with notes and an introduction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 561,
+     "words": "Translated by the Rev. S. D. F. Salmond"
+    },
+    {
+     "line": 563,
+     "words": "Edited, with Notes, by the Rev. M. B. Riddle"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The translator says Augustine knew little Greek and no Hebrew, so he misses explanations that the original texts would suggest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3369,
+     "words": "he knew little Greek, and no"
+    },
+    {
+     "line": 3371,
+     "words": "missing many explanations"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The translator says Augustine depends heavily on the Septuagint and almost claims a special inspiration for its translators.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3374,
+     "words": "His inordinate dependence upon the Septuagint"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Retractations later corrects details. Joseph, he says, counted under the law as adopted son of his mother’s dead first husband; that man had not himself adopted him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10209,
+     "words": "de duobus patribus loseph"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10210,
+     "words": "adoptatum; sed dicendum fuit: alteri adoptatum"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10259,
+     "words": "defuncti coniugem, duxerat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In Book I Augustine says Mark looks like Matthew's follower and abridger, a view the editor Riddle calls unwarranted. In Book IV he thinks it more probable that Mark goes with both Matthew and Luke.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3430,
+     "words": "looks like his attendant and epitomizer"
+    },
+    {
+     "line": 3433,
+     "words": "This opinion is not only unwarranted"
+    },
+    {
+     "line": 9122,
+     "words": "in accordance with the more probable account of the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "translator's introduction, lines 3348-3381; opening of Books I and II, lines 3396-3446 and 4361-4368"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Four Gospels and why other accounts were refused",
+   "ref": "Book I, ch. 1-2",
+   "lines": [
+    3398,
+    3446
+   ],
+   "anchor": {
+    "line": 3410,
+    "words": "All those other individuals, however, who have attempted"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C1.S7",
+    "C5.S1c"
+   ],
+   "establishes": "Four Gospels carry authority, two by apostles and two by their followers; other writers failed to win the Church's trust and taught things against the rule of faith.",
+   "limit": "Augustine's account around 400, not evidence for how the choice was actually made in earlier centuries."
+  },
+  {
+   "id": "p2",
+   "label": "Claims that Christ wrote books of magic",
+   "ref": "Book I, ch. 9-10",
+   "lines": [
+    3662,
+    3691
+   ],
+   "anchor": {
+    "line": 3672,
+    "words": "have even wandered so far into error"
+   },
+   "speaker": "Augustine, answering pagan claims he reports",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "Some alleged Christ left magic books addressed to Peter and Paul. Augustine supposes they were misled by pictures showing both apostles in Christ's company.",
+   "limit": "The opponents' claims come only through Augustine's reply; he reports them in order to refute and ridicule them."
+  },
+  {
+   "id": "p3",
+   "label": "Why Rome refused Israel's God, and the Jews' defeat",
+   "ref": "Book I, ch. 12-14",
+   "lines": [
+    3704,
+    3750
+   ],
+   "anchor": {
+    "line": 3706,
+    "words": "on account of their most heinous sin in putting Christ to death"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Augustine blames the Jews' loss of Jerusalem on the death of Christ and says Rome refused their God because he forbids other worship.",
+   "limit": "A polemical theological reading that assigns guilt to the Jews; it is his view, not a historical finding."
+  },
+  {
+   "id": "p4",
+   "label": "Answering the charge that Christianity spoiled life",
+   "ref": "Book I, ch. 33",
+   "lines": [
+    4294,
+    4308
+   ],
+   "anchor": {
+    "line": 4296,
+    "words": "the complaint which they make with respect to the impairing"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "He tells pagan complainers that failing theatres and places of vice are a gain, citing Cicero against the stage.",
+   "limit": "Hostile polemic; it shows what he and, by his report, critics argued about, not how common theatre-going was."
+  },
+  {
+   "id": "p5",
+   "label": "Different words, same truth",
+   "ref": "Book II, ch. 12",
+   "lines": [
+    4995,
+    5017
+   ],
+   "anchor": {
+    "line": 5016,
+    "words": "a useful principle, and one particularly worthy"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "Evangelists may differ in wording or order and still be truthful when they give the speaker's meaning; the reader should seek intention.",
+   "limit": "Stated in defence of the Gospels' agreement; he still refuses to call any evangelist false."
+  },
+  {
+   "id": "p6",
+   "label": "Matthew's genealogy and the virgin birth",
+   "ref": "Book II, ch. 1-2",
+   "lines": [
+    4370,
+    4420
+   ],
+   "anchor": {
+    "line": 4383,
+    "words": "Matthew therefore traces out the human generation of Christ"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He explains how Joseph is rightly called Christ's father and Christ son of David, while being born of the virgin Mary.",
+   "limit": "His harmonizing argument; the Retractations corrects some genealogical wording elsewhere in Book II."
+  },
+  {
+   "id": "p7",
+   "label": "Lining up the resurrection appearances",
+   "ref": "Book III, ch. 25",
+   "lines": [
+    8570,
+    8600
+   ],
+   "anchor": {
+    "line": 8572,
+    "words": "after His resurrection"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C1.S4"
+   ],
+   "establishes": "He sets Paul's list of appearances beside the four Gospels and argues that omissions and order do not make them conflict.",
+   "limit": "A harmonizing method that fills gaps by supposition; the excerpt shows only the start of a long chapter."
+  }
+ ]
+}

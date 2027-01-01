@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-first-epistle-of-clement-to-the-corinthians",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The First Epistle of Clement to the Corinthians",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-first-epistle-of-clement-to-the-corinthians"
+ ],
+ "work_lines": [
+  15758,
+  17672
+ ],
+ "in_brief": "A letter from the church at Rome urging the church at Corinth to end a revolt against its ministers and submit to them. It is traditionally ascribed to Clement, though the letter names no author. It argues one side of a quarrel.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "audience",
+   "statement": "The letter is addressed from the church of God sojourning at Rome to the church of God sojourning at Corinth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15781,
+     "words": "The church of God which sojourns"
+    },
+    {
+     "line": 15782,
+     "words": "Rome, to the church of God sojourning at Corinth"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Rome writes about a sedition that a few rash people stirred up at Corinth, in answer to points on which it says it was consulted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15790,
+     "words": "attention to the points respecting which you consulted us"
+    },
+    {
+     "line": 15792,
+     "words": "which a few rash and self-confident persons have"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The letter says the Corinthians have removed from the ministry some men who had served blamelessly and with honour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17097,
+     "words": "But we see that ye"
+    },
+    {
+     "line": 17098,
+     "words": "have removed some men of excellent behaviour from the ministry"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The notice reprinted from volume 1 says the writings name no author; a manuscript list and most scholars of its day ascribe this one to Clement, which it calls highly probable, not certain.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 15660,
+     "words": "The writings themselves contain"
+    },
+    {
+     "line": 15665,
+     "words": "and the judgment of most scholars"
+    },
+    {
+     "line": 15674,
+     "words": "positive certainty cannot be reached on the subject"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Origen cites Clement on heathens who died for their people, which the editor traces to this letter, and identifies him with Paul's fellow labourer.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27024,
+     "words": "this was the case the faithful Clement assumes"
+    },
+    {
+     "line": 27025,
+     "words": "the faith of the narratives, to whom Paul bears witness"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "That reprinted notice reports considerable controversy. It weighs a date about 68 against the end of the first century and favours about 97.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15678,
+     "words": "The date of this epistle has been the subject of"
+    },
+    {
+     "line": 15692,
+     "words": "period, so that the epistle may be dated about"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Eusebius, quoted in the notice, says this letter was read publicly in very many churches, both earlier and in his own day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15699,
+     "words": "We are aware that this epistle has been publicly"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The reprinted volume 1 notice knew one manuscript, the Alexandrian, with gaps. A manuscript dated 1056, published in 1875, supplies the missing closing chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15641,
+     "words": "name of Clement, has been preserved to us in a single manuscript"
+    },
+    {
+     "line": 15728,
+     "words": "date 1056, and was written by one Leo"
+    },
+    {
+     "line": 15739,
+     "words": "the Codex Alexandrinus are found in this ms"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The volume reprints the translation from volume 1 of the Ante-Nicene Fathers, completed and revised by John Keith from the newly found manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15625,
+     "words": "Reprinted from the translation given in"
+    },
+    {
+     "line": 15626,
+     "words": "Completed and revised"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The edition's notes give Greek readings behind the English, which points to a Greek original.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 16755,
+     "words": "I. πιστεύοντας"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "It is a letter from one church to another, with appeals to scripture and, near the end, a long prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17636,
+     "words": "through the Holy Spirit root out the lawless wrath"
+    },
+    {
+     "line": 17524,
+     "words": "Warning Against Disobedience.  Prayer."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The letter points the Corinthians to what the apostle Paul wrote to them when parties had formed among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17188,
+     "words": "Take up the epistle of the blessed Apostle Paul."
+    },
+    {
+     "line": 17194,
+     "words": "wrote to you concerning himself, and Cephas, and Apollos"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "It speaks for Rome against the leaders of the sedition, telling them to submit to the presbyters. What it reports of the Corinthian quarrel is Rome's account.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17472,
+     "words": "Ye therefore, who laid the foundation of this sedition"
+    },
+    {
+     "line": 17473,
+     "words": "submit yourselves to the presbyters"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Rome sends Claudius Ephebus and Valerius Bito, with Fortunatus, and asks to have them sent back soon with news of peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17663,
+     "words": "Send back speedily to us in peace"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The letter calls Peter and Paul noble examples from 'our own generation'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15918,
+     "words": "take the noble examples furnished in our own generation"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The translator says the meaning of chapter 44's words on the apostles' instructions about succession is much disputed. Many think the text corrupt, and he gives what seems the simplest sense.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17076,
+     "words": "The meaning of this"
+    },
+    {
+     "line": 17081,
+     "words": "deem the text corrupt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Order, apostles and appointed ministers",
+   "ref": "Chapters XL-XLIV",
+   "lines": [
+    16958,
+    17101
+   ],
+   "anchor": {
+    "line": 17003,
+    "words": "The apostles have preached the gospel to us"
+   },
+   "speaker": "The church at Rome",
+   "questions": [
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "Apostles appointed bishops and deacons and provided for successors; men so appointed, with the whole church's consent, should not be removed without fault.",
+   "limit": "Rome's argument in a dispute, not a neutral account of how every church was ordered. The translator says the wording about the apostles' instructions on succession is much disputed.",
+   "read_with": "Chapter XLVII"
+  },
+  {
+   "id": "p2",
+   "label": "Jealousy, and the deaths of Peter and Paul",
+   "ref": "Chapters V-VI",
+   "lines": [
+    15912,
+    15975
+   ],
+   "anchor": {
+    "line": 15926,
+    "words": "Peter, through unrighteous envy, endured"
+   },
+   "speaker": "The church at Rome",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Recalls Peter's and Paul's martyrdoms and a great multitude, including women, who suffered tortures.",
+   "limit": "Told to warn against jealousy, in a few general words. Which persecution is meant is the editor's inference, and he notes that gaps in this chapter's manuscript have been filled."
+  },
+  {
+   "id": "p3",
+   "label": "Justified by faith, yet zealous for good works",
+   "ref": "Chapters XXXI-XXXIII",
+   "lines": [
+    16657,
+    16740
+   ],
+   "anchor": {
+    "line": 16698,
+    "words": "are not justified by ourselves, nor by our own wisdom"
+   },
+   "speaker": "The church at Rome",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Says God justifies by faith, not by works done in holiness, and at once insists on doing every good work.",
+   "limit": "Exhortation in a church quarrel; chapter XXX also speaks of being justified by works."
+  },
+  {
+   "id": "p4",
+   "label": "Resurrection shown in nature and the phoenix",
+   "ref": "Chapters XXIV-XXVI",
+   "lines": [
+    16485,
+    16551
+   ],
+   "anchor": {
+    "line": 16489,
+    "words": "proves to us that there shall be a future resurrection"
+   },
+   "speaker": "The church at Rome",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Argues for a future resurrection from day and night, sowing, the phoenix and scripture.",
+   "limit": "The writer treats the phoenix as a real bird; that shows the argument's world, not natural fact."
+  },
+  {
+   "id": "p5",
+   "label": "Self-giving for others, including prisoners and slaves",
+   "ref": "Chapter LV",
+   "lines": [
+    17389,
+    17419
+   ],
+   "anchor": {
+    "line": 17398,
+    "words": "We know many among ourselves who have given"
+   },
+   "speaker": "The church at Rome",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Says many 'among ourselves' gave themselves up to bonds to ransom others, or into slavery to buy food for others.",
+   "limit": "Rome's claim, offered with heathen and biblical examples of love to shame sedition. 'Many' is the letter's word, not a count."
+  },
+  {
+   "id": "p6",
+   "label": "The closing prayer, with rulers",
+   "ref": "Chapters LIX-LXI",
+   "lines": [
+    17524,
+    17602
+   ],
+   "anchor": {
+    "line": 17588,
+    "words": "To our rulers and governors on the earth"
+   },
+   "speaker": "The church at Rome, in prayer",
+   "questions": [
+    "C7.S3",
+    "C9.S3"
+   ],
+   "establishes": "Prays for the needy, for forgiveness and peace, and asks health and stability for rulers to whom God gave power.",
+   "limit": "One church's written prayer in a letter. These lines alone do not show whether it was used at worship. In this edition this part rests on the manuscript dated 1056."
+  },
+  {
+   "id": "p7",
+   "label": "Strife at Corinth, then and now",
+   "ref": "Chapters XLVI-XLVII",
+   "lines": [
+    17142,
+    17211
+   ],
+   "anchor": {
+    "line": 17188,
+    "words": "Take up the epistle of the blessed Apostle Paul."
+   },
+   "speaker": "The church at Rome",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Calls the schism shameful, worse than the parties Paul faced, and says it has caused many to doubt.",
+   "limit": "Rome's judgment of Corinth, written to end the revolt."
+  },
+  {
+   "id": "p8",
+   "label": "Order among elders, young men, wives and children",
+   "ref": "Chapter XXI",
+   "lines": [
+    16398,
+    16433
+   ],
+   "anchor": {
+    "line": 16417,
+    "words": "let us direct our wives to"
+   },
+   "speaker": "The church at Rome",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Asks esteem for those who have the rule, honour for the aged, training the young men in the fear of God, guiding wives to good, and Christian training for children.",
+   "limit": "General exhortation; it says what is urged, not what households did. A note allows 'presbyters' for 'the aged'."
+  }
+ ]
+}

@@ -1,0 +1,478 @@
+{
+ "schema_version": 1,
+ "work_key": "busch-chronicon-windeshemense-lat-grube1886/chronicon-windeshemense-und-liber-de-reformatione-monasterio",
+ "file": "busch_chronicon-windeshemense-lat_grube1886.txt",
+ "title": "Johannes Busch, the Windesheim Chronicle and the Book on the Reform of Monasteries",
+ "row_ids": [
+  "busch_chronicon-windeshemense-lat_grube1886--chronicon-windeshemense-und-liber-de-reformatione"
+ ],
+ "work_lines": [
+  2507,
+  41731
+ ],
+ "in_brief": "Johannes Busch, a Windesheim canon, wrote two Latin works: a chronicle of his house and the Modern Devotion, and a later memoir of reforming monasteries and convents. Both are a participant's view, admiring of the reform.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Both works are by Johannes Busch, a canon regular of Windesheim who later headed the Sülte house at Hildesheim and led monastery reforms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15009,
+     "words": "A me autem in Windesem pro tunc simplici fratre"
+    },
+    {
+     "line": 15011,
+     "words": "sed in Sultensi prelatura ordinis et capituli"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor places Busch's birth at Zwolle in late 1399. He has him heading the Sülte until 1479 and dying soon after, about 1480.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1497,
+     "words": "Johannes Busch, dessen Schriften hier edirt werden"
+    },
+    {
+     "line": 1630,
+     "words": "und behielt dieselbe bis zum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The volume holds two works: a Windesheim chronicle (brothers' lives, the Modern Devotion's origin, Busch's Latin of Prior Vos's letter) and a four-book memoir of reforming monasteries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1664,
+     "words": "unterzog sich dieser Arbeit und lieferte zuerst"
+    },
+    {
+     "line": 1906,
+     "words": "Dass Busch beiden Schriften eine Uebersetzung der epistola Vos"
+    },
+    {
+     "line": 1934,
+     "words": "dieses Memoirenwerk eine der wichtigsten Quellen"
+    },
+    {
+     "line": 21504,
+     "words": "libros particulares cum singuloiiim voluminum titulis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Busch says he began the origin book at Windesheim as a simple brother and finished it at the Sülte in 1464. The editor dates the commission for the chronicle to 1456.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15011,
+     "words": "sed in Sultensi prelatura ordinis et capituli"
+    },
+    {
+     "line": 1649,
+     "words": "Als Busch nach Niederlegung seiner Propstei"
+    },
+    {
+     "line": 1896,
+     "words": "1456, als Busch zu schreiben begann"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor says the reform book was begun about 1470 and finished in 1475. The longer version printed here he places in 1472 to 1474.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1932,
+     "words": "unterzog sich dieser Arbeit und begann gegen 1470"
+    },
+    {
+     "line": 2391,
+     "words": "die Zeit von 1472 bis 1474"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "For the origin book, Busch cites the command of Prior John of Windesheim and repeated requests from the brothers and devout fathers, so that these events would be remembered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14914,
+     "words": "invenihiuß scripturarum vestigia"
+    },
+    {
+     "line": 14921,
+     "words": "multiplici inst^mcia in hoc ipsum requisitus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "For the reform book, Busch names two Hildesheim Benedictine abbots and the Windesheim prior general, Theoderic, whose counsel and command moved him to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21426,
+     "words": "Sanctum Godehardum"
+    },
+    {
+     "line": 21428,
+     "words": "et principaliter venerabilis patris domini Theoderici"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Busch writes for later members and readers: to build up those who read or hear, and to give successors an example to imitate in reforming monasteries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14935,
+     "words": "ad edificacionem ista perlegencium"
+    },
+    {
+     "line": 21431,
+     "words": "cominendare et ad posteros nostros causa boni exempli"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is a reformer's own account. Busch wants successors never to be deterred by threats or by what he calls the perversities of rebellious monks and nuns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21450,
+     "words": "posteri huiusmodi cxemplis nostris roborati"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Busch says the origin book records what he saw himself, what he often heard from elders, and what he knew from general chapter decisions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14937,
+     "words": "que coram positus oculiö ipse conspexi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "For the chronicle, the editor names Busch's own observation and what older brothers told him, then letters of Gerard Groote and Florens Radewijns, and the monastery's archive.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1851,
+     "words": "zunächst seine eigene Anschauung"
+    },
+    {
+     "line": 1854,
+     "words": "Material hatte Busch nur die Briefe"
+    },
+    {
+     "line": 1855,
+     "words": "Radewin, von denen er Abschnitte mittheilt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The works are in Latin, with some vernacular, such as a prayer Busch composed. The 1886 editor calls the reform book's Latin rather barbarous and its style careless and long-winded.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2431,
+     "words": "Ein ziemlich barbarisches Latein"
+    },
+    {
+     "line": 41180,
+     "words": "Regine iste precibus eins conscribi feci orationem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Karl Grube's 1886 edition has a German introduction and notes. This file is an unaltered scan: page heads and footnotes break into the Latin, with many reading errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 270,
+     "words": "im October 1886"
+    },
+    {
+     "line": 1497,
+     "words": "dessen Schriften hier edirt werden"
+    },
+    {
+     "line": 14,
+     "words": "Provenance note: Body text unaltered including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor says Busch issued both works in two versions. For the chronicle Grube prints the later one, from an early Hague manuscript; for the reform book, mainly a Brussels manuscript.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1801,
+     "words": "und zeigt uns, dass Busch von seinem Chronicon Windeshemense"
+    },
+    {
+     "line": 1700,
+     "words": "Sie ist als die älteste Handschrift"
+    },
+    {
+     "line": 2001,
+     "words": "Nach ihr ist unsere Ausgabe besorgt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor calls the reform reports memoirs written from memory in old age, probably helped by visitation notes, and generally reliable. He notes Busch often speaks self-satisfiedly of his own deeds.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2408,
+     "words": "sondern sind Memoiren"
+    },
+    {
+     "line": 2415,
+     "words": "Solche Visitationsprotocolle oder Notizen wird Busch"
+    },
+    {
+     "line": 2419,
+     "words": "Busch ist im Grossen und Ganzen ein"
+    },
+    {
+     "line": 2443,
+     "words": "oft von seiner Klugheit und seinen Thaten redet"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The editor insists Groote, Radewijns and the Windesheim brothers stood firmly opposed to the sixteenth-century Reformers, and calls an inner link with Luther wrong.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "Mit Unrecht bringt daher Ullniann"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the reform book was written: the editor's introduction, lines 1926-2405, and the reform book's prologue, lines 21402-21535"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Busch enters Windesheim and struggles with doubt and temptation",
+   "ref": "Reform book I, ch. 1-2",
+   "lines": [
+    22176,
+    22384
+   ],
+   "anchor": {
+    "line": 22289,
+    "words": "quod deus carnom induisset"
+   },
+   "speaker": "Busch, looking back on himself in his old age",
+   "questions": [
+    "C6.S9",
+    "C12.S6",
+    "C14.S4",
+    "C13.S1"
+   ],
+   "establishes": "He tells of choosing the cloister against his parents' tears, doubting as a novice that Jesus was God, fighting temptations, and their lifting after communion.",
+   "limit": "One man's retrospective self-portrait, shaped to encourage others. It shows how he told his story, not what every novice went through."
+  },
+  {
+   "id": "p2",
+   "label": "How the common life began at Deventer",
+   "ref": "Origin of the Modern Devotion, ch. II",
+   "lines": [
+    15317,
+    15431
+   ],
+   "anchor": {
+    "line": 15365,
+    "words": "una cum dictis clericis scriptoribus bone"
+   },
+   "speaker": "Busch, narrating events from before his birth",
+   "questions": [
+    "C10.S3",
+    "C6.S9",
+    "C10.S7",
+    "C12.S2"
+   ],
+   "establishes": "Florens proposed that the copyists pool their weekly earnings; Groote agreed to defend them. The sisters likewise lived by their work and read hours in their mother tongue.",
+   "limit": "A later, admiring account from inside the movement, which the editor says partly follows Prior Vos's discourse. It presents an ideal."
+  },
+  {
+   "id": "p3",
+   "label": "The Windesheim brothers correct the Bible and the Fathers",
+   "ref": "Origin of the Modern Devotion, ch. XXVI",
+   "lines": [
+    18274,
+    18375
+   ],
+   "anchor": {
+    "line": 18282,
+    "words": "Omnes enim veteris ac novi"
+   },
+   "speaker": "Busch, praising the earlier Windesheim fathers",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "They compared many copies, found differences in nearly every one, and corrected their Latin Bible toward Jerome's translation from old exemplars; the general chapter made it binding on its houses.",
+   "limit": "Busch's admiring report about one congregation. Their belief that an old copy preserved Jerome's text is theirs, not a finding."
+  },
+  {
+   "id": "p4",
+   "label": "Nuns at Wennigsen refuse reform and are forced",
+   "ref": "Reform book II, ch. 1-2",
+   "lines": [
+    30170,
+    30401
+   ],
+   "anchor": {
+    "line": 30202,
+    "words": "Nos omnes pariter conclusimus"
+   },
+   "speaker": "Busch, one of the reformers, reporting the nuns' words",
+   "questions": [
+    "C9.S5",
+    "C8.S1"
+   ],
+   "establishes": "The nuns said they had sworn not to reform and chanted against the visitors. On the reformers' instruction the duke battered in a door, threatened expulsion, and returned with armed men before they yielded.",
+   "limit": "The reformer's side only; the nuns' words come through him. It is one convent; he reports it now reformed, except in dress and chant."
+  },
+  {
+   "id": "p5",
+   "label": "Busch challenges a preacher against vernacular books",
+   "ref": "Reform book IV, ch. III",
+   "lines": [
+    38493,
+    38603
+   ],
+   "anchor": {
+    "line": 38499,
+    "words": "quod laici libros teutonicos habere"
+   },
+   "speaker": "Busch, reporting his dispute with Dominicans at Zutphen",
+   "questions": [
+    "C5.S6",
+    "C12.S2",
+    "C13.S6"
+   ],
+   "establishes": "Busch defends lay reading of vernacular books on morals, Christ's life and saints, but disapproves simple laypeople having very lofty ones; he says he burned a vernacular mass canon.",
+   "limit": "His own telling of a quarrel he won. The preacher's later explanation, about writings laid under altar cloths and used for incantations, comes through fellow travellers' report."
+  },
+  {
+   "id": "p6",
+   "label": "A friar's claim about masses and souls in purgatory",
+   "ref": "Reform book IV, ch. II",
+   "lines": [
+    38432,
+    38491
+   ],
+   "anchor": {
+    "line": 38464,
+    "words": "tocies una anima de penis purgatorii liberatur"
+   },
+   "speaker": "Busch, reporting his challenge to a Carmelite preacher",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Busch rejects the claim that each mass frees one soul, arguing that purgatory would then be empty, and threatens the preacher until he retracts.",
+   "limit": "His argument takes purgatory and masses for the dead for granted. One dispute, told by the man who forced the retraction."
+  },
+  {
+   "id": "p7",
+   "label": "Busch makes a friar retract his teaching on usury",
+   "ref": "Reform book IV, ch. IV",
+   "lines": [
+    38605,
+    38636
+   ],
+   "anchor": {
+    "line": 38619,
+    "words": "quod quidquid datur pro pecunia concessa"
+   },
+   "speaker": "Busch and a Franciscan preacher at Halle",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Busch holds that anything taken beyond the sum lent is usury, unless a real sale with right of buying back intervenes; the friar retracts publicly.",
+   "limit": "One prelate's ruling on one kind of contract in one town, told by himself."
+  },
+  {
+   "id": "p8",
+   "label": "A prayer Busch wrote in the people's language",
+   "ref": "Reform book IV, ch. XXXIV",
+   "lines": [
+    41162,
+    41249
+   ],
+   "anchor": {
+    "line": 41236,
+    "words": "Hanc orationem viri et femine"
+   },
+   "speaker": "Busch, telling of his talk with the queen of Denmark and giving his own prayer",
+   "questions": [
+    "C7.S3",
+    "C12.S2"
+   ],
+   "establishes": "Busch had his prayer written out for the queen. It thanks God for creation, for Christ's coming and death, and for promised eternal life. He says he prays it daily, even in the vernacular.",
+   "limit": "One man's prayer. That men and women in many castles and towns know it by heart is his own report. The scan garbles some vernacular words."
+  }
+ ]
+}

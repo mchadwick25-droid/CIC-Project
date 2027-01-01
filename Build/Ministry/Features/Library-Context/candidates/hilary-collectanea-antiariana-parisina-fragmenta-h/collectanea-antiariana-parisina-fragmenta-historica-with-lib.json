@@ -1,0 +1,504 @@
+{
+ "schema_version": 1,
+ "work_key": "hilary-collectanea-antiariana-parisina-fragmenta-h/collectanea-antiariana-parisina-fragmenta-historica-with-lib",
+ "file": "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt",
+ "title": "Hilary's historical dossier on the Arian dispute, his two books to Constantius, and hymns",
+ "row_ids": [
+  "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65--collectanea-antiariana-parisina-fragmenta-historica-latin"
+ ],
+ "work_lines": [
+  6686,
+  17474
+ ],
+ "in_brief": "A Latin volume of council letters, bishops' letters and linking narrative from the Arian dispute, followed by a Sardica petition to Constantius, Hilary's own appeal to him, and surviving hymns. The dossier survives only as excerpts, the editor argues. Many voices speak here, so check who is writing.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The dossier mixes documents by various authors with narrative passages. The editor chose the name Collectanea Antiariana Parisina because the manuscripts give no title.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1130,
+     "words": "codicum nostrorum memoria titulus"
+    },
+    {
+     "line": 1141,
+     "words": "quao constat documentis uariis uariorum auctorum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The editor argues that an anonymous collector excerpted Hilary's three books against Valens and Ursacius, and that the collection's present shape arose by chance.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3245,
+     "words": "Formam, quam nunc praebent CoUcetanea, casu ortam esse"
+    },
+    {
+     "line": 3246,
+     "words": "collector quidam anonymus"
+    },
+    {
+     "line": 3248,
+     "words": "Libros tres aduersum Ualcntcm et Ursacium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The editor names a ninth-century Paris parchment, from the Arsenal library, as the oldest manuscript of the collection, on which the others depend.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1306,
+     "words": "1. Cod. ParisinusArmamentarii lat. 483"
+    },
+    {
+     "line": 1307,
+     "words": "membran., saec. IX"
+    },
+    {
+     "line": 1148,
+     "words": "unicus ille et antiquissimus liber manu scriptus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor dates one layer to a work written between the synod of Béziers and Hilary's exile, in 356, and others to 359 and 367.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3016,
+     "words": "quod scriptum est a. 356"
+    },
+    {
+     "line": 3224,
+     "words": "libellum anni 359 eundem titulum"
+    },
+    {
+     "line": 3236,
+     "words": "ipso anno 367 scripto"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Hilary says he is bringing a grave and tangled affair to public notice. Corrupting gospel truth could have brought him comfort, royal favour and power, and he would not.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10230,
+     "words": "ini(|iionim socictntcm ct infidclium consortiuin rcspucns"
+    },
+    {
+     "line": 10234,
+     "words": "si modo ucritatcm cnangclicam"
+    },
+    {
+     "line": 10276,
+     "words": "Pro(crrc Igitur in rnnsrirnliam publicam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "'Liber I to Constantius' was long taken for Hilary's letter for a Gallic synod about 355. The editor follows Wilmart: it joins the western Sardica synod's address to Hilary's own narrative.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3377,
+     "words": "I ad Constantium', epistula esse putabatur"
+    },
+    {
+     "line": 3393,
+     "words": "dilueidc solutac sunt thcsi Andrenc Wilinart"
+    },
+    {
+     "line": 3395,
+     "words": "synodo Occidentnliuni Snrdicensi nd Constnntium"
+    },
+    {
+     "line": 14774,
+     "words": "ORATIO SYXODI SARDICKXSIS AD"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The eastern Sardica letter speaks against Athanasius, Julius of Rome and Ossius; its heading in the manuscript calls its authors Arians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7075,
+     "words": "l.NCIPIT DECRKTlll SINODI OHIKNTAI.UM AITD SKRDICIAM"
+    },
+    {
+     "line": 7076,
+     "words": "KPISOOPORrai A PABTE ARKlANomwi"
+    },
+    {
+     "line": 8127,
+     "words": "tb. Pruptcr has igitur causas iustum duxit eoncilium"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "In 'Liber II' Hilary writes that he is exiled by a faction and false reports from a synod, not for any crime.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15364,
+     "words": "episcoporum communione, litet exilio"
+    },
+    {
+     "line": 15366,
+     "words": "non crimine, sed faetione"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The editor concludes that Hilary gave 'Liber II' to the emperor at Constantinople late in 359.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3764,
+     "words": "Hilariuni uero librnm imperatori"
+    },
+    {
+     "line": 3772,
+     "words": "scriptus est ipso decembri medio"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The hymns survive only in part. The second is an alphabetic hymn that has lost its opening, and one further hymn is printed as doubtful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15818,
+     "words": "EX LIBRO HYMNORUM"
+    },
+    {
+     "line": 3850,
+     "words": "continet hymnum altcrum"
+    },
+    {
+     "line": 16228,
+     "words": "HYMNUS DUBIUS."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "authorship",
+   "statement": "The editor holds that the hymn book is certainly Hilary's, citing Jerome, the manuscript and style, against one scholar who doubted it.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3864,
+     "words": "Ubrum hijmnorum Hilario ccrlo tribuendum csse"
+    },
+    {
+     "line": 3865,
+     "words": "originem enim Hilarianam"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Documents from opposing sides stand beside one another. The narrator writes against Ursacius and Valens, so his summaries of them are an opponent's account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14586,
+     "words": "tatisl si liber iste 1'alcntis ct Ursacii non est fidci ucstrae"
+    },
+    {
+     "line": 15047,
+     "words": "3 (8). Ucnio nunc ad id, quod reeens gestum est"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The dossier is printed in Latin. For some documents, such as two letters of Valens and Ursacius, the editor also prints Greek, which the scan garbles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 12662,
+     "words": "ITilllSKIA AIIO TOr PUMAIKOT"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Feder's critical edition, CSEL 65 (1916), in an uncorrected scan. It is roughest in the title pages and preface, and errors remain in the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Alfredus Feder"
+    },
+    {
+     "line": 6,
+     "words": "the OCR of the title pages and preface is rough"
+    },
+    {
+     "line": 8,
+     "words": "scan notices and OCR errors remain as scanned"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor counts four letters under Liberius's name as doubtful, those beginning 'Studens paci', 'Pro deifico', 'Quia scio' and 'Non doceo'. Other Liberius letters in the dossier he treats as genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2796,
+     "words": "Continentur hne litterae ex parte Renuinac, ex parte dubiae"
+    },
+    {
+     "line": 15173,
+     "words": "Epistula dubia I.ilierii ad Orientalcs episcopos"
+    },
+    {
+     "line": 15187,
+     "words": "ct cpistulao dubiac Pro deifico, Quia scio, Non doceo"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Rufinus says enemies secretly altered a book of Hilary's and used it against him at a council; Jerome attacked that story. The editor thinks Rufinus means the work behind this dossier.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2969,
+     "words": "eiusdem, ut uidetur, libri Rufinus"
+    },
+    {
+     "line": 2973,
+     "words": "in manus inimicorum ipso ignoranle uenisset"
+    },
+    {
+     "line": 2980,
+     "words": "Hieronymus* qiiidcm in Rufinum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "an intended readership for the collection as a whole: the preface on the Collectanea (lines 2940-3300) and Hilary's opening (lines 10134-10350)"
+  },
+  {
+   "field": "place",
+   "looked_in": "where Hilary wrote each part of the dossier: the preface, lines 2940-3300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Hilary explains why he speaks out",
+   "ref": "Series B I",
+   "lines": [
+    10225,
+    10352
+   ],
+   "anchor": {
+    "line": 10230,
+    "words": "ini(|iionim socictntcm ct infidclium consortiuin rcspucns"
+   },
+   "speaker": "Hilary, in his own voice",
+   "questions": [
+    "C12.S6",
+    "C6.S8",
+    "C6.S7"
+   ],
+   "establishes": "He refuses communion with those he calls wicked, gives up comfort and favour, objects to the emperor's judgment entering bishops' decisions, and sets out to lay the affair before the public.",
+   "limit": "His own account of his motives, at the start of a polemical work. The scan is rough."
+  },
+  {
+   "id": "p2",
+   "label": "Eastern bishops reject western review of their judgments",
+   "ref": "Series A IV, eastern Sardica letter",
+   "lines": [
+    8013,
+    8139
+   ],
+   "anchor": {
+    "line": 8127,
+    "words": "tb. Pruptcr has igitur causas iustum duxit eoncilium"
+   },
+   "speaker": "Eastern bishops gathered at Serdica, writing as a council",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "They object that eastern decisions should not be reopened by western bishops, or western by eastern, and condemn Julius of Rome, Ossius and others.",
+   "limit": "One council's case against its opponents, whose accusations about their lives and beliefs are partisan. The scan is rough."
+  },
+  {
+   "id": "p3",
+   "label": "Sardica petition: keep judges out of church cases",
+   "ref": "Liber I to Constantius, petition",
+   "lines": [
+    14774,
+    14894
+   ],
+   "anchor": {
+    "line": 14833,
+    "words": "'catholicus sum.noloesso hcreticus:Christianus sum"
+   },
+   "speaker": "A synod's address to Constantius (the editor's identification: western Sardica)",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "It asks that provincial judges stop hearing clergy cases and using force, that people not be compelled into communion, and that exiled bishops return.",
+   "limit": "A petition by one party, describing violence by its opponents. It shows what was asked, not what was done."
+  },
+  {
+   "id": "p4",
+   "label": "A bishop's pen snatched at Milan",
+   "ref": "Liber I, narrative",
+   "lines": [
+    15047,
+    15104
+   ],
+   "anchor": {
+    "line": 15095,
+    "words": "Dionisius Modiolanrnsis rpiscopus cartam primus acccpit"
+   },
+   "speaker": "Hilary, as narrator (the editor's attribution)",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Eusebius asks that the Nicene faith be signed first. Valens snatches pen and paper from Dionysius of Milan, the people are stirred, and the matter moves to the palace.",
+   "limit": "A partisan narrative of one council by an opponent of Valens. The scan is badly damaged in places."
+  },
+  {
+   "id": "p5",
+   "label": "Rebuke to the bishops who yielded after Ariminum",
+   "ref": "Series B VIII, narrative",
+   "lines": [
+    14578,
+    14702
+   ],
+   "anchor": {
+    "line": 14691,
+    "words": "uos audistis Christum urnim"
+   },
+   "speaker": "Hilary, as narrator (the editor's attribution), addressing the envoys of Ariminum",
+   "questions": [
+    "C6.S8",
+    "C2.S5"
+   ],
+   "establishes": "He charges them with joining condemned teachers though eastern envoys warned them, and with first keeping quiet, then opposing those who protested, when Christ's true sonship was denied.",
+   "limit": "An angry opponent's charge. The envoys' answers are given only as he reports and attacks them."
+  },
+  {
+   "id": "p6",
+   "label": "Creeds written year by year",
+   "ref": "Liber II to Constantius, chapters 4-7",
+   "lines": [
+    15420,
+    15604
+   ],
+   "anchor": {
+    "line": 15482,
+    "words": "5. Conseii enim nobis intiieem sumus"
+   },
+   "speaker": "Hilary, to Constantius",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "He laments that since Nicaea creeds are written and rewritten, so that faith follows the times, and urges holding the faith confessed at baptism.",
+   "limit": "His judgment in an appeal to the emperor, written to win a hearing. It is a complaint, not a count of creeds or their followers."
+  },
+  {
+   "id": "p7",
+   "label": "A hymn of death defeated and new birth",
+   "ref": "Hymns, II",
+   "lines": [
+    16015,
+    16118
+   ],
+   "anchor": {
+    "line": 16097,
+    "words": "Rcnnta sum - o uitac lactac cxordial"
+   },
+   "speaker": "The hymn's singer, speaking as one reborn, in feminine forms",
+   "questions": [
+    "C3.S6",
+    "C4.S5",
+    "C1.S3"
+   ],
+   "establishes": "Christ's victory over death leads into a singer's claim of new birth and hope to rise in the body and sing with the angels.",
+   "limit": "A damaged hymn whose opening is lost. It shows poetic expression, not how or where it was sung."
+  },
+  {
+   "id": "p8",
+   "label": "A letter in Liberius's name giving up Athanasius",
+   "ref": "Series B VII, 'Pro deifico'",
+   "lines": [
+    14026,
+    14189
+   ],
+   "anchor": {
+    "line": 14074,
+    "words": "ogo Athanasium non defemli"
+   },
+   "speaker": "A letter in the name of Liberius of Rome, with a hostile annotator breaking in",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The writer tells eastern bishops he agrees with their condemnation of Athanasius, accepts a creed drawn up at Sirmium, and asks their help to return from exile. The annotator curses him for it.",
+   "limit": "The editor lists the letter as doubtful, so it cannot settle what Liberius did. The curses and the list of the creed's authors are the annotator's, not the letter's."
+  }
+ ]
+}

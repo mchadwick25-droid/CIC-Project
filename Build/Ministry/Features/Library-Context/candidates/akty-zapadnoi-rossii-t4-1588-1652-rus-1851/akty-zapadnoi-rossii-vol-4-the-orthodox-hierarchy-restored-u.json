@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "akty-zapadnoi-rossii-t4-1588-1652-rus-1851/akty-zapadnoi-rossii-vol-4-the-orthodox-hierarchy-restored-u",
+ "file": "akty-zapadnoi-rossii_t4-1588-1652-rus_1851.txt",
+ "title": "Acts relating to Western Russia, vol. 4: church and other documents from 1620 to 1632",
+ "row_ids": [
+  "akty-zapadnoi-rossii_t4-1588-1652-rus_1851--akty-zapadnoi-rossii-vol-4-the-orthodox-hierarchy-restored"
+ ],
+ "work_lines": [
+  50589,
+  52716
+ ],
+ "in_brief": "This closing stretch of an 1851 document collection runs from Patriarch Theophanes's grants of 1620 to a royal grant of 1632. Orthodox, Uniate, royal and private documents stand side by side. It shows brotherhood rights, union talks, complaints, rules for priests and an appeal to a prince.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints numbered, dated documents under explanatory headings, among them patriarchal grants, royal charters, pastoral letters, monastery deeds and a court protest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "помѣщены грамоты и другіе историческіе документы"
+    },
+    {
+     "line": 50589,
+     "words": "2 19. — 1620 Сентября 7. Благословен"
+    },
+    {
+     "line": 51563,
+     "words": "229 . — 1630 Іюня 15. Протес г а ці я"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The Archaeographic Commission's volume was printed in St Petersburg in 1851, with a preface at the front and explanatory notes on particular documents at the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "АРХЕОГРАФИЧЕСКОЮ"
+    },
+    {
+     "line": 25,
+     "words": "Въ  типографіи  Эдуарда"
+    },
+    {
+     "line": 197,
+     "words": "Въ концѣ тома присоединены Примѣчанія"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "There is no single author. Writers in this stretch include a patriarch of Jerusalem, a Uniate bishop-elect, Uniate and Orthodox metropolitans, the Polish king and monastic communities.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50597,
+     "words": "ѲеоФанъ, милостію Божіею патріархъ Божіа"
+    },
+    {
+     "line": 50824,
+     "words": "Я Іеронимъ Почаповскій, нареченный епи"
+    },
+    {
+     "line": 51555,
+     "words": "Іовъ Борецкій, милостію Божіею архіепи"
+    },
+    {
+     "line": 52661,
+     "words": "Жикгимонтъ третій , Божьею милостью ко"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "This stretch opens with Theophanes's grant of 7 September 1620. The document sequence, and the volume, end with a royal grant of 19 April 1632.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50589,
+     "words": "2 19. — 1620 Сентября 7. Благословен"
+    },
+    {
+     "line": 52652,
+     "words": "2о4 . — 1632 Апрѣля 19. Жалованная"
+    },
+    {
+     "line": 52716,
+     "words": "КОНЕЦЪ ЧЕТВЕРТАГО ТОМА."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The scan often reads 3 as 5: the heading of no. 230 shows 1651 where its text spells out thirty-one. The preface's end year 1652 is probably 1632.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "Сигизмунда ІІІ-го, отъ 1388 по 1652 годъ."
+    },
+    {
+     "line": 51772,
+     "words": "1651 Сентября 29. Жалован"
+    },
+    {
+     "line": 52136,
+     "words": "шестьсотъ тридцать первого"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The documents speak from opposing sides. A Uniate bishop's oath and a Uniate instruction stand beside Orthodox letters that lament those who left the Greek faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50820,
+     "words": "ІЕРОНИМА П О Ч А П о в С К А Г О, НАРЕЧЕННА"
+    },
+    {
+     "line": 51074,
+     "words": "Огіовѣдити або залѣтити имъ отъ насъ"
+    },
+    {
+     "line": 51585,
+     "words": "черезъ отступничество нѣкоторыхъ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The documents mix church Slavonic and the Ruthenian chancery language, with Latin and Polish notes; the editors' headings and notes are in nineteenth-century Russian.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 50824,
+     "words": "Я Іеронимъ Почаповскій, нареченный епи"
+    },
+    {
+     "line": 51555,
+     "words": "архіепископъ митрополитъ Кіевскій"
+    },
+    {
+     "line": 51523,
+     "words": "оборотѣ акта слѣдующая явка"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The copies differ in kind. The Lviv grant comes from a copy of an original kept by the Lviv brotherhood; Metropolitan Isaiah Kopynsky's rules come from the Hustyn Chronicle manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50696,
+     "words": "Доставлена въ Археографическую Коммиссію"
+    },
+    {
+     "line": 52369,
+     "words": "Изъ Густинской Лѣтописи"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The 1630 brotherhood protest breaks off; the editors mark that its end is missing, and their source is a copy in a Lviv manuscript collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51763,
+     "words": "1595-го . (конца не"
+    },
+    {
+     "line": 51767,
+     "words": "Доставленъ въ археографическую Коммиссію"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Theophanes writes to Minsk townspeople that, travelling from Muscovy, he visited Kyiv; there he blesses and confirms their new church brotherhood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50720,
+     "words": "идуще изъ Великія Росія отъ"
+    },
+    {
+     "line": 50747,
+     "words": "братство . . . града Мѣнска благословихомъ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The 1851 editors note that Theophanes consecrated Job Boretsky metropolitan of Kyiv on 15 August 1620, restoring in him the Orthodox hierarchy of Western Russia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53956,
+     "words": "159 . — Къ Л? 228. Іовъ Борецкій посвященъ"
+    },
+    {
+     "line": 53957,
+     "words": "патріархомъ ѲеоФаномъ 1620 г Августа 15"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Each document has its own readers: Lviv and Minsk townspeople, Orthodox clergy and laity, parish priests, and a prince urged to return to Orthodoxy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50591,
+     "words": "Ѳеофана Львовскимъ п р а в о с а а в и ы м ъ"
+    },
+    {
+     "line": 52275,
+     "words": "Пункты данные священникомъ отъ прео"
+    },
+    {
+     "line": 52381,
+     "words": "Іереміи Корыбуту Вишневецкому, съ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editors remark that the Uniate bishop Jerome, in his consecration oath, recited the creed without the papal addition that the Spirit proceeds also from the Son.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53925,
+     "words": "Замѣчательно, что епископъ Іеронимъ"
+    },
+    {
+     "line": 53926,
+     "words": "не помѣстилъ папскаго о исхожденіи Св. Духа"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The preface says the volume was prepared and printed under the supervision of Archpriest Ioann Grigorovich, chief editor of the Archaeographic Commission.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "приготовленъ къ изданію и напечатанъ подъ наблюденіемъ"
+    },
+    {
+     "line": 206,
+     "words": "Протоіерея Іоанна Григо"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The editors note that the manuscript gives no date for Kopynsky's letter to Prince Vyshnevetsky, and seemingly none for his rules for priests. The year in both headings is the editors'.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 52650,
+     "words": "Ваіит не означено"
+    },
+    {
+     "line": 52376,
+     "words": "церковными числительными буквами"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Theophanes confirms the Lviv brotherhood's rights",
+   "ref": "No. 219 (1620)",
+   "lines": [
+    50589,
+    50699
+   ],
+   "anchor": {
+    "line": 50640,
+    "words": "да по чину и"
+   },
+   "speaker": "Theophanes, patriarch of Jerusalem",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The patriarch confirms the brotherhood's standing. Its monks are to run the school and press with its help; monks and brotherhood together choose the abbot and other stewards, and lawfully remove disorderly ones.",
+   "limit": "One patriarch's grant to one brotherhood, known from a copy. It shows what was authorised, not how it worked."
+  },
+  {
+   "id": "p2",
+   "label": "A Uniate bishop-elect's oath",
+   "ref": "No. 221 (1621)",
+   "lines": [
+    50818,
+    50954
+   ],
+   "anchor": {
+    "line": 50859,
+    "words": "Соборы , а мѣновитѣ , святый вселенскій со"
+   },
+   "speaker": "Jerome Pochapovsky, Uniate bishop-elect of Lutsk and Ostroh",
+   "questions": [
+    "C2.S5",
+    "C6.S1"
+   ],
+   "establishes": "He recites the creed, accepts the Council of Florence and union, and promises obedience to Metropolitan Joseph, limits on ordaining outside his see, and care of church property.",
+   "limit": "A formal oath in the Uniate church, not an Orthodox text. The editors take its date from a later bishop list.",
+   "read_with": "c13"
+  },
+  {
+   "id": "p3",
+   "label": "Uniate terms for talks with the Orthodox",
+   "ref": "No. 224 (1624)",
+   "lines": [
+    51064,
+    51199
+   ],
+   "anchor": {
+    "line": 51127,
+    "words": "былъ новофундованый въ нашихъ краяхъ"
+   },
+   "speaker": "Metropolitan Joseph Rutsky and Uniate bishops",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Envoys are to ask whether the Orthodox want union and can negotiate without full powers from their brotherhoods; a new patriarchate in these lands, as in Muscovy, is proposed.",
+   "limit": "A Uniate instruction to envoys, with blanks and a lost last line. It does not show the Orthodox answer."
+  },
+  {
+   "id": "p4",
+   "label": "The Orthodox metropolitan calls a council",
+   "ref": "No. 228 (1629)",
+   "lines": [
+    51533,
+    51602
+   ],
+   "anchor": {
+    "line": 51555,
+    "words": "Іовъ Борецкій, милостію Божіею архіепи"
+   },
+   "speaker": "Job Boretsky, Orthodox metropolitan of Kyiv",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He announces royal permission for a local council at Kyiv and calls all Orthodox, clergy and lay, high and low, to settle the troubles caused by some leaving the faith.",
+   "limit": "A summons before the council; it does not report what happened, and the editors say the council's acts have not come down to them. The scanned page is interleaved with the next document's heading."
+  },
+  {
+   "id": "p5",
+   "label": "The Vilnius brotherhood's protest",
+   "ref": "No. 229 (1630)",
+   "lines": [
+    51561,
+    51769
+   ],
+   "anchor": {
+    "line": 51672,
+    "words": "о гвалтовномъ отнятья отъ стороиы"
+   },
+   "speaker": "The elder and members of the Vilnius Orthodox brotherhood",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They allege that privileges stolen from them are now used in court by the other side, that Uniates seized a dead woman of their confession, her hostess was beaten, and officials refused complaints.",
+   "limit": "One side's legal complaint; the other side is not heard here. The copy breaks off unfinished."
+  },
+  {
+   "id": "p6",
+   "label": "A metropolitan's rules for parish priests",
+   "ref": "No. 232 (1631)",
+   "lines": [
+    52270,
+    52377
+   ],
+   "anchor": {
+    "line": 52338,
+    "words": "До хворыхъ ити не лъноватися"
+   },
+   "speaker": "Isaiah Kopynsky, Orthodox metropolitan of Kyiv",
+   "questions": [
+    "C7.S2",
+    "C7.S7"
+   ],
+   "establishes": "Priests must have a confessor, marry couples after the liturgy and examine them first, visit the sick without bargaining over communion, and give it to the condemned and dying.",
+   "limit": "Rules as ordered by one metropolitan, taken from a late seventeenth-century chronicle manuscript. They do not show what priests actually did."
+  },
+  {
+   "id": "p7",
+   "label": "A letter to Prince Jeremiah Vyshnevetsky: Jerusalem or Rome",
+   "ref": "No. 233 (1631)",
+   "lines": [
+    52379,
+    52650
+   ],
+   "anchor": {
+    "line": 52420,
+    "words": "тамъ найпервшого епископа"
+   },
+   "speaker": "Isaiah Kopynsky, Orthodox metropolitan of Kyiv",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "He pleads with the prince to return to his parents' faith, arguing that Jerusalem, not Rome, is mother of churches and that the Orthodox church keeps the seven councils unchanged.",
+   "limit": "A personal, polemical appeal from one side. It does not record the prince's reply."
+  }
+ ]
+}

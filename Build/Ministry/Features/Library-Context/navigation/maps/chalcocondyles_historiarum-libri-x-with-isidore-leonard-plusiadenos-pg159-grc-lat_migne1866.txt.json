@@ -1,0 +1,12 @@
+{"file":"chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt","sha256":"6d81be65a0b6c0cbfca72304421147b825dd78e5574ea423b2369d4c5a7f126f","extractor":"1.0","language":["grc","lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":503664,"covered":0.956,"families":{"book":{"n":9,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":17874,"ok":true}},"contents_lines":[[369,384],[43160,43182],[52744,52759],[52837,52848],[54211,54221],[54223,54291],[54265,54293],[54303,54315],[76751,78566],[90136,90166],[90167,90178],[90199,90221],[90337,90378],[90491,90513],[90719,90937]]},"sections":[
+["book1",1,"LIBER PRIMUS.",610,4222,20851,0,"49e47cfdf451"],
+["book2",1,"LIBER SECUNDUS.",4223,7780,19743,0,"3293b8eea094"],
+["book3",1,"LIBER TERTIUS. / Tamerlanis Scythe origo, incrementa et expeditio adversus Bajaxzetem.",7781,11511,21563,0,"35e962e5cf8d"],
+["book4",1,"LIBER QUARTUS.",11517,14495,17204,0,"03f4cfa45fc2"],
+["book5",1,"LIBER QUINTUS.",14496,17583,16907,0,"541f67f47e78"],
+["book6",1,"LIBER SEXTUS.",17584,20166,14223,0,"1eb201c82d68"],
+["book7",1,"LIBER SEPTIMUS.",20169,23314,17591,0,"825b9d3ffd21"],
+["book8",1,"LIBER OCTAVUS.",23315,26501,18158,0,"1cdb6704875a"],
+["book9",1,"LIBER NONUS.",26502,85133,335072,4,"4592d10c17bf"],
+["glossary",1,"GLOSSARIUM",85139,90966,19824,1,"1d6553a41b3c"]
+]}

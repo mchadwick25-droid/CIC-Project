@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "gioia-maravigliosa-conversione-regina-singa-ita-na/francesco-maria-gioia-la-maravigliosa-conversione-alla-santa",
+ "file": "gioia_maravigliosa-conversione-regina-singa-ita_napoli1669.txt",
+ "title": "Gioia, The Wonderful Conversion of Queen Njinga (1669)",
+ "row_ids": [
+  "gioia_maravigliosa-conversione-regina-singa-ita_napoli1669--maravigliosa-conversione"
+ ],
+ "work_lines": [
+  13,
+  27265
+ ],
+ "in_brief": "A Capuchin history of Queen Njinga's return to Christianity, written by Francesco Maria Gioia from the missionary Antonio da Gaeta's report. Gioia makes Gaeta narrate in the first person and adds learned reflections. It is the missionaries' view, not Njinga's own account.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the Capuchin Francesco Maria Gioia of Naples wrote the history, drawing it from a report sent by the Capuchin missionary Antonio da Gaeta.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "Defcritta con Hiftorico ftile"
+    },
+    {
+     "line": 44,
+     "words": "Ecauata da una Relatione di là mandata"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Gioia says he had Gaeta tell the history in the first person, though Gaeta had only reported it. The book's \"I\" is usually Gaeta's voice as Gioia composed it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2045,
+     "words": "indurre ilmedefimo Padre"
+    },
+    {
+     "line": 2046,
+     "words": "Hiftoria da lui folamentes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Gioia says he brings in pagan philosophers, other histories, secular authors and moral and political reflections, sometimes against the rules set for historians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2065,
+     "words": "de’Filofofi Gentili"
+    },
+    {
+     "line": 2069,
+     "words": "leggi, che fono à gl’Hiftorici"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The book says Gaeta's account was a notebook kept day by day, carried to Italy by the prefect Grisostomo da Genova, who saved it from a shipwreck.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26638,
+     "words": "in cui notaua"
+    },
+    {
+     "line": 26641,
+     "words": "in vn naufragio"
+    },
+    {
+     "line": 26642,
+     "words": "quanto feco portaua"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The book was printed at Naples in 1669. A government order in it, sending the book for review, is dated 27 May 1669, and the dedication 20 October 1669.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "IN NAPOLI, Per Giacinto"
+    },
+    {
+     "line": 1004,
+     "words": "27.Maij 1669"
+    },
+    {
+     "line": 309,
+     "words": "li 20. di Ottobre"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The narrative dates Njinga's conversion to 1656. The narrator says Barbara, her sister, reached Massangano on 9 April that year on the way to Njinga's court.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2256,
+     "words": "falute mille feicento cinquanta fei"
+    },
+    {
+     "line": 6521,
+     "words": "nica delle Palme"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Gioia addresses a kindly reader and hopes for spiritual profit: that the reader will imitate the queen's penance after conversion and shun her earlier vices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2113,
+     "words": "profitto fpirituale per"
+    },
+    {
+     "line": 2114,
+     "words": "penitenza di quefta buona Regina"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The dedication to Francesco Maria Filamarino, Gaeta's former novice master, says Gioia was bringing the book to print at that father's request.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "così richiefto dalla"
+    },
+    {
+     "line": 227,
+     "words": "Antonio da Gaeta fuo Difcepolo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Citing papal decrees on unapproved holy persons, Gioia says what he reports rests on human authority alone, except what the Holy See has approved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1711,
+     "words": "Decreto dalla fanta"
+    },
+    {
+     "line": 1755,
+     "words": "altro fondamento non hà"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The narrating voice calls the Black people of Njinga's country bestial, scarcely more than unreasoning beasts, and casts local religious practice as the Devil's work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8757,
+     "words": "huomini beftiali"
+    },
+    {
+     "line": 8666,
+     "words": "le fuperttitiofe fattucchierie"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "For the old kings of Angola, the narrator says he could learn no more than what many old men and a Black priest of the country told him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9319,
+     "words": "che mi fà data da molti vecchi"
+    },
+    {
+     "line": 9320,
+     "words": "Prete Nero del Paefe"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Njinga's private consultation of her diviners and counsellors reaches the book through Calisto, a favourite of hers and later the mission's interpreter, said to have been present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13951,
+     "words": "D. Califto Zelote"
+    },
+    {
+     "line": 13953,
+     "words": "mi riferì poi il tutto"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Gaeta died in July 1662, before Njinga. The closing remark on her death rests on what another Capuchin told the writer had been reported from there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25897,
+     "words": "pereffer paffato prima"
+    },
+    {
+     "line": 25902,
+     "words": "però faputo per quanto"
+    },
+    {
+     "line": 26680,
+     "words": "Luglio dell’anno"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The book is in Italian, so speeches given to Njinga and others are not their own words as spoken. At Holy Week a man who knew the local language interpreted the preaching.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: ita"
+    },
+    {
+     "line": 17818,
+     "words": "così bene la lingna Abiida"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The held file is scan text of the 1669 Naples printing, taken from a Google scan. Long s reads as f, and many words are garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Google Books scan"
+    },
+    {
+     "line": 9,
+     "words": "long s read as f"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Cavazzi's history of the same mission, printed in 1687, also tells of Gaeta's reception by Njinga and the crucifix. It is not fully independent: Cavazzi says Gaeta told him things himself.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38605,
+     "words": "volle con elio lui",
+     "file": "cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt"
+    },
+    {
+     "line": 38663,
+     "words": "Raccontauami",
+     "file": "cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Gioia made the book",
+   "ref": "To the reader",
+   "lines": [
+    1968,
+    2116
+   ],
+   "anchor": {
+    "line": 2045,
+    "words": "indurre ilmedefimo Padre"
+   },
+   "speaker": "Francesco Maria Gioia",
+   "questions": [
+    "C16.S4",
+    "C16.S1"
+   ],
+   "establishes": "Gioia explains that he writes Gaeta's part in the first person and adds learned authorities and reflections of his own.",
+   "limit": "The author's account of his method. A reader of the history must still judge which sentences are Gaeta's and which are Gioia's."
+  },
+  {
+   "id": "p2",
+   "label": "Njinga before the crucifix",
+   "ref": "Chapter X",
+   "lines": [
+    7445,
+    7600
+   ],
+   "anchor": {
+    "line": 7571,
+    "words": "non pofio negar"
+   },
+   "speaker": "The narrator in Gaeta's voice, giving Njinga's words",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Njinga shows the missionary a crucifix. In this telling she weeps, admits she has lived as a pagan though baptised, blames the Portuguese more than herself, and says she will return.",
+   "limit": "A missionary account shaped by a second writer. The speech is not a record of her exact words."
+  },
+  {
+   "id": "p3",
+   "label": "A captured crucifix and a general's dream",
+   "ref": "Chapter XI",
+   "lines": [
+    7807,
+    8050
+   ],
+   "anchor": {
+    "line": 7886,
+    "words": "mirandolo, gli diffe"
+   },
+   "speaker": "The narrator, reporting the general's account",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "A general leaves a captured crucifix in a wood, dreams that it orders him to bring it to the queen, and has it fetched. Njinga takes it as God seeking her.",
+   "limit": "The narrator says he questioned the general twice. It remains one reported dream, told to show God's providence."
+  },
+  {
+   "id": "p4",
+   "label": "Orders against local rites and practices",
+   "ref": "Chapter XII",
+   "lines": [
+    8566,
+    8693
+   ],
+   "anchor": {
+    "line": 8583,
+    "words": "che nefsun’ huomo"
+   },
+   "speaker": "The narrator in Gaeta's voice; orders proclaimed by Njinga",
+   "questions": [
+    "C9.S5",
+    "C13.S6"
+   ],
+   "establishes": "The missionary reads out rules banning sacrifices, infant killing, eating human flesh, shrines and oaths, expelling ritual specialists, and sending newborns for baptism; Njinga has them proclaimed.",
+   "limit": "Some carry death or flogging. The account of the practices is the missionary's hostile one, and the passage shows what was ordered, not how far it was obeyed."
+  },
+  {
+   "id": "p5",
+   "label": "The queen answers the Portuguese terms",
+   "ref": "Chapter XVIII",
+   "lines": [
+    14478,
+    14652
+   ],
+   "anchor": {
+    "line": 14578,
+    "words": "quefto lo fò da me fpontaneamente"
+   },
+   "speaker": "The narrator, giving Njinga's reply to the Portuguese ambassador",
+   "questions": [
+    "C4.S4",
+    "C9.S5"
+   ],
+   "establishes": "Offered peace if she returns to the faith, she says she does so freely, having strayed for lack of a guide and from despair. She refuses tribute but offers an exchange of gifts.",
+   "limit": "A speech set down in polished Italian and praised by the narrator, who goes on to compare it with Zenobia's. Not a transcript."
+  },
+  {
+   "id": "p6",
+   "label": "Njinga announces a Christian marriage",
+   "ref": "Chapter XXI",
+   "lines": [
+    16326,
+    16540
+   ],
+   "anchor": {
+    "line": 16446,
+    "words": "mariti,e concubinarij"
+   },
+   "speaker": "Njinga's public speech as the narrator gives it",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Before her officers and people she renounces her former life, says she will keep one husband in Church marriage, and urges them to be baptised and marry one wife.",
+   "limit": "The narrator's version of the speech. The next lines report a Portuguese listener's amazement; how many followed her is not shown here."
+  },
+  {
+   "id": "p7",
+   "label": "Penance and Holy Week at court",
+   "ref": "Chapter XXIII",
+   "lines": [
+    17703,
+    17866
+   ],
+   "anchor": {
+    "line": 17716,
+    "words": "innanzi al Crocififlo il Segretario"
+   },
+   "speaker": "The narrator in Gaeta's voice",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "Local people scourge themselves in procession, the queen's secretary among them; a court noble, baptised as a child and over thirty years among Njinga's people after capture, confesses; the court attends Holy Week rites.",
+   "limit": "The missionary's report of his own preaching's effect."
+  },
+  {
+   "id": "p8",
+   "label": "Njinga's letter to the missionary",
+   "ref": "Chapter IX, end",
+   "lines": [
+    6719,
+    6770
+   ],
+   "anchor": {
+    "line": 6743,
+    "words": "prontifsima mi ritrouerete"
+   },
+   "speaker": "Njinga, in a letter signed as Queen Donna Anna, as the narrator gives it",
+   "questions": [
+    "C16.S5",
+    "C4.S4"
+   ],
+   "establishes": "She welcomes the missionary, says she wants to live no longer restless and far from God, has ordered materials for a church, and hopes to see her sister with him.",
+   "limit": "Her letter as printed in Gioia's Italian book, not the original. It was written while she was bargaining for her sister's release."
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf201-eusebius-church-history-life-of-constantin/the-life-of-constantine-vita-constantini",
+ "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+ "title": "Eusebius, Life of Constantine",
+ "row_ids": [
+  "npnf201_eusebius-church-history-life-of-constantine--the-life-of-constantine-vita-constantini"
+ ],
+ "work_lines": [
+  60256,
+  68123
+ ],
+ "in_brief": "Eusebius's four-book portrait of Constantine, written after the emperor died. It sets out to record what concerns his religious character, quotes many imperial letters and laws, and praises throughout. How far to trust it was disputed when this edition appeared.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Eusebius wrote it. Richardson, who revised the translation, says the authorship has been questioned but there is no real doubt of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60062,
+     "words": "authorship of Eusebius has"
+    },
+    {
+     "line": 60066,
+     "words": "there is no real doubt of the Eusebian authorship"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The work was written after Constantine's death: its preface speaks of him as still honoured even after death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60349,
+     "words": "he who was but lately visible"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Richardson dates it between 337 and 340. He reports Meyer's idea that it was perhaps written mainly in Constantine's lifetime and at his suggestion, but finds it more ingenious than probable.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60067,
+     "words": "written after the death of Constantine (337), and therefore between"
+    },
+    {
+     "line": 60068,
+     "words": "interesting hypothesis of Meyer"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "McGiffert, translator of the Church History in this volume, says the work claims to be a panegyric, a speech of praise, not a history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4891,
+     "words": "that that work pretends to be, not a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Eusebius says he will pass over most of the emperor's wars and laws and record only what concerns his religious character.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60654,
+     "words": "my intention, therefore, to pass over"
+    },
+    {
+     "line": 60662,
+     "words": "have reference to his religious"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He aims to proclaim Constantine's virtues to all whom noble examples can move to love God, as an instructive study for well-disposed minds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60626,
+     "words": "any one, it certainly is mine, to make an ample proclamation"
+    },
+    {
+     "line": 60643,
+     "words": "will afford a far from unprofitable"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Eusebius writes as an admirer who says God let him enjoy the emperor's acquaintance and society, and calls Constantine the friend of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60620,
+     "words": "vouchsafed such an emperor as all history records not"
+    },
+    {
+     "line": 60426,
+     "words": "was the friend of God"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Eusebius says Constantine himself told him of the sign of the cross, under oath, long afterwards, and that he heard him call himself a bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61196,
+     "words": "since the victorious emperor"
+    },
+    {
+     "line": 66731,
+     "words": "that he himself too was a bishop"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The work reproduces letters and edicts. Richardson puts such documents at more than a quarter of the whole at the lowest estimate, and counts them among what survives the severest criticism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60183,
+     "words": "residuum includes (1) The documents"
+    },
+    {
+     "line": 60184,
+     "words": "more than one-fourth of the whole"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Critics fault it for suppressing the death of Crispus and other discreditable facts. Richardson answers that Eusebius gave warning of his plan.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60121,
+     "words": "suppression of the facts respecting the deaths of Crispus"
+    },
+    {
+     "line": 60126,
+     "words": "As to the suppression of facts"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Its trustworthiness was disputed: Richardson reports Crivellucci calling it a historical novel, while he himself judges it without intentional falsification.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60110,
+     "words": "1888) calls it an historical novel"
+    },
+    {
+     "line": 60163,
+     "words": "without intentional falsification"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Richardson says the chapter headings are not by Eusebius but by another, probably not much later, competent hand.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60073,
+     "words": "headings of the chapters are by another"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Eusebius wrote the Life in Greek, in four books, as the title of an older English translation listed by Richardson states.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60015,
+     "words": "in four books, | Written in Greek"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the anonymous Bagster translation of 1845, revised by Ernest Cushing Richardson in 1890 from Heinichen's Greek edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60055,
+     "words": "The present edition (1890) is a revision"
+    },
+    {
+     "line": 54312,
+     "words": "In accordance with the instruction"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Richardson says the old translation's style is somewhat inflated and verbose, and that his many changes break it here and there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54320,
+     "words": "original translator, which though somewhat inflated"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Richardson accepts some supposed divine sign, but says the vision story met doubters from the beginning, that Lactantius reports a dream, and that no inscription can have been clearly seen by all.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 61208,
+     "words": "This very circumstantial account has met with doubters"
+    },
+    {
+     "line": 61221,
+     "words": "The lack of contemporary evidence"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Richardson's special prolegomena on the Life, lines 59927-60190, and the opening chapters, lines 60256-60685"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The vision of the cross and the standard",
+   "ref": "I.27-32",
+   "lines": [
+    61142,
+    61391
+   ],
+   "anchor": {
+    "line": 61196,
+    "words": "since the victorious emperor"
+   },
+   "speaker": "Eusebius, reporting what he says Constantine told him",
+   "questions": [
+    "C9.S3",
+    "C13.S3"
+   ],
+   "establishes": "Before attacking Maxentius, Constantine seeks a god to help him. He says he saw a cross of light and then Christ in a dream, had the standard made, and took Christian teachers.",
+   "limit": "Written after the emperor's death, on Constantine's sworn word given long after the event. Eusebius says that from anyone else it might have been hard to believe. Richardson notes that Lactantius describes a dream."
+  },
+  {
+   "id": "p2",
+   "label": "Constantine's letter to Alexander and Arius",
+   "ref": "II.64-72",
+   "lines": [
+    63784,
+    64031
+   ],
+   "anchor": {
+    "line": 63931,
+    "words": "Let therefore both the unguarded question"
+   },
+   "speaker": "Constantine, writing to Alexander and Arius",
+   "questions": [
+    "C2.S5",
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "Before Nicaea the emperor calls their dispute trifling and verbal, says neither side holds a new heresy, and urges them to differ privately and restore communion.",
+   "limit": "His early view as Eusebius preserves it. It shows the emperor's aim of unity, not how either side judged the question."
+  },
+  {
+   "id": "p3",
+   "label": "The emperor and the bishops at Nicaea",
+   "ref": "III.6-14",
+   "lines": [
+    64277,
+    64532
+   ],
+   "anchor": {
+    "line": 64396,
+    "words": "Now when the appointed day arrived"
+   },
+   "speaker": "Eusebius, with Constantine's opening speech",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C2.S5"
+   ],
+   "establishes": "Eusebius counts over 250 bishops. Constantine enters in splendour, urges peace, and listens and argues with each side. Eusebius says all agreed on the faith and an Easter date, and every member signed.",
+   "limit": "An admirer's picture. Socrates says five bishops would not receive the creed, and Richardson doubts the surviving signatures. These chapters give neither the creed's wording nor each side's arguments.",
+   "read_with": "Socrates, Church History I.8, on the five who refused (npnf202_socrates-sozomen-ecclesiastical-histories.xml, from line 2948)"
+  },
+  {
+   "id": "p4",
+   "label": "The letter on keeping Easter apart from the Jews",
+   "ref": "III.17-20",
+   "lines": [
+    64577,
+    64716
+   ],
+   "anchor": {
+    "line": 64612,
+    "words": "And first of all, it appeared an"
+   },
+   "speaker": "Constantine, in a letter to the churches",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "The emperor announces one Easter day for all, argues for it in harshly hostile language about Jews, and says bishops' decisions are to be regarded as showing God's will.",
+   "limit": "An emperor's circular. Its charges against Jews are polemic, not a description of them."
+  },
+  {
+   "id": "p5",
+   "label": "Temples stripped and destroyed",
+   "ref": "III.54-58",
+   "lines": [
+    65581,
+    65770
+   ],
+   "anchor": {
+    "line": 65641,
+    "words": "emperor’s next care was to kindle"
+   },
+   "speaker": "Eusebius",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "Temple doors and roofs are removed, images stripped and displayed for mockery, shrines at Aphaca and Aegae destroyed by soldiers, and a church built at Heliopolis.",
+   "limit": "A celebrating account of selected actions. The report that worshippers converted or came to laugh at their gods is Eusebius's own, from the winning side."
+  },
+  {
+   "id": "p6",
+   "label": "The edict against heretics",
+   "ref": "III.64-66",
+   "lines": [
+    66064,
+    66191
+   ],
+   "anchor": {
+    "line": 66112,
+    "words": "then, as it is no longer possible"
+   },
+   "speaker": "Constantine's edict, then Eusebius",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Named groups are forbidden to meet, even privately; their houses of prayer go to the catholic Church, other meeting places to the state. Eusebius reports book searches and many entering the Church, some feigning.",
+   "limit": "The law is the emperor's; the claim that no heretical body remained anywhere is Eusebius's praise and should not be taken as fact."
+  },
+  {
+   "id": "p7",
+   "label": "A bishop for those outside the Church",
+   "ref": "IV.24-25",
+   "lines": [
+    66725,
+    66772
+   ],
+   "anchor": {
+    "line": 66731,
+    "words": "that he himself too was a bishop"
+   },
+   "speaker": "Eusebius, quoting a remark of Constantine he says he heard",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Constantine calls himself a bishop ordained by God over what is external to the Church. Eusebius links this to laws against sacrifice, divination and gladiators, and one ordering the extermination of the Nile's priesthood.",
+   "limit": "One remark made while entertaining bishops. Its exact scope is not explained; the link to the laws is Eusebius's."
+  },
+  {
+   "id": "p8",
+   "label": "Constantine asks for baptism at the end of his life",
+   "ref": "IV.61-63",
+   "lines": [
+    67744,
+    67856
+   ],
+   "anchor": {
+    "line": 67792,
+    "words": "The time is arrived which I have long hoped for"
+   },
+   "speaker": "Eusebius, with Constantine's appeal to the bishops",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Falling ill, he seeks cleansing from past sins, receives the laying on of hands, asks bishops near Nicomedia for baptism, is baptised, and puts off the purple for white.",
+   "limit": "An admiring author's edifying account of an emperor's deathbed baptism, not evidence of common practice."
+  }
+ ]
+}

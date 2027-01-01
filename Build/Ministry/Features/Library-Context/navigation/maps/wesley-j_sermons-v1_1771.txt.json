@@ -1,0 +1,18 @@
+{"file":"wesley-j_sermons-v1_1771.txt","sha256":"026b708153f08dc9a4b130a65770fe193bb69eb68c6ffdf3e9350174885443a5","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":87080,"covered":0.965,"families":{"sermon":{"n":16,"missing":0,"resets":0,"quality":0.94,"clean":1.0,"median_words":5006,"ok":true}},"contents_lines":[[157,193],[212,227],[244,288],[296,334],[532,539],[1733,1734]]},"sections":[
+["sermon1",1,"SERMON I.[1]",490,869,4143,0,"5bc4c47dbf59"],
+["sermon2",1,"SERMON II.[2]",874,1199,3437,0,"5236c74e6137"],
+["sermon3",1,"SERMON III.[6]",1204,1665,4937,0,"42b9223021f7"],
+["sermon4",1,"SERMON IV.[15]",1670,2277,6710,0,"f0f0d68d0b7b"],
+["sermon5",1,"SERMON V. / JUSTIFICATION BY FAITH.",2282,2762,5082,0,"75a464e823b5"],
+["sermon6",1,"SERMON VI. / THE RIGHTEOUSNESS OF FAITH.",2767,3234,5006,0,"d2f66013b22d"],
+["sermon7",1,"SERMON VII. / MARK i. 15.",3239,3638,4413,0,"203939bfff37"],
+["sermon8",1,"SERMON VIII. / THE FIRST-FRUITS OF THE SPIRIT.",3643,4078,4780,0,"6382032a1f2c"],
+["sermon9",1,"SERMON IX. / THE SPIRIT OF BONDAGE AND OF ADOPTION.",4083,4620,5994,0,"fb3603ad381d"],
+["sermon10",1,"SERMON X. / THE WITNESS OF THE SPIRIT. / DISCOURSE I.",4625,5094,5139,0,"3b5ec0e7ffbc"],
+["sermon11",1,"SERMON XI. / THE WITNESS OF THE SPIRIT. / DISCOURSE II.",5099,5566,4772,0,"0902f13e18a5"],
+["sermon12",1,"SERMON XII. / THE WITNESS OF OUR OWN SPIRIT.",5571,5966,4341,0,"407edcd2d18d"],
+["sermon13",1,"SERMON XIII. / ON SIN IN BELIEVERS.",5971,6462,5153,0,"2d2004137d1c"],
+["sermon14",1,"SERMON XIV. / THE REPENTANCE OF BELIEVERS.",6467,7034,6120,0,"e0e2cb895e5e"],
+["sermon15",1,"SERMON XV.[28]",7039,7590,5934,0,"5c72f0bbc4c8"],
+["sermon16",1,"SERMON XVI. / THE MEANS OF GRACE.",7595,8525,8067,0,"88fbf0c3dfde"]
+]}

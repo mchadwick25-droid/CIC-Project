@@ -1,0 +1,19 @@
+{"file":"paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863.txt","sha256":"7188c17eabba24d996dfa08dae882b287962a2fe591b0877c86a0961eb8e3bff","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["instruction",13,13,19714]],"evidence":{"words":477684,"covered":0.69,"families":{"instruction":{"n":16,"missing":1,"resets":0,"quality":0.91,"clean":0.81,"median_words":821,"ok":true}},"contents_lines":[[672,810],[2083,2104],[3470,3546],[3593,3625],[8365,8508],[8761,8789],[8994,12488],[14816,15476],[15620,17003],[16203,18029],[17670,17708],[17747,17766],[17918,17941],[18141,18225],[18681,18879],[18935,18989],[19168,19524],[19578,19682],[19718,19958],[20285,29940]]},"sections":[
+["instruction1",1,"INSTRUCTIO PRIMA.",18063,18286,1407,0,"b13632c8bdbb"],
+["instruction2",1,"INSTRUCTIO 1I.",18287,18506,1305,0,"70e0b3626e9f"],
+["instruction3",1,"INSTRUCTIO Ill.",18509,18674,1043,0,"adb587e4fcbf"],
+["instruction4",1,"INSTRUCTIO IV. / Quod in presenti vita laborandum, ut in futura",18675,18843,1010,0,"eea938acae92"],
+["instruction5",1,"INSTRUCTIO V. / Quod prasens vita non sit dicenda vita, sed via.",18846,18931,555,0,"2b87c6b2bc5a"],
+["instruction6",1,"INSTRUCTIO VT.",18932,19028,694,0,"45905b9bc6e3"],
+["instruction7",1,"INSTRUCTIO VII. |",19030,19158,821,0,"04b9bb508641"],
+["instruction8",1,"INSTRUCTIO VIII.",19161,19273,730,0,"7ad6f5630423"],
+["instruction9",1,"INSTRUCTIO IX.",19275,19391,748,0,"19cc0c3a603c"],
+["instruction10",1,"INSTRUCTIO X.",19394,19573,1216,0,"8c25673f6f27"],
+["instruction11",1,"INSTRUCTIO XI.",19575,19713,982,0,"906d723f8223"],
+["instruction12",1,"INSTRUCTIO XII.",19714,19994,1910,0,"0f8c211b2cee"],
+["instruction14",1,"INSTRUCTIO XIV.",19995,20094,554,0,"364c39089b48"],
+["instruction15",1,"INSTRUCTIO XV.",20095,20162,455,0,"67a9ccf9454f"],
+["instruction16",1,"INSTRUCTIO XVI.",20163,20221,375,0,"1b4694a48f5b"],
+["instruction17",1,"INSTRUCTIO XVII.",20222,77487,315693,4,"4c15f34cf259"],
+["appendix",1,"APPENDIX.",77490,86525,47594,1,"38e3fcd68e96"]
+]}

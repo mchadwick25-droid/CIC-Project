@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-aquinas-opera-omnia-t6-summa-theologiae-lat/thomas-aquinas-opera-omnia-leonine-edition-tomus-6-summa-the",
+ "file": "thomas-aquinas_opera-omnia-t6-summa-theologiae-lat_leonine1891.txt",
+ "title": "Thomas Aquinas, Summa of Theology, first half of the Second Part, questions 1-70 (Leonine edition, volume 6)",
+ "row_ids": [
+  "thomas-aquinas_opera-omnia-t6-summa-theologiae-lat_leonine1891--thomas-aquinas-opera-omnia-leonine-edition-tomus-6-summa-theolog"
+ ],
+ "work_lines": [
+  410,
+  78435
+ ],
+ "in_brief": "Thomas Aquinas's Latin textbook of theology on man as a free agent. This volume covers questions 1 to 70 of the first half of the Second Part. The scan also holds Cajetan's commentary.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editors report that a thirteenth-century Vatican manuscript of this part names Brother Thomas of Aquino of the Order of Preachers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "Vaticanus ioi55, saec. xiii"
+    },
+    {
+     "line": 117,
+     "words": "Incipiunt capitula primae partis secundi libri summae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The Prologue to the whole work, printed in volume four, says it is meant to suit the instruction of beginners.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 870,
+     "words": "gruit ad eruditionem incipientium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "That Prologue says novices are hindered by too many useless questions, poor teaching order, and wearying repetition in other writings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 880,
+     "words": "tiplicationem ' inutilium quaestionum"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 883,
+     "words": "tur secundum ordinem disciplinae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "An article asks a question, states objections, gives a contrary authority, answers in the author's own voice, and replies to the objections.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8721,
+     "words": "non requirantur aliqua opera hominis"
+    },
+    {
+     "line": 8746,
+     "words": "Sed contra est quod dicitur loan."
+    },
+    {
+     "line": 8750,
+     "words": "Respondeo dicendum quod rectitudo voluntatis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The opening objections are positions to be answered. The author's own view follows \"Respondeo dicendum\" and in the replies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17167,
+     "words": "homo ex necessitate eligat"
+    },
+    {
+     "line": 17205,
+     "words": "Respondeo dicendum quod homo non ex ne-"
+    },
+    {
+     "line": 17260,
+     "words": "Ad primum er,go dicendum quod non semper"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "This part opens from a saying of John Damascene on man as God's image, and draws on Augustine, Aristotle and Scripture in the articles sampled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "sicut Damascenus dicit"
+    },
+    {
+     "line": 3814,
+     "words": "Augustinus dicit, XIX de"
+    },
+    {
+     "line": 3826,
+     "words": "Beatus populus cuius Dominus"
+    },
+    {
+     "line": 17209,
+     "words": "secundum Philosophum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "consideremus de eius imagine, idest de homine"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is volume six of the Leonine edition, Rome 1891, holding the first half of the Second Part, questions 1 to 70, with Cajetan's commentary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "TOMUS SEXTUS"
+    },
+    {
+     "line": 69,
+     "words": "A QUAESTIONE I AD QUAESTIONEM LXX"
+    },
+    {
+     "line": 93,
+     "words": "PROPAGANDA FIDE MDCCCXCI"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editors list eleven Vatican manuscripts of the thirteenth to fifteenth centuries, and a Venice edition of 1478, as witnesses used for this volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "inservierunt sequentes codices Bibliothecae Apostolicae"
+    },
+    {
+     "line": 182,
+     "words": "editionem antiquam adhibuimus"
+    },
+    {
+     "line": 185,
+     "words": "Impressa Venetiis per Fran"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editors say Cajetan finished his commentary on this part on 29 December 1511. They relied chiefly on the Venice edition of 1514, which they hold to be the first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "expositionem Primae Secundae Partis die 29 Decembris"
+    },
+    {
+     "line": 196,
+     "words": "Georgium Arrivabenum absoluta fuit anno i5i4"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held scan mixes Cajetan's preface and commentary, manuscript variants and index pages with Thomas's text. Check that a sentence is Thomas's before quoting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "IN COMMENTARIOS IN PRIMAM SECUNDAE DIVI THOMAE AQUINATIS"
+    },
+    {
+     "line": 443,
+     "words": "Commentaria Cardinalis Caietani"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "The Prologue to this part says it considers man, God's image, as the source of his own works, with free choice and power over them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 432,
+     "words": "quasi liberum arbitrium habens et"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "For their method the editors refer back to volume four's preface. There they say the author's own copy is lost and that they mostly kept the common printed reading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 203,
+     "words": "Ceterum in recensione tum textus sancti Thomae"
+    },
+    {
+     "line": 425,
+     "words": "postquam excidit codex",
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt"
+    },
+    {
+     "line": 478,
+     "words": "communiter receptam, ubique fere retinuimus",
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "title pages and editors' preface, lines 1-240; Prologue, lines 410-470 (manuscript and commentary dates only)"
+  },
+  {
+   "field": "place",
+   "looked_in": "editors' preface, lines 104-240; Prologue, lines 410-470"
+  },
+  {
+   "field": "uncertainty",
+   "looked_in": "editors' preface, lines 104-240 (it refers back to volume four's preface for its method)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Can any created good be a person's happiness?",
+   "ref": "Prima secundae, q. 2, a. 8",
+   "lines": [
+    3760,
+    3905
+   ],
+   "anchor": {
+    "line": 3760,
+    "words": "UTRUM BEATITUDO HOMINIS CONSISTAT IN ALIQUO BONO CREATO"
+   },
+   "speaker": "The author; the three opening objections are answered",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "He argues that no created good can satisfy the human will, so that human happiness lies in God alone.",
+   "limit": "A theologian's argument about the last end; it is not a description of how happy people felt."
+  },
+  {
+   "id": "p2",
+   "label": "Can anyone be happy in this life?",
+   "ref": "Prima secundae, q. 5, a. 3",
+   "lines": [
+    7942,
+    8066
+   ],
+   "anchor": {
+    "line": 7942,
+    "words": "UTRUM ALIQUIS IN HAG VITA POSSIT ESSE BEATUS"
+   },
+   "speaker": "The author; the three opening objections are answered",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "He grants some share of happiness now, but denies that perfect happiness is possible in this life with its evils, loss and death.",
+   "limit": "His theological account of happiness, drawing on Augustine; not a report of anyone's experience."
+  },
+  {
+   "id": "p3",
+   "label": "Are good works needed to reach happiness?",
+   "ref": "Prima secundae, q. 5, a. 7",
+   "lines": [
+    8714,
+    8850
+   ],
+   "anchor": {
+    "line": 8714,
+    "words": "UTRUM REQUIRANTUR ALIQUA OPERA BONA AD HOC QUOD HOMO"
+   },
+   "speaker": "The author; the three opening objections are answered",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He holds God's wisdom orders that humans reach happiness through meritorious acts, not for lack of divine power; baptised infants have Christ's merit.",
+   "limit": "Read with his account of grace elsewhere; reply three says justifying grace is not given for earlier works."
+  },
+  {
+   "id": "p4",
+   "label": "Does a person choose freely or by necessity?",
+   "ref": "Prima secundae, q. 13, a. 6",
+   "lines": [
+    17167,
+    17282
+   ],
+   "anchor": {
+    "line": 17167,
+    "words": "UTRUM HOMO EX NECESSITATE ELIGAT, VEL LIBERE"
+   },
+   "speaker": "The author; the three opening objections are answered",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "He argues choice is free, because reason can see each particular good as good or lacking, though no one can will not to be happy.",
+   "limit": "An account of natural choosing, argued from reason and will; for grace and predestination read his other questions."
+  },
+  {
+   "id": "p5",
+   "label": "Must a person follow a mistaken conscience?",
+   "ref": "Prima secundae, q. 19, a. 5",
+   "lines": [
+    24123,
+    24317
+   ],
+   "anchor": {
+    "line": 24123,
+    "words": "UTRUM VOLUNTAS DISCORDANS A RATIONE ERRANTE, SIT MALA"
+   },
+   "speaker": "The author; he reports others' distinction and rejects it",
+   "questions": [],
+   "establishes": "He holds that a will going against reason, even mistaken reason, is always bad, and rejects the view that mistaken reason binds only in indifferent matters.",
+   "limit": "Only whether going against conscience is wrong; whether following a mistaken one is good is the next article.",
+   "read_with": "Prima secundae, q. 19, a. 6"
+  },
+  {
+   "id": "p6",
+   "label": "Remedies for sorrow: tears, friends, thought, sleep and baths",
+   "ref": "Prima secundae, q. 38, aa. 2-5",
+   "lines": [
+    43065,
+    43485
+   ],
+   "anchor": {
+    "line": 43065,
+    "words": "UTRUM DOLOR VEL TRISTITIA MITIGETUR PER FLETUM"
+   },
+   "speaker": "The author; the opening objections are answered",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "He argues that weeping, a friend's compassion, contemplating truth, and sleep and bathing can each ease sorrow or pain.",
+   "limit": "A scholastic account of sorrow, resting on Aristotle, Augustine and medieval ideas of the body. He treats sorrow in general; it is not medical advice."
+  },
+  {
+   "id": "p7",
+   "label": "Can there be moral virtue without charity?",
+   "ref": "Prima secundae, q. 65, a. 2",
+   "lines": [
+    71029,
+    71178
+   ],
+   "anchor": {
+    "line": 71029,
+    "words": "UTRUM VIRTUTES MORALES POSSINT ESSE SINE CARITATE"
+   },
+   "speaker": "The author; the opening arguments are answered",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "He holds that acquired virtues can exist without charity, as in many pagans, but are virtues only in a qualified sense; infused virtues, which need charity, are complete and virtues without qualification.",
+   "limit": "His distinction between acquired and infused virtue; it does not settle whether pagans can be saved."
+  }
+ ]
+}

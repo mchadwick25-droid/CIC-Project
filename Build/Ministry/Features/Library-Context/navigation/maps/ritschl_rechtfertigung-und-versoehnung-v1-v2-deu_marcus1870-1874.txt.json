@@ -1,0 +1,18 @@
+{"file":"ritschl_rechtfertigung-und-versoehnung-v1-v2-deu_marcus1870-1874.txt","sha256":"41e6583065de0ef6afe717a386d594890c49483d1ed4478edec6d70b4f508fbe","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":364248,"covered":0.976,"families":{"chapter":{"n":15,"missing":0,"resets":1,"quality":0.94,"clean":0.87,"median_words":23564,"ok":true}},"contents_lines":[[152,485],[198,326],[202,391],[354,384],[14673,14683],[21169,21173],[29898,30062]]},"sections":[
+["introduction",1,"Einleitung.",182,1465,8410,1,"c84255ccd8a0"],
+["chapter1",1,"Erſtes Capitel.",1468,2342,6931,0,"ce7570e4c2f1"],
+["chapter2",1,"Zweites Capitel.",2345,3768,11244,0,"1fb09cc20b2d"],
+["chapter3",1,"Drittes Capitel. / Der Gedanke der Bechtfertigung im Mittelalter.",3774,6170,18398,0,"4eb6f1b0e989"],
+["chapter4",1,"Viertes Kapitel.",6173,9863,28439,0,"2aa256308ac4"],
+["chapter5",1,"Fünftes Kapitel.",9866,11750,14186,0,"a5cf4a668f5e"],
+["chapter6",1,"Sechſtes Capitel.",11753,16043,32890,0,"b75b80d8cb2d"],
+["chapter7",1,"Siebentes Capitel,",16046,19258,24645,0,"4f012df455f3"],
+["chapter8",1,"Achtes Kapitel.",19261,21859,19953,0,"f173c60bdd30"],
+["chapter9",1,"Nenntes Kapitel.",21862,25372,27248,0,"ded0b84e57f6"],
+["chapter10",1,"Zehntes Kapitel.",25375,28509,24215,0,"e74c2584d9f4"],
+["chapter11",1,"Elites Capitel.",28512,31259,19407,0,"3a8c0dfb4c61"],
+["chapter1~2",1,"Erſtes Capitel. / Die Seziehungen der Sündenvergebung in dem Gedankenkreiſe Jeſu.",31262,34135,22913,0,"2871751894a9"],
+["chapter2~2",1,"Zweites Capitel.",34138,37150,24511,0,"46ed779c32b1"],
+["chapter3~2",1,"Drittes Kapitel.",37153,41836,37537,0,"841ae9de3652"],
+["chapter4~2",1,"Viertes Kapitel.",41839,47176,42864,0,"a3c9c97c927e"]
+]}

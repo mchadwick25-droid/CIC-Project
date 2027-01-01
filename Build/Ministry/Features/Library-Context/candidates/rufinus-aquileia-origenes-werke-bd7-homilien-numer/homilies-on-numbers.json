@@ -1,0 +1,478 @@
+{
+ "schema_version": 1,
+ "work_key": "rufinus-aquileia-origenes-werke-bd7-homilien-numer/homilies-on-numbers",
+ "file": "rufinus-aquileia_origenes-werke-bd7-homilien-numeri_baehrens1921.txt",
+ "title": "Origen's Homilies on Numbers, in Rufinus's Latin",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--homilies-on-numbers",
+  "rufinus-aquileia_origenes-werke-bd7-homilien-numeri_baehrens1921--homilies-on-numbers"
+ ],
+ "work_lines": [
+  2503,
+  24636
+ ],
+ "in_brief": "Twenty-eight homilies on Numbers, presented as Origen's and held in Rufinus's Latin. The preacher reads the book spiritually before a mixed assembly. Rufinus says he gathered homilies and Excerpts into one order, so a passage's original form needs care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is presented as Origen's. Rufinus speaks of old Adamantius's words on the law of Moses, and a manuscript subscription names Adamantius, also called Origen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2422,
+     "words": "si qua sint Adamantii"
+    },
+    {
+     "line": 459,
+     "words": "Adamantii ex dietionibus qui et Origenis in Numeros"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "They are preached homilies, and a manuscript subscription counts twenty-eight. The speaker turns to a lesson that has just been read aloud.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 460,
+     "words": "tractatuum oratiunculac 28"
+    },
+    {
+     "line": 22682,
+     "words": "Nune iam ad lectionis ıpsins, quae recitata est"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Rufinus says he gathered what he found on Numbers, homilies and also so-called Excerpts, into one order. On his own account, then, the series does not come from sermons alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2436,
+     "words": "quaecumque in Numerorum"
+    },
+    {
+     "line": 2437,
+     "words": "sive homiletico stilo, sive etiam ex his, quae Excerpta"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Baehrens says Rufinus translated the Numbers homilies shortly before his death, about 410. A manuscript subscription says they were translated in Sicily, at Syracuse.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1585,
+     "words": "Die Numerihomilien übersetzte Rufin laut der Praefatio kurz vor seinem"
+    },
+    {
+     "line": 317,
+     "words": "translatae in Sieilia apud Syracusas"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The text here is Rufinus's Latin of a Greek author. Baehrens finds only homily 1,1 overlapping Procopius's Greek, and says other Greek fragments are hard to assign to homily or commentary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1078,
+     "words": "Die Griechischen Fragmente."
+    },
+    {
+     "line": 1081,
+     "words": "welche einem etwaigen Kommentar"
+    },
+    {
+     "line": 1084,
+     "words": "hom. 1, 1 gibt es zwischen"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preacher addresses a mixed assembly. He speaks of catechumens among the hearers, and counts himself among those who hear God's word and need correction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3442,
+     "words": "De quibusdam dieo catechumenis"
+    },
+    {
+     "line": 3456,
+     "words": "ad correptionem mei ipsius loquor"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "One sermon implies no public persecution was then under way: the devil, it says, does not wish to stir up pagan persecutions against Christians. This does not fix a year.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8224,
+     "words": "ideo etiam diabolus"
+    },
+    {
+     "line": 8225,
+     "words": "non vult nobis publieas gentilium persecutiones movere"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Huet put these homilies after Origen turned sixty. A later annotator in the same volume disagrees: Rufinus mixed homilies with notes, so no certain date can be given.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 11494,
+     "words": "Huetii sententia, illas omnes esse ex earum numero"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 11499,
+     "words": "sed id non certo eruitur"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 7227,
+     "words": "neutrius operis tempus certo jam assignari queat"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "On Homily 11,2, where the preacher speaks of Cornelius and the church of Caesarea, Baehrens notes that this homily was therefore preached in Caesarea.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8876,
+     "words": "Caesariensis ecelesiae cum his"
+    },
+    {
+     "line": 8971,
+     "words": "die Homilie wurde also in Caesarea gehalten"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The preacher reads Numbers spiritually, following Paul that the law is spiritual, and says the soul gains from what a plain historical reading leaves useless.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2598,
+     "words": "Sı vero sequentes Pauli sententiam"
+    },
+    {
+     "line": 2599,
+     "words": "legem spiritalem esse"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Baehrens holds that the Numbers manuscripts go back to a lost copy made before 543, the year Caesarius of Arles died, and that this copy already carried insertions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1048,
+     "words": "Schon vor 543"
+    },
+    {
+     "line": 926,
+     "words": "Interpolationen, welche schon im Archetypus gestanden haben"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Baehrens finds many Bible quotations in the manuscripts altered to match the Vulgate. The wording of a verse in one copy may therefore be a copyist's, not Rufinus's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 957,
+     "words": "Sehr groß ist auch hier die Zahl der nach der Vulgata"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Huet notes that Jerome mentions Origen speaking on the priestly blessings, which Huet does not find in Rufinus's collection. He suggests that Rufinus cut material or that some homilies were already lost.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 6278,
+     "words": "Hieronymus in interpretatione. duodecimae Origenis in"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 6286,
+     "words": "pro consuetudine sua decurtavit et interpolavit Rufinus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Baehrens reports that Caesarius of Arles drew on the larger half of the eighth homily, and names Hrabanus Maurus's commentary as another indirect witness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1038,
+     "words": "Eine indirekte‘ Überlieferung bietet aulier Hrabanus"
+    },
+    {
+     "line": 1039,
+     "words": "Hälfte der 8. Homilie auch Caesarius v. Arelate"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is W. A. Baehrens's edition of Rufinus's Latin, signed at Halle in March 1921, with a German introduction and notes. He reports that lost books and social conditions hampered the work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2151,
+     "words": "Halle (Saale) März 1921"
+    },
+    {
+     "line": 2135,
+     "words": "durch den Verlust größerer Teile meiner Bibliothek"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held file is a raw scan. Notes and line numbers run into the Latin, letters are misread, and some homily numbers are wrong: Homily 3 is headed II. Check quotations against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14691,
+     "words": "donee evumedat-praedam"
+    },
+    {
+     "line": 3383,
+     "words": "HOMILIA II. De eo quod seriptum est"
+    },
+    {
+     "line": 3493,
+     "words": "in Nunıeros Homilia III, 1"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the other homilies were preached: Baehrens's introduction, lines 170-2200, and the homily passages cited here"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Introduction, lines 170-2200; openings of homilies 1, 2, 9, 12 and 27, for why this series was preached beyond the lesson read"
+  },
+  {
+   "field": "date",
+   "looked_in": "a settled year of preaching: Baehrens's introduction, lines 170-2200, and Huet with his annotators in Lommatzsch's volume, lines 6225-6330, 7195-7232 and 11455-11700"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Washed, but not all given the Spirit",
+   "ref": "Homily 3, 1",
+   "lines": [
+    3386,
+    3458
+   ],
+   "anchor": {
+    "line": 3444,
+    "words": "neque omnes, qui loti"
+   },
+   "speaker": "Origen (Rufinus's Latin)",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "The preacher warns that water washing does not by itself bring the Holy Spirit. He sets Cornelius, a catechumen given the Spirit, against Simon, baptised in hypocrisy.",
+   "limit": "One preacher's warning to his hearers, himself included. It is not a rule about rites. The page is partly damaged in the scan, which misnumbers this homily as II."
+  },
+  {
+   "id": "p2",
+   "label": "Customs kept without knowing why",
+   "ref": "Homily 5, 1",
+   "lines": [
+    4306,
+    4506
+   ],
+   "anchor": {
+    "line": 4483,
+    "words": "genua flectimus orantes"
+   },
+   "speaker": "Origen (Rufinus's Latin)",
+   "questions": [
+    "C7.S4",
+    "C7.S8"
+   ],
+   "establishes": "He names kneeling, praying toward the east, and the rites of Eucharist and baptism as things received and carried out, though few can give their reasons.",
+   "limit": "His illustration for the covered holy things of Numbers. In the figure of Aaron, the great high priest and his sons hand them on, and some among the hearers may understand them."
+  },
+  {
+   "id": "p3",
+   "label": "Why heretics' arguments can be useful",
+   "ref": "Homily 9, 1",
+   "lines": [
+    6764,
+    6938
+   ],
+   "anchor": {
+    "line": 6918,
+    "words": "Mom sı doctrina"
+   },
+   "speaker": "Origen (Rufinus's Latin)",
+   "questions": [
+    "C6.S5",
+    "C11.S7"
+   ],
+   "establishes": "Korah's censers stand for Scripture used wrongly by heretics. Church leaders, he says, would destroy such writings whole; God keeps the Scripture inside them. Set beside error, the church's faith shines more clearly.",
+   "limit": "A figurative reading by one teacher. Marcion and Basilides appear as examples. What church leaders would do is his supposition, not a report of a case."
+  },
+  {
+   "id": "p4",
+   "label": "Holy people's sins, and the martyrs",
+   "ref": "Homily 10, 1-2",
+   "lines": [
+    7888,
+    8242
+   ],
+   "anchor": {
+    "line": 8213,
+    "words": "ex quo martyres non fiunt"
+   },
+   "speaker": "Origen (Rufinus's Latin)",
+   "questions": [
+    "C13.S5",
+    "C9.S2",
+    "C7.S5"
+   ],
+   "establishes": "Saints still sin and seek a priest. Jesus, with the apostles and martyrs, takes away sins; the preacher fears that without new martyrs sins may not be forgiven, yet thinks some present are ready.",
+   "limit": "One preacher's reading of Numbers 18. He argues firmly that holy people still sin, but the thought that forgiveness may fail without martyrs is voiced as a fear ('vereor')."
+  },
+  {
+   "id": "p5",
+   "label": "Drinking the blood of Christ",
+   "ref": "Homily 16, 9",
+   "lines": [
+    14691,
+    14777
+   ],
+   "anchor": {
+    "line": 14754,
+    "words": "sed et cum sermones eins recipimus"
+   },
+   "speaker": "Origen (Rufinus's Latin)",
+   "questions": [
+    "C7.S2",
+    "C5.S2b"
+   ],
+   "establishes": "He refuses the bare letter of Balaam's words about drinking blood. Christ's blood is drunk in the sacramental rites and also in receiving his words, and the apostles' words too.",
+   "limit": "One sermon's figurative reading. It names both the rite and the word, so it should not be used to set one against the other."
+  },
+  {
+   "id": "p6",
+   "label": "Choosing a successor to lead",
+   "ref": "Homily 22, 4",
+   "lines": [
+    19047,
+    19137
+   ],
+   "anchor": {
+    "line": 19051,
+    "words": "Sed discant ecelesiarum prineipes"
+   },
+   "speaker": "Origen (Rufinus's Latin)",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "From Moses asking God for a leader, he says church leaders should not hand on office to kin or by will, but leave the choice to God's judgment through prayer.",
+   "limit": "An exhortation, which also warns about crowds swayed by shouting or payment. It shows what one preacher urged, not how appointments were in fact made."
+  },
+  {
+   "id": "p7",
+   "label": "Unceasing prayer, continence and the Christian Sabbath",
+   "ref": "Homily 23, 3-4",
+   "lines": [
+    19464,
+    19645
+   ],
+   "anchor": {
+    "line": 19558,
+    "words": "ad ecclesiam convenias"
+   },
+   "speaker": "Origen (Rufinus's Latin)",
+   "questions": [
+    "C7.S6",
+    "C8.S5"
+   ],
+   "establishes": "The unbroken sacrifice is unceasing prayer and righteousness, which only the continent can fully offer. Christian Sabbath means leaving worldly work, coming to church and looking to judgment. The true Sabbath is still to come.",
+   "limit": "His own view; he hedges the point about marriage, saying he fears to grieve some. It shows an ideal urged on hearers, not common practice."
+  },
+  {
+   "id": "p8",
+   "label": "The forty-two halting places",
+   "ref": "Homily 27, 1-2 and the opening of 3",
+   "lines": [
+    22465,
+    22800
+   ],
+   "anchor": {
+    "line": 22704,
+    "words": "duplieiter diximus videri posse"
+   },
+   "speaker": "Origen (Rufinus's Latin)",
+   "questions": [
+    "C3.S5",
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Different souls need different food from Scripture, even hard books. The wilderness stages show both leaving pagan life for God's law and the soul's journey after it leaves the body.",
+   "limit": "A figurative scheme from one preacher. What the soul gains at each stage after death, he says, Christ alone knows."
+  }
+ ]
+}

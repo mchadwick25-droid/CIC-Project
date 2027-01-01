@@ -1,0 +1,358 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/revelation-of-esdras",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Revelation (Apocalypse) of Esdras",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--revelation-of-esdras"
+ ],
+ "work_lines": [
+  54706,
+  55019
+ ],
+ "in_brief": "A Christian vision book in the name of Esdras. He argues with God for sinners, sees the punishments below and the Antichrist, and at last gives up his soul. The notice reports a late Greek manuscript, hard to read and corrupt in its earlier part. No date of composition was found.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book speaks as Esdras, yet names Paul, John and the Son of God. So a later Christian wrote in the ancient prophet's name.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54711,
+     "words": "Word and Revelation of Esdras, the Holy"
+    },
+    {
+     "line": 54749,
+     "words": "have thee like Paul and John"
+    },
+    {
+     "line": 54966,
+     "words": "Then He says to His only begotten Son"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "An apocalypse: fasting, visits to heaven and the lower regions, questions to angels and to God, then the seer's death.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54727,
+     "words": "And I saw the mysteries of God and His angels"
+    },
+    {
+     "line": 54844,
+     "words": "Lord, to see also the under parts of Tartarus"
+    },
+    {
+     "line": 55012,
+     "words": "And immediately he gave up his precious"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The speaker pleads for the race of the Christians and for sinners, pressing God with the Scriptures and his mercy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54728,
+     "words": "I wish to plead before God about the race of the"
+    },
+    {
+     "line": 54793,
+     "words": "Scriptures, my Father, who hast measured out Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The introductory notice calls it a weak imitation of the apocryphal fourth book of Esdras, and a different work from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36472,
+     "words": "This book is a weak imitation of the apocryphal"
+    },
+    {
+     "line": 36476,
+     "words": "it was then seen that it was a different"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Alexander Walker's translation. The notice says Tischendorf's Greek text of this apocalypse is edited for the first time, though Dr Hase had already published portions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker"
+    },
+    {
+     "line": 36443,
+     "words": "Of these, the Greek text of the"
+    },
+    {
+     "line": 36444,
+     "words": "first three is edited for the first time"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 36475,
+     "words": "Portions of it were published by Dr. Hase"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The text translated here is a Greek one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36443,
+     "words": "Of these, the Greek text of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The notice reports a manuscript of about the fifteenth century, very hard to read in the earlier parts, and calls that part of the text very corrupt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36450,
+     "words": "of them, especially the earlier portion of the Apocalypse of Esdras"
+    },
+    {
+     "line": 36477,
+     "words": "The ms. is of about the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Footnotes mark places where words were supplied by the editor or are missing, so single phrases from damaged lines should not carry weight.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54760,
+     "words": "supplies this clause from conjecture"
+    },
+    {
+     "line": 54893,
+     "words": "wanting here in the text"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The man in chains who says he is the Son of God is the figure inscribed Antichrist, not Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54872,
+     "words": "This is he who said, I am the Son of God"
+    },
+    {
+     "line": 54879,
+     "words": "and in his face an inscription"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The book asks heaven's blessing on those who copy and keep it and remember Esdras, and threatens those who do not believe it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55003,
+     "words": "give to all who"
+    },
+    {
+     "line": 55009,
+     "words": "And as many as have not believed this book shall be"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the work, lines 54706-55019, and the translator's notice, lines 36439-36480: only the manuscript's age was found"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the work, lines 54706-55019, and the translator's notice"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the work, lines 54706-55019, and the translator's notice"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pleading for sinners before the judgment",
+   "ref": "Opening",
+   "lines": [
+    54713,
+    54771
+   ],
+   "anchor": {
+    "line": 54744,
+    "words": "But have mercy on the"
+   },
+   "speaker": "Esdras and God, with angels",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C2.S2"
+   ],
+   "establishes": "Esdras asks mercy for sinners in Gehenna. God says he does not see how he can have mercy on them, and Esdras calls their judgment endless and the flame unquenchable.",
+   "limit": "One vision book's dramatised argument, from the part of the text the notice calls very corrupt. Esdras's complaints are his, not a church's ruling."
+  },
+  {
+   "id": "p2",
+   "label": "Adam, Eve and why sinners exist",
+   "ref": "Argument over Adam",
+   "lines": [
+    54771,
+    54800
+   ],
+   "anchor": {
+    "line": 54786,
+    "words": "whom Thou wilt Thou savest, and"
+   },
+   "speaker": "Esdras and God",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "God says he made both righteous and sinner, and that Adam disobeyed. Esdras asks how Adam was deceived under angels' guard, blames the gift of Eve, and says God saves and destroys whom he will.",
+   "limit": "The questions are left open in a dialogue with corrupt lines; it shows the struggle more than a worked-out doctrine."
+  },
+  {
+   "id": "p3",
+   "label": "The day of judgment and signs of the end",
+   "ref": "Questions on the consummation",
+   "lines": [
+    54800,
+    54837
+   ],
+   "anchor": {
+    "line": 54830,
+    "words": "and when you see that brother gives up brother to"
+   },
+   "speaker": "Esdras and God",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "God says no one will know the great day; he has told Esdras the day, but not the hour. The end nears when families betray each other, nations war and the adversary leaves Tartarus.",
+   "limit": "An undated work reusing Gospel sayings; it is one imagined answer, not evidence of when anyone expected the end."
+  },
+  {
+   "id": "p4",
+   "label": "Down into Tartarus and the sight of Antichrist",
+   "ref": "First descent",
+   "lines": [
+    54843,
+    54898
+   ],
+   "anchor": {
+    "line": 54870,
+    "words": "And they took me away to the north"
+   },
+   "speaker": "Esdras, angels and God",
+   "questions": [
+    "C3.S1",
+    "C3.S8"
+   ],
+   "establishes": "Esdras sees Herod and other sinners punished, then the Antichrist in chains. God foretells the trumpet, the raising of the dead and the burning of heaven and earth.",
+   "limit": "Vivid imagery from one vision book. It does not show how widely such pictures were preached."
+  },
+  {
+   "id": "p5",
+   "label": "More punishments, the unborn child, and paradise",
+   "ref": "Second vision",
+   "lines": [
+    54899,
+    54941
+   ],
+   "anchor": {
+    "line": 54930,
+    "words": "judgments and paradise.  And the angels took me"
+   },
+   "speaker": "Esdras, angels and God",
+   "questions": [
+    "C3.S1",
+    "C3.S6",
+    "C8.S5"
+   ],
+   "establishes": "A woman who grudged her milk and threw her infants into rivers is punished; God says the unborn child receives life in the sixth month; paradise holds Enoch, Moses, Peter, Paul and all the righteous.",
+   "limit": "A visionary's scenes; the account of the child's growth includes an odd phrase, which a note marks as standing so in the text."
+  },
+  {
+   "id": "p6",
+   "label": "Esdras resists death, and God answers",
+   "ref": "Death of the prophet",
+   "lines": [
+    54945,
+    54993
+   ],
+   "anchor": {
+    "line": 54989,
+    "words": "from me—that is to say, the soul—goes to heaven"
+   },
+   "speaker": "Esdras, angels and God",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "God tells Esdras not to fear death: the soul goes to heaven and the body to the earth, and God himself endured the cross.",
+   "limit": "Words the book gives to God to comfort its hero; one note says a word is missing in the manuscript."
+  },
+  {
+   "id": "p7",
+   "label": "Final prayer, burial and the holy body",
+   "ref": "Ending",
+   "lines": [
+    54993,
+    55019
+   ],
+   "anchor": {
+    "line": 55015,
+    "words": "psalms; and his precious and sacred body dispenses strength"
+   },
+   "speaker": "Esdras, a heavenly voice and the narrator",
+   "questions": [
+    "C13.S5",
+    "C12.S5"
+   ],
+   "establishes": "Esdras is buried with incense and psalms, and his body is said to give strength of soul and body to those who come to him.",
+   "limit": "The book's own claim about one holy body; it shows the hope in relics, not any particular shrine."
+  }
+ ]
+}

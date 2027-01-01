@@ -1,0 +1,15 @@
+{"file":"meyer-jacob_church-and-state-in-massachusetts-1740-1833_1930.txt","sha256":"79d49d2cf0d0c1e6de403ae3db49d5015c9461d47ea7673d89ce8000976e69ad","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":83311,"covered":0.893,"families":{"chapter":{"n":9,"missing":0,"resets":0,"quality":0.99,"clean":1.0,"median_words":7936,"ok":true}},"contents_lines":[[100,128],[1612,1620]]},"sections":[
+["contents",1,"CONTENTS",95,147,216,1,"4b4f199e6396"],
+["preface",1,"PREFACE",150,236,575,1,"c3be4e25d3fc"],
+["chapter1",1,"CHAPTER I / INTRODUCTION",239,1720,9281,0,"c6e965e85ba6"],
+["chapter2",1,"CHAPTER II / “SEPARATES,” “SEPARATE-BAPTISTS,” AND / BAPTISTS FROM 1750 TO 1774",1723,3475,11703,0,"32751092324b"],
+["chapter3",1,"CHAPTER III / THE ANGLICAN CHURCH IN MASSACHU- / SETTS BEFORE THE REVOLUTION",3478,4505,6880,0,"4fce90576020"],
+["chapter4",1,"CHAPTER IV / REVOLUTION AND REORGANIZATION IN / MASSACHUSETTS",4508,6629,13793,0,"3b4d1b21e891"],
+["chapter5",1,"CHAPTER V / RELIGION, LAW, AND POLITICS FROM",6632,7885,8194,0,"6aea8bd17711"],
+["chapter6",1,"CHAPTER VI / SCHISM IN THE CONGREGATIONAL / CHURCH. UNITARIANS VERSUS / TRINITARIANS",7888,9054,7679,0,"e49f9f4fdf6e"],
+["chapter7",1,"CHAPTER VII / CHURCH AND STATE RELATIONS AS AN / ISSUE IN THE CONSTITUTIONAL / CONVENTION OF 1820-1821",9057,9839,5149,0,"7300d5852954"],
+["chapter8",1,"CHAPTER VIII / THE FINAL ATTACK ON THE ESTABLISH- / MENT AND THE AMENDMENT OF 1833",9842,10814,5995,0,"31b4225d30e2"],
+["chapter9",1,"CHAPTER IX / SUMMARY AND CONCLUSIONS",10817,11701,5696,0,"21ad5d19ccb9"],
+["bibliography",1,"BIBLIOGRAPHY",11704,12871,4346,1,"905f1cf8b594"],
+["index",1,"INDEX",12874,13852,3686,1,"e33c329ce636"]
+]}

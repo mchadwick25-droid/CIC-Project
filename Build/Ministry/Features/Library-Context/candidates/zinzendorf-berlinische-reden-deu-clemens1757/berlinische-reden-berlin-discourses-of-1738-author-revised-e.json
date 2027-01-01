@@ -1,0 +1,466 @@
+{
+ "schema_version": 1,
+ "work_key": "zinzendorf-berlinische-reden-deu-clemens1757/berlinische-reden-berlin-discourses-of-1738-author-revised-e",
+ "file": "zinzendorf_berlinische-reden-deu_clemens1757.txt",
+ "title": "Berlin Discourses of 1738 (Zinzendorf; German edition revised by the author, dated 1757)",
+ "row_ids": [
+  "zinzendorf_berlinische-reden-deu_clemens1757--berlinische-reden-berlin-discourses-of-1738-author-revised"
+ ],
+ "work_lines": [
+  40,
+  9827
+ ],
+ "in_brief": "Sixteen German discourses on the second article of the Creed, given at Berlin in 1738 and printed here from a copy the speaker revised. A closing note dated 1758 says the revision differs plainly from earlier editions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page calls these the Berlin discourses of the Ordinarius of the Brethren, printed by Gottfried Clemens from the full copy the speaker revised in his own hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "OR DIN ARI I"
+    },
+    {
+     "line": 53,
+     "words": "eigenhändig revidirten Exemplar,"
+    },
+    {
+     "line": 56,
+     "words": "Gottfried Clemens,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1740 English translation of these discourses names the preacher as Count Zinzendorf.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zinzendorf_sixteen-discourses-redemption-berlin_1740.txt",
+     "line": 85,
+     "words": "By the Right Reverend and moſt Illuſtrious Count ZINZENDORE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The speaker's preface is signed at Marienborn, 26 August 1738.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "Marienborn, am 26. Auguſti"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The title page reads 1757, but Clemens's closing note to the reader is dated Barby, 15 April 1758.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "Theologico 1757."
+    },
+    {
+     "line": 9826,
+     "words": "Barby, den 15 April 1758."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Discourse headings carry days from 23 February to 9 April. With the preface date, this points to delivery in early 1738.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 379,
+     "words": "am 23. Febr."
+    },
+    {
+     "line": 9243,
+     "words": "Am 9. April."
+    },
+    {
+     "line": 308,
+     "words": "Marienborn, am 26. Auguſti"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The book holds sixteen discourses, in German, on the explanation of the second article of the Creed, which Clemens identifies as Luther's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 316,
+     "words": "Sechzehn Reden"
+    },
+    {
+     "line": 9740,
+     "words": "die XVI Reden uͤber Lutheri Erklaͤrung des zwey"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The speaker says whole discourses with invented texts, themes and words had circulated at Berlin under his name, so he had to set out his basic ideas publicly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 142,
+     "words": "Es ſind aber auch ganze Reden in ihrer"
+    },
+    {
+     "line": 147,
+     "words": "Das habe ich wol mit geduld ertragen,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The speaker says he treated only four matters. They include the eternal Godhead of the one who became man, and forgiveness through the slain Lamb as the one way to salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "der ſieht gleich, daß ich nur vier materien tra"
+    },
+    {
+     "line": 155,
+     "words": "Die erſte iſt: die weſentliche, einige, ewi"
+    },
+    {
+     "line": 168,
+     "words": "Die dritte: daß das der einige weg"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Spangenberg says Zinzendorf held these meetings in his own house, that rank and poor came, and that growing numbers led him to preach to men and women on separate days.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12619,
+     "words": "exclude him from their pulj^its, there was no alternative, except"
+    },
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12631,
+     "words": "them, he divided his auditory, and preached to the men on"
+    },
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12635,
+     "words": "Many persons of rank, however, attended, as well as the poor"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Clemens says Germany had already seen five editions of the Berlin discourses, used for twenty years, besides French and English translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9786,
+     "words": "gegen die Berlimiſchen Reden, von welchen auſ"
+    },
+    {
+     "line": 9788,
+     "words": "in Teutſchland fuͤnf Auflagen vorhanden"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Clemens says this revision weighs every point of note in a mass of controversial writings, to guard the author's meaning from misreading, and plainly differs from earlier editions. It is not simply the 1738 wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9745,
+     "words": "den in den vorigen Editionen befindlichen Reden"
+    },
+    {
+     "line": 9760,
+     "words": "Ich kan verſichern, daß nichts unangemerkt"
+    },
+    {
+     "line": 9776,
+     "words": "auſſer allem misverſtand, wort⸗ſtreit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The held English versions of 1740 and 1750 predate this printing; the 1750 preface says it was compared with the German and mended. Do not carry quotations from English to this German unchecked.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9745,
+     "words": "den in den vorigen Editionen befindlichen Reden"
+    },
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 14224,
+     "words": "Berlin Discourses also appeared in English in 1740, will]"
+    },
+    {
+     "file": "zinzendorf_sixteen-discourses-on-jesus-christ_1750.txt",
+     "line": 94,
+     "words": "ter comparing it throughout with the Original"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Clemens says a second part did not follow at once, because the author chose first to revise the homilies on the Litany of the Wounds.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9781,
+     "words": "Es wuͤrde die zweyte Abtheilung der Ber"
+    },
+    {
+     "line": 9803,
+     "words": "Es ſind die Homilien uͤber die Wunden"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is uncorrected OCR of Fraktur print. Parts of the preface are badly garbled, including much of the list of the four matters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "der ſieht gleich, daß ich nur vier materien tra"
+    },
+    {
+     "line": 175,
+     "words": "ie vierte; 15 es Fe a era I"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The discourses are in German, and Clemens's note counts French and English among their translations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9786,
+     "words": "gegen die Berlimiſchen Reden, von welchen auſ"
+    },
+    {
+     "line": 9787,
+     "words": "fer den Franzoͤſiſchen und Engliſchen uͤberſetzun"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Spangenberg says a student, Langguth, took down Zinzendorf's Berlin discourses in short sentences, not everything. Zinzendorf sent these notes to press without supplying the missing links.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12641,
+     "words": "felt  induced  to  write  down  his  discourses"
+    },
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12644,
+     "words": "not  that  he  wrote  down  every  thing,  but  only  short"
+    },
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12648,
+     "words": "John  Michael  Langguth"
+    },
+    {
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt",
+     "line": 12669,
+     "words": "the  student  had  written  down,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the revision itself was made: title page lines 40-69, preface lines 131-309 and closing note lines 9726-9827"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the speaker put his discourses into print",
+   "ref": "Preface (Vorbericht)",
+   "lines": [
+    131,
+    309
+   ],
+   "anchor": {
+    "line": 134,
+    "words": "habe von guten gemuͤthern einige con"
+   },
+   "speaker": "The speaker, writing as author (Zinzendorf)",
+   "questions": [
+    "C16.S2",
+    "C16.S4"
+   ],
+   "establishes": "The speaker says others' drafts gave their words and ideas, and that invented discourses circulated. He asks readers to weigh the reasons, not the person.",
+   "limit": "His own account of 1738. The middle of the preface is badly garbled in the scan, so check the page image before quoting it."
+  },
+  {
+   "id": "p2",
+   "label": "Sin not to be the believer's master",
+   "ref": "The First Discourse",
+   "lines": [
+    606,
+    720
+   ],
+   "anchor": {
+    "line": 682,
+    "words": "Ein glaͤubiger hat nicht einmal noͤthig, der fünde"
+   },
+   "speaker": "The preacher of the discourses (Zinzendorf)",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Recognising Jesus as Saviour comes first and the rest follows. Sin stays in the body till the grave, but believers need not obey it. Forgiveness, received by faith, comes before this freedom.",
+   "limit": "One preacher's teaching on holiness, with footnotes; one footnote cites the Smalcald Articles. The scan is damaged in places."
+  },
+  {
+   "id": "p3",
+   "label": "Good and bad alike need grace",
+   "ref": "The First Discourse, closing part",
+   "lines": [
+    1050,
+    1151
+   ],
+   "anchor": {
+    "line": 1062,
+    "words": "Der unſchuldigſte, der froͤmmſte"
+   },
+   "speaker": "The preacher of the discourses (Zinzendorf)",
+   "questions": [
+    "C4.S1",
+    "C4.S6"
+   ],
+   "establishes": "The most innocent person, never heard to do wrong, stands under the same judgment as anyone. Neither effort nor repentance counts before God, only Christ's sacrifice; so seek faith in Christ.",
+   "limit": "A sermon to Berlin hearers. Its example is a well-brought-up, blameless person, not someone who never heard of Christ."
+  },
+  {
+   "id": "p4",
+   "label": "Why Christ is confessed as God",
+   "ref": "The Fourth Discourse",
+   "lines": [
+    2414,
+    3022
+   ],
+   "anchor": {
+    "line": 2423,
+    "words": "A Mr wollen uns mit dem beweis von der ewigen"
+   },
+   "speaker": "The preacher of the discourses (Zinzendorf)",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He declines to prove Christ's divinity by argument: the Son of God is God as a man's child is man. Sayings that the Father is greater belong to Christ's time as servant.",
+   "limit": "A preacher's confession resting on what is written in Scripture, given in a sermon."
+  },
+  {
+   "id": "p5",
+   "label": "Redeemed by a price paid",
+   "ref": "The Eighth Discourse",
+   "lines": [
+    4976,
+    5336
+   ],
+   "anchor": {
+    "line": 5094,
+    "words": "Erſtlch, Er hat uns erlsſet"
+   },
+   "speaker": "The preacher of the discourses (Zinzendorf)",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Christ is Lord because he redeemed, earned and won us. The whole world is redeemed, and only unbelief stands in the way. Redemption is a true ransom paid with his blood.",
+   "limit": "One preacher's doctrine of the atonement, argued against readings that soften the word ransom. The discourse goes on to treat how Christ earned and won us."
+  },
+  {
+   "id": "p6",
+   "label": "How the gospel weakens sin",
+   "ref": "The Ninth Discourse",
+   "lines": [
+    5913,
+    6055
+   ],
+   "anchor": {
+    "line": 5961,
+    "words": "Darein macht nun das Evangelium einen gewal"
+   },
+   "speaker": "The preacher of the discourses (Zinzendorf)",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Commands stir desire for what they forbid. The gospel lifts this rule of commands, turns the soul to grace felt hour by hour, and so sin loses its strength.",
+   "limit": "A sermon's account, using Paul; read it with his insistence that the redeemed then follow and serve Christ.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p7",
+   "label": "Assurance, and falling away",
+   "ref": "The Sixteenth Discourse",
+   "lines": [
+    9514,
+    9718
+   ],
+   "anchor": {
+    "line": 9612,
+    "words": "Drittens muß man wiſſen, daß es ſo bleiben wird."
+   },
+   "speaker": "The preacher of the discourses (Zinzendorf)",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Faith can be sure of its inheritance, yet one who wills it can fall back. Nothing outside can snatch a soul from Christ, so each should ask daily whether it remains in faith.",
+   "limit": "His closing counsel to hearers. It holds assurance and the chance of falling together, and he says he does not know every reason why that freedom was left us."
+  }
+ ]
+}

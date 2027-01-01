@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-book-of-john-concerning-the-falling-asleep-of-mary",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Book of John on the Falling Asleep of Mary",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-book-of-john-concerning-the-falling-asleep-of-mary"
+ ],
+ "work_lines": [
+  56064,
+  56462
+ ],
+ "in_brief": "A legend of Mary's last days, told in the voice of the apostle John. Apostles are gathered by clouds, Christ takes her soul, and her body is carried to paradise. It encourages calling on her and is hostile to Jews. Some manuscripts name other authors. A nineteenth-century editor dates it no later than the fourth century.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a narrative of Mary's departure from life. The angel Gabriel announces it, the apostles are gathered by clouds, Christ receives her soul, and her body is carried to paradise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56095,
+     "words": "returned to holy Bethlehem"
+    },
+    {
+     "line": 56145,
+     "words": "Let all of you together, having come by the clouds"
+    },
+    {
+     "line": 56437,
+     "words": "precious body had been transferred to paradise"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title calls it the account of John the Theologian, and the narrator speaks as John. A title claim of this kind is not proof of authorship.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 56069,
+     "words": "The Account of St. John the"
+    },
+    {
+     "line": 56107,
+     "words": "And while she was praying, I John came"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "A note says the titles vary: two manuscripts name James the Lord's brother as author, and one names John, Archbishop of Thessalonica, of the seventh century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56071,
+     "words": "vary considerably.  In two"
+    },
+    {
+     "line": 56072,
+     "words": "is said to be James the Lord"
+    },
+    {
+     "line": 56072,
+     "words": "in one, John Archbishop"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator reports that Tischendorf assigns the book to a date not later than the fourth century. This is a nineteenth-century editor's judgment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36540,
+     "words": "and the West, is edited by Tischendorf for the first time"
+    },
+    {
+     "line": 36541,
+     "words": "assigns it to a date not later than the fourth century"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The translator says a book under this title is condemned in the decree of Gelasius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36542,
+     "words": "under this title is condemned in the decree of Gelasius"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The translator says the Latin forms all come from one source, probably the Greek text translated here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36560,
+     "words": "They are all, however, from the same source"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The translator says Tischendorf edited the Greek from five manuscripts, the oldest of the eleventh century. Forms also exist in Syriac, Sahidic, Arabic and Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36549,
+     "words": "There are translations or recensions of our text"
+    },
+    {
+     "line": 36570,
+     "words": "edition of the Greek text, Tischendorf made use of five"
+    },
+    {
+     "line": 36558,
+     "words": "The numerous Latin recensions also differ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The Greek manuscripts vary considerably, especially near the end. Where the apostles bury her body, four manuscripts instead have clouds carry them and the body to paradise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36562,
+     "words": "texts, again, exhibit considerable variations"
+    },
+    {
+     "line": 56428,
+     "words": "While the apostles were going forth from the city of Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The translator says John of Thessalonica's seventh-century discourse on Mary's falling asleep was mainly derived from the book he calls Pseudo-John, and some manuscripts ascribe his work to the apostle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36564,
+     "words": "In the end of the seventh century, John Archbishop"
+    },
+    {
+     "line": 36566,
+     "words": "this treatise of John of Thessalonica is ascribed"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The work honours Mary as mother of God and ever-virgin, and it closes by hoping for her prayers and protection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56075,
+     "words": "As the all-holy glorious mother"
+    },
+    {
+     "line": 56451,
+     "words": "prayers and good offices may we all be"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Alexander Walker's English translation in the Ante-Nicene Fathers, made from Tischendorf's critical edition. The translator says the Greek form appears there for the first time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker, Esq.,"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 36446,
+     "words": "appears for the first time in its Greek form"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The story is hostile to Jews. It shows them plotting against Mary, being burned by angelic fire, and a man losing his hands for seizing the couch that carried her body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56310,
+     "words": "And when these things came to pass, the people of the Jews"
+    },
+    {
+     "line": 56315,
+     "words": "suddenly a power of fire coming forth from within"
+    },
+    {
+     "line": 56410,
+     "words": "put his hands upon the couch"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The story weaves in gospel words, such as John's account of Jesus giving his mother to the disciple, and Mary's song in Luke.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56114,
+     "words": "remembering the voice of the Lord, saying"
+    },
+    {
+     "line": 56230,
+     "words": "behold, all generations"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the translator's notice, lines 36537-36576, and the work's title, opening and ending"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the translator's notice, lines 36537-36576, and the work's opening and ending"
+  },
+  {
+   "field": "place",
+   "looked_in": "the translator's notice, lines 36537-36576, for where the book was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gabriel's message and John's arrival",
+   "ref": "opening",
+   "lines": [
+    56069,
+    56143
+   ],
+   "anchor": {
+    "line": 56089,
+    "words": "Hail, thou that didst bring forth Christ our God"
+   },
+   "speaker": "the narrator, then John, with Mary, Gabriel and the Holy Spirit",
+   "questions": [],
+   "establishes": "Mary prays at the tomb, hears from Gabriel that she will depart, asks for the apostles, and John is brought from Ephesus by a cloud.",
+   "limit": "A legend told partly in John's voice. It is not an eyewitness report of Mary's last days."
+  },
+  {
+   "id": "p2",
+   "label": "The apostles are gathered and tell where they were",
+   "ref": "the gathering",
+   "lines": [
+    56144,
+    56231
+   ],
+   "anchor": {
+    "line": 56185,
+    "words": "living in Rome, about dawn heard a voice"
+   },
+   "speaker": "the Holy Spirit, the narrator and the apostles",
+   "questions": [],
+   "establishes": "The Spirit summons living apostles and raises dead ones. They report coming from places such as Rome, Jerusalem, Alexandria and India.",
+   "limit": "The places are the story's own. It should not be used to fix where any apostle actually worked or died."
+  },
+  {
+   "id": "p3",
+   "label": "Healings at the house as people call on Mary",
+   "ref": "at Bethlehem",
+   "lines": [
+    56231,
+    56258
+   ],
+   "anchor": {
+    "line": 56249,
+    "words": "Mary, who didst bring forth Christ our God, have mercy"
+   },
+   "speaker": "the narrator, with the sick",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Sick people touch the wall of Mary's house, call to her for mercy, and are healed. Crowds praise Christ and his mother.",
+   "limit": "A story scene that shows an appeal to Mary as this writer imagined it. It is not a record of church practice."
+  },
+  {
+   "id": "p4",
+   "label": "The Jewish leaders move against Mary and the apostles",
+   "ref": "conflict in Bethlehem and Jerusalem",
+   "lines": [
+    56259,
+    56324
+   ],
+   "anchor": {
+    "line": 56314,
+    "words": "the Jews came to the door of the"
+   },
+   "speaker": "the narrator, with the procurator and the crowd",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The Jewish priests press the procurator to drive Mary out. The apostles are carried to Jerusalem, attackers are burned, and many Jews then believe.",
+   "limit": "A hostile legend about Jews. It is not evidence for anything Jews or Roman officials did."
+  },
+  {
+   "id": "p5",
+   "label": "The Lord's day, and Christ's promise to Mary",
+   "ref": "the coming of Christ",
+   "lines": [
+    56325,
+    56394
+   ],
+   "anchor": {
+    "line": 56390,
+    "words": "and every gift has been given to thee"
+   },
+   "speaker": "the narrator, the Holy Spirit, Christ, Mary and the apostles",
+   "questions": [
+    "C7.S6",
+    "C7.S7"
+   ],
+   "establishes": "The Spirit links key events to the Lord's day. Christ comes; Mary prays for those who call on God or name her, and he promises that those calling on her will find mercy.",
+   "limit": "Words the story puts in the mouths of Christ and Mary to support calling on her. It shows this text's own view."
+  },
+  {
+   "id": "p6",
+   "label": "Mary's death, burial and removal to paradise",
+   "ref": "ending",
+   "lines": [
+    56395,
+    56458
+   ],
+   "anchor": {
+    "line": 56435,
+    "words": "And when the third day was ended"
+   },
+   "speaker": "the narrator speaking for the apostles",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Christ receives her soul. A man who seizes her couch is maimed and restored. Her body is buried at Gethsemane and taken to paradise. The apostles close by asking for her prayers and protection.",
+   "limit": "Four manuscripts instead have clouds carry the body off before any burial. This is narrative, not a historical record of her death or grave."
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/on-monogamy-de-monogamia",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "On Monogamy (Tertullian against second marriage)",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--on-monogamy-de-monogamia"
+ ],
+ "work_lines": [
+  5715,
+  7109
+ ],
+ "in_brief": "Tertullian argues that a Christian may marry only once, even after a spouse dies. He writes as a follower of the New Prophecy against opponents he calls Psychics, who allow remarriage. He argues from Genesis, the Law, the Gospel and Paul.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1885 American edition prints this as Tertullian's work, translated by S. Thelwall.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5721,
+     "words": "On Monogamy."
+    },
+    {
+     "line": 5724,
+     "words": "Translated by the Rev. S. Thelwall"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "An editorial note suggests about 208; the American editor prefers 217 if the author counted precisely, and reports that Pamelius gave 213.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5721,
+     "words": "Written against orthodoxy, say circa"
+    },
+    {
+     "line": 7049,
+     "words": "a date which I should prefer to accept"
+    },
+    {
+     "line": 7054,
+     "words": "Pamelius, on the other hand, gives"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Tertullian says about 160 years had passed since Paul wrote that the time was short. The translator thinks this a round number; the American editor reports that Kaye thought his figures loose.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5929,
+     "words": "about 160 years"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 993,
+     "words": "speak in round numbers"
+    },
+    {
+     "line": 7053,
+     "words": "to give his numbers in loose rhetoric"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It argues against people he calls Psychics, who permit repeated marriage, and contrasts them with those he calls Spiritual.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5732,
+     "words": "Psychics accumulate them"
+    },
+    {
+     "line": 5742,
+     "words": "recognition of spiritual gifts entitles to be deservedly called"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "His opponents call the rule of one marriage a heresy and reject the Paraclete, the Spirit, whom they see as its author; he sets out to answer the charge of novelty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5769,
+     "words": "And so they upbraid the discipline of monogamy"
+    },
+    {
+     "line": 5776,
+     "words": "can either be charged with novelty"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a controversial treatise that argues for one marriage from the Paraclete, the early Scriptures, the Gospel and Paul, answering objections.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5953,
+     "words": "Waiving, now, the mention of the Paraclete"
+    },
+    {
+     "line": 6689,
+     "words": "Listen, withal, to the very subtle argumentation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author speaks as a defender of the New Prophecy, which he says forbids second marriage as Christ's law forbade divorce.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6853,
+     "words": "the New Prophecy (abrogates) second marriage"
+    },
+    {
+     "line": 5742,
+     "words": "recognition of spiritual gifts entitles to be deservedly called"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He rejects both forbidding marriage and repeating it: he holds that second marriage is unlawful and akin to adultery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6900,
+     "words": "if we judge second marriage, as being unlawful"
+    },
+    {
+     "line": 6904,
+     "words": "We, however, no more do away with marriage"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The opposing views appear only as he reports and answers them, so they should be weighed as an opponent's account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6691,
+     "words": "that the apostle has permitted the iteration of"
+    },
+    {
+     "line": 6689,
+     "words": "the very subtle argumentation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "A note quotes the Latin wording behind a phrase, showing that the English here is translated from Latin.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6254,
+     "words": "Summus sacerdos et magnus patris"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He disputes the common wording of one verse in Paul, saying that the Greek original reads differently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6651,
+     "words": "Let us plainly know that, in the Greek original"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The American editor judges the work harshly: he says Tertullian is at war with himself and fanatically makes marriage out to be merely tolerated adultery.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7080,
+     "words": "Poor Tertullian is at war with himself"
+    },
+    {
+     "line": 7092,
+     "words": "how fanatically he would make out"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English is by S. Thelwall in volume 4 of the Ante-Nicene Fathers, edited by A. Cleveland Coxe, whose edition adds bracketed notes and two elucidations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 597,
+     "words": "brackets are tokens in this edition"
+    },
+    {
+     "line": 507,
+     "words": "Chronologically arranged, with brief notes and prefaces"
+    },
+    {
+     "line": 7044,
+     "words": "About 160 years having elapsed"
+    },
+    {
+     "line": 5724,
+     "words": "Translated by the Rev. S. Thelwall"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Thelwall's note counts two surviving manuscripts, but Oehler's 1853 preface lists the work in several copies of the fifteenth century, among them ones at Vienna, Leiden and Florence.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6229,
+     "words": "but the two mss. extant of this treatise"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 305,
+     "words": "Vindobonensis  n.  282.  chart  saec.  XV"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 312,
+     "words": "12.  De  Monogamia"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 331,
+     "words": "Leidensis,  membr.  saec  XV"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 339,
+     "words": "12.  De  Monogamia"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 349,
+     "words": "Laurentianae,  pluL  26"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Jerome lists this among several books that Tertullian wrote 'directly against the church', after telling how he turned to the teaching of Montanus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40511,
+     "words": "directly against the church, volumes"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40513,
+     "words": "On monogamy, six books"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40508,
+     "words": "doctrine of Montanus, and mentions the new prophecy"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work with notes and elucidations, lines 5715-7109"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Heretics, Psychics and the Spiritual on marriage",
+   "ref": "ch. 1",
+   "lines": [
+    5728,
+    5763
+   ],
+   "anchor": {
+    "line": 5742,
+    "words": "recognition of spiritual gifts entitles to be deservedly called"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "His opening position: heretics abolish marriage, Psychics multiply it, and his own side allows one marriage as it confesses one God.",
+   "limit": "His own labels for the other parties. They are polemical and not how those people named themselves."
+  },
+  {
+   "id": "p2",
+   "label": "Can the Paraclete teach something new and hard?",
+   "ref": "ch. 2",
+   "lines": [
+    5767,
+    5818
+   ],
+   "anchor": {
+    "line": 5801,
+    "words": "the Paraclete, having many things to teach fully"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "He argues that the Spirit may reveal new and burdensome disciplines after Christ, provided the rule of faith is kept unchanged.",
+   "limit": "One side of a dispute about new prophecy. Opponents' objection is quoted inside it."
+  },
+  {
+   "id": "p3",
+   "label": "The widow and her dead husband",
+   "ref": "ch. 10",
+   "lines": [
+    6452,
+    6531
+   ],
+   "anchor": {
+    "line": 6484,
+    "words": "she prays for his soul"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S5",
+    "C3.S6",
+    "C8.S4"
+   ],
+   "establishes": "He says a widow prays for her husband's soul, asks refreshment and fellowship with him in the first resurrection, offers on the anniversary, and expects to know him again.",
+   "limit": "Used to argue against remarriage. It is one writer's account of what a faithful widow does, not proof of general practice."
+  },
+  {
+   "id": "p4",
+   "label": "Asking the church's ministers to bless a second marriage",
+   "ref": "ch. 11",
+   "lines": [
+    6534,
+    6554
+   ],
+   "anchor": {
+    "line": 6540,
+    "words": "of a monogamist bishop, of presbyters and deacons"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S7",
+    "C8.S4"
+   ],
+   "establishes": "He mocks a woman asking bishop, presbyters, deacons and widows, all bound to one marriage, to join her in a second.",
+   "limit": "Sarcasm aimed at his opponents. It implies that ministers were asked to give and join couples in marriage, but it is mockery, so weak evidence for how a wedding was held."
+  },
+  {
+   "id": "p5",
+   "label": "Is one marriage a rule for clergy only?",
+   "ref": "ch. 12",
+   "lines": [
+    6686,
+    6745
+   ],
+   "anchor": {
+    "line": 6691,
+    "words": "that the apostle has permitted the iteration of marriage"
+   },
+   "speaker": "Tertullian, quoting opponents",
+   "questions": [
+    "C6.S6",
+    "C6.S1"
+   ],
+   "establishes": "Opponents hold that only clergy are bound to one marriage; he replies that clergy come from the laity, and charges that remarried men preside among them.",
+   "limit": "The charge about presiding digamists is a hostile claim. The opponents' argument is given in his words."
+  },
+  {
+   "id": "p6",
+   "label": "The lapsed and the twice married",
+   "ref": "ch. 15",
+   "lines": [
+    6894,
+    6929
+   ],
+   "anchor": {
+    "line": 6900,
+    "words": "if we judge second marriage, as being unlawful"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S2",
+    "C8.S4"
+   ],
+   "establishes": "He contrasts his opponents' excommunication of those who denied the faith under torture with their tolerance of second marriages.",
+   "limit": "A polemical comparison. It reports his opponents' practice from outside their view."
+  },
+  {
+   "id": "p7",
+   "label": "Pleas for remarriage answered",
+   "ref": "ch. 16",
+   "lines": [
+    6933,
+    6986
+   ],
+   "anchor": {
+    "line": 6960,
+    "words": "his former marriage he has had no children"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He answers reasons people gave for remarrying: weakness, poverty, loneliness and children, and points to the coming end of the world.",
+   "limit": "His replies are severe and sarcastic. The reasons are reported by an opponent of remarriage."
+  },
+  {
+   "id": "p8",
+   "label": "The Paraclete ends what Paul allowed",
+   "ref": "ch. 14",
+   "lines": [
+    6805,
+    6890
+   ],
+   "anchor": {
+    "line": 6852,
+    "words": "The New Law abrogated divorce"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S4",
+    "C8.S4"
+   ],
+   "establishes": "He argues that even if Paul allowed remarriage, it was a concession to weakness, and the Paraclete may now withdraw it, as Christ withdrew the divorce Moses allowed.",
+   "limit": "A New Prophecy claim made against Christians who rejected it. He argues here for the sake of the case: in chapter 11 he has denied that Paul gave believers this permission.",
+   "read_with": "ch. 11, lines 6554-6682, where he explains Paul's words"
+  }
+ ]
+}

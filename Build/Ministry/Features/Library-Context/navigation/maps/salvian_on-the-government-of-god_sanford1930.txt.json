@@ -1,0 +1,15 @@
+{"file":"salvian_on-the-government-of-god_sanford1930.txt","sha256":"bdd98c16daa251848640705f883026423f0cad529e517cb326c6209675e178d0","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":92060,"covered":0.812,"families":{"book":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":10195,"ok":true}},"contents_lines":[[286,293],[313,409],[381,382],[418,430]]},"sections":[
+["contents",1,"CONTENTS",278,278,1,1,"4a756ca07e94"],
+["introduction",1,"INTRODUCTION",281,1874,12672,1,"9748684774e2"],
+["preface",1,"PREFACE",1880,1944,453,1,"c89ba754c63e"],
+["book1",1,"THE FIRST BOOK",1947,3125,10195,0,"544eccee3531"],
+["book2",1,"THE SECOND BOOK",3128,3601,4128,0,"7619fe5e710d"],
+["book3",1,"THE THIRD BOOK",3604,4502,8118,0,"32859979ab65"],
+["book4",1,"THE FOURTH BOOK",4505,6043,13822,0,"5a9297fd57f2"],
+["book5",1,"THE FIFTH BOOK",6046,7093,9575,0,"a720d2f33e6e"],
+["book6",1,"THE SIXTH BOOK",7096,8486,12484,0,"aa5fbf387167"],
+["book7",1,"THE SEVENTH BOOK",8489,9987,13491,0,"a182fe81e038"],
+["book8",1,"THE EIGHTH BOOK",9990,10326,2981,0,"2f3d7baf762e"],
+["bibliography",1,"BIBLIOGRAPHY *",10332,10444,569,1,"2a78ae021f55"],
+["index",1,"INDEX",10447,11646,3206,1,"a434dc58fa14"]
+]}

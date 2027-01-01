@@ -1,0 +1,521 @@
+{
+ "schema_version": 1,
+ "work_key": "faustus-riez-de-gratia-and-collected-works-engelbr/ruricius-of-limoges-letters-c-485-507-including-two-to-caesa",
+ "file": "faustus-riez_de-gratia-and-collected-works_engelbrecht1891.txt",
+ "title": "Letters of Ruricius of Limoges, with letters written to him",
+ "row_ids": [
+  "faustus-riez_de-gratia-and-collected-works_engelbrecht1891--ruricius-limoges-letters"
+ ],
+ "work_lines": [
+  20007,
+  24799
+ ],
+ "in_brief": "Two books of Latin letters by Ruricius, bishop of Limoges, with a few written to him. They show a Gallic aristocrat turned churchman asking for guidance, consoling friends, correcting a son and dealing with fellow bishops. The style is ornate and often borrows.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are by Ruricius. The 1891 editor describes him as born to the Gallic nobility and later bishop of Limoges.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2821,
+     "words": "Ruricius senior aeque atque eins nepos eiusdem nominis"
+    },
+    {
+     "line": 2822,
+     "words": "episcopus Lemouicensis nobili genere Gallico natus erat,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The collection is two books of letters, which the editor counts as 18 and as 65 or 64, followed by eight letters written to Ruricius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3126,
+     "words": "liuricius scripsit epistulas in duos liliros redactas,"
+    },
+    {
+     "line": 3127,
+     "words": "prior continet epistulas 18, posterior 65 uel 64,"
+    },
+    {
+     "line": 3129,
+     "words": "quibus addendae sunt 8"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor reckons Ruricius became bishop in 485 and probably died not long after the Toulouse council planned for 507. Some letters date from before he was bishop.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2901,
+     "words": "a. 485 Ruricius episcopus Lemouicensis factus est,"
+    },
+    {
+     "line": 2972,
+     "words": "Anno concilii Tolosani si eorpore adeo inualido erat Kurieius,"
+    },
+    {
+     "line": 2890,
+     "words": "eo tempore scriptis, quo saeculum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Ruricius writes as bishop of a modest city, Limoges by the editor's account. Before that, the editor says, he lived at Gourdon near Cahors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2863,
+     "words": "Eo tempore degebat Ruricius Gurdone"
+    },
+    {
+     "line": 2903,
+     "words": "erat autem Lemouicum ciuitas"
+    },
+    {
+     "line": 23199,
+     "words": "urbis humilitas, siquidem multo melius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "His correspondents include bishops such as Faustus, Sidonius, Aeonius, Caesarius and Sedatus, the abbot Pomerius, relatives such as his son Constantius, and friends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20026,
+     "words": "DOMINO SUO PECULIARI IN CHRISTO DOMINO PATRONO FAUSTO"
+    },
+    {
+     "line": 20867,
+     "words": "FRATRI SIDONIO"
+    },
+    {
+     "line": 22306,
+     "words": "PAPAE AEONIO EPISCOPO RURICIUS"
+    },
+    {
+     "line": 22465,
+     "words": "PAPAE «EDATO EPISCOPO RURICIUS"
+    },
+    {
+     "line": 20902,
+     "words": "POMERIO ABBATI RURICIUS"
+    },
+    {
+     "line": 23405,
+     "words": "FRATRI CAESARIO EPISCOPO RURICIUS"
+    },
+    {
+     "line": 22809,
+     "words": "FILIO CONSTANTIO RURICIUS EPISCOPUS."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The letters answer everyday needs: seeking spiritual guidance, consoling the bereaved, rebuking a son, explaining absence from a synod, sending a horse or a painter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20045,
+     "words": "me autem adiuuent orationes tuae,"
+    },
+    {
+     "line": 21365,
+     "words": "Haec ergo, fratres carissimi, transmittenda uobis"
+    },
+    {
+     "line": 22835,
+     "words": "aliquoties respirare et magis domino uaeare, quam Libero,"
+    },
+    {
+     "line": 23186,
+     "words": "uenerim, fecit hoc infirmitas, nou uoluntas."
+    },
+    {
+     "line": 20801,
+     "words": "Equum, qualem iusseras, destinaui mansuetudine placidum,"
+    },
+    {
+     "line": 22069,
+     "words": "Ut pictorem uobis antea non transmitterem,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editor judges that theologians and historians gain little from them. They do show a bishop's pastoral counsel, and some dwell on doctrine, such as the Word made man.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3131,
+     "words": "neque homines theologi neque historici"
+    },
+    {
+     "line": 23255,
+     "words": "Hoc erat illud uerbum, quod sine tempore a patre genitum"
+    },
+    {
+     "line": 22206,
+     "words": "Quia paenitentia non nomine tantum obtinenda, sed actu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The editor says Ruricius imitated Sidonius and copied from Sulpicius Severus, Cassian, Faustus and his own letters; one letter is wholly stitched from others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3151,
+     "words": "Sulpicii Seueri de ultimo iudicio epistula Ruricium usum"
+    },
+    {
+     "line": 3147,
+     "words": "quin reuera Sidonii plausum tulerit stilus Kuricii,"
+    },
+    {
+     "line": 3164,
+     "words": "Cassianum quoque exscripsit Ruricius,"
+    },
+    {
+     "line": 3180,
+     "words": "Se ipsum autem, Faustum aliosque,"
+    },
+    {
+     "line": 3190,
+     "words": "hie ad epistulam II 52,"
+    },
+    {
+     "line": 3191,
+     "words": "quao tota ex aliarum epistularum laciniis constat,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Ruricius calls his own style rustic. The editor warns against believing this: the modesty is affected and seeks praise for elegance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3192,
+     "words": "qua de causa fides iion habenda est eius"
+    },
+    {
+     "line": 3193,
+     "words": "uerbis sennonem suuin rusticum dicentis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Faustus of Riez wrote to him; five of those letters survive in the same volume. The editor says Ruricius left worldly life chiefly at Faustus's prompting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 946,
+     "words": "Exstant praeterea quinque Fausti epistulae ad Kuricium"
+    },
+    {
+     "line": 2892,
+     "words": "Kuricius mundo ualedixit Fausto imprimis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Two letters to Caesarius of Arles stand in Book II, and one from Caesarius among the letters to Ruricius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23178,
+     "words": "PRATRI CAESARIO EPISCOPO RURICIUS."
+    },
+    {
+     "line": 23405,
+     "words": "FRATRI CAESARIO EPISCOPO RURICIUS"
+    },
+    {
+     "line": 24680,
+     "words": "EPISCOPO CAESARIUS EPISCOPUS."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The letters come down in one St Gall manuscript of the ninth century. The editor says a leaf lost in an earlier copy cut off the last letter, which runs into one by Sidonius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3197,
+     "words": "Epistulae Ruricianao in eodem codice Saiigallensi u. 190"
+    },
+    {
+     "line": 3206,
+     "words": "sed extrema illa epistula uerbis"
+    },
+    {
+     "line": 3212,
+     "words": "itaque in archetypo tbliuni"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Engelbrecht's 1891 text stands in CSEL 21. Canisius first printed the letters from the St Gall manuscript, and Krusch had since made a new recension.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3246,
+     "words": "Euricii epistulas primus edidit ex codice Sangallensi Henricus"
+    },
+    {
+     "line": 3251,
+     "words": "nouam recensionem instituit Bruno"
+    },
+    {
+     "line": 20007,
+     "words": "EPISTULARUM LIBRI DUO,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The letters are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Language: lat"
+    },
+    {
+     "line": 20030,
+     "words": "Olim te, domine mi uenerande ae beatissime sacerdos,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Some have read one letter as showing Ruricius was exiled. The editor is persuaded it does not, since Ruricius speaks of exile nowhere else.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2915,
+     "words": "Ruricium episcopum in exsilium missum esse uolunt"
+    },
+    {
+     "line": 2922,
+     "words": "quae uerba iiou dt? lluricii exsilio intellegenda"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with critical notes mixed in. Names, numbers and single words need checking against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR noise typical of Latin critical editions"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ruricius asks Faustus to correct him",
+   "ref": "Book I, letters 1-2",
+   "lines": [
+    20023,
+    20216
+   ],
+   "anchor": {
+    "line": 20072,
+    "words": "sed austeriores et aegritudini meae congruos"
+   },
+   "speaker": "Ruricius, writing to Faustus",
+   "questions": [],
+   "establishes": "Faustus's works, he says, made him long to meet him, and he asks for stern rather than sweet remedies. In letter 2 he confesses neglect and recalls the prodigal son's welcome.",
+   "limit": "Highly polished letters with much self-abasement. They show how one man asked for direction. Letters from Faustus to him are printed elsewhere in the volume."
+  },
+  {
+   "id": "p2",
+   "label": "Consolation for parents who lost a daughter",
+   "ref": "Book II, letter 4",
+   "lines": [
+    21164,
+    21388
+   ],
+   "anchor": {
+    "line": 21320,
+    "words": "hoc diceret: nolite, pii parentes,"
+   },
+   "speaker": "Ruricius to Namatius and Ceraunia; includes a speech imagined for the dead woman",
+   "questions": [
+    "C12.S5",
+    "C3.S6"
+   ],
+   "establishes": "He admits his own tears, then urges hope: the dead have not perished, life is changed rather than lost, and she would ask them to stop grieving.",
+   "limit": "The daughter's words are Ruricius's invention. She was also his daughter-in-law: the editor says she had married one of his sons."
+  },
+  {
+   "id": "p3",
+   "label": "A widow is counselled on real penance",
+   "ref": "Book II, letter 15",
+   "lines": [
+    22064,
+    22300
+   ],
+   "anchor": {
+    "line": 22206,
+    "words": "Quia paenitentia non nomine tantum obtinenda, sed actu"
+   },
+   "speaker": "Ruricius to Ceraunia",
+   "questions": [
+    "C7.S5",
+    "C4.S1"
+   ],
+   "establishes": "Penance, he says, is not a name but hard practice: humility, fasting, vigils, prayer, tears and good works, judging oneself now to be spared later.",
+   "limit": "Private counsel to one woman, sent along with a painter she had asked for. It is evidence for his teaching on penance, not for how a church carried it out."
+  },
+  {
+   "id": "p4",
+   "label": "A father summons his pleasure-loving son",
+   "ref": "Book II, letter 24",
+   "lines": [
+    22807,
+    22840
+   ],
+   "anchor": {
+    "line": 22811,
+    "words": "Quamin)et Baccho, symphoniis et diuersis musicis"
+   },
+   "speaker": "Ruricius to his son Constantius",
+   "questions": [
+    "C12.S1",
+    "C8.S7"
+   ],
+   "establishes": "Having learned that his son is given to wine, music and girls' dances, he tells him to give time to God and parents, and to meet him fasting at Brive the next day, a Wednesday.",
+   "limit": "One father's private rebuke, written by a bishop to his own son."
+  },
+  {
+   "id": "p5",
+   "label": "Why he missed the synod",
+   "ref": "Book II, letter 33",
+   "lines": [
+    23176,
+    23202
+   ],
+   "anchor": {
+    "line": 23186,
+    "words": "uenerim, fecit hoc infirmitas, nou uoluntas."
+   },
+   "speaker": "Ruricius to Caesarius of Arles",
+   "questions": [],
+   "establishes": "Illness kept him away, he says. He asks for earlier notice next time and says a small city's bishop should not rank lower for its smallness.",
+   "limit": "His own explanation and complaint. The editor identifies the synod as Agde, held in 506 under Caesarius.",
+   "read_with": "Caesarius's letter to Ruricius about the same synod, lines 24678-24737."
+  },
+  {
+   "id": "p6",
+   "label": "Caesarius on sending a deputy to a synod",
+   "ref": "Letters to Ruricius, from Caesarius",
+   "lines": [
+    24674,
+    24740
+   ],
+   "anchor": {
+    "line": 24692,
+    "words": "optime nostis, dignissimum fuerat, ut personam dirigeretis,"
+   },
+   "speaker": "Caesarius to Ruricius",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "An absent bishop should have sent someone to sign for him, so that the decisions were confirmed in his name. Caesarius blames the carrier for a lost letter and hopes for a Toulouse synod.",
+   "limit": "One bishop's courteous reproach to another. It is evidence for how absence was handled, not for the synod's debates."
+  },
+  {
+   "id": "p7",
+   "label": "A son shut out of the church, and pardon",
+   "ref": "Book II, letters 57-58",
+   "lines": [
+    24162,
+    24232
+   ],
+   "anchor": {
+    "line": 24218,
+    "words": "Multi etenim in ecclesia, qui curari nequeunt uerbo,"
+   },
+   "speaker": "Ruricius to Bishop Aprunculus",
+   "questions": [
+    "C7.S5",
+    "C4.S4"
+   ],
+   "establishes": "He asks pardon for Eparchius, who admits his fault. He then approves the bishop's severity as healing others by example, and asks that Eparchius now be received again.",
+   "limit": "One side of the exchange, from a father: the editor names Eparchius as Ruricius's son. These letters speak only of his ignorance and error."
+  },
+  {
+   "id": "p8",
+   "label": "A man seeking to ransom his family",
+   "ref": "Letters to Ruricius, from Victorinus",
+   "lines": [
+    24438,
+    24486
+   ],
+   "anchor": {
+    "line": 24476,
+    "words": "infelicis ipsius laborem, quo pro absolutione uxoris per"
+   },
+   "speaker": "Victorinus, writing to Bishop Ruricius",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "A correspondent asks Ruricius to back a man with letters: his ransomed wife died at once, and he now struggles to redeem a daughter.",
+   "limit": "One case, briefly told. The word for the wife's release is the editor's correction of the manuscript.",
+   "read_with": "The letter from Graecus just before it, lines 24419-24434, which praises Ruricius for helping people in need."
+  }
+ ]
+}

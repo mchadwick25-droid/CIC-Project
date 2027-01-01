@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "work_key": "wanger-imfundiso-yebandhla-elikatolike-zul-1912/wanger-imfundiso-yebandhla-elikatolike-zulu-catechism-1912",
+ "file": "wanger_imfundiso-yebandhla-elikatolike-zul_1912.txt",
+ "title": "Teaching of the Catholic Church: Wanger's Zulu catechism (1912)",
+ "row_ids": [
+  "wanger_imfundiso-yebandhla-elikatolike-zul_1912--wanger-imfundiso-yebandhla-elikatolike-zulu-catechism-1912"
+ ],
+ "work_lines": [
+  16,
+  37790
+ ],
+ "in_brief": "A Catholic catechism in Zulu by Rev. Willibald Wanger, printed at Mariannhill in 1912. It teaches by numbered question and answer. It argues against Protestant teaching and against serving ancestral spirits. A bishop's leaf of 1915 reserves the book's use to missionaries and priests.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the book was written by Rev. Willibald Wanger.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "Yabhalwa uRev. Willibald Wanger."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1912 and says the book was printed at the Mariannhill mission press.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "Yacindezelwa emTshinini was’emHlatuzane (Mariannhill)"
+    },
+    {
+     "line": 92,
+     "words": "(Mariannhill) 1912."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "A Latin leaf dated Durban, 29 April 1915, says the book has been corrected as the Sacred Congregation required, as two censors reported, and permits its sale.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "jam juxta S. Congregationis præscripta emendatus fuerit"
+    },
+    {
+     "line": 101,
+     "words": "a duobus bonæ fidei censoribus"
+    },
+    {
+     "line": 108,
+     "words": "die 29, Aprilis 1915."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The same leaf, signed by H. Delalle as Vicar Apostolic of Natal, permits sale only on condition that the book's use be reserved exclusively to missionaries and priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "ut ejus usus Missionariis ac Presbyteris"
+    },
+    {
+     "line": 104,
+     "words": "exclusive reservetur"
+    },
+    {
+     "line": 111,
+     "words": "H. Delalle O. M. I"
+    },
+    {
+     "line": 112,
+     "words": "Vic. Ap. Natalensis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The book is a catechism: after daily prayers it teaches through numbered questions, each with an answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "«fmitandazo yemihla ngemihla."
+    },
+    {
+     "line": 1757,
+     "words": "1. Ukubekwa kwetu lapa emhlabeni, sibekelwe-ni na?"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The contents show a first part following the Apostles' Creed, a second on doing good and sinning, and a third on grace and the means of grace, chiefly the sacraments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37199,
+     "words": "Isahluko sokuqala:—umVumokolo"
+    },
+    {
+     "line": 37404,
+     "words": "Isahluko sesibili:—ukuLunga nokwỌOna."
+    },
+    {
+     "line": 37671,
+     "words": "Isahluko sesitatu:—iXotsho eliy’ingcwele"
+    },
+    {
+     "line": 37683,
+     "words": "I. Amasakramente"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The book is in Zulu. Footnotes sometimes give how a phrase would be said in Zulu, for instance beside the loan word used for Virgin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "NgesiZulu kutiwa: wazalwa y'inCasakazi uMaria."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The catechism writes from the Catholic side: it teaches that the Catholic Church alone is the means of saving all people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15612,
+     "words": "Njengoba iBandhla elikatolike liliBandhla lika’Jesu, kuyilo"
+    },
+    {
+     "line": 15613,
+     "words": "lodwa elilisu lokusindisa abantu bonke"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It treats Protestant teaching as wrong and answers it, naming Luther and Calvin among those Protestants follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4375,
+     "words": "AmaProtestante, ikakulu aka’Kalvin naka’Luther, ati"
+    },
+    {
+     "line": 13191,
+     "words": "Aike, leændaba ibingaswel ukukulunywa, uma amaProtestante"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "It speaks of Black people's own names for the Creator and says they already know the one true God, while faulting them for leaving him aside for ancestral spirits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2376,
+     "words": "nabantu abamnyama bayamazi nje kakade"
+    },
+    {
+     "line": 2392,
+     "words": "belu abati ng’«umEnzi»"
+    },
+    {
+     "line": 2431,
+     "words": "Bazibumbela însumansumane zamadhlozi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Its answers cite the Bible repeatedly and also quote Augustine by name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1780,
+     "words": "ekuluma ngamaqaba, uti"
+    },
+    {
+     "line": 15615,
+     "words": "Nant’ izwi lika’Augustin ocw. liti"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is a scan. The opening prayer pages were printed in two columns, which the scan has run together, so their lines read across one another.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "Isipambano. Jesu Kristo, inDodana yake"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "It also counts some non-Catholics as belonging to the Church's soul: other Christians not at fault for being outside, if they seek the truth, and people of no church who seek God and his truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15901,
+     "words": "Ol ikolwa lamabandhla ati aka Jesu"
+    },
+    {
+     "line": 15913,
+     "words": "Umuntu onge kolwa læa'bandhla, uma efuna uNkulunkulu"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "It teaches that ancestral spirits have no power, and that serving them is a very great sin which really serves Satan and demons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18444,
+     "words": "Ukuti amadhlozi akana'mandhla siyakwazi ngoba wona"
+    },
+    {
+     "line": 18564,
+     "words": "Okonzwa ngempela ng'abakonza amadhlozi ng'usatana"
+    },
+    {
+     "line": 18600,
+     "words": "Ukukonza amadhlozi kuy'isono esikulukazi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "It uses uNkulunkulu as its word for God. It reports that some people take the name for a man, or for the ancestor who began their nation, and calls this straying.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2397,
+     "words": "Aike, ngesikati abantu baduka kambe"
+    },
+    {
+     "line": 2399,
+     "words": "unkulunkulu ng’ukoko lowo owaqala isizwe sakwiti"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title page and bishop's leaf, lines 16-112; start of the catechism, lines 1715-1860"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "title page, lines 16-93, for anything on who Wanger was beyond the title Reverend"
+  },
+  {
+   "field": "audience",
+   "looked_in": "lines 16-200 and 1715-1860, for whom the 1912 printing was first meant before the 1915 leaf"
+  },
+  {
+   "field": "date",
+   "looked_in": "lines 16-112, for when the text was composed or first published"
+  },
+  {
+   "field": "edition",
+   "looked_in": "title page and bishop's leaf, lines 16-112, for whether the held pages are the 1912 printing as first issued or the corrected text the 1915 leaf speaks of"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why we are on earth, and how God can be known",
+   "ref": "Questions 1-3",
+   "lines": [
+    1757,
+    1797
+   ],
+   "anchor": {
+    "line": 1757,
+    "words": "Ukubekwa kwetu lapa emhlabeni, sibekelwe-ni na?"
+   },
+   "speaker": "the catechism's answers",
+   "questions": [
+    "C12.S7",
+    "C2.S6"
+   ],
+   "establishes": "We are placed on earth to know, serve and love God and reach heaven; life is a test. God is known by reason and by revelation, and Black people too know him as highest.",
+   "limit": "A Catholic catechism's teaching, not the voice of the people it describes. The English sense here is the record writer's reading of the Zulu; check the Zulu before quoting."
+  },
+  {
+   "id": "p2",
+   "label": "Ancestral spirits and the African knowledge of one Creator",
+   "ref": "Questions 34 and 35 (the scan prints 35 as 39)",
+   "lines": [
+    2345,
+    2450
+   ],
+   "anchor": {
+    "line": 2376,
+    "words": "nabantu abamnyama bayamazi nje kakade"
+   },
+   "speaker": "the catechism's answers",
+   "questions": [
+    "C11.S2",
+    "C11.S8"
+   ],
+   "establishes": "Ancestral spirits are not to be served or trusted. Black people already name one Creator, it says, but have set him aside and given the spirits the praise and sacrifice due to him.",
+   "limit": "A missionary-church account of Zulu-speaking belief, written to correct it. It is not evidence of how those believers themselves explained it."
+  },
+  {
+   "id": "p3",
+   "label": "What the ancestral spirit is, and why it has no power",
+   "ref": "Questions 446-452",
+   "lines": [
+    18362,
+    18558
+   ],
+   "anchor": {
+    "line": 18369,
+    "words": "Uma kutsho abantu, idhlozi ling'umoya womuntu osafa"
+   },
+   "speaker": "the catechism, reporting what people say and answering it",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "It calls false the belief that a dead person's spirit becomes a snake. A person does not end at death, but the dead have only human power; neither God nor Satan gives them more.",
+   "limit": "The belief is stated in order to be refuted. The description of it is the catechism's own."
+  },
+  {
+   "id": "p4",
+   "label": "Serving the spirits, sacrificed meat and beer, and the Mass instead",
+   "ref": "Questions 453-458",
+   "lines": [
+    18560,
+    18923
+   ],
+   "anchor": {
+    "line": 18710,
+    "words": "Ukukonza amadhlozi, ikolwa liyawakonza uma liwakolwa"
+   },
+   "speaker": "the catechism's answers",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Serving the spirits really serves Satan, it says, and is worse in a believer. It weighs when eating offered meat or beer is sinful, and points believers to the Mass instead.",
+   "limit": "The church's rules, not evidence of what people did. It quotes Deuteronomy's death penalty for enticing others to other gods, as spoken to Israel. The scan drops the end of question 455."
+  },
+  {
+   "id": "p5",
+   "label": "Whether baptism is necessary, who may give it, and infants",
+   "ref": "Questions 746-753 (several numbers are damaged in the scan)",
+   "lines": [
+    31106,
+    31337
+   ],
+   "anchor": {
+    "line": 31108,
+    "words": "Yebo, umbapatizo uswelekile nokusweleka"
+   },
+   "speaker": "the catechism's answers",
+   "questions": [
+    "C4.S5",
+    "C7.S1",
+    "C3.S7"
+   ],
+   "establishes": "Baptism is necessary; desire or martyrdom may serve where water is impossible. Anyone may baptise in urgent need. Infants who die unbaptised reach neither heaven nor hell; where they stay, God has not revealed.",
+   "limit": "Catholic sacramental teaching as set out here. The English sense is the record writer's reading of the Zulu; check the Zulu before quoting."
+  },
+  {
+   "id": "p6",
+   "label": "The Catholic Church as the only means of salvation",
+   "ref": "Questions 353-355",
+   "lines": [
+    15596,
+    15713
+   ],
+   "anchor": {
+    "line": 15612,
+    "words": "Njengoba iBandhla elikatolike liliBandhla lika’Jesu, kuyilo"
+   },
+   "speaker": "the catechism's answers",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The Catholic Church alone is the means of saving all people, it answers, like Noah's ark, and all are bound to belong. Whoever truly searches for God will find him and his Church.",
+   "limit": "It says the Church casts out no person, only the other church bodies, and refers to questions 360-361. Read those before summing up its view of outsiders.",
+   "read_with": "Questions 360-361, lines 15873-15926"
+  },
+  {
+   "id": "p7",
+   "label": "Who belongs to the Church, and who does not",
+   "ref": "Questions 360-361",
+   "lines": [
+    15873,
+    15926
+   ],
+   "anchor": {
+    "line": 15913,
+    "words": "Umuntu onge kolwa læa'bandhla, uma efuna uNkulunkulu"
+   },
+   "speaker": "the catechism's answers",
+   "questions": [
+    "C11.S5",
+    "C4.S6",
+    "C6.S4"
+   ],
+   "establishes": "Christians outside through no fault of their own, and people of no church, belong to the Church's soul if they seek the truth and do God's will as they see it.",
+   "limit": "The condition is a real search for truth: whoever knows of the Church and does not care to search is said to be in great danger. Those outside by their own fault do not belong."
+  },
+  {
+   "id": "p8",
+   "label": "When the pope and the bishops cannot err",
+   "ref": "Questions 303-305",
+   "lines": [
+    12932,
+    13018
+   ],
+   "anchor": {
+    "line": 12935,
+    "words": "UPapa angepambeke ngezindaba zokolo"
+   },
+   "speaker": "the catechism's answers",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "The pope cannot err when he decides a matter of faith or conduct from Peter's chair; ordinary speaking, preaching or writing is no such decision. Bishops agreeing with him, and general councils, likewise cannot err.",
+   "limit": "A Catholic statement of the church's teaching authority, asserted with little argument here. The list of councils that follows is damaged in the scan."
+  }
+ ]
+}

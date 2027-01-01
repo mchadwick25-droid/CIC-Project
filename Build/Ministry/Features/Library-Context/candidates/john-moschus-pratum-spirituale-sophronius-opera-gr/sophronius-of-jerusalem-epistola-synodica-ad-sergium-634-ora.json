@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "john-moschus-pratum-spirituale-sophronius-opera-gr/sophronius-of-jerusalem-epistola-synodica-ad-sergium-634-ora",
+ "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt",
+ "title": "Sophronius of Jerusalem: Synodical Letter to Sergius, sermons, miracles of Cyrus and John, Life of Mary of Egypt and poems",
+ "row_ids": [
+  "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3--sophronius-synodical-letter-and-works"
+ ],
+ "work_lines": [
+  24183,
+  93685
+ ],
+ "in_brief": "Works of Sophronius, monk and later patriarch of Jerusalem: a letter setting out his faith, sermons, miracle stories, the Life of Mary of Egypt and poems. The held Latin is readable but roughly scanned. Some authorship and dates are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Synodical Letter is headed as from Sophronius, a useless servant of Christ's holy city, to Sergius, patriarch of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26229,
+     "words": "et patriarche Constantinopoleos , Sophronius"
+    },
+    {
+     "line": 26230,
+     "words": "inutilis servus sancte Chrizti Dei nostri"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The volume gives a synodical letter, sermons, miracle accounts of saints Cyrus and John, a Life of Mary of Egypt, short lyric poems and liturgical pieces under Sophronius's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30319,
+     "words": "ORATIO I. — IN CHRISTI NATALITIA"
+    },
+    {
+     "line": 47842,
+     "words": "NARRATIO MIRACULORUM ss. CYRI ET JOANNIS"
+    },
+    {
+     "line": 69113,
+     "words": "VITA S. MARIE AGYPTIE"
+    },
+    {
+     "line": 71104,
+     "words": "SOPHRONII HIEROSOLYMITANI ARCHIEPISCOPI"
+    },
+    {
+     "line": 91219,
+     "words": "COMMENTARIUS LITURGICUS."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The Migne notice calls Sophronius a Damascene, companion of John Moschus, sophist, monk of St Sabas, then patriarch of Jerusalem. The heading to the Miracles places him in abbot Theodosius's monastery instead.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24201,
+     "words": "Sophronius, Damascenus, Joannis Moschi familiaris"
+    },
+    {
+     "line": 24202,
+     "words": "ac denique post Modestum"
+    },
+    {
+     "line": 44428,
+     "words": "MONASTERII ABBATIS | THEODOSII"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Migne notice gives his patriarchate as 629 to 638. A note there cites a view dating it from 633, and the printed Life puts his succession in 634.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24202,
+     "words": "ac denique post Modestum ab a. C. 629 ad 638"
+    },
+    {
+     "line": 24229,
+     "words": "ab a. 633 fuisse patriarcham"
+    },
+    {
+     "line": 25527,
+     "words": "tandem anno 634"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He sends the letter on becoming bishop, following a custom that new pontiffs tell the others what they believe. He says clergy, monks and laity forced the office on him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26463,
+     "words": "qui violenta manu me compulerunt"
+    },
+    {
+     "line": 26488,
+     "words": "Quia vero quzdam apostolica, atque prisca"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The letter addresses Sergius and asks him to receive it kindly from its bearers, the deacon Leontius and Polyeuctus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26228,
+     "words": "simo fratri, et consacerdoli Sergio"
+    },
+    {
+     "line": 30239,
+     "words": "ligiosum ſratrem nostrum Polyeuctum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The letter is a confession of the side that holds the five councils: it condemns those they condemned and affirms two natural operations in the one Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29289,
+     "words": "sanctas quinque synodos assequens, unam tantum"
+    },
+    {
+     "line": 27979,
+     "words": "utramque novimus operationem, essentialem dico"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The Migne notice dates the Christmas sermon to 638, with Jerusalem already taken. The sermon itself says Saracen swords keep the hearers from Bethlehem, and a note there gives 636 for Sophronius's death.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24270,
+     "words": "In Christi Natalitia ; sermo habitus a. C. 638"
+    },
+    {
+     "line": 30714,
+     "words": "verum Saracenico metu absterriti"
+    },
+    {
+     "line": 30437,
+     "words": "signatur obitus sancti"
+    },
+    {
+     "line": 30438,
+     "words": "anno 8alutis 636"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Sophronius says he went to the shrine of Cyrus and John with an eye disease, found little written on their miracles beyond two short sermons of Cyril, and so wrote them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44447,
+     "words": "Propter zgritudinem oculorum ad Cyrum et"
+    },
+    {
+     "line": 44453,
+     "words": "nibilgue invenientes que diximus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "In the same preface he says the martyrs often appeared to him as he wrote, handing him ink and pen and correcting his mistakes. This is a devotee's writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44730,
+     "words": "atramentum et calamum porrigentes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "authorship",
+   "statement": "Headings to the miracle collection call Sophronius a monk, and say he afterwards became bishop. This suggests he wrote it before he was patriarch.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44432,
+     "words": "QUI POSTMODUM EPISCOPUS FACTUS EST"
+    },
+    {
+     "line": 47841,
+     "words": "SOPHRONII MONACHI SOPHISTA"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The writer of Mary's Life says monks handed her story down by word of mouth. He had not heard of any written account, and wrote down what he had received.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70765,
+     "words": "Perseverarunt autem monachi"
+    },
+    {
+     "line": 70768,
+     "words": "non audivi — seripio signasse"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editorial biography says nothing in the Life of Mary settles whether Sophronius wrote it, and that its style differs greatly from his miracle accounts.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25420,
+     "words": "quam utramque talem esse"
+    },
+    {
+     "line": 25422,
+     "words": "multum alioqui diversus est"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The Migne notice says Baronius knew a Greek copy of the Synodical Letter addressed to Pope Honorius, not Sergius. It says the letter stands complete in the acts of the sixth council, 680.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24365,
+     "words": "in codice alio Greco non ad Sergium"
+    },
+    {
+     "line": 24368,
+     "words": "Latine integra in Actis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "Written in Greek; this edition prints Latin translations beside it, the miracles' Latin by Bonifacius and Anastasius the librarian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Language: grc (Greek with Latin"
+    },
+    {
+     "line": 44442,
+     "words": "Interpretibus Bonifacio consiliario"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "Held in Migne's Patrologia Graeca 87.3 (1860) as raw scan text: the Latin is mostly readable but has errors, and the Greek is garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Publisher: Paris: Migne, Patrologia Graeca vol. 87 part 3, 1860"
+    },
+    {
+     "line": 12,
+     "words": "Latin columns are what the OCR reads"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the letter was written: its heading and opening, lines 26222-26556, and the Migne notice, lines 24183-24240"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A new patriarch laments his office and sends his faith",
+   "ref": "Synodical Letter, opening",
+   "lines": [
+    26222,
+    26556
+   ],
+   "anchor": {
+    "line": 26463,
+    "words": "qui violenta manu me compulerunt"
+   },
+   "speaker": "Sophronius, writing to Sergius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He mourns his lost quiet, says clergy, monks and laity pressed him into office, asks prayers, and follows the old custom of setting out his faith to fellow bishops.",
+   "limit": "His own account in a formal letter, where reluctance was fitting to say. It shows one election as the elected man told it."
+  },
+  {
+   "id": "p2",
+   "label": "Three persons, one God, against two errors",
+   "ref": "Synodical Letter, on the Trinity",
+   "lines": [
+    26557,
+    26739
+   ],
+   "anchor": {
+    "line": 26573,
+    "words": "Credo igitur beati"
+   },
+   "speaker": "Sophronius",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He confesses one God in three persons, rejecting both those who divide the Godhead into three and those who collapse the persons into one.",
+   "limit": "A bishop's formal confession in technical terms, not popular teaching. Latin translation of the Greek, uncorrected scan."
+  },
+  {
+   "id": "p3",
+   "label": "One Christ doing both divine and human things",
+   "ref": "Synodical Letter, on the two operations",
+   "lines": [
+    27927,
+    28212
+   ],
+   "anchor": {
+    "line": 27979,
+    "words": "utramque novimus operationem, essentialem dico"
+   },
+   "speaker": "Sophronius, against Nestorius and Eutyches",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "One Christ works both kinds of act, each nature its own, without division or mixing; he is born, fed, grows, hungers and thirsts as truly human.",
+   "limit": "One side of a live dispute, argued to another patriarch. The scan is rough in places."
+  },
+  {
+   "id": "p4",
+   "label": "The councils accepted and teachers condemned",
+   "ref": "Synodical Letter, on the councils",
+   "lines": [
+    29099,
+    29300
+   ],
+   "anchor": {
+    "line": 29289,
+    "words": "sanctas quinque synodos assequens, unam tantum"
+   },
+   "speaker": "Sophronius",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "He reviews the councils through the fifth, names those condemned, among them Nestorius, Eutyches, Origen and Theodore of Mopsuestia, and says he keeps one definition of faith.",
+   "limit": "His account of the councils as a partisan of them; it does not give the condemned teachers' own case."
+  },
+  {
+   "id": "p5",
+   "label": "Christmas with Bethlehem out of reach",
+   "ref": "Christmas sermon",
+   "lines": [
+    30662,
+    30743
+   ],
+   "anchor": {
+    "line": 30682,
+    "words": "civitatem Bethleem"
+   },
+   "speaker": "Sophronius preaching in Jerusalem",
+   "questions": [
+    "C11.S4",
+    "C14.S1"
+   ],
+   "establishes": "Fear of Saracen swords keeps the congregation at home though Bethlehem is near. The preacher says their many sins made them unworthy to go, and urges repentance.",
+   "limit": "One sermon at a moment of invasion. In these lines the Saracens are an armed threat; their beliefs are not discussed."
+  },
+  {
+   "id": "p6",
+   "label": "Faith needs works",
+   "ref": "Christmas sermon, closing exhortation",
+   "lines": [
+    30757,
+    30818
+   ],
+   "anchor": {
+    "line": 30772,
+    "words": "dum Jacobum fratrem Domini"
+   },
+   "speaker": "Sophronius preaching",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Citing James, he says faith without works is dead, urges mercy joined to right faith, and says that doing God's will and keeping the true faith will turn back the invaders' sword.",
+   "limit": "A preacher's exhortation under threat, tying good works to rescue from attack. It is not a treatise on grace."
+  },
+  {
+   "id": "p7",
+   "label": "Why the miracles of Cyrus and John were written",
+   "ref": "Miracles of Cyrus and John, preface",
+   "lines": [
+    44436,
+    44760
+   ],
+   "anchor": {
+    "line": 44447,
+    "words": "Propter zgritudinem oculorum ad Cyrum et"
+   },
+   "speaker": "Sophronius, in his own person",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "He went to the martyrs' church for his eyes, wrote seventy miracles, contrasts them with pagan tales of demons, and says the martyrs helped him write.",
+   "limit": "A devotee's preface, written to fulfil a vow to the martyrs. It shows belief and practice, not independent proof of cures."
+  },
+  {
+   "id": "p8",
+   "label": "How Mary of Egypt's story came to be written",
+   "ref": "Life of Mary of Egypt, ending",
+   "lines": [
+    70727,
+    70806
+   ],
+   "anchor": {
+    "line": 70765,
+    "words": "Perseverarunt autem monachi"
+   },
+   "speaker": "The narrator of the Life",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "Zosimas told the monks; they passed the story on orally; the writer put it in writing, wishing, he says, to add nothing to the truth.",
+   "limit": "The writer's own claim of faithfulness, standing after a span of oral retelling. It does not let us check the story."
+  }
+ ]
+}

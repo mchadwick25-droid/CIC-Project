@@ -1,0 +1,469 @@
+{
+ "schema_version": 1,
+ "work_key": "hus-letters-workman-pope1904/the-letters-of-john-hus",
+ "file": "hus_letters_workman-pope1904.txt",
+ "title": "The Letters of John Hus",
+ "row_ids": [
+  "hus_letters_workman-pope1904--the-letters-of-john-hus"
+ ],
+ "work_lines": [
+  61,
+  14485
+ ],
+ "in_brief": "Letters by Jan Hus from 1408 to his last weeks at Constance in 1415, translated in 1904 by Pope with Workman's notes. They give Hus's own side of his quarrel with church authorities. The scan carries errors, and one appendix letter is doubted.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are Jan Hus's letters in English, translated almost wholly by R. Martin Pope; Herbert Workman wrote the life, introductions and notes and arranged the chronology.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "volume,  though  both  authors  are  jointly  responsible"
+    },
+    {
+     "line": 66,
+     "words": "wholly  the  work  of  Mr.  Pope"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The letters run from June 1408, in Prague, to Hus's last weeks at Constance in 1415. Many are undated, and the editors date them by inference.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1685,
+     "words": "(Undated:  June  30,  1408;  Prague)"
+    },
+    {
+     "line": 250,
+     "words": "Palacky.  In  some  cases,  as  the  notes  will  show,  the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The editors group the letters by stages of Hus's life: before Archbishop Zbinek's death, the years after it, exile, the journey to Constance, and two places of imprisonment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4761,
+     "words": "Letters  Written  during  the  Exile"
+    },
+    {
+     "line": 7150,
+     "words": "Letters  Written  on  the  Journey  to"
+    },
+    {
+     "line": 9940,
+     "words": "Letters  Written  from  the  Franciscan"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Recipients include an archbishop, a pope, cardinals, nuns, friends, disciples and whole communities, such as the people of Prague and the faithful Bohemians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1684,
+     "words": "I.  To  ZBINEK,  ARCHBISHOP  OF  PRAGUE"
+    },
+    {
+     "line": 3389,
+     "words": "IX.  To  JOHN  XXIII.,  THE  EOMAN  PONTIFF"
+    },
+    {
+     "line": 3536,
+     "words": "X.  To  THE  COLLEGE  OF  CARDINALS"
+    },
+    {
+     "line": 11221,
+     "words": "LXIV.   To  ALL  THE  PEOPLE  OF  BOHEMIA"
+    },
+    {
+     "line": 336,
+     "words": "LETTER  II.    TO  THE  NUNS  OF  A  CERTAIN  CONVENT"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The translators chiefly followed Palacky's Documenta (Prague, 1869), collated with Hofler's text where readings changed the sense.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "The  text  we  have  chiefly  followed  is  the  great"
+    },
+    {
+     "line": 118,
+     "words": "H. — seem  to  us  in  some  cases  to  be  preferable"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Hus wrote in Latin and at times in Czech. The Czech letters are translated through Kvicala's Latin version in Palacky, compared with Hofler's German, not directly from Czech.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "published.  For  the  translation  of  the  few  Czech"
+    },
+    {
+     "line": 133,
+     "words": "letters,  we  have  depended  entirely  on  J.  Kvicala's"
+    },
+    {
+     "line": 4976,
+     "words": "this  letter  is  written  in  Czech"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The editor says Peter Mladenowic, John of Chlum's secretary, preserved most of the eighty-two letters, and Luther's 1537 Latin edition is now the only source of many.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1350,
+     "words": "of  these  letters  we   owe  for"
+    },
+    {
+     "line": 1283,
+     "words": "which  now  forms  the  sole  extant  source  of  many"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The book collects Hus's surviving letters, eighty-two by the editor's count, for the general reader first, with notes and linking introductions by Workman.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "student,  is  intended  primarily  for  the  general"
+    },
+    {
+     "line": 221,
+     "words": "statements  in  the  introductions.  The  reason  for"
+    },
+    {
+     "line": 1346,
+     "words": "of  which  have  escaped  the  ravages  of  Time"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The letters give Hus's own side of the quarrel; in them opponents such as Palecz and Michael are reported through his eyes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12092,
+     "words": "LXXIII.  To  HIS  FRIENDS  AT  CONSTANCE"
+    },
+    {
+     "line": 12095,
+     "words": "Dear  friends,  I  must  tell  you  of  what  Palecz  said"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The 1904 editor reads Hus as a martyr less to his convictions against current beliefs than to fidelity to conscience. This is the editor's interpretation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10913,
+     "words": "Hus  was  a  martyr  not  so  much  to  his  convictions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The 1904 editors accept Loserth's finding that Hus depended deeply on Wyclif, and think their notes will show equal dependence on Gratian's Decretum. They say he did not know the Fathers at first hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "authors  was  not  first  hand"
+    },
+    {
+     "line": 196,
+     "words": "1884),  established  the  deep  dependence  of  Hus  upon"
+    },
+    {
+     "line": 203,
+     "words": "ence  of  Hus  upon  the  great  mediaeval  text-book"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Appendix A, an undated letter to a priest, is doubtful. The editors incline to think it a pious fraud, certainly interpolated where it urges communion in both kinds. Do not quote it as Hus's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13409,
+     "words": "The  letter  seems  to  us  either  a  pious"
+    },
+    {
+     "line": 13412,
+     "words": "Of  the  two,  we  incline  to  the  former  opinion"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This copy is a raw scan: the body text keeps its OCR errors, and page headings and footnotes run into the letters. Check wording against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "Provenance note: Body text unaltered including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "For a few letters the editors have only older printed collections, the Monumenta or Luther's Epistolae Piissimae, whose text they call doctored.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "the  few  letters  for  which  we  must  depend  alone"
+    },
+    {
+     "line": 185,
+     "words": "on  the  doctored  text  of  the  Monumenta"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Not every letter printed here is by Hus. Letters to him from John of Chlum and from an unnamed member of the Council, \"the Father\", stand among his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8474,
+     "words": "JOHN  OP  CHLUM  TO  MASTER  JOHN  Hus"
+    },
+    {
+     "line": 11562,
+     "words": "THE  \"FATHER\"  TO  MASTER  JOHN  Hus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The preface says Workman's notes to the letters give authorities but his introductions do not, and refers readers to his Age of Hus. Some introductions do name a source in passing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "to  the  Letters  Mr.  Workman  gives  authorities"
+    },
+    {
+     "line": 220,
+     "words": "no  authorities  are  given"
+    },
+    {
+     "line": 8408,
+     "words": "(Mladenowic's  Relatio  in  Doc."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface and part headings, lines 61-305 and 4761-9945"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Obey God rather than the Pope on preaching",
+   "ref": "Letter VIII, May 1411",
+   "lines": [
+    3171,
+    3388
+   ],
+   "anchor": {
+    "line": 3360,
+    "words": "ferred  in  the  matter  of  preaching  to  obey  God  rather"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Hus argues from Acts and from Jerome, Augustine, Gregory, Bernard and Isidore that unlawful commands must be refused, and applies this to the ban on his preaching.",
+   "limit": "Hus's own defence in a quarrel; the editors trace his quotations largely to Gratian and question some attributions."
+  },
+  {
+   "id": "p2",
+   "label": "Why the people of Prague should not abjure",
+   "ref": "Letter XVI, October 1412",
+   "lines": [
+    4995,
+    5068
+   ],
+   "anchor": {
+    "line": 5017,
+    "words": "Moreover,  you  ought  to  know  that  to  abjure  is"
+   },
+   "speaker": "Jan Hus",
+   "questions": [],
+   "establishes": "Hus explains that to abjure is to renounce what one holds: whoever abjures on demand either admits to heresy or gives up the truth, and is a perjurer if he still believes it.",
+   "limit": "His advice to supporters during exile, not a general account of how heresy was judged."
+  },
+  {
+   "id": "p3",
+   "label": "Persecution and the abomination of the beast",
+   "ref": "Letter XXVI, early 1413",
+   "lines": [
+    6213,
+    6305
+   ],
+   "anchor": {
+    "line": 6276,
+    "words": "battle ;  for  the  reconnoitres  of  Antichrist  have"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Writing to the university rector, Hus welcomes suffering for Christ and says the Pope and his prophets, masters, doctors and priests hide the abomination of the beast Antichrist.",
+   "limit": "Polemic from one side in the heat of conflict; the editor takes the allusion to be to John XXIII."
+  },
+  {
+   "id": "p4",
+   "label": "Farewell before the journey to Constance",
+   "ref": "Letter XXXIV, October 1414",
+   "lines": [
+    7474,
+    7597
+   ],
+   "anchor": {
+    "line": 7517,
+    "words": "without  safe-conduct.3  into  the  midst  of  many  of"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Hus tells his followers he sets out without a safe-conduct among enemies, asks prayer for constancy, and says suffering by God's grace cleanses from sin.",
+   "limit": "Hus's expectation at departure. The editor says a safe-conduct had been promised but had not reached him, and that enemies obtained this Czech letter; Hus complained of their Latin translation."
+  },
+  {
+   "id": "p5",
+   "label": "Advice to a disciple on life, Bible and danger",
+   "ref": "Letter LXVI, June 1415",
+   "lines": [
+    11401,
+    11582
+   ],
+   "anchor": {
+    "line": 11415,
+    "words": "of  humility  to  the  people  I  preached  to.     Delight  to"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Hus urges Martin to preach, read the Bible, use the commentators where he does not understand, and not fear death.",
+   "limit": "One teacher's counsel to one disciple, written from prison."
+  },
+  {
+   "id": "p6",
+   "label": "Exhortations to all the people of Bohemia",
+   "ref": "Letter LXIV, June 1415",
+   "lines": [
+    11221,
+    11362
+   ],
+   "anchor": {
+    "line": 11241,
+    "words": "Faithful  and  beloved  of  God,  lords  and  ladies,  rich"
+   },
+   "speaker": "Jan Hus",
+   "questions": [],
+   "establishes": "Expecting sentence, Hus exhorts lords, citizens, artisans, servants, masters and students, and asks support for the Bethlehem chapel.",
+   "limit": "Hus's farewell hopes for his own people; it shows what he asked, not what they did."
+  },
+  {
+   "id": "p7",
+   "label": "Defending the cup for lay people",
+   "ref": "Letter LXXI, June 1415",
+   "lines": [
+    11980,
+    12025
+   ],
+   "anchor": {
+    "line": 11986,
+    "words": "Christ's  word,  do  not  oppose  the  sacrament  of  the"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Hus tells the Bethlehem preacher not to oppose the lay cup, saying Christ instituted it and only custom stands against it. He reports that the Council condemned it and would punish it as heresy.",
+   "limit": "A late position from Constance; the editor says Hus had no very definite ideas on it before his imprisonment."
+  },
+  {
+   "id": "p8",
+   "label": "Whether to abjure errors he says he never held",
+   "ref": "Letter LXXIII, June 1415",
+   "lines": [
+    12092,
+    12230
+   ],
+   "anchor": {
+    "line": 12101,
+    "words": "me  your  own  ideas ;  how  would  you  act  if  you  knew"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C9.S2",
+    "C6.S5"
+   ],
+   "establishes": "Hus reports being pressed to abjure errors he denied holding, and an opponent's boast that he would soon burn. He then meditates on Christ's fear and prays for courage.",
+   "limit": "Hus's own report of prison talks. The words of Palecz and Michael reach us only through him, and this is one man's case."
+  }
+ ]
+}

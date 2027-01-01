@@ -1,0 +1,479 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-adulterinis-coniugiis-on-adulterous-marriages-two-books-c",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "Augustine, On Adulterous Marriages, to Pollentius, two books (Latin scan, CSEL 41)",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-adulterinis-coniugiis-on-adulterous-marriages-two-books"
+ ],
+ "work_lines": [
+  18103,
+  21070
+ ],
+ "in_brief": "In two Latin books Augustine answers Pollentius on separation and remarriage. He holds that neither husband nor wife may remarry while the other lives, even after adultery. He also treats unbelieving spouses, baptizing the dying, and equal chastity for men.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it. His Retractations lists two books to Pollentius on adulterous marriages and gives the opening words of each.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13182,
+     "words": "Scripsi duos libros de coniugiis adulterinis"
+    },
+    {
+     "line": 18103,
+     "words": "AD POLLENTIVM DE ADVLTERINIS CONIVGIIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Retractations, which follow the order of writing as far as Augustine can manage, place it late in the second book, among works written as bishop.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 1685,
+     "words": "quis opuscula mea ordine, quo scripta sunt, legerit"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9007,
+     "words": "Librorum, quos episcopus elaboraui, primi duo sunt ad"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13182,
+     "words": "Scripsi duos libros de coniugiis adulterinis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A 1924 German handbook and the 19th-century introduction to Augustine in the English series both date it about 419.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1529,
+     "words": "um 419 geschrieben"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2596,
+     "words": "De adulterinis"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1528,
+     "words": "De coniugiis adulterinis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to Pollentius, called a dearest brother, who had written to Augustine putting questions on these matters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18109,
+     "words": "ater dilectissime Pollenti"
+    },
+    {
+     "line": 18110,
+     "words": "quas ad me scribens tamquam consulendo tractasti"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The first book was issued at the brothers' urging before Pollentius's added points could be answered, so Augustine wrote a second to meet them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19762,
+     "words": "repente illud editum est"
+    },
+    {
+     "line": 19764,
+     "words": "hinc factum est, ut altero seorsum opusculo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a two-book answer that quotes the correspondent's views and argues from Scripture, mainly Paul and the Gospels on marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18111,
+     "words": "his autem qui sunt in coniugio praecipio"
+    },
+    {
+     "line": 19756,
+     "words": "Ad ea, quae mihi scripseras, frater religiose PoUenti"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine holds that a wife may not leave a husband who has not been unfaithful, and that after leaving an adulterer she still may not remarry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18400,
+     "words": "dicimus non licere alteri nubere"
+    },
+    {
+     "line": 18401,
+     "words": "non licere omnino discedere"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Pollentius held that a woman leaving a faithful husband should not remarry, while one leaving an adulterer may, though unwisely. Where he is quoted, the view is his.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18123,
+     "words": "uidetur enim tibi tunc a uiro disce"
+    },
+    {
+     "line": 18395,
+     "words": "autem dicis licere quidem, sed non expedire"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Augustine says he had treated the question many years earlier, in his books on the Sermon on the Mount, and gives the view he took there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18118,
+     "words": "sicut ego sensi in eis libris"
+    },
+    {
+     "line": 18119,
+     "words": "de sermone euangelico scripsi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "In the second book he quotes a ruling of the emperor Antoninus, found in the Gregorian law code, that a faithless husband's conduct must also be weighed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20088,
+     "words": "legant, quid imperator Antoninus"
+    },
+    {
+     "line": 20094,
+     "words": "apud Gregorianum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "In the Retractations Augustine says he does not know whether he solved this very hard question, and feels he did not reach a complete answer.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13183,
+     "words": "secundum scripturas cupiens soluere difficillimam quaestionem"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13185,
+     "words": "peruenisse ad huius rei perfectionem sentio"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Zycha says the older manuscripts of this work should be followed except at clear errors, and that the manuscripts divide into two groups.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1568,
+     "words": "opusculum spectatur, dubium esse non potest"
+    },
+    {
+     "line": 1572,
+     "words": "duas partes lacunositate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Joseph Zycha's Latin edition in CSEL 41 (Vienna, 1900), held as an uncorrected scan with the manuscript notes mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "ex recensione Iosephi Zycha"
+    },
+    {
+     "line": 4,
+     "words": "1900 (title page: MDCCCC"
+    },
+    {
+     "line": 9,
+     "words": "with their printed apparatus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18109,
+     "words": "Prima qiiaestio est"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat (with Latin apparatus criticus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Beyond remarriage, the work treats leaving an unbelieving spouse, baptizing dying catechumens who cannot answer, and holding husbands to the same chastity as wives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19005,
+     "words": "Quocirca si diraittere infidelem coniugem non liceret"
+    },
+    {
+     "line": 19655,
+     "words": "Catechumenis ergo in huius uitae ultimo con"
+    },
+    {
+     "line": 20917,
+     "words": "cum enim par forma sit in hoc uinculo uiri et uxoris"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Zycha counts this among the works whose text, with the manuscript evidence then available, could not be rested firmly on a single witness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "in scriptis autem"
+    },
+    {
+     "line": 269,
+     "words": "critica quae nunc parabilis est fieri non posse"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the openings of both books, lines 18103-18130 and 19756-19800, the ending, lines 21013-21060, and Retractations lines 13182-13196"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "May a wife who leaves remarry?",
+   "ref": "Book I, sections 1-4",
+   "lines": [
+    18109,
+    18315
+   ],
+   "anchor": {
+    "line": 18109,
+    "words": "Prima qiiaestio est"
+   },
+   "speaker": "Augustine, stating Pollentius's view and answering it",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Paul's words are read to forbid a spouse to leave except for unfaithfulness, and to bar one spouse from choosing continence without the other's consent.",
+   "limit": "Augustine's reading, argued against Pollentius's. It states teaching, not how couples behaved."
+  },
+  {
+   "id": "p2",
+   "label": "Leaving an unbelieving spouse",
+   "ref": "Book I, sections 19-22",
+   "lines": [
+    19005,
+    19150
+   ],
+   "anchor": {
+    "line": 19005,
+    "words": "Quocirca si diraittere infidelem coniugem non liceret"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Leaving an unbelieving partner is lawful but not helpful, since it can drive that partner from salvation. Paul advises against it rather than the Lord commanding.",
+   "limit": "Concerns marriages begun before either became a believer. It is his interpretation of 1 Corinthians 7."
+  },
+  {
+   "id": "p3",
+   "label": "Mixed marriage, Cyprian, and an obscure question",
+   "ref": "Book I, sections 31-32",
+   "lines": [
+    19567,
+    19636
+   ],
+   "anchor": {
+    "line": 19586,
+    "words": "beatissimus Cyprianus inde non dubitet"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He recalls no clear New Testament ban on believers marrying unbelievers, though Cyprian counted it a serious sin, and calls the marriage question very dark and tangled.",
+   "limit": "His own recollection and judgment. Cyprian's view is reported only briefly."
+  },
+  {
+   "id": "p4",
+   "label": "Baptizing the dying who cannot answer",
+   "ref": "Book I, sections 33-35",
+   "lines": [
+    19655,
+    19753
+   ],
+   "anchor": {
+    "line": 19655,
+    "words": "Catechumenis ergo in huius uitae ultimo con"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S5",
+    "C7.S1",
+    "C7.S5"
+   ],
+   "establishes": "Dying catechumens who cannot speak, but whose Christian intention is known, should be baptized, even those in adulterous unions, and dying penitents reconciled. Others are more cautious.",
+   "limit": "His opinion, openly offered beside a stricter one. It shows that practice and judgment varied."
+  },
+  {
+   "id": "p5",
+   "label": "The adulteress forgiven, and a story cut from copies",
+   "ref": "Book II, sections 5-6",
+   "lines": [
+    19987,
+    20041
+   ],
+   "anchor": {
+    "line": 20024,
+    "words": "metuentes peccandi inpunitatem dari"
+   },
+   "speaker": "Augustine, to Pollentius",
+   "questions": [
+    "C5.S3a",
+    "C8.S4"
+   ],
+   "establishes": "Augustine says a husband should forgive a repentant wife, since Christ did not condemn the adulteress. He believes some men removed that story from their copies, fearing it let wives sin freely.",
+   "limit": "His own belief about why copies lacked the story, marked by 'I think'. He gives it while attacking these men as having little faith or being enemies of the true faith."
+  },
+  {
+   "id": "p6",
+   "label": "Antoninus, husbands and equal fidelity",
+   "ref": "Book II, sections 7-8",
+   "lines": [
+    20043,
+    20138
+   ],
+   "anchor": {
+    "line": 20083,
+    "words": "quibus displicet, ut inter uirura et uxorem par pudicitiae"
+   },
+   "speaker": "Augustine, quoting an imperial ruling",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Husbands who dislike one rule of chastity for both sexes are told that even a non-Christian emperor held a husband's own unfaithfulness against him.",
+   "limit": "Augustine's use of one imperial ruling in an argument. It does not show how courts usually acted."
+  },
+  {
+   "id": "p7",
+   "label": "Husbands may not kill an adulterous wife",
+   "ref": "Book II, sections 14-16",
+   "lines": [
+    20514,
+    20697
+   ],
+   "anchor": {
+    "line": 20642,
+    "words": "coniugem occidere, sed tantum dimittere"
+   },
+   "speaker": "Augustine, with Pollentius's objections quoted",
+   "questions": [
+    "C8.S4",
+    "C7.S5"
+   ],
+   "establishes": "A Christian may not kill an adulterous wife, only send her away. Killing her and remarrying while she lives are both forbidden; a man set on doing wrong should sooner remarry than kill.",
+   "limit": "An argument about principle. He also states an objection, that killing could be cleansed by penance while a lasting adulterous union could not, and rejects what it is used to prove."
+  },
+  {
+   "id": "p8",
+   "label": "The same chastity for men, and unwilling clergy",
+   "ref": "Book II, sections 20-22",
+   "lines": [
+    20910,
+    21057
+   ],
+   "anchor": {
+    "line": 21017,
+    "words": "continentiam clericorum, qui plerumque ad eandem sarcinam"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4",
+    "C6.S1",
+    "C6.S6"
+   ],
+   "establishes": "Men are bound as women are. As an example he cites the continence of clergy, who he says are often seized against their will for that burden, yet keep it to the end.",
+   "limit": "One bishop's example, used to shame husbands. He says 'often' but gives no number and no place."
+  }
+ ]
+}

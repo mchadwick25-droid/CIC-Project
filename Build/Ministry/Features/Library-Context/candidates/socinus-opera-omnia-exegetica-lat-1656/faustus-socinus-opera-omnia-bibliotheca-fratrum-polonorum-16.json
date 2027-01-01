@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "socinus-opera-omnia-exegetica-lat-1656/faustus-socinus-opera-omnia-bibliotheca-fratrum-polonorum-16",
+ "file": "socinus_opera-omnia-exegetica-lat_1656.txt",
+ "title": "Faustus Socinus, Collected Works: the exegetical and teaching volume (Latin, 1656)",
+ "row_ids": [
+  "socinus_opera-omnia-exegetica-lat_1656--socinus-exegetical-and-didactic-works"
+ ],
+ "work_lines": [
+  11,
+  120541
+ ],
+ "in_brief": "A Latin volume of Faustus Socinus's commentaries, doctrinal tracts and letters, printed in the Library of the Polish Brethren with an admiring Life. Its tracts include works on scripture, justification and baptism. Some pieces are unfinished or were first printed elsewhere. The scan is uncorrected, so check quotations against the page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page presents these as the collected works of Faustus Socinus of Siena, with this volume holding the exegetical and teaching works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "FAUSTI SOCINI"
+    },
+    {
+     "line": 64,
+     "words": "Opera Exegetica"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page reads Irenopolis, after the year of the Lord 1656.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "Poft annum Domini i 6 5 6."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The file's description takes the printed place Irenopolis to be Amsterdam.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Irenopoli (Amsterdam)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The title page places the volume in the Library of the Polish Brethren whom people call Unitarians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11,
+     "words": "Bibliotheca Fratrum Polonorum quos Unitarios vocant,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The volume is in Latin; the tract on faith and works is headed as taken from an Italian letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91840,
+     "words": "Ex Italicis Ut erit , ad clarijjmum virum N. N."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Near the front, after an introductory essay, stands an admiring Life of the author by a writer styled only a Polish knight; the file's description names him as Samuel Przypkowski.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "SUPER HISCE OPERIBUS."
+    },
+    {
+     "line": 618,
+     "words": "Confer ipt a ab Equite Eolono."
+    },
+    {
+     "line": 2,
+     "words": "Vita Authoris by Samuel Przypkowski"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The scan of the Life reads 1559 for Socinus's birth, yet says he was about fourteen years younger than his uncle Laelius and died in 1604 in his sixty-fifth year. These disagree.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 775,
+     "words": "Narus cft duabus horis"
+    },
+    {
+     "line": 776,
+     "words": "Mortuus eft anno 1604"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The Sermon on the Mount commentary was dictated at others' request; its preface says it was given off the cuff, unfinished and not even revised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1175,
+     "words": "precibus quorundam indudut F. Socinus"
+    },
+    {
+     "line": 1176,
+     "words": "Qua licet ex tempore didat a"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The volume gathers several kinds of writing, including commentaries, letters to friends, and tracts on scripture's authority, justification and baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "De Authoritate Sacrae Scripturae"
+    },
+    {
+     "line": 107,
+     "words": "De Juftificatione"
+    },
+    {
+     "line": 112,
+     "words": "De Baptilmo De Coena Domini"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The first letter is addressed to Matthaeus Radecius, formerly secretary of the city of Danzig.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53947,
+     "words": "MATTHAEUM RADE CIUM"
+    },
+    {
+     "line": 53949,
+     "words": "Olim Secretarium"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A Raków preface of 1611 says the tract on scripture's authority was written over forty years before and printed at Seville under a Jesuit's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38580,
+     "words": "quadraginta & aliquot confcripferat. Editus idem erat Hifpali"
+    },
+    {
+     "line": 38581,
+     "words": "fub nomine cujufdam Dominici LopezSo"
+    },
+    {
+     "line": 38590,
+     "words": "Racovix , Calend. April"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text in which long s is read as f, so check any quotation against the page image.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "long-s is systematically read as f"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The title page describes two volumes, one of exegetical and teaching works and one of polemical works, and says some pieces not printed before have been added.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "Quorum prior continet ejus"
+    },
+    {
+     "line": 72,
+     "words": "quaedam ha&enus inedita"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "title pages and catalogue, lines 11-135; Life, lines 615-1127; prefaces at lines 1127-1200 and 38575-38590"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Eye for eye: may a Christian magistrate repay injury with injury?",
+   "ref": "Explanation of Matthew 5:38",
+   "lines": [
+    5197,
+    5600
+   ],
+   "anchor": {
+    "line": 5498,
+    "words": "lionis inferre ; dicendum omnino videtur , eum non"
+   },
+   "speaker": "Socinus, in dictated commentary",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Argues that Christ's words turn Christians from revenge, even through the courts, and that a Christian magistrate cannot impose like-for-like punishment, as contrary to charity and prudence.",
+   "limit": "One dictated, unrevised commentary. It forbids revenge, not every act of a magistrate; going to court simply to recover property is allowed. Two columns are mixed in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Who is 'the true God' in 1 John 5:20?",
+   "ref": "On 1 John, chapter 5",
+   "lines": [
+    38385,
+    38545
+   ],
+   "anchor": {
+    "line": 38400,
+    "words": "Nemo nefeit , hxc Verba vulgo"
+   },
+   "speaker": "Socinus, commenting",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Argues that 'This is the true God' does not call Jesus the true God: either it refers to the Father or, as Socinus prefers, to all that was said before.",
+   "limit": "A polemical reading against those who use the verse to prove Christ's divinity; Socinus's view, not a settled exegesis."
+  },
+  {
+   "id": "p3",
+   "label": "Why trust the New Testament writers?",
+   "ref": "On the Authority of Sacred Scripture, ch. 1",
+   "lines": [
+    38593,
+    38720
+   ],
+   "anchor": {
+    "line": 38637,
+    "words": "Quatuorfunr, ut videtur» cauflae"
+   },
+   "speaker": "Socinus",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "Sets out four reasons a book's authority could be doubted and begins to argue that none applies to the New Testament.",
+   "limit": "The opening of an argument addressed first to those who already hold the Christian religion true."
+  },
+  {
+   "id": "p4",
+   "label": "Faith, trust and obedience in justification",
+   "ref": "On Faith and Works",
+   "lines": [
+    91835,
+    92030
+   ],
+   "anchor": {
+    "line": 91907,
+    "words": "Hoc liquidcm fola res"
+   },
+   "speaker": "Socinus, answering a correspondent",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Holds that justifying faith is trust in Christ, that obedience is its completion and form, and that sins are forgiven only to those who submit to God.",
+   "limit": "One letter's answer to questions from an unnamed man; the printed pages are two-column and the scan mixes lines."
+  },
+  {
+   "id": "p5",
+   "label": "Must Christians be baptised with water?",
+   "ref": "On Water Baptism",
+   "lines": [
+    104845,
+    104927
+   ],
+   "anchor": {
+    "line": 104899,
+    "words": "nulquam nec apertis verbis baptifmum aqux"
+   },
+   "speaker": "Socinus",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Laments division over baptism and says the New Testament writings show no clear command of water baptism for all Christians for ever.",
+   "limit": "The opening of a disputation he expects others to oppose; the full case follows these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Should Christians gather where the church has failed?",
+   "ref": "Letter 1, to Radecius",
+   "lines": [
+    53945,
+    54143
+   ],
+   "anchor": {
+    "line": 53971,
+    "words": "Jam diu enim, id"
+   },
+   "speaker": "Socinus, to Radecius",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Counts as true churches all where Christ's commands are heard, urges Radecius's circle to meet, and denies that a special mandate is needed to restore gatherings.",
+   "limit": "One letter to one circle, dated Cracow 24 September 1584; it gives Socinus's side of the question."
+  }
+ ]
+}

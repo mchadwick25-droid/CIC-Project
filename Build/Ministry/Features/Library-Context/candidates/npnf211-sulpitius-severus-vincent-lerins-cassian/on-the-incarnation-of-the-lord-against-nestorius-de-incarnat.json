@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf211-sulpitius-severus-vincent-lerins-cassian/on-the-incarnation-of-the-lord-against-nestorius-de-incarnat",
+ "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+ "title": "On the Incarnation of the Lord, Against Nestorius",
+ "row_ids": [
+  "npnf211_sulpitius-severus-vincent-lerins-cassian--on-the-incarnation-of-the-lord-against-nestorius-de-2",
+  "npnf211_sulpitius-severus-vincent-lerins-cassian--on-the-incarnation-of-the-lord-against-nestorius-de"
+ ],
+ "work_lines": [
+  48459,
+  55208
+ ],
+ "in_brief": "John Cassian's seven books against Nestorius, written at the urging of Leo of the Roman church. They argue that Christ born of Mary was God, link the new teaching to Pelagius, and end with an appeal to Constantinople. It is sharp polemic from one side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "John Cassian writes in the first person. He says he had already finished his Conferences and that John, bishop of Constantinople, admitted him to the sacred ministry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48477,
+     "words": "When I had now finished"
+    },
+    {
+     "line": 55143,
+     "words": "disciple. For I was admitted into the sacred ministry by the Bishop"
+    },
+    {
+     "line": 48463,
+     "words": "THE SEVEN BOOKS OF JOHN CASSIAN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Cassian says Leo, of the Roman church and ministry, pressed him to write against a new heresy, and that he took this on reluctantly, in obedience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48486,
+     "words": "dear Leo, my esteemed and highly regarded friend, ornament that you are"
+    },
+    {
+     "line": 48514,
+     "words": "by a victory over our foe. And so you require and charge us to raise"
+    },
+    {
+     "line": 48526,
+     "words": "my Lord commands me this as well as you"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Gibson dates publication to 430, before the Council of Ephesus and, he thinks, before Augustine died that August. Petschenig, the Latin editor, says only between 428 and 431, nearer 431.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15599,
+     "words": "against Nestorius. The work was evidently done in haste, and published"
+    },
+    {
+     "line": 15600,
+     "words": "in 430, before the Council of Ephesus (for Cassian speaks of Nestorius"
+    },
+    {
+     "file": "cassian_institutes-and-contra-nestorium_petschenig1888.txt",
+     "line": 712,
+     "words": "propius tamen ad a. 431 quam ad 428"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a polemical treatise in seven books that argues from Scripture, the creed of Antioch and earlier Christian writers, often addressing the opponent directly as \"you\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52362,
+     "words": "Therefore since we have,"
+    },
+    {
+     "line": 52827,
+     "words": "I appeal then to you, to"
+    },
+    {
+     "line": 54729,
+     "words": "But it is quite time to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Cassian writes as an opponent of Nestorius and Pelagius. He argues that the two teachings are akin, both making Christ a man who afterwards gained Godhead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48688,
+     "words": "old in the character of its errors. Indeed it blasphemously taught that"
+    },
+    {
+     "line": 48738,
+     "words": "Whence this new author"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The opponent appears here through Cassian's quotations and attacks, in very harsh language. Read it as one side's case, not as Nestorius's own account.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 53201,
+     "words": "And so, you wretched, insane,"
+    },
+    {
+     "line": 53577,
+     "words": "holy nativity, hisses out against the Church of God and says:"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The work opens to Leo, and near its end Cassian turns to the people of Constantinople, urging them to separate from Nestorius and keep their ancestral faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48486,
+     "words": "dear Leo, my esteemed and highly regarded friend"
+    },
+    {
+     "line": 55159,
+     "words": "live within the circuit of Constantinople, and who are my"
+    },
+    {
+     "line": 55161,
+     "words": "separate yourselves from that ravening wolf who"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Cassian wrote in Latin. This volume gives Gibson's English, and a Latin edition by Petschenig is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48487,
+     "words": "of the Roman Church and sacred ministry,"
+    },
+    {
+     "line": 48488,
+     "words": "veneranda ac suscipienda caritas mea"
+    },
+    {
+     "file": "cassian_institutes-and-contra-nestorium_petschenig1888.txt",
+     "line": 1,
+     "words": "Contra Nestorium libri VII"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Gibson's English (Nicene and Post-Nicene Fathers, second series, volume 11) predates Petschenig's edition of this work. He says that edition was compared with Ciacconius's older text, and the notes give the chief differences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14924,
+     "words": "Rev. Edgar C. S. Gibson, M.A.,"
+    },
+    {
+     "line": 16335,
+     "words": "translation it has been used throughout the Conferences. The volume"
+    },
+    {
+     "line": 16337,
+     "words": "appeared too late for the translation to be made from it"
+    },
+    {
+     "line": 16338,
+     "words": "however, been carefully compared with the text of Ciacconius, which"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Gibson reports that the work seems never to have been especially popular and that, so far as was then known, only seven manuscripts survive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16170,
+     "words": "appears never to have obtained any special popularity, and, so far as"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Book VII gathers statements from other Christian writers, among them Hilary, Ambrose, Jerome, Rufinus, Augustine, Gregory of Nazianzus, Athanasius and John Chrysostom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54734,
+     "words": "and famous for his life as well as for his eloquence"
+    },
+    {
+     "line": 54863,
+     "words": "Rufinus also, a Christian"
+    },
+    {
+     "line": 55076,
+     "words": "As for John the glory of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Book I quotes at length the recantation of Leporius, who had taught Pelagian views in Gaul and whom Cassian says he helped to correct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48770,
+     "words": "had a like bad beginning. For Leporius, then a monk, now a presbyter,"
+    },
+    {
+     "line": 48773,
+     "words": "aforesaid heresy in Gaul, was admonished by us and corrected by God,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Gibson judges the treatise distinctly weaker than Cassian's earlier writings, hasty, with some inaccurate language about the Incarnation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15605,
+     "words": "of Person; but, taken as a whole, the treatise is distinctly of less"
+    },
+    {
+     "line": 15607,
+     "words": "which it was composed by the occasional use of inaccurate language on"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Gibson notes a coldness in how Cassian names Augustine, \"the priest of Hippo\", in Book VII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54870,
+     "words": "born of man? Augustine the priest"
+    },
+    {
+     "line": 54872,
+     "words": "On the coldness with which Augustine is here"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Gennadius, as quoted in Gibson's note, says Cassian wrote these seven books at Leo's request, and so ended his literary work, and his life, at Marseilles.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48491,
+     "words": "request of Leo, then archdeacon of Rome and afterwards Bishop, he wrote"
+    },
+    {
+     "line": 48493,
+     "words": "brought to a close his literary labours at Marseilles, as well as his"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Gibson's notes could not trace two quotations in the writings that survive: one of those Cassian gives as Ambrose's, and the one he gives as John Chrysostom's.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 54805,
+     "words": "These words are"
+    },
+    {
+     "line": 55084,
+     "words": "The passage has"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Cassian broke his silence",
+   "ref": "Preface",
+   "lines": [
+    48473,
+    48540
+   ],
+   "anchor": {
+    "line": 48484,
+    "words": "tongue for the future. But you have overcome my determination and"
+   },
+   "speaker": "Cassian, to Leo",
+   "questions": [],
+   "establishes": "Cassian meant to write no more after the Conferences, but Leo urged him to answer a new heresy; he accepts, calling the task dangerous and beyond him.",
+   "limit": "The author's own framing, with customary modesty. It names Leo but does not set out what Leo knew or wanted beyond a reply."
+  },
+  {
+   "id": "p2",
+   "label": "Pelagian teaching linked to the new heresy",
+   "ref": "Book I, ch. 3",
+   "lines": [
+    48709,
+    48755
+   ],
+   "anchor": {
+    "line": 48716,
+    "words": "in saying that Jesus Christ had lived as a mere man without any"
+   },
+   "speaker": "Cassian",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Cassian says that calling Christ a sinless mere man led to saying others can be sinless without God's help, and reduced Christ to an example, not a redeemer.",
+   "limit": "A hostile summary of opponents' views and their supposed consequences, not their own statement."
+  },
+  {
+   "id": "p3",
+   "label": "Leporius confesses and recants",
+   "ref": "Book I, ch. 4-5",
+   "lines": [
+    48760,
+    48945
+   ],
+   "anchor": {
+    "line": 48841,
+    "words": "we confess that our Lord and God Jesus Christ the only Son of God, who"
+   },
+   "speaker": "Cassian, then Leporius in his own letter as quoted",
+   "questions": [
+    "C6.S5",
+    "C1.S2"
+   ],
+   "establishes": "A monk who had championed the error in Gaul publicly withdraws it, in letters to Gaul as well as in Africa, and confesses one person, God and man from birth, in two natures without mixture.",
+   "limit": "One case of correction, told by a participant who holds it up as a model. Only extracts of the letter are given, and Gibson thinks Augustine perhaps drew it up."
+  },
+  {
+   "id": "p4",
+   "label": "Why Mary is called Mother of God",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    49047,
+    49166
+   ],
+   "anchor": {
+    "line": 49163,
+    "words": "how the Son of God can help being God, or how she who brought forth God"
+   },
+   "speaker": "Cassian, to an opponent",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "From the angels' words in the Gospels, Cassian argues that the child born was God, so Mary is Theotocos, not only mother of Christ.",
+   "limit": "One side's scriptural argument. In the text itself the opponent's claims come in Cassian's wording; Gibson's note adds words from a sermon by Nestorius's chaplain Anastasius and says Nestorius's sermons partly survive."
+  },
+  {
+   "id": "p5",
+   "label": "The Creed as the Scriptures in brief",
+   "ref": "Book VI, ch. 3-4",
+   "lines": [
+    52355,
+    52527
+   ],
+   "anchor": {
+    "line": 52501,
+    "words": "You see then that the Creed has"
+   },
+   "speaker": "Cassian",
+   "questions": [
+    "C6.S4",
+    "C6.S3"
+   ],
+   "establishes": "Cassian quotes the creed of Antioch in which he says Nestorius was baptized, and argues it gathers all Scripture into short form and carries divine and apostolic authority.",
+   "limit": "Cassian's account of the creed's origin and authority. Gibson says this creed carries phrases added from Nicaea, and that Cassian's explanation of the word \"symbol\" rests on a confusion of two Greek words."
+  },
+  {
+   "id": "p6",
+   "label": "A bishop told he has left his own baptismal faith",
+   "ref": "Book VI, ch. 10",
+   "lines": [
+    52819,
+    52902
+   ],
+   "anchor": {
+    "line": 52842,
+    "words": "meetings of the people: And above all venture to stand at the altar, to"
+   },
+   "speaker": "Cassian, addressing Nestorius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Cassian says one who denies the creed he once confessed is an apostate and may not teach, stand at the altar or hold the bishop's seat.",
+   "limit": "A polemical demand by an opponent, not a ruling of any council; it was written while Nestorius was still in office."
+  },
+  {
+   "id": "p7",
+   "label": "Appeal to Constantinople and to the memory of John",
+   "ref": "Book VII, ch. 30-31",
+   "lines": [
+    55072,
+    55208
+   ],
+   "anchor": {
+    "line": 55143,
+    "words": "disciple. For I was admitted into the sacred ministry by the Bishop"
+   },
+   "speaker": "Cassian, to the people of Constantinople",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Cassian presents John Chrysostom as his own teacher and theirs, begs them to separate from Nestorius, and closes with a prayer.",
+   "limit": "An absent former member's plea. It shows his loyalty to John and his hostility to Nestorius, not what the city did."
+  }
+ ]
+}

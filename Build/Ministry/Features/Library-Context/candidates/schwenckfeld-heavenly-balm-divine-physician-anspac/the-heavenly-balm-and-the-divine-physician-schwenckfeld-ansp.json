@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "schwenckfeld-heavenly-balm-divine-physician-anspac/the-heavenly-balm-and-the-divine-physician-schwenckfeld-ansp",
+ "file": "schwenckfeld_heavenly-balm-divine-physician_anspach1858.txt",
+ "title": "The Heavenly Balm and the Divine Physician (Caspar Schwenckfeld)",
+ "row_ids": [
+  "schwenckfeld_heavenly-balm-divine-physician_anspach1858--heavenly-balm"
+ ],
+ "work_lines": [
+  394,
+  5633
+ ],
+ "in_brief": "Schwenckfeld's devotional treatise on sin as the soul's sickness and Christ as its physician and remedy. It is held in Anspach's English translation, read from a 2024 re-setting of the 1858 edition. Wording needs checking against 1858 before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise ends with the name Caspar Schwenckfeld; the translator presents it as Schwenckfeld's The Divine Physician and the Heavenly Balm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5633,
+     "words": "CASPAR SCHWENCKFELD."
+    },
+    {
+     "line": 361,
+     "words": "engaged my services to translate The"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The held file is OCR of a 2024 re-setting, whose front matter says its text is taken from Abraham Heydrick's 1858 Baltimore edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "The text is taken from the 1858 edition published by"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "This copy has not been checked against the 1858 printing, and its wording may have been modernised. Treat it as a second witness for exact words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "treat it as a second witness for exact wording until an 1858 copy is checked"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The translator indicates the work was German: because the language had greatly changed, Anspach gave a free translation in some places, while saying the ideas were faithfully rendered.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 368,
+     "words": "As the German language has greatly changed"
+    },
+    {
+     "line": 370,
+     "words": "give it a free translation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Anspach says members of the Pennsylvania Schwenkfelder community engaged him to translate it, to benefit their children and others and leave a monument of their faith.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 359,
+     "words": "to benefit their children and others"
+    },
+    {
+     "line": 361,
+     "words": "engaged my services to translate The"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The author says he writes about the physician, the balm and the sickness to comfort afflicted and troubled consciences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "for the comfort of all afflicted"
+    },
+    {
+     "line": 568,
+     "words": "that I may soothe the distressed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The work speaks to readers aware of sin, urging afflicted souls to come to Christ. Its last chapter also sets out how those who minister to such souls should serve them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "for the comfort of all afflicted"
+    },
+    {
+     "line": 5532,
+     "words": "subordinate physicians exercise great diligence"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A devotional treatise in chapters, built on one image: all people are spiritually sick, sin is the sickness, Christ the only physician, and his word and blood the medicine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 413,
+     "words": "In the first place"
+    },
+    {
+     "line": 422,
+     "words": "In the third place"
+    },
+    {
+     "line": 431,
+     "words": "the medicine with which this"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author holds that sacraments and church rites cannot change an unwilling heart, and that no one should take outward forms of religion for the heavenly balm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4851,
+     "words": "What profit is baptism and"
+    },
+    {
+     "line": 5034,
+     "words": "None should regard the outward"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The author says Christ remains truly human after his glorification, but that his humanity now lives in divine power and glory and is grasped by faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3618,
+     "words": "He is still a true man"
+    },
+    {
+     "line": 3668,
+     "words": "Christ Jesus, I would once more affirm"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A Schwenkfelder defence, first printed in 1771, lists Von der himmlischen Arzney des wahren Arztes Christi among writings in the first part of Schwenckfeld's collected books.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7729,
+     "words": "Von der himmiischen Arzney des wahren Arztes",
+     "file": "schultz-christopher_erlaeuterung-fuer-caspar-schwenckfeld-deu_benner1830.txt"
+    },
+    {
+     "line": 7742,
+     "words": "Diefe obige ftehen alle im erften Theil",
+     "file": "schultz-christopher_erlaeuterung-fuer-caspar-schwenckfeld-deu_benner1830.txt"
+    },
+    {
+     "file": "schultz-christopher_erlaeuterung-fuer-caspar-schwenckfeld-deu_benner1830.txt",
+     "line": 3,
+     "words": "First edition: Jauer, Lower Silesia, Heinrich Christian Müller, 1771"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The same defence cites the German book's chapter 32 on why God ordained church ministry, the subject of chapter 33 here. With the matching titles, this suggests Anspach translated that book, which is not held.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7729,
+     "words": "Von der himmiischen Arzney des wahren Arztes",
+     "file": "schultz-christopher_erlaeuterung-fuer-caspar-schwenckfeld-deu_benner1830.txt"
+    },
+    {
+     "line": 38,
+     "words": "JESUS CHRIST, THE TRUE"
+    },
+    {
+     "line": 10981,
+     "words": "Warum Gott ven Kirchen:Dienft verordnet fiehe das 32",
+     "file": "schultz-christopher_erlaeuterung-fuer-caspar-schwenckfeld-deu_benner1830.txt"
+    },
+    {
+     "line": 5373,
+     "words": "Wherefore God has ordained the services of the Sanctuary"
+    },
+    {
+     "line": 8,
+     "words": "The German original is not in the corpus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The translator says Schwenckfeld's works were written during the sixteenth century, and that none had appeared in English before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 333,
+     "words": "The works of Caspar Schwenckfeld were written during the"
+    },
+    {
+     "line": 334,
+     "words": "none of which have hitherto appeared in"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Anspach writes as an admirer. He calls Schwenckfeld a devout Christian who differed in some unessential points from the two great branches of the Church of the Reformation; that is the translator's own judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 335,
+     "words": "He was a devout Christian, and differing in"
+    },
+    {
+     "line": 336,
+     "words": "some unessential points from the two great branches"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year of writing: this file's header, translator's note, preface and closing pages; Schultz's Erläuterung at its mentions of the Arzney; Kriebel 1879 and 1904 at their mentions of the 1858 translation"
+  },
+  {
+   "field": "place",
+   "looked_in": "translator's note, preface, chapter 1 and the closing pages of chapter 33"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The soul's sickness and its origin in Adam",
+   "ref": "Chapter 9",
+   "lines": [
+    1511,
+    1674
+   ],
+   "anchor": {
+    "line": 1650,
+    "words": "Do you then ask, whence comes this sickness?"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Sin is an inward, inherited sickness passed from Adam to all born, not merely outward misdeeds; people add to it by their own transgressions.",
+   "limit": "One author's teaching in a free translation. It speaks in general terms of all who are born."
+  },
+  {
+   "id": "p2",
+   "label": "Monasteries, works and ceremonies cannot heal",
+   "ref": "Chapter 10",
+   "lines": [
+    1675,
+    1887
+   ],
+   "anchor": {
+    "line": 1688,
+    "words": "expected by good works, and various ceremonies"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Cloister discipline, fasting, good works and self-made remedies do not give health of soul; it is sought by faith in Christ, and repentance must follow the Gospel.",
+   "limit": "A critic's account of monastic and works-based religion, not testimony from those he describes."
+  },
+  {
+   "id": "p3",
+   "label": "One sin beyond cure",
+   "ref": "Chapter 16",
+   "lines": [
+    2523,
+    2625
+   ],
+   "anchor": {
+    "line": 2534,
+    "words": "with the exception of"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C4.S8"
+   ],
+   "establishes": "Every sin can be healed except the sin against the Holy Ghost, explained as not receiving Christ, or denying him after believing and ascribing the Spirit's works to Satan.",
+   "limit": "One author's definition of this sin, offered within a chapter urging every afflicted sinner to come."
+  },
+  {
+   "id": "p4",
+   "label": "Christ's flesh and blood in the word as balm",
+   "ref": "Chapter 20",
+   "lines": [
+    3069,
+    3370
+   ],
+   "anchor": {
+    "line": 3283,
+    "words": "Thus does Jesus Christ carry in His"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "The balm draws its power from Christ's death; he carries his body and blood in his word to feed the soul, and sinners may come without human intervention.",
+   "limit": "One author's devotional teaching. The body and blood here are food carried in Christ's word; do not read the chapter as an account of the Lord's Supper."
+  },
+  {
+   "id": "p5",
+   "label": "Christ still truly man, now in divine glory",
+   "ref": "Chapter 23",
+   "lines": [
+    3606,
+    3722
+   ],
+   "anchor": {
+    "line": 3668,
+    "words": "Christ Jesus, I would once more affirm"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Christ is God and man, indivisible; the glorified humanity is not laid aside but lives in divine power and is understood by faith.",
+   "limit": "Schwenckfeld's own account of Christ's glorified flesh, in Anspach's English; it is not a general statement of his age's teaching."
+  },
+  {
+   "id": "p6",
+   "label": "The sacrament profits nothing without faith",
+   "ref": "Chapter 26",
+   "lines": [
+    4111,
+    4337
+   ],
+   "anchor": {
+    "line": 4312,
+    "words": "Hence, in the use of the Holy Sacrament"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "To gain healing from the sacrament the believer must first confess unworthiness; without faith it profits nothing and increases condemnation.",
+   "limit": "A short application closing a chapter on healing, not a full teaching on the Supper."
+  },
+  {
+   "id": "p7",
+   "label": "Scripture testifies to the Physician but does not itself heal",
+   "ref": "Chapter 32",
+   "lines": [
+    5247,
+    5370
+   ],
+   "anchor": {
+    "line": 5309,
+    "words": "wondrous cures. But the word of God is not in itself the balm"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Scripture is inspired and above other writings, and shows who the physician is, but only Christ through the Spirit gives life.",
+   "limit": "The author's distinction between Scripture and Christ's inward work; he also urges diligent study of Scripture."
+  },
+  {
+   "id": "p8",
+   "label": "Outward ministry beside the Spirit's inward work",
+   "ref": "Chapter 33",
+   "lines": [
+    5371,
+    5633
+   ],
+   "anchor": {
+    "line": 5403,
+    "words": "an external service by chosen servants, teachers and"
+   },
+   "speaker": "Schwenckfeld",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "God ordained teachers, Scripture and sacraments for the outward person, without binding Christ to them. Ministers are sent by Christ, sealed by the Spirit and point to Christ; hearers should test them.",
+   "limit": "One writer's ideal of ministry. It speaks of Christ's sending, not of a congregation's procedure for choosing a minister."
+  }
+ ]
+}

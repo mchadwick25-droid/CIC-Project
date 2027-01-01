@@ -1,0 +1,22 @@
+{"file":"walsh_residence-at-constantinople-v2_1836.txt","sha256":"1b42d39da5d450f11a4f5504f6b4a3e68d126870b725586f111218c2700269cf","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":189426,"covered":0.846,"families":{"chapter":{"n":17,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":8543,"ok":true}},"contents_lines":[[88,374],[188,356],[388,468],[396,428],[24962,24972],[24974,24996],[24998,25024],[25026,25082],[25084,25132],[25138,25158],[25160,25250],[25252,25305],[25726,25946]]},"sections":[
+["contents",1,"CONTENTS.",85,480,2649,1,"1a678795c086"],
+["chapter1",1,"CHAPTER I.",483,1966,11096,0,"7bfb33a59e5d"],
+["chapter2",1,"CHAPTER II.",1969,3345,10267,0,"305eba55fcd6"],
+["chapter3",1,"CHAPTER III.",3348,4412,8317,0,"87639c563d4a"],
+["chapter4",1,"CHAPTER IV.",4415,6313,14654,0,"10e58ca6f6b9"],
+["chapter5",1,"CHAPTER V.",6316,7452,8742,0,"8fde8673aade"],
+["chapter6",1,"CHAPTER VI.",7455,8706,9584,0,"7e4efa777da1"],
+["chapter7",1,"CHAPTER VII.",8709,9849,8875,0,"fe4d67ada5f4"],
+["chapter8",1,"CHAPTER VIII.",9852,10857,7852,0,"ce8b196bf109"],
+["chapter9",1,"CHAPTER IX.",10860,11958,8269,0,"b1a8b11658ff"],
+["chapter10",1,"CHAPTER X.",11961,13081,8344,0,"b51fca660b34"],
+["chapter11",1,"CHAPTER XI.",13084,14384,10031,0,"37cfc3223556"],
+["chapter12",1,"CHAPTER XII.",14387,15483,8224,0,"038d9f19b87d"],
+["chapter13",1,"CHAPTER XIII.",15486,16115,4399,0,"6060cdb7d5d9"],
+["chapter14",1,"CHAPTER XIV.",16118,16987,6448,0,"34b61b7d2626"],
+["chapter15",1,"CHAPTER XV.",16990,18096,7947,0,"046eecd77c53"],
+["chapter16",1,"CHAPTER XVI.",18099,19809,12451,0,"0256dc5e85e9"],
+["chapter17",1,"CHAPTER XVII",19812,21736,14701,0,"5c300b4e89db"],
+["appendix",1,"A P P ENDI X.",21739,25709,26286,1,"510dd02cca01"],
+["errata",1,"ERRATA.",25712,25961,201,1,"e45ad482ed53"]
+]}

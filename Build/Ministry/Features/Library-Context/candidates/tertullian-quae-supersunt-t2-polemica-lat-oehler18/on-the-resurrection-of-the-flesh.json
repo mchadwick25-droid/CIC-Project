@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t2-polemica-lat-oehler18/on-the-resurrection-of-the-flesh",
+ "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+ "title": "On the Resurrection of the Flesh",
+ "row_ids": [
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--on-the-resurrection-of-the-flesh"
+ ],
+ "work_lines": [
+  27361,
+  36712
+ ],
+ "in_brief": "A long Latin argument that the dead will rise in the same flesh, against those who save only the soul. It ends by praising the new prophecy of the Paraclete. The held scan repeats some pages and loses others, so check places carefully.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The held edition prints the work among Tertullian's. Within it the writer claims the earlier volume on Christ's flesh as his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Quinti Septimii Florentis Tertulliani quae supersunt omnia"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 46687,
+     "words": "we have ourselves previously issued our"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A long argument that the dead will rise in their flesh. It opens by calling the resurrection of the dead the Christians' confidence, and mocks the crowd's view that nothing survives death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27364,
+     "words": "Fiducia Cbristianorum resurrectio mortuoruoi"
+    },
+    {
+     "line": 27368,
+     "words": "vulgus inridet, existimans nihil superesse post mortem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "It is aimed at people who grant a rising of the soul only and despise the flesh, whom the writer calls other Sadducees and heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27448,
+     "words": "Nunc autem ad alios Sadducaeos praeparamur"
+    },
+    {
+     "line": 27449,
+     "words": "Ita dimidiam agnoscunt resurrectio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Chapter 2 refers back to the writer's volume On the Flesh of Christ, which argued that Christ's flesh was real and truly human.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 46687,
+     "words": "we have ourselves previously issued our"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 46688,
+     "words": "volume <i>On the flesh of Christ</i>"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "It concludes that the flesh will rise again in every person, the same flesh and whole.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36616,
+     "words": "Mlesurget igitur caro"
+    },
+    {
+     "line": 36617,
+     "words": "In deposito est ubicunque apud"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer speaks of the Paraclete and quotes the prophetess Prisca, and at the end says the new prophecy has cleared away the old ambiguities of Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32398,
+     "words": "De quibus luculenter et 'Paracletus per prophetl"
+    },
+    {
+     "line": 36699,
+     "words": "sacramenti praedicatione discussit per novam prophetiam"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The English edition's annotator dates it about A.D. 208. The introduction reports an argument that it followed On the Flesh of Christ and came before Book V against Marcion, which refers to it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 46607,
+     "words": "Date this treatise"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 729,
+     "words": "appears from its second chapter to have been"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 732,
+     "words": "But in his Book v. against Marcion"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 733,
+     "words": "which circumstance makes it"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The opponents' views are reported by their adversary, who charges them with despising the flesh and the Lord of the flesh.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27450,
+     "words": "aspernati carnem, sicut et ipsum do"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work held here is in Latin, and the English volume also holds a translation of it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27364,
+     "words": "Fiducia Cbristianorum resurrectio"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 46609,
+     "words": "[Translated by Dr. Holmes.]"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The Latin is Oehler's edition, tome II, in an uncorrected scan with variant notes and commentary mixed into the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Quinti Septimii Florentis Tertulliani quae supersunt omnia, Tomus II"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The scan is badly ordered here: the early pages recur many times, so the same opening lines appear again and again. Check which copy a line belongs to.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27364,
+     "words": "Fiducia Cbristianorum resurrectio mortuoruoi"
+    },
+    {
+     "line": 30895,
+     "words": "Fiducia ChristiaDoruni resurrecUo mortuorum"
+    },
+    {
+     "line": 29423,
+     "words": "aliqui Lucanus^, nec huic quidem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "After chapter 11 begins, the scan repeats pages from early chapters and resumes near the end of chapter 14. Chapters 12, 13 and most of 14 are not in their expected place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32392,
+     "words": "€ap. XI. Hucusque de praeconio carnis"
+    },
+    {
+     "line": 32516,
+     "words": "472 QUmTI JKmMIl FLORBIfTIfl"
+    },
+    {
+     "line": 32732,
+     "words": "eias patientia plenum atque perfeclum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The English edition's annotator finds 'a decisive ebullition of Montanistic fanaticism' in chapter 11. That is a hostile nineteenth-century judgment, not a neutral description.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 46605,
+     "words": "There is a decisive ebullition"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the opening chapters and conclusion (anf03 lines 46585-46700 and chapter 63) and the general introduction (anf03 lines 610-1430)"
+  },
+  {
+   "field": "place",
+   "looked_in": "the note heading the treatise (anf03 lines 46590-46600) and the general introduction (anf03 lines 610-1430)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Christian hope against the crowd's view of death",
+   "ref": "ch. 1",
+   "lines": [
+    27364,
+    27441
+   ],
+   "anchor": {
+    "line": 27364,
+    "words": "Fiducia Cbristianorum resurrectio mortuoruoi"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Calls the resurrection the Christians' trust, mocks funeral meals for the dead, and notes that some philosophers held the soul returns to a body.",
+   "limit": "One writer's polemical picture of pagan custom and philosophy. It introduces the argument."
+  },
+  {
+   "id": "p2",
+   "label": "The flesh is washed, anointed and fed",
+   "ref": "ch. 8",
+   "lines": [
+    28105,
+    28121
+   ],
+   "anchor": {
+    "line": 28112,
+    "words": "ciuro abluitur^, ut anima emaculetur"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C3.S6"
+   ],
+   "establishes": "Lists washing, anointing, signing, laying on of hands and feeding on Christ's body and blood as done to the flesh so the soul may benefit.",
+   "limit": "A brief list made to honour the flesh. It does not describe a service or settle how Christ is present in the meal."
+  },
+  {
+   "id": "p3",
+   "label": "Souls feel torment and comfort before the body rises",
+   "ref": "ch. 17",
+   "lines": [
+    32944,
+    32991
+   ],
+   "anchor": {
+    "line": 32950,
+    "words": "Nam et nunc animas torqueri"
+   },
+   "speaker": "The writer, correcting a simple supporter of his view",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Holds that the soul is bodily and even now suffers or is refreshed among the dead, yet needs the flesh for full judgment.",
+   "limit": "One author's view of the soul, which he says he argues elsewhere. It should not be taken as the common view."
+  },
+  {
+   "id": "p4",
+   "label": "Order of the last things from Paul and John",
+   "ref": "ch. 24-25",
+   "lines": [
+    33663,
+    33691
+   ],
+   "anchor": {
+    "line": 33672,
+    "words": "Quis, nisi ^*Romanus status"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "Reads the restraining power as the Roman state, whose break-up among ten kings brings Antichrist, and sets the resurrection after him.",
+   "limit": "One writer's reading of Scripture, arguing that the resurrection is still future. No date is calculated in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "Only martyrs go straight to paradise",
+   "ref": "ch. 43",
+   "lines": [
+    35115,
+    35135
+   ],
+   "anchor": {
+    "line": 35128,
+    "words": "Nemo enim peregrinatus a corpore"
+   },
+   "speaker": "The treatise's writer, reading Paul",
+   "questions": [
+    "C3.S5",
+    "C9.S2"
+   ],
+   "establishes": "Says no one on leaving the body dwells at once with the Lord except by the martyr's privilege, going to paradise, not the lower world.",
+   "limit": "One writer's interpretation of 2 Corinthians 5, made against opponents. It is not evidence of what all Christians believed."
+  },
+  {
+   "id": "p6",
+   "label": "Will the blind and lame rise as they were?",
+   "ref": "ch. 57",
+   "lines": [
+    36236,
+    36264
+   ],
+   "anchor": {
+    "line": 36243,
+    "words": "em, nisi integram credere?"
+   },
+   "speaker": "The writer, answering a common objection",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Answers that bodily loss is an accident and wholeness natural, so the flesh raised from death will also be restored from injury.",
+   "limit": "An argued answer to unbelief. It draws on reason about nature as well as on God's power."
+  },
+  {
+   "id": "p7",
+   "label": "The whole flesh will rise; the new prophecy explains",
+   "ref": "ch. 63",
+   "lines": [
+    36616,
+    36702
+   ],
+   "anchor": {
+    "line": 36699,
+    "words": "sacramenti praedicatione discussit per novam prophetiam"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C3.S6",
+    "C2.S4"
+   ],
+   "establishes": "Ends that the flesh is kept safe with God until it rises, pictures the flesh as a bride pledged to the Spirit, and praises the Paraclete's new prophecy.",
+   "limit": "The praise of the new prophecy is this writer's own claim. It should not be read as what Christians generally held."
+  }
+ ]
+}

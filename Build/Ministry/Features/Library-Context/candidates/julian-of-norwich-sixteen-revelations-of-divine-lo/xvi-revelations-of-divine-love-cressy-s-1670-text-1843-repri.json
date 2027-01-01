@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "julian-of-norwich-sixteen-revelations-of-divine-lo/xvi-revelations-of-divine-love-cressy-s-1670-text-1843-repri",
+ "file": "julian-of-norwich_sixteen-revelations-of-divine-love_cressy1843.txt",
+ "title": "Sixteen Revelations of Divine Love (Cressy's 1670 text, in the 1843 reprint)",
+ "row_ids": [
+  "julian-of-norwich_sixteen-revelations-of-divine-love_cressy1843--xvi-revelations-of-divine-love-cressy-s-1670-text-1843-reprint-2",
+  "julian-of-norwich_sixteen-revelations-of-divine-love_cressy1843--xvi-revelations-of-divine-love-cressy-s-1670-text-1843-reprint"
+ ],
+ "work_lines": [
+  120,
+  8582
+ ],
+ "in_brief": "Julian of Norwich's long account of sixteen showings, as the Benedictine Serenus Cressy first printed it in 1670, reprinted in 1843 with a new preface. Cressy says he kept the old style; Warrack calls his English seventeenth-century. Both prefaces are later readers' views, one Catholic and one critical of the Roman church, and should not be quoted as hers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The closing Latin note calls this the book of revelations of Julian, anchoress of Norwich. Cressy says he could find nothing about her beyond what the book itself mentions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8580,
+     "words": "Explicit liber Revelationum Juliane"
+    },
+    {
+     "line": 422,
+     "words": "The postscript acquaints us with her name"
+    },
+    {
+     "line": 399,
+     "words": "I could not discover any thing"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Chapter numbers do not always match other editions. The closing chapter is the eighty-fifth here and the eighty-sixth in Warrack's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8531,
+     "words": "The Eighty-fifth Chapter"
+    },
+    {
+     "file": "julian-of-norwich_revelations-of-divine-love_warrack1901.txt",
+     "line": 8548,
+     "words": "CHAPTER LXXXVI"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The day differs between editions: this print, as the scan reads, gives 14 May 1373. Warrack's Sloane text gives 13 May, as does the Paris manuscript she quotes.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 691,
+     "words": "year of our Lord, a thousand"
+    },
+    {
+     "file": "julian-of-norwich_revelations-of-divine-love_warrack1901.txt",
+     "line": 2087,
+     "words": "Thirteenth day of May"
+    },
+    {
+     "file": "julian-of-norwich_revelations-of-divine-love_warrack1901.txt",
+     "line": 221,
+     "words": "This revelation was made to a Symple creature"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The book speaks of understanding given fifteen years and more, and nearly twenty years, after the showings, so this form of it is later than that.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8547,
+     "words": "fifteen year after and more"
+    },
+    {
+     "line": 5131,
+     "words": "twenty years after the time of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "She says she had asked for three gifts: mind of the passion, sickness at thirty, and three wounds. At thirty and a half she fell gravely ill, and the showings came.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 693,
+     "words": "desired before three gifts"
+    },
+    {
+     "line": 789,
+     "words": "thirtie yeares old and a halfe"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "An account of sixteen showings with reflection on them, received, she says, by bodily sight, by words formed in her understanding, and by ghostly sight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 567,
+     "words": "is a Revelation of Love"
+    },
+    {
+     "line": 1545,
+     "words": "All this was shewed by three parts"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "She addresses the showing to the simple, for their comfort, and denies that it means God loves her better than others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1498,
+     "words": "but I say it to you that be simple"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She says she believes in all things as Holy Church preaches and teaches, and never means to receive anything contrary to it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1535,
+     "words": "But in all thing I believe"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Cressy dedicated his 1670 printing to Lady Mary Blount for devout private reading, and says it was published by order of the Abbot of Lambspring.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 352,
+     "words": "THE EPISTLE DEDICATORY"
+    },
+    {
+     "line": 386,
+     "words": "Whatsoever benefit thou mayest reap"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Cressy, a convert who became a Benedictine, likens her revelations to those of many ancient and modern saints. The purely spiritual ones, he says, excluded all suspicion of illusion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 443,
+     "words": "the same of which we read innumerable examples"
+    },
+    {
+     "line": 171,
+     "words": "made a public recantation at Rome"
+    },
+    {
+     "line": 465,
+     "words": "excluded all doubt or suspicion"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Cressy says he did not change the old style into the modern language of 1670, only explaining some words in the margin. Warrack describes his version as seventeenth-century English with some archaic words.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "have changed the dress of it"
+    },
+    {
+     "file": "julian-of-norwich_revelations-of-divine-love_warrack1901.txt",
+     "line": 285,
+     "words": "is in Seventeenth Century English with some archaic words"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The 1843 editor, G. H. Parker, says he printed it word for word from 1670, except one or two obvious misprints; the marginal explanations became a glossary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "The work is printed verbatim et literatim"
+    },
+    {
+     "line": 405,
+     "words": "put together in the form of a Glossary"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Parker's preface reads her from outside the Roman church: he expects readers to be unable to accept a few statements, and will not judge how far the revelations came from a fevered imagination.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "in which he will not be able to acquiesce"
+    },
+    {
+     "line": 259,
+     "words": "fax these Revelations may be imputed"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Parker warns that words in parentheses are sometimes hard to assign to the manuscript; some seem to be a transcriber's glosses.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "It is sometimes difficult to discover"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Warrack calls Cressy's the earliest printed edition and says it agrees with the Paris manuscript, differing from the Sloane one only slightly.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "julian-of-norwich_revelations-of-divine-love_warrack1901.txt",
+     "line": 279,
+     "words": "The earliest printed edition"
+    },
+    {
+     "file": "julian-of-norwich_revelations-of-divine-love_warrack1901.txt",
+     "line": 282,
+     "words": "It agrees with the Manuscript"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Harford's 1911 edition prints a much shorter form. He takes it for the first version and the long form as her later expansion; he notes a suggestion that the shorter was abridged from the longer.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt",
+     "line": 215,
+     "words": "first  edition"
+    },
+    {
+     "file": "julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt",
+     "line": 221,
+     "words": "has  been  suggested"
+    },
+    {
+     "file": "julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt",
+     "line": 223,
+     "words": "they  were  expanded  from"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "chapters 2-3, lines 688-904"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cressy's address to the reader",
+   "ref": "To the Reader (1670)",
+   "lines": [
+    381,
+    560
+   ],
+   "anchor": {
+    "line": 397,
+    "words": "I was desirous to have told"
+   },
+   "speaker": "Serenus Cressy",
+   "questions": [],
+   "establishes": "How the first printer presented the book: its authority, its old style, what he knew of her, and how he understood the revelations.",
+   "limit": "A Benedictine's recommendation three centuries after her; it is not Julian's own account."
+  },
+  {
+   "id": "p2",
+   "label": "The 1843 editor's preface",
+   "ref": "Preface to the present edition",
+   "lines": [
+    120,
+    350
+   ],
+   "anchor": {
+    "line": 235,
+    "words": "in which he will not be able to acquiesce"
+   },
+   "speaker": "G. H. Parker",
+   "questions": [],
+   "establishes": "Why the book was reprinted, Cressy's life, and how a nineteenth-century reader critical of Rome valued it.",
+   "limit": "Evidence for reception in 1843, not for the fourteenth century; his biography of Cressy rests on the reference works he names."
+  },
+  {
+   "id": "p3",
+   "label": "Three desires before the sickness",
+   "ref": "chs. 2-3",
+   "lines": [
+    688,
+    904
+   ],
+   "anchor": {
+    "line": 693,
+    "words": "desired before three gifts"
+   },
+   "speaker": "Julian",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Her account of what she asked for and of the illness in which the showings came.",
+   "limit": "One woman's account of herself, set down after reflection.",
+   "read_with": "The showings begin in chapter 4."
+  },
+  {
+   "id": "p4",
+   "label": "For all, under the Church's teaching",
+   "ref": "ch. 9",
+   "lines": [
+    1491,
+    1568
+   ],
+   "anchor": {
+    "line": 1535,
+    "words": "But in all thing I believe"
+   },
+   "speaker": "Julian",
+   "questions": [],
+   "establishes": "She presents the showing as for all, and binds her reading of it to the Church's faith.",
+   "limit": "Her own statement of intent; it does not show how others judged the book."
+  },
+  {
+   "id": "p5",
+   "label": "Sin and the promise that all shall be well",
+   "ref": "chs. 27-29",
+   "lines": [
+    2985,
+    3150
+   ],
+   "anchor": {
+    "line": 2999,
+    "words": "Sin is behovely"
+   },
+   "speaker": "Julian, reporting words she ascribes to Jesus",
+   "questions": [
+    "C2.S7",
+    "C14.S1"
+   ],
+   "establishes": "Her grief over sin, the answer she reports, her view that sin has no substance, and her further question.",
+   "limit": "She says the cause why God suffered sin stays hidden until heaven.",
+   "read_with": "Chapters 30-32."
+  },
+  {
+   "id": "p6",
+   "label": "The promise and the teaching on damnation",
+   "ref": "chs. 32-33",
+   "lines": [
+    3306,
+    3492
+   ],
+   "anchor": {
+    "line": 3380,
+    "words": "one point of our faith is"
+   },
+   "speaker": "Julian",
+   "questions": [
+    "C3.S1",
+    "C3.S3",
+    "C3.S7",
+    "C11.S1"
+   ],
+   "establishes": "She states the teaching that many will be damned, cannot square it with the promise, and says she was taught to hold both.",
+   "limit": "Includes her statement that the Jews who killed Jesus were accursed unless converted. She affirms both teachings and leaves how they meet to a deed God keeps secret.",
+   "read_with": "Chapter 31 before it."
+  },
+  {
+   "id": "p7",
+   "label": "Prayer in dryness",
+   "ref": "ch. 41",
+   "lines": [
+    4066,
+    4188
+   ],
+   "anchor": {
+    "line": 4090,
+    "words": "ground of thy beseeking"
+   },
+   "speaker": "Julian, reporting words she ascribes to God",
+   "questions": [
+    "C7.S3",
+    "C14.S2"
+   ],
+   "establishes": "Her teaching that God is the ground of prayer, that dry prayer still pleases him, and that thanking belongs to it.",
+   "limit": "One anchoress's teaching from her showings, not a general rule of her time.",
+   "read_with": "Chapters 42-43."
+  },
+  {
+   "id": "p8",
+   "label": "Jesus our Mother",
+   "ref": "chs. 59-60",
+   "lines": [
+    6382,
+    6593
+   ],
+   "anchor": {
+    "line": 6393,
+    "words": "is our very Mother"
+   },
+   "speaker": "Julian",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Her teaching that God is Mother as truly as Father, with motherhood given to Christ in creation, incarnation, care and sacrament.",
+   "limit": "Her own theological reflection. It is one writer's teaching, not evidence of how common such language was."
+  }
+ ]
+}

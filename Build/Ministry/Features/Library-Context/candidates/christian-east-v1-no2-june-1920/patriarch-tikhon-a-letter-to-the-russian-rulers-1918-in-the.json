@@ -1,0 +1,360 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v1-no2-june-1920/patriarch-tikhon-a-letter-to-the-russian-rulers-1918-in-the",
+ "file": "christian-east_v1-no2-june-1920.txt",
+ "title": "Patriarch Tikhon's letter to the Russian rulers, 1918",
+ "row_ids": [
+  "christian-east_v1-no2-june-1920--patriarch-tikhon-a-letter-to-the-russian-rulers-1918"
+ ],
+ "work_lines": [
+  3879,
+  4121
+ ],
+ "in_brief": "Tikhon writes to the people's commissaries near the first anniversary of the October revolution, accusing them of broken promises, bloodshed and attacks on the church, and asking them to stop. This English version was printed in The Christian East in 1920. Held sources differ on whether he wrote in October or November 1918.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is printed as by the Patriarch Tikhon and signed with his name as Patriarch of Moscow and all Russia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3880,
+     "words": "By THE P Thi ARCH TYKHON"
+    },
+    {
+     "line": 4118,
+     "words": "(Signed) TYKHON,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The heading dates it 1918. It says the addressees had held power for a year and were preparing to mark the anniversary of the October revolution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3879,
+     "words": "RUSSIAN RULERS, 1918"
+    },
+    {
+     "line": 3890,
+     "words": "Fora year you are holding the State power in your"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Held sources differ on the month. A 1920 article says October 1918, and a 1922 Russian booklet quoting the letter dates it 13 October. A 1921 note puts what seems the same message in November.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "In October, 1918; on the first anniversary",
+     "file": "christian-east_v1-no1-march-1920.txt"
+    },
+    {
+     "line": 1092,
+     "words": "къ  Совѣту  Народныхъ  Комиссаровъ,  отъ  13  Октября",
+     "file": "nikolaevskii-sobor_ko-dniu-dvadtsatipiatiletiia-patriarkha-tikhona-rus_1922.txt"
+    },
+    {
+     "line": 64,
+     "words": "In November, 1g18, the Patriarch",
+     "file": "christian-east_v2-no2-july-1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It speaks directly to the country's new rulers, who style themselves the people's commissaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3886,
+     "words": "prophecy of Christ we address unto you, the present rulers of"
+    },
+    {
+     "line": 3889,
+     "words": "styling yourselves"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says the blood of people killed at the rulers' bidding compels him to speak, as they prepare to mark their first anniversary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3892,
+     "words": "revolution, but the torrents cf blood of your brothers"
+    },
+    {
+     "line": 3893,
+     "words": "compels us to speak unto you the bitter word of truth"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is an open denunciation built on scripture: it lists broken promises of peace and liberty and ends with an appeal to stop the bloodshed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3883,
+     "words": "They that take"
+    },
+    {
+     "line": 3903,
+     "words": "You promised to a people worn out by sanguinaty war"
+    },
+    {
+     "line": 3997,
+     "words": "You have promised liberty."
+    },
+    {
+     "line": 4110,
+     "words": "persuasion: Celebrate the anniversary of your coming into power by"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Tikhon says judging earthly powers is not his business, and that a power tolerated by God and serving the people's good would have his blessing. He denounces this one for persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4103,
+     "words": "business to judge of earthly powers"
+    },
+    {
+     "line": 4108,
+     "words": "who use your power for persecution"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "A 1922 article in the journal portrays him as outwardly calm, unwilling to risk protest that could bring attack on the church. It also quotes his strong January 1918 message.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3317,
+     "words": "will not risk, to ensure the safety of his Church",
+     "file": "christian-east_v3-no2-july-1922.txt"
+    },
+    {
+     "line": 3325,
+     "words": "Already on January 19, 1918",
+     "file": "christian-east_v3-no2-july-1922.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held text is the one printed in The Christian East, June 1920, headed as a letter to the Russian rulers. The heading is damaged in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "JuNE, 1920] | \\VoL. I. No. 2."
+    },
+    {
+     "line": 3879,
+     "words": "RUSSIAN RULERS, 1918"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The held text is English, evidently a translation. A Russian booklet of 1922 quotes parts of the letter in Russian, and a 1929 book gives its closing appeal in different English.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3886,
+     "words": "prophecy of Christ we address unto you"
+    },
+    {
+     "line": 1097,
+     "words": "Вы  дали  народу  камень  вмѣсто  хлѣба",
+     "file": "nikolaevskii-sobor_ko-dniu-dvadtsatipiatiletiia-patriarkha-tikhona-rus_1922.txt"
+    },
+    {
+     "line": 2128,
+     "words": "the destruction of the innocent, we issue our word of admonition",
+     "file": "emhardt_religion-in-soviet-russia-anarchy_1929.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A line about the Press seems to have slipped to the foot of page 100. It appears to belong where the letter says public discussion is suppressed and the press, except a pro-Bolshevist section, strangled.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4048,
+     "words": "State discussion is suppressed"
+    },
+    {
+     "line": 4049,
+     "words": "narrow pro-Bolshevist section"
+    },
+    {
+     "line": 4084,
+     "words": "he Press, with the exception of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The charges of killings, seizures and attacks on the church are Tikhon's own, made to the people he accuses. The text is a protest, not an inquiry.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3965,
+     "words": "Innocent bishops, priests, monks, and nuns, are"
+    },
+    {
+     "line": 4097,
+     "words": "We know that our denunciations will only kindle your wrath"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Father Rojdestvensky, in an article printed in 1923, recalls that Tikhon read a draft of his anniversary epistle to a joint church session. Many urged against it, fearing for his life; he sent it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1864,
+     "words": "how the thundering epistle of the Patriarch to the Bolsheviks",
+     "file": "christian-east_v4-no2-may-1923.txt"
+    },
+    {
+     "line": 1866,
+     "words": "Many then insistently dissuaded the Patriarch",
+     "file": "christian-east_v4-no2-may-1923.txt"
+    },
+    {
+     "line": 851,
+     "words": "By FATHER A. ROJDESTVENSKY",
+     "file": "christian-east_v4-no2-may-1923.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the heading, signature and close, lines 3876-4122"
+  },
+  {
+   "field": "language",
+   "looked_in": "who made the English version: the file header and the letter, lines 1-11 and 3876-4122"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Peace promised, fratricide delivered",
+   "ref": "Letter, on the promise of peace",
+   "lines": [
+    3883,
+    3967
+   ],
+   "anchor": {
+    "line": 3928,
+    "words": "people into ‘ enemy camps, and have hurled them into fratricide"
+   },
+   "speaker": "Patriarch Tikhon",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He charges the rulers with a shameful foreign peace, civil war, arbitrary arrest and execution, including the shooting of clergy, monks and nuns.",
+   "limit": "A church leader's accusations in 1918, written to the accused. The English is scanned with errors."
+  },
+  {
+   "id": "p2",
+   "label": "No last communion, no Christian burial; looting as sin",
+   "ref": "Letter, on cruelty and robbery",
+   "lines": [
+    3967,
+    3995
+   ],
+   "anchor": {
+    "line": 3970,
+    "words": "Orthodox believers by their being bereft of the last consolation before"
+   },
+   "speaker": "Patriarch Tikhon",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He says believers are denied communion before death, the bodies of those killed are kept from relatives for Christian burial, and seizures under new names are robbery and a heavy sin.",
+   "limit": "Protest against particular policies of one government. It is not a general teaching on property."
+  },
+  {
+   "id": "p3",
+   "label": "What became of liberty of faith",
+   "ref": "Letter, on liberty",
+   "lines": [
+    3997,
+    4081
+   ],
+   "anchor": {
+    "line": 4050,
+    "words": "Particularly hard and cruel is the.suppression of liberty and faith."
+   },
+   "speaker": "Patriarch Tikhon",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He lists attacks on the church: bishops made to dig trenches, priests set to the meanest tasks, church property taken, monasteries closed, brotherhoods suppressed, icons removed from schools and religious teaching forbidden.",
+   "limit": "His account of conditions about a year into the new rule. Pages are broken by junk lines and a displaced line."
+  },
+  {
+   "id": "p4",
+   "label": "Why the Patriarch speaks, and what he asks",
+   "ref": "Letter, close",
+   "lines": [
+    4097,
+    4121
+   ],
+   "anchor": {
+    "line": 4103,
+    "words": "business to judge of earthly powers"
+   },
+   "speaker": "Patriarch Tikhon",
+   "questions": [
+    "C9.S3",
+    "C9.S6"
+   ],
+   "establishes": "He expects anger, says he would bless a power that served the good, and asks the rulers to free prisoners, end bloodshed and persecution and restore law.",
+   "limit": "A letter to a hostile government in one crisis. It does not set out a full theory of church and state."
+  }
+ ]
+}

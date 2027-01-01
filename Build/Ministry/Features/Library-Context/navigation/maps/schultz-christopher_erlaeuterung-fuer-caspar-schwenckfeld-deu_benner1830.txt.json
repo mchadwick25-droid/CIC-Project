@@ -1,0 +1,11 @@
+{"file":"schultz-christopher_erlaeuterung-fuer-caspar-schwenckfeld-deu_benner1830.txt","sha256":"4bd8cbdf302c9108790274b1de5dcd8eba830008e37cb91ae23213b069f48293","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":158048,"covered":0.858,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":0.82,"clean":0.88,"median_words":3256,"ok":true}},"contents_lines":[[629,724],[632,1026],[641,692],[5307,5513],[7003,9630],[7716,7738],[9700,16536],[14088,14150],[16589,16747],[17761,20511],[18300,18325],[18936,22692],[19084,19102],[22852,23057],[23579,23584]]},"sections":[
+["chapter1",1,"Das 1. Capitel. / Einleitung, zur folgenden Abhandlung.",740,880,974,0,"048873939970"],
+["chapter2",1,"| Das 2. Copitel.",883,1250,2568,0,"e568fe2de859"],
+["chapter3",1,"Das 3. Capitel.",1251,1536,1944,0,"00c74beacba8"],
+["chapter4",1,"Das 4. Capitel.",1539,2460,6410,0,"44eede10d0ee"],
+["chapter5",1,"Das 5. Capitel.",2463,3526,7262,0,"bb0f4d61aa41"],
+["chapter6",1,"Das 6. Copitel.",3529,3999,3256,2,"7f99fcb5698e"],
+["chapter7",1,"Das 7. Copitel.",4002,6932,20698,0,"3f676651101d"],
+["chapter8",1,"Das 8. Capitel.",6933,21210,92571,4,"df72918bc035"],
+["appendix",1,"Anhang",21213,24108,19082,1,"4abaf3019354"]
+]}

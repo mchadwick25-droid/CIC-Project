@@ -1,0 +1,276 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v9-no4-winter-1928/milosh-parenta-penance-1928-in-the-christian-east",
+ "file": "christian-east_v9-no4-winter-1928.txt",
+ "title": "Milosh Parenta, 'Penance' (The Christian East, Winter 1928)",
+ "row_ids": [
+  "christian-east_v9-no4-winter-1928--parenta-penance-1928"
+ ],
+ "work_lines": [
+  2172,
+  2358
+ ],
+ "in_brief": "A short account of the sacrament of Penance by Milosh Parenta, from the Serbian church review Glasnik. L. Patterson gives its substance in English. It teaches that confession needs real repentance, and tells the priest how to prepare and question penitents with care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading gives this as the substance of an article by Milosh Parenta, translated by L. Patterson, D.D.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2175,
+     "words": "The substance of an article in Glasntk, October, 1928, by MILOsH"
+    },
+    {
+     "line": 2176,
+     "words": "PARENTA. Translated by L. Patterson, D.D."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Elsewhere in the same number, M. Parenta is named as editor of the Serbian church review Glasnik.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 558,
+     "words": "In the Serbian ecclesiastical review Glasnik"
+    },
+    {
+     "line": 559,
+     "words": "there appeared an article by the Editor, M. Parenta"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The original is dated to Glasnik, October 1928; this English version appeared in The Christian East, Winter 1928.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2175,
+     "words": "Glasntk, October, 1928"
+    },
+    {
+     "line": 13,
+     "words": "WINTER, 1928.] |Vot. IX. No 4."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a short pastoral account of the sacrament of Penance and of how a priest should administer it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2186,
+     "words": "the sacrament of Holy Penance is a supernatural"
+    },
+    {
+     "line": 2243,
+     "words": "It goes without saying that the priest has to administer the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "A bracketed paragraph is not Parenta's own wording: it summarises, in the third person, his complaints about defects in how Penance was given.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2223,
+     "words": "(The writer goes on to deplore the many and grave defects which he"
+    },
+    {
+     "line": 2226,
+     "words": "and to the many cases of general"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The reader has an English abridgement or substance of the article, so it cannot show Parenta's full argument or exact words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2175,
+     "words": "The substance of an article in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The attention to what the priest must explain, ask and avoid suggests it is meant for those who hear confessions.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2249,
+     "words": "The priest must prepare the penitents by some instructions"
+    },
+    {
+     "line": 2319,
+     "words": "ought not to be a mere"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Parenta writes from within sacramental teaching: baptism cleanses inherited sin, and Penance is a supernatural remedy for sins fallen into afterwards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2179,
+     "words": "sacrament of Holy Baptism man is cleansed from the sin"
+    },
+    {
+     "line": 2186,
+     "words": "In the same way the sacrament of Holy Penance is a supernatural"
+    },
+    {
+     "line": 2188,
+     "words": "him from all sins, into which he may have fallen."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He holds that confessing alone does not cleanse: deep repentance must go with it, and a firm resolve to give up the sins as far as possible and practise virtue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2194,
+     "words": "The blessed medicines of Penance do not cleanse from sin nor"
+    },
+    {
+     "line": 2196,
+     "words": "sincere and deep repentance of the soul is combined with that"
+    },
+    {
+     "line": 2197,
+     "words": "fession and a firm resolution to renounce as far as possible the sins"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text here is English, translated by L. Patterson; the scan is mostly clean but carries running heads and stray marks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2176,
+     "words": "Translated by L. Patterson, D.D."
+    },
+    {
+     "line": 2202,
+     "words": "cally all the external prescriptions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "It is printed in The Christian East, volume IX, number 4, just before the A. and E.C.A. Notes.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "WINTER, 1928.] |Vot. IX. No 4."
+    },
+    {
+     "line": 2175,
+     "words": "The substance of an article in"
+    },
+    {
+     "line": 2363,
+     "words": "A. AND E.C.A. NOTES."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the piece itself, lines 2172-2358, and the note on Glasnik, lines 555-581"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What Penance is and what it needs",
+   "ref": "'Penance', opening",
+   "lines": [
+    2172,
+    2227
+   ],
+   "anchor": {
+    "line": 2194,
+    "words": "The blessed medicines of Penance do not cleanse from sin nor"
+   },
+   "speaker": "Milosh Parenta, with a translator's bracketed summary",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Parenta presents Penance as a supernatural medicine for sins after baptism, effective only with sincere repentance and resolve. A bracketed summary reports his complaints of formalism, and of general confession that practically abolishes the sacrament.",
+   "limit": "One Serbian church editor's teaching as given in English summary; the complaints are reported, not quoted."
+  },
+  {
+   "id": "p2",
+   "label": "The value of Penance and how to teach it",
+   "ref": "'Penance', middle",
+   "lines": [
+    2229,
+    2303
+   ],
+   "anchor": {
+    "line": 2257,
+    "words": "The essence of Penance consists in the following acts"
+   },
+   "speaker": "Milosh Parenta, in L. Patterson's English summary",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Parenta lists the sacrament's benefits, the instruction a priest gives first, the acts that make up Penance, the Prodigal Son as picture, and the seal of secrecy.",
+   "limit": "A statement of how it should be done, not a report of how parishes did it."
+  },
+  {
+   "id": "p3",
+   "label": "Preparing penitents and questioning them",
+   "ref": "'Penance', close",
+   "lines": [
+    2304,
+    2358
+   ],
+   "anchor": {
+    "line": 2319,
+    "words": "ought not to be a mere"
+   },
+   "speaker": "Milosh Parenta, in L. Patterson's English summary",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Parenta asks for fasting and self-examination beforehand, and a tender, patient priest whose questions fit each person's age, class, education and needs.",
+   "limit": "One writer's counsel to priests in 1928. It does not show what penitents experienced."
+  }
+ ]
+}

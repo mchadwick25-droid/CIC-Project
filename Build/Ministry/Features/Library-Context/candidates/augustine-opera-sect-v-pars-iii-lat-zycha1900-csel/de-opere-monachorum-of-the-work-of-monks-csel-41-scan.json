@@ -1,0 +1,391 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-opere-monachorum-of-the-work-of-monks-csel-41-scan",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "Augustine, On the Work of Monks (CSEL 41 Latin scan)",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-opere-monachorum-of-the-work-of-monks-csel-41-scan"
+ ],
+ "work_lines": [
+  26505,
+  29630
+ ],
+ "in_brief": "Augustine's Latin reply, ordered by Bishop Aurelius, to monks at Carthage who would not do manual work and lived on gifts. He argues from Paul that those able should work, allows real exceptions, and ends with appeals, including a rebuke of long hair.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine's Retractations lists a book On the Work of Monks among his works. The opening words it quotes, addressed to Aurelius, match this text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10544,
+     "words": "DE OPERE MONACHORVM LIBER VNVS."
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10596,
+     "words": "tuae, sancte frater Aureli"
+    },
+    {
+     "line": 26507,
+     "words": "tuae, sancte frater Aureli"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He says monasteries had begun at Carthage. Some monks lived by their handwork; others lived on believers' offerings, citing the Lord's words about birds and lilies. Quarrels among lay people followed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10547,
+     "words": "quod cum apud Carthaginem monasteria esse"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10589,
+     "words": "aliud defendentibus, huc accedebat, quod criniti erant quidam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "He writes to Aurelius, who ordered it, and later turns to address the monks directly. He asks Aurelius to make it known to them if he approves it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26507,
+     "words": "ussioni tuae, sancte frater Aureli,"
+    },
+    {
+     "line": 29066,
+     "words": "eos ipsos adloqui filios et fratres nostros,"
+    },
+    {
+     "line": 29557,
+     "words": "si adprobas, fac innotescere fratribus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Bardenhewer's 1924 handbook dates it to about 400. The older English translation's note only sets it beside On the Good of Marriage, which it gives to 401.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3224,
+     "words": "»De opere monachorum\""
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3224,
+     "words": "um 400 verfaßt"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 40697,
+     "words": "belongs to the year 401"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "An argument and an appeal. It first states what the monks who will not work say, then answers them from Paul and the gospels, and ends by urging them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26521,
+     "words": "Primum ergo uidendum quid dicant illius professionis"
+    },
+    {
+     "line": 29064,
+     "words": "Quae cum ita sint, sine me paululum, sancte"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Augustine holds that monks able to work should work with their hands, while illness, church duties and teaching can rightly excuse some, whom the faithful should then support.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27799,
+     "words": "Propter has igitur uel occupationes seruorum"
+    },
+    {
+     "line": 28073,
+     "words": "infirmitates tamen corporales aliquorum et propter ecclesia"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The case for not working appears as Augustine reports it, often marked \"they say\". His words about wandering impostors in monks' dress are sharp polemic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26521,
+     "words": "Primum ergo uidendum quid dicant"
+    },
+    {
+     "line": 29075,
+     "words": "tam multos hypocritas sub habitu monacborum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He speaks as a bishop with his own load. He says he would far rather do set hours of handwork in a well-run monastery than decide people's worldly lawsuits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29154,
+     "words": "multo mallem per singulos dies certis"
+    },
+    {
+     "line": 29159,
+     "words": "perplexitates causarum alie"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Latin. Where Paul's wording matters, Augustine discusses the sense of a Greek word that can mean either woman or wife.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26882,
+     "words": "uerbi graeci ambiguitas, quod et uxor et mulier eodem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Zycha's text in volume 41 of the Vienna corpus, 1900, with variants below the page. The file is an uncorrected scan; a machine-corrected transcription of the work is also held.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Title: Corpus scriptorum ecclesiasticorum Latinorum, vol. XXXXI"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1900"
+    },
+    {
+     "file": "augustine_de-opere-monachorum-lat_zycha1900-csel41-tei.txt",
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Zycha counts this work among those whose text could be restored as a whole from the manuscripts, and lists a sixth-century Corbie manuscript among its witnesses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "de opere monachorum. de diuinatione daemonum,"
+    },
+    {
+     "line": 262,
+     "words": "textum integnim restitui posse,"
+    },
+    {
+     "line": 1837,
+     "words": "De codice olim Corbeiensi nunc Parisino"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's opening and ending (scan lines 26505-26520 and 29256-29300), the Retractations entry and Bardenhewer's paragraph; they name Carthage for the monasteries, not where Augustine wrote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The case for not working",
+   "ref": "sections 1-3",
+   "lines": [
+    26505,
+    26720
+   ],
+   "anchor": {
+    "line": 26521,
+    "words": "Primum ergo uidendum quid dicant"
+   },
+   "speaker": "Augustine, reporting the monks' argument before answering it",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Monks who refused handwork read Paul's command to work as spiritual work, citing Christ's birds and lilies; they said their reading, comforting and teaching visitors was their labour.",
+   "limit": "Their position as their bishop critic states it. His reply begins in the same lines."
+  },
+  {
+   "id": "p2",
+   "label": "Did the apostles travel with wives?",
+   "ref": "sections 5-6",
+   "lines": [
+    26804,
+    26960
+   ],
+   "anchor": {
+    "line": 26882,
+    "words": "uerbi graeci ambiguitas, quod et uxor et mulier"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Augustine holds that Paul's \"sister woman\" means a believing woman, not a wife: women of means went with the apostles and supplied their needs, as with Jesus.",
+   "limit": "His interpretation against others who translated \"wife\"; it is an argument about wording, not independent evidence about the apostles."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer, psalms, reading and work",
+   "ref": "sections 20-21",
+   "lines": [
+    28077,
+    28183
+   ],
+   "anchor": {
+    "line": 28086,
+    "words": "cantica uero diuina"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S3",
+    "C12.S1"
+   ],
+   "establishes": "He says monks can sing psalms while working and keep set times for learning; reading that commands work should be obeyed, and not all can teach at once.",
+   "limit": "What Augustine wants a monastery to do. He remarks in passing that craftsmen fill their hearts and tongues with theatre stories as they work."
+  },
+  {
+   "id": "p4",
+   "label": "Who came to the monasteries",
+   "ref": "section 25",
+   "lines": [
+    28343,
+    28457
+   ],
+   "anchor": {
+    "line": 28360,
+    "words": "Nunc autem ueniunt plerumque ad hanc professionem"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S3",
+    "C10.S7"
+   ],
+   "establishes": "He says entrants often came from slavery, some freed for this very purpose, or from farm and craft labour. They should not be refused, though some may be fleeing a hard life.",
+   "limit": "One bishop's picture of recruits as he knew them, with his suspicion of some motives; he gives no numbers."
+  },
+  {
+   "id": "p5",
+   "label": "Common property and the richer brother",
+   "ref": "sections 32-33",
+   "lines": [
+    28691,
+    28835
+   ],
+   "anchor": {
+    "line": 28821,
+    "words": "omnium enim cbristianorum una respublica est."
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "A rich convert who gave all away does well to work too, though no one should force him; and where senators labour, craftsmen have no right to sit idle.",
+   "limit": "His ideal of shared life with no private property, argued here for monasteries; it does not show how fully any house lived it."
+  },
+  {
+   "id": "p6",
+   "label": "A bishop's working day",
+   "ref": "section 37",
+   "lines": [
+    29118,
+    29255
+   ],
+   "anchor": {
+    "line": 29154,
+    "words": "multo mallem per singulos dies certis"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S1",
+    "C12.S1"
+   ],
+   "establishes": "He would rather keep set hours of handwork, reading and prayer. Hearing and settling worldly disputes above all keeps him from it, a duty he ties to Paul's words on judging among believers.",
+   "limit": "His own account, given to show he is not laying on others a load he avoids out of ease."
+  },
+  {
+   "id": "p7",
+   "label": "Wandering monks and relic sellers",
+   "ref": "section 36",
+   "lines": [
+    29064,
+    29117
+   ],
+   "anchor": {
+    "line": 29075,
+    "words": "tam multos hypocritas sub habitu monacborum"
+   },
+   "speaker": "Augustine, addressing the monks",
+   "questions": [
+    "C13.S5",
+    "C14.S5"
+   ],
+   "establishes": "He complains of impostors dressed as monks who roam the provinces, sell what they call martyrs' remains, make much of their fringes and phylacteries and demand money, bringing the monks' name into disrepute.",
+   "limit": "A warning with strong feeling; it shows what he accuses some of doing, not how common it was."
+  },
+  {
+   "id": "p8",
+   "label": "Long hair, veils and the image of God",
+   "ref": "sections 39-41",
+   "lines": [
+    29297,
+    29561
+   ],
+   "anchor": {
+    "line": 29498,
+    "words": "quid ergo? mulieres non habent hanc"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Rebuking long-haired monks from Paul, he says women too are renewed in mind after God's image, while their bodily sex and veil stand for desire ruled by the mind.",
+   "limit": "His symbolic reading of Paul. It affirms the image of God in women and also ranks the sexes in the symbol; report both."
+  }
+ ]
+}

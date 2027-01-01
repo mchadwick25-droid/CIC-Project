@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "kirk-of-scotland-records-of-the-kirk-1638-1654-pet/records-of-the-kirk-of-scotland-the-principal-acts-of-the-gl",
+ "file": "kirk-of-scotland_records-of-the-kirk-1638-1654_peterkin1838.txt",
+ "title": "Records of the Kirk of Scotland: the General Assemblies from Glasgow 1638 to 1649 (Peterkin, 1838)",
+ "row_ids": [
+  "kirk-of-scotland_records-of-the-kirk-1638-1654_peterkin1838--acts-and-proceedings-of-the-general-assemblies-1638-1650"
+ ],
+ "work_lines": [
+  2544,
+  98395
+ ],
+ "in_brief": "Acts of the Church of Scotland's General Assemblies from 1638 to 1649, with a report of the Glasgow debates and an 1838 editor's narratives. It shows what the covenanted Kirk ordered about bishops, worship, teaching, discipline and dissent.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are records of the Church of Scotland's General Assembly, printed as authenticated by the Assembly's clerks, and edited by Alexander Peterkin with his own notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "THE KIRK OF SCOTLAND"
+    },
+    {
+     "line": 43,
+     "words": "AS AUTHENTICATED BY THE CLERKS"
+    },
+    {
+     "line": 51,
+     "words": "ALEXANDER PETERKIN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The volume gathers acts, overtures, letters and indexes of the Assemblies, a report of the Glasgow debates, and Peterkin's narratives between them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2544,
+     "words": "PRINCIPALL ACTS"
+    },
+    {
+     "line": 21103,
+     "words": "For the valuable MS. whence this Report"
+    },
+    {
+     "line": 32336,
+     "words": "GENERAL ASSEMBLY"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The acts run from the Glasgow Assembly of November 1638 to the Assembly of 1649, which appointed the next meeting for July 1650.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2554,
+     "words": "conveenod at Glasgow the XXI"
+    },
+    {
+     "line": 92172,
+     "words": "second Wednesday of July, 1650"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "This compilation was printed in Edinburgh in 1838.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "JOHN SUTHERLAND, 12, CALTON STREET"
+    },
+    {
+     "line": 4,
+     "words": "1838 (title page: MDCCCXXXVIII)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Peterkin reprints the principal Glasgow acts from the Clerk's selection printed at Edinburgh in 1639.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2554,
+     "words": "Visied, Collected"
+    },
+    {
+     "line": 2556,
+     "words": "printed by the Heirs of Andrew Hart"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The long Glasgow debate report comes from a manuscript once apparently in Wodrow's collection, which Peterkin judges highly authentic. It is a report, not one of the Assembly's acts.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21103,
+     "words": "For the valuable MS. whence this Report"
+    },
+    {
+     "line": 21119,
+     "words": "in the handwriting of Wodrow"
+    },
+    {
+     "line": 21126,
+     "words": "possesses a high degree of authenticity"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The acts speak for the covenanted Kirk itself: at Glasgow it declared that all episcopacy beyond a pastor's care of his own flock had been abjured and must be removed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3823,
+     "words": "Declaring Episcopacie to have been abjured"
+    },
+    {
+     "line": 4389,
+     "words": "voice, that all episcopacie different"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Peterkin praises the Covenanters' stand against arbitrary power while faulting their selfish interests, fanaticism and intolerance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2490,
+     "words": "being blind and indiscriminate admirers"
+    },
+    {
+     "line": 2504,
+     "words": "alloy of selfish interests"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Peterkin writes that the Commissioner dissolved the Glasgow Assembly on 29 November 1638, and it went on sitting against the King's authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32359,
+     "words": "which ensued on the Commissioner"
+    },
+    {
+     "line": 32361,
+     "words": "the contmuance of the Assembly in defiance"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Many acts are orders to ministers, presbyteries, synods and elders, to be carried out in parishes and families.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 34613,
+     "words": "Familie the worship of God be erected"
+    },
+    {
+     "line": 34615,
+     "words": "Children and Servants be catechised at home"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The Kirk took up the Westminster standards: it acted to establish the Directory for Worship and, in 1647, approved the Confession of Faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69707,
+     "words": "Act of the Genercdl Assembly"
+    },
+    {
+     "line": 69709,
+     "words": "of the Directory for the p)ublick Worship"
+    },
+    {
+     "line": 79092,
+     "words": "Apiprohation of the Confession of Faith"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The records are mostly in English with Scots spellings; the King's commission to his Commissioner is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2562,
+     "words": "CAROLUS Dei gratia"
+    },
+    {
+     "line": 2564,
+     "words": "Omnibus probis hominibus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held file is raw scan text of a large volume, with page heads and notes mixed in; check any quotation against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Raw djvu OCR of a large"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Peterkin's narratives and notes are his own, not the Kirk's words; keep them apart when quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2488,
+     "words": "In closing these introductory remarks"
+    },
+    {
+     "line": 32341,
+     "words": "Before proceeding with a detail"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The acts stop with 1649. Peterkin says no authorised register of later proceedings is known, and that the Church, since the Revolution, has sanctioned no act of the few Assemblies held after 1649.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98423,
+     "words": "authorized register of these proceedings"
+    },
+    {
+     "line": 98424,
+     "words": "nor has the"
+    },
+    {
+     "line": 98428,
+     "words": "permitted to be held subsequently"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "one place of origin for the whole compilation of meetings: the title page and introduction, lines 25-70 and 2440-2543"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bishops declared abjured",
+   "ref": "Glasgow, Sess. 16, 8 December 1638",
+   "lines": [
+    3820,
+    4395
+   ],
+   "anchor": {
+    "line": 4380,
+    "words": "was pi'ofessed in the year 1580"
+   },
+   "speaker": "The Glasgow Assembly",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The Assembly reviews earlier acts and the Confession and votes that the only bishop is a pastor of a flock without power over his brethren.",
+   "limit": "One church's ruling in a dispute, argued from its own past records. Opponents' view appears only as answered."
+  },
+  {
+   "id": "p2",
+   "label": "Ministers tell of their trials under the bishops",
+   "ref": "Glasgow debates, ministers answering charges",
+   "lines": [
+    24707,
+    24991
+   ],
+   "anchor": {
+    "line": 24849,
+    "words": "Mr David Dick said"
+   },
+   "speaker": "Robert Blair, David Dick, Samuel Rutherford and others, as reported",
+   "questions": [
+    "C14.S6",
+    "C6.S8"
+   ],
+   "establishes": "Blair tells how he left his college post under pressure to conform. Dick and Rutherford tell of being called before the High Commission and confined; Rutherford also lost his parish.",
+   "limit": "Their own side, told to a body then judging the bishops, and known through a manuscript report. Blair says no court sentenced him over his Glasgow post and that one archbishop took his part."
+  },
+  {
+   "id": "p3",
+   "label": "Weekly catechising and household worship",
+   "ref": "Edinburgh 1639, act on catechising and family exercises",
+   "lines": [
+    34593,
+    34625
+   ],
+   "anchor": {
+    "line": 34613,
+    "words": "Familie the worship of God be erected"
+   },
+   "speaker": "The 1639 Assembly",
+   "questions": [
+    "C8.S7",
+    "C7.S3"
+   ],
+   "establishes": "Ministers must catechise part of the parish weekly; every family is to worship morning and evening, with masters catechising children and servants.",
+   "limit": "An order; it shows what was required, not how households kept it."
+  },
+  {
+   "id": "p4",
+   "label": "Images, witches and critics of the Covenant",
+   "ref": "Aberdeen 1640, acts",
+   "lines": [
+    46723,
+    46790
+   ],
+   "anchor": {
+    "line": 46728,
+    "words": "Idolatrous Monuments, erected"
+   },
+   "speaker": "The 1640 Assembly",
+   "questions": [
+    "C2.S8",
+    "C13.S6",
+    "C9.S5"
+   ],
+   "establishes": "Images of Christ, Mary and the saints are to be destroyed; laws against witches and charmers enforced; Covenant subscribers who speak against it deprived, excommunicated or made to satisfy publicly.",
+   "limit": "Legislation by one Assembly; it shows what was ordered, not how far it was carried out."
+  },
+  {
+   "id": "p5",
+   "label": "How witchcraft was to be pursued",
+   "ref": "1643 overtures on witchcraft and charming",
+   "lines": [
+    58860,
+    58953
+   ],
+   "anchor": {
+    "line": 58862,
+    "words": "al)undance and increase of the sin"
+   },
+   "speaker": "Overtures approved by the Assembly",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "They name causes such as poverty and grief, ask for civil commissions to try suspects, take confessing witches' accusations and honest people's testimony as grounds for arrest, and urge preaching and prayer.",
+   "limit": "A policy paper the Assembly approved; it does not show how any trial went."
+  },
+  {
+   "id": "p6",
+   "label": "Approving the Westminster Confession",
+   "ref": "Edinburgh, 27 August 1647",
+   "lines": [
+    79092,
+    79170
+   ],
+   "anchor": {
+    "line": 79094,
+    "words": "A CONFESSION of Faith for the Kirks"
+   },
+   "speaker": "The 1647 Assembly",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "It approves the Confession after public readings and calls for doubts, with provisos about church officers and about magistrates calling synods.",
+   "limit": "The Kirk's formal approval and its own provisos, not the Confession's text."
+  },
+  {
+   "id": "p7",
+   "label": "Erroneous books and dealings with their holders banned",
+   "ref": "1647, act against erroneous books",
+   "lines": [
+    79256,
+    79297
+   ],
+   "anchor": {
+    "line": 79260,
+    "words": "errours of Independency and Separation"
+   },
+   "speaker": "The 1647 Assembly",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "It forbids members to converse with those holding such errors or to import and spread their books, and asks civil magistrates to help enforce it.",
+   "limit": "Law on paper, aimed at Independents, Separatists, Antinomians and Anabaptists."
+  },
+  {
+   "id": "p8",
+   "label": "Public repentance for those who joined the Engagement",
+   "ref": "July 1649, act on receiving Engagers",
+   "lines": [
+    90214,
+    90420
+   ],
+   "anchor": {
+    "line": 90222,
+    "words": "unlawfull Engagement in War against England"
+   },
+   "speaker": "The 1649 Assembly",
+   "questions": [
+    "C7.S5",
+    "C9.S6"
+   ],
+   "establishes": "Those censured for backing the war against England must repent publicly and subscribe a declaration before being admitted to the Covenant and Communion; the obstinate are to be excommunicated.",
+   "limit": "A penalty set by the side then in power within the Kirk; it shows church discipline used in a political quarrel."
+  }
+ ]
+}

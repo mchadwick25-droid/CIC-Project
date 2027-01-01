@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "po08-john-rufus-plerophories-and-others-fra-1912/john-rufus-plerophories-anti-chalcedonian-testimonies-and-re",
+ "file": "po08_john-rufus-plerophories-and-others-fra_1912.txt",
+ "title": "John Rufus, Plerophories: testimonies and revelations against the council of Chalcedon",
+ "row_ids": [
+  "po08_john-rufus-plerophories-and-others-fra_1912--plerophories-syriac-orthodox"
+ ],
+ "work_lines": [
+  218,
+  17398
+ ],
+ "in_brief": "Short accounts of visions, predictions and signs against the council of Chalcedon, gathered by John Rufus, a disciple of Peter the Iberian. Much of it is oral memory from Peter's circle near Gaza. It is polemic from one side, preserved in Syriac and read here in a French translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading says one of Peter the Iberian's disciples compiled the work: the priest John of Beit-Rufin, of Antioch, bishop of Maiuma of Gaza.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 617,
+     "words": "elles furent rédigées par l'un des disciples de saint Pierre l'Ibére"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Nau describes John as an Arab from southern Palestine, probably Ascalon, who studied law at Beirut, was ordained priest at Antioch and later succeeded Peter as bishop of Maiuma.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "Jean, était Arabe du Sud de la Palestine"
+    },
+    {
+     "line": 363,
+     "words": "le droit à Beyrouth"
+    },
+    {
+     "line": 364,
+     "words": "ordonné prétre à"
+    },
+    {
+     "line": 374,
+     "words": "car il lui a succédé"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Nau dates the writing to the years when Severus was patriarch of Antioch (512-518). A passage in the work speaks of Severus's installation as having just happened.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 394,
+     "words": "Il ἃ écrit le présent ouvrage pendant que"
+    },
+    {
+     "line": 3730,
+     "words": "tion ! qui vient d'avoir lieu du saint et vénérable Sévére"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "Nau says John wrote in Greek shortly after 512 and that the accounts were then translated into Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 435,
+     "words": "les a rédigés en grec peu aprés l'année 512"
+    },
+    {
+     "line": 436,
+     "words": "Ils ont ensuite été traduits en syriaque"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Nau's main witness is a London Syriac manuscript dated 875. A tenth-century London copy gives most of the work but lacks the first account and chapters 84 to 89.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "Le principal manuscrit, add. 14650 (A)"
+    },
+    {
+     "line": 319,
+     "words": "la plus grande partie des Plérophories"
+    },
+    {
+     "line": 318,
+     "words": "Le manuscrit de Londres add. 14631"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This 1912 edition prints the Syriac with a French translation newly made by the abbé Brière, which Nau says he corrected and published.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 482,
+     "words": "l'abbé Briére a rédigé une traduction nouvelle"
+    },
+    {
+     "line": 483,
+     "words": "Il nous a été plus agréable de corriger"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Mostly short numbered accounts, headed as testimonies and revelations God gave the saints about the two-natures 'heresy' and Chalcedon. Nau says only chapters 55 and 59 argue a case instead of telling a story.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 615,
+     "words": "C'est-à-dire : témoignages et révélations que Dieu a faites aux Saints"
+    },
+    {
+     "line": 496,
+     "words": "seuls chapitres 55 et 59 sont théoriques"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The work is polemic against Chalcedon. Nau says its stories of visions, wonders and predictions aim to show the council was the revenge of the Nestorians condemned at Ephesus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "L'auteur veut combattre le concile de"
+    },
+    {
+     "line": 400,
+     "words": "revanche des nestoriens condamnés au premier concile d'Éphese"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Nau says the sources are all oral: mostly stories told by Peter the Iberian, some from people around him, some gathered by John himself; written testimony is very rare.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 491,
+     "words": "Les sources sont toujours orales"
+    },
+    {
+     "line": 492,
+     "words": "récits de Pierre l'Ibére"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The closing words say the testimonies reported should be enough for faithful ears, which will receive them well.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9922,
+     "words": "que celles qui ont été rapportées"
+    },
+    {
+     "line": 9923,
+     "words": "oreilles fidéles, qui les accepteront bien"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "At chapter 88 John says he thought it necessary to add an event he had seen himself at Antioch, to increase the faith and conviction of many.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9119,
+     "words": "comme je l'ai connu par moi-méme, j'ai cru nécessaire"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "After chapter 89 comes an appendix. Chapters 90-93 are stories from a Berlin manuscript, three of them very different forms of chapters 28-30; Nau added further Greek and Syriac texts as illustration.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 353,
+     "words": "nous avons relevé les chapitres 28, 29, 30"
+    },
+    {
+     "line": 356,
+     "words": "Leur forme est d'ailleurs ici tellement différente"
+    },
+    {
+     "line": 549,
+     "words": "d'aprés les manuscrits de Paris syr. 209"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Nau warns that the Syriac translation sometimes departs from its Greek, with altered proper names and, above all, changes to biblical texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 513,
+     "words": "D'autres fois la traduction S'écarte du texte"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "These are stories about Chalcedon written down after 512 by its opponents. They show how that circle remembered and judged the council; they are not a record of its proceedings.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 491,
+     "words": "Les sources sont toujours orales"
+    },
+    {
+     "line": 435,
+     "words": "les a rédigés en grec peu aprés l'année 512"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Nau calls the sources oral. The heading in Michael the Syrian's summary, quoted in Nau's note, instead says John gathered the testimonies from authorised books.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 491,
+     "words": "Les sources sont toujours orales"
+    },
+    {
+     "line": 626,
+     "words": "loute exactitude et recueillis de livres autorisés par Mar Jean"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "In this scanned file the facing Syriac is garbled, so only the French translation can be read or quoted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "the facing Syriac text was NOT recovered"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Nau's introduction, lines 300-560, and the work's heading and closing, lines 612-625 and 9915-9990"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Abbot Romanus seeks a verdict from heaven on Chalcedon",
+   "ref": "ch. 25",
+   "lines": [
+    3812,
+    4187
+   ],
+   "anchor": {
+    "line": 3850,
+    "words": "le vénérable Romanus"
+   },
+   "speaker": "John Rufus as narrator, reporting Romanus and the monks",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "How these anti-Chalcedonians told of rejecting the council: Romanus prays until a letter from heaven calls it apostate, then monks, lay people and like-minded bishops condemn Juvenal and name their own bishop of Jerusalem.",
+   "limit": "A partisan story built on visions and voices. The council's claim to keep the faith of the 318 is reported only to be called deceit."
+  },
+  {
+   "id": "p2",
+   "label": "A husband, a wife of the other confession, and communion",
+   "ref": "ch. 38",
+   "lines": [
+    5679,
+    5822
+   ],
+   "anchor": {
+    "line": 5690,
+    "words": "et adhérait, au contraire, aux deux natures"
+   },
+   "speaker": "John Rufus, reporting what the scholastic Anianus told",
+   "questions": [
+    "C8.S4",
+    "C7.S2"
+   ],
+   "establishes": "In this story an anti-Chalcedonian husband presses his wife, who holds two natures, to join him, and gives her the eucharist only after her vision during a grave illness.",
+   "limit": "One family's story told to prove a point, with the wife's view filtered through her husband's side. It does not show how mixed households generally lived."
+  },
+  {
+   "id": "p3",
+   "label": "Answer to the charge of being a small schismatic group",
+   "ref": "ch. 55",
+   "lines": [
+    7065,
+    7184
+   ],
+   "anchor": {
+    "line": 7065,
+    "words": "A ceux qui nous disent"
+   },
+   "speaker": "John Rufus, giving the answer the fathers taught",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "His circle answered that numbers prove nothing, citing the few faithful in Israel's desert wandering and the three young men in Babylon.",
+   "limit": "An argument from one side of a church split. The opponents' charge is given in John's wording."
+  },
+  {
+   "id": "p4",
+   "label": "Monks meet Juvenal on his return, and Peter confronts an officer",
+   "ref": "ch. 56",
+   "lines": [
+    7185,
+    7320
+   ],
+   "anchor": {
+    "line": 7185,
+    "words": "Quand le renégat Juvénal revint du concile"
+   },
+   "speaker": "John Rufus as narrator, about Peter the Iberian and others",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "In this story Juvenal sets an officer on a protesting monk as an opponent of the emperor's will. Peter rebukes the officer for daring to meddle in a question of faith, and he backs down.",
+   "limit": "Told to honour Peter, with a threat of fire from heaven. It is his circle's memory, not an official account of the encounter."
+  },
+  {
+   "id": "p5",
+   "label": "The case that the bishops at Chalcedon reversed themselves",
+   "ref": "ch. 59",
+   "lines": [
+    7398,
+    7651
+   ],
+   "anchor": {
+    "line": 7398,
+    "words": "Si ceux qui se sont montrés infidéles à Chalcédoine"
+   },
+   "speaker": "John Rufus, arguing in the voice of 'we'",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The argument that the bishops reversed themselves and broke Ephesus's ban on a new confession of faith, so the anathema on them follows apostolic and patristic rules.",
+   "limit": "A polemical brief. It gives the writer's reading of the councils, not a neutral history of them."
+  },
+  {
+   "id": "p6",
+   "label": "John's own story: called back to Antioch",
+   "ref": "ch. 22",
+   "lines": [
+    3065,
+    3622
+   ],
+   "anchor": {
+    "line": 3065,
+    "words": "XXII. — Pierre, qui fut patriarche d'Antioche"
+   },
+   "speaker": "John Rufus, in the first person",
+   "questions": [],
+   "establishes": "Settled in Palestine, John was pressed by the Antioch patriarch's envoys and his kin to return. Both envoys fell ill, and one, a bishop, confessed his own error and promised to trouble him no more.",
+   "limit": "His own account, shaped to show heaven confirming his choice and judging the other side."
+  },
+  {
+   "id": "p7",
+   "label": "Chalcedon as forerunner of the Antichrist",
+   "ref": "ch. 89, closing section",
+   "lines": [
+    9619,
+    9983
+   ],
+   "anchor": {
+    "line": 9734,
+    "words": "l'évéque d'Alexandrie, en a parlé également"
+   },
+   "speaker": "John Rufus, with a long quotation he attributes to Timothy of Alexandria",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "The book ends by reading the council as the apostasy before the Antichrist and links it to the end of Roman rule.",
+   "limit": "Part of the passage is quoted from Timothy as John gives it. It is one party's reading of events and prophecy."
+  }
+ ]
+}

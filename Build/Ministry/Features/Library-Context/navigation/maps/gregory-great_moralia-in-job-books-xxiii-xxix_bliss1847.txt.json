@@ -1,0 +1,8 @@
+{"file":"gregory-great_moralia-in-job-books-xxiii-xxix_bliss1847.txt","sha256":"899825bf4f77a7d2d1a54a0fd64ba677039675ee71f907311709fd1aefaee674","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":167919,"covered":0.996,"families":{"heading":{"n":5,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":21668,"ok":true}},"contents_lines":[[226,284],[231,289],[18521,18549],[18565,18591],[18606,18633],[22775,22807]]},"sections":[
+["contents",1,"CONTENTS.",220,226,6,1,"b13e79ebb0eb"],
+["the-thirty-second-chapter-and",1,"The thirty-second chapter, and the thirty 'third, as far as the twenty-second",228,2758,21668,0,"b645019af4af"],
+["the-last-eleuen-uerses-of",1,"The last eleven verses of the thirty- third chapter and the eighteen first",2760,4983,18960,0,"d4bea00b0d87"],
+["in-explanation-of-the-thirty",1,"In explanation of the thirty-fourth chapter from the uineteeiiih to the",4985,13408,70870,0,"7326273889fe"],
+["senses-hut-especially-in-moral",1,"senses, hut especially in a moral sense.",13410,15488,17091,0,"cbcc66c3e223"],
+["twenty-two-uerses-of-the",1,"Twenty-two verses of the thirty-eighth chapter, from the twelfth to the",15490,22899,38673,0,"74f32e11098f"]
+]}

@@ -1,0 +1,422 @@
+{
+ "schema_version": 1,
+ "work_key": "stokes-lives-of-saints-from-the-book-of-lismore-ir/lives-of-irish-saints-from-the-book-of-lismore-patrick-colum",
+ "file": "stokes_lives-of-saints-from-the-book-of-lismore-iri-eng_1890.txt",
+ "title": "Lives of Irish saints from the Book of Lismore (Stokes, 1890)",
+ "row_ids": [
+  "stokes_lives-of-saints-from-the-book-of-lismore-iri-eng_1890--lismore-lives",
+  "stokes_lives-of-saints-from-the-book-of-lismore-iri-eng_1890--lismore-lives--voice"
+ ],
+ "work_lines": [
+  16217,
+  23420
+ ],
+ "in_brief": "Nine Irish Lives of early saints, several in sermon form for feast days, kept in a fifteenth-century manuscript and translated by Stokes. They mix older and later language and are full of legend. They show how later Irish Christians remembered and honoured their saints.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume's chief contents are nine Lives of ancient Irish saints, among them Patrick, Colum Cille, Brigit, Senan, Ciaran and Mochua, in Irish with English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "nine Lives of ancient Irish saints contained in"
+    },
+    {
+     "line": 122,
+     "words": "Life of Patrick 149-167"
+    },
+    {
+     "line": 136,
+     "words": "Life of Ciarán of Clonmacnois 262-280"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Several Lives are sermons for the saint's feast day. The manuscript description calls most of them homilies, and Patrick's speaks of the season when churches celebrate him and tell his miracles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "Beginning of an Irish homily on the"
+    },
+    {
+     "line": 16284,
+     "words": "Now the time when churchfolk celebrate"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Stokes says the Book of Lismore was compiled in the later fifteenth century from the lost Book of Monasterboice and other manuscripts, for Finghin MacCarthy and his wife.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "was compiled from the lost Book of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The manuscript was found in 1814 in a walled-up passage at Lismore Castle. It has lost at least thirty-six leaves, and many that remain are more or less illegible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "There, in 1814, it was found in a"
+    },
+    {
+     "line": 260,
+     "words": "manuscript has lost at least thirty-six leaves"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Stokes distinguishes three scribes' hands. One, a friar O'Buagachain, notes that he wrote Findchua's Life from the Book of Monasterboice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 250,
+     "words": "The handwritings of three scribes can be distinguished"
+    },
+    {
+     "line": 325,
+     "words": "Printed infra, pp. 84-98. At the end is the following scribe's note"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Stokes says the language mixes Old Irish forms with late Middle and even Modern Irish, because the scribes modernised older copies but sometimes kept old forms.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3252,
+     "words": "The scribes of these Lives, in copying from older MSS."
+    },
+    {
+     "line": 3255,
+     "words": "orthography and the ancient endings of the noun and verb"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The Lives are in Irish, with Latin scripture quoted and then expounded; the same volume gives Stokes's English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Language: mga (Middle Irish with English translation)"
+    },
+    {
+     "line": 16232,
+     "words": "qui sedebai in ienehris"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Stokes's 1890 Oxford edition gives the Irish text, an English translation and notes. He collated six Lives with copies in Michael O'Clery's handwriting at Brussels.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8422,
+     "words": "where I collated six of the Lives with"
+    },
+    {
+     "line": 63,
+     "words": "IVITH A TRANSLATION, NOTES, AND INDICES"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Stokes judges that the Lives add nothing to political history not better known elsewhere, but that the details around their miracles are doubtless authentic for social life and religion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6918,
+     "words": "As to the political history of Ireland"
+    },
+    {
+     "line": 6937,
+     "words": "are doubtless authentic"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Stokes quotes Fustel de Coulanges on saints' lives in Gaul: they were written to show a patron's holiness in the interest of church or convent. Stokes thinks many of his remarks apply here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6835,
+     "words": "up by the late M. Fustel de Coulanges"
+    },
+    {
+     "line": 6849,
+     "words": "du personnage et de faire ressortir"
+    },
+    {
+     "line": 6837,
+     "words": "many of his remarks are equally applicable to"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Stokes's notes call part of Patrick's Life a meagre abridgement of tales in the Tripartite Life, and find its leper story also in the Lebar Brecc homily.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23600,
+     "words": "A very meagre abridgement of the talcs told"
+    },
+    {
+     "line": 23603,
+     "words": "This story of the leper is found also in the Lebar Brecc homily"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The Patrick Life asks its readers to bless the couple for whom the book was written, and speaks of the churches where his miracles are related.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16228,
+     "words": "let every one who shall read give a blessing"
+    },
+    {
+     "line": 16285,
+     "words": "some of his miracles and marvels are related"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Patrick's and Brigit's Lives present themselves as told on the saint's festival, which the writer says falls at the present time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16284,
+     "words": "Now the time when churchfolk celebrate"
+    },
+    {
+     "line": 18015,
+     "words": "Then it is that the Christians celebrate"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "These are late memory of saints of an earlier age, and include legend: Patrick's Life, for one, makes him Jewish by descent. Read them as evidence for later devotion first.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16289,
+     "words": "The learned declare that he was of the Jews by origin"
+    },
+    {
+     "line": 6933,
+     "words": "of their careers are given elsewhere"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is raw scan text with running heads and footnotes mixed into the Lives. Check names, Irish words and numbers against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Provenance note: Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Stokes says the saints' pedigrees and the credible events of their careers are given in more trustworthy manuscripts, such as the Book of Leinster, while many miracles here he knows from nowhere else.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6933,
+     "words": "of their careers are given elsewhere, and in more trustworthy manuscripts"
+    },
+    {
+     "line": 6935,
+     "words": "relates many miracles which, so far as I know"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who composed the Lives, as distinct from who copied them: Stokes's preface on the manuscript and language, lines 193-460 and 3250-3275, and the Lives' openings"
+  },
+  {
+   "field": "place",
+   "looked_in": "where each Life was composed: Stokes's preface, lines 193-460 and 3250-3275"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date of composition for each Life: Stokes's preface, lines 193-460 and 3250-3275"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Patrick's death, burial and place at the judgment",
+   "ref": "Life of Patrick, closing paragraphs (English)",
+   "lines": [
+    17155,
+    17236
+   ],
+   "anchor": {
+    "line": 17156,
+    "words": "blind and lepers and halt"
+   },
+   "speaker": "The homilist, with the angel Victor",
+   "questions": [
+    "C3.S1",
+    "C12.S5"
+   ],
+   "establishes": "Patrick submits to burial in Down; the angel grants him to judge the men of Ireland at Doom; elders wake him twelve nights, and the homilist pictures that judgment.",
+   "limit": "A late homily's claim for Patrick and for Armagh and Down. It is not evidence of what Patrick taught."
+  },
+  {
+   "id": "p2",
+   "label": "Colum Cille's last days and way of life",
+   "ref": "Life of Colum Cille (English)",
+   "lines": [
+    17879,
+    17962
+   ],
+   "anchor": {
+    "line": 17922,
+    "words": "Surely it was great lowliness"
+   },
+   "speaker": "The homilist, with Colum Cille's words",
+   "questions": [
+    "C7.S3",
+    "C12.S1"
+   ],
+   "establishes": "Colum washes his monks' feet, grinds his own corn, sleeps on bare ground, sings the psalms before sunrise, keeps the hours, preaches, baptizes and heals.",
+   "limit": "An idealised portrait in a late homily. It shows what holiness was praised, not a measured daily timetable."
+  },
+  {
+   "id": "p3",
+   "label": "Brigit, born to a bondmaid who is sold",
+   "ref": "Life of Brigit (English)",
+   "lines": [
+    18023,
+    18070
+   ],
+   "anchor": {
+    "line": 18061,
+    "words": "Sell the bondmaid, do not sell the"
+   },
+   "speaker": "Narrator, Dubthach, his wife, two bishops and a poet",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Dubthach's wife demands the pregnant bondmaid be sold; bishops advise selling her but not the child, and she passes to a poet and then a wizard.",
+   "limit": "A legend of a saint's birth. It treats the sale of a woman as a matter settled by terms, and is late evidence."
+  },
+  {
+   "id": "p4",
+   "label": "Brigit frees her mother and feeds the poor",
+   "ref": "Life of Brigit (English)",
+   "lines": [
+    18180,
+    18236
+   ],
+   "anchor": {
+    "line": 18180,
+    "words": "Brigit went to visit her mother who was in bondage"
+   },
+   "speaker": "Narrator, Brigit and the wizard",
+   "questions": [
+    "C8.S3",
+    "C10.S4"
+   ],
+   "establishes": "Brigit serves her enslaved mother, sets a larger butter portion for the poor and guests in Christ's honour, wins her mother's freedom and gives the cattle to the poor.",
+   "limit": "A miracle story of one saint's charity. The freedom comes by gift after a wonder, not from any stated rule about slavery."
+  },
+  {
+   "id": "p5",
+   "label": "Why virgins follow the Lamb",
+   "ref": "Life of Brigit, opening homily (English)",
+   "lines": [
+    17967,
+    18014
+   ],
+   "anchor": {
+    "line": 17974,
+    "words": "these words, and left them with the Church"
+   },
+   "speaker": "The homilist, citing John and others",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Virginity is called the third grade of the Church, rewarded with following the Lamb; bodily chastity is no gain if the soul is defiled.",
+   "limit": "One preacher's praise of virginity, framing Brigit's feast. It gives his teaching, not how hearers received it."
+  },
+  {
+   "id": "p6",
+   "label": "Canair argues her way onto Senan's island",
+   "ref": "Life of Senan (English)",
+   "lines": [
+    19862,
+    19920
+   ],
+   "anchor": {
+    "line": 19885,
+    "words": "came to redeem women no less than"
+   },
+   "speaker": "Senan and the holy woman Canair",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Senan refuses women on his island; Canair answers that Christ redeemed women no less than men; he grants her the Sacrament and a burial place there.",
+   "limit": "Speech given to a woman by a late hagiographer, not her own writing. It records a tension, not a settled practice."
+  }
+ ]
+}

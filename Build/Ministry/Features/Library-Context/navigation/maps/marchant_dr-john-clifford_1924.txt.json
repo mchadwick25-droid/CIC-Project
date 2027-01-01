@@ -1,0 +1,21 @@
+{"file":"marchant_dr-john-clifford_1924.txt","sha256":"13bc617b36bc4b4a87e6cc42611d83f52915ef2c6216664689822ead146c3dc3","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":149559,"covered":0.915,"families":{"chapter":{"n":15,"missing":0,"resets":0,"quality":0.99,"clean":0.93,"median_words":9126,"ok":true}},"contents_lines":[[341,390],[18633,18662],[18667,18684]]},"sections":[
+["contents",1,"CONTENTS",275,281,6,1,"5f3a84db6055"],
+["introduction",1,"INTRODUCTION",284,724,2896,1,"13eb75b1e124"],
+["chapter1",1,"CHAPTER I / ANCESTRY AND EARLY INFLUENCES",727,1988,10330,0,"e8824af95e59"],
+["chapter2",1,"CHAPTER II / STUDENT DAYS AND CALL TO THE MINISTRY",1991,3032,8379,0,"0d98800be100"],
+["chapter3",1,"CHAPTER ITI / MINISTER OF PRAED STREET AND WESTBOURNE PARK",3035,3966,7676,0,"4a77229c6f4f"],
+["chapter4",1,"CHAPTER IV / WORK AMONGST YOUNG PEOPLE",3969,5245,9796,0,"e3f5b4d9f538"],
+["chapter5",1,"CHAPTER V / ON THE KING’S SERVICE",5248,6131,7033,0,"59d81dc1361b"],
+["chapter6",1,"CHAPTER VI / THE MAN AND HIS MESSAGE",6134,7360,10100,0,"38d2ff16fefb"],
+["chapter7",1,"CHAPTER VII / THE EDUCATION QUESTION",7363,9084,12344,0,"f647b4cf9cdb"],
+["chapter8",1,"CHAPTER VIII / FIDELITY TO CONSCIENCE",9087,10167,8185,0,"b33d0bb63485"],
+["chapter9",1,"CHAPTER IX / THE DOWN GRADE MOVEMENT",10170,10850,5565,0,"35401d625987"],
+["chapter10",1,"CHAPTER X / AT HOME",10853,11936,8457,0,"bf419f3bf8c8"],
+["chapter11",1,"CHAPTER XI / TRAVELS AND HOLIDAYS",11939,12573,4968,0,"ca7e7f811311"],
+["chapter12",1,"CHAPTER XII / THE LENGTH AND BREADTH OF HIS MINISTRY",12576,14197,12926,0,"8ec56d5c6548"],
+["chapter13",1,"CHAPTER XIII / THE MAN AND HIS YEARS",14200,16188,15153,0,"418401ab70d8"],
+["chapter14",1,"CHAPTER XIV / THE MAN AND HIS YEARS (continued)",16191,17879,12845,0,"fd2d544b61ca"],
+["chapter15",1,"CHAPTER XV / GOD TOOK HIM",17885,18284,3071,0,"bc8d08ab13e1"],
+["appendix",1,"APPENDICES",18287,18880,2256,1,"f8379ad37bf9"],
+["index",1,"INDEX",18883,21510,7010,1,"309e040c7368"]
+]}

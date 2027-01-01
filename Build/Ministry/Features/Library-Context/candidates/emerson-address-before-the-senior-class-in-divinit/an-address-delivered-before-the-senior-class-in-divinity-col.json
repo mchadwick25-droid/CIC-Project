@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "emerson-address-before-the-senior-class-in-divinit/an-address-delivered-before-the-senior-class-in-divinity-col",
+ "file": "emerson_address-before-the-senior-class-in-divinity-college_1838.txt",
+ "title": "Emerson, Address before the Senior Class in Divinity College, Cambridge (1838)",
+ "row_ids": [
+  "emerson_address-before-the-senior-class-in-divinity-college_1838--an-address-delivered-before-the-senior-class-in-divinity"
+ ],
+ "work_lines": [
+  13,
+  1019
+ ],
+ "in_brief": "Emerson's 1838 address to students about to become preachers. He faults historical Christianity for exaggerating the person of Jesus and for speaking of revelation as finished, and tells them to seek the remedy in the soul. His biographer records that it was sharply attacked.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Ralph Waldo Emerson is named on the title page as the author of this address.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "By RALPH WALDO EMERSON"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It was delivered on Sunday evening, 15 July 1838, and printed in Boston that year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "SUNDAY EVENING, 15 JULY, 1838"
+    },
+    {
+     "line": 37,
+     "words": "1838.\n\n\n•^ GAMER"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "It was given at Divinity College, Cambridge. Emerson's later biographer Cabot says in the school's chapel, with several people present besides the students.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "DIVINITY COLLEGE, CAMBRIDGE"
+    },
+    {
+     "line": 13020,
+     "words": "in the chapel of the school, in the presence",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Emerson addresses the senior class as young men setting out to teach the truth contained in the Christian church and about to devote themselves to preaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 317,
+     "words": "you, my young friends, are now setting forth to teach"
+    },
+    {
+     "line": 530,
+     "words": "To this holy office, you propose to devote"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Cabot says the graduating class invited him to give the customary discourse before their ministry. Emerson says it is his duty to say new revelation was never more needed, faith being almost dead in society.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12978,
+     "words": "The occasion was given, a day or two afterwards",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
+    },
+    {
+     "line": 534,
+     "words": "And it is my duty to"
+    },
+    {
+     "line": 539,
+     "words": "versal decay and now almost death, of faith in socie"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a spoken address, later printed: it opens on the summer evening, names two errors in how established Christian worship is carried out, and ends with counsel and hope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "In this refulgent summer it has been a luxury to"
+    },
+    {
+     "line": 323,
+     "words": "pointing out two errors in its adminis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He speaks as one born and nurtured in the Christian church, yet faults historical Christianity for exaggerating the person of Jesus and the ritual.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "In that, all of us have had"
+    },
+    {
+     "line": 380,
+     "words": "Historical Christianity has fallen into the error that"
+    },
+    {
+     "line": 383,
+     "words": "is not the doctrine of the soul, but an exaggeration"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "His ground is an inner moral intuition that cannot be received second hand; on another's word alone he says he can accept nothing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "cannot be received at second hand"
+    },
+    {
+     "line": 281,
+     "words": "What he announces, I"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The first-person words 'I am divine' are Emerson's own rendering of what Jesus meant, set in quotation marks. They are not a quotation from a gospel.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 339,
+     "words": "He said, in this jubilee of sublime emotion"
+    },
+    {
+     "line": 340,
+     "words": "I am divine. Through me, God acts"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Cabot reports that Henry Ware Jr., Emerson's former colleague, wrote that some statements seemed more than doubtful and would tend to overthrow Christianity's authority and influence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13036,
+     "words": "confessing that some of Emerson",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
+    },
+    {
+     "line": 13038,
+     "words": "and that their prevalence would tend to overthrow",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Cabot says the printed address was sharply attacked in the Boston Daily Advertiser, in an unsigned article generally ascribed to Andrews Norton.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13114,
+     "words": "when the address appeared in print it was sharply",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
+    },
+    {
+     "line": 13117,
+     "words": "was not signed, but it was generally ascribed to",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Elizabeth Peabody recalled a passage on loving Jesus left out for lack of time and not restored in print. Emerson had told Ware he would revise the address with greater care before printing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13486,
+     "words": "was omitted, for want of time, in the reading of",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
+    },
+    {
+     "line": 13488,
+     "words": "store it in the printing. But he, on reflection, pre",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
+    },
+    {
+     "line": 10684,
+     "words": "to revise with greater care the address",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v2_8th-ed1895.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Cabot holds that many of Emerson's fellow Unitarians mistook him as belittling Jesus, when he was trying to set reverence for Jesus on its true ground.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13462,
+     "words": "Emerson did not think very highly of his ad",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
+    },
+    {
+     "line": 13466,
+     "words": "ren to suppose that he was trying to belittle the",
+     "file": "cabot_memoir-of-ralph-waldo-emerson-v1_1887.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The address is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "In this refulgent summer it has been a luxury to"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The held text is the Boston printing of 1838 by James Munroe and Company, in an uncorrected scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "BOSTON:\nJ A IH E'S"
+    },
+    {
+     "line": 40,
+     "words": "GAMER I JX.Gr"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He calls it a second fault that people speak of revelation as long ago given and done, and tells the students to seek the remedy in their own souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "of the revelation as somewhat long ago given and"
+    },
+    {
+     "line": 793,
+     "words": "In the soul, then, let the redemp"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "the address, lines 45-1019, for sources he says he draws on"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Religious truth as intuition, not second-hand report",
+   "ref": "On the religious sentiment",
+   "lines": [
+    212,
+    310
+   ],
+   "anchor": {
+    "line": 279,
+    "words": "cannot be received at second hand"
+   },
+   "speaker": "Emerson",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The sense of virtue shows the soul the good within itself. It must be found true inwardly; when that faith goes, church and society decay and the divine is confined to one or two persons.",
+   "limit": "Emerson's own teaching, asserted rather than argued here. It is not a statement of what his hearers' church taught."
+  },
+  {
+   "id": "p2",
+   "label": "Jesus as a true prophet, later distorted",
+   "ref": "On Jesus",
+   "lines": [
+    327,
+    376
+   ],
+   "anchor": {
+    "line": 327,
+    "words": "Jesus Christ belonged to the true race of proph"
+   },
+   "speaker": "Emerson, including words he voices for Jesus and for a later age",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Jesus saw that God takes flesh in humanity; the next age turned his poetic speech into the claim that he was Jehovah come down, so Christianity became a myth.",
+   "limit": "One 1838 speaker's reading of Jesus, without evidence offered from early sources. The quoted sayings are his constructions."
+  },
+  {
+   "id": "p3",
+   "label": "First fault: too much on the person of Jesus",
+   "ref": "First defect of historical Christianity",
+   "lines": [
+    378,
+    484
+   ],
+   "anchor": {
+    "line": 380,
+    "words": "Historical Christianity has fallen into the error that"
+   },
+   "speaker": "Emerson",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He says official titles and formal language paint Jesus as a demigod and make hearers subordinate their own nature to his; to aim to convert by miracles profanes the soul.",
+   "limit": "A polemic against preaching as Emerson heard it. It does not report what churches said in their own words."
+  },
+  {
+   "id": "p4",
+   "label": "Second fault: revelation treated as finished",
+   "ref": "Second defect, opening",
+   "lines": [
+    486,
+    528
+   ],
+   "anchor": {
+    "line": 493,
+    "words": "of the revelation as somewhat long ago given and"
+   },
+   "speaker": "Emerson",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "He complains that revelation is spoken of as long ago given, as if God were dead, and says only one through whom the soul speaks can teach.",
+   "limit": "His diagnosis and ideal of the preacher. It names no particular church body or writer."
+  },
+  {
+   "id": "p5",
+   "label": "A sermon heard during a snowstorm",
+   "ref": "On formal preaching",
+   "lines": [
+    590,
+    643
+   ],
+   "anchor": {
+    "line": 595,
+    "words": "I once heard a"
+   },
+   "speaker": "Emerson, recalling a preacher he does not name",
+   "questions": [],
+   "establishes": "He describes a preacher whose sermon drew nothing from his own life, and says the true preacher gives people life passed through thought.",
+   "limit": "One remembered service, told to make a point. It is not a survey of New England preaching."
+  },
+  {
+   "id": "p6",
+   "label": "Worship losing its hold",
+   "ref": "On the decaying church",
+   "lines": [
+    750,
+    787
+   ],
+   "anchor": {
+    "line": 754,
+    "words": "the public worship had on men, is gone or going"
+   },
+   "speaker": "Emerson, quoting a devout person",
+   "questions": [],
+   "establishes": "He says public worship is losing its hold, country half parishes are withdrawing, and the loss of worship is a calamity for a nation.",
+   "limit": "His impression of his own day, with no figures. 'Signing off' is the local term he reports."
+  },
+  {
+   "id": "p7",
+   "label": "Closed Bible and second-hand religion",
+   "ref": "The remedy: seek in the soul",
+   "lines": [
+    789,
+    837
+   ],
+   "anchor": {
+    "line": 807,
+    "words": "to show us that God is, not was"
+   },
+   "speaker": "Emerson",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "He rejects the idea that inspiration has ended and the Bible is closed, and warns against taking religion second hand from Paul, George Fox or Swedenborg.",
+   "limit": "Counsel to these students. It states his position; it does not answer objections to it."
+  },
+  {
+   "id": "p8",
+   "label": "Keep the Sabbath and preaching, renew them",
+   "ref": "Conclusion",
+   "lines": [
+    964,
+    1019
+   ],
+   "anchor": {
+    "line": 982,
+    "words": "estimable advantages Christianity has given us"
+   },
+   "speaker": "Emerson",
+   "questions": [],
+   "establishes": "He doubts that new rites can be contrived, urges breathing new life through existing forms, praises the Sabbath and preaching, and hopes for a new Teacher.",
+   "limit": "A closing programme for would-be ministers. It does not show what any of them did."
+  }
+ ]
+}

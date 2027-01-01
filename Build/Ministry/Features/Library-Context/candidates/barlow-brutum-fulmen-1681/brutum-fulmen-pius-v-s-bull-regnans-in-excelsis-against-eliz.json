@@ -1,0 +1,357 @@
+{
+ "schema_version": 1,
+ "work_key": "barlow-brutum-fulmen-1681/brutum-fulmen-pius-v-s-bull-regnans-in-excelsis-against-eliz",
+ "file": "barlow_brutum-fulmen_1681.txt",
+ "title": "Brutum Fulmen: the papal bulls against Elizabeth I and Henry VIII, with Bishop Barlow's hostile commentary",
+ "row_ids": [
+  "barlow_brutum-fulmen_1681--brutum-fulmen-pius-v-s-bull-regnans-in-excelsis-against-2",
+  "barlow_brutum-fulmen_1681--brutum-fulmen-pius-v-s-bull-regnans-in-excelsis-against-3",
+  "barlow_brutum-fulmen_1681--brutum-fulmen-pius-v-s-bull-regnans-in-excelsis-against"
+ ],
+ "work_lines": [
+  140,
+  30442
+ ],
+ "in_brief": "Bishop Thomas Barlow prints Pius V's 1570 bull excommunicating and deposing Elizabeth, in Latin and English, and attacks it point by point. He adds Paul III's Latin bull against Henry VIII. The bulls give the papacy's words; everything around them is fierce Protestant argument.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the observations on the bull to Thomas, Lord Bishop of Lincoln, and says Paul III's bull against Henry VIII is annexed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "With fome Obfervatia sand Animadverfions upon it"
+    },
+    {
+     "line": 161,
+     "words": "Lord Bifhop of Lincoln"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The bull printed first is in the name of Pope Pius V, styled \"Bishop, Servant to God's Servants\"; the one annexed opens in the name of Paul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2270,
+     "words": "Pius Bifhop, Servant to"
+    },
+    {
+     "line": 28701,
+     "words": "Paulus Epifcopus, Seruus Servorum Dei"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The bull against Elizabeth is dated at Rome, at St Peter's, in 1570, in the fifth year of Pius's papacy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2900,
+     "words": "Given at Rome, at St. Peters, in the Year-of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Barlow says Paul III's bull against Henry was drawn up and ready, held back for three years, and then published. His contents page dates it 17 December 1538.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3463,
+     "words": "Bull, though fram’d and ready to be publith’d"
+    },
+    {
+     "line": 30439,
+     "words": "Pope Paul the Third,Decemb. 17. Anno 15 38"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Barlow writes of a recent plot against the King's life, which he blames mainly on the Jesuits; a margin note dates it 1678 and 1679. He sets it beside earlier attempts on Elizabeth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26365,
+     "words": "that in the late ( ¢ ) horrid and hellifh Confpiracy"
+    },
+    {
+     "line": 26375,
+     "words": "(q) Ana.1678, & 1679"
+    },
+    {
+     "line": 26343,
+     "words": "Rome, to deftroy Queen Elizabeth"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The work prints the bull and then numbered observations on its title and clauses, attacking its claims.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2943,
+     "words": "Efore I come to a particular and diftin& Exami"
+    },
+    {
+     "line": 30116,
+     "words": "The fecond Obfervation, concerning the ?Emyeaph or Title"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Barlow's preface addresses the reader, whether Protestant or Papist, and asks for impartial judgement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "PES Hoever thou art ( Protefant or Papitft"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The voice is openly hostile to Rome: Barlow calls the bull impious and argues in one observation that the Pope is the great Antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2945,
+     "words": "Impious Popifh Bull, I fhallin general obferve"
+    },
+    {
+     "line": 30362,
+     "words": "The eighth -Obfcrvation, That the'Pope is the-great"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Pius V's bull stands in Latin beside an English version. Paul III's bull is printed in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2259,
+     "words": "The Damnation and"
+    },
+    {
+     "line": 28681,
+     "words": "~ EXCOMMUNICATIO Henrici VIII."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The title page calls this the second edition, printed in London for Robert Clavel. Its year is garbled in the scan; the library's file header gives 1681.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "The Second Edition"
+    },
+    {
+     "line": 7,
+     "words": "Publisher: London, 1681"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Barlow says his proofs come from Scripture, the Fathers and councils, and Rome's own councils, bulls, canon law, theologians and service books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2168,
+     "words": "guoted,and relyupon, are drawn from Scripture"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is badly damaged, especially in the margins and Latin columns. Barlow's margin Latin and dates need checking against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30028,
+     "words": "D.PAnt.Diezo-° Dat Rei ait"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Barlow's margin notes say both bulls stand in the Roman Bullarium, a printed collection of papal bulls. For Paul III's bull he cites a Rome edition of 1638.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2933,
+     "words": "Extat hzc Bulla in"
+    },
+    {
+     "line": 3388,
+     "words": "Bullario Romano"
+    },
+    {
+     "line": 28627,
+     "words": "In Bullario Romano"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Barlow wrote: title page and preface, lines 140-2232"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pius V's bull: excommunication and deposition of Elizabeth",
+   "ref": "Bull, sections 1-6",
+   "lines": [
+    2259,
+    2920
+   ],
+   "anchor": {
+    "line": 2789,
+    "words": "dodeclare Her to be"
+   },
+   "speaker": "Pope Pius V, Latin with an English version",
+   "questions": [
+    "C6.S2",
+    "C6.S5",
+    "C9.S6"
+   ],
+   "establishes": "The claim of rule over kingdoms from Peter; charges against Elizabeth; her excommunication, deposition, and release of subjects from oaths and obedience.",
+   "limit": "A papal act as reprinted by an opponent. Barlow's margin and columns interleave in the scan; check the Latin."
+  },
+  {
+   "id": "p2",
+   "label": "Paul III's bull against Henry VIII, summarised by Barlow",
+   "ref": "Observations, on earlier popes",
+   "lines": [
+    3356,
+    3476
+   ],
+   "anchor": {
+    "line": 3356,
+    "words": "7. Pope Paw.IIl."
+   },
+   "speaker": "Barlow",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Gives in English the bull's penalties on Henry and his followers. Barlow says it was held back for three years, and that all it did was increase their contempt for its author.",
+   "limit": "Barlow's hostile summary and judgement, not the bull's wording. Check it against the Latin printed at the end.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p3",
+   "label": "The Keys were given to all the apostles",
+   "ref": "Observations, on Matthew 16:19",
+   "lines": [
+    8433,
+    8575
+   ],
+   "anchor": {
+    "line": 8543,
+    "words": "But itis certain, that the Power of the Keys"
+   },
+   "speaker": "Barlow",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Barlow argues the power of binding and loosing went to every apostle, citing Matthew 18:18 and Roman service books.",
+   "limit": "One 17th-century English bishop's argument against Rome; the Roman reply is only what he reports."
+  },
+  {
+   "id": "p4",
+   "label": "What the bull meant for Catholics who obeyed English law",
+   "ref": "Observations, on the bull's curses",
+   "lines": [
+    16200,
+    16332
+   ],
+   "anchor": {
+    "line": 16291,
+    "words": "He Excommunicates all Papifts as well as Proteftants"
+   },
+   "speaker": "Barlow",
+   "questions": [
+    "C6.S2",
+    "C9.S6"
+   ],
+   "establishes": "Barlow says Catholics were cursed if they obeyed the Queen. He reports, citing Camden, a 1580 request that Gregory XIII declare the bull not binding on Catholics as matters stood.",
+   "limit": "A polemicist's account of others' dilemma; his claim about what most Catholics chose is his own charge."
+  },
+  {
+   "id": "p5",
+   "label": "Barlow draws out what deposition implies about killing a ruler",
+   "ref": "Observation 11",
+   "lines": [
+    23440,
+    23505
+   ],
+   "anchor": {
+    "line": 23440,
+    "words": "Obferv. 11. 11. Itis-evident"
+   },
+   "speaker": "Barlow",
+   "questions": [],
+   "establishes": "He argues that on papal principles a deposed queen is a private person, so killing her would not be treason.",
+   "limit": "Barlow's own inference from the bull's deposing clause, presented as what follows from it."
+  },
+  {
+   "id": "p6",
+   "label": "The Latin bull against Henry VIII",
+   "ref": "Annexed bull",
+   "lines": [
+    28675,
+    30030
+   ],
+   "anchor": {
+    "line": 28701,
+    "words": "Paulus Epifcopus, Seruus Servorum Dei"
+   },
+   "speaker": "Pope Paul III",
+   "questions": [
+    "C6.S2",
+    "C9.S6"
+   ],
+   "establishes": "Paul III charges Henry with leaving Catherine, claiming headship of the English church and executing a cardinal. He sets a deadline, on pain of excommunication, loss of the kingdom, and release of subjects from obedience.",
+   "limit": "The pope's charges, not Henry's answer. Latin only, in a damaged scan; the closing date is garbled. Do not quote without a page image.",
+   "read_with": "p2"
+  }
+ ]
+}

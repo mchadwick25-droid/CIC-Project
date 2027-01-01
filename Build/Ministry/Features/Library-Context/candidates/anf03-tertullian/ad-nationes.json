@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/ad-nationes",
+ "file": "anf03_tertullian.xml",
+ "title": "To the Nations (Ad Nationes), two books",
+ "row_ids": [
+  "anf03_tertullian--ad-nationes"
+ ],
+ "work_lines": [
+  8965,
+  12504
+ ],
+ "in_brief": "Two books printed as Tertullian's, answering non-Christians' charges and attacking their gods. They are close to his Apology. The text speaks of fewer than 250 years of Christian life. A fragment on the gods is appended, which the edition says is marked spurious.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints the two books among Tertullian's works. A fragment on the heathen gods follows them as an appendix, and the edition treats it separately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8981,
+     "words": "Tertullian, however, here addresses his expostulations"
+    },
+    {
+     "line": 12323,
+     "words": "A Fragment Concerning the Execrable"
+    },
+    {
+     "line": 12486,
+     "words": "This Fragment is noted as spurious"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "An editorial note says the appended fragment on the heathen gods is marked spurious by the editor Oehler, who gives it to someone only moderately acquainted with Tertullian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12486,
+     "words": "This Fragment is noted as spurious, by Oehler"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The note in this edition calls it a vindication of Christianity against heathen prejudice. Book One answers charges; Book Two examines the Roman gods.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8977,
+     "words": "vindication of Christianity against heathen prejudice"
+    },
+    {
+     "line": 10701,
+     "words": "discuss with you the character of your gods"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The text speaks to non-Christians, calling them \"O ye heathen\". The edition's note says it addresses the general public, while the Apology addresses rulers and magistrates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10701,
+     "words": "discuss with you the character of your gods, O"
+    },
+    {
+     "line": 8981,
+     "words": "here addresses his expostulations to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "It is so close to Tertullian's Apology in purpose and wording that, the note says, some have thought it a first draft of that longer work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8979,
+     "words": "has been thought by some to have been a first draft"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The text says 250 years have not yet passed since Christian life began, and two chapters later that 300 have not. The volume's introduction takes such figures as round numbers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9480,
+     "words": "Two hundred and fifty years,"
+    },
+    {
+     "line": 9746,
+     "words": "three hundred years"
+    },
+    {
+     "line": 992,
+     "words": "only desires to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "One bracketed note reports Allix's conjecture of about 217. The translator Thelwall says an allusion to blood in the Rhone would fix it as \"not certainly earlier than 197\".",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8984,
+     "words": "conjectures the date of this treatise"
+    },
+    {
+     "line": 974,
+     "words": "as not certainly earlier than 197"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "It answers hostility to Christians: trials in which confessors are tortured to deny, punishment for the name itself, and rumours of infant-killing and incest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9072,
+     "words": "you apply the torture"
+    },
+    {
+     "line": 9162,
+     "words": "consists not of any sinful conduct, but lies wholly in our"
+    },
+    {
+     "line": 9568,
+     "words": "bring an infant, as a guarantee"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It is a Christian's defence that turns charges back on the accusers. The author says outright that he will use one slander simply as a retort.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10272,
+     "words": "I shall gratify myself by using it simply in"
+    },
+    {
+     "line": 10286,
+     "words": "Since we are on a par in respect of the gods"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Book Two says it takes and abridges Varro's work on divine things, with its threefold division of the gods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10741,
+     "words": "I have taken and abridged the works of"
+    },
+    {
+     "line": 10750,
+     "words": "For he has made a threefold distinction"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The volume treats Tertullian as a Latin writer. What is printed here is an English translation, with Latin words given in the notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    },
+    {
+     "line": 8986,
+     "words": "Translated by Dr. Holmes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Book One is headed as translated by Dr. Holmes, in volume 3 of the Ante-Nicene Fathers. Notes refer to Oehler's Latin text and say where the translator departs from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8986,
+     "words": "Translated by Dr. Holmes"
+    },
+    {
+     "line": 9119,
+     "words": "departed from Oehler"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Notes on Book One, chapter 17 take \"Parthicus\" as a title Severus gained in 198, and \"Medicus\" and \"Germanicus\" as titles borne by Caracalla.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10457,
+     "words": "triumphs—one becoming Parthicus"
+    },
+    {
+     "line": 10459,
+     "words": "These titles were borne"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The introduction's tables differ on its place in Tertullian's life: Neander puts it before his Montanist period, while Bishop Kaye lists it among works on which nothing certain can be said.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1069,
+     "words": "10. 11. Ad Nationes i. ii."
+    },
+    {
+     "line": 1153,
+     "words": "respecting which nothing certain can"
+    },
+    {
+     "line": 1180,
+     "words": "34. Ad Nationes i."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the two books and their notes, lines 8965-12320, and the volume's introductory note, lines 465-1330"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Trials that torture confessors to deny, and punishment for a name",
+   "ref": "Book I, chs. 2-3",
+   "lines": [
+    9062,
+    9219
+   ],
+   "anchor": {
+    "line": 9072,
+    "words": "you apply the torture"
+   },
+   "speaker": "Tertullian, to non-Christians and those who try Christians",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Christians who confess are tortured to make them deny; denial brings acquittal; sentences record only that someone confessed to being a Christian.",
+   "limit": "An advocate's account, sharpened for effect. It describes the practice as he argues it, not a court record."
+  },
+  {
+   "id": "p2",
+   "label": "False Christians do not discredit the rest",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    9317,
+    9369
+   ],
+   "anchor": {
+    "line": 9359,
+    "words": "persons of this doubtful stamp do not"
+   },
+   "speaker": "Tertullian, to non-Christians",
+   "questions": [
+    "C14.S5",
+    "C9.S2"
+   ],
+   "establishes": "He admits some are vicious and denies them the name. Christians, he says, would not mix even with those forced to recant, though they would prefer them to willing apostates.",
+   "limit": "One writer's defence before outsiders. It states a claim about who belongs, not how communities actually handled each case."
+  },
+  {
+   "id": "p3",
+   "label": "Rumour and the story of the infant sacrificed at initiation",
+   "ref": "Book I, ch. 7",
+   "lines": [
+    9417,
+    9651
+   ],
+   "anchor": {
+    "line": 9480,
+    "words": "Two hundred and fifty years,"
+   },
+   "speaker": "Tertullian, to non-Christians",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He lays out the charges of child sacrifice and incest, argues they rest on rumour that nobody has proved, and mocks the idea that anyone would join on those terms.",
+   "limit": "The lurid initiation speech is what accusers allege, restaged in order to ridicule it. It is not a description of Christian rites."
+  },
+  {
+   "id": "p4",
+   "label": "The charge of sun worship: prayer to the east and Sunday",
+   "ref": "Book I, ch. 13",
+   "lines": [
+    10203,
+    10238
+   ],
+   "anchor": {
+    "line": 10210,
+    "words": "we pray towards the east"
+   },
+   "speaker": "Tertullian, to non-Christians",
+   "questions": [
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "Outsiders supposed the Christian god was the sun because Christians pray toward the east and keep Sunday festive. He replies that pagans do similar things.",
+   "limit": "A brief retort to a charge. It mentions both customs without explaining why Christians kept them."
+  },
+  {
+   "id": "p5",
+   "label": "Infant exposure turned back on the accusers",
+   "ref": "Book I, ch. 15",
+   "lines": [
+    10282,
+    10331
+   ],
+   "anchor": {
+    "line": 10298,
+    "words": "you also can hardly be deemed such"
+   },
+   "speaker": "Tertullian, to non-Christians",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He says pagans, though forbidden to slay newborns, expose or drown their own children without penalty, and charges that they consume an infant wholly before it comes to birth.",
+   "limit": "A polemical counter-charge about pagan practice. The opening words voice the accusation against Christians as if true, for argument."
+  },
+  {
+   "id": "p6",
+   "label": "Refusing to swear by Caesar's genius or call him god",
+   "ref": "Book I, ch. 17",
+   "lines": [
+    10441,
+    10498
+   ],
+   "anchor": {
+    "line": 10488,
+    "words": "we do not call the emperor God"
+   },
+   "speaker": "Tertullian, to non-Christians",
+   "questions": [
+    "C9.S3",
+    "C11.S2"
+   ],
+   "establishes": "Christians will not propitiate the emperor's images, swear by his genius or call him god, yet, he says, no conspiracy has broken out from among them.",
+   "limit": "His own claim of loyalty for all Christians, made to answer a charge of treason."
+  },
+  {
+   "id": "p7",
+   "label": "Contempt of death, resurrection and final judgment",
+   "ref": "Book I, chs. 18-19",
+   "lines": [
+    10499,
+    10620
+   ],
+   "anchor": {
+    "line": 10594,
+    "words": "contempt of death. Ridicule, therefore, as much"
+   },
+   "speaker": "Tertullian, to non-Christians",
+   "questions": [
+    "C9.S2",
+    "C3.S1",
+    "C3.S6",
+    "C3.S2"
+   ],
+   "establishes": "Pagans praise their own ancient examples of endurance but call Christians obstinate. Christians expect souls to return to the same bodies, an eternity in endless fire for the wicked and bliss for the innocent.",
+   "limit": "An argument to outsiders using their own heroes and philosophers. It is a summary, not a full teaching on the last things."
+  },
+  {
+   "id": "p8",
+   "label": "Rome's empire is not the gift of its gods",
+   "ref": "Book II, ch. 17",
+   "lines": [
+    12200,
+    12319
+   ],
+   "anchor": {
+    "line": 12203,
+    "words": "dispenses kingdoms,"
+   },
+   "speaker": "Tertullian, to non-Christians",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He argues that wars, which wrong temples and gods, won the empire, and that the one who orders the times gives kingdoms and has now given rule to the Romans.",
+   "limit": "A polemic against Roman religion's claim for itself. It is not a full account of Christian attitudes to the empire."
+  }
+ ]
+}

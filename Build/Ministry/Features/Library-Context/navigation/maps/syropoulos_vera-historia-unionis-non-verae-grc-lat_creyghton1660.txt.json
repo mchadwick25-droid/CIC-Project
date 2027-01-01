@@ -1,0 +1,14 @@
+{"file":"syropoulos_vera-historia-unionis-non-verae-grc-lat_creyghton1660.txt","sha256":"7b2786daa38172948dbed4b8f55d521dbfefb1a8b47af8adc07b57480c450903","extractor":"1.0","language":["grc","lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["section",1,1,3398]],"evidence":{"words":302016,"covered":0.91,"families":{"section":{"n":10,"missing":1,"resets":0,"quality":0.96,"clean":0.9,"median_words":23320,"ok":true}},"contents_lines":[]},"sections":[
+["preface",1,"PRAEFATIO",907,3397,17043,1,"4eced3a47f39"],
+["section2",1,"SECTIO II",3398,9163,30615,0,"ec8321d78770"],
+["section3",1,"-\"SECTIO III.",9165,12380,15884,0,"9297c1137643"],
+["section4",1,"SECTIO IV.",12381,19959,38151,0,"8ae7d14a3dc4"],
+["section5",1,"SECTIO V.",19960,24449,21614,0,"940059b86155"],
+["section6",1,"SECTIO VI. / . Hec fn univerfum continet , noflras cir-",24452,31607,32095,0,"89be999be06c"],
+["section7",1,"SECTIO VII",31608,35967,20812,0,"3fe273bf6689"],
+["section8",1,"SECTIO: VIII",35968,40758,23320,0,"ff5af6e5c9e5"],
+["section9",1,"SECTIO IX.",40759,45281,20925,0,"ab8de02176b4"],
+["section10",1,"SECTIO X",45282,50352,24795,0,"f59d88bee7ac"],
+["section11",1,") SECTIO XL",50353,58922,46709,2,"6a7613f4dfe5"],
+["index",1,"INDEX .",58925,60145,5209,1,"e7131b1c1776"]
+]}

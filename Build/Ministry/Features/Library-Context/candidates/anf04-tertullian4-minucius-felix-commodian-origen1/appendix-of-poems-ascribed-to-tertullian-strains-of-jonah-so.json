@@ -1,0 +1,540 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/appendix-of-poems-ascribed-to-tertullian-strains-of-jonah-so",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "Five Latin poems once ascribed to Tertullian (Jonah, Sodom, Genesis, the Judgment, Against Marcion)",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--appendix-of-poems-ascribed-to-tertullian-strains-of-jonah",
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--appendix-of-poems-ascribed-to-tertullian-strains-of-jonah-2"
+ ],
+ "work_lines": [
+  11874,
+  17033
+ ],
+ "in_brief": "Five Latin Christian poems in English verse, printed after Tertullian's works: on Jonah, Sodom, Genesis, the Judgment, and five books against Marcion. The volume's editor denies they are Tertullian's. In 1905 Monceaux placed them in the fourth and fifth centuries; others disagreed. The translator often altered a damaged Latin text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The poems on Sodom, Genesis and the Judgment and the books against Marcion are each headed 'Author Uncertain'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12139,
+     "words": "(Author Uncertain.)"
+    },
+    {
+     "line": 12555,
+     "words": "(Author Uncertain.)"
+    },
+    {
+     "line": 12914,
+     "words": "(Author Uncertain.)"
+    },
+    {
+     "line": 13695,
+     "words": "(Author Uncertain.)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume's editor quotes Dupin: these verses are no more Tertullian's than Virgil's. Genesis seems to be the poem Gennadius gives to Salvian; Verecundus, an African bishop, perhaps wrote the Judgment.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16957,
+     "words": "it is enough to say of them, with Dupin,"
+    },
+    {
+     "line": 16959,
+     "words": "The poem called Genesis seems to be that which Gennadius"
+    },
+    {
+     "line": 16961,
+     "words": "Judgment of God was, perhaps, composed by Verecundus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "A footnote reports Rigault's observation that the list of Roman bishops, compared with Tertullian's own, seems to show the poem against Marcion cannot be his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15667,
+     "words": "comparison of the list of bishops of Rome here given with that given by"
+    },
+    {
+     "line": 15669,
+     "words": "this metrical piece cannot be his."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "They are verse: retellings of Jonah, Sodom and early Genesis, a poem on the Judgment, and a five-book reply to Marcion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11884,
+     "words": "1.  A Strain of Jonah the"
+    },
+    {
+     "line": 12137,
+     "words": "2.  A Strain of"
+    },
+    {
+     "line": 12554,
+     "words": "Genesis.</h3>"
+    },
+    {
+     "line": 12913,
+     "words": "A Strain of the Judgment of the Lord."
+    },
+    {
+     "line": 13693,
+     "words": "5.  Five Books"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The poems were written in Latin; the translator discusses the Latin readings and says he has turned verse into verse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12127,
+     "words": "curious enough to compare the translation"
+    },
+    {
+     "line": 12129,
+     "words": "alteration or adaptation is necessary in turning verse into verse."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The reply to Marcion attacks him as a pest who came to Rome and was rejected, and defends one God, the resurrection of the flesh and the harmony of the Testaments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15671,
+     "words": "Marcion here coming, the new Pontic pest,"
+    },
+    {
+     "line": 13696,
+     "words": "Book I.—Of the Divine Unity, and"
+    },
+    {
+     "line": 14912,
+     "words": "Book III.—Of the"
+    },
+    {
+     "line": 14250,
+     "words": "Of the Harmony of the Old and New Laws"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The translation is by the Rev. S. Thelwall in the Ante-Nicene Fathers volume 4.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11880,
+     "words": "[Translated by the Rev. S. Thelwall.]"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Thelwall says it was impossible to note the changes he made in the Latin. In parts of Book IV against Marcion the text is so bad that his renderings are little better than guesswork.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16941,
+     "words": "(N.B.—It has been impossible to"
+    },
+    {
+     "line": 16943,
+     "words": "Latin.  In some cases they will suggest themselves"
+    },
+    {
+     "line": 15685,
+     "words": "IV.—Of Marcion’s Antitheses. The state of the text"
+    },
+    {
+     "line": 15688,
+     "words": "passages—indeed, the renderings are in these cases little better"
+    },
+    {
+     "line": 15689,
+     "words": "than guess-work"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Monceaux says the Judgment poem was dedicated to a Flavius Felix. Hartel's edition of Cyprian also lists it under a title addressed to him.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40522,
+     "words": "le Flavius Félix, à qui il a dédié son ouvrage"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40680,
+     "words": "rectione mortuorum, appelé autrefois De"
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 41937,
+     "words": "Ad Flauium Felicem de resurrectione mortuo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "place",
+   "statement": "The translator notes that the Judgment poet is, or feigns to be, African. Monceaux (1905) thinks only that poem and Against Marcion seem African. Rigault thought all but Against Marcion seemed written at Carthage.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12940,
+     "words": "The writer is (or feigns to be) an African."
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40796,
+     "words": "ou de Cyprien, deux seulement paraissent être d’origine"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1389,
+     "words": "seem to have been written at Carthage, at an age not far removed from"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "Monceaux (1905) dates Genesis, and probably Sodom and Jonah, to the late fourth century, the Judgment probably to the late fifth. Rigault thought them near Tertullian's age; Allix named fifth- and sixth-century authors for two.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40711,
+     "words": "La seule chose vraisemblable, c est"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40714,
+     "words": "Du même temps datent probablement deux petits poèmes"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40677,
+     "words": "tullien ou de Cyprien, et qui paraît avoir"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40521,
+     "words": "Il vivait probablement à la"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1389,
+     "words": "seem to have been written at Carthage, at an age not far removed from"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1396,
+     "words": "some confidence to Salvian, a presbyter of Marseilles, whose"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1409,
+     "words": "would ascribe the poem to the former, thinking that he finds an"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The poem against Marcion is disputed in date. Monceaux argues for 325 to 350. He says nearly all scholars had lately chosen about 360, while some now put it no later than the third century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40939,
+     "words": "Tout porte à croire que le"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40873,
+     "words": "Naguère, on était presque unanime pour admettre que le"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40875,
+     "words": "Quelques érudits ont soutenu récemment"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Who wrote the poem against Marcion is disputed. Harnack (1904) thinks probably Commodian, or else a pupil and imitator. Monceaux (1905) says nothing is known, and reports Tertullian and two Victorinuses among past proposals.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24973,
+     "words": "das  ist  das  Wahrscheinliche"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40800,
+     "words": "Ce dernier poème a été attribué tour à tour à Tertullien"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40870,
+     "words": "nous ne savons absolument rien sur la per"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Dupin thought the Sodom and Jonah poems were by the same author. Monceaux agrees, calling the second a continuation of the first; he says Jonah survives incomplete.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16966,
+     "words": "the first of which is ancient, and the other two seem to be"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40717,
+     "words": "le second, qui est incom"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40719,
+     "words": "Les deux récits se font suite"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Monceaux says manuscripts give Genesis, Sodom and Jonah to Tertullian or to Cyprian. The manuscript behind the first printed edition of the poem against Marcion is lost.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40665,
+     "words": "Tel est ce groupe de poésies que les manuscrits attribuent"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40828,
+     "words": "Publié en 1564 par Fabrieius, d’après"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "audience",
+   "statement": "The Judgment poem addresses anyone still ignorant of God who wants to escape eternal flame, and ends by urging its hearers to change their lives before death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12987,
+     "words": "Still ignorant of God, and knowing naught"
+    },
+    {
+     "line": 13651,
+     "words": "And thus, while life remains, while"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the openings of the five poems, lines 11884-11940, 12137-12160, 12554-12580, 12912-12975, 13696-13750"
+  },
+  {
+   "field": "audience",
+   "looked_in": "named readers of the other four poems: their openings and closings, lines 11884-11960, 12137-12180, 12554-12600, 13696-13760, 16860-16935"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jonah in the whale as a sign of the Lord",
+   "ref": "A Strain of Jonah, end",
+   "lines": [
+    12095,
+    12131
+   ],
+   "anchor": {
+    "line": 12119,
+    "words": "In putrid disintegrity:  in life"
+   },
+   "speaker": "The poet, unnamed",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "The poem reads Jonah's time in the fish as a sign of the Lord to come, pointing to death's repulse.",
+   "limit": "A poem by an unnamed writer, probably late fourth century in Monceaux's view. The translator says he added one line here himself."
+  },
+  {
+   "id": "p2",
+   "label": "The last judgment and fire for the wicked",
+   "ref": "A Strain of the Judgment of the Lord, late section",
+   "lines": [
+    13441,
+    13600
+   ],
+   "anchor": {
+    "line": 13444,
+    "words": "The just, then comes a pitiable crowd"
+   },
+   "speaker": "The poet, describing the Judgment",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "The poem pictures the wicked hurled into fire and endless punishment, with repentance then too late.",
+   "limit": "A poet's picture, by an uncertain author, probably of the late fifth century in Monceaux's view. It is not a church ruling on hell."
+  },
+  {
+   "id": "p3",
+   "label": "Flesh rises with the soul",
+   "ref": "Against Marcion, Book I, part II",
+   "lines": [
+    14098,
+    14245
+   ],
+   "anchor": {
+    "line": 14100,
+    "words": "The whole man, then, believes; the"
+   },
+   "speaker": "The poet, arguing against those who say the soul alone is raised",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The poet argues that the body shared the soul's struggles and so shares its reward in the resurrection.",
+   "limit": "One side of a quarrel, in verse. The translator alters the Latin in several lines."
+  },
+  {
+   "id": "p4",
+   "label": "Succession of Roman bishops from Peter's chair",
+   "ref": "Against Marcion, Book III",
+   "lines": [
+    15595,
+    15681
+   ],
+   "anchor": {
+    "line": 15612,
+    "words": "Of whom the first"
+   },
+   "speaker": "The poet against Marcion",
+   "questions": [
+    "C6.S4",
+    "C6.S2",
+    "C11.S7"
+   ],
+   "establishes": "The poem lists Roman bishops from Linus, whom Peter bade take his chair, to Anicetus, under whom Marcion comes and is rejected by the saints.",
+   "limit": "An uncertain poet, dated by Monceaux 325-350. Another reading has Rome, not Peter, bid Linus sit. The list splits Cletus and Anacletus, which the volume's editor calls making two bishops of one."
+  },
+  {
+   "id": "p5",
+   "label": "The Jewish people pictured as the expelled slave",
+   "ref": "Against Marcion, Book III, opening",
+   "lines": [
+    14912,
+    14941
+   ],
+   "anchor": {
+    "line": 14915,
+    "words": "Barren, giv’n birth"
+   },
+   "speaker": "The poet against Marcion",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The poem casts the Christians as the free woman's children and Abraham's heirs, and the others as the expelled slave who leaves the living water.",
+   "limit": "A Christian poet's polemical figure; the footnote identifies the expelled as the Jewish people. No Jewish voice is heard.",
+   "read_with": "Book III, lines 15541-15594, where the poet says he means the troop of sinners, not the people who followed the Lord's Law."
+  },
+  {
+   "id": "p6",
+   "label": "Christ goes down to the bound souls",
+   "ref": "Against Marcion, Book V, end",
+   "lines": [
+    16868,
+    16935
+   ],
+   "anchor": {
+    "line": 16899,
+    "words": "Seeks the infern! here souls, bound for their crime,"
+   },
+   "speaker": "The poet against Marcion",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The poem says Christ after death sought the underworld, admitted souls bound there to the saints' rest, rose on the third day and ascended.",
+   "limit": "One poet's account of the descent. The translator thinks he sees here the idea of the 'limbus patrum'; that label is the translator's."
+  },
+  {
+   "id": "p7",
+   "label": "Marcion and other rivals traced to the Evil One",
+   "ref": "Against Marcion, Book I, part I",
+   "lines": [
+    13792,
+    14076
+   ],
+   "anchor": {
+    "line": 13972,
+    "words": "Terrible has bestowed, through Marcion"
+   },
+   "speaker": "The poet, writing against Marcion and addressing his followers",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "The poet says the Evil One taught, through Marcion, that there are two Fathers, and denied the Maker's goodness and the flesh's rising. He then lists Valentine, Basilides, Marcus and Hebion.",
+   "limit": "A hostile account in verse. It shows how one opponent described these groups, not how they described themselves."
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "cambridge-synod-cambridge-platform-1648-and-confes/the-cambridge-platform-of-church-discipline-1648-preface-ext",
+ "file": "cambridge-synod_cambridge-platform-1648-and-confession-1680_1850.txt",
+ "title": "The Cambridge Platform of Church Discipline (1648)",
+ "row_ids": [
+  "cambridge-synod_cambridge-platform-1648-and-confession-1680_1850--the-cambridge-platform-of-church-discipline-1648-preface-extracts-and-"
+ ],
+ "work_lines": [
+  63,
+  1928
+ ],
+ "in_brief": "The church order agreed in 1648 by a synod of New England churches at Cambridge. It sets out congregational churches formed by covenant, their officers, members and discipline, the role of synods, and the civil magistrate's duty in religion. The preface accepts the Westminster Confession's doctrine for substance.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the Platform was agreed upon by the elders and messengers of the churches assembled in synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "THE ELDERS AND MESSENGERS OF THE CHURCHES"
+    },
+    {
+     "line": 58,
+     "words": "ASSEMBLED IN SYNOD,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives 1648. The preface dates the Synod's vote, which refers to the Platform agreed by that assembly, to the last of the sixth month, 1648.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "ASSEMBLED IN SYNOD, 1648."
+    },
+    {
+     "line": 89,
+     "words": "assembled at Cambridge, the last of the sixth month,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The preface says the Synod of the churches' elders and messengers was assembled at Cambridge; the 1680 preface places it at Cambridge in New England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "Synod of the Elders and Messengers of our churches, assembled at Cambridge"
+    },
+    {
+     "line": 2023,
+     "words": "of by the Synod at Cambridge in New-England, anno 1648"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface writers lament contentions among their godly brethren and countrymen over church government, and want to see them join in one common faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "christian contentions of our godly brethren and countrymen in"
+    },
+    {
+     "line": 69,
+     "words": "to see them join together in one common faith"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writers say their magistrates called on them to draw up a public confession of the faith taught among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "being likewise called upon by our godly magistrates, to draw up a public confession"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface presents the Synod's assent to the magistrates, to their own churches, and to all the churches of Christ abroad.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "thought good to present unto them, and with them to our churches, and with them to all the churches of Christ abroad"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The Synod assents to the Westminster Confession for substance of doctrine. It excepts some sections on disputed points of church discipline, and refers those to this Platform.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "our professed and hearty assent and attestation to the whole Confession of Faith (for substance of doctrine)"
+    },
+    {
+     "line": 100,
+     "words": "Only in those things which have respect to church government and discipline, we refer ourselves to the Platform"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a church order: chapters of numbered sections with Bible references, on church government, covenant, officers, admission of members, censures, synods and the civil magistrate's power.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "Of the form of church government ; and that it is one, immutable, and prescribed in the word."
+    },
+    {
+     "line": 359,
+     "words": "of church covenant"
+    },
+    {
+     "line": 1381,
+     "words": "Of excommunication, and other censures."
+    },
+    {
+     "line": 1736,
+     "words": "It belongeth unto synods and councils"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It holds that the parts of church government are prescribed in Scripture, and that no person or state may add to them, remove or change them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "The parts of church government are all of them exactly described in the word of God"
+    },
+    {
+     "line": 160,
+     "words": "to add, or diminish, or alter any thing"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It argues for the congregational way, holding that since Christ the ordered visible church is only congregational, and it rejects the name \"independent\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "or since the coming of Christ, only congregational"
+    },
+    {
+     "line": 244,
+     "words": "term independent we approve not."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The preface gives the Synod's vote in English, introducing it as the words the Synod jointly passed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "which jointly passed in these words : This synod having"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held copy is an 1850 Boston printing by Perkins and Whipple, bound with the 1680 Confession. It gives only extracts from the Platform's preface.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1850"
+    },
+    {
+     "line": 32,
+     "words": "PERKINS & WHIPPLE."
+    },
+    {
+     "line": 63,
+     "words": "EXTRACTS FROM THE PREFACE."
+    },
+    {
+     "line": 1933,
+     "words": "CONFESSION OF FAITH,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The preface to the 1680 Boston Confession refers to this Platform for church government, and says \"the late Synod\" solemnly owned and confirmed it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2032,
+     "words": "As to what concerns church-government, we refer to the Platform of Discipline"
+    },
+    {
+     "line": 2034,
+     "words": "solemnly owned and confirmed by the late Synod."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Chapter II allows that a universal visible church may be acknowledged, then says \"we deny an universal visible church\" when treating church order. Read both sections together.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "there may be acknowledged an universal visible church."
+    },
+    {
+     "line": 235,
+     "words": "So we deny an universal visible church."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is a scan with misread letters, so words and Bible references should be checked against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "CAMBRIDGE PLATFOEM"
+    },
+    {
+     "line": 55,
+     "words": "AGREED UPON BT"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "title page and preface extracts, lines 13-111, and the end of chapter XVII, lines 1887-1928, for the names of individual drafters"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Assent to the Westminster Confession, except on church government",
+   "ref": "Extracts from the Preface",
+   "lines": [
+    63,
+    111
+   ],
+   "anchor": {
+    "line": 79,
+    "words": "our professed and hearty assent and attestation"
+   },
+   "speaker": "The elders and messengers of the churches in synod",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The Synod voted unanimously to accept Westminster's doctrine for substance, and pointed to its own Platform for church government and discipline.",
+   "limit": "The Synod's own account of its vote, given in extracts. It speaks for the churches that sent it."
+  },
+  {
+   "id": "p2",
+   "label": "Who makes up a church, and the church covenant",
+   "ref": "Chapters III-IV",
+   "lines": [
+    260,
+    472
+   ],
+   "anchor": {
+    "line": 384,
+    "words": "This form is the visible covenant, agreement, or"
+   },
+   "speaker": "The Synod",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Members are saints by calling, with their children; a particular church is formed by covenant, spoken or shown by constant practice, not by baptism or living nearby.",
+   "limit": "The Synod's rule for how churches should be made up. It does not show how each congregation practised it."
+  },
+  {
+   "id": "p3",
+   "label": "Churches choose and ordain their own officers",
+   "ref": "Chapters VIII-IX",
+   "lines": [
+    706,
+    869
+   ],
+   "anchor": {
+    "line": 792,
+    "words": "This ordination we account nothing else, but the"
+   },
+   "speaker": "The Synod",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Officers are tried, elected by the church and then ordained; election, not ordination, makes the officer, and the church may depose the unworthy.",
+   "limit": "A statement of the congregational position, argued from Scripture. Other churches of the time are not speaking here."
+  },
+  {
+   "id": "p4",
+   "label": "Elders' rule and the brotherhood's consent",
+   "ref": "Chapter X",
+   "lines": [
+    870,
+    1036
+   ],
+   "anchor": {
+    "line": 894,
+    "words": "This government of the church is a mixt government"
+   },
+   "speaker": "The Synod",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Government belongs to the elders and privilege to the members, including choosing and removing officers; no church act is complete without both consenting.",
+   "limit": "The Synod's intended balance. It is a rule, not evidence of how disputes between elders and members went."
+  },
+  {
+   "id": "p5",
+   "label": "Testing those who ask to join",
+   "ref": "Chapter XII",
+   "lines": [
+    1107,
+    1256
+   ],
+   "anchor": {
+    "line": 1136,
+    "words": "The things which are requisite to be found in all"
+   },
+   "speaker": "The Synod",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Applicants are examined for repentance and faith and ordinarily tell of God's work in them; the weakest sincere faith is to be accepted; children born into membership are tried before the Lord's supper.",
+   "limit": "The prescribed practice. It does not show how strictly any congregation applied it."
+  },
+  {
+   "id": "p6",
+   "label": "Admonition, excommunication and return",
+   "ref": "Chapter XIV",
+   "lines": [
+    1379,
+    1537
+   ],
+   "anchor": {
+    "line": 1383,
+    "words": "The censures of the church are appointed by Christ"
+   },
+   "speaker": "The Synod",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Private offences are first rebuked privately; the obstinate and grave public offenders are cast out, the repentant restored. The excommunicate loses fellowship and familiar company, but may hear the word and keeps civil rights.",
+   "limit": "The church's own censures as prescribed; section 2 also suspends some offenders from the Lord's supper. Civil punishment is treated separately, in chapter XVII."
+  },
+  {
+   "id": "p7",
+   "label": "What synods may and may not do",
+   "ref": "Chapter XVI",
+   "lines": [
+    1698,
+    1786
+   ],
+   "anchor": {
+    "line": 1736,
+    "words": "It belongeth unto synods and councils, to debate and"
+   },
+   "speaker": "The Synod",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Synods of elders and other members settle questions of faith and give directions, bind only as they agree with Scripture, and do not exercise church censures.",
+   "limit": "A synod's own description of synods' powers."
+  },
+  {
+   "id": "p8",
+   "label": "The civil magistrate's power in religion",
+   "ref": "Chapter XVII",
+   "lines": [
+    1787,
+    1928
+   ],
+   "anchor": {
+    "line": 1908,
+    "words": "Idolatry, blasphemy, heresy, venting corrupt and"
+   },
+   "speaker": "The Synod",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Magistrates may not force anyone into membership or punish unspoken opinions, yet are to punish idolatry, blasphemy, heresy and like offences, and to use coercive power against schismatic or obstinately corrupt churches.",
+   "limit": "The Synod's teaching on what civil power should do. It is not a record of any prosecution."
+  }
+ ]
+}

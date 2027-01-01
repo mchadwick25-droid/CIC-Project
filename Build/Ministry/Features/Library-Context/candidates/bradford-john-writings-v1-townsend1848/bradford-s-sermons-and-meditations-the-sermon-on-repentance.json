@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "bradford-john-writings-v1-townsend1848/bradford-s-sermons-and-meditations-the-sermon-on-repentance",
+ "file": "bradford-john_writings-v1_townsend1848.txt",
+ "title": "John Bradford's sermons, meditations and private prayers",
+ "row_ids": [
+  "bradford-john_writings-v1_townsend1848--bradford-s-sermons-and-meditations-the-sermon-on-repentance-1553-the-s"
+ ],
+ "work_lines": [
+  2117,
+  23622
+ ],
+ "in_brief": "John Bradford's Protestant preaching and devotion: a 1553 sermon on repentance, a sermon on the Lord's Supper, meditations and hourly prayers, many prayers translated from Vives. He argues against transubstantiation and Roman penance. This is an 1848 edition with editor's notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Sermon of Repentance is headed as made by John Bradford. His own preface says he wrote it out after hearers asked for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2337,
+     "words": "A  SERMON  OF  REPENTANCE"
+    },
+    {
+     "line": 2295,
+     "words": "but  I  must  promise  them  to  write"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Bradford's preface to the Sermon on Repentance is dated 12 July 1553.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2331,
+     "words": "Thus  fare  thou  well  in  the  Lord."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Bradford says he preached on repentance in the country the previous summer and delayed writing it. He printed it when the late king's death seemed to him a sign of God's anger still to come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2124,
+     "words": "Great  and  heavy  is  God's  anger  against  us"
+    },
+    {
+     "line": 2289,
+     "words": "For  the  last  summer,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The editor says the Lord's Supper sermon was first published in 1574, with the Repentance sermon and Sampson's preface, and was probably revised by Bishop Ridley.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1692,
+     "words": "The  Two  Sermons  were  published  together"
+    },
+    {
+     "line": 1710,
+     "words": "on  the  Lord's  Supper  was  first  published"
+    },
+    {
+     "line": 1720,
+     "words": "was  revised  by  Bishop  Ridley"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The Meditations were first printed in 1562, and the hourly private prayers first appeared in a separate 1559 volume, according to the edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6328,
+     "words": "Nowe  fyi'st  prjTited  by  Rouland  Hall,"
+    },
+    {
+     "line": 11992,
+     "words": "cises'  were  first  printed  by  Copland,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The editor says Bradford translated most of the private prayers and meditations from the Excitationes of Juan Luis Vives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12016,
+     "words": "The  'private  prayers  and  meditations'  were,  for  the  most  part,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The pieces are two sermons, meditations on the Lord's Prayer, Creed and Commandments, and short prayers with thoughts for each part of the day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4422,
+     "words": "A  SERMON  OF  THE  LORD'S"
+    },
+    {
+     "line": 6263,
+     "words": "LORD'S    PRAYER,    BELIET,"
+    },
+    {
+     "line": 12365,
+     "words": "WHEN  YOU  AWAKE   OUT  OF  YOUR  SLEEP,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The preface says the printed Repentance sermon is for the profit of the simple and unlearned. The Supper sermon addresses people gathered to celebrate the sacrament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2320,
+     "words": "profiting  of  the  simple,  ignorant,  and  rude,"
+    },
+    {
+     "line": 4510,
+     "words": "Of  the  Lord's  supper  I  am  purposed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Bradford writes as a Protestant opponent of Roman teaching: he rejects transubstantiation, required confession of every sin to a priest, and human works satisfying for sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4602,
+     "words": "transubstantiation,  which  is  an  error"
+    },
+    {
+     "line": 2548,
+     "words": "If  a  man  repent  not  until  he  have  made  confession"
+    },
+    {
+     "line": 2575,
+     "words": "As  concerning  satisfaction  by  their  opera"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The pieces are in sixteenth-century English. Much of the private prayer material translates the Latin of Vives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12017,
+     "words": "translated  by  Bradford  from  the  Excitationes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the 1848 Parker Society edition by Aubrey Townsend, who says many manuscripts were collated and footnotes quote originals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 467,
+     "words": "correct.  Fifty-one  MSS.,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The two sermons follow different sources: Repentance an imperfect 1553 copy, its last two pages from a 1574 one; the Supper a Cambridge manuscript. The editor's footnotes are not Bradford's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1702,
+     "words": "The  Sermon  on  Repentance,  in  the  present  reprint,"
+    },
+    {
+     "line": 1712,
+     "words": "of  a  MS.  in  the  Library  of  Emmanuel  College,"
+    },
+    {
+     "line": 8,
+     "words": "Townsend's footnotes are interleaved"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Between the meditations and the farewells the volume also holds other pieces, including a defence of election and a treatise against the fear of death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17212,
+     "words": "DEFENCE   OF  ELECTION."
+    },
+    {
+     "line": 17925,
+     "words": "A  FRUITFUL  TREATISE,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when the Supper sermon and the Meditations were composed: editor's preface lines 1690-1730, the title pages at lines 4422-4438 and 6257-6332"
+  },
+  {
+   "field": "place",
+   "looked_in": "the preface to the reader, lines 2117-2332, and the editor's account of the editions, lines 1690-1730"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What repentance is, against Roman penance",
+   "ref": "Sermon on Repentance",
+   "lines": [
+    2434,
+    2898
+   ],
+   "anchor": {
+    "line": 2444,
+    "words": "That  penance  is  a  sorrowing"
+   },
+   "speaker": "Bradford, preaching",
+   "questions": [
+    "C7.S5",
+    "C4.S1",
+    "C4.S7"
+   ],
+   "establishes": "Repentance is sorrow for sin, trust of pardon and purpose to amend. Bradford rejects numbering every sin to a priest and works that satisfy God, but allows voluntary counsel and restitution to people.",
+   "limit": "A Protestant preacher's account of his opponents' teaching as well as his own; the Catholic side speaks only through his summary and notes."
+  },
+  {
+   "id": "p2",
+   "label": "The love shown on the cross, and new life as fruit",
+   "ref": "Sermon on Repentance",
+   "lines": [
+    4090,
+    4260
+   ],
+   "anchor": {
+    "line": 4109,
+    "words": "to  embrace  tliee :  his  head  hangs"
+   },
+   "speaker": "Bradford, preaching",
+   "questions": [
+    "C4.S1",
+    "C1.S3"
+   ],
+   "establishes": "Bradford urges hearers to hide in the crucified Christ's love, and teaches that a new life follows faith as fruit and sign, not as its cause.",
+   "limit": "One sermon's exhortation and argument, preached to move hearers to repentance."
+  },
+  {
+   "id": "p3",
+   "label": "Bread and wine remain in the sacrament",
+   "ref": "Sermon on the Lord's Supper",
+   "lines": [
+    4590,
+    4672
+   ],
+   "anchor": {
+    "line": 4598,
+    "words": "that  the  substance  of  bread  and  wine"
+   },
+   "speaker": "Bradford, preaching",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Against transubstantiation he argues from Paul calling it bread after consecration and from Christ calling the cup the fruit of the vine.",
+   "limit": "One side of a fierce dispute; it gives his reasons, not the opponents' own case."
+  },
+  {
+   "id": "p4",
+   "label": "This is my body: more than a bare sign",
+   "ref": "Sermon on the Lord's Supper",
+   "lines": [
+    5141,
+    5362
+   ],
+   "anchor": {
+    "line": 5188,
+    "words": "Tliis  I  speak,  not  as  though  the  elements"
+   },
+   "speaker": "Bradford, preaching",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He calls the bread Christ's body, a sign that gives what it signifies, present sacramentally and spiritually, not by change of substance.",
+   "limit": "Bradford's own position, set against both a bare sign and bodily presence. Do not read the first lines apart from the qualification that follows."
+  },
+  {
+   "id": "p5",
+   "label": "Who may come to the table",
+   "ref": "Sermon on the Lord's Supper",
+   "lines": [
+    5997,
+    6057
+   ],
+   "anchor": {
+    "line": 6017,
+    "words": "The  true  probation  and  trial"
+   },
+   "speaker": "Bradford, preaching",
+   "questions": [
+    "C7.S2",
+    "C4.S4"
+   ],
+   "establishes": "A troubled sinner who believes, repents, trusts God's mercy and intends to amend is a worthy guest; numbering sins to a priest is rejected.",
+   "limit": "Pastoral counsel in one sermon, not a church's rule of admission."
+  },
+  {
+   "id": "p6",
+   "label": "Assurance that God is Father",
+   "ref": "Meditation on the Lord's Prayer",
+   "lines": [
+    6605,
+    6720
+   ],
+   "anchor": {
+    "line": 6606,
+    "words": "of  thine  own  good  will  which  thou  barest"
+   },
+   "speaker": "Bradford, praying",
+   "questions": [
+    "C4.S4",
+    "C4.S3"
+   ],
+   "establishes": "The meditation says God chose him in Christ before the world, and that doubting God's fatherhood dishonours God; word and promise confirm it.",
+   "limit": "A devotional meditation in the first person, not a systematic treatment of election."
+  },
+  {
+   "id": "p7",
+   "label": "What prayer is and how to pray",
+   "ref": "Instructions concerning Prayer",
+   "lines": [
+    6377,
+    6473
+   ],
+   "anchor": {
+    "line": 6392,
+    "words": "Prayer  is  a  simple,  unfeigned,  humble,"
+   },
+   "speaker": "Signed J. Bradford",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Prayer is the humble opening of the heart to God, public or private, made through Christ alone, with faith, love and repentance, in any place.",
+   "limit": "A brief instruction from one writer."
+  },
+  {
+   "id": "p8",
+   "label": "Prayers on waking, seeing daylight, rising and dressing",
+   "ref": "Private Prayers, morning",
+   "lines": [
+    12365,
+    12502
+   ],
+   "anchor": {
+    "line": 12365,
+    "words": "WHEN  YOU  AWAKE   OUT  OF  YOUR  SLEEP,"
+   },
+   "speaker": "Bradford, largely translating Vives",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Short set prayers and thoughts turn waking, daylight, rising and dressing toward resurrection, Christ and a clean life.",
+   "limit": "Offered as a private pattern; it does not show how widely anyone used it, and much is translated."
+  }
+ ]
+}

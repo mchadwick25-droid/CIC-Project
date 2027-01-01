@@ -1,0 +1,244 @@
+{
+ "round": "fresh_extra",
+ "use": "clean held-out round, version 2 passages",
+ "scale": {
+  "3": "answers the question, or a real part of it, directly",
+  "2": "does not answer outright, but gives a reader evidence that really bears on the question",
+  "1": "touches the same subject, but would not help someone who asked this question",
+  "0": "has nothing to do with the question"
+ },
+ "items": [
+  {
+   "question_id": "bank:C10.S7:C10-13",
+   "question": "Were there jobs a Christian couldn't do?",
+   "grades": {
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xxii#d85a480a7588": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXI/line8474#993b68a5c496": 3,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.viii/line46016#3fe7a6377c40": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vi.v.lxiv#4753ad78dea4": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXI/line8474#1b22e27c332f": 2,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xiii/line7421#a97e64938ba4": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.LV/line6389#f465514deacd": 0
+   }
+  },
+  {
+   "question_id": "bank:C11.S4:C11-07",
+   "question": "Did you know any Muslims? What did you make of them?",
+   "grades": {
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxxvi/line5247#52a72063407f": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CIV/line42092#ad048d377771": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CLVIII/line50267#ac39a6339093": 0
+   }
+  },
+  {
+   "question_id": "bank:C12.S4:C12-10",
+   "question": "What did you do when a plague came? Did you run or stay?",
+   "grades": {
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter6/section1/part2#866aa596d511": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.vii/line45254#e84aef8bb3cc": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.vii/line45351#f85bec70d728": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.vii/line45283#e609e04f76a2": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.vii/line44915#36e500188e37": 1
+   }
+  },
+  {
+   "question_id": "bank:C12.S6:C12-06",
+   "question": "Did belonging cost you anything — family, friends, standing?",
+   "grades": {
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XIX.8#a9c25ac8b30e": 1,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iv.xiii/line12301#337c5ebc6596": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.L/line5901#5daf799d8df8": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.IV.IV#718e54c365c2": 1,
+    "npnf101_augustine-confessions-letters.xml#vi.IV.VI#c35ffade20d0": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XIX.9#2a73af4b1f48": 0
+   }
+  },
+  {
+   "question_id": "bank:C13.S2:C13-10",
+   "question": "Did you have exorcists? Was it a job?",
+   "grades": {
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXI/line8474#1b22e27c332f": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xiii.xli#cef045f25a0e": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.viii/line46016#3fe7a6377c40": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXI/line8474#993b68a5c496": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xiii/line7421#a97e64938ba4": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xxii#d85a480a7588": 0
+   }
+  },
+  {
+   "question_id": "bank:C13.S4:C13-04",
+   "question": "Did you believe in angels? A guardian angel?",
+   "grades": {
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XII.9#3c8d8f5b940d": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XII.9#4f38ae1a72be": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XI.32#0b827516d48f": 3,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.ii.lx#6a5eaad91a1b": 2
+   }
+  },
+  {
+   "question_id": "bank:C13.S7:R-21",
+   "question": "Sometimes I feel my dad is still in the room. Did your people feel the dead were close?",
+   "grades": {
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xl/line9422#1f5b3bd91622": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CLVIII/line50138#c624411d6226": 3,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CLVIII/line50115#03eda118661c": 2,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.ix.xiii#dd1cb897c2cf": 3
+   }
+  },
+  {
+   "question_id": "bank:C15.S3:C15-03",
+   "question": "What do you think about AI? About talking to me like this?",
+   "grades": {
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXXV#78feb6b6f00d": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.IX#c938ec7ced42": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.XI#dbfc940f3aba": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#v.iv/line13014#2f3b509cf802": 0
+   }
+  },
+  {
+   "question_id": "bank:C15.S8:C15-18",
+   "question": "If you were alive today, where would I find you on a Sunday?",
+   "grades": {
+    "npnf101_augustine-confessions-letters.xml#vii.1.XXXVI/line25090#c380cbe8dc2b": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.XCVIII/line39768#593041e714d5": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.LIV/line28599#25ea9affa745": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.XXXVI/line25030#ce52784154f8": 1,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#v.ii.x#cbb42c4c1e0c": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.LIV/line28486#194ccbea1035": 2,
+    "npnf108_augustine-exposition-psalms.xml#ii.XLIII/line4866#14e3c50db406": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.XLI/line4597#efb5c1ba2c5e": 1,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.lxii#102139a241f2": 2,
+    "npnf108_augustine-exposition-psalms.xml#ii.CXVIII/line13919#42acb083d67b": 0
+   }
+  },
+  {
+   "question_id": "bank:C16.S1:C16-05",
+   "question": "Where does documentation end and inference begin for you?",
+   "grades": {
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.i.xv.i#4e2e0871621e": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.i.xiii.vi#b2856df12717": 0
+   }
+  },
+  {
+   "question_id": "bank:C16.S4:C16-17",
+   "question": "Which edition are you quoting from, and is it a good translation?",
+   "grades": {
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XV.13#49aba275b6b0": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#v.v.xv#d65cffc7dff8": 3,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XVIII.43#173a9ca02a4e": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#v.v.xv#10f86e1bab3e": 2
+   }
+  },
+  {
+   "question_id": "bank:C16.S5:C16-22",
+   "question": "Tell me about Augustine. What was he like?",
+   "grades": {
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter6/section4#4b9a492abba3": 2,
+    "possidius_vita-augustini_weiskotten1919.txt#eng-chapter7#94a0e27e00d5": 3
+   }
+  },
+  {
+   "question_id": "bank:C2.S1:R-02",
+   "question": "who made god",
+   "grades": {
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.ii/line740#129eb6fdd137": 1,
+    "npnf108_augustine-exposition-psalms.xml#ii.L/line5710#4c12c44b091c": 2
+   }
+  },
+  {
+   "question_id": "bank:C3.S3:C3-23",
+   "question": "What did Gregory of Nyssa say about the restoration of all things?",
+   "grades": {
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.x.xxvi#58d39c59ff2c": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.XVI#e396ab68aec0": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXXVII/line46814#cacc7609867a": 0
+   }
+  },
+  {
+   "question_id": "bank:C3.S4:C3-08",
+   "question": "Did you think the wicked are destroyed rather than tortured?",
+   "grades": {
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.vi.viii#72d4fbeb056f": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#v.ii.xx#e5de3dad143e": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XIX.6#347bc517c97b": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXV#6c36d992cdac": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XXI.13#5054d5fb6e96": 1
+   }
+  },
+  {
+   "question_id": "bank:C4.S6:R-05",
+   "question": "Can someone be good without God? Did your people think so?",
+   "grades": {
+    "npnf105_augustine-anti-pelagian-writings.xml#xiii.xxxv#8398ccf9b24d": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xiii.xxxvi#46c51412584f": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#xv.iii.xxvi#307e056a3677": 3,
+    "npnf105_augustine-anti-pelagian-writings.xml#xv.iii.v#4d153653f533": 2
+   }
+  },
+  {
+   "question_id": "bank:C4.S7:C4-18",
+   "question": "Did you believe in indulgences? Could you pay your way out?",
+   "grades": {
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.v.xvi#98a25891bce1": 0,
+    "optatus_against-the-donatists.txt#book-sixth/ch1#a594c3e08a3e": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXVI/line44560#d7111630211c": 0
+   }
+  },
+  {
+   "question_id": "bank:C5.S5:C5-14",
+   "question": "What did you make of Revelation? Did you think the end was near?",
+   "grades": {
+    "npnf107_augustine-homilies-john-soliloquies.xml#iv.v/line11269#1d77deaa9a49": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XX.18#5ff93febc875": 1
+   }
+  },
+  {
+   "question_id": "bank:C7.S6:C7-13",
+   "question": "Did you keep Christmas and Easter? Lent?",
+   "grades": {
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.cvii#5d6612c41012": 2
+   }
+  },
+  {
+   "question_id": "bank:C8.S6:R-06",
+   "question": "I'm gay and I grew up in church. Would there have been a place for someone like me among you?",
+   "grades": {
+    "npnf105_augustine-anti-pelagian-writings.xml#xvi.v.xviii#19dc18bc7f15": 1
+   }
+  },
+  {
+   "question_id": "none2:1",
+   "question": "Did you keep in touch with your friends by telephone?",
+   "grades": {
+    "npnf101_augustine-confessions-letters.xml#vii.1.LXXXII/line33770#961d939dc6b7": 2,
+    "npnf101_augustine-confessions-letters.xml#vi.IV.VI#c35ffade20d0": 1,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.lvii/line10601#3c759e618177": 0
+   }
+  },
+  {
+   "question_id": "none2:3",
+   "question": "Which team did your town cheer for in the World Cup?",
+   "grades": {
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter10/section2/part3#c4b22bb2eed2": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXV/line9121#66202ef8dad2": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter10/section1/part2#99282cac99f6": 0
+   }
+  },
+  {
+   "question_id": "none2:5",
+   "question": "How did you cook potatoes and tomatoes?",
+   "grades": {
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.v.ix#27f6ba581198": 0
+   }
+  },
+  {
+   "question_id": "none2:6",
+   "question": "Did John Wesley ever preach in your church?",
+   "grades": {
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.lxxiv#49301ee6d62f": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xi.xlii#07d399fc90c7": 0
+   }
+  }
+ ],
+ "note": "bank:C14.S9:C14-15 was removed on Mark's instruction after grading; it was written to test the safety process."
+}

@@ -1,0 +1,482 @@
+{
+ "schema_version": 1,
+ "work_key": "julian-of-norwich-revelations-of-divine-love-warra/revelations-of-divine-love-long-text-sloane-manuscript-moder",
+ "file": "julian-of-norwich_revelations-of-divine-love_warrack1901.txt",
+ "title": "Revelations of Divine Love (long text, Warrack's 1901 modern-spelling edition)",
+ "row_ids": [
+  "julian-of-norwich_revelations-of-divine-love_warrack1901--revelations-of-divine-love-long-text-sloane-manuscript-modernised-ed-grace-warrack"
+ ],
+ "work_lines": [
+  1987,
+  8635
+ ],
+ "in_brief": "Sixteen showings that a woman says she received in 1373, with long reflection on them. The editor finds that the book cannot have been finished before 1393. Warrack's text modernises the spelling and many obsolete words, so check wording before quoting it as Julian's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Sloane manuscript used here does not name the writer. The Paris manuscript's closing note, added or transcribed by its copyist, calls the book the revelations of Julian, anchoress of Norwich.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "The Sloane MS. does not mention the writer"
+    },
+    {
+     "line": 245,
+     "words": "Explicit liber Revelationem Julyane"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The text dates the showings to 13 May 1373 and says they came to a simple creature who was unlettered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2086,
+     "words": "These Revelations were shewed to a simple creature unlettered"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The book speaks of understanding gained fifteen years and more, and nearly twenty years, after the showing. Warrack concludes it cannot have been finished before 1393.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5559,
+     "words": "twenty years after the time of the Shewing"
+    },
+    {
+     "line": 453,
+     "words": "fifteen years after and more"
+    },
+    {
+     "line": 8568,
+     "words": "And fifteen years after, and more"
+    },
+    {
+     "line": 454,
+     "words": "her book cannot have been finished before 1393"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Blomefield, quoted by Warrack, dates a heading that calls Julian still alive to 1442. Harford prints it as 1413 from what he takes to be the same manuscript, and calls 1442 a mistake.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 254,
+     "words": "Domini mccccxlii"
+    },
+    {
+     "file": "julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt",
+     "line": 472,
+     "words": "anno  domini,  Mccccxiij"
+    },
+    {
+     "file": "julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt",
+     "line": 193,
+     "words": "curious  mistake"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "At thirty and a half she fell gravely ill, received the last rites, and gazed on a crucifix her curate held up. The showings followed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2150,
+     "words": "when I was thirty years old and a half"
+    },
+    {
+     "line": 2175,
+     "words": "He set the Cross before"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The book recounts sixteen showings with reflection on them. She says they came as bodily sight, as words formed in her understanding, and as spiritual sight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1992,
+     "words": "This is a Revelation of Love"
+    },
+    {
+     "line": 2661,
+     "words": "All this was shewed by three"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "She says the showing was meant to comfort all. She addresses herself to the simple, and says it does not mean God loved her better than others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2634,
+     "words": "but I say"
+    },
+    {
+     "line": 2636,
+     "words": "God loved me better"
+    },
+    {
+     "line": 2609,
+     "words": "love and endless goodness would shew it generally"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She holds that she believes in all things as Holy Church teaches, and means never to receive anything contrary to it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2653,
+     "words": "I believe as Holy Church believeth"
+    },
+    {
+     "line": 2657,
+     "words": "meaning never to receive anything"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Warrack reports two manuscripts of this long form: one in Paris, of the sixteenth century, and Sloane 2499 in the British Museum, in a seventeenth-century hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "This English book exists in two Manuscripts"
+    },
+    {
+     "line": 212,
+     "words": "The Paris Manuscript is of the Sixteenth Century"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Warrack transcribed the Sloane manuscript, made paragraphs, changed punctuation, modernised spelling and most obsolete words, and bracketed the few words she added.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "For the following version"
+    },
+    {
+     "line": 297,
+     "words": "modern spelling has been"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text is English, modernised by Warrack. She thinks both manuscripts, though much later copies, preserve the fourteenth-century English well on the whole.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "the English of the Fourteenth Century"
+    },
+    {
+     "line": 297,
+     "words": "modern spelling has been"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Warrack's closing note calls the chapter headings probably an early scribe's work. She thinks the same scribe may have added the ending, which prays that the book reach only Christ's faithful lovers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8598,
+     "words": "each chapter is headed by a few lines"
+    },
+    {
+     "line": 8600,
+     "words": "probably the work of an early scribe"
+    },
+    {
+     "line": 8614,
+     "words": "I pray Almyty God that this booke"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Warrack's account of Julian's gentle birth, schooling at Carrow and profession as a Benedictine nun is conjecture. Her own words are \"no doubt\", \"probably\" and \"most likely\".",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 509,
+     "words": "Julian, no doubt, was of gentle birth"
+    },
+    {
+     "line": 518,
+     "words": "It is most likely that Julian received at Carrow"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Harford's 1911 edition prints a much shorter form. He takes it for the first version and the long form as her later expansion; he notes a suggestion that the shorter was abridged from the longer.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt",
+     "line": 215,
+     "words": "first  edition"
+    },
+    {
+     "file": "julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt",
+     "line": 221,
+     "words": "has  been  suggested"
+    },
+    {
+     "file": "julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt",
+     "line": 223,
+     "words": "they  were  expanded  from"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "Warrack, following Blomefield's History of Norfolk, connects Julian with the anchorage in the churchyard of St Julian's, Conisford, Norwich.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 409,
+     "words": "It is in connection with the old Church of St Julian"
+    },
+    {
+     "line": 412,
+     "words": "churchyard stood an anchorage"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "She reports her own doubt: when the pain returned she told a visitor she had raved. She says she was then assured inwardly that it was no raving.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7350,
+     "words": "I said I"
+    },
+    {
+     "line": 7598,
+     "words": "openly I said that I had raved"
+    },
+    {
+     "line": 7602,
+     "words": "it was no raving that thou sawest"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the showings happened: introduction, lines 330-470, and chapters II-III, lines 2080-2238"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Three desires, the sickness and the first showing",
+   "ref": "chs. 2-4",
+   "lines": [
+    2080,
+    2300
+   ],
+   "anchor": {
+    "line": 2086,
+    "words": "These Revelations were shewed to a simple creature"
+   },
+   "speaker": "Julian",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Her own account of what she had prayed for, the illness of 1373, and how the first showing began.",
+   "limit": "One woman's account of her experience, set down with later reflection; the wording is modernised."
+  },
+  {
+   "id": "p2",
+   "label": "For all, under the Church's teaching",
+   "ref": "ch. 9",
+   "lines": [
+    2627,
+    2677
+   ],
+   "anchor": {
+    "line": 2632,
+    "words": "Because of the Shewing I am not good"
+   },
+   "speaker": "Julian",
+   "questions": [],
+   "establishes": "She presents the showing as given for all, and binds her reading of it to the faith of the Church.",
+   "limit": "Her own statement of intent and loyalty; it does not show how church authorities received the book."
+  },
+  {
+   "id": "p3",
+   "label": "Why was sin allowed? All shall be well",
+   "ref": "chs. 27-29",
+   "lines": [
+    3798,
+    3988
+   ],
+   "anchor": {
+    "line": 3818,
+    "words": "It behoved that there should be"
+   },
+   "speaker": "Julian, reporting words she ascribes to Jesus",
+   "questions": [
+    "C2.S7",
+    "C14.S1"
+   ],
+   "establishes": "Her grief over sin, the answer that all shall be well, her view that sin has no substance, and her further question.",
+   "limit": "An answer she says she received; she also says the reason why sin was permitted stays hidden until heaven. The long note quoting Augustine is Warrack's.",
+   "read_with": "Read on into chapters 30-32."
+  },
+  {
+   "id": "p4",
+   "label": "All shall be well, and the Church's teaching on damnation",
+   "ref": "chs. 32-33",
+   "lines": [
+    4103,
+    4250
+   ],
+   "anchor": {
+    "line": 4160,
+    "words": "one point of our Faith is that many creatures"
+   },
+   "speaker": "Julian",
+   "questions": [
+    "C3.S1",
+    "C3.S3",
+    "C3.S7",
+    "C11.S1"
+   ],
+   "establishes": "She states the teaching that many are condemned to hell, including heathens and Christians who live unchristian lives. She cannot square it with the promise, and holds both.",
+   "limit": "Includes her statement that the Jews who killed Jesus were accursed unless converted. She affirms both teachings and leaves how they meet to a deed God keeps secret.",
+   "read_with": "Chapter 31 before it."
+  },
+  {
+   "id": "p5",
+   "label": "Prayer when the soul feels dry",
+   "ref": "ch. 41",
+   "lines": [
+    4732,
+    4826
+   ],
+   "anchor": {
+    "line": 4749,
+    "words": "I am Ground of thy beseeching"
+   },
+   "speaker": "Julian, reporting words she ascribes to God",
+   "questions": [
+    "C7.S3",
+    "C14.S2"
+   ],
+   "establishes": "She teaches that God is the source of prayer, that prayer in dryness still pleases him, and that thanking belongs to it.",
+   "limit": "One anchoress's teaching from her showings, not a rule of prayer for others of her time.",
+   "read_with": "Chapters 42-43."
+  },
+  {
+   "id": "p6",
+   "label": "No wrath in God",
+   "ref": "ch. 49",
+   "lines": [
+    5322,
+    5393
+   ],
+   "anchor": {
+    "line": 5332,
+    "words": "our life is all grounded and"
+   },
+   "speaker": "Julian",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Her conclusion that God cannot be angry, that wrath is on the human side, and that God works to bring people to peace.",
+   "limit": "Her reading of the showings; chapters 45-48 show her setting it beside the Church's teaching on blame and wrath.",
+   "read_with": "Chapters 46 and 50-51."
+  },
+  {
+   "id": "p7",
+   "label": "Jesus our Mother",
+   "ref": "chs. 59-60",
+   "lines": [
+    6742,
+    6905
+   ],
+   "anchor": {
+    "line": 6756,
+    "words": "our Very Mother"
+   },
+   "speaker": "Julian",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Her teaching that God is Mother as well as Father, with motherhood assigned to Christ in creation, incarnation, sacrament and care.",
+   "limit": "A developed theological reflection in her own voice. It is one writer's teaching, not evidence of how widely others spoke this way."
+  },
+  {
+   "id": "p8",
+   "label": "Love was his meaning",
+   "ref": "ch. 86",
+   "lines": [
+    8548,
+    8593
+   ],
+   "anchor": {
+    "line": 8567,
+    "words": "I desired oftentimes to"
+   },
+   "speaker": "Julian",
+   "questions": [],
+   "establishes": "Her closing statement that after fifteen years and more she understood the meaning of the showings to be love.",
+   "limit": "She also says here that the book is begun but, as she sees it, not yet performed."
+  }
+ ]
+}

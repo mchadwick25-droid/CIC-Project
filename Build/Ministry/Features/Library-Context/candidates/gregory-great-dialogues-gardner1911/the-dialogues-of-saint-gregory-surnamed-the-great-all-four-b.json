@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-great-dialogues-gardner1911/the-dialogues-of-saint-gregory-surnamed-the-great-all-four-b",
+ "file": "gregory-great_dialogues_gardner1911.txt",
+ "title": "The Dialogues of Gregory the Great (all four books)",
+ "row_ids": [
+  "gregory-great_dialogues_gardner1911--the-dialogues-of-saint-gregory-surnamed-the-great-all-four"
+ ],
+ "work_lines": [
+  1381,
+  12503
+ ],
+ "in_brief": "Pope Gregory tells his deacon Peter about holy people in Italy and their miracles, with a whole book on Benedict, then argues that the soul lives after death. He says where his stories came from. The held English dates from 1608.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Gregory the Great wrote the Dialogues in his own voice, as pope, looking back with regret to his life in his monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1023,
+     "words": "books of Dialogues of Saint Gregory the Great"
+    },
+    {
+     "line": 1414,
+     "words": "in what state it was, when I lived in mine Abbey"
+    },
+    {
+     "line": 1430,
+     "words": "by reason of my pastoral charge, my poor soul is"
+    },
+    {
+     "line": 8803,
+     "words": "in the time of John the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1911 editor dates the four books to 593. In Book IV Gregory puts a great mortality three years back; the editor takes this as the plague of 590.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1025,
+     "words": "were written in 593, three years after his elevation to the papacy"
+    },
+    {
+     "line": 9905,
+     "words": "in that great mortality which happened"
+    },
+    {
+     "line": 13152,
+     "words": "He refers to the great pestilence that"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The editor says monks of Gregory's household asked for the work, and quotes a letter in which Gregory says so. Bede says Gregory's deacon Peter asked for it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1026,
+     "words": "at the request of certain monks of his household"
+    },
+    {
+     "line": 1029,
+     "words": "My brethren who dwell familiarly with me"
+    },
+    {
+     "file": "bede_ecclesiastical-history-english-people_giles1903.txt",
+     "line": 3358,
+     "words": "dialogues, into which, at the request of Peter"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Gregory writes as one in Rome: he speaks of a deacon of this Roman church and of monks who lived with him here in this city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11438,
+     "words": "a Deacon of this Roman church"
+    },
+    {
+     "line": 10956,
+     "words": "Sclavonion, who was a monk and lived with me"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The books are a conversation with Peter, Gregory's deacon and companion in study. Gregory also has readers in view, and names his sources so that they need not doubt him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1402,
+     "words": "my dear son and deacon, came unto me"
+    },
+    {
+     "line": 1529,
+     "words": "yet lest any in reading should"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A dialogue in four books: stories of holy people and their miracles, including a book on Benedict, and a fourth book arguing that the soul lives after death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1477,
+     "words": "if the residue of my speech be dialogue wise distinguished"
+    },
+    {
+     "line": 1174,
+     "words": "The second book of the Dialogues, De vita et miraculis"
+    },
+    {
+     "line": 8869,
+     "words": "in this fourth book following, I will clearly show"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Gregory says he reports what trustworthy people told him or he learned himself, and will name them. Sometimes he keeps only the matter, not their words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1494,
+     "words": "things which myself alone have understood by the rela"
+    },
+    {
+     "line": 1530,
+     "words": "doubt whether such things as I write be"
+    },
+    {
+     "line": 1533,
+     "words": "I remember not all the particulars, but only"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Gregory writes from a time of Lombard destruction, and says that where he lives the world's end already shows itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8824,
+     "words": "barbarous and cruel nation of the Lombards"
+    },
+    {
+     "line": 8841,
+     "words": "here in this place where we live"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor finds errors in some Book III stories: Gregory's dates for the African persecution are wrong, and nothing shows that Paulinus of Nola was ever a prisoner in Africa.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13061,
+     "words": "Gregory's chronology is here at"
+    },
+    {
+     "line": 13064,
+     "words": "Justinian did"
+    },
+    {
+     "line": 12853,
+     "words": "There is no evidence that St, Paulinus was"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor says Gregory could not have viewed the Goths impartially, and that modern historians of his day painted King Totila far more favourably.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12738,
+     "words": "naturally impossible for St. Gregory to take an impartial view of"
+    },
+    {
+     "line": 12739,
+     "words": "modern historians depict Totila in far more favourable"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Gregory wrote in Latin; the editor's notes correct the English from the Latin text, which he cites from Migne.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1360,
+     "words": "The Latin text"
+    },
+    {
+     "line": 12666,
+     "words": "has simply : tile quoque egregius praedicator"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The English is by a translator signing P.W., printed in 1608. Gardner's 1911 reissue follows it word for word except in spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1318,
+     "words": "was published at Paris in 1 608"
+    },
+    {
+     "line": 1345,
+     "words": "Your Majesty's most devoted servant"
+    },
+    {
+     "line": 1359,
+     "words": "present re-issue of the translation, save for the spelling"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The editor notes that the usual Latin text arranges some chapters of Book IV differently from this English version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13301,
+     "words": "In the usual version of the Latin text, the arrange"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor reports a Greek translation under Pope Zacharias and an Anglo-Saxon one by Bishop Werferth about 890, and calls the work among the most popular medieval reading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1269,
+     "words": "The Dialogues were translated into Greek by one of"
+    },
+    {
+     "line": 1274,
+     "words": "an Anglo-Saxon version was made"
+    },
+    {
+     "line": 1277,
+     "words": "among the most popular reading of the Middle Ages"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Gregory says Lombards killed captives who would not eat idol meat or adore a goat's head. The editor reports Hodgkin's conjecture that idolatrous allies did it, since the Lombards proper were Arians.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7806,
+     "words": "forty husbandmen"
+    },
+    {
+     "line": 13019,
+     "words": "Dr. Hodgkin (VI."
+    },
+    {
+     "line": 13021,
+     "words": "Lombards properly so called, who were Arians"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The 1844 editor of Gregory's Moralia says Gregory was sometimes accused of excessive credulity over the Dialogues, and that some writers suspected they had been interpolated.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 235,
+     "words": "accused of an excessive"
+    },
+    {
+     "file": "gregory-great_moralia-in-job-books-i-x_bliss1844.txt",
+     "line": 237,
+     "words": "Some writers again suspect that these have been"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Gregory tells these stories, and on whose word",
+   "ref": "Book I, opening",
+   "lines": [
+    1392,
+    1540
+   ],
+   "anchor": {
+    "line": 1530,
+    "words": "doubt whether such things as I write be"
+   },
+   "speaker": "Gregory and Peter",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Gregory mourns the burdens of office, proposes the dialogue form, and says he will name those who told him each story.",
+   "limit": "His own statement of method. He also admits he does not remember every detail or each teller's words."
+  },
+  {
+   "id": "p2",
+   "label": "Country people killed by Lombards for refusing pagan worship",
+   "ref": "Book III, chs. 27-28",
+   "lines": [
+    7801,
+    7871
+   ],
+   "anchor": {
+    "line": 7806,
+    "words": "forty husbandmen"
+   },
+   "speaker": "Gregory, answering Peter",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Gregory tells of forty farmers and many prisoners killed for refusing sacrificial meat or bowing to a goat's head, and calls the farmers true martyrs.",
+   "limit": "Gregory reports events of about fifteen years earlier, the farmers' deaths on others' word, and as one of the invaded. The editor's note reports a conjecture that the Lombards' pagan allies did this."
+  },
+  {
+   "id": "p3",
+   "label": "A bishop's vision that the end had come",
+   "ref": "Book III, ch. 38",
+   "lines": [
+    8793,
+    8851
+   ],
+   "anchor": {
+    "line": 8816,
+    "words": "The end of all flesh is come"
+   },
+   "speaker": "Gregory, telling what Bishop Redemptus told him",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Redemptus, half asleep, saw a martyr who said the end of all flesh had come; Gregory links it to the Lombard invasion and urges seeking eternal things.",
+   "limit": "Gregory's reading of his own times in Italy. He says he does not know how things go elsewhere."
+  },
+  {
+   "id": "p4",
+   "label": "A child who blasphemed and died",
+   "ref": "Book IV, ch. 18",
+   "lines": [
+    9881,
+    9929
+   ],
+   "anchor": {
+    "line": 9886,
+    "words": "all infants which be"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C3.S7",
+    "C8.S7"
+   ],
+   "establishes": "Gregory says baptised infants who die go to heaven, but not every child who can speak, and blames a father's careless upbringing.",
+   "limit": "One cautionary story about a child of about five, blaming his father. It concerns children old enough to speak. The dying child calls the evil spirits \"blackamoors\" in this 1608 English."
+  },
+  {
+   "id": "p5",
+   "label": "Is there a purging fire after death?",
+   "ref": "Book IV, ch. 39",
+   "lines": [
+    11360,
+    11431
+   ],
+   "anchor": {
+    "line": 11385,
+    "words": "day of judgment there is a Purgatory fire"
+   },
+   "speaker": "Gregory, answering Peter",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Gregory holds that before the judgment there is a purging fire for small sins only, and only for those whose lives earned that favour, arguing from Matthew 12 and 1 Corinthians 3.",
+   "limit": "One bishop's teaching at the end of the sixth century, in a 1608 English that says Purgatory."
+  },
+  {
+   "id": "p6",
+   "label": "Whether the punishment of the wicked ever ends",
+   "ref": "Book IV, ch. 44",
+   "lines": [
+    11611,
+    11726
+   ],
+   "anchor": {
+    "line": 11618,
+    "words": "as the good"
+   },
+   "speaker": "Gregory, answering Peter's objections",
+   "questions": [
+    "C3.S2"
+   ],
+   "establishes": "Gregory answers that the torments never end, meets Peter's objections about threats and justice, and says saints will not pray for the damned.",
+   "limit": "Peter voices the doubts so that Gregory can answer them."
+  },
+  {
+   "id": "p7",
+   "label": "Thirty days of offerings for a dead monk",
+   "ref": "Book IV, ch. 55",
+   "lines": [
+    12155,
+    12263
+   ],
+   "anchor": {
+    "line": 12237,
+    "words": "see that for thirty days following sacri"
+   },
+   "speaker": "Gregory, about his own monastery",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "A dying monk had hidden gold. Gregory had him shunned and buried with it in a dunghill, then ordered thirty days of sacrifice, after which the monk appeared and said he was now well.",
+   "limit": "Gregory's first-hand account of his own orders; the vision comes through the dead monk's brother."
+  },
+  {
+   "id": "p8",
+   "label": "The sacrifice of the mass, and offering oneself",
+   "ref": "Book IV, chs. 58-60",
+   "lines": [
+    12385,
+    12503
+   ],
+   "anchor": {
+    "line": 12398,
+    "words": "sacrifice doth especially save our souls"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C7.S2",
+    "C3.S5"
+   ],
+   "establishes": "Gregory says it is safer to do for oneself in life what one wishes others to do after death. In the sacrifice, he says, Christ's body is received and his death renewed in mystery.",
+   "limit": "His closing exhortation to Peter, which also calls for contrition and forgiving others. It states what he believed about the eucharist, not the whole Roman rite."
+  }
+ ]
+}

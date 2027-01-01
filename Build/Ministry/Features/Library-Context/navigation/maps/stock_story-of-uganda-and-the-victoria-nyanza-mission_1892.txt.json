@@ -1,0 +1,18 @@
+{"file":"stock_story-of-uganda-and-the-victoria-nyanza-mission_1892.txt","sha256":"b96ba78354c5774a874c4a873a4c1b2428aececeb67f7a6bfd9906a289597630","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":63831,"covered":0.974,"families":{"chapter":{"n":14,"missing":0,"resets":0,"quality":1.0,"clean":0.93,"median_words":3952,"ok":true}},"contents_lines":[[195,286],[222,247],[7986,7996],[8702,8719],[8980,8991]]},"sections":[
+["introduction",1,"INTRODUCTION.",45,214,1308,1,"68610fb97576"],
+["contents",1,"CONTENTS.",217,313,282,1,"36c55e4eeb83"],
+["chapter1",1,"CHAPTER I. / A CALL FROM AFAR.",316,754,3127,0,"3925d1ce558f"],
+["chapter2",1,"CHAPTER II. / A LAND OF DARKNESS.",757,1126,2805,0,"871edfedcdf3"],
+["chapter3",1,"CHAPTER III. / FROM THE SHORES OF ENGLAND TO NYANZA.",1129,1565,3319,0,"5b26669323cd"],
+["chapter4",1,"CHAPTER IV. / THE GOAL REACHED.",1568,2006,3219,0,"22dcb0cee5d8"],
+["chapter5",1,"CHAPTER V. / SOWING THE SEED AMID DIFFICULTIES.",2009,2520,3952,0,"5a7af983ac9c"],
+["chapter6",1,"CHAPTER VI. / THE SEED SPRINGING UP.",2523,3122,4689,0,"bbdedf36387c"],
+["chapter7",1,"CHAPTER VII. / THE BEGINNING OF PERSECUTION.",3125,3689,4463,0,"20366d273239"],
+["chapter8",1,"CHAPTER VIII. / THE MARTYR BISHOP.",3692,4284,4395,0,"9b95ad3c30b9"],
+["chapter9",1,"CHAPTER IX. / THE GREAT PERSECUTION.",4287,4844,4170,0,"9d7bcd1fcc5d"],
+["chapter10",1,"CHAPTER X. / FRESH LABOURERS AND FRESH SORROWS.",4847,5406,4348,0,"7a3aeb7ff996"],
+["chapter11",1,"CHAPTER XL / THE REVOLUTION IN UGANDA.",5409,5914,3873,2,"b9f3f2ac19d3"],
+["chapter12",1,"CHAPTER XII. / THE CHURCH IN EXILE.",5917,6397,3390,0,"13bed4dc93e6"],
+["chapter13",1,"CHAPTER XIII. / LABOUR AND REST BY THE LAKE.",6400,6992,4419,0,"7d2db2c7b439"],
+["chapter14",1,"CHAPTER XIV. / A NEW ERA IN UGANDA.",6995,9181,12027,0,"702d6ce7ff6d"]
+]}

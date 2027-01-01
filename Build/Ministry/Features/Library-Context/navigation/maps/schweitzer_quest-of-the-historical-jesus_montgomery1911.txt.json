@@ -1,0 +1,21 @@
+{"file":"schweitzer_quest-of-the-historical-jesus_montgomery1911.txt","sha256":"31a55a3733bac4fc2dc3cdeff2bcd5f0f73c156a84383ace360afe2e9093f3cb","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":206793,"covered":0.94,"families":{"heading":{"n":16,"missing":5,"resets":0,"quality":1.0,"clean":1.0,"median_words":9188,"ok":true}},"contents_lines":[[205,267],[212,263]]},"sections":[
+["preface",1,"PREFACE",81,205,1257,1,"0805424d3e18"],
+["contents",1,"CONTENTS",208,903,6148,1,"5d58965d89c5"],
+["hermann-samuel-reimarus",1,"HERMANN SAMUEL REIMARUS",905,1653,6903,0,"d290238ebadf"],
+["the-liues-of-iesus-of",1,"THE LIVES OF JESUS OF THE EARLIER / RATIONALISM",1655,2212,5068,0,"250c44685be5"],
+["the-earliest-fictitious-liues-of",1,"THE EARLIEST FICTITIOUS LIVES OF JESUS",2213,2743,4890,0,"dccc2b388b4a"],
+["fully-deueloped-rationalism-paulus",1,"FULLY DEVELOPED RATIONALISM— PAULUS",2744,3252,4615,0,"e027eaf3ed0d"],
+["the-last-phase-of-rationalism",1,"THE LAST PHASE OF RATIONALISM— / HASE AND SCHLEIERMACHER",3254,3771,4697,0,"972cb21b2093"],
+["dauid-friedrich-strauss-the-man",1,"DAVID FRIEDRICH STRAUSS— THE MAN AND / HIS FATE",3774,4292,4247,0,"2a7346d2abd3"],
+["strauss-first-life-of-iesus",1,"STRAUSS'S FIRST \"LIFE OF JESUS\"",4293,5266,8779,0,"148fc479d12e"],
+["strauss-opponents-and-supporters",1,"STRAUSS'S OPPONENTS AND SUPPORTERS",5267,6641,12746,0,"258fbb6cf52c"],
+["the-marcan-hypothesis",1,"THE MARCAN HYPOTHESIS",6643,8795,19670,0,"421a3698edc7"],
+["xii-further-imaginatiue-liues-of",1,"XII / FURTHER IMAGINATIVE LIVES OF JESUS",8798,10484,15654,0,"a60f2799acb3"],
+["xiu-the-liberal-liues-of",1,"XIV / THE \"LIBERAL\" LIVES OF JESUS",10487,12094,15148,0,"42dd87c4f5ee"],
+["the-eschatological-question",1,"THE ESCHATOLOGICAL QUESTION",12095,13097,9188,0,"5e43f9099c10"],
+["xui-the-struggle-against-eschatology",1,"XVI / THE STRUGGLE AGAINST ESCHATOLOGY",13100,14610,13677,0,"12815cb36862"],
+["rabbinic-parallels-and-buddhistic-influence",1,"RABBINIC PARALLELS, AND BUDDHISTIC / INFLUENCE",14611,17952,30208,0,"477fdd49f46f"],
+["thoroughgoing-scepticism-and-thorough-going",1,"THOROUGHGOING SCEPTICISM AND THOROUGH- / GOING ESCHATOLOGY",17954,21728,35729,0,"e8b23bc6029c"],
+["results",1,"RESULTS",21730,22140,3119,0,"001235a3cf11"],
+["index",1,"INDEX",22143,23465,4918,1,"a48869518152"]
+]}

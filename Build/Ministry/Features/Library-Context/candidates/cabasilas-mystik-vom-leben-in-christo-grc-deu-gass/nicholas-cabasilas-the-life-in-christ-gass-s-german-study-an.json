@@ -1,0 +1,487 @@
+{
+ "schema_version": 1,
+ "work_key": "cabasilas-mystik-vom-leben-in-christo-grc-deu-gass/nicholas-cabasilas-the-life-in-christ-gass-s-german-study-an",
+ "file": "cabasilas_mystik-vom-leben-in-christo-grc-deu_gass1849.txt",
+ "title": "Nicholas Cabasilas, The Life in Christ: Gass's German study and first Greek edition",
+ "row_ids": [
+  "cabasilas_mystik-vom-leben-in-christo-grc-deu_gass1849--nicholas-cabasilas-the-life-in-christ-gass-s-german-study"
+ ],
+ "work_lines": [
+  205,
+  22136
+ ],
+ "in_brief": "A fourteenth-century Greek treatise on life in Christ through baptism, anointing, Eucharist and the will, first printed by Gass in 1849 with a long German study. In this copy only Gass's German can be read; it is a Protestant scholar's account.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Life in Christ, in seven books, is by Nicolaus Cabasilas. Wilhelm Gass wrote the German study, edited the Greek, and added two short appendices, one by Marcus Eugenicus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1926,
+     "words": "die sieben Bücher vom Leben in Christo"
+    },
+    {
+     "line": 11045,
+     "words": "Nicolai Cabasilae"
+    },
+    {
+     "line": 468,
+     "words": "Die beiden kleinen Appendices"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Gass makes Cabasilas the son of Nilus Cabasilas's sister, a church officer in Constantinople and an envoy during the civil war. The notice in Migne 150 instead calls him Nilus's brother's son.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1373,
+     "words": "Er war Schwestersohn"
+    },
+    {
+     "line": 1379,
+     "words": "als Sacellarius"
+    },
+    {
+     "line": 1411,
+     "words": "tritt Cabasilas bei mehreren Gelegenheiten"
+    },
+    {
+     "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt",
+     "line": 26071,
+     "words": "Nicolaus Cabasila, Nili Cabasil"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Gass reports Cantacuzenus calling Cabasilas still a layman when proposed for patriarch. Gass holds that he later became archbishop of Thessalonica, some time after 1351, at a date only roughly fixable.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1470,
+     "words": "Hier nennt Cantacuzen den Cabasilas"
+    },
+    {
+     "line": 1756,
+     "words": "Wann Cabasilas Bischof von Thessalonich geworden"
+    },
+    {
+     "line": 1786,
+     "words": "nicht vor 1354 als Erzbischof genannt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Gass places the work in the fourteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 352,
+     "words": "das vorliegende Werk des vierzehnten Jahrhunderts"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Gass presents it as a work on how life in Christ arises and is kept: five books on the sacraments (baptism, anointing and Eucharist) and two on the human will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3740,
+     "words": "das Thema: „vom Leben"
+    },
+    {
+     "line": 4691,
+     "words": "Zvrei Dinge, sagt er, sind"
+    },
+    {
+     "line": 403,
+     "words": "Taufe, Myron und Abendmahl"
+    },
+    {
+     "line": 3901,
+     "words": "Von dem Einen handeln die fünf ersten"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Gass doubts Du Pin's view that the work was written for catechetical teaching, because of its lofty, studied and sometimes difficult style.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3653,
+     "words": "Und eben dieses Hochfliegende"
+    },
+    {
+     "line": 3656,
+     "words": "Bemerkung anzunehmen, dass es für den Zweck"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Gass says Cabasilas befriended the Athos hesychasts, defended Palamas's distinction in disputation with Gregoras, and held firmly to Greek positions against Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9036,
+     "words": "Allerdings stand"
+    },
+    {
+     "line": 1598,
+     "words": "fragliche Unterscheidung zu retten"
+    },
+    {
+     "line": 1830,
+     "words": "Die völlige Anschliessung an die griechischen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Gass reads as a Protestant: he finds the sacramental half very far from Protestantism and the ethical half closer to a purer Christian spirit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "Zwar steht der eine sacramentliche"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work was written in Greek; Gass's study is in German. In this scan the Greek is garbled into Latin letters and cannot be quoted; the German is mostly readable, with scan errors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Language: deu (German introduction and notes"
+    },
+    {
+     "line": 1925,
+     "words": "die hier zuerst griechisch herausgegebene"
+    },
+    {
+     "line": 4691,
+     "words": "Zvrei Dinge, sagt er, sind"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This 1849 volume is the first edition of the Greek. Gass used three manuscripts; for the last book he had only one and often had to correct it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 446,
+     "words": "Im Besitze von drei Handschriften"
+    },
+    {
+     "line": 1925,
+     "words": "die hier zuerst griechisch herausgegebene"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The last book is missing from several manuscripts and from Pontanus's older Latin version. Gass thinks the author wrote it later and added it; he prints it from one manuscript.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19004,
+     "words": "Liber septimus. Totus hie liber"
+    },
+    {
+     "line": 459,
+     "words": "nische Version des I. Pontanus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Gass sees Cabasilas combining two earlier Greek streams: Dionysius's stress on liturgy and sacraments, and the ascetic path of Macarius and his followers.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 4743,
+     "words": "Die Richtung des Dionysius"
+    },
+    {
+     "line": 4751,
+     "words": "Nun hat sich unser Byxan"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Gass says Marcus Eugenicus used Cabasilas heavily, taking over several passages about how sin grows.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1881,
+     "words": "von Männern wie Marcus Eugenicus stark benutzt"
+    },
+    {
+     "line": 4652,
+     "words": "er hatte nnsem Cabasilas offenbar vor Augen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Jahn had asked whether later Byzantine and German mysticism were historically linked. Gass compares them and does not find the likenesses strong enough to infer influence either way.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10967,
+     "words": "Jahn stellt am Sc1}|nsse seiner Mittheilungen"
+    },
+    {
+     "line": 10988,
+     "words": "Aber auch der umgekehrten Vermuthung"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held Migne volume 150 prints The Life in Christ in Greek beside a Latin version, so a reader can check Gass's German there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt",
+     "line": 35706,
+     "words": "DE VITA IN CHRISTO"
+    },
+    {
+     "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt",
+     "line": 36855,
+     "words": "DE VITA IN CHRISTO LIB. I."
+    },
+    {
+     "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt",
+     "line": 48357,
+     "words": "DE VITA IN CHRISTO LIB. VII."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Gass judges that Cabasilas says little or nothing about faith as a theme, taking it for granted under the will, and that a Pelagian leaning was unavoidable in his plan.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4841,
+     "words": "Vom Glauben Ist wenig"
+    },
+    {
+     "line": 8773,
+     "words": "Ohne uns über die Pelagiaoische Neigung"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the exact date of composition: Gass's preface and introduction I and III, lines 205-495, 1352-1945 and 3600-3760"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why the work was written: Gass's preface and introduction III-IV, lines 205-495 and 3600-4760"
+  },
+  {
+   "field": "audience",
+   "looked_in": "who it was written for: Gass's preface and introduction III, lines 205-495 and 3600-4000, and the moral chapter, lines 8668-9100"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gass on who Cabasilas was",
+   "ref": "Introduction I",
+   "lines": [
+    1370,
+    1524
+   ],
+   "anchor": {
+    "line": 1373,
+    "words": "Er war Schwestersohn"
+   },
+   "speaker": "Gass, drawing on Cantacuzenus, Gregoras and others",
+   "questions": [],
+   "establishes": "Gives Cabasilas's family, office, concern over usury, embassies, friendship with the emperor, withdrawal to a monastery and candidacy for patriarch.",
+   "limit": "An 1849 reconstruction from scattered notices, some hostile; Gass marks parts as likely rather than certain."
+  },
+  {
+   "id": "p2",
+   "label": "The dispute with Gregoras over God's essence and energies",
+   "ref": "Introduction I",
+   "lines": [
+    1526,
+    1754
+   ],
+   "anchor": {
+    "line": 1598,
+    "words": "fragliche Unterscheidung zu retten"
+   },
+   "speaker": "Gass, summarising Gregoras, who reports both sides",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Cabasilas defends a God both beyond reach and open to sharing, and says uncreated divine powers deify people, with a special place for baptism and Eucharist.",
+   "limit": "Cabasilas's side survives here through his opponent's report, then Gass's summary."
+  },
+  {
+   "id": "p3",
+   "label": "Life in Christ begins now and is completed hereafter",
+   "ref": "Introduction III",
+   "lines": [
+    3740,
+    3873
+   ],
+   "anchor": {
+    "line": 3791,
+    "words": "Christo erwächst während der irdischen Laufbahn"
+   },
+   "speaker": "Gass, quoting Cabasilas in German",
+   "questions": [],
+   "establishes": "Life in Christ begins in earthly existence and is finished in the next; the present world is like a womb forming the inner person for the light.",
+   "limit": "Gass's translation and framing of the opening book, not the Greek itself."
+  },
+  {
+   "id": "p4",
+   "label": "Sin, free will and inherited sinfulness",
+   "ref": "Introduction III",
+   "lines": [
+    4415,
+    4528
+   ],
+   "anchor": {
+    "line": 4415,
+    "words": "Cabasilas ist gleichfalls ein ausgesprochener Synergist"
+   },
+   "speaker": "Gass, with short renderings of Cabasilas",
+   "questions": [
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "Gass reads him as holding that humans cooperate; sinful acts leave a binding condition passed on since the first man, though he assumes no inherited guilt.",
+   "limit": "Gass's doctrinal analysis, using Western categories such as synergism; check any point against the text itself."
+  },
+  {
+   "id": "p5",
+   "label": "The two things salvation rests on",
+   "ref": "Introduction IV",
+   "lines": [
+    4663,
+    4735
+   ],
+   "anchor": {
+    "line": 4691,
+    "words": "Zvrei Dinge, sagt er, sind"
+   },
+   "speaker": "Gass, quoting Cabasilas",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Salvation rests on receiving the holy mysteries, which is God's work, and on training the will in virtue, which is left to human care; neither can be dispensed with.",
+   "limit": "Gass's account. His comparison with medieval Western works-piety is his own view."
+  },
+  {
+   "id": "p6",
+   "label": "What baptism does",
+   "ref": "Introduction V",
+   "lines": [
+    5739,
+    5911
+   ],
+   "anchor": {
+    "line": 5751,
+    "words": "Getanftwerden"
+   },
+   "speaker": "Gass, paraphrasing Cabasilas's second book",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Baptism gives true being, like reshaping a damaged statue; immersion is dying and rising; it removes sin and guilt completely.",
+   "limit": "A paraphrase by Gass with his Western comparisons. He notes that infant baptism is not in view here. The Greek in this scan cannot check the wording."
+  },
+  {
+   "id": "p7",
+   "label": "The Eucharist as the completing union with Christ",
+   "ref": "Introduction VII",
+   "lines": [
+    7295,
+    7442
+   ],
+   "anchor": {
+    "line": 7317,
+    "words": "Das Abendmahl bildet den vollendenden Act"
+   },
+   "speaker": "Gass, paraphrasing Cabasilas's fourth book",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The meal completes what baptism and anointing began, joining the receiver to Christ in will, spirit, body and blood.",
+   "limit": "Gass calls some of the language extreme; that judgement is his. He says Cabasilas does not deny the elements change."
+  },
+  {
+   "id": "p8",
+   "label": "One Christian virtue for monks and everyone else",
+   "ref": "Introduction IX",
+   "lines": [
+    8773,
+    8901
+   ],
+   "anchor": {
+    "line": 8787,
+    "words": "Das Allgemeine der"
+   },
+   "speaker": "Gass, quoting Cabasilas at length in German",
+   "questions": [
+    "C4.S1",
+    "C8.S5"
+   ],
+   "establishes": "All who bear Christ's name owe the same obedience to him. No one need go to remote places, eat strange food or harm their health; one can stay at home and keep one's goods.",
+   "limit": "Gass's selection, praised from a Protestant standpoint. Elsewhere he reports Cabasilas's closeness to the Athos monks."
+  }
+ ]
+}

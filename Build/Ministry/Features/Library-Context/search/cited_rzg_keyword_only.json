@@ -1,0 +1,67 @@
+{
+ "queries": 111,
+ "sub_questions": 23,
+ "with_answer_in_reach": 58,
+ "hits": {
+  "today keyword": {
+   "5": 0,
+   "10": 0,
+   "20": 0
+  },
+  "new, no vectors yet": {
+   "5": 0,
+   "10": 0,
+   "20": 0
+  }
+ },
+ "sub_questions_reached": {
+  "today keyword": {
+   "5": 0,
+   "10": 0,
+   "20": 0
+  },
+  "new, no vectors yet": {
+   "5": 0,
+   "10": 0,
+   "20": 0
+  }
+ },
+ "paired_by_query": {
+  "new, no vectors yet against today keyword": {
+   "5": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0
+   },
+   "10": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0
+   },
+   "20": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0
+   }
+  }
+ },
+ "paired_by_sub_question": {
+  "new, no vectors yet against today keyword": {
+   "5": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0
+   },
+   "10": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0
+   },
+   "20": {
+    "wins": 0,
+    "losses": 0,
+    "p": 1.0
+   }
+  }
+ }
+}

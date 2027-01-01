@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "catherine-of-siena-libro-della-divina-dottrina-ita/libro-della-divina-dottrina-dialogo-della-divina-provvidenza",
+ "file": "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+ "title": "The Dialogue of Catherine of Siena, in Italian (Fiorilli's 1912 edition)",
+ "row_ids": [
+  "catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912--libro-della-divina-dottrina-dialogo-della-divina-provvidenza"
+ ],
+ "work_lines": [
+  129,
+  14331
+ ],
+ "in_brief": "Catherine of Siena's book in her own Italian: a soul puts four petitions to God the Father, who answers at length. A heading and a secretary's account say she dictated it in rapture. Fiorilli's edition follows a fourteenth-century Siena manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The manuscript's heading attributes the book to Catherine of Siena, saying she dictated it in the vernacular while in rapture, hearing what God said in her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "IPSA DICTANTE LICET VULGARITER ET STANTE IN RAPTU"
+    },
+    {
+     "line": 117,
+     "words": "CATERINA DA SIENA MANTELLATA DI SANCTO DOMENICO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Fiorilli prints the account of Catherine's secretary Cristofano Guidini: she spoke in ecstasy and, by turns, Barduccio, Stefano Maconi and Neri di Landoccio wrote.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14386,
+     "words": "ser Cristofano di Gano Guidini, discepolo di Caterina"
+    },
+    {
+     "line": 14403,
+     "words": "Ella diceva e uno scriveva"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text's closing note dates the book to October 1378. Scudder also gives 1378 for its composition; the title page of Thorold's English says it was completed in 1370.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14327,
+     "words": "DOMINI MCCCLXXVIII DEL MESE D'OCTOBRE"
+    },
+    {
+     "file": "catherine-of-siena_selected-letters_scudder1905.txt",
+     "line": 2184,
+     "words": "and dictated in trance during the year 1378."
+    },
+    {
+     "file": "catherine-of-siena_dialogue_thorold1896.txt",
+     "line": 1,
+     "words": "completed in the year of our Lord 1370"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The work is a dialogue in chapters. A soul asks God four things: for herself, for reform of the Church, for the world and Christian peace, and for providence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "domandava al sommo ed etterno Padre quattro petizioni"
+    },
+    {
+     "line": 170,
+     "words": "La prima era per"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Much of the book is spoken in God the Father's person, addressing Catherine as daughter. Its narrator calls her \"a soul\" in the third person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "--Hotti mostrato, carissima figliuola"
+    },
+    {
+     "line": 136,
+     "words": "Levandosi una anima ansietata di grandissimo desiderio"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The second chapter says her desire grew when God showed her the world's need, after a letter from her spiritual father about offence against God and persecution of the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "lectera, la quale aveva ricevuta dal padre de l'anima sua"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The book is in Italian vernacular. Fiorilli keeps the manuscript's popular idioms and double spellings, with some loose sentences left unconnected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14601,
+     "words": "serba intatte tutte le ingenuitá delle espressioni"
+    },
+    {
+     "line": 14659,
+     "words": "essendo stata rispettata la doppia forma grafica"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Fiorilli edits the fourteenth-century Siena manuscript T. II. 9, also used by Gigli. She fills some gaps from other manuscripts, and takes one leaf's worth of text from a Laurentian codex.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14591,
+     "words": "codice di cui si serví Girolamo Gigli"
+    },
+    {
+     "line": 14673,
+     "words": "integrarli con le varianti di altri codici"
+    },
+    {
+     "line": 14665,
+     "words": "avendo io trascritto quel brano dal"
+    },
+    {
+     "line": 14729,
+     "words": "Membr., sec. XIV, mm. 260"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Fiorilli says the disciples' original dictation copy no longer exists. She judges the Siena codex the oldest, partly because its chapter and treatise divisions were added later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14644,
+     "words": "non esiste piú. Ciò però non toglie né diminuisce valore"
+    },
+    {
+     "line": 14650,
+     "words": "non ha avuto originariamente la partizione in trattati e in capitoli"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Fiorilli reports that Raymond of Capua, Catherine's confessor, and her disciples Stefano Maconi and Cristofano Guidini each put the book into Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14455,
+     "words": "E il Maconi lo tradusse anche in latino"
+    },
+    {
+     "line": 14479,
+     "words": "Lo voltò in latino anche il beato Raimondo"
+    },
+    {
+     "line": 14411,
+     "words": "e fecilo per léttara puramente secondo el testo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The text is dictated prayer and teaching in long sentences. Fiorilli warns that some points stay obscure, with thoughts incompletely expressed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14608,
+     "words": "poter dar luogo a pentimenti"
+    },
+    {
+     "line": 14682,
+     "words": "dei pensieri non compiutamente resi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The closing prayer thanks God for stooping to her need and that of other creatures, who will see themselves mirrored in this teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14313,
+     "words": "alla mia necessitá e de l'altre creature, che dentro ci si"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Fiorilli warns that manuscript copies, and early prints even more, altered the book's words and turns of phrase.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14517,
+     "words": "riprodussero fedelmente il _Libro_; ma nelle une e nelle altre si"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sin, suffering and what can make satisfaction",
+   "ref": "Capitoli III-IV",
+   "lines": [
+    213,
+    409
+   ],
+   "anchor": {
+    "line": 232,
+    "words": "La vera contrizione satisfa a la colpa ed a"
+   },
+   "speaker": "God the Father, in Catherine's dictation",
+   "questions": [
+    "C4.S1",
+    "C4.S7"
+   ],
+   "establishes": "No suffering borne merely as punishment pays for sin; contrition and desire joined to love, through Christ, can satisfy guilt and penalty.",
+   "limit": "Catherine's own theology, voiced as God's answer. It concerns contrition and suffering borne in love, and is not a treatment of indulgences."
+  },
+  {
+   "id": "p2",
+   "label": "Why the bridge joins heaven and earth",
+   "ref": "Capitolo XXII",
+   "lines": [
+    1538,
+    1575
+   ],
+   "anchor": {
+    "line": 1561,
+    "words": "Convennesi dunque unire con l'altezza della natura mia"
+   },
+   "speaker": "God the Father, in Catherine's dictation",
+   "questions": [
+    "C1.S3",
+    "C1.S2"
+   ],
+   "establishes": "Human nature alone could not satisfy for Adam's sin; the divine nature joined to it, so that the Son's sacrifice was accepted and the road rebuilt.",
+   "limit": "One fourteenth-century account of the incarnation and the cross, given in the bridge image."
+  },
+  {
+   "id": "p3",
+   "label": "Christ the bridge: three steps and a shop on it",
+   "ref": "Capitoli XXVI-XXVII",
+   "lines": [
+    1759,
+    1929
+   ],
+   "anchor": {
+    "line": 1774,
+    "words": "Questo ponte, unigenito mio Figliuolo, ha in sé tre scaloni"
+   },
+   "speaker": "God the Father, in Catherine's dictation",
+   "questions": [
+    "C1.S3",
+    "C4.S1"
+   ],
+   "establishes": "Christ crucified is a bridge with three steps (feet, side, mouth) marking the soul's stages; on it the Church gives the Body and Blood to travellers.",
+   "limit": "An allegory for spiritual growth. The stages are her teaching scheme, not a rule every Christian of the time held."
+  },
+  {
+   "id": "p4",
+   "label": "Despair at death and the torments of the lost",
+   "ref": "Capitoli XXXVII-XXXVIII",
+   "lines": [
+    2447,
+    2560
+   ],
+   "anchor": {
+    "line": 2472,
+    "words": "Questo è quello peccato che non è perdonato né di qua né di lá"
+   },
+   "speaker": "God the Father, in Catherine's dictation",
+   "questions": [
+    "C4.S8",
+    "C3.S1"
+   ],
+   "establishes": "The unforgiven sin is final despair that rates one's sin above God's mercy; the lost suffer four chief torments, beginning with loss of God's sight.",
+   "limit": "It speaks of those who die refusing mercy. It should not be read as a statement about any particular person or about despondency in the living."
+  },
+  {
+   "id": "p5",
+   "label": "How to pray, from spoken words to the mind",
+   "ref": "Capitolo LXVI",
+   "lines": [
+    4409,
+    4624
+   ],
+   "anchor": {
+    "line": 4580,
+    "words": "l'orazione perfecta non s'acquista con molte parole"
+   },
+   "speaker": "God the Father, in Catherine's dictation",
+   "questions": [
+    "C7.S3",
+    "C13.S1"
+   ],
+   "establishes": "Spoken prayer should carry the mind with it and give way when God visits; clergy and religious still owe the divine office. It recalls Catherine's struggle with the devil.",
+   "limit": "Advice on prayer in Catherine's book; it assumes set prayers, psalms and Paternosters. It is not a report of how ordinary people prayed."
+  },
+  {
+   "id": "p6",
+   "label": "What the senses cannot see in the sacrament",
+   "ref": "Capitolo CXI",
+   "lines": [
+    8076,
+    8160
+   ],
+   "anchor": {
+    "line": 8101,
+    "words": "tucto Dio e tucto uomo, la natura divina unita con la"
+   },
+   "speaker": "God the Father, in Catherine's dictation",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Sight, touch and taste find only bread, but the soul's eye of faith sees wholly God and wholly man; a vision of Catherine's at Mass is recalled.",
+   "limit": "One visionary's eucharistic teaching, which upholds Christ's full presence. It is devotional, not a scholastic account of how the change happens."
+  },
+  {
+   "id": "p7",
+   "label": "Reverence for priests, even wicked ones",
+   "ref": "Capitoli CXV-CXVI",
+   "lines": [
+    8290,
+    8479
+   ],
+   "anchor": {
+    "line": 8331,
+    "words": "reverenzia e' secolari debbono avere a questi ministri, o buoni o"
+   },
+   "speaker": "God the Father, in Catherine's dictation",
+   "questions": [
+    "C6.S8",
+    "C6.S2",
+    "C14.S6"
+   ],
+   "establishes": "Sacraments keep their power whatever the minister's sins; correcting clergy belongs to \"Christ on earth\", the pope, and not to secular lords, and attacking them offends God.",
+   "limit": "Written in defence of clerical authority. Read with the later chapters, which denounce wicked ministers harshly.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p8",
+   "label": "God denounces greedy and dissolute clergy",
+   "ref": "Capitolo CXXI",
+   "lines": [
+    8970,
+    9084
+   ],
+   "anchor": {
+    "line": 9007,
+    "words": "hanno abandonata la cura de l'anime"
+   },
+   "speaker": "God the Father, in Catherine's dictation",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Bad ministers neglect souls, take from the poor, sell grace and spend church goods on luxury and prostitutes; their office will not spare them punishment.",
+   "limit": "A reforming indictment in sweeping terms, not evidence about any named priest or how many behaved so. It still forbids others to punish them.",
+   "read_with": "p7"
+  }
+ ]
+}

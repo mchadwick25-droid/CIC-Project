@@ -1,0 +1,14 @@
+{"file":"robinson-john_works-v2_ashton1851.txt","sha256":"777e5be4cd58b3b029f6c9954de0608e41aa683b7b53990628ccce33c65988db","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":214773,"covered":0.965,"families":{"chapter":{"n":4,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":12196,"ok":true},"section":{"n":5,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":3197,"ok":true}},"contents_lines":[[367,369],[372,580],[376,595],[378,388],[392,403],[2200,2288],[2926,3108],[3256,3306],[5074,5092],[5920,5976],[6019,7705],[11628,11751],[11769,12548],[12919,13039],[20602,20684],[20858,20862],[22676,22709],[23477,23958]]},"sections":[
+["contents",1,"CONTENTS.",364,603,1326,1,"a547c18cd100"],
+["preface",1,"PREFACE.",606,784,1516,1,"ef1a3d122678"],
+["introduction",1,"INTRODUCTION.",787,1119,2651,1,"110a6a71d93f"],
+["chapter1",1,"CHAPTER I. / MU. nERNAUDS COUNSELS DEBATED.",1122,2626,12196,0,"5904e9ad4fff"],
+["chapter1/section1",2,"SECT. I. FIRST CLASS OF COINSFLS.-",1216,1482,2060,0,"16e28faf86e4"],
+["chapter1/section2",2,"SECT. II. SECOND CLASS OF COUNSELS.*",1484,2011,4334,0,"0371ef975d57"],
+["chapter1/section3",2,"SECT. III. ON SCEUPULOSITY OF CONSCIENCE.",2013,2626,5012,0,"fc5236dbed17"],
+["chapter2",1,"CHAPTER II. / MR. BERN'.UU)\"S DISSU.^IONS AGAINST SErAR.\\J:iON CONSIUEULD.",2629,3966,10708,0,"0f110dc9ccda"],
+["chapter3",1,"CHAPTER III. / MR. BERNARD 'S REASONS AGAINST SEPARATION DISCUSSED.",3969,23453,169003,0,"b3619bcfeae2"],
+["chapter3/section1",2,"SECT. I. ON ALLEGED DISCLAIMING OF FELLOWSHIP WITH / OTHER CHRISTIANS.",3980,4185,1714,0,"7cb469e9b36c"],
+["chapter3/section2",2,"SECT. II. ON ALLEGED EVILS OF THE SYSTEM.",4187,23453,167233,4,"c536abaf8097"],
+["chapter4",1,"CHAPTER IV. / THE ministers' TOSITIONS EXAMINED.",23456,25280,15341,0,"957f729f0fcd"]
+]}

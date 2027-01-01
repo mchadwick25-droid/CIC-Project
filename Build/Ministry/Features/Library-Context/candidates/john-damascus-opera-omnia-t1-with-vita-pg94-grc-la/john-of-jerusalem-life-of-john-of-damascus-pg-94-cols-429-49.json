@@ -1,0 +1,353 @@
+{
+ "schema_version": 1,
+ "work_key": "john-damascus-opera-omnia-t1-with-vita-pg94-grc-la/john-of-jerusalem-life-of-john-of-damascus-pg-94-cols-429-49",
+ "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+ "title": "Life of John of Damascus, ascribed to John, patriarch of Jerusalem (PG 94, cols. 429-490)",
+ "row_ids": [
+  "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860--john-of-jerusalem-life-of-john-of-damascus-pg-94-cols-429"
+ ],
+ "work_lines": [
+  30184,
+  35600
+ ],
+ "in_brief": "A saint's life of John of Damascus under the name of John, patriarch of Jerusalem, in Greek and Latin. It praises him against the attack on images and tells miracle stories, including a restored hand. The author drew on an earlier Arabic account.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading ascribes the Life to John, patriarch of Jerusalem, and at its end the author tells John of Damascus that they share a name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30222,
+     "words": "A JOANNE PATRIARCHA HIEROSOLYMITANO CONSCRIPTA"
+    },
+    {
+     "line": 35581,
+     "words": "qui unum tecum no"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor reads the author as showing that he lived after John's death, and rejects identifying him with the patriarch John IV who condemned Leo the Isaurian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30255,
+     "words": "obitu saneti Joannis Damasceni vixisse"
+    },
+    {
+     "line": 30275,
+     "words": "Joannes ille IV, qui Leonem Isaurum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A notice from Fabricius in the same volume calls the author John of Jerusalem, a writer prominent after the middle of the tenth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 621,
+     "words": "post medium swculi decimi clarus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The editor seems to point to a later patriarch John, of whom John Scylitzes tells. The scan is broken here, so his exact conclusion cannot be read.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30303,
+     "words": "illi patriarche Hierosolymitano"
+    },
+    {
+     "line": 30304,
+     "words": "Joannes Scylitzes Curopalates narrat"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The author says he took up an earlier account that another writer had set down, as well as he could, in a simple style in Arabic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35580,
+     "words": "stylo delinearat, lingua ac litteris Arabicis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says love for John drove him to the work, and he believes John's own prompting did too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35584,
+     "words": "men sortitus sum, amore tui compulsus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a saint's life in numbered chapters, with a miraculous healing, an appearance of the Virgin in a dream, and a closing address to the saint.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32813,
+     "words": "Miraculum agnoscit barbarus"
+    },
+    {
+     "line": 33933,
+     "words": "Senem per insomnium monet Deipara"
+    },
+    {
+     "line": 35574,
+     "words": "Mini velim o ter beate vir, ignoscas"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It praises John as a great and shining champion of the Church in the days when Leo the Isaurian was throwing down images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30390,
+     "words": "magnus et inclytus Joannes"
+    },
+    {
+     "line": 30406,
+     "words": "imagines deturbaret"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The Life is printed in Greek with a Latin translation, and draws on an earlier account in Arabic. The scan's Greek is often garbled.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc, lat"
+    },
+    {
+     "line": 8,
+     "words": "the Greek often garbled"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Migne's 1860 volume prints it at columns 429-490 with the editor's notes, which say they will point out and correct its faults.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "cols. 429-490"
+    },
+    {
+     "line": 30312,
+     "words": "nzvis laborare mihi ridetur"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Fabricius notice calls the story of John's restored hand hardly credible, and suggests the author drew it from Arabic writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 619,
+     "words": "commentarios de illa, Arabice"
+    },
+    {
+     "line": 620,
+     "words": "fabulam illam parum credibilem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "After the Life the editor adds a different narrative found in a Latin manuscript, which he argues from its phrasing was first written in Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35612,
+     "words": "narrationem alteram subjicio"
+    },
+    {
+     "line": 35629,
+     "words": "Regio Latino 3966 reperi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The Life says John wrote letters defending images. The editor identifies them with the orations on images that survive under John's name.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 32238,
+     "words": "epistolicas orationes pro venera"
+    },
+    {
+     "line": 32073,
+     "words": "Utinam epistol"
+    },
+    {
+     "line": 32075,
+     "words": "e tribus orationibus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "From one passage the editor concludes that the author came later than Stephen the Byzantine, who published a Life of Stephen the Younger forty-two years after that saint's death.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 35502,
+     "words": "recentiorem esse Stephano"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the Life's opening, lines 30218-30460, and its ending, lines 35557-35600, in the Latin column"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A captive monk teaches John and his adopted brother",
+   "ref": "Life, VII-XII",
+   "lines": [
+    30980,
+    31665
+   ],
+   "anchor": {
+    "line": 31343,
+    "words": "ad Saracenorum principem cucurrit"
+   },
+   "speaker": "The hagiographer",
+   "questions": [
+    "C8.S7",
+    "C12.S3"
+   ],
+   "establishes": "John's father obtains the captive monk Cosmas from the Saracen ruler, and Cosmas teaches John, and an orphan from Jerusalem whom the father had adopted, philosophy, sciences and theology.",
+   "limit": "An admiring account written after John's death. It shows one household as the writer pictured it, not ordinary schooling."
+  },
+  {
+   "id": "p2",
+   "label": "Leo's attack on images and a forged letter",
+   "ref": "Life, XIV-XVI",
+   "lines": [
+    31886,
+    32483
+   ],
+   "anchor": {
+    "line": 32464,
+    "words": "ad Saracenorum,qui Damascum"
+   },
+   "speaker": "The hagiographer, quoting letters he gives to Leo",
+   "questions": [
+    "C6.S7",
+    "C2.S8"
+   ],
+   "establishes": "John writes to defend the images; Leo has a letter forged in John's hand and sends it to the ruler of Damascus to accuse him of treason.",
+   "limit": "The letter's wording is the story's own. The editor's notes are mixed into these columns and are not the hagiographer's."
+  },
+  {
+   "id": "p3",
+   "label": "The hand cut off and restored",
+   "ref": "Life, XVII-XX",
+   "lines": [
+    32484,
+    32872
+   ],
+   "anchor": {
+    "line": 32564,
+    "words": "igitur illi dextera est"
+   },
+   "speaker": "The hagiographer",
+   "questions": [
+    "C13.S3",
+    "C7.S7"
+   ],
+   "establishes": "The ruler cuts off John's right hand; John prays before an image of the Mother of God, the hand is restored, and the ruler acknowledges a miracle.",
+   "limit": "A miracle story. The volume's own Fabricius notice calls it hardly credible."
+  },
+  {
+   "id": "p4",
+   "label": "Giving up office and goods for Saint Sabas",
+   "ref": "Life, XXI-XXIII",
+   "lines": [
+    32873,
+    33157
+   ],
+   "anchor": {
+    "line": 33025,
+    "words": "quos libertate donavit"
+   },
+   "speaker": "The hagiographer",
+   "questions": [
+    "C10.S4",
+    "C8.S3"
+   ],
+   "establishes": "John divides his goods among the poor, captives, slaves he frees, relatives and churches, keeps only necessary clothes, and enters the lavra of Saint Sabas.",
+   "limit": "An ideal of renunciation told of one wealthy official. It does not show how common such giving or freeing was."
+  },
+  {
+   "id": "p5",
+   "label": "The forbidden funeral hymn and John's penance",
+   "ref": "Life, XXVII-XXXII",
+   "lines": [
+    33510,
+    34030
+   ],
+   "anchor": {
+    "line": 33532,
+    "words": "Flectitur demum his sermonibus Joannes"
+   },
+   "speaker": "The hagiographer",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Against his elder's order John writes a funeral hymn for a monk grieving his brother, is put out, accepts a humbling task, and after the elder's dream of the Virgin may write.",
+   "limit": "A monastic lesson in obedience. The hymn's use in the author's own day is his report."
+  }
+ ]
+}

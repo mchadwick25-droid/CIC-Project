@@ -1,0 +1,477 @@
+{
+ "schema_version": 1,
+ "work_key": "hutterite-brethren-geschichts-buecher-oesterreich/die-geschichts-b-cher-der-wiedert-ufer-in-oesterreich-ungarn",
+ "file": "hutterite-brethren_geschichts-buecher-oesterreich-ungarn-deu_beck1883.txt",
+ "title": "The history books of the Anabaptists in Austria-Hungary (Hutterite chronicles, ed. Beck)",
+ "row_ids": [
+  "hutterite-brethren_geschichts-buecher-oesterreich-ungarn-deu_beck1883--die-geschichts-buecher-der-wiedertaeufer-in-oesterreich-ungarn"
+ ],
+ "work_lines": [
+  135,
+  36964
+ ],
+ "in_brief": "Chronicles of the Hutterite Brethren, arranged by year from many manuscripts and edited in German by Josef Beck in 1883. They mix narrative, martyr accounts, letters and statements of faith, mostly from the inside. Beck shortened some texts, and some late entries come from officials or a Catholic priest.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Beck assembled the text from many manuscript chronicles of the Brethren. He says their compilers drew on the community's archive, above all a community history book now lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1011,
+     "words": "DIE  QUELLEN,"
+    },
+    {
+     "line": 1829,
+     "words": "Hauptquelle,  dem  Hausarchive  der  Gemeinde,  vor  Allem  aber  aus"
+    },
+    {
+     "line": 1830,
+     "words": "dem  leider  verloren  gegangenen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "One manuscript Beck describes names Caspar Braitmichel, or Schneider, as the one who put together its account of events.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1230,
+     "words": "Caspar  Braitmichel  oder  Sehneider"
+    },
+    {
+     "line": 1231,
+     "words": "gestellt,  vnd  yetz  wider,  daz"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Beck's edition was printed in Vienna in 1883. The manuscripts differ in date and reach; one, with 1615 stamped on its binding, runs from 1524 to 1639.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "WIEN,  1883."
+    },
+    {
+     "line": 1017,
+     "words": "Der  Cod.  A.,  das  ,Resch'sche  Chronikl*  genannt,  eine  Hand-"
+    },
+    {
+     "line": 1024,
+     "words": "und  reicht  bis  zum  Jahre  1G39."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The yearly entries run from the Reformation beginnings to 1797, with one last entry for 1855 about the colony in Russia. They include Johannes Mayer's own account of his baptism in 1722.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3193,
+     "words": "Anno  1519,  da  ting  nemlich  an  zu  leeren"
+    },
+    {
+     "line": 32162,
+     "words": "Anno  1722  bin  ich,  Johannes  Mayer,"
+    },
+    {
+     "line": 36310,
+     "words": "Dto. 12. Nov. 1797."
+    },
+    {
+     "line": 36318,
+     "words": "Den 15. März ist Jakob Walter, Ältester"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a community chronicle arranged by years, mixing narrative, martyr accounts, letters and confessions of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10975,
+     "words": "Im  Jar  1546  sein  4  Brüeder,5  nemlich  der  Hanns"
+    },
+    {
+     "line": 11184,
+     "words": "An  die  Märherischen  Herren  yesanndt"
+    },
+    {
+     "line": 4778,
+     "words": "Zum  ersten:  so  merkhent  von  dem  tauff:"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Beck says he ordered the reports by year and source, took the fullest or best manuscript as base, and inserted no word of his own into the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1847,
+     "words": "im  Texte  selbst  aber  nicht  ein  Jota  des  eigenen"
+    },
+    {
+     "line": 1856,
+     "words": "und  beste  dem  Texte  zu  Grunde  gelegt,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Beck left out what he judged superfluous or offensive additions and edifying reflections without historical interest, and partly corrected spelling and punctuation. So this is not a full transcript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1877,
+     "words": "von  überflüssigen  oder  anstössigen  Zusätzen"
+    },
+    {
+     "line": 1892,
+     "words": "Orthographie  dort,  wo  sie  in  einer  plumpen,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The chronicle is in the Brethren's own German. Beck says he did not try to make their spelling uniform or modern.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1894,
+     "words": "Gleichförmigkeit  darin  herzustellen"
+    },
+    {
+     "line": 1896,
+     "words": "brüder in  modernem  Gewände  auftreten  zu  lassen;"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Ambrosy Resch's preface asks brothers and well-meaning readers to correct the little book where they can, on the witness of the brethren, and writes also for those who come after.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2845,
+     "words": "An  den  Leser!"
+    },
+    {
+     "line": 2902,
+     "words": "auff  daz  vnsere  nachkömling"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Resch says some brothers asked him to share what had happened in the community since 1524; he wished God praised and forerunners remembered and followed in faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2857,
+     "words": "daz  mich  etliche"
+    },
+    {
+     "line": 2864,
+     "words": "Nachdem  ich  dasselbig  aus  der  fromen  Brüeder"
+    },
+    {
+     "line": 2909,
+     "words": "vnserer  vorgenger  zum  besten  gedenken,"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Some late entries are official decrees or notes by Father Heinrich, a Catholic missionary priest, so not every entry speaks in the Brethren's voice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36265,
+     "words": "Statth.  Erlass  vom  18./7.  1785:"
+    },
+    {
+     "line": 36277,
+     "words": "(P.  Heinrichs  Adnot.)"
+    },
+    {
+     "line": 36311,
+     "words": "P. Josef Heinrich ,k. k. Missionars'"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The chroniclers write from inside. They say Christ's kingdom passed from people to people until it reached them, unworthy Germans, in the last times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3106,
+     "words": "Also  ist  das  Reich  Christy  von"
+    },
+    {
+     "line": 3112,
+     "words": "würdige  Teutschen,  in  disen  Letzten  Zeiten"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Beck lists the manuscripts he used, held among other places in libraries at Pressburg and Gran and by private owners such as a citizen of Sabatisch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1020,
+     "words": "capitels  zu  Pressburg  Sig.  Nr.  213"
+    },
+    {
+     "line": 1261,
+     "words": "des  Bürgers  Johann  Müller  in  Sabatisch,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The appendix texts, among them the seven articles of 1527 from Schlatten am Randen (the file header calls them the Schleitheim articles) and the 1545 account to the Moravian lords, are printed abridged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4774,
+     "words": "des  hochw.  PreMbnrger  Domeapitels \n\n(gekürzt)."
+    },
+    {
+     "line": 11184,
+     "words": "im  Jar  I54Ö. \n\n(Gekürzt.)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Beck, a dated witness, calls Anabaptism a church of enthusiasts yet describes the Moravian Brethren as the moderate, morally serious party, set apart from Münster's followers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "Diese  Schwärmer  sind  es  nun,"
+    },
+    {
+     "line": 297,
+     "words": "energisch  gegen  jede  Gemeinschaft  mit  den"
+    },
+    {
+     "line": 405,
+     "words": "den Kern der gemässigten, sittlich ernsten Partei"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan has scattered character errors, so wording, names and numbers should be checked against page images before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "quotations need checking against the page images"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "caution",
+   "statement": "Beck leaves out the chronicles' church history from 314 to 1519, saying it is mostly an extract from Sebastian Franck's printed Chronica.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3078,
+     "words": "grösstentheils mit einem Auszuge aus Sebastian"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the chronicles were written: Beck's preface on the sources, lines 1011-1425, and the opening of the chronicle, lines 3000-3200"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the true church passed down to the Brethren",
+   "ref": "Opening book, before the German beginnings",
+   "lines": [
+    3060,
+    3200
+   ],
+   "anchor": {
+    "line": 3106,
+    "words": "Also  ist  das  Reich  Christy  von"
+   },
+   "speaker": "The Hutterite chroniclers",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "After the apostles the church was often squeezed almost out of sight yet never wholly rooted out; it wandered from people to people, reaching Germans after only the Picards or Waldensians kept a gleam.",
+   "limit": "The Brethren's own account of their place in history, not an independent history of the church."
+  },
+  {
+   "id": "p2",
+   "label": "The first adult baptisms in Switzerland",
+   "ref": "Book I, Zurich, 1525",
+   "lines": [
+    3355,
+    3462
+   ],
+   "anchor": {
+    "line": 3414,
+    "words": "zu  banden  war,  ist  einer"
+   },
+   "speaker": "The Hutterite chroniclers",
+   "questions": [
+    "C7.S1",
+    "C6.S9"
+   ],
+   "establishes": "Learned men examine scripture; with no appointed minister, one kneels and asks to be baptised, the others follow, and Zwingli opposes them and moves the authorities to imprison them.",
+   "limit": "A later community's memory of its beginnings, in its own favour. Beck's footnotes identify the first baptised."
+  },
+  {
+   "id": "p3",
+   "label": "Goods laid down on a spread cloak",
+   "ref": "Leaving Nikolsburg, 1528",
+   "lines": [
+    6448,
+    6535
+   ],
+   "anchor": {
+    "line": 6510,
+    "words": "Zu  der  Zeit  haben  disse  Männer  einen  Mantel  vor  dem"
+   },
+   "speaker": "The Hutterite chroniclers",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Stewards are appointed; they spread a cloak and each person lays down what he has, willingly, for the needy, after the teaching of prophets and apostles.",
+   "limit": "The founding scene as the community told it, for one group on the road."
+  },
+  {
+   "id": "p4",
+   "label": "The seven articles agreed at Schlatten",
+   "ref": "Appendix A, 1527",
+   "lines": [
+    4768,
+    4956
+   ],
+   "anchor": {
+    "line": 4778,
+    "words": "Zum  ersten:  so  merkhent  von  dem  tauff:"
+   },
+   "speaker": "The gathering at Schlatten am Randen, as printed from a Pressburg manuscript",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C9.S4"
+   ],
+   "establishes": "They rule on baptism of repentant believers only, the ban before the breaking of bread, separation, shepherds, the sword and magistracy, and oaths.",
+   "limit": "Abridged by Beck, from one manuscript, and printed as an appendix. Beck's preface calls it an agreement of Swiss and Swabian Anabaptists, so it is not a Hutterite composition."
+  },
+  {
+   "id": "p5",
+   "label": "The Brethren explain themselves to the Moravian lords",
+   "ref": "Appendix B, 1545",
+   "lines": [
+    11182,
+    11404
+   ],
+   "anchor": {
+    "line": 11251,
+    "words": "Der  Obrigkait  wegen  vnd  ires  gehorsams  halber,"
+   },
+   "speaker": "The Brethren, addressing the lords of Moravia",
+   "questions": [
+    "C9.S3",
+    "C10.S3"
+   ],
+   "establishes": "They accept rulers as God's order and pay lawful taxes and dues but refuse war taxes and executioner's money, reject likeness to Münster, and defend their life in community.",
+   "limit": "A petition under threat of expulsion, abridged; it puts their case to those deciding their fate."
+  },
+  {
+   "id": "p6",
+   "label": "Four brethren tried and beheaded at Vienna",
+   "ref": "Year 1546",
+   "lines": [
+    10975,
+    11100
+   ],
+   "anchor": {
+    "line": 11096,
+    "words": "Also  hat  man  sy  alle  4  enthaubt  vnd  mit  dem  schwert"
+   },
+   "speaker": "The Hutterite chroniclers",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Seized while travelling with families to the community, four men are questioned repeatedly, hold their faith, sing on the way and are beheaded; the executioner is reluctant.",
+   "limit": "A martyr account written to honour them; its details of speech and mood come from the Brethren's side."
+  },
+  {
+   "id": "p7",
+   "label": "The expulsion from Moravia",
+   "ref": "Year 1622",
+   "lines": [
+    23913,
+    24089
+   ],
+   "anchor": {
+    "line": 24027,
+    "words": "aus  gebot  des  Kaisers  Ferdinand,  durch  Trieb  des  Cardinais"
+   },
+   "speaker": "The Hutterite chroniclers",
+   "questions": [
+    "C9.S5",
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "Cardinal Dietrichstein first lays a heavy levy, then with the emperor's authority drives the Brethren out, most with nearly empty hands; a plea to stay the winter is refused.",
+   "limit": "The expelled community's account; the motives it gives the cardinal are its own view."
+  }
+ ]
+}

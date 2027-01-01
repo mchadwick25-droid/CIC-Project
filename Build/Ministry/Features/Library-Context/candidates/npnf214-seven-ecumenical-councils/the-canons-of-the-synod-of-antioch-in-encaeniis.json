@@ -1,0 +1,439 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canons-of-the-synod-of-antioch-in-encaeniis",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The canons of the Dedication Synod of Antioch (341)",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canons-of-the-synod-of-antioch-in-encaeniis"
+ ],
+ "work_lines": [
+  9290,
+  10466
+ ],
+ "in_brief": "Twenty-five canons, with a covering letter, from a synod of Eastern bishops at Antioch, dated 341 by the editor. They cover Easter, communion, discipline, appeals, bishops and church property. Whether orthodox bishops or opponents of Athanasius made them was disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "date",
+   "statement": "The editor dates the synod to the summer of 341, at the dedication of Antioch's Golden church. He reports, and Hefele rejects, a theory that the canons come from an earlier synod in 332.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9309,
+     "words": "Golden,” which had been begun by his father"
+    },
+    {
+     "line": 9313,
+     "words": "was holden in the summer of the year 341"
+    },
+    {
+     "line": 9364,
+     "words": "These maintain that the canons did not come"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor gives ninety-seven bishops, as Sozomen roughly does; Socrates gives ninety. The editor says all were Eastern, most from the patriarchate of Antioch, and many hostile to Athanasius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9313,
+     "words": "Ninety-seven bishops assembled together"
+    },
+    {
+     "line": 9316,
+     "words": "Not a single Western or Latin bishop was present"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 5907,
+     "words": "ninety bishops from various cities"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 30959,
+     "words": "their bishops were about ninety-seven in number"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The synodal letter addresses fellow ministers in every province and asks them to confirm what was decided.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9409,
+     "words": "to our like-minded and holy fellow Ministers in every Province"
+    },
+    {
+     "line": 9423,
+     "words": "the same things as we; ye, in the concord"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The work is a short synodal letter and twenty-five canons, on matters such as Easter, communion, discipline, appeals, bishops and church property. The editor says the letter is no part of the canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9401,
+     "words": "It really is no part of the canons"
+    },
+    {
+     "line": 9441,
+     "words": "concerning the holy and salutary feast of Easter"
+    },
+    {
+     "line": 9493,
+     "words": "All who enter the church of God"
+    },
+    {
+     "line": 9933,
+     "words": "If any presbyter or deacon"
+    },
+    {
+     "line": 10161,
+     "words": "A bishop shall not be ordained"
+    },
+    {
+     "line": 10419,
+     "words": "Let the bishop have power over"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editor says the synod was held at the dedication of Antioch's great church, begun by Constantine and finished under Constantius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9307,
+     "words": "the fact that the synod was held at"
+    },
+    {
+     "line": 9309,
+     "words": "Golden,” which had been begun by his father"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The canons speak with a synod's authority for order under bishops and metropolitans: clergy and bishops must not act in others' churches uninvited or bypass synods.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9798,
+     "words": "It behoves the bishops in every"
+    },
+    {
+     "line": 9963,
+     "words": "No bishop shall presume to pass"
+    },
+    {
+     "line": 9935,
+     "words": "is his duty to submit his"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Whether these canons came from this council, and from orthodox or Eusebian hands, was disputed. The editor follows Hefele: orthodox and Eusebian bishops likely met together.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9342,
+     "words": "It has been suggested that there really were two Synods"
+    },
+    {
+     "line": 9364,
+     "words": "These maintain that the canons did not come"
+    },
+    {
+     "line": 9375,
+     "words": "Hefele seems to give the true solution"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Canons IV and XII are usually thought aimed at Athanasius, and were later used against John Chrysostom, according to the editor's notes.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9611,
+     "words": "This canon derives its chief interest from the fact"
+    },
+    {
+     "line": 9948,
+     "words": "It is usually supposed that this canon"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Notes here say Canons IV, V, XVI and XVII were read at Chalcedon from a book of canons; the editor's introduction says two were. He adds that three popes approved these canons.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9666,
+     "words": "This canon, together with the preceding was read from"
+    },
+    {
+     "line": 10078,
+     "words": "This, together with the following canon, was recited by"
+    },
+    {
+     "line": 9333,
+     "words": "that two of its"
+    },
+    {
+     "line": 9335,
+     "words": "and that Popes John II., Zacharias, and Leo. IV. all"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The editor finds an evident and intimate connection between these canons and the Apostolic Canons, and gives the parallel under most of them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9461,
+     "words": "The connexion between these canons of Antioch and the"
+    },
+    {
+     "line": 9683,
+     "words": "Compare with this Apostolic Canon XXXI"
+    },
+    {
+     "line": 10448,
+     "words": "Compare with this canon Apostolic Canon number XLI"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Canon I upholds the Nicene decision on Easter. Lay people who obstinately oppose it are excommunicated; clergy who keep the feast at the same time as the Jews are cast out and deposed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9438,
+     "words": "Whosoever shall presume to set aside the decree"
+    },
+    {
+     "line": 9448,
+     "words": "observing Easter [at the same time] with the Jews"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The editor's apparatus speaks of the canons' Greek text and judges the Latin versions against it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10116,
+     "words": "The Roman Correctors note that Dionysius"
+    },
+    {
+     "line": 9984,
+     "words": "and give the Greek text"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Percival's English volume gives a historical introduction, the letter, and each canon with the Ancient Epitome and commentators' notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 410,
+     "words": "Henry R. Percival, M.A.,"
+    },
+    {
+     "line": 9299,
+     "words": "The Canons, with the Ancient Epitome"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor says this synod also set forth creeds to rival that of Nicaea, a difficulty for those who honour its canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9337,
+     "words": "And yet this synod set forth creeds to rival that"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Some Latin versions end by saying thirty bishops signed, against the editor's ninety-seven present. Van Espen finds the clause missing from the Greek and unlikely to be as old as the canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10454,
+     "words": "And thirty bishops"
+    },
+    {
+     "line": 10461,
+     "words": "that this addition is not found in the Greek"
+    },
+    {
+     "line": 9313,
+     "words": "Ninety-seven bishops"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Easter and staying for communion",
+   "ref": "Canons I-II",
+   "lines": [
+    9437,
+    9561
+   ],
+   "anchor": {
+    "line": 9493,
+    "words": "All who enter the church of God"
+   },
+   "speaker": "The synod's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C7.S6",
+    "C7.S2"
+   ],
+   "establishes": "Those who persist against the Nicene Easter rule are excluded. Those who hear scripture but turn from prayer or the Eucharist are cast out until they do penance.",
+   "limit": "Canon II's phrase about disorder is unclear to the editor, and the commentators' explanations are later."
+  },
+  {
+   "id": "p2",
+   "label": "Deposed clergy, rival altars and civil power",
+   "ref": "Canons III-VI",
+   "lines": [
+    9565,
+    9709
+   ],
+   "anchor": {
+    "line": 9646,
+    "words": "despising this own bishop, has separated himself"
+   },
+   "speaker": "The synod's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "A presbyter or deacon who forms a separate assembly and altar, and ignores his bishop's summons, is deposed. If he goes on troubling the church, he is to be corrected by the civil power.",
+   "limit": "These are rules; they do not show how often they were enforced. Van Espen reports Canons IV and V read at Chalcedon in a real case; the editor reports Canon IV used against Chrysostom."
+  },
+  {
+   "id": "p3",
+   "label": "Bishops, metropolitans and country bishops",
+   "ref": "Canons IX-X",
+   "lines": [
+    9797,
+    9891
+   ],
+   "anchor": {
+    "line": 9801,
+    "words": "business come together from every quarter"
+   },
+   "speaker": "The synod's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The metropolitan has precedence in his province and each bishop rules his own district. Chorepiscopi may appoint minor orders but not presbyters or deacons without the city bishop.",
+   "limit": "This synod's ordering of Eastern provinces. Van Espen reports a scholarly dispute over whether chorepiscopi were true bishops, but holds that this synod took them to be so."
+  },
+  {
+   "id": "p4",
+   "label": "Appealing to the Emperor or to a larger synod",
+   "ref": "Canons XI-XII",
+   "lines": [
+    9895,
+    9957
+   ],
+   "anchor": {
+    "line": 9897,
+    "words": "any one whatever of the canon shall presume"
+   },
+   "speaker": "The synod's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Clergy may not go to the Emperor without the consent and letters of the metropolitan and provincial bishops. A deposed man must take his case to a larger synod instead.",
+   "limit": "The canons show what the synod forbade. The note says the Church often failed in this, pointing to the later commentator Balsamon."
+  },
+  {
+   "id": "p5",
+   "label": "How a bishop is appointed and kept",
+   "ref": "Canons XIX-XXIII",
+   "lines": [
+    10160,
+    10366
+   ],
+   "anchor": {
+    "line": 10161,
+    "words": "A bishop shall not be ordained"
+   },
+   "speaker": "The synod's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Bishops are appointed by a synod with the metropolitan; the majority prevails over objectors. Synods meet twice yearly. Bishops may not move see, even if the people compel it, or name successors.",
+   "limit": "One synod's rules for provincial bishops. They show what was required, not how often it was followed. The editor's note on Canon XXIII says later practice seems to have found a way around it."
+  },
+  {
+   "id": "p6",
+   "label": "Church property and the bishop's accounts",
+   "ref": "Canons XXIV-XXV",
+   "lines": [
+    10370,
+    10463
+   ],
+   "anchor": {
+    "line": 10371,
+    "words": "It is right that what belongs to"
+   },
+   "speaker": "The synod's canons, followed by the Ancient Epitome and commentators' notes",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The bishop manages church funds, openly to his clergy. If he spends them privately and puts relatives in charge without the clergy's consent, or is accused of taking church goods, the synod judges.",
+   "limit": "Rules that aim to prevent abuse; they do not show how common it was."
+  }
+ ]
+}

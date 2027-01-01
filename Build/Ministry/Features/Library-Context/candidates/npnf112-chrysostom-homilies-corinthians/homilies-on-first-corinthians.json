@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf112-chrysostom-homilies-corinthians/homilies-on-first-corinthians",
+ "file": "npnf112_chrysostom-homilies-corinthians.xml",
+ "title": "Chrysostom's homilies on First Corinthians",
+ "row_ids": [
+  "npnf112_chrysostom-homilies-corinthians--homilies-on-first-corinthians"
+ ],
+ "work_lines": [
+  567,
+  27066
+ ],
+ "in_brief": "John Chrysostom preaches through First Corinthians, explaining the text and then urging his hearers. The edition's editor places the preaching at Antioch but says the date is not exactly known. The English is an Oxford translation, revised in 1889.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition gives these as homilies of St. John Chrysostom. Its title calls him archbishop of Constantinople, though its editor places this preaching at Antioch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "Homilies of St. John"
+    },
+    {
+     "line": 461,
+     "words": "it is certain that they were delivered at Antioch"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor of the English translation says the date of these homilies is not exactly known.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 460,
+     "words": "The date of these Homilies is not exactly"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Schaff's life of Chrysostom says Flavian ordained him presbyter at Antioch in 386. Homilies preached there as presbyter would then date from 386 or later.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+     "line": 1138,
+     "words": "There he was immediately ordained"
+    },
+    {
+     "line": 461,
+     "words": "it is certain that they were delivered at Antioch"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The preacher himself points to the city: he speaks of practices going on 'in Antioch, where men were first called Christians'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12560,
+     "words": "And all this in Antioch, where men were first called"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preacher addresses a church congregation. He scolds many of the rich for meanness to the poor, and tells his hearers to give alms with their own hands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12589,
+     "words": "For I am greatly ashamed,"
+    },
+    {
+     "line": 12611,
+     "words": "we say not, that thou"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The editor describes the homilies as a mix of exposition and exhortation, following the letter's text and then pressing it on the hearers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 450,
+     "words": "are of that mixed form, between exposition and exhortation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "In his opening Argument, Chrysostom says the devil divided the Corinthian church through self-made leaders, and he calls this tearing apart most harmful of all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 624,
+     "words": "He divides the men."
+    },
+    {
+     "line": 628,
+     "words": "Hence certain men, having made parties of their own"
+    },
+    {
+     "line": 648,
+     "words": "was no small matter, but of all things most pernicious"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He traces the Corinthians' doubt about bodily resurrection, and their divisions, to Greek philosophy and trust in human reasoning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 675,
+     "words": "For indeed all these things were the progeny"
+    },
+    {
+     "line": 682,
+     "words": "their having begun to trust"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The editor treats Greek as Chrysostom's language and warns that much of his style must be lost in translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 415,
+     "words": "quality must vanish in translation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Oxford translation. Its translators, Cornish and Medley, used the Benedictine text, corrected in many places from Savile's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 358,
+     "words": "THE OXFORD TRANSLATION"
+    },
+    {
+     "line": 481,
+     "words": "The Text which has been used in this"
+    },
+    {
+     "line": 485,
+     "words": "Reverend Hubert Kestell Cornish"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The 1889 American editor silently conformed the English to Field's Greek text where needed and amended wording. He marks his own notes in square brackets with his initial.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 532,
+     "words": "editor has made a diligent comparison"
+    },
+    {
+     "line": 545,
+     "words": "Editor’s notes have been enclosed in square brackets"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The English editor suggests Chrysostom may have had Antioch's own split between followers of Paulinus and Meletius in view when treating party spirit. This is offered as a possibility.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "It may be that"
+    },
+    {
+     "line": 468,
+     "words": "state of division, on account of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In the Argument, Chrysostom places at Corinth an event the edition's bracketed note assigns to Ephesus, calling it a lapse of memory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 608,
+     "words": "Corinth put here, by lapse of memory, for Ephesus."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The English wording of Paul's letters here was conformed to the Revised Edition of 1881, except where the Greek text Chrysostom used differed from that of recent editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 548,
+     "words": "The English text of the Epistles has been sedulously"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the preface (lines 374-564), the Argument (588-731) and the opening of Homily I"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Whether the punishment of hell has an end",
+   "ref": "Homily IX, on 1 Cor. 3:12-15",
+   "lines": [
+    5181,
+    5472
+   ],
+   "anchor": {
+    "line": 5197,
+    "words": "first necessity and which all men enquire about"
+   },
+   "speaker": "Chrysostom, preaching; he voices a hearer's objections in order to answer them",
+   "questions": [
+    "C3.S2",
+    "C3.S1",
+    "C3.S4"
+   ],
+   "establishes": "Chrysostom argues that hell's punishment has no end, and reads 'saved, yet so as through fire' as remaining in the fire, not passing into nothing.",
+   "limit": "One preacher's argument and his reading of Paul; it shows that objections were raised to it, not how widely his view was held."
+  },
+  {
+   "id": "p2",
+   "label": "Amulets, mud marks and name lamps for newborns",
+   "ref": "Homily XII, on 1 Cor. 4:6, closing exhortation",
+   "lines": [
+    7335,
+    7425
+   ],
+   "anchor": {
+    "line": 7346,
+    "words": "shall we say about the amulets and the bells"
+   },
+   "speaker": "Chrysostom, preaching against customs in Christian households",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "He attacks lamp-naming, amulets and mud marks against the evil eye on infants, and tells parents to sign the child with the cross instead.",
+   "limit": "A preacher's complaint: it shows he believed such customs were found among his people, not how common they were."
+  },
+  {
+   "id": "p3",
+   "label": "Should a Christian slave seek freedom?",
+   "ref": "Homily XIX, on 1 Cor. 7:21-23",
+   "lines": [
+    10964,
+    11105
+   ],
+   "anchor": {
+    "line": 10989,
+    "words": "thou canst become free, use it rather"
+   },
+   "speaker": "Chrysostom, preaching; he reports and rejects another reading",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He reads Paul as telling slaves to stay so even if offered freedom, says slavery is no harm but even an advantage, calls sin the real slavery, and limits obedience to what pleases God.",
+   "limit": "His own exposition; he says some others read the verse as urging freedom. It is not a slave's voice."
+  },
+  {
+   "id": "p4",
+   "label": "The church's wealth and excuses for not giving",
+   "ref": "Homily XXI, on 1 Cor. 9:1, closing exhortation",
+   "lines": [
+    12596,
+    12706
+   ],
+   "anchor": {
+    "line": 12633,
+    "words": "Let us not then put forward these pretexts"
+   },
+   "speaker": "Chrysostom, preaching; an objector's words are quoted and answered",
+   "questions": [
+    "C10.S6",
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "He answers talk of a church allowance and suspect priests: the church has many dependants, offers its accounts, and each hearer must still give.",
+   "limit": "The preacher's own defence of his church's spending; the suspicions are reported through him, and no accounts are shown here."
+  },
+  {
+   "id": "p5",
+   "label": "The shared meal after communion and its breakdown",
+   "ref": "Homily XXVII, on 1 Cor. 11:17-22",
+   "lines": [
+    15828,
+    16110
+   ],
+   "anchor": {
+    "line": 15841,
+    "words": "after the communion"
+   },
+   "speaker": "Chrysostom, explaining Paul's charge",
+   "questions": [
+    "C7.S2",
+    "C10.S3"
+   ],
+   "establishes": "He says that in Paul's time rich and poor ate together on set days after the Mysteries, the rich bringing food, until factions spoiled the custom.",
+   "limit": "A later preacher's reconstruction of first-century Corinth, hedged in places ('as it should seem'); not independent evidence for it."
+  },
+  {
+   "id": "p6",
+   "label": "Why tongues and other gifts had ceased",
+   "ref": "Homily XXIX, on 1 Cor. 12:1-2",
+   "lines": [
+    16900,
+    16939
+   ],
+   "anchor": {
+    "line": 16906,
+    "words": "facts referred to and by their cessation"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "He calls the passage very obscure because the gifts no longer occur, and describes newly baptized people in Paul's day speaking in various languages.",
+   "limit": "His view of his own time and of the apostolic age; here he puts off explaining why the gifts stopped."
+  },
+  {
+   "id": "p7",
+   "label": "Women keeping silence in church",
+   "ref": "Homily XXXVII, on 1 Cor. 14:34-36",
+   "lines": [
+    22219,
+    22284
+   ],
+   "anchor": {
+    "line": 22268,
+    "words": "Because the woman is in some sort a weaker being"
+   },
+   "speaker": "Chrysostom, expounding Paul",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He supports silence for women in church, even from asking questions, calls women weaker and light-minded, and has husbands teach them at home.",
+   "limit": "A male preacher's teaching; it shows the rule he urged, not what women in his church did or thought."
+  },
+  {
+   "id": "p8",
+   "label": "Mourning, and helping the dead by prayers and alms",
+   "ref": "Homily XLI, on 1 Cor. 15:46, closing exhortation",
+   "lines": [
+    25384,
+    25458
+   ],
+   "anchor": {
+    "line": 25414,
+    "words": "devised, nor do we in vain make mention of the departed"
+   },
+   "speaker": "Chrysostom, preaching; he voices a mourner's words",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "He urges mourners to help a sinful dead person by prayers, alms and offerings, and says the dead are commemorated at the Mysteries.",
+   "limit": "One preacher's teaching and report of his church's rite. The edition's footnote, from Bingham, argues against a purgatory reading; that is the editor's voice."
+  }
+ ]
+}

@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "chronicle-of-seert-histoire-nestorienne-seconde-pa/chronique-de-seert-histoire-nestorienne-ii-2-with-french",
+ "file": "chronicle-of-seert_histoire-nestorienne-seconde-partie-po13-ara-fra_scher1919.txt",
+ "title": "The Chronicle of Seert, second part (II.2): a history of the Church of the East, in Scher's French",
+ "row_ids": [
+  "chronicle-of-seert_histoire-nestorienne-seconde-partie-po13-ara-fra_scher1919--chronicle-of-seert-ii2--voice",
+  "chronicle-of-seert_histoire-nestorienne-seconde-partie-po13-ara-fra_scher1919--chronicle-of-seert-ii2"
+ ],
+ "work_lines": [
+  25306,
+  34726
+ ],
+ "in_brief": "A compiled East Syrian history of rulers, catholicoi, holy men and church quarrels from the late sixth century into early Muslim rule. It copies older writings and documents, at least one of them judged forged. Read it here in a rough scan of Addai Scher's French.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Numbered chapters, XLI to CXII here, mix reigns, lives of catholicoi and holy men, quarrels and documents, from the late sixth century into early Muslim rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25337,
+     "words": "HlSTOIRE DE TlBERE EMPEREUR"
+    },
+    {
+     "line": 29516,
+     "words": "LXXXIIl. HlSTOIRE DES HERETIQUES"
+    },
+    {
+     "line": 32845,
+     "words": "COPIE DU PACTE ET DE l'eDIT"
+    },
+    {
+     "line": 34185,
+     "words": "HlSTOIIiK DE Mvil Em.MEH"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is volume 13 of Patrologia Orientalis (1919), with the French translation by Addai Scher, Chaldean archbishop of Seert, published with Robert Griveau's help.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25313,
+     "words": "PUBLIEE ET TRADUITE PAR"
+    },
+    {
+     "line": 25315,
+     "words": "M^^ ADDAI SCHER (n i.,"
+    },
+    {
+     "line": 25320,
+     "words": "ROBERT GRIVEAU"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The work is in Arabic with Scher's French translation. In the held text only the French is readable, rough and often without accents.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "the Arabic is not recovered"
+    },
+    {
+     "line": 14,
+     "words": "French rough but readable"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The narrator writes from the East Syrian side: Hnana's followers are accursed heretics, and Diodore, Theodore and Nestorius are the shining lights of the Syrian church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29677,
+     "words": "maudils de nuire aux chreticns"
+    },
+    {
+     "line": 30929,
+     "words": "des trois Lumieres"
+    },
+    {
+     "line": 30930,
+     "words": "eclatantes de TEglise Syrienne"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The work cannot have been finished before 878 or 879, since it copies a charter from a register it says was found in the Hijra year 265.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 32850,
+     "words": "Cette copie a ete faite sur un registre"
+    },
+    {
+     "line": 32857,
+     "words": "En 878-879 de notre ere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The compiler draws on earlier writings. For Sabrisho the text cites Peter's life of him, and Scher concludes the compiler also had a second, different biography.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28366,
+     "words": "sup^rieur du couvent de Beith"
+    },
+    {
+     "line": 28372,
+     "words": "ce qui prouve qu'il avait sous les yeux"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "A closing editors' note says the manuscript of this second part that Scher had described was acquired by the Bibliothèque nationale during printing, and collation showed his copy to be exact.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34715,
+     "words": "a ete acquis au cours de rimpression"
+    },
+    {
+     "line": 34716,
+     "words": "demontrc la parfaite"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The surviving text is incomplete: the last chapter, on a Mar Ishoyahb, has only its broken heading, and the translation says the rest is missing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34503,
+     "words": "Lc rcstc itunKjue"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Scher judges the protective charter in Muhammad's name certainly apocryphal, forged by Christians so that Muslims would spare them, and a related edict probably so.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32896,
+     "words": "Ce pacte est certainement apocrypiie"
+    },
+    {
+     "line": 33914,
+     "words": "il est donc probablement aussi apocryphe"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The lives of holy men are full of wonders, such as rain stopped and a river crossed dry. They show how these men were remembered.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27103,
+     "words": "il opera des prodiges et des miracles"
+    },
+    {
+     "line": 27137,
+     "words": "fit sur los eaux lc signe"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "This volume carries the second portion of the Chronicle's second part; its corrections list also refers to a fascicle of the first part, in Patrologia Orientalis 5.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25311,
+     "words": "SECONDE PARTIE (II)"
+    },
+    {
+     "line": 34723,
+     "words": "Prcmiere partie (II)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Scher's notes show the chronicle's figures sometimes differ from other East Syrian writers, for instance over how long Ishoyahb of Gdala was catholicos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34001,
+     "words": "Dix-neuf ans selon 'Amr"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The library's file header calls the work an anonymous Arabic compilation from older East Syrian sources, and reports that scholars date it between the ninth and eleventh centuries.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "anonymous Arabic compilation, dated by scholars"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The editors of one fascicle of the first part say the author summarises different, even contradictory, writers without working them into a new account. They judged that fascicle's facts mostly known from elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10751,
+     "words": "Les  faits  contenus  dans  ce  fascicule",
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt"
+    },
+    {
+     "line": 10753,
+     "words": "lauteur  a  le  merite  de  resumer",
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editors of the first part thought the work a direct or indirect source of the patriarch histories of 'Amr and Sliba, and so of Bar Hebraeus's notices. Agreement among them may not be independent.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10765,
+     "words": "present  ouvrage  est  la  source  mediate",
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the compiler's name: the title pages of this volume, lines 25278-25335, the editors' closing note, lines 34710-34726, and searches of editorial notes for 'notre auteur'"
+  },
+  {
+   "field": "audience",
+   "looked_in": "intended readers: the opening of this part, lines 25306-25400, and its ending, lines 34260-34503"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why it was compiled: the opening of this part, lines 25306-25400, and its ending, lines 34260-34503"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A Persian king has a catholicos chosen, then turns on him",
+   "ref": "Chapter XLII, Ishoyahb of Arzun",
+   "lines": [
+    25381,
+    25576
+   ],
+   "anchor": {
+    "line": 25394,
+    "words": "reveque d'Arzoun fiit consacre catholicos"
+   },
+   "speaker": "The chronicle's narrator",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "With the electors split, King Hormizd orders Ishoyahb consecrated and favours him. Khosrau II later charges him with disloyalty, hears his defence about protecting his flock, and accepts it.",
+   "limit": "One catholicos's story, written down centuries later; the speeches between king and patriarch are the chronicle's telling."
+  },
+  {
+   "id": "p2",
+   "label": "The conversion of an Arab king of Hira",
+   "ref": "Chapter LXV, al-Nu'man",
+   "lines": [
+    27155,
+    27298
+   ],
+   "anchor": {
+    "line": 27157,
+    "words": "adorait les idoles et ofTrait des sacrifices"
+   },
+   "speaker": "The chronicle's narrator, with the words of al-Nu'man",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "Al-Nu'man, tormented, is baptised with Khosrau's leave; Christians the chronicle calls heretics then unsettle him, he is possessed again, and Sabrisho and another holy man drive the demon out.",
+   "limit": "A saint's life told to show Sabrisho's power; it is not a plain record of how the king was converted."
+  },
+  {
+   "id": "p3",
+   "label": "A dying catholicos refuses the king's plea for an excommunicate",
+   "ref": "Chapter LXXI, death of Sabrisho",
+   "lines": [
+    28238,
+    28314
+   ],
+   "anchor": {
+    "line": 28272,
+    "words": "mais je ne desobeirai jamais"
+   },
+   "speaker": "Sabrisho and the king's messenger, as the chronicle tells it",
+   "questions": [],
+   "establishes": "Khosrau asks Sabrisho to release the royal physician from anathema. Sabrisho blesses the physician's remedies but refuses absolution, even hours from death.",
+   "limit": "An admiring account of one patriarch's firmness.",
+   "read_with": "Chapter LXIX, from line 28089: the physician had been excommunicated for taking a second wife."
+  },
+  {
+   "id": "p4",
+   "label": "The quarrel over Hnana is taken before the king",
+   "ref": "Chapter LXXXIII",
+   "lines": [
+    29516,
+    29607
+   ],
+   "anchor": {
+    "line": 29524,
+    "words": "Kosrau, qui entendit parler de cela"
+   },
+   "speaker": "The chronicle's narrator, hostile to Hnana",
+   "questions": [
+    "C6.S5",
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "With no catholicos, Khosrau orders the two parties to debate. One side writes out its doctrine for him, and gathered fathers anathematise Hnana and ban his books.",
+   "limit": "Told wholly by Hnana's opponents; his own case is not given in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "A patriarch shares the altar with the Roman emperor and is accused",
+   "ref": "Chapter XCIII, Ishoyahb of Gdala",
+   "lines": [
+    30772,
+    30982
+   ],
+   "anchor": {
+    "line": 30804,
+    "words": "Is6'yahb exauga la demande de Boran"
+   },
+   "speaker": "The chronicle's narrator, with words given to Heraclius, Ishoyahb and an accuser",
+   "questions": [
+    "C6.S8",
+    "C1.S2"
+   ],
+   "establishes": "Sent by Queen Boran, Ishoyahb explains why his church says Mary bore Christ, God and man, celebrates for Heraclius, and at home is attacked for leaving out revered names.",
+   "limit": "A later account of a disputed act; both the defence and the charges come through the chronicle's telling.",
+   "read_with": "Chapter XCIV, the letters of Barsauma of Susa, from line 30984."
+  },
+  {
+   "id": "p6",
+   "label": "Promises to Christians in a charter under Muhammad's name",
+   "ref": "Chapter CIII, the edict",
+   "lines": [
+    33397,
+    33458
+   ],
+   "anchor": {
+    "line": 33397,
+    "words": "Aucun chretion no sera fait musulman par force"
+   },
+   "speaker": "A document given in Muhammad's name",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "The text promises no forced conversion, protection for Christians, consent for marriage to Christian women, freedom of belief for Christian wives and help repairing churches.",
+   "limit": "Scher treats these documents as forgeries. They show what Christians wished to claim, not what Muhammad granted. The full text also sets poll tax and duties for Christians.",
+   "read_with": "The charter's heading at line 32845, Scher's notes at lines 32896 and 33913, and the tax and duties at lines 33346 and 33490."
+  },
+  {
+   "id": "p7",
+   "label": "Heraclius and his bishops weigh who the Arabs are",
+   "ref": "Chapter CVI, Heraclius",
+   "lines": [
+    34032,
+    34091
+   ],
+   "anchor": {
+    "line": 34035,
+    "words": "rassenii)la tous !es"
+   },
+   "speaker": "Heraclius and bishops of Syria, as the chronicle reports them",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Heraclius likens this people to evening, neither lit by Christ nor sunk in idolatry. The bishops recall Abraham's blessing of Ishmael and call their rule inevitable. He first orders defence or tribute, then resumes war.",
+   "limit": "Speeches at a Byzantine council, as a later eastern compiler reports them. They show how his church's history remembered the conquest, not the exact words spoken."
+  },
+  {
+   "id": "p8",
+   "label": "A monk turned missionary and metropolitan in plague time",
+   "ref": "Chapter CIX, Sabrisho of Beth Garmai",
+   "lines": [
+    34277,
+    34364
+   ],
+   "anchor": {
+    "line": 34289,
+    "words": "rempire des Arabes"
+   },
+   "speaker": "The chronicle's narrator",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "Stoned by idol-worshipping villagers, he later baptises them and builds a church; he wins monks, priests and students exemption from poll tax, and leads supplications during a plague.",
+   "limit": "A holy man's life with miracle stories. Scher's note reports other witnesses that place the origin of these supplications earlier, under Persian rule."
+  }
+ ]
+}

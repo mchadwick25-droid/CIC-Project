@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/admonition-to-peace-a-reply-to-the-twelve-articles-of-the-pe",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "Luther's Admonition to Peace, his reply to the peasants' Twelve Articles (1525)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--admonition-to-peace"
+ ],
+ "work_lines": [
+  9566,
+  11798
+ ],
+ "in_brief": "Luther's 1525 reply to the Twelve Articles of the Swabian peasants, which this volume prints before it. He blames the lords' oppression for the unrest, tells the peasants that Christians may not take up the sword, and urges both sides to settle by agreement.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Luther writes the reply in his own name; the Contents give the translation to C. M. Jacobs. The Twelve Articles printed before it are the peasants' text, not Luther's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "Translation of the Admonition (C M. Jacobs)"
+    },
+    {
+     "line": 9893,
+     "words": "The fundamental and true chief articles of all the peasants"
+    },
+    {
+     "line": 11587,
+     "words": "Now when this reaches you, do not cry out at me"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Luther answers twelve articles of grievance printed by peasants banded together in Swabia, whose twelfth article offers to accept correction from Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10312,
+     "words": "The peasants who have now banded together in Swabia"
+    },
+    {
+     "line": 10317,
+     "words": "the twelfth article,^ they offer to accept instruction gladly"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Luther says the peasants named and called on him in a second document. Jacobs says it is not certain which document this was.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10330,
+     "words": "one whom they mention and call upon by"
+    },
+    {
+     "line": 9780,
+     "words": "We do not know for certain what that document was"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The reply speaks in turn to the princes and lords, to the peasants, and then to both together, whom he counsels to settle by agreement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10394,
+     "words": "TO THE PRINCES AND LORDS"
+    },
+    {
+     "line": 10669,
+     "words": "TO THE PEASANTS"
+    },
+    {
+     "line": 11598,
+     "words": "ADMONITION TO BOTH RULERS AND PEASANTS"
+    },
+    {
+     "line": 11758,
+     "words": "It would, therefore, be my faithful counsel to choose from"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Jacobs says the Articles were in print before March 19, 1525, and that on April 16 Melanchthon wrote of Luther's purpose to reply to them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9722,
+     "words": "They appeared in print before March 19th"
+    },
+    {
+     "line": 9735,
+     "words": "Just when the Articles may have come to Luther"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Jacobs says the reply was published early in May 1525, when the Peasants' War was already in full sway, so it failed of its intended effect.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11815,
+     "words": "to Peace was published early in May"
+    },
+    {
+     "line": 9839,
+     "words": "Admonition failed of its intended effect was due to the rapidity"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a published exhortation, which Luther calls his instruction, given in a friendly and Christian spirit and argued from Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10332,
+     "words": "and confidence in openly publishing my instruction"
+    },
+    {
+     "line": 11588,
+     "words": "First read and see my arguments from Scripture"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Luther holds that the rulers are to blame for the unrest, yet that the peasants may not use force or claim the name of Christian for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10396,
+     "words": "We have no one on earth to thank for this mischievous"
+    },
+    {
+     "line": 11145,
+     "words": "Therefore I say again, however good"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "On game, wood, services and dues he declines to judge, leaving them to lawyers as not fitting for an evangelist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11568,
+     "words": "The other articles, about freedom of game"
+    },
+    {
+     "line": 11570,
+     "words": "these I leave to the lawyers"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Luther blames radical preachers he calls murder-prophets, who he says have worked among the people for more than three years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10506,
+     "words": "But the murder-prophets"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "On serfdom Luther refers readers to a book by his friend Urban Regius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11549,
+     "words": "On this subject my friend Urban Regius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Jacobs says the authorship of the Twelve Articles will probably never be solved; Schappeler, Lotzer, Hubmaier or a disciple of Hubmaier have been proposed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9724,
+     "words": "Their authorship presents a problem"
+    },
+    {
+     "line": 9729,
+     "words": "the basis of extensive research, Wilhelm Stolze"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Jacobs gives the German title of the work, Ermahnung zum Frieden auf die zwaelf Artikel der Bauernschaft in Schwaben.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9760,
+     "words": "of tho peasants’ grievances is Ermahnung zum Frieden auf"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The English follows Clemen's text; the appended Twelve Articles are based on Kidd's translation, compared with Boehmer's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9880,
+     "words": "Tlie translation follows the text of Qemen"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan, so page headings and marginal notes break into sentences and some words are misread.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Raw djvu OCR with this header prepended"
+    },
+    {
+     "line": 9,
+     "words": "The OCR is readable with occasional misreadings"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Jacobs says Luther began writing the reply on a journey into Thuringia, itself a centre of discontent; how far what he saw there influenced him remains uncertain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9739,
+     "words": "writing this reply was begun during a journey which took Luther into"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The peasants' Twelve Articles",
+   "ref": "Twelve Articles",
+   "lines": [
+    9891,
+    10283
+   ],
+   "anchor": {
+    "line": 9957,
+    "words": "First, It is our humble petition and request"
+   },
+   "speaker": "The peasants (unsigned manifesto)",
+   "questions": [
+    "C6.S1",
+    "C8.S3",
+    "C10.S2"
+   ],
+   "establishes": "The peasants ask to choose pastors, pay a grain tithe for pastor and poor, end serfdom, ease burdens, and offer to yield to Scripture.",
+   "limit": "The peasants' own case in an appended translation; unsigned. It is the text Luther answers."
+  },
+  {
+   "id": "p2",
+   "label": "The lords are to blame",
+   "ref": "To the princes and lords",
+   "lines": [
+    10394,
+    10564
+   ],
+   "anchor": {
+    "line": 10396,
+    "words": "We have no one on earth to thank for this mischievous"
+   },
+   "speaker": "Luther, to the princes and lords",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Luther lays the unrest on lords and on bishops, priests and monks who oppose the gospel and fleece subjects, and urges kindness first.",
+   "limit": "His charge and counsel in the heat of 1525; it does not endorse the revolt."
+  },
+  {
+   "id": "p3",
+   "label": "No ruler should stop teaching or believing",
+   "ref": "First remarks on the articles",
+   "lines": [
+    10566,
+    10667
+   ],
+   "anchor": {
+    "line": 10647,
+    "words": "and this no ruler"
+   },
+   "speaker": "Luther, to the princes and lords",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He calls the article on preaching and the grievances over dues fair, and says rulers may not prevent anyone teaching or believing what he pleases, gospel or lies, but may prevent teaching of sedition.",
+   "limit": "A brief remark in one 1525 treatise; it does not show how he or Lutheran rulers later treated dissenters."
+  },
+  {
+   "id": "p4",
+   "label": "None may judge his own cause",
+   "ref": "To the peasants",
+   "lines": [
+    10724,
+    10960
+   ],
+   "anchor": {
+    "line": 10809,
+    "words": "world, which says that no one may be judge in his own cause"
+   },
+   "speaker": "Luther, to the peasants",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He argues from Romans 13, natural law and Scripture that rebellion makes the peasants their own judges and takes the rulers' God-given authority.",
+   "limit": "An argument against armed revolt, joined with an admission that the rulers do wrong."
+  },
+  {
+   "id": "p5",
+   "label": "Christian law is suffering, not the sword",
+   "ref": "To the peasants: the law of Christ",
+   "lines": [
+    10962,
+    11204
+   ],
+   "anchor": {
+    "line": 11033,
+    "words": "cross, cross ! This"
+   },
+   "speaker": "Luther, to the peasants",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Citing Christ's words and example, he says Christians do not take up the sword or avenge themselves, but suffer and pray.",
+   "limit": "His reading of what the gospel asks of Christians; he allows that others may claim natural rights."
+  },
+  {
+   "id": "p6",
+   "label": "The gospel cannot be held back; flee",
+   "ref": "To the peasants",
+   "lines": [
+    11384,
+    11472
+   ],
+   "anchor": {
+    "line": 11422,
+    "words": "It is true, indeed, that the rulers may suppress the Gospel"
+   },
+   "speaker": "Luther, to the peasants",
+   "questions": [],
+   "establishes": "Luther says a lord may suppress preaching in a place, but believers should move elsewhere for it, not seize the town.",
+   "limit": "Advice about rulers who suppress preaching; it assumes people are able to leave."
+  },
+  {
+   "id": "p7",
+   "label": "Pastors, tithes and serfs",
+   "ref": "On the first three articles",
+   "lines": [
+    11474,
+    11550
+   ],
+   "anchor": {
+    "line": 11534,
+    "words": "made all men fre e"
+   },
+   "speaker": "Luther, to the peasants",
+   "questions": [
+    "C6.S1",
+    "C8.S3"
+   ],
+   "establishes": "He allows choosing a pastor under conditions, calls the tithe claim theft, and rejects ending serfdom in the name of Christian liberty.",
+   "limit": "Luther's answer to these peasants; it is not the only view of its time, and the articles give the other side."
+  },
+  {
+   "id": "p8",
+   "label": "Both sides are wrong; settle by agreement",
+   "ref": "Admonition to both",
+   "lines": [
+    11598,
+    11798
+   ],
+   "anchor": {
+    "line": 11758,
+    "words": "It would, therefore, be my faithful counsel to choose from"
+   },
+   "speaker": "Luther, to both parties",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He tells both sides they are wrong and that those who die fighting are lost, and proposes chosen counts, lords and councilmen to settle matters by human law and agreement.",
+   "limit": "A proposal made to both sides; the text shows the counsel, not whether anyone took it."
+  }
+ ]
+}

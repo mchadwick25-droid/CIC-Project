@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "work_key": "annales-regum-iyasu-ii-et-iyoas-versio-fra-guidi19/annals-of-iyo-as-french-guidi-1912",
+ "file": "annales-regum-iyasu-ii-et-iyoas_versio-fra_guidi1912.txt",
+ "title": "Annals of King Iyo'as, in Guidi's French (1912)",
+ "row_ids": [
+  "annales-regum-iyasu-ii-et-iyoas_versio-fra_guidi1912--annals-of-iyoas-french-guidi-1912"
+ ],
+ "work_lines": [
+  10569,
+  15378
+ ],
+ "in_brief": "An Ethiopian royal chronicle of King Iyo'as and Queen Walatta Giyorgis, read in Guidi's French of 1912. It runs from the mourning for Iyasu II to the king's deposition and death. It records a dispute about Christ's anointing and gives much room to Ras Mikael. Manuscripts differ, and the held scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A royal chronicle, arranged by years and chapters, recording audiences, appointments, deaths, campaigns and church disputes under King Iyo'as and Queen Walatta Giyorgis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10569,
+     "words": "HISTOIRE DU ROL DES ROIS 1IYO"
+    },
+    {
+     "line": 10870,
+     "words": "CHAPITRE 11. Lan 7245 depuis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Guidi says nothing is known to him about the author. He finds these annals of Iyo'as especially ill-ordered, often mixed with the history of Ras Mikael.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 356,
+     "words": "De horum annalium auctore nihil compertum halbeo"
+    },
+    {
+     "line": 357,
+     "words": "neque hi ubilue bene ordinati esse Yidentur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Guidi thinks one author may have written both this history and that of Iyasu II, unless certain closing words belong to a copyist.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 360,
+     "words": "non spectant ad ubrarium, utramque historiam"
+    },
+    {
+     "line": 15375,
+     "words": "avons termine l'histoire de notre roi lyasu IL"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The history opens with mourning for Iyasu II. Guidi's footnote gives that reign as 1730 to 1755, so the narrative starts about 1755.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10573,
+     "words": "Le matin du vendredi, les dignitaires"
+    },
+    {
+     "line": 14879,
+     "words": "1IYasu 11 (1730-1755)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "It was still being written or finished after Yohannes was made king in Iyo'as's place, since the writer says he will record Yohannes's history.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15368,
+     "words": "duant a son histoire, nous 1 ecrirons"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Opening its account of Ras Mikael's exploits, the writer says he records them because God works wonders in Mikael's days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13923,
+     "words": "Nous ecrivons 1 histoire des exploits du ras"
+    },
+    {
+     "line": 13924,
+     "words": "Dieu opere en ses jours les choses admirables"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The chronicle praises Ras Mikael very highly, calling him a refuge of the oppressed, food for the hungry and a chastisement of the proud.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12753,
+     "words": "C'est ce dagazmat"
+    },
+    {
+     "line": 12755,
+     "words": "nourriture des aifamés"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Walatta Giyorgis, who holds audiences beside the boy king Iyo'as, is Mentewwab, also called Berhan Mogasa. She is the mother of the dead king Iyasu II.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1233,
+     "words": "Mentewwab, dont le nom de regne est Berhan Mogasa"
+    },
+    {
+     "line": 13292,
+     "words": "notte reine Walatta (rHiyorgis, dont le nom de regne etait"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Guidi lists five manuscripts and used four. He says only the Oxford copy and one d'Abbadie copy give the whole text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 349,
+     "words": "Si bostremum exceperis, omnes hos"
+    },
+    {
+     "line": 350,
+     "words": "libros in usum editionis meae contulii"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "For part of the dispute about Christ's anointing, two manuscripts give a different account favouring Yabbo Barya; Guidi prints it in a footnote, mixed into the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12468,
+     "words": "Voici la traduction Qu morceau due A"
+    },
+    {
+     "line": 12470,
+     "words": "L'euvre de Yabbo Barya"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The French reports that the deposed king was strangled, but a parenthesis gives manuscript O's reading that he fell slightly ill. He died soon after.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15370,
+     "words": "stant reste dans la maison royale, fut étrangle"
+    },
+    {
+     "line": 15373,
+     "words": "tomba legerement maladle"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "What follows the closing formula is not about Iyo'as: it is an account of Iyasu II's nineteenth year from another manuscript, which Guidi adds at the end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 368,
+     "words": "In codice q::xbbadie 1058, casu neseio duo"
+    },
+    {
+     "line": 372,
+     "words": "aditamenti mstar., edlere Yisuim est"
+    },
+    {
+     "line": 15423,
+     "words": "NOus commencons le livre de 1 histoire"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The French translates a Ge'ez work; Guidi's Ge'ez edition, with its own heading for King Iyo'as, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11295,
+     "words": "ታሪክ ፡ ዘንጉሠ ፡ ነገሥት ፡ ኢዮአስ",
+     "file": "annales-regum-iyasu-ii-et-iyoas_textus-gez_guidi1910.txt"
+    },
+    {
+     "line": 290,
+     "words": "INTERPRETATUS EST TONATIUS GUID"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Guidi's 1912 French version in the series Corpus Scriptorum Christianorum Orientalium, Scriptores Aethiopici.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 233,
+     "words": "RCRIPTORES AETHIOPICI"
+    },
+    {
+     "line": 302,
+     "words": "HARRASSOWIT# MDCCCCXIL."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan text with regular misreadings, such as 'dui' for 'qui'. Year numbers are unsafe: the eighth year reads 7259 and the ninth 7250. Check against the printed page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "de demain, dui du neant a cree les anges"
+    },
+    {
+     "line": 12310,
+     "words": "7259 depuis la creation du monde, la Sms"
+    },
+    {
+     "line": 12349,
+     "words": "7250 depuis la creation du monde, 1a 9swe"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The passage opening Ras Mikael's exploits prays that he may live until he has had enough of life, so it reads as written in his lifetime.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13933,
+     "words": "il Vivre Jusdu au Jour ou"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "editor's Latin note, lines 340-375, the opening of the history, lines 10569-10900, and the Ras Mikael openings at lines 12722 and 13920"
+  },
+  {
+   "field": "place",
+   "looked_in": "editor's Latin note, lines 340-375, and the opening and closing pages of the history"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mourning for Iyasu II and the crowning of Iyo'as",
+   "ref": "History of Iyo'as, ch. I",
+   "lines": [
+    10569,
+    10862
+   ],
+   "anchor": {
+    "line": 10777,
+    "words": "Le metropolite abuna Yohannes dit"
+   },
+   "speaker": "The chronicler, quoting the metropolitan and others",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Describes a king's mourning with an effigy and laments, then the metropolitan anointing and crowning the boy king, gifts of gold to churches, and a funeral commemoration.",
+   "limit": "Court ceremony for royalty, favouring the throne; not ordinary burial or worship. The scan is rough."
+  },
+  {
+   "id": "p2",
+   "label": "A letter about anointing divides Gondar",
+   "ref": "History of Iyo'as (Qebat dispute)",
+   "lines": [
+    12346,
+    12579
+   ],
+   "anchor": {
+    "line": 12362,
+    "words": "Aifirmer due le Verbe s'est uni a la chair"
+   },
+   "speaker": "The chronicler, quoting the letter, clergy, queen and herald",
+   "questions": [
+    "C6.S5",
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "A letter said to be from the patriarch divides the city. The rulers refuse a council without the metropolitan; anathemas and violence follow. A proclamation expels Yabbo Barya's party and threatens death for one teaching.",
+   "limit": "One chronicle account; footnotes with a rival manuscript version are mixed into these lines. Read the printed page before saying who held which view."
+  },
+  {
+   "id": "p3",
+   "label": "Praise of Mikael and his march from Adwa",
+   "ref": "History of Dagazmac Mikael",
+   "lines": [
+    12722,
+    12842
+   ],
+   "anchor": {
+    "line": 12753,
+    "words": "C'est ce dagazmat"
+   },
+   "speaker": "The chronicler, quoting the royal message and Mikael",
+   "questions": [],
+   "establishes": "The text praises a Tigre lord in scriptural language, with his army and huge provisions. Told by the king and queen to halt, he goes on, but swears not to overstep the king's order.",
+   "limit": "Panegyric, with round and very large figures that should not be taken as counts. The march continues beyond these lines."
+  },
+  {
+   "id": "p4",
+   "label": "Ras Mikael deposes Iyo'as, and the king dies",
+   "ref": "History of Iyo'as, closing",
+   "lines": [
+    15322,
+    15378
+   ],
+   "anchor": {
+    "line": 15369,
+    "words": "Le roi, qui avait ete"
+   },
+   "speaker": "The chronicler, quoting Mikael and his counsellors",
+   "questions": [],
+   "establishes": "After victory Mikael's circle argue about the king, fetch Yohannes from Wahni to replace him, and Iyo'as dies; the manuscripts differ on how.",
+   "limit": "The chronicle's account, with a variant reading on the death. It does not settle whether he was killed."
+  }
+ ]
+}

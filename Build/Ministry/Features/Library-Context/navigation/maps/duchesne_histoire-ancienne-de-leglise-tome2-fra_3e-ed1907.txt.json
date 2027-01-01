@@ -1,0 +1,22 @@
+{"file":"duchesne_histoire-ancienne-de-leglise-tome2-fra_3e-ed1907.txt","sha256":"1ec7eb9634467b4e9e5aee7fe7ea3d93722b4f28b86a1983e8a3176fc5b094f4","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":178258,"covered":0.981,"families":{"chapter":{"n":17,"missing":0,"resets":0,"quality":0.87,"clean":0.94,"median_words":10091,"ok":true}},"contents_lines":[[2630,2674],[24464,24693],[24493,24693]]},"sections":[
+["preface",1,"AVANT-PROPOS",72,313,1494,1,"6804950aab02"],
+["chapter1",1,"CHAPITEE I.",316,2303,14366,0,"f2cde9b35023"],
+["chapter2",1,"CHAPITRE n.",2306,3601,9199,2,"4b97b1f8d902"],
+["chapter3",1,"CHAPITRE III.",3604,4842,8841,0,"97124a02fb05"],
+["chapter4",1,"CHAPITEE IV.",4845,6099,8924,0,"f075dc38ec5f"],
+["chapter5",1,"CHAPITRE V.",6102,7364,9474,0,"41151d453f5c"],
+["chapter6",1,"CHAPITRE VI.",7367,9331,14155,0,"60c831f43ed9"],
+["chapter7",1,"CHAPITEE VII.",9334,10287,6973,0,"5676cc5d89ff"],
+["chapter8",1,"CHAPITRE VIII.",10290,11755,10822,0,"8077b385fd78"],
+["chapter9",1,"CHAPITEE IX.",11758,12592,6101,0,"bd977d9c2683"],
+["chapter10",1,"CHAPITEE X.",12595,14032,10433,0,"047233311ff9"],
+["chapter11",1,"CHAPITRE XI.",14035,15525,10591,0,"1d6bdf28353b"],
+["chapter12",1,"CHAPITEE XII.",15528,16531,7256,0,"94399bba2fea"],
+["chapter13",1,"CHAPITRE XIII.",16534,17903,10077,0,"f590c4cfd6a6"],
+["chapter14",1,"CHAPITRE XIV.",17906,19264,10105,0,"e6f50ab3bf0e"],
+["chapter15",1,"CHAPITEE XV.",19267,20825,11294,0,"b80b7b8b0b6f"],
+["chapter16",1,"CHAPITRE XVI.",20828,23053,15946,0,"ea795a1d32bc"],
+["chapter17",1,"CHAPITRE XVII.",23056,24483,10248,0,"13084f498458"],
+["contents",1,"TABLE DES MATIERES",24486,24759,1804,1,"eab89b378c37"],
+["errata",1,"ERRATA.",24762,24807,89,1,"b1ccdfaf98af"]
+]}

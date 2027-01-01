@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "balan-monumenta-reformationis-lutheranae-1521-1525/aleander-s-letters-from-the-diet-of-worms-1521-balan",
+ "file": "balan_monumenta-reformationis-lutheranae-1521-1525-lat-ita_1884.txt",
+ "title": "Aleander's letters to the papal Vice-Chancellor about Luther and the Diet of Worms, 1521 (Balan)",
+ "row_ids": [
+  "balan_monumenta-reformationis-lutheranae-1521-1525-lat-ita_1884--aleander-s-letters-from-the-diet-of-worms-1521-balan"
+ ],
+ "work_lines": [
+  2450,
+  16831
+ ],
+ "in_brief": "Reports from the papal envoy Jerome Aleander to the Vice-Chancellor of the Roman Church, mostly in Italian, during the Diet of Worms and after. They show the struggle to condemn Luther from the side working against him, in sharp and hostile words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are headed Aleander to the Vice-Chancellor. A papal letter printed here names Jerome Aleander as the Pope's notary and envoy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2450,
+     "words": "Aleander  Vicecancellario."
+    },
+    {
+     "line": 5107,
+     "words": "Carraciola,  et  Hieronimus  Aleander  notarii  et  Nuntii  nostri"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The receiver is the Vice-Chancellor of the Roman Church. Balan identifies him as Cardinal Julius de Medici, later Pope Clement VII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1217,
+     "words": "nalis  de  Medicis  tunc  Vicecancellarius  Romanae  Ecclesiae"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Balan dates the letters from about 12 January to 13 October 1521, some only as probable. Wrede (1896) dates the first to 14 December 1520.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2454,
+     "words": "(Fortasse   12.  J&nuar  1521,)"
+    },
+    {
+     "line": 16716,
+     "words": "(13.  Octobris"
+    },
+    {
+     "file": "deutsche-reichstagsakten_juengere-reihe-bd-2-reichstag-zu-worms-1521-deu-lat-fra_wrede1896.txt",
+     "line": 49683,
+     "words": "Dies  ist  das  richtige  Datum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Aleander reports on his mission against Luther, including burning his books and seeking an imperial mandate against them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2475,
+     "words": "trombetto  la  condemnatione  de  tali  libri  et  invitato  il  populo"
+    },
+    {
+     "line": 2536,
+     "words": "presente  instavanio  per  haver  un  mandato"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are dispatches from an envoy to Rome, reporting events, conversations and requests. Replies from the Vice-Chancellor are printed among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2458,
+     "words": "A  di  XI.  di  questo  recepi  le  di  tre"
+    },
+    {
+     "line": 2844,
+     "words": "Vicecancellarius  Aleandro."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer is Luther's opponent. He calls Luther \"the great heresiarch\" and a madman, and calls Luther's secret supporters rogues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10398,
+     "words": "chel  grande  heresiarcha  facea"
+    },
+    {
+     "line": 10560,
+     "words": "El  pazzo  era  intrato  ridendo"
+    },
+    {
+     "line": 2482,
+     "words": "gli  ribaldi  occulti  lutherani"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The letters are largely in Italian, with Latin phrases and some Latin letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2458,
+     "words": "A  di  XI.  di  questo  recepi"
+    },
+    {
+     "line": 4617,
+     "words": "Aleander  Joanni  Eckio."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Balan says he copied the letters from Aleander's own collection, corrected in Aleander's hand where the scribe was careless, in the Vatican archives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "Kt  primo  quidem  litteras  Aleandri  ex  ipsius  collectione"
+    },
+    {
+     "line": 266,
+     "words": "pontificiis  tabulariis  asservata"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Balan says most of Aleander's letters lacked dates. The replies sent to him let Balan restore them, very often without doubt, sometimes only as highly probable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "andri  chronologico  ordine  destitutae"
+    },
+    {
+     "line": 288,
+     "words": "harum  auxilio  notas  ipsas  restituere"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Balan's preface takes Rome's side: he says greed, and German greed more than Roman, not love of religion, bred the hatred of Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1168,
+     "words": "Non  religionis  amor  sed  avaritia"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan repeats some pages, so a few letters appear twice, and its figures and dates are often garbled. Check dates against the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2925,
+     "words": "Aleander  Vicecancellario."
+    },
+    {
+     "line": 2640,
+     "words": "(Circiter   14.  Januar.    1428.1"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Aleander says he wrote the articles put to Luther, though they were not put forward in the envoys' name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10506,
+     "words": "lo  ho  composto  li  articoli"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Balan's collection appeared in 1884. He says Friedrich had earlier printed some of these papers from a Trent manuscript, faultily and incompletely, and that Laemmer's texts were mutilated and wrong in many places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1884"
+    },
+    {
+     "line": 256,
+     "words": "merealur;  edidit  tamen  satis  mendose"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "letter headings and Balan's preface, lines 240-300; headings vary by letter"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Burning Luther's books at Mainz, and pressing for a mandate",
+   "ref": "Letter dated perhaps 12 January 1521 by Balan, 14 December 1520 by Wrede",
+   "lines": [
+    2450,
+    2631
+   ],
+   "anchor": {
+    "line": 2482,
+    "words": "Et  anchorche  gli  ribaldi  occulti  lutherani"
+   },
+   "speaker": "Aleander",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Why the envoy judged book burning useful, and his effort to get an imperial mandate against Luther without his being heard at the Diet.",
+   "limit": "The envoy's own view and strategy. The two held editions disagree on the date."
+  },
+  {
+   "id": "p2",
+   "label": "Advice to calm Germany: complaints over church posts",
+   "ref": "Letter of 6 February 1521",
+   "lines": [
+    4098,
+    4132
+   ],
+   "anchor": {
+    "line": 4104,
+    "words": "Per  obviar  piu  che  si  pote  a  questi  tumulti"
+   },
+   "speaker": "Aleander",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "He advises Rome to revoke every reservation of church posts, above all those that set aside the concordats, because they stir up German anger.",
+   "limit": "Practical advice to Rome on grievances over church posts, not a general judgement on the papacy."
+  },
+  {
+   "id": "p3",
+   "label": "The princes insist Luther be called under safe conduct",
+   "ref": "Letter of 27 February 1521",
+   "lines": [
+    5302,
+    5425
+   ],
+   "anchor": {
+    "line": 5360,
+    "words": "El  Saxone  et  il  Palatino  obstinatissimi"
+   },
+   "speaker": "Aleander",
+   "questions": [
+    "C6.S7",
+    "C6.S5"
+   ],
+   "establishes": "The electors split; the estates ask that Luther be summoned and questioned before any mandate is published.",
+   "limit": "His report of closed debates, coloured by his wish for the mandate at once. The scan is rough in places."
+  },
+  {
+   "id": "p4",
+   "label": "Politics behind the Emperor's caution",
+   "ref": "Letter dated 19 March 1521 by Balan, 8 March by Wrede",
+   "lines": [
+    8366,
+    8455
+   ],
+   "anchor": {
+    "line": 8435,
+    "words": "Fatte  che  '1  Papa  facci  el"
+   },
+   "speaker": "Aleander",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Chievres, who serves the Emperor, tells him the Pope must do his part by the Emperor's affairs.",
+   "limit": "A conversation as Aleander reports it, followed by his own suspicion that the Luther question is being used. The two held editions disagree on the date."
+  },
+  {
+   "id": "p5",
+   "label": "Luther arrives and is first questioned",
+   "ref": "Letters of 16 April and of 17 April 1521 (Balan heads the second 18 April)",
+   "lines": [
+    10390,
+    10596
+   ],
+   "anchor": {
+    "line": 10524,
+    "words": "Lui  li  disse  in  questo  senso"
+   },
+   "speaker": "Aleander",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Luther's entry; the questions whether the books are his and whether he will retract; his request for time.",
+   "limit": "A hostile account. The arrival is told at second hand through one of Aleander's men. The second letter was written on the day of the first hearing, 17 April.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p6",
+   "label": "Luther refuses to retract; the Emperor's answer",
+   "ref": "Letter of 19 April 1521",
+   "lines": [
+    11143,
+    11277
+   ],
+   "anchor": {
+    "line": 11207,
+    "words": "Martino,  se  le  tue  false  opinioni"
+   },
+   "speaker": "Aleander",
+   "questions": [
+    "C6.S3",
+    "C6.S5",
+    "C6.S7",
+    "C5.S1d"
+   ],
+   "establishes": "Luther will not retract unless shown from scripture, says councils have erred; the Emperor then declares his own mind against him.",
+   "limit": "Aleander's account of the hearing and of the official's words, not Luther's own text.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p7",
+   "label": "The Edict signed",
+   "ref": "Letter of 26 May 1521",
+   "lines": [
+    14293,
+    14480
+   ],
+   "anchor": {
+    "line": 14405,
+    "words": "fattosi  apportar  V  editto"
+   },
+   "speaker": "Aleander",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "How the edict was read to the electors present, approved in the name of all, and signed by the Emperor, told by the man who had sought it.",
+   "limit": "Weigh his report of consent: his letter of 25 May says the envoys were shut out of the reading. The electors of Saxony and the Palatinate had left, though he says their deputies were there."
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "schurman-opuscula-lat-spanheim1648/opuscula-hebraea-graeca-latina-gallica-1648-the-dissertatio",
+ "file": "schurman_opuscula-lat_spanheim1648.txt",
+ "title": "Anna Maria van Schurman, Opuscula (1648): the disputation on women's learning and her letters",
+ "row_ids": [
+  "schurman_opuscula-lat_spanheim1648--opuscula-dissertatio-and-epistolae"
+ ],
+ "work_lines": [
+  166,
+  14863
+ ],
+ "in_brief": "Writings of Anna Maria van Schurman printed at Leiden in 1648. A letter on the fixed end of life comes first. A Latin disputation then argues that study befits a Christian woman, within stated limits. Letters follow, including an exchange with the theologian Rivet, who had doubts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gathers Anna Maria van Schurman's Latin and other writings, with a preface by Friedrich Spanheim; it also carries letters written to her by others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "Frid.~ Spakhemzvs"
+    },
+    {
+     "line": 309,
+     "words": "ANNA MARIA A SCHURMAN."
+    },
+    {
+     "line": 3414,
+     "words": "Neminem qui te novit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Spanheim says she did not come before the public of her own accord: others brought her out, and these pieces were wrung from her rather than obtained.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 237,
+     "words": "cum prodirc, nonprodit, fed"
+    },
+    {
+     "line": 241,
+     "words": "hic tibi exhibcntur , extorta illi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Spanheim's preface is dated at Leiden in July 1648, and the title leaf names the Elzevier press at Leiden.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 278,
+     "words": "Idib. luL clo l3c XLViii"
+    },
+    {
+     "line": 145,
+     "words": "Ex Officina Elfcvirioruiiu"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "One piece is a formal disputation on whether study of letters befits a Christian woman, addressed to the theologian Andre Rivet, with definitions, arguments and objections.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1305,
+     "words": "P R O B L E M A"
+    },
+    {
+     "line": 1311,
+     "words": "D.ANDREAM RIVETUM"
+    },
+    {
+     "line": 1317,
+     "words": "Nos affirmativam tueri"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The book opens with a letter to the Dordrecht physician Beverwijck on the end of life. Much of the rest is correspondence, beginning with an exchange between van Schurman and Rivet on women's study.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 303,
+     "words": "D. JOH. BEVEROVICIO"
+    },
+    {
+     "line": 2466,
+     "words": "Aliquot de eodcmProblemate,intcr"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The disputation is addressed to Rivet, and its conclusion urges that parents above all be prompted to have daughters trained in study from childhood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1311,
+     "words": "D.ANDREAM RIVETUM"
+    },
+    {
+     "line": 2453,
+     "words": "parentes primario inftigandos"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Writing to Rivet in January 1632, she says that about a year earlier she had attempted a little book in French, to persuade young women how best to use their leisure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2520,
+     "words": "Annus nunc,aut"
+    },
+    {
+     "line": 2522,
+     "words": "Gallice (quod nempe virginibus qua"
+    },
+    {
+     "line": 2532,
+     "words": "inquo optimam otio noftto frucndi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She argues as a Christian: study should serve God's glory, the woman's salvation and her household, and theology of scripture she treats as fitting all Christians without dispute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1348,
+     "words": "Solam Theologiam"
+    },
+    {
+     "line": 1422,
+     "words": "fcilicetj & animae"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Rivet, who calls her daughter affectionately, praised her talent but did not accept that women in general should take up all these studies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3414,
+     "words": "Neminem qui te novit"
+    },
+    {
+     "line": 3438,
+     "words": "certum eft autorem natura"
+    },
+    {
+     "line": 3748,
+     "words": "mihifiliam' contigijfe ex voto meo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The main prose is Latin; the book also holds letters in French, and Greek and Hebrew appear, which this scan renders badly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11505,
+     "words": "conccdc, Madame, quc jc jugcplus"
+    },
+    {
+     "line": 1317,
+     "words": "Nos affirmativam tueri"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the 1648 Leiden Elzevier printing of the collected works, here read from a machine scan of a copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145,
+     "words": "Ex Officina Elfcvirioruiiu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan reads long s as f and breaks many letters. Do not quote from it without the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1317,
+     "words": "Nos affirmativam tueri"
+    },
+    {
+     "line": 1348,
+     "words": "Solam Theologiam"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Rivet says her long letter arguing for women's study arose from words in an earlier letter of his, where he praised her but thought her course suited few.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3403,
+     "words": "tijjima cjr argumentis denfa. Occajio ti"
+    },
+    {
+     "line": 3408,
+     "words": "faucis aliis proprium exijlimabam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The exchange with Rivet on women's study carries dates: her first letter is of January 1632, and her last reply is of March 1638.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2555,
+     "words": "3cii.IdusJan.Anno cId Id c xxkij"
+    },
+    {
+     "line": 3937,
+     "words": "veneror ac precor. Ultrajedi 1^3 8."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "She tells Rivet he took her in a sense she did not mean, perhaps through her own obscurity: she never claimed women are fitter for study than men, which would not suit modesty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3817,
+     "words": "fcxum vcftrum : adcoquc foeminas"
+    },
+    {
+     "line": 3824,
+     "words": "Tantum vero abeft, ut hoc cum vir"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The printer's closing note asks readers to blame errors in the book on the copyist or the workmen, not on van Schurman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14818,
+     "words": "Mendas, quae in hts Opufcults occur"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the heading and opening of the disputation, lines 1300-1420, for when it was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Spanheim introduces the author",
+   "ref": "Preface to the reader",
+   "lines": [
+    166,
+    278
+   ],
+   "anchor": {
+    "line": 237,
+    "words": "cum prodirc, nonprodit, fed"
+   },
+   "speaker": "Friedrich Spanheim",
+   "questions": [],
+   "establishes": "Spanheim presents her as a marvel of learning and piety, and says others, not her own wish, brought her before the public.",
+   "limit": "A preface praising its author and written to commend the book. It is not independent evidence about her."
+  },
+  {
+   "id": "p2",
+   "label": "The question and its limits",
+   "ref": "Disputation on women's study",
+   "lines": [
+    1304,
+    1540
+   ],
+   "anchor": {
+    "line": 1385,
+    "words": "noftra ingenio faltem mediocri fit"
+   },
+   "speaker": "Anna Maria van Schurman",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "She limits it to women of at least middling ability, with means, time and godly aims. She does not much press practising law, war or public speaking, but would not bar women from the theory.",
+   "limit": "Her own framing of a thesis. The limits narrow it to women with means and leisure.",
+   "read_with": "schurman_learned-maid_1659.txt, the 1659 English of this disputation"
+  },
+  {
+   "id": "p3",
+   "label": "Objections and her conclusion",
+   "ref": "Disputation on women's study, end",
+   "lines": [
+    2195,
+    2465
+   ],
+   "anchor": {
+    "line": 2441,
+    "words": "Unde confedtariu hoc elicimus"
+   },
+   "speaker": "Anna Maria van Schurman, stating objections in order to answer them",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "She answers objections from weaker wit, inclination, lack of schools and narrow callings, then concludes that women, above all those with leisure and means, may and should be encouraged to study.",
+   "limit": "The objections are put so she can refute them; they are not her views. She does grant that women cannot match the most gifted men. The scan is badly broken."
+  },
+  {
+   "id": "p4",
+   "label": "Her long argument to Rivet",
+   "ref": "Letter to Rivet",
+   "lines": [
+    2703,
+    3362
+   ],
+   "anchor": {
+    "line": 2820,
+    "words": "Qjuacftio eft"
+   },
+   "speaker": "Anna Maria van Schurman",
+   "questions": [
+    "C8.S2",
+    "C8.S1"
+   ],
+   "establishes": "She argues that wisdom adorns all humankind, so it should not be rare among women, and that leisure is best spent on learning, including study of nature, history and languages.",
+   "limit": "One side of an argument, in a letter to an older theologian she calls father. Read it with his reply and her answer to it."
+  },
+  {
+   "id": "p5",
+   "label": "Rivet's doubts",
+   "ref": "Rivet's reply",
+   "lines": [
+    3371,
+    3760
+   ],
+   "anchor": {
+    "line": 3438,
+    "words": "certum eft autorem natura"
+   },
+   "speaker": "Andre Rivet",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Rivet says nature formed the sexes for different things, cites the apostle against women teaching, calls learned women rare, and asks where women's colleges would be, while he welcomes her own gifts.",
+   "limit": "Rivet's view, not hers. One theologian's reply to one woman."
+  },
+  {
+   "id": "p6",
+   "label": "Baptized for the dead",
+   "ref": "Letter to Lydius, 1640",
+   "lines": [
+    4052,
+    4299
+   ],
+   "anchor": {
+    "line": 4166,
+    "words": "fatis obvium eft ea pcr me"
+   },
+   "speaker": "Anna Maria van Schurman",
+   "questions": [
+    "C5.S8"
+   ],
+   "establishes": "Asked about 1 Corinthians 15:29, she reads being baptized as a figure for heavy affliction, borne for the church by those who preach.",
+   "limit": "Her own reading, offered with hesitation to a correspondent. Greek and Hebrew in the scan are damaged."
+  },
+  {
+   "id": "p7",
+   "label": "She answers Rivet's doubts",
+   "ref": "Letter to Rivet, March 1638",
+   "lines": [
+    3764,
+    3942
+   ],
+   "anchor": {
+    "line": 3786,
+    "words": "mam, quam optimecum votismeis"
+   },
+   "speaker": "Anna Maria van Schurman",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "She says his view agrees in sum with her wishes, denies ranking women above men in fitness for study, and will not approve everything in Gournay's book on the equality of men and women.",
+   "limit": "A courteous reply to a man she honours. It shows how she wished to be understood by him, not how others read her."
+  },
+  {
+   "id": "p8",
+   "label": "Is the end of life fixed?",
+   "ref": "Letter to Beverwijck, 1639",
+   "lines": [
+    302,
+    1290
+   ],
+   "anchor": {
+    "line": 390,
+    "words": "fcribam,haud exiguamc movetve"
+   },
+   "speaker": "Anna Maria van Schurman, quoting many older writers",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "She sides with those who hold that God's unchanging decree fixes each person's end. Human choices, she argues, still act freely under it, medicine keeps its use, and conscience binds everyone to guard their life.",
+   "limit": "Her own opinion, given at a physician's request on a question then in dispute. She names Rivet and Voetius among those on her side."
+  }
+ ]
+}

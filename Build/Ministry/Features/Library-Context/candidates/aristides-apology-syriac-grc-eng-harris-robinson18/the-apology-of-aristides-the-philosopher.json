@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "aristides-apology-syriac-grc-eng-harris-robinson18/the-apology-of-aristides-the-philosopher",
+ "file": "aristides_apology-syriac-grc-eng_harris-robinson1893.txt",
+ "title": "The Apology of Aristides the Philosopher (Syriac form, translated by Harris, 1893)",
+ "row_ids": [
+  "aristides_apology-syriac-grc-eng_harris-robinson1893--the-apology-of-aristides-the-philosopher"
+ ],
+ "work_lines": [
+  2133,
+  2979
+ ],
+ "in_brief": "A defence of Christians addressed to a Roman emperor by Aristides, a philosopher of Athens, here in English from the Syriac. It weighs what different peoples hold about God and describes how Christians live. Its date is disputed, and Robinson judges the Syriac often loose.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The address names the writer as Marcianus Aristides, a philosopher of Athens.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2141,
+     "words": "from Marcianus Aristides, a philosopher of Athens"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The Syriac carries two headings: one says the apology was made before Hadrian; the next addresses Antoninus Pius, with \"To the Emperor\" supplied in brackets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2137,
+     "words": "Again, the apology which Aristides the philosopher made"
+    },
+    {
+     "line": 2140,
+     "words": "[To the Emperor] Caesar Titus Hadrianus Antoninus Augustus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Harris places it in the early years of Antoninus Pius. Robinson, in the same volume, will not accept the Syriac heading against the Armenian and Eusebius, who support Hadrian.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1270,
+     "words": "we have found it difficult"
+    },
+    {
+     "line": 4318,
+     "words": "Mr Harris inclines to accept this second title"
+    },
+    {
+     "line": 4321,
+     "words": "unwilling to accept his testimony"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Harris sees two ways it could have reached Antoninus: Aristides travelled to Rome, or the emperor made an unrecorded eastern visit. He thinks Smyrna at least conceivable.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1211,
+     "words": "Only two solutions seem to present themselves"
+    },
+    {
+     "line": 1272,
+     "words": "it is at least conceivable that it"
+    },
+    {
+     "line": 1274,
+     "words": "during an unrecorded visit of his"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "An address to an emperor that argues from the ordered world to one God, then weighs what four peoples hold about God, ending with Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2146,
+     "words": "amazed at the arrangement of the world"
+    },
+    {
+     "line": 2208,
+     "words": "there are four races of men"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The speaker says he has not written as the Christians' advocate, but firmly believes what he read in their writings. Harris takes him for a Christian who kept the philosopher's manner.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2918,
+     "words": "myself have I brought these things forward nor as their"
+    },
+    {
+     "line": 1560,
+     "words": "Aristides the Philosopher is a Christian who has preserved"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "It ends by asking that those who oppress Christians be silenced and speak the truth, and that those who do not know God receive the Christian teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2967,
+     "words": "Let the tongues of those now be silenced"
+    },
+    {
+     "line": 2973,
+     "words": "approach thereunto who do not know God"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Greek is treated as the original. Harris reports that Robinson found substantially the whole Greek text inside the religious romance Barlaam and Josaphat.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3925,
+     "words": "How far may we claim to have"
+    },
+    {
+     "line": 302,
+     "words": "discovered that substantially the whole of the Greek text was"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This 1893 second edition reprints the first with a few verbal corrections. Harris's English from the Syriac was completely revised by Robinson, with Bensly, after the Greek was found.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "Accordingly the Second Edition is a reprint"
+    },
+    {
+     "line": 406,
+     "words": "The English translation was in the first instance made by"
+    },
+    {
+     "line": 408,
+     "words": "it should undergo a complete revision"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Harris found the Syriac in 1889 in a manuscript at St Catharine's, Mount Sinai, which he refers to the seventh century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 523,
+     "words": "We were so happy as to discover this text"
+    },
+    {
+     "line": 570,
+     "words": "referred to the 7th century"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Robinson judges the Syriac often loose: it drops phrases and adds explanations, sometimes giving a wholly false idea of the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4578,
+     "words": "The Syriac Version is often loose and inaccurate"
+    },
+    {
+     "line": 4581,
+     "words": "wholly false conception of the original"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The Syriac and Armenian count four peoples, the Greek three. Robinson suspects the fourfold scheme is not original.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5195,
+     "words": "The fourfold division of the Syriac and Armenian"
+    },
+    {
+     "line": 5197,
+     "words": "therefore under grave suspicion"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Robinson finds no direct New Testament quotation, though the emperor is referred to a written Gospel and to Christian writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4717,
+     "words": "There are no direct quotations from the"
+    },
+    {
+     "line": 4710,
+     "words": "In the first case a written Gospel is distinctly"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Robinson expects the Greek usually to keep Aristides's actual words. But he thinks the Syriac's long closing section, much shortened in the Greek, is substantially Aristides's own writing.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4584,
+     "words": "We learn then to expect for the remainder of the Apology"
+    },
+    {
+     "line": 5188,
+     "words": "valuable are (a) and (c)"
+    },
+    {
+     "line": 5190,
+     "words": "is substantially the writing of Aristides himself"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Harris suggests Celsus may have read this apology. Robinson answers that the lost Preaching of Peter, on which he argues Aristides drew heavily, would explain most of the likenesses.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1552,
+     "words": "suffice it to say that we have shewn"
+    },
+    {
+     "line": 5690,
+     "words": "now in a position to see that most of the coincidences"
+    },
+    {
+     "line": 4950,
+     "words": "The following investigation will tend to shew that he owes a"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This scan's text layer has damaged spots even in the English, such as \"more seg apy than\" and \"it is not ma that Artemis\"; check the page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2389,
+     "words": "many ways more seg apy than"
+    },
+    {
+     "line": 2596,
+     "words": "it is not ma that Artemis"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "One God who needs nothing",
+   "ref": "ch. I",
+   "lines": [
+    2143,
+    2200
+   ],
+   "anchor": {
+    "line": 2161,
+    "words": "Now I say that God is not begotten, not made"
+   },
+   "speaker": "Aristides",
+   "questions": [
+    "C2.S1",
+    "C2.S2"
+   ],
+   "establishes": "He argues from a moved world to its mover, and describes God as not made, without name or form, without anger, asking no sacrifice.",
+   "limit": "One apologist's philosophical account to an emperor, in the Syriac form; Robinson says the Greek shortens it."
+  },
+  {
+   "id": "p2",
+   "label": "Four peoples, and where Christians begin",
+   "ref": "ch. II",
+   "lines": [
+    2202,
+    2249
+   ],
+   "anchor": {
+    "line": 2224,
+    "words": "The Christians, then, reckon the beginning of their religion"
+   },
+   "speaker": "Aristides",
+   "questions": [
+    "C1.S1",
+    "C1.S2",
+    "C1.S4",
+    "C1.S7",
+    "C11.S1"
+   ],
+   "establishes": "Christians trace their religion to Jesus, called Son of God. The Syriac says God took flesh from a Hebrew virgin; Jesus was pierced by the Jews, died, rose and ascended. A Gospel is cited.",
+   "limit": "A short summary for an outsider. Robinson judges \"God\", as the one who came down, to be the Syriac translator's insertion."
+  },
+  {
+   "id": "p3",
+   "label": "Imitating gods who do wrong",
+   "ref": "ch. VIII",
+   "lines": [
+    2399,
+    2443
+   ],
+   "anchor": {
+    "line": 2433,
+    "words": "hence men have taken occasion to commit adultery"
+   },
+   "speaker": "Aristides",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He says Greeks tell of gods who kill, steal and commit adultery, and that people who believe in them do the same.",
+   "limit": "A Christian polemic against Greek religion, not an account of how its worshippers understood their gods."
+  },
+  {
+   "id": "p4",
+   "label": "What the Jews hold about God",
+   "ref": "ch. XIV",
+   "lines": [
+    2793,
+    2812
+   ],
+   "anchor": {
+    "line": 2799,
+    "words": "nearer to the truth than all the peoples"
+   },
+   "speaker": "Aristides",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He praises Jewish worship of one God and compassion for the poor, but says their observances serve angels rather than God.",
+   "limit": "An outside Christian judgment. Robinson finds the charge of serving angels only in the Syriac, not the Greek, but thinks it authentic because the Preaching of Peter has it too."
+  },
+  {
+   "id": "p5",
+   "label": "How Christians live",
+   "ref": "ch. XV",
+   "lines": [
+    2813,
+    2890
+   ],
+   "anchor": {
+    "line": 2859,
+    "words": "they fast two or three"
+   },
+   "speaker": "Aristides",
+   "questions": [
+    "C10.S4",
+    "C10.S2",
+    "C8.S3",
+    "C7.S3",
+    "C7.S5",
+    "C12.S5",
+    "C4.S2",
+    "C3.S1",
+    "C12.S4"
+   ],
+   "establishes": "He describes chastity, care for widows, orphans and prisoners, fasting for the poor, servants won over and called brothers, burial, prayer, sinless dead infants, and punishment for the wicked.",
+   "limit": "An apologist's ideal portrait of his own side. Robinson's note says \"they comfort\" those who grieve them mistranslates the Greek, which there means \"exhort\"."
+  },
+  {
+   "id": "p6",
+   "label": "Hidden good deeds and a new people",
+   "ref": "ch. XVI",
+   "lines": [
+    2891,
+    2944
+   ],
+   "anchor": {
+    "line": 2901,
+    "words": "But the good deeds which they do"
+   },
+   "speaker": "Aristides",
+   "questions": [
+    "C10.S2",
+    "C7.S3"
+   ],
+   "establishes": "He says Christians hide their gifts, expect their Messiah's promises and are a new people, and that the world stands by their intercession.",
+   "limit": "His claims on behalf of Christians, with an appeal to their writings; no outside check in these lines."
+  },
+  {
+   "id": "p7",
+   "label": "Charges turned back, and prayer for opponents",
+   "ref": "ch. XVII",
+   "lines": [
+    2945,
+    2979
+   ],
+   "anchor": {
+    "line": 2952,
+    "words": "turn the ridicule of their foulness upon the Christians"
+   },
+   "speaker": "Aristides",
+   "questions": [
+    "C9.S1",
+    "C9.S3",
+    "C3.S1"
+   ],
+   "establishes": "He says Greeks throw their own sexual sins at Christians, who endure, pity them and pray for them; he warns of a coming judgment through Jesus.",
+   "limit": "An apologist's answer to accusations; it shows his reply, not how widespread the charges or harassment were."
+  }
+ ]
+}

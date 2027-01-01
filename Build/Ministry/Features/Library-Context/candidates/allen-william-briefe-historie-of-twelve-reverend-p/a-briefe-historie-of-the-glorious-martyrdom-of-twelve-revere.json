@@ -1,0 +1,474 @@
+{
+ "schema_version": 1,
+ "work_key": "allen-william-briefe-historie-of-twelve-reverend-p/a-briefe-historie-of-the-glorious-martyrdom-of-twelve-revere",
+ "file": "allen-william_briefe-historie-of-twelve-reverend-priests_pollen1908.txt",
+ "title": "A Brief History of the Glorious Martyrdom of Twelve Reverend Priests (Campion and companions)",
+ "row_ids": [
+  "allen-william_briefe-historie-of-twelve-reverend-priests_pollen1908--briefe-historie-of-the-glorious-martyrdom"
+ ],
+ "work_lines": [
+  65,
+  7816
+ ],
+ "in_brief": "Pollen's 1908 partial reprint of William Allen's 1582 Catholic account of priests executed in England, including Campion. It draws on eyewitness reports, records death scenes and last words, and argues that the men died for faith, not treason.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Pollen, the 1908 editor, names William Allen as author. He says nobody knew Allen had written it until Allen's letters were published.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "By WILLIAM CARDINAL ALLEN"
+    },
+    {
+     "line": 149,
+     "words": "tory of the composition of the volume"
+    },
+    {
+     "line": 269,
+     "words": "cation of Cardinal Allen's letters, no one knew he had"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Pollen says Allen took over, verbatim or nearly so, the whole of Vallenger's True Report history, apart from its introductory and apologetic paragraphs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 525,
+     "words": "Report, in so far as he faithfully takes over, verbatim, or"
+    },
+    {
+     "line": 526,
+     "words": "nearly so, the whole of Vallenger's history"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Campion's scaffold speech is mostly verbatim from that Report, observed by a Catholic priest present. Its \"I\" in places is his, not Allen's, Pollen notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7713,
+     "words": "The whole of this speech, except for paragraph 3"
+    },
+    {
+     "line": 7715,
+     "words": "a Catholike priest, -which was present thereat"
+    },
+    {
+     "line": 7716,
+     "words": "See 'I myself,' p. 8"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Allen wrote in July 1582 that he must now compose the history. On 3 September 1582 he sent the complete book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 149,
+     "words": "tory of the composition of the volume"
+    },
+    {
+     "line": 153,
+     "words": "I am now constrained to compose"
+    },
+    {
+     "line": 186,
+     "words": "On September 3, 1582, he writes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Allen wrote that it had to be in English first, because his people very much desired it and were sending him information for it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "written in English first, for our people desire this very"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The title page presents twelve priests executed within twelve months for the Catholic faith. A marginal note says three others from earlier years were added by request.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 597,
+     "words": "Martyrdom / of xij Reve"
+    },
+    {
+     "line": 598,
+     "words": "executed, within these twelve monethes / for"
+    },
+    {
+     "line": 6655,
+     "words": "ment only to -writ off foe were desired to add iij others that suffered"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a set of martyr accounts, drawn from those who knew the men and were at their trials and deaths, centred on the death scenes and last words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "the death-scene, as viewed by eyewitnesses"
+    },
+    {
+     "line": 603,
+     "words": "conuersant\\with them in their life"
+    },
+    {
+     "line": 604,
+     "words": "ment and death"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The book writes as a Catholic partisan. It holds that the priests died for the Catholic faith, under a false pretence of treason.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 709,
+     "words": "and constant Priests, upon the first"
+    },
+    {
+     "line": 711,
+     "words": "Lord 1581, were (under pretence of"
+    },
+    {
+     "line": 716,
+     "words": "for the Catholike Faith and religion"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The treason question is disputed inside the book: it reports the indictment for plotting the Queen's death and invasion, and calls the matter forged.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1690,
+     "words": "by this new religion. Well, they forged matter for their"
+    },
+    {
+     "line": 1721,
+     "words": "raigne of our soveraine Lady the Queene"
+    },
+    {
+     "line": 1722,
+     "words": "the parties beyond the seas, they had practised the Queene's"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is English. The reprint keeps the original printer's spelling; Pollen supplemented punctuation, sometimes restored Allen's spelling of \"one\" and \"all\", and did most paragraphing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 584,
+     "words": "In editing I have followed the generally approved"
+    },
+    {
+     "line": 586,
+     "words": "the defective punctuation"
+    },
+    {
+     "line": 590,
+     "words": "reverted to Allen's own spelling"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This reprint is partial: Pollen omitted Campion's Latin letter, Latin verses, Allen's long controversial Introduction and the martyrs' examinations. He added verses and Italian engravings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 609,
+     "words": "I have omitted Cam"
+    },
+    {
+     "line": 616,
+     "words": "verses at p. 92"
+    },
+    {
+     "line": 617,
+     "words": "Also the long Introduction"
+    },
+    {
+     "line": 619,
+     "words": "examinations of the Martyrs"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Pollen says Italian and Latin versions appeared in 1583. Later translations from the Latin enlarged the book, and Allen's own words dropped from view.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "late the book into Latin"
+    },
+    {
+     "line": 236,
+     "words": "undertaken, so Father Persons tells us"
+    },
+    {
+     "line": 237,
+     "words": "was published in September, 1583"
+    },
+    {
+     "line": 243,
+     "words": "thing to enlarge the book and bring it up to date"
+    },
+    {
+     "line": 277,
+     "words": "author's own words have vanished from view"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Allen wrote in 1583 that Catholics would not allow detailed descriptions of persons to be published, for fear of betrayal. Pollen says much was therefore passed over in silence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "is slow to continue his work on the martyrs"
+    },
+    {
+     "line": 200,
+     "words": "culty in publishing all that we have written"
+    },
+    {
+     "line": 205,
+     "words": "betrayed by these indications"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "Pollen added the verses on Campion from the True Report. He thinks Henry Walpole probably wrote the first set but says the authorship is not certain.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 517,
+     "words": "here reproduced were printed by Stephen Vallenger"
+    },
+    {
+     "line": 533,
+     "words": "As to their author or authors we have no absolute certainty"
+    },
+    {
+     "line": 539,
+     "words": "but there seems good reason for believing the first"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Pollen says that, so far as he knows, every copy but one of the original has perished. He reprints from that copy, in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "unknown. Every copy but one, so far as I"
+    },
+    {
+     "line": 53,
+     "words": "Reprinted from the (probably unique) Copy in the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Pollen's introduction, file lines 65-626, and the title page as he quotes it, lines 595-605"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Campion on the scaffold",
+   "ref": "Chap. I, the execution, 1 December 1581",
+   "lines": [
+    704,
+    997
+   ],
+   "anchor": {
+    "line": 771,
+    "words": "Spectaculum faffi sumus Deo"
+   },
+   "speaker": "Narrator from Vallenger's Report, quoting Campion and officials",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "Campion denies treason, says that if his religion is counted treason he must grant it, gives no answer on the Pope's bull against the Queen, refuses joint prayer with a minister, and prays for Elizabeth.",
+   "limit": "A Catholic eyewitness account taken into Allen's book. The opening paragraph and narrator's comments are partisan; officials' words come through that account. Marginal notes interrupt the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Campion's report of his mission",
+   "ref": "Chap. I, letter to his General",
+   "lines": [
+    1980,
+    2176
+   ],
+   "anchor": {
+    "line": 2049,
+    "words": "I ride about some peece of the countrey every day"
+   },
+   "speaker": "Edmund Campion, in a letter to his superior",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C12.S6"
+   ],
+   "establishes": "A priest's working day in hiding: riding, hearing confessions, Mass and sermons, changes of dress and name, and expectation of arrest.",
+   "limit": "One missionary's own hopeful report to his superior, given here in English. His claims about numbers and popular support are his own.",
+   "read_with": "Pollen's note on the omitted Latin at file line 7738"
+  },
+  {
+   "id": "p3",
+   "label": "Racking and disputations in the Tower",
+   "ref": "Chap. I, imprisonment",
+   "lines": [
+    1455,
+    1642
+   ],
+   "anchor": {
+    "line": 1471,
+    "words": "racked, to wring out of him by intolerable torments"
+   },
+   "speaker": "The book's narrator",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The book's account of Campion's racking, the questions put to him, the rumours spread against him, and the disputations held with him.",
+   "limit": "A Catholic narrator's account, sharply hostile to the examiners and Protestant disputers. Their words and motives come only through him here."
+  },
+  {
+   "id": "p4",
+   "label": "Briant on comfort under torture",
+   "ref": "Chap. III, epistle to the Fathers of the Society",
+   "lines": [
+    3676,
+    3832
+   ],
+   "anchor": {
+    "line": 3726,
+    "words": "replenished, and filled up with a kinde of supernatural swete"
+   },
+   "speaker": "Alexander Briant, writing from prison",
+   "questions": [
+    "C9.S2",
+    "C7.S3"
+   ],
+   "establishes": "Briant describes prayer on the rosary, a vow to enter the Society of Jesus, and feeling almost no pain by the end of the racking; he leaves open whether it was miraculous.",
+   "limit": "One prisoner's own testimony, printed by partisans. Pollen made up the bracketed opening from a longer prologue that Allen had left out."
+  },
+  {
+   "id": "p5",
+   "label": "Kirby on the Pope and the Queen",
+   "ref": "Chap. VIII, on the scaffold",
+   "lines": [
+    4790,
+    5038
+   ],
+   "anchor": {
+    "line": 4972,
+    "words": "Who answered that to deny the Pope's authoritie was a"
+   },
+   "speaker": "Narrator, quoting Kirby, ministers and sheriff",
+   "questions": [
+    "C6.S2",
+    "C9.S3"
+   ],
+   "establishes": "Kirby calls the Pope's power to depose princes a question schools may dispute, offers the Queen a subject's duty, and refuses to deny the Pope's authority to save his life.",
+   "limit": "One priest's answers under pressure, as recorded by a narrator who says the speeches were intricate and given from memory."
+  },
+  {
+   "id": "p6",
+   "label": "Nelson's last days and death",
+   "ref": "Chap. XIII, Nelson's martyrdom, 1578",
+   "lines": [
+    7182,
+    7423
+   ],
+   "anchor": {
+    "line": 7194,
+    "words": "dye, came of this, that the Thursday before his arraign"
+   },
+   "speaker": "The book's narrator, quoting Nelson",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Before trial Nelson confesses and receives the Sacrament. At execution he says he dies in the Catholic Church's unity, forgives his enemies, and at last asks forgiveness if he offended the Queen.",
+   "limit": "A Catholic account of one man's death; the narrator notes one reported last saying he did not hear himself."
+  },
+  {
+   "id": "p7",
+   "label": "Verses on Campion's death",
+   "ref": "Verses added from the True Report",
+   "lines": [
+    2180,
+    2534
+   ],
+   "anchor": {
+    "line": 2319,
+    "words": "England looke up, thy soyle is stained with blood"
+   },
+   "speaker": "Verse writer, probably Henry Walpole in Pollen's view",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Verses praise Campion's mission and patience and say that martyrs' blood is seed that will take root in England.",
+   "limit": "Devotional and polemical poetry, not an eyewitness report. Its authorship is uncertain."
+  }
+ ]
+}

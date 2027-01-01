@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf202-socrates-sozomen-ecclesiastical-histories/the-ecclesiastical-history-of-socrates-scholasticus",
+ "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+ "title": "The Church History of Socrates Scholasticus",
+ "row_ids": [
+  "npnf202_socrates-sozomen-ecclesiastical-histories--the-ecclesiastical-history-of-socrates-scholasticus-3",
+  "npnf202_socrates-sozomen-ecclesiastical-histories--the-ecclesiastical-history-of-socrates-scholasticus-2",
+  "npnf202_socrates-sozomen-ecclesiastical-histories--the-ecclesiastical-history-of-socrates-scholasticus-4",
+  "npnf202_socrates-sozomen-ecclesiastical-histories--the-ecclesiastical-history-of-socrates-scholasticus"
+ ],
+ "work_lines": [
+  466,
+  21632
+ ],
+ "in_brief": "A seven-book Greek church history by Socrates of Constantinople, carrying Eusebius's story on to 439. It draws on documents, earlier writers and living witnesses, and weaves in affairs of state. The editor lists errors of fact and date, and calls its author's link to the Novatian church disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Socrates Scholasticus wrote it. He says he was born and educated in Constantinople and is living there as he writes. The editor, A. C. Zenos, says he always remained a resident.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1832,
+     "words": "SOCRATES SCHOLASTICUS."
+    },
+    {
+     "line": 16777,
+     "words": "living at Constantinople, where I was born and"
+    },
+    {
+     "line": 801,
+     "words": "Socrates always remained a resident of Constantinople"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The editor judges that the evidence favours Socrates having trained as an advocate, but reports that Harnack denies any sign of legal knowledge in the History.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 869,
+     "words": "According to the preponderance of evidence Socrates was"
+    },
+    {
+     "line": 884,
+     "words": "Harnack, on the other hand, denies"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The history ends with the emperor Theodosius's seventeenth consulate, which the editor gives as 439. He infers that Socrates lived some time longer, having revised the first two books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21622,
+     "words": "It commences from the first year of the 271st Olympiad"
+    },
+    {
+     "line": 899,
+     "words": "This year is the last definitely mentioned in his work."
+    },
+    {
+     "line": 900,
+     "words": "He must have lived, however, until some time after that date"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Socrates says Theodore asked him to write it. He set out to add what Eusebius had left out, and to carry the churches' story to his own day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21610,
+     "words": "holy man of God, Theodore, should have been unable to accomplish in"
+    },
+    {
+     "line": 1866,
+     "words": "than on an accurate statement of facts. Now, as we propose"
+    },
+    {
+     "line": 21611,
+     "words": "seven books the task we undertook at your request"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a church history in seven books that also narrates wars and emperors. Socrates explains that troubles in state and church have been inseparably connected.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14671,
+     "words": "censure us too hastily because having set out to write a church history"
+    },
+    {
+     "line": 14690,
+     "words": "the mischiefs of the state, and the troubles of the church have been"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He addresses Theodore, and says he chose a plain, clear style so that both learned readers and ordinary uneducated people could profit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16922,
+     "words": "The commission with which you"
+    },
+    {
+     "line": 16936,
+     "words": "refined composition would by no"
+    },
+    {
+     "line": 16944,
+     "words": "we have purposely adopted a style"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He used other authors and living informants. He first wrote Books I and II following Rufinus, then revised them after reading Athanasius and obtaining letters from that period.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5654,
+     "words": "Now we in the first place wrote the first two books of"
+    },
+    {
+     "line": 5658,
+     "words": "we perused the writings of Athanasius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The editor lists among his written sources Eusebius, Rufinus, Athanasius, Epiphanius and Sabinus's collection of council records, which Socrates faults as unfair.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1364,
+     "words": "and that of Eusebius overlap the latter’s Ecclesiastical"
+    },
+    {
+     "line": 1369,
+     "words": "for other events he follows Rufinus,"
+    },
+    {
+     "line": 1379,
+     "words": "of Sabinus’ Collection of the Acts of the Synods"
+    },
+    {
+     "line": 1392,
+     "words": "Athanasius’ Apolog.,"
+    },
+    {
+     "line": 1384,
+     "words": "Epiphanius’ Ancoratus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The editor finds Socrates agreeing in the main with the orthodox or catholic church of his age, as against Arians, Macedonians, Eunomians and other groups it counted heretical.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 937,
+     "words": "careful study. There is no doubt left by his explicit declarations"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Whether Socrates was ever a Novatian is disputed. Baronius held he was; Harnack, that he had been earlier; Valesius credits his impartiality; the editor, indifference to fine distinctions and intellectual sympathy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 941,
+     "words": "his attitude towards Novatianism there has been considerable difference"
+    },
+    {
+     "line": 1034,
+     "words": "On the other hand, Valesius, followed by most of the"
+    },
+    {
+     "line": 1056,
+     "words": "which these two series of considerations point, some have assumed that"
+    },
+    {
+     "line": 1068,
+     "words": "In the absence of any definite"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor reports errors of fact and date. He says the chronology is generally sound to about 398, yet even earlier some dates are wrong, including Athanasius's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1468,
+     "words": "It cannot be denied that there are a number of errors"
+    },
+    {
+     "line": 1497,
+     "words": "The chronology of Socrates is generally accurate to"
+    },
+    {
+     "line": 1500,
+     "words": "dates of the Council of Sardica (347) and of the death of Athanasius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor says the history is limited to the East, mentioning the West only where the two meet, and that Socrates is generally ignorant of Western church affairs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1293,
+     "words": "Geographically Socrates’ work is limited to the"
+    },
+    {
+     "line": 1519,
+     "words": "Socrates is generally ignorant of the affairs of the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Both editors in this volume hold that Sozomen used Socrates in writing his parallel history.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1672,
+     "words": "Ecclesiastical History was used, according to the best"
+    },
+    {
+     "line": 24608,
+     "words": "The internal evidence makes the use"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "It was written in Greek; the text here is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1668,
+     "words": "Uses made before the First Printed Edition of the"
+    },
+    {
+     "line": 493,
+     "words": "The basis of the present"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is A. C. Zenos's revision, with notes, of the translation in Bagster's series. He says he found that translation unnecessarily free and changed it in numerous places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "The basis of the present"
+    },
+    {
+     "line": 496,
+     "words": "The changes introduced, however, are numerous."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "A Latin translation was made under Cassiodorus. The editor calls Valesius's 1668 Greek edition the standard one, and a note says the text still had not been thoroughly examined.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1695,
+     "words": "Epiphanius, surnamed Scholasticus, translated the"
+    },
+    {
+     "line": 1752,
+     "words": "The second independent edition of Socrates is that"
+    },
+    {
+     "line": 595,
+     "words": "The text of our historian has not"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why emperors and wars belong in a church history",
+   "ref": "Book V, Introduction",
+   "lines": [
+    14665,
+    14722
+   ],
+   "anchor": {
+    "line": 14716,
+    "words": "from the time they began to profess the Christian religion"
+   },
+   "speaker": "Socrates, in his own voice",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Socrates says church affairs have depended on the emperors since they became Christians, and that the greatest synods have been convened by their appointment.",
+   "limit": "One historian's observation from the eastern empire, offered to justify including state affairs. It describes dependence; these lines do not argue whether it was right."
+  },
+  {
+   "id": "p2",
+   "label": "Paphnutius argues against requiring married clergy to abstain",
+   "ref": "Book I, ch. 11",
+   "lines": [
+    3737,
+    3793
+   ],
+   "anchor": {
+    "line": 3763,
+    "words": "Now when discussion on this matter was impending, Paphnutius having"
+   },
+   "speaker": "Socrates, reporting a speech by the bishop Paphnutius at Nicaea",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "In this account the bishops proposed forbidding already married clergy relations with their wives; Paphnutius opposed it, and the assembly left it to each husband.",
+   "limit": "A report written more than a century after the council. Baronius and Valesius thought the story apocryphal; Hefele defends it. Paphnutius also upholds, as old tradition, that those already ordained should not marry.",
+   "read_with": "Hefele's discussion, quoted in npnf214_seven-ecumenical-councils.xml, lines 6206-6311"
+  },
+  {
+   "id": "p3",
+   "label": "The Acacian creed at Constantinople and its ban on 'ousia'",
+   "ref": "Book II, ch. 41",
+   "lines": [
+    9485,
+    9612
+   ],
+   "anchor": {
+    "line": 9565,
+    "words": "into the heavens. But since the term ousia"
+   },
+   "speaker": "Socrates, transcribing the creed confirmed by the Acacian synod",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "The creed calls the Son like the Father according to the Scriptures, rejects the word ousia and forbids naming subsistence. Socrates then counts the various creeds.",
+   "limit": "The creed is one party's confession, copied by a historian whom the editor places with the Nicene side."
+  },
+  {
+   "id": "p4",
+   "label": "A case for Christians studying Greek learning",
+   "ref": "Book III, ch. 16",
+   "lines": [
+    11223,
+    11392
+   ],
+   "anchor": {
+    "line": 11339,
+    "words": "that the Apostle not only does not forbid our being instructed in Greek"
+   },
+   "speaker": "Socrates, in his own voice",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Answering an objector who thinks pagan philosophy harmful, Socrates argues that Scripture does not forbid Greek study, that it arms Christians against opponents, and that good is to be kept wherever found.",
+   "limit": "His own argument, written some seventy-five years after Julian. He answers possible objectors, so he did not treat the point as beyond question."
+  },
+  {
+   "id": "p5",
+   "label": "Easter as local custom, not apostolic law",
+   "ref": "Book V, ch. 22",
+   "lines": [
+    16141,
+    16324
+   ],
+   "anchor": {
+    "line": 16217,
+    "words": "The aim of the apostles was not to appoint festival days, but to teach"
+   },
+   "speaker": "Socrates, giving his own view; he quotes Constantine's letter",
+   "questions": [
+    "C7.S6",
+    "C7.S8"
+   ],
+   "establishes": "He argues that neither apostles nor Gospels legislated Easter, describes differing dates, and says those who agree in faith may differ in usage.",
+   "limit": "His opinion, sharply worded against Jews and those he says imitate them. Other parties he reports claimed apostolic origin for their dates."
+  },
+  {
+   "id": "p6",
+   "label": "How fasts, worship and discipline differed between churches",
+   "ref": "Book V, ch. 22",
+   "lines": [
+    16324,
+    16540
+   ],
+   "anchor": {
+    "line": 16330,
+    "words": "The fasts before Easter will be found to be differently observed among"
+   },
+   "speaker": "Socrates, surveying customs",
+   "questions": [
+    "C7.S5",
+    "C7.S4",
+    "C6.S6"
+   ],
+   "establishes": "He reports varying Lenten fasts, times of assembly and Eucharist, preaching customs, clergy marriage practice and rules on discipline and second marriage in different places.",
+   "limit": "A survey of what he had learned, with sources mostly unstated; the editor's notes query some details, especially about Rome. He says himself that a complete catalogue would be impossible."
+  },
+  {
+   "id": "p7",
+   "label": "Violence in Alexandria: the Jews expelled and Hypatia killed",
+   "ref": "Book VII, chs. 13-15",
+   "lines": [
+    19385,
+    19595
+   ],
+   "anchor": {
+    "line": 19558,
+    "words": "fell a victim to the political jealousy which at that time prevailed"
+   },
+   "speaker": "Socrates, narrating",
+   "questions": [
+    "C9.S5",
+    "C11.S1"
+   ],
+   "establishes": "He tells of a Jewish night attack, Cyril driving out the Jews, monks assaulting the prefect, and Christians murdering Hypatia, which he condemns as far from Christianity.",
+   "limit": "One historian's account, with hostile remarks about Jews in the telling. He says the murder brought disgrace on Cyril and the Alexandrian church; the editor's note reports that historians differ over Cyril's responsibility."
+  },
+  {
+   "id": "p8",
+   "label": "Ammoun and the sayings of the Egyptian monks",
+   "ref": "Book IV, ch. 23",
+   "lines": [
+    13378,
+    13521
+   ],
+   "anchor": {
+    "line": 13449,
+    "words": "great number of persons emulated Ammoun"
+   },
+   "speaker": "Socrates, passing on stories and sayings about monks",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He tells how Ammoun and his bride agreed to live in continence, how others followed to Nitria and Scetis, and records sayings on fasting, restraint and humility.",
+   "limit": "Admiring stories, introduced partly with 'it is said' and including wonders. The editor says the chapter draws copiously on Palladius, and calls Socrates's trust in miracle stories a blemish."
+  }
+ ]
+}

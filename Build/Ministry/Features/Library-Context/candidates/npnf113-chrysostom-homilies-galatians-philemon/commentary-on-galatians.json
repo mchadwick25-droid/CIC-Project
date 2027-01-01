@@ -1,0 +1,368 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf113-chrysostom-homilies-galatians-philemon/commentary-on-galatians",
+ "file": "npnf113_chrysostom-homilies-galatians-philemon.xml",
+ "title": "John Chrysostom's commentary on Galatians",
+ "row_ids": [
+  "npnf113_chrysostom-homilies-galatians-philemon--commentary-on-galatians"
+ ],
+ "work_lines": [
+  712,
+  5993
+ ],
+ "in_brief": "John Chrysostom goes through Galatians verse by verse. He reads it as Paul's answer to those who required circumcision and the Law, and argues against other teachings on the way. The volume's preface places it at Antioch, in an uncertain year.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives this work as John Chrysostom's, under the title he later held, archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 627,
+     "words": "homilies of St. john"
+    },
+    {
+     "line": 723,
+     "words": "of St. John Chrysostom,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a continuous commentary, chapter and verse, not a set of homilies each closing with a moral application.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 660,
+     "words": "Commentary on the Epistle to the Galatians is"
+    },
+    {
+     "line": 662,
+     "words": "in Homilies, with a moral or practical application at their close"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The volume's preface says it was written at Antioch, following Montfaucon, who infers this from a reference to other writings made there.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 663,
+     "words": "It was written in Antioch, as"
+    },
+    {
+     "line": 664,
+     "words": "Montfaucon infers from a reference"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The same preface calls the year uncertain, but says it seems not to have been earlier than 395.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 667,
+     "words": "The year is uncertain, but seems"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "An aside that \"the faithful know\" the words said at baptism suggests Chrysostom expected baptised Christians among those who received the work.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4524,
+     "words": "(the faithful know them,)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Chrysostom reads the letter as Paul's answer to Jewish believers who required circumcision and the Law of the Galatians and ran down Paul's standing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 804,
+     "words": "Some of the Jews who"
+    },
+    {
+     "line": 809,
+     "words": "necessary, and that Paul in abolishing these things was not to be"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He breaks from exposition to argue against teachings he calls heretical, including claims that the Son is inferior and that the present life is evil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 916,
+     "words": "mouths of heretics, by the words"
+    },
+    {
+     "line": 1143,
+     "words": "Another class of heretics"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He holds that Paul's rebuke of Peter at Antioch was a planned scheme, not a real quarrel. Read this as his interpretation, not as a report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2687,
+     "words": "imply a scheme for had their"
+    },
+    {
+     "line": 2717,
+     "words": "joins in the feint"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The volume's own notes dispute that reading of Antioch: Schaff, quoted by the reviser, calls it explaining the offence away as a farce.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2656,
+     "words": "explain the offense of this collision away by"
+    },
+    {
+     "line": 2657,
+     "words": "theatrical and hypocritical farce"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The commentary speaks in hostile terms of Jews, for instance calling those of Jerusalem after the Resurrection murderous and maddened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2591,
+     "words": "when the Jews were murderous and maddened"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English is the Oxford translation, by a friend of the editors who is not named, revised with added notes by Gross Alexander.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 643,
+     "words": "The Oxford Translations Revised,"
+    },
+    {
+     "line": 704,
+     "words": "As to the Translations, the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Bracketed notes signed G.A. are the American reviser's and often quote much later scholars. They are not Chrysostom's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 817,
+     "words": "Baur and his Tübingen critics"
+    },
+    {
+     "line": 818,
+     "words": "contrary notwithstanding, in accordance with Paul"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "A bracketed note gives Chrysostom's own Greek behind \"But this is not so,\" so this English is a translation from Greek.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2571,
+     "words": "ἀλλ᾽ οῦκ ἔστι ταῦτα"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the volume preface, lines 655-709, and the opening of the commentary, lines 723-860, for why Chrysostom wrote it"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the volume preface, lines 655-709, and the title pages, lines 620-650"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Paul wrote, as Chrysostom tells it",
+   "ref": "Galatians ch. 1, introduction",
+   "lines": [
+    791,
+    868
+   ],
+   "anchor": {
+    "line": 793,
+    "words": "but I must explain the cause of his anger"
+   },
+   "speaker": "Chrysostom, reporting the opponents' charges and answering them",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Chrysostom's account of the dispute: believers of Jewish origin urged circumcision, sabbaths and new moons, and set Peter, James and John above Paul.",
+   "limit": "The charges against Paul are Chrysostom's reconstruction of what opponents said, not their own words."
+  },
+  {
+   "id": "p2",
+   "label": "The present evil world is not an evil creation",
+   "ref": "Galatians 1:4",
+   "lines": [
+    1140,
+    1233
+   ],
+   "anchor": {
+    "line": 1143,
+    "words": "Another class of heretics"
+   },
+   "speaker": "Chrysostom, quoting the other side in order to answer it",
+   "questions": [
+    "C2.S7",
+    "C11.S7",
+    "C3.S7"
+   ],
+   "establishes": "He argues against reading \"this present evil world\" as making life itself evil: evil comes from deeds and a depraved will. In passing he says God punishes suicide more than murder.",
+   "limit": "A polemical reply. The editor's note names the opponents as Manichees. The harsh remark on suicide is a step in the argument, not pastoral counsel."
+  },
+  {
+   "id": "p3",
+   "label": "Peter and Paul at Antioch",
+   "ref": "Galatians 2:11-14",
+   "lines": [
+    2561,
+    2789
+   ],
+   "anchor": {
+    "line": 2569,
+    "words": "Many, on a superficial reading"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He denies that Paul accused Peter of hypocrisy: Peter withdrew to avoid offending Jewish visitors and so that Paul's rebuke, taken in silence, would free Jewish believers from the Law.",
+   "limit": "His interpretation; the volume's notes say others, Augustine among them, held that Peter was at fault."
+  },
+  {
+   "id": "p4",
+   "label": "Falling from grace and returning",
+   "ref": "Galatians 3:4",
+   "lines": [
+    3330,
+    3363
+   ],
+   "anchor": {
+    "line": 3356,
+    "words": "Where then be those who would cut off"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He argues that Galatians who had received the Spirit and then fallen from grace could still recover if they had the will.",
+   "limit": "A brief aside within one verse's exposition. A note says the people who would cut off repentance are the Novatians."
+  },
+  {
+   "id": "p5",
+   "label": "Law, curse and faith",
+   "ref": "Galatians 3:8-12",
+   "lines": [
+    3444,
+    3560
+   ],
+   "anchor": {
+    "line": 3540,
+    "words": "For the Law requires not only"
+   },
+   "speaker": "Chrysostom, stating the opponents' claims in order to answer them",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He argues that no one has kept the Law, so it brings a curse, while grace saves and justifies by faith; Abraham was justified before the Law.",
+   "limit": "His exposition of Paul against requiring the Jewish Law. It does not by itself give his whole view of faith and conduct."
+  },
+  {
+   "id": "p6",
+   "label": "The flesh is not the body",
+   "ref": "Galatians 5:16-18",
+   "lines": [
+    5160,
+    5268
+   ],
+   "anchor": {
+    "line": 5195,
+    "words": "for by “the flesh,” he does not mean the body"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "He says that by \"flesh\" Paul means the depraved will or slothful mind, not the body, which is good though inferior to the soul.",
+   "limit": "A defence of the body's goodness made while explaining Paul's wording."
+  },
+  {
+   "id": "p7",
+   "label": "Correcting another gently",
+   "ref": "Galatians 6:1-3",
+   "lines": [
+    5424,
+    5540
+   ],
+   "anchor": {
+    "line": 5455,
+    "words": "behoved them to be very gentle towards those who had lost their"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "He urges setting a fallen person right gently, watching oneself, and bearing one another's failings instead of searching out faults.",
+   "limit": "Exhortation about life among Christians; it describes what he asks for, not what congregations did."
+  }
+ ]
+}

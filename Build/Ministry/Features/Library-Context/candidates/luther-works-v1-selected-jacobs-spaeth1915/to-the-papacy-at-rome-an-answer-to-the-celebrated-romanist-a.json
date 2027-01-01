@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v1-selected-jacobs-spaeth1915/to-the-papacy-at-rome-an-answer-to-the-celebrated-romanist-a",
+ "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+ "title": "The Papacy at Rome: an answer to the celebrated Romanist at Leipzig",
+ "row_ids": [
+  "luther_works-v1-selected_jacobs-spaeth1915--to-the-papacy-at-rome-an-answer-to-the-celebrated-romanist"
+ ],
+ "work_lines": [
+  12211,
+  15003
+ ],
+ "in_brief": "Luther's 1520 answer, in German for lay readers, to a Leipzig friar who had defended the papacy. The question is whether the pope's power is of divine or human origin. Luther argues that the true Church is a spiritual assembly of believers with Christ as its only head. The book is scornful polemic, one side of a quarrel.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is written in Luther's own voice; he refers to himself as Dr. Luther.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12911,
+     "words": "But Dr. Luther is just a little proud"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1915 volume dates it 1520; its introducer says Luther wrote it in the last two weeks of May, that it went to press that month, and that the book was completed on 26 June.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12271,
+     "words": "Luther's reply was written in short order during the last two"
+    },
+    {
+     "line": 12303,
+     "words": "Leipzig.\" Going to press in May, the book was completed on the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Luther says he welcomes the chance to explain the nature of the Church to the laity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12766,
+     "words": "people only to hinder me from doing more useful things"
+    },
+    {
+     "line": 12768,
+     "words": "the nature of the Church,[7] and to contradict the words"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It answers a book by a Leipzig Franciscan. Luther says he would have ignored it had it not been issued in German to mislead lay readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14665,
+     "words": "Council. If the jackanapes had not issued his book in German"
+    },
+    {
+     "line": 12820,
+     "words": "challenged, after all its predecessors, by the fine little"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The translator names the opponent Augustin Alveld, a Franciscan lector at Leipzig. Luther says he will not mention names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14693,
+     "words": "[1] Augustin Alveld, so named from the town of his birth"
+    },
+    {
+     "line": 12771,
+     "words": "prattle. I will not mention their names, lest they achieve"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A polemical answer that takes up the opponent's abuse, his argument from reason and his argument from Scripture in turn, and teaches what the Church is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12936,
+     "words": "I find three strong arguments by which this fruitful and noble"
+    },
+    {
+     "line": 13572,
+     "words": "Now comes the third argument"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is one side of a quarrel, written in scorn and satire, which Luther admits; he asks readers to take it as coming from a grieving heart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12745,
+     "words": "I pray every honest Christian to receive my words--though"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Luther uses Jews as a figure of blame in his argument, saying those who make the Christian communion an outward thing are in reality Jews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13190,
+     "words": "Therefore all those who make the Christian communion[32] a"
+    },
+    {
+     "line": 13675,
+     "words": "What leads the Jews astray but that they interpret the types as"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Luther says Peter, Paul and all the apostles were married. The translator's note, set at Paul's name, says this cannot be substantiated, but points to commentaries on Acts 26:10.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13869,
+     "words": "be fulfilled? Yea, where is the pope, the successor of St. Peter"
+    },
+    {
+     "line": 14912,
+     "words": "[55] This statement cannot be substantiated."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The translator says it was written in German for the laity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14736,
+     "words": "293 ff; _Weimar Ed._, II, 180 ff). The present work is written in"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The 1915 volume has an introduction by T. E. Schmauk and a translation by A. Steimle. The introducer applies the book to debates of his own day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "Translation (A. Steimle)"
+    },
+    {
+     "line": 68,
+     "words": "THE PAPACY AT ROME (1520)"
+    },
+    {
+     "line": 12323,
+     "words": "Against the modern demand that the Church shall socialize itself"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The translator says the views here had already been set out in Luther's 1519 Latin work on the pope's power.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14733,
+     "words": "[6] The views which Luther expounds in this treatise had already"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Luther does not want anyone to resist the pope, but to endure his authority as people would endure the Turk's. He would call him Antichrist if he claimed what the Romanists claim for him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14574,
+     "words": "therefore I do not"
+    },
+    {
+     "line": 14577,
+     "words": "just as if the Turk ruled over us"
+    },
+    {
+     "line": 14600,
+     "words": "thing, and can be seen by any one. If the pope came to"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Yet Luther would be glad if kings, princes and nobles drove those he calls the knaves from Rome out of the country and kept appointments to bishoprics and benefices out of their hands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14609,
+     "words": "Moreover, I would be truly glad if kings, princes, and all the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Luther states the question as whether the papacy's power is of divine or human origin, and whether Christians whose bishops lack Rome's confirmation may be called heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12786,
+     "words": "This then is the question: Whether the papacy at Rome, possessing"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Luther argues that the Church is the assembly of all believers in Christ on earth, a spiritual unity, and that even on earth it has no other head than Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13091,
+     "words": "is this, that the Church[23] is called the assembly of all the"
+    },
+    {
+     "line": 13205,
+     "words": "that for Christendom there is no other head, even upon earth"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Church as an assembly of hearts in faith",
+   "ref": "What is the Church?",
+   "lines": [
+    13088,
+    13196
+   ],
+   "anchor": {
+    "line": 13096,
+    "words": "is not a bodily assembly, but an assembly of hearts in one faith"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The Church is all believers in Christ on earth, one in faith though far apart. Being in outward unity with Rome does not make a Christian, and being outside it does not make a heretic.",
+   "limit": "Luther's argument against an opponent; its comparison of opponents to Jews is polemical abuse."
+  },
+  {
+   "id": "p2",
+   "label": "Inner and outer Christendom",
+   "ref": "The External Church",
+   "lines": [
+    13271,
+    13326
+   ],
+   "anchor": {
+    "line": 13301,
+    "words": "is the natural, essential, real and true one, let us call a"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He distinguishes a spiritual inner Christendom from a man-made outward one, which holds both true and false Christians.",
+   "limit": "He says the two are not to be parted; the outward one is ruled by canon law and prelates."
+  },
+  {
+   "id": "p3",
+   "label": "Bishops are equal; the Church is not bound to Rome",
+   "ref": "The Equality of Bishops; The Marks of the Church",
+   "lines": [
+    13444,
+    13523
+   ],
+   "anchor": {
+    "line": 13516,
+    "words": "The external marks, whereby one can perceive where this Church"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "All apostles and bishops share one commission; the Creed names one holy Christian Church, not a Roman one; baptism, Sacrament and Gospel mark it.",
+   "limit": "He allows that by human right one bishop may stand above another in the outward Church."
+  },
+  {
+   "id": "p4",
+   "label": "The keys given to Peter and to all",
+   "ref": "The Scriptural Foundation of Papal Power",
+   "lines": [
+    13940,
+    13994
+   ],
+   "anchor": {
+    "line": 13955,
+    "words": "interprets His own words, and in this xviii. chapter explains"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Luther reads Matthew 16 by Matthew 18 and John 20: Peter received the keys for the whole Church, and the apostles were equal in authority.",
+   "limit": "Luther's exegesis in controversy; he says many of the ancient Church fathers understood it so."
+  },
+  {
+   "id": "p5",
+   "label": "The keys as comfort for troubled consciences",
+   "ref": "The Keys Given to the Whole Church",
+   "lines": [
+    14109,
+    14154
+   ],
+   "anchor": {
+    "line": 14112,
+    "words": "will tell you. These words of Christ are nothing but gracious"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The words about binding and loosing are promises to the whole Church to comfort sinful consciences absolved by another, not a grant of rule.",
+   "limit": "Set within an attack on Roman use of the keys; not a full account of confession."
+  },
+  {
+   "id": "p6",
+   "label": "The rock is Christ, not papal authority",
+   "ref": "What is Meant by the Rock",
+   "lines": [
+    14191,
+    14267
+   ],
+   "anchor": {
+    "line": 14211,
+    "words": "can never withstand the gates of hell; but it signifies only"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "Since popes have lacked faith and even held heresy, the rock that hell cannot overcome is Christ and faith in him, not the papacy.",
+   "limit": "Claims about popes and past events are Luther's assertions in polemic."
+  },
+  {
+   "id": "p7",
+   "label": "No feeding of the sheep without love",
+   "ref": "Feeding and Loving; A Shepherd's Love",
+   "lines": [
+    14432,
+    14526
+   ],
+   "anchor": {
+    "line": 14435,
+    "words": "evident, therefore, that there is no \"feeding\" where there is no"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S8",
+    "C6.S2"
+   ],
+   "establishes": "Christ asked Peter for love before charging him to feed; preachers must risk everything, and a pope without love does not feed the sheep.",
+   "limit": "Luther applies it to all preachers, and admits he feels little of such love himself."
+  },
+  {
+   "id": "p8",
+   "label": "What Luther will and will not grant the pope",
+   "ref": "The Conclusion of the Matter",
+   "lines": [
+    14569,
+    14607
+   ],
+   "anchor": {
+    "line": 14587,
+    "words": "receive, on this condition, that I first test it by the Holy"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S2",
+    "C5.S1d"
+   ],
+   "establishes": "He will let the pope remain on two conditions: no one imposes new articles of faith or brands Christians as heretics merely for not being under him, and every papal decree is tested by Scripture.",
+   "limit": "His stance in mid-1520, under explicit conditions. He calls the pope's power a work of God's wrathful providence, to be borne as if the Turk ruled."
+  }
+ ]
+}

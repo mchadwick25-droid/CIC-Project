@@ -1,0 +1,415 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf207-cyril-jerusalem-gregory-nazianzen/select-letters-of-saint-gregory-nazianzen",
+ "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+ "title": "Selected letters of Gregory of Nazianzus",
+ "row_ids": [
+  "npnf207_cyril-jerusalem-gregory-nazianzen--select-letters-of-saint-gregory-nazianzen-2",
+  "npnf207_cyril-jerusalem-gregory-nazianzen--select-letters-of-saint-gregory-nazianzen"
+ ],
+ "work_lines": [
+  44386,
+  48367
+ ],
+ "in_brief": "A selection of Gregory of Nazianzus's letters in three groups: against Apollinarian teaching, to Basil, and miscellaneous. They range from doctrine to condolence, recommendation and friendly notes. Editors' notes in brackets set the scene and are not Gregory's words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are Gregory of Nazianzus's, given as a selection from a larger body; the volume's introduction counts two hundred and forty-three extant.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44406,
+     "words": "A Selection from the Letters"
+    },
+    {
+     "line": 23376,
+     "words": "which two hundred and forty-three are extant"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Editors date the letter to Nectarius about 383. They say Olympius, who received another, was governor in 382, and put Theosebia's death probably after 381.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44428,
+     "words": "written about a.d. 383"
+    },
+    {
+     "line": 44465,
+     "words": "was Governor of Cappadocia Secunda in a.d. 382"
+    },
+    {
+     "line": 46451,
+     "words": "subsequent to a.d. 381"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Recipients include the priest Cledonius, Nectarius bishop of Constantinople, Basil, civil governors and private friends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44484,
+     "words": "To Nectarius, Bishop of"
+    },
+    {
+     "line": 44570,
+     "words": "To our most reverend and God-beloved brother and"
+    },
+    {
+     "line": 45648,
+     "words": "that you had been placed on the lofty"
+    },
+    {
+     "line": 44465,
+     "words": "was Governor of Cappadocia Secunda in a.d. 382"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Apollinarian letters protest at that party holding its own meetings and consecrating a bishop, and at claims that Gregory shared their views.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44513,
+     "words": "of the Church is the boldness of the Apollinarians"
+    },
+    {
+     "line": 44593,
+     "words": "means of those who are worse; but that they also tell lies"
+    },
+    {
+     "line": 45100,
+     "words": "to confer the name of Bishop"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Several letters to Basil arise from a quarrel after the province was divided and Basil made Gregory bishop of Sasima against his will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45704,
+     "words": "The division of the civil Province of Cappadocia into"
+    },
+    {
+     "line": 45739,
+     "words": "determined to strengthen his own hands by creating"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The volume's introduction says some letters treat theology, but most are to private friends: condolence, congratulation, recommendation or matters of general interest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23381,
+     "words": "them however are letters to private friends"
+    },
+    {
+     "line": 44415,
+     "words": "Letters on the Apollinarian"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Apollinarius's views appear through Gregory. The editors cite Ullmann's view that Gregory, perhaps unconsciously, pushed a pamphlet's statements further than its author would accept.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 44443,
+     "words": "Dr. Ullman, however, thinks that while S. Gregory"
+    },
+    {
+     "line": 44445,
+     "words": "perhaps unconsciously"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Who Theosebia was is disputed. One reference work makes her Gregory of Nyssa's wife; the headnote answers that the letter calls her his sister, and reports a view that she was a deaconess.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 46443,
+     "words": "The writer of the article on Gregory Nyssen"
+    },
+    {
+     "line": 46447,
+     "words": "she is expressly called his Sister"
+    },
+    {
+     "line": 46453,
+     "words": "shared in the same work"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The volume's introduction says the two letters to Cledonius were adopted as statements of faith at the Councils of Ephesus and Chalcedon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23227,
+     "words": "first of two letters on the question which he wrote to Cledonius"
+    },
+    {
+     "line": 23228,
+     "words": "which were adopted as symbolic at the Councils"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The letters were written in Greek. A Greek text of the first letter to Cledonius is held, in a damaged scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13148,
+     "words": "ΠΡῸΣ ΚΛΗΔΟΝΙΟΝ ΠΡΕΣΒΥΤΕΡΟΝ",
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This English selection has three divisions, with editorial introductions and bracketed headnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44415,
+     "words": "Letters on the Apollinarian"
+    },
+    {
+     "line": 45117,
+     "words": "Correspondence with Saint Basil"
+    },
+    {
+     "line": 46032,
+     "words": "Miscellaneous Letters"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Gregory calls Basil his guide of life and teacher of the faith, in letters that also show sharp friction between them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45879,
+     "words": "for my guide of life and my teacher of the faith"
+    },
+    {
+     "line": 45822,
+     "words": "How hotly and like a colt you skip in your"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Letter 77 blames monks and beggars for the attack on Gregory's service, while the editors' headnote says Arians broke in and stoned the clergy at Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47348,
+     "words": "I hear that you are indignant at the outrages"
+    },
+    {
+     "line": 47338,
+     "words": "shared his persecution by the Arians"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Asking that heretics not be allowed to meet",
+   "ref": "Letter CCII, to Nectarius",
+   "lines": [
+    44484,
+    44563
+   ],
+   "anchor": {
+    "line": 44550,
+    "words": "any permission of assembly granted to them"
+   },
+   "speaker": "Gregory, to the bishop of Constantinople",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "He argues that letting Apollinarians meet and preach amounts to condemning the church's own doctrine, and urges Nectarius to teach the emperor so.",
+   "limit": "One bishop's request for state restraint of opponents, with his own account of their views."
+  },
+  {
+   "id": "p2",
+   "label": "What Christ did not assume he did not heal",
+   "ref": "Letter CI, to Cledonius",
+   "lines": [
+    44611,
+    44750
+   ],
+   "anchor": {
+    "line": 44691,
+    "words": "For that which He has not assumed He has not healed"
+   },
+   "speaker": "Gregory, to the priest Cledonius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He insists Christ is one person, God and fully human, including a human mind, because only what the Son took on is saved.",
+   "limit": "A polemical statement against Apollinarians, quoting and answering their claims."
+  },
+  {
+   "id": "p3",
+   "label": "Defending Basil's caution about the Spirit",
+   "ref": "Letter LVIII, to Basil",
+   "lines": [
+    45878,
+    45970
+   ],
+   "anchor": {
+    "line": 45948,
+    "words": "reserve in the truth, and ourselves to give way a little to"
+   },
+   "speaker": "Gregory, reporting a dinner-party dispute",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "A monk accused Basil of slurring over the Spirit; Gregory says he defended caution, was shouted down, and asks Basil how far to speak.",
+   "limit": "Gregory's telling of the talk; the monk's words come through him."
+  },
+  {
+   "id": "p4",
+   "label": "Bitterness over being made bishop of Sasima",
+   "ref": "Letter XLVIII, to Basil",
+   "lines": [
+    45745,
+    45793
+   ],
+   "anchor": {
+    "line": 45752,
+    "words": "and I throw the blame on your throne"
+   },
+   "speaker": "Gregory, to Basil",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He says he was deceived, blames Basil's new dignity, refuses to fight Anthimus for Sasima, and asks for quiet.",
+   "limit": "One friend's side of a quarrel; Basil's answer is not in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "Why not prosecute those who stoned us",
+   "ref": "Letter LXXVII, to Theodore of Tyana",
+   "lines": [
+    47348,
+    47435
+   ],
+   "anchor": {
+    "line": 47369,
+    "words": "far greater and more Godlike, to bear with injuries"
+   },
+   "speaker": "Gregory, to a bishop angry after an attack",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "After monks and beggars attacked a service, he urges forgiveness, grants that penalties can be useful, and asks this as a favour for the poor, monks and virgins pleading for them.",
+   "limit": "Counsel about one attack on his own church, not a general rule on courts. The letter names monks and beggars; the editors' headnote names Arians."
+  },
+  {
+   "id": "p6",
+   "label": "Staying away from synods",
+   "ref": "Letter CXXIV, to Theodore of Tyana",
+   "lines": [
+    47510,
+    47521
+   ],
+   "anchor": {
+    "line": 47517,
+    "words": "Synods and Conventions I salute from afar"
+   },
+   "speaker": "Gregory, accepting an invitation to visit Theodore",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He will come for a private visit but greets synods from afar, saying that in his experience most of them are sorry affairs.",
+   "limit": "A brief personal judgement, from experience, in a short note. That a provincial synod was meant comes from the editors' headnote."
+  },
+  {
+   "id": "p7",
+   "label": "Refusing to confirm a daughter's divorce",
+   "ref": "Letters CXLIV-CXLV",
+   "lines": [
+    48243,
+    48295
+   ],
+   "anchor": {
+    "line": 48260,
+    "words": "entirely contrary to our law"
+   },
+   "speaker": "Gregory, to a governor and to the father, Verianus",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Asked to look into the case, he judges the young woman still attached to her husband, calls the divorce contrary to 'our law', though Roman law may differ, and will not confirm it.",
+   "limit": "One case and one bishop's judgement."
+  },
+  {
+   "id": "p8",
+   "label": "A tribute to Theosebia",
+   "ref": "Letter CXCVII",
+   "lines": [
+    46457,
+    46495
+   ],
+   "anchor": {
+    "line": 46479,
+    "words": "the hope of woman"
+   },
+   "speaker": "Gregory, consoling her brother",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "He praises Theosebia as the church's glory and a consort of a priest, honours her memory, and says both mourners must bear what will soon end.",
+   "limit": "A condolence; the editors' note discusses who she was and her possible role."
+  }
+ ]
+}

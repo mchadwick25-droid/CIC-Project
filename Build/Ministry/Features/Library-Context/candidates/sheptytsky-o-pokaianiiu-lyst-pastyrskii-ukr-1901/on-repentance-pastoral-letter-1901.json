@@ -1,0 +1,400 @@
+{
+ "schema_version": 1,
+ "work_key": "sheptytsky-o-pokaianiiu-lyst-pastyrskii-ukr-1901/on-repentance-pastoral-letter-1901",
+ "file": "sheptytsky_o-pokaianiiu-lyst-pastyrskii-ukr_1901.txt",
+ "title": "On Repentance: a pastoral letter of Metropolitan Andrey Sheptytsky (1901)",
+ "row_ids": [
+  "sheptytsky_o-pokaianiiu-lyst-pastyrskii-ukr_1901--work"
+ ],
+ "work_lines": [
+  83,
+  2224
+ ],
+ "in_brief": "A Lenten pastoral letter in Ukrainian from Metropolitan Andrey Sheptytsky to the faithful of his eparchies, dated at Lviv in 1901. It searches for those who have fallen away from God through sin, and teaches step by step how to confess.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter opens in the name of Andrey Sheptytsky, Metropolitan of Halych, Archbishop of Lviv and Bishop of Kamianets, and speaks in the first person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "АНДРЕЙ ШЕПТИЦКІЙ"
+    },
+    {
+     "line": 87,
+     "words": "ІМИТРОПОЛИТЬ ГАЛИЦКІЙ, АРХІЕПИСКОПЬ львівокій"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Its closing line, damaged in the scan, dates it at Lviv, 16 February (3 March) 1901.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2223,
+     "words": "ШПивано у Львовб"
+    },
+    {
+     "line": 2224,
+     "words": "16. лютого (3. марта) 1901."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It addresses the faithful of his eparchies as beloved brothers, wishing to reach every house in towns, villages and remote places.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "Вірньм'ь свойхь Кпархій"
+    },
+    {
+     "line": 96,
+     "words": "Возлюбленй Братя"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He writes at the start of the Great Fast, a month after greeting them with his first pastoral letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "Коли я, мвсяцьтому, першим свойм'ь листом"
+    },
+    {
+     "line": 126,
+     "words": "Тому то й днесь, на початок великого"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a pastoral letter of instruction: moral teaching and step-by-step guidance for confession, ending with the parable of the prodigal son and a blessing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1951,
+     "words": "Примбрь блудного сьна."
+    },
+    {
+     "line": 2219,
+     "words": "Благодать Вамь и мирь"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as their bishop, who must lead them by God's word while they are to hear and follow him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "Я, Вашь Епископ"
+    },
+    {
+     "line": 116,
+     "words": "маєте мене слухати"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "It is in Ukrainian in an older spelling, with the words of absolution also given in Church Slavonic.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1778,
+     "words": "Господь й Бегж"
+    },
+    {
+     "line": 1792,
+     "words": "По нашому: Господь и Богь"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "His opening titles say he holds office by the mercy of God and the blessing of the Apostolic See of Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "святого Апостольского Римокого Престола благословеніємь"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "In the Liturgy, he teaches, the sacrifice of Christ's death is renewed on the altar and bread and wine are consecrated into his body and blood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 805,
+     "words": "смерти Христовой водновляє ся на нашихь пре"
+    },
+    {
+     "line": 817,
+     "words": "найсвятібйше тіло"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Three kinds of sexual sin are reserved to the bishop in his eparchy; for a reserved sin the penitent must come to him in Lviv, or write so that he can empower a priest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 894,
+     "words": "до Львова до мене приїбзджати"
+    },
+    {
+     "line": 912,
+     "words": "татунки такй погана"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan, noisy in places, of a printing by the Basilian Fathers at Zhovkva in 1901. A list of printer's errors follows the letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 79,
+     "words": "ПЕЧАТНЯ 00. ВАСИЛІЯНЬ"
+    },
+    {
+     "line": 2240,
+     "words": "Похибки друкарскй"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "He says he is searching, like the shepherd for his one lost sheep, for any Christian soul that has fallen away from God through sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "лишає вь дома 99 овець"
+    },
+    {
+     "line": 173,
+     "words": "тою овечкою, що згинула"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He says drunkenness, more than anything else, draws people away from God, and that other sins follow it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 930,
+     "words": "Тьшмь способом"
+    },
+    {
+     "line": 935,
+     "words": "За піяньствомь йдуть"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "For earlier or later printings or translations: the cover and title page, lines 13-82, and the end of the file, lines 2223-2303."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sonship given in baptism and broken by sin",
+   "ref": "Opening teaching on the bond with God",
+   "lines": [
+    214,
+    426
+   ],
+   "anchor": {
+    "line": 232,
+    "words": "То дає ся черезь св. Крещенє."
+   },
+   "speaker": "Metropolitan Andrey Sheptytsky, to the faithful of his eparchies",
+   "questions": [
+    "C4.S5",
+    "C4.S1"
+   ],
+   "establishes": "Baptism binds a person to God as an adopted child; God gives grace and the Christian keeps the commandments; each mortal sin breaks the bond and costs that sonship.",
+   "limit": "One bishop's popular teaching, using homely pictures such as adoption and a farmer's contract; it is not a formal treatment of grace."
+  },
+  {
+   "id": "p2",
+   "label": "The Sunday Liturgy and its sacrifice",
+   "ref": "Sin 10, neglect of Sunday and feast services",
+   "lines": [
+    713,
+    825
+   ],
+   "anchor": {
+    "line": 801,
+    "words": "Тисусь Христось хотів» и нам'ь лишити спо"
+   },
+   "speaker": "Metropolitan Andrey Sheptytsky, to the faithful of his eparchies",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Missing the Liturgy without cause is grave sin, though the sick or unclothed may pray at home; in it Christ's sacrifice is renewed, and all present offer it with the priest.",
+   "limit": "Shows what was asked of the faithful and how the bishop explained it, not how well they attended."
+  },
+  {
+   "id": "p3",
+   "label": "Confession falsified by shame or fear",
+   "ref": "Sin 9, sacrilegious confession",
+   "lines": [
+    624,
+    712
+   ],
+   "anchor": {
+    "line": 624,
+    "words": "Черезь святокрадску сповідь."
+   },
+   "speaker": "Metropolitan Andrey Sheptytsky, to the faithful of his eparchies",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A grave sin hidden in confession makes later confessions worse; he urges such a person to put them right this year, promising that the priest stands for a merciful God and will not scold.",
+   "limit": "Pastoral exhortation; the promise about priests states how they should act, not how each did."
+  },
+  {
+   "id": "p4",
+   "label": "Preparing for confession, also without reading",
+   "ref": "How to count one's sins",
+   "lines": [
+    1238,
+    1434
+   ],
+   "anchor": {
+    "line": 1296,
+    "words": "Неписьменньшь я давв бьт таку раду"
+   },
+   "speaker": "Metropolitan Andrey Sheptytsky, to the faithful of his eparchies",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Penitents are to examine the whole law of God; those who cannot read should ask a reader to read them a devout book on confession, or go back over their life stage by stage.",
+   "limit": "One bishop's practical advice; it assumes that some of his people could not read."
+  },
+  {
+   "id": "p5",
+   "label": "Fear of hell and love of God as grounds for sorrow",
+   "ref": "Sorrow for sins",
+   "lines": [
+    1435,
+    1617
+   ],
+   "anchor": {
+    "line": 1582,
+    "words": "Жалуйте и оплакуйте свой гріхи для того,"
+   },
+   "speaker": "Metropolitan Andrey Sheptytsky, to the faithful of his eparchies",
+   "questions": [
+    "C3.S1",
+    "C7.S5"
+   ],
+   "establishes": "He pictures hell as a prison of unending fire and describes the last judgment, then asks for sorrow not only from fear but from love for the God who first loved them.",
+   "limit": "Preaching meant to move hearers; one bishop's use of these images."
+  },
+  {
+   "id": "p6",
+   "label": "Confession, absolution and penance",
+   "ref": "Confession, absolution, penance",
+   "lines": [
+    1654,
+    1880
+   ],
+   "anchor": {
+    "line": 1808,
+    "words": "Бо тьти словами священикь грбішникови вв"
+   },
+   "speaker": "Metropolitan Andrey Sheptytsky, to the faithful of his eparchies",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The penitent brings sorrow, resolve and accusation; the priest's words of absolution, resting on Christ's gift to the apostles, forgive; the penance is light beside the punishment deserved.",
+   "limit": "The rite and its meaning as this bishop explains them in 1901; other Eastern churches may have used another formula."
+  },
+  {
+   "id": "p7",
+   "label": "The prodigal son and not turning back",
+   "ref": "Example of the prodigal son",
+   "lines": [
+    1951,
+    2204
+   ],
+   "anchor": {
+    "line": 1954,
+    "words": "Вь одного господаря було двохь сьгновв."
+   },
+   "speaker": "Metropolitan Andrey Sheptytsky, to the faithful of his eparchies",
+   "questions": [
+    "C4.S4",
+    "C2.S2"
+   ],
+   "establishes": "The returning sinner is met by God as the father met his son, given grace and love again; he warns that the old temptation will come back and must be refused.",
+   "limit": "A retelling of the Gospel parable for his hearers; the details of the application are his."
+  },
+  {
+   "id": "p8",
+   "label": "What Adam's sin passed on to everyone",
+   "ref": "Teaching on mortal sin, before the call to confession",
+   "lines": [
+    1120,
+    1184
+   ],
+   "anchor": {
+    "line": 1147,
+    "words": "По тбмь грБсв Богь"
+   },
+   "speaker": "Metropolitan Andrey Sheptytsky, to the faithful of his eparchies",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Adam's disobedience brought death and misery on all his children and lost them God's grace. Sin makes everyone a child of God's wrath, born with a darkened mind and a will inclined to sin.",
+   "limit": "One bishop's popular explanation, using pictures of poison in the blood and a lost inheritance."
+  }
+ ]
+}

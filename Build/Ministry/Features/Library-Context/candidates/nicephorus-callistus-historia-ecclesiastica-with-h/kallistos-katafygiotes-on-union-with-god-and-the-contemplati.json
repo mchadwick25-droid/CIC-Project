@@ -1,0 +1,330 @@
+{
+ "schema_version": 1,
+ "work_key": "nicephorus-callistus-historia-ecclesiastica-with-h/kallistos-katafygiotes-on-union-with-god-and-the-contemplati",
+ "file": "nicephorus-callistus_historia-ecclesiastica-with-hesychast-tracts-pg147-grc-lat_migne1865.txt",
+ "title": "Kallistos Kataphygiotes, chapters on union with God and the contemplative life",
+ "row_ids": [
+  "nicephorus-callistus_historia-ecclesiastica-with-hesychast-tracts-pg147-grc-lat_migne1865--kallistos-katafygiotes-on-union-with-god-and-the"
+ ],
+ "work_lines": [
+  33328,
+  38178
+ ],
+ "in_brief": "Surviving chapters by Kallistos Kataphygiotes on how the mind is drawn into union with the one God. The notice in the 1893 Philokalia could not learn from histories who he was. This scan is uncorrected and lacks at least one run of chapters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading gives the chapters to Kallistos Kataphygiotes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33349,
+     "words": "CALLISTI CATAPHUGIOT"
+    },
+    {
+     "line": 33355,
+     "words": "SYLLOGISTICIS . ET ALTIPETIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The title offers what survives of a set of reasoned and lofty chapters on union with God and the contemplative life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33361,
+     "words": "QUA SUPERSUNT"
+    },
+    {
+     "line": 33364,
+     "words": "DE UNIONE CUM DEO ET VITA CONTEMPLATIVA."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The notice in the 1893 Philokalia guesses there were once about a hundred chapters, but says only these survived in the copy that reached its writer.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 63668,
+     "words": "ἑχατοντάδα που, ὡς ἐξ εἰχασμοῦ",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 63678,
+     "words": "τὸ εἰς ἡμετέρας χεῖρας ἐλθὸν πρωτότυπον",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The same notice says histories tell nothing of who Kataphygiotes was, his homeland, or where he lived as a recluse.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 63586,
+     "words": "χωρητιχὸν διήνυσε βίον, οὐδὲν τούτων παρὰ",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The notice reports that some identify him with the patriarch Kallistos Xanthopoulos and others deny it because the style differs; its writer sides with the first.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 63619,
+     "words": "ἔφησαν Κάλλιστον εἶναι τὸν Ξανθόπουλον",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 63634,
+     "words": "ἕτερον Ἐχείνου τοῦτόν φασὶ",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 63636,
+     "words": "μεῖς δὲ μᾶλλον τοῖς προτέροις συνενέσαι",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer holds that the mind, one in nature and always moving, cannot fully rejoice until by the Spirit it is in God, who alone is infinitely one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33522,
+     "words": "consequenter et mens, Sed motus men"
+    },
+    {
+     "line": 33543,
+     "words": "Cum mens natura una sit"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He says seeing God changes the mind's activity, not its essence; only God is God by essence, and the mind sees God's activity, not God's essence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34389,
+     "words": "solus et summnius et. uns"
+    },
+    {
+     "line": 34395,
+     "words": "minime vidct divina esseudam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He draws by name on Dionysius, Gregory the Theologian, Basil, Maximus and Peter of Damascus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37114,
+     "words": "Dionysium, simplicis unius possessio"
+    },
+    {
+     "line": 37134,
+     "words": "magnus Basilius explicat"
+    },
+    {
+     "line": 37144,
+     "words": "beatum Maximum. similia dicentem"
+    },
+    {
+     "line": 37190,
+     "words": "Gregorii lingua"
+    },
+    {
+     "line": 34227,
+     "words": "ut Petrus Damascenus ait"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "At least one run of chapters is missing from this scan: the text breaks off in chapter 49 and resumes mid-sentence just before chapter 57.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35692,
+     "words": "49. In forma sine forma"
+    },
+    {
+     "line": 35751,
+     "words": "Soiritus illustrata, stupet"
+    },
+    {
+     "line": 35756,
+     "words": "57. Quanéo vero."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The printed text shows rows of dots near its end, marking places where words are lacking.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38157,
+     "words": "Nen quidem adhue dis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The main file gives the Greek with a Latin translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Greek with parallel or following Latin translation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca, volume 147, in an uncorrected scan. Its contents list places a notice on the author, taken from the Philocalia, at column 833.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "Nolitia ex Philocalia 833"
+    },
+    {
+     "line": 9,
+     "words": "Nothing was stripped, normalised, corrected"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the contents list lines 319-323, the heading and text lines 33328-38178, and the 1893 Philokalia notice, file lines 63578-63680"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the title and opening chapters, lines 33328-33700, and the 1893 Philokalia notice"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the title and opening chapters, lines 33328-33700, and the 1893 Philokalia notice"
+  },
+  {
+   "field": "place",
+   "looked_in": "the 1893 Philokalia notice, file lines 63578-63680, and the opening chapters"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The joy proper to a being with a mind",
+   "ref": "Chapters 1-6",
+   "lines": [
+    33367,
+    33661
+   ],
+   "anchor": {
+    "line": 33384,
+    "words": "2. Si omuis generatio generatum generanti simile"
+   },
+   "speaker": "Kallistos Kataphygiotes",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Each creature rests in its best activity; for one with a mind that is thinking of God. The one born of the Spirit is made to contemplate, and the restless mind rests only in God.",
+   "limit": "One contemplative's argument, reasoning from Scripture and from what the mind naturally does."
+  },
+  {
+   "id": "p2",
+   "label": "Three ways the mind rises to contemplate God",
+   "ref": "Chapter 7",
+   "lines": [
+    33662,
+    33717
+   ],
+   "anchor": {
+    "line": 33662,
+    "words": "1. Tribue modis mens ad Dei contemplationem"
+   },
+   "speaker": "Kallistos Kataphygiotes",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The mind may rise by its own movement using imagination, as even the Greeks in some way did; by God's light alone, beyond its will; or by a mixture of the two.",
+   "limit": "A short scheme by one writer. The scan misreads the Latin chapter number; the Greek beside it reads 7."
+  },
+  {
+   "id": "p3",
+   "label": "Deified in activity, not in essence",
+   "ref": "Chapter 20",
+   "lines": [
+    34246,
+    34400
+   ],
+   "anchor": {
+    "line": 34389,
+    "words": "solus et summnius et. uns"
+   },
+   "speaker": "Kallistos Kataphygiotes",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The mind that beholds God becomes without beginning or limit only in its activity; it sees God's activity, never God's essence, and only God is God by essence.",
+   "limit": "A theological claim argued by this writer about what contemplation can and cannot reach."
+  },
+  {
+   "id": "p4",
+   "label": "Scripture, creation, and how to tell a false vision",
+   "ref": "Chapters 83-84",
+   "lines": [
+    37429,
+    37662
+   ],
+   "anchor": {
+    "line": 37466,
+    "words": "in ipsis sunt reducimus, sed valde metuendum"
+   },
+   "speaker": "Kallistos Kataphygiotes",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Contemplation through Scripture and creation needs the heart moved by the Spirit, or fantasy deceives; the mind should not trust a vision of some distinct being unless the heart is so moved.",
+   "limit": "Guidance for contemplatives from one writer; the scan is rough here."
+  }
+ ]
+}

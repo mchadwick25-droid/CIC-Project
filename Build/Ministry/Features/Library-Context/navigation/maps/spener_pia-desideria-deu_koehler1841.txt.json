@@ -1,0 +1,9 @@
+{"file":"spener_pia-desideria-deu_koehler1841.txt","sha256":"0294d655855edb1337d14f32601a66c23be4c379792173e690bda502dfbb65e9","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":87785,"covered":0.926,"families":{"chapter":{"n":6,"missing":0,"resets":0,"quality":0.88,"clean":1.0,"median_words":2121,"ok":true}},"contents_lines":[]},"sections":[
+["preface",1,"Vorwort.",344,1160,5874,1,"8b8b7d6dc672"],
+["chapter1",1,"Erſtes Capitel.",1163,1318,1066,0,"45c7a75f803f"],
+["chapter2",1,"Zweites Capitel.",1321,1413,778,0,"363627bdfe2c"],
+["chapter3",1,"Drittes Capitel.",1416,2269,7436,0,"e78e77bd8df3"],
+["chapter4",1,"Viertes Capitel.",2272,2961,6073,0,"3ef7c776cb99"],
+["chapter5",1,"Fünftes Capitel.",2964,3207,2121,0,"40eea46625a7"],
+["chapter6",1,"Sechſtes Capitel.",3210,11023,63814,4,"809955848480"]
+]}

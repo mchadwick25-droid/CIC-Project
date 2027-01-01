@@ -1,0 +1,11 @@
+{"file":"odo-cluny_occupatio-lat_swoboda1900.txt","sha256":"8736a94f2e155e766f9fa848b20d85b6e7bcf6dddba3900c0898fde1bb784432","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":53005,"covered":0.827,"families":{"book":{"n":7,"missing":0,"resets":0,"quality":0.95,"clean":0.86,"median_words":6479,"ok":true}},"contents_lines":[]},"sections":[
+["preface",1,"Praefatio.",106,1388,7997,1,"14c4ed50dcf2"],
+["book1",1,"LIBER L",1392,2148,3124,2,"7f04d458b254"],
+["book2",1,"LIBER II.",2150,3186,4403,0,"d8cdec6c64a5"],
+["book3",1,"LIBER III.",3190,5405,9707,0,"5cb310ccc612"],
+["book4",1,"LIBER IV.",5409,6881,6506,0,"6b6e0767cf78"],
+["book5",1,"LIBER V.",6885,8305,6452,0,"ea94dc96b1e5"],
+["book6",1,"LIBER VI.",8309,9978,7726,0,"e7ae523080a7"],
+["book7",1,"LIBER VII.",9982,11366,5940,0,"ebff514063d4"],
+["index",1,"Index nominum.",11370,11645,614,1,"5a585e5b9f5f"]
+]}

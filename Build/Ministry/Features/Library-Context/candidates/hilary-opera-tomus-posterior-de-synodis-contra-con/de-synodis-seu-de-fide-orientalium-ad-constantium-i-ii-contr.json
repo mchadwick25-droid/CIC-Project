@@ -1,0 +1,555 @@
+{
+ "schema_version": 1,
+ "work_key": "hilary-opera-tomus-posterior-de-synodis-contra-con/de-synodis-seu-de-fide-orientalium-ad-constantium-i-ii-contr",
+ "file": "hilary_opera-tomus-posterior-de-synodis-contra-constantium-fragmenta-historica-lat_migne-pl10-1844.txt",
+ "title": "Hilary on the councils, his appeals and attack on Constantius, and against Auxentius (Latin)",
+ "row_ids": [
+  "hilary_opera-tomus-posterior-de-synodis-contra-constantium-fragmenta-historica-lat_migne-pl10-1844--de-synodis-ad-constantium-contra-constantium-contra-auxentium-latin"
+ ],
+ "work_lines": [
+  38488,
+  49546
+ ],
+ "in_brief": "Latin writings of the bishop Hilary: a letter setting out eastern creeds for western bishops, two books headed to the emperor Constantius, a fierce book against him, and a public letter against Auxentius of Milan. A 1916 editor holds that the first book to Constantius is really a synod's letter joined to part of Hilary's narrative.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Hilary names himself in the greetings of De Synodis and the letter against Auxentius. In the second appeal he calls himself a bishop, exiled but still in communion with the churches of Gaul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38506,
+     "words": "Hilarias servus Cbristi"
+    },
+    {
+     "line": 48838,
+     "words": "Hilarius conscrvusvcbler"
+    },
+    {
+     "line": 45300,
+     "words": "Episcopus ego som in"
+    },
+    {
+     "line": 45303,
+     "words": "porum. communione, licel in exsilio"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Five main pieces stand here: a letter to western bishops on eastern creeds, two books headed 'to Constantius', a book against him, and a public letter against Auxentius of Milan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38488,
+     "words": "LIBER DE SYNODIS"
+    },
+    {
+     "line": 45057,
+     "words": "AD CONSTANTIUM AUGUSTUM LIBER PKIMUS"
+    },
+    {
+     "line": 45282,
+     "words": "AD CONSTANTIUM AUGUSTUM"
+    },
+    {
+     "line": 46255,
+     "words": "CONTRA CONSTAIiTIIIl IIPERATOREM"
+    },
+    {
+     "line": 48830,
+     "words": "AUXENTIUM MEDIOLANENSEM"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "De Synodis greets bishops of the Germanies, Belgicas, Lyonese provinces, Aquitaine, Novempopulana and Britain, and Toulouse's people and clergy. The 1898 introduction adds that some passages are meant for eastern bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38500,
+     "words": "provinciae Germaniae prim"
+    },
+    {
+     "line": 38504,
+     "words": "ex Narbonensi plebibus et clericis"
+    },
+    {
+     "line": 38505,
+     "words": "provinciarum(f)BriiaaniarttmepiscO"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 7564,
+     "words": "It is a double letter, addressed to Western bishops"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Hilary, an exile, answers a letter showing that Gallic bishops had refused communion with Saturninus and condemned the creed from Sirmium. They also wished to know what creeds the easterners had made.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38611,
+     "words": "tiludinein ac ranlatem de exsilii mei"
+    },
+    {
+     "line": 38617,
+     "words": "negau ipsi usque hoc lcmpus toto"
+    },
+    {
+     "line": 38619,
+     "words": "missam proxime Yobis ex Sirmienst"
+    },
+    {
+     "line": 38853,
+     "words": "impatieatiisluiie voluntatl"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "In De Synodis Hilary sets out eastern decisions in Latin. He says others have published them clearly, but word-for-word translation from Greek often brings obscurity, so he explains them as plainly as he can.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38950,
+     "words": "ahaoimitsiniis demonstrem t nen quod non abaliis pla"
+    },
+    {
+     "line": 38951,
+     "words": "gneco In latinum ad verbom espressa iranslatio affert"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Hilary holds that 'one substance' may be said devoutly and also devoutly left unsaid. It must mean a property of the begotten nature, not a portion, a union or a sharing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42394,
+     "words": "una substantia ex naturae genitae proprietate"
+    },
+    {
+     "line": 42396,
+     "words": "Potest u;ia substantia (b) pie dici , et pie"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The book against Constantius is open polemic, calling him antichrist. The 1898 editor finds its picture of his character and policy fair enough, but its account of the synod of Seleucia unjust to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46559,
+     "words": "contra Constantium anticbristuui"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 2445,
+     "words": "said, cannot always be verified. The account of the Synod of"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 2446,
+     "words": "Seleucia is, however, unjust to Constantius"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 2450,
+     "words": "But the character and policy of Constantius are"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The Maurists date De Synodis near the end of 358 and the Gallic letter's arrival by March 358. The 1898 introduction has the letter arrive late in 358 and the book leave early in 359.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38496,
+     "words": "SCRIPTUS CttCA FINEIf ANffl 558"
+    },
+    {
+     "line": 38643,
+     "words": "easdein iiiieras noii post"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 7563,
+     "words": "Early in 359 he dispatched to them the"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 7558,
+     "words": "end of the year 358"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The 1898 editor puts the first appeal about late 355; Feder puts Hilary's part of it in 356. Maurist headings give 360 for the next two books and 364 for the Auxentius letter.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 1333,
+     "words": "about the end of the year 355"
+    },
+    {
+     "file": "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt",
+     "line": 3397,
+     "words": "anno 356 scriptum"
+    },
+    {
+     "line": 45288,
+     "words": "Scrii)tu8 anno 360"
+    },
+    {
+     "line": 46259,
+     "words": "SCRIPTCSANNO560"
+    },
+    {
+     "line": 48834,
+     "words": "8CRIPTU8 AMMO 364"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The Maurists report that Jerome placed the book against Constantius after the emperor's death. They argue from Hilary's own reckoning that he wrote it in 360, perhaps publishing it later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 46165,
+     "words": "nullum fere dQbia"
+    },
+    {
+     "line": 46187,
+     "words": "eiim se quinto anno postei"
+    },
+    {
+     "line": 46197,
+     "words": "qui hunc licet ante Diortesi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Maurists, against Erasmus's view that it is unfinished, judge the book against Constantius complete but enlarged by another hand from Hilary's work on the Trinity. The 1898 editor also reports such an addition.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 46222,
+     "words": "inleger etubsolutus, sed et ab aliena manu ex libris"
+    },
+    {
+     "line": 46242,
+     "words": "Posirema denique"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 2815,
+     "words": "attached to the Invective against"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The letter against Auxentius ends by copying Auxentius's own letter to the emperors Valentinian and Valens. In that part the speaker is Auxentius, not Hilary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49419,
+     "words": "EXEMPLUM BLASPHEMLE AUXENTU"
+    },
+    {
+     "line": 49420,
+     "words": "Bealissimis et gloriosissimis imperatorlbus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Feder's 1916 edition, following Wilmart, holds that the first appeal joins two things under a false title: the western synod of Sardica's letter to Constantius, then part of Hilary's own narrative.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt",
+     "line": 3394,
+     "words": "qui statuit libellum constarc duabus partibus"
+    },
+    {
+     "file": "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt",
+     "line": 3455,
+     "words": "uera ad imperatorcm rnisso falsos adiecit titulos"
+    },
+    {
+     "file": "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt",
+     "line": 14729,
+     "words": "ORATIO SYNODI SARDICKNSIS AD CONSTANTIUM"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is volume 10 of Migne's Latin series, reprinting the Maurist text. The scan has many letter errors, and editors' prefaces and notes are mixed into Hilary's columns. An English De Synodis is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "after the Maurist edition of Pierre Coustant"
+    },
+    {
+     "line": 9,
+     "words": "Maurist prefaces and notes are interleaved"
+    },
+    {
+     "line": 6,
+     "words": "the OCR is readable in the running text with frequent letter errors"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 477,
+     "words": "was translated by the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The works here are in Latin. The volume's few Greek words are lost or garbled in the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat (Latin"
+    },
+    {
+     "line": 6,
+     "words": "Greek words were not recovered as Greek script"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The line range also holds Hilary's replies to critics of De Synodis and a letter to a daughter, Abra. The Maurists defend that letter as his; the 1898 editor calls it spurious and her imaginary.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43913,
+     "words": "APOLOGETICA AD REPREHENSORES"
+    },
+    {
+     "line": 44142,
+     "words": "EPISTOLA AD ABRAM FILIAM SUAM"
+    },
+    {
+     "line": 44094,
+     "words": "fidem non deirettandam"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 3856,
+     "words": "The spurious letter to his imaginary daughter Abra"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Greeting and occasion of De Synodis",
+   "ref": "De Synodis, greeting and chs. 1-2",
+   "lines": [
+    38499,
+    38690
+   ],
+   "anchor": {
+    "line": 38506,
+    "words": "Hilarias servus Cbristi"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Hilary's greeting to the western bishops, his worry at their silence, and his relief that they refused Saturninus and condemned the Sirmium creed.",
+   "limit": "Hilary's own report of the Gallic bishops' stand, from exile. Editors' notes are mixed into these lines."
+  },
+  {
+   "id": "p2",
+   "label": "Why the East kept writing creeds, and why the West had not",
+   "ref": "De Synodis, ch. 63",
+   "lines": [
+    41940,
+    42109
+   ],
+   "anchor": {
+    "line": 42078,
+    "words": "conscriptas fides huc nsque nescitis"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C6.S3",
+    "C2.S5"
+   ],
+   "establishes": "Hilary says heresy forces the East to set out creeds, and praises western bishops for holding the faith by conscience without written ones until now.",
+   "limit": "One bishop's account, shaped to reassure his readers; his harsh picture of the Asian provinces is his own. Neighbouring text is mixed in."
+  },
+  {
+   "id": "p3",
+   "label": "When 'one substance' is rightly said",
+   "ref": "De Synodis, chs. 70-71",
+   "lines": [
+    42322,
+    42402
+   ],
+   "anchor": {
+    "line": 42396,
+    "words": "Potest u;ia substantia (b) pie dici , et pie"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Hilary warns against preaching 'one substance' bare and first. He says it can be devoutly said or left unsaid, and that it means one by likeness of nature, not a solitary God.",
+   "limit": "His own theological advice to western bishops. Editors' notes and a neighbouring column are mixed into the lines."
+  },
+  {
+   "id": "p4",
+   "label": "Appeal not to reject 'one substance', and Hilary's own path",
+   "ref": "De Synodis, chs. 91-92",
+   "lines": [
+    43683,
+    43894
+   ],
+   "anchor": {
+    "line": 43846,
+    "words": "numquam nisi exsulalurus audivi"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Hilary asks the eastern bishops not to reject 'one substance'. He first heard the Nicene creed when about to go into exile, he says, but already held its meaning from the Gospels and apostles.",
+   "limit": "A personal statement made to persuade. It is one man's experience, not a measure of how widely the West knew Nicaea."
+  },
+  {
+   "id": "p5",
+   "label": "God does not want forced confession",
+   "ref": "To Constantius I, ch. 6",
+   "lines": [
+    44999,
+    45120
+   ],
+   "anchor": {
+    "line": 45071,
+    "words": "Deus cognitionein sui docuit potius, quain excjiit"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Hilary argues that God taught knowledge of himself rather than demanding it, and wants no forced confession. He protests at clergy chained and punished, and people held in custody, to make them Arians.",
+   "limit": "One side's account of the violence. Older editors read it as Hilary's petition to the emperor; Feder (1916) takes it as his narrative following a synod's letter.",
+   "read_with": "Feder's 1916 text of the same chapter: hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt, lines 14942-15027"
+  },
+  {
+   "id": "p6",
+   "label": "Creeds of the year instead of the gospels",
+   "ref": "To Constantius II, chs. 1-7 (ch. 7 only in part)",
+   "lines": [
+    45290,
+    45551
+   ],
+   "anchor": {
+    "line": 45382,
+    "words": "lot nunc fides eisislere, quot volunlates"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C6.S3",
+    "C2.S5"
+   ],
+   "establishes": "Hilary states his standing as an exiled bishop, asks to be heard, and complains that since Nicaea creeds have multiplied, urging a return to the faith confessed at baptism.",
+   "limit": "Hilary's plea to the emperor; the heading dates it 360 and says he handed it over in person at Constantinople. The scan mixes columns, so check the page before quoting."
+  },
+  {
+   "id": "p7",
+   "label": "The persecutor who flatters",
+   "ref": "Against Constantius, chs. 4-6",
+   "lines": [
+    46401,
+    46682
+   ],
+   "anchor": {
+    "line": 46559,
+    "words": "contra Constantium anticbristuui"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C6.S7",
+    "C9.S3"
+   ],
+   "establishes": "Hilary wishes he had faced open persecutors, and says Constantius instead wins by favour, gifts and honour. He defends such plain speech by John the Baptist before Herod and the Maccabean martyrs before Antiochus.",
+   "limit": "Fierce polemic by an opponent of the emperor, not a neutral account of his policy. Editors' notes are interleaved."
+  },
+  {
+   "id": "p8",
+   "label": "The apostles had no help from the palace",
+   "ref": "Against Auxentius, chs. 3-4",
+   "lines": [
+    48848,
+    48968
+   ],
+   "anchor": {
+    "line": 48956,
+    "words": "dlvinam fidem suiTiagia tefreua couuuendaui"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Hilary contrasts the apostles, who preached without state support and suffered prison, with a church that now seeks worldly backing and threatens exile and prison.",
+   "limit": "One bishop's judgement in a quarrel with the bishop of Milan; its picture of the apostolic age is used to argue a present case."
+  }
+ ]
+}

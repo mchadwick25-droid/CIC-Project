@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "olavus-petri-samlade-skrifter-v2-swe-hesselman1915/een-handbock-p-swensko-the-swedish-manual-of-1529-baptism-ma",
+ "file": "olavus-petri_samlade-skrifter-v2-swe_hesselman1915.txt",
+ "title": "A Handbook in Swedish: the Swedish church manual of 1529",
+ "row_ids": [
+  "olavus-petri_samlade-skrifter-v2-swe_hesselman1915--een-handbock-paa-swensko-1529"
+ ],
+ "work_lines": [
+  15363,
+  18128
+ ],
+ "in_brief": "Olavus Petri's Swedish manual for priests: baptism, marriage, churching, sickness, burial and executions. His preface defends worship people can understand and explains which old ceremonies he kept. The 1915 introduction dates publication to April 1529.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The manual's preface is headed as from Olavus Petri to the Christian reader, and speaks in the first person of his setting out this Swedish handbook.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15414,
+     "words": "Olauus Petri til then Christeligha läsaren."
+    },
+    {
+     "line": 15504,
+     "words": "handboock på Swensko, besynnerligha"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The manual closes with a Latin date, 28 April. The 1915 introduction says it was published at Stockholm on 28 April 1529 under Olavus Petri's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18128,
+     "words": "Vicesimaoctaua Aprilis."
+    },
+    {
+     "line": 200,
+     "words": "den 28 april"
+    },
+    {
+     "line": 199,
+     "words": "Olavus Petris kyrkohandbok på svenska utkom i Stockholm"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He says discussion at the Örebro council that year, about baptising in Swedish and guiding priests with the sick, led him to issue these and further rites.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15505,
+     "words": "Concilio som nw j åår stood j Örebro"
+    },
+    {
+     "line": 15511,
+     "words": "forhandlat woro, haffuer iach taghit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a manual of church rites: baptism, marriage, churching, care and anointing of the sick, blessing and burying the dead, and preparing those to be executed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15627,
+     "words": "Döpelsen på Swensko"
+    },
+    {
+     "line": 16313,
+     "words": "Thetta skal läsas när hustru ledhes j kyrkio"
+    },
+    {
+     "line": 17447,
+     "words": "Huru man skal iorda lijck."
+    },
+    {
+     "line": 17763,
+     "words": "huru man skal handla medh them som rättas"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The rites are in Swedish. The preface argues that Latin prayers and answers at baptism were not understood, hardly even by the priest saying them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15433,
+     "words": "Presten som döpt"
+    },
+    {
+     "line": 15455,
+     "words": "ja presten wiste thet näpligha sielffuer"
+    },
+    {
+     "line": 15616,
+     "words": "ther medh setter iach nw tesse Swenske handbock"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It addresses priests, including simple clergy needing guidance, and offers itself to any Christian to use as they choose, forcing no one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15509,
+     "words": "thet enfoldigha clerekrij motte haffua"
+    },
+    {
+     "line": 15618,
+     "words": "ingen nödhgar iach här til"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A reforming writer: he says the Latin handbook did not agree well with Scripture, and he keeps most old ceremonies that are not themselves against God's word, while setting aside their misuse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15513,
+     "words": "ty samma handboock haff"
+    },
+    {
+     "line": 15546,
+     "words": "Så haffwer iach och j thenne minne handboock lätit bestå"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He says he allowed many things for the sake of the weak, which could otherwise well have been left out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15622,
+     "words": "stycke haffuer her tillätit för theres skul som swage äre"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The 1915 introduction judges that he followed Luther's 1523 baptism booklet closely, and otherwise probably worked independently.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "Tysk-evangeliska liturgiska förebilder torde Olavus"
+    },
+    {
+     "line": 248,
+     "words": "Taufbüchlein"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The introduction says the manual was not officially imposed, was reissued unchanged in 1533 and 1537, and was thoroughly reworked under Georg Norman in 1541.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "Den svenska handboken blef icke officiellt påbjuden"
+    },
+    {
+     "line": 264,
+     "words": "ombesörja två nya upplagor"
+    },
+    {
+     "line": 266,
+     "words": "Georg Norman har på den"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is in the second volume of Olavus Petri's collected writings, edited by Bengt Hesselman at Uppsala, in old Swedish spelling.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "edited by Bengt Hesselman"
+    },
+    {
+     "line": 96,
+     "words": "Een handbock påå Swensko 1529"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "The closing word expects some to despise and condemn the book, and says that he and others in Stockholm are being spoken ill of.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18083,
+     "words": "at then straffar mest som ringesta"
+    },
+    {
+     "line": 18110,
+     "words": "wij her j Stocholm warde anner"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In the scan, small feminine word forms printed in the margins and the page running heads break into the sentences. Read quotations against the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15646,
+     "words": "+ tienarinne"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The 1915 introduction says he silently left out rites found in Catholic manuals, such as masses for the dead and blessings of church objects and food, as not fitting evangelical belief.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "åtskilliga stillatigande uteslutna såsom oförenliga med evangelisk"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "From the closing word, the 1915 introduction infers that the forms had probably been in use in Stockholm already, which would explain a book made in under three months.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "meddelade formulären torde redan tidigare ha varit i bruk i"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "For which 1529 printing or copy the 1915 volume follows: the introduction on the manual, lines 196-270, and the volume's opening, lines 40-130"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the church's words should be in Swedish",
+   "ref": "Preface to the Christian reader, first part",
+   "lines": [
+    15414,
+    15545
+   ],
+   "anchor": {
+    "line": 15433,
+    "words": "Presten som döpt"
+   },
+   "speaker": "Olavus Petri",
+   "questions": [
+    "C7.S3",
+    "C12.S2"
+   ],
+   "establishes": "He attacks Latin rites nobody understood, explains the council occasion, and says God looks for a good heart, not many words; fixed prayers bind no one.",
+   "limit": "A reformer's argument for his own book; his picture of earlier practice is polemical."
+  },
+  {
+   "id": "p2",
+   "label": "Which ceremonies he kept, and anointing",
+   "ref": "Preface, second part",
+   "lines": [
+    15546,
+    15625
+   ],
+   "anchor": {
+    "line": 15546,
+    "words": "Så haffwer iach och j thenne minne handboock lätit bestå"
+   },
+   "speaker": "Olavus Petri",
+   "questions": [
+    "C7.S1",
+    "C7.S7"
+   ],
+   "establishes": "He keeps salt, chrism, oil and other baptism ceremonies as adornments. Anointing would best be dropped, he says, but he allows it for the weak, not as a passport for death.",
+   "limit": "His stated reasons in 1529, shaped by what he thought people could bear."
+  },
+  {
+   "id": "p3",
+   "label": "The order of baptism",
+   "ref": "Döpelsen på Swensko",
+   "lines": [
+    15627,
+    15911
+   ],
+   "anchor": {
+    "line": 15875,
+    "words": "Och iach döper tich j nampn fadhers"
+   },
+   "speaker": "The rite; priest and godparents",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C4.S2",
+    "C13.S2"
+   ],
+   "establishes": "The priest commands the unclean devil to leave, prays for the child to be freed from Adam's sin, reads of Jesus and the children, questions the godparents, and baptises three times.",
+   "limit": "A prescribed form, not a record of how any baptism went."
+  },
+  {
+   "id": "p4",
+   "label": "Marriage: what husband and wife owe",
+   "ref": "Marriage order",
+   "lines": [
+    15912,
+    16312
+   ],
+   "anchor": {
+    "line": 15932,
+    "words": "Käre wener j skole her besinna"
+   },
+   "speaker": "The priest's address and prayers as Olavus sets them out",
+   "questions": [
+    "C8.S4",
+    "C8.S2"
+   ],
+   "establishes": "The husband is head but may not mistreat his wife, who is equally Christ's member; she is to obey him. Vows, ring, gospel, blessings and prayers follow.",
+   "limit": "Teaching to be read to couples. It shows what was prescribed, not how households lived."
+  },
+  {
+   "id": "p5",
+   "label": "Comforting the sick and hearing confession",
+   "ref": "Visitation of the sick, first part",
+   "lines": [
+    16332,
+    16650
+   ],
+   "anchor": {
+    "line": 16340,
+    "words": "Käre brodher f iach seer at gudh"
+   },
+   "speaker": "The priest's words and the sick person's confession as set out",
+   "questions": [
+    "C14.S1",
+    "C12.S4",
+    "C7.S5",
+    "C10.S2"
+   ],
+   "establishes": "Sickness is presented as a father's correction; the sick are urged to forgive, settle debts, remember the poor, confess to God, and may also confess to the priest for absolution.",
+   "limit": "A model script; the priest may use other words."
+  },
+  {
+   "id": "p6",
+   "label": "Christ's payment and the sickbed communion",
+   "ref": "Visitation of the sick, communion",
+   "lines": [
+    16651,
+    16975
+   ],
+   "anchor": {
+    "line": 16769,
+    "words": "Men aff menniskiones eeghna gerningar kan thet aldrigh"
+   },
+   "speaker": "The priest's address as set out",
+   "questions": [
+    "C4.S1",
+    "C7.S2"
+   ],
+   "establishes": "Our own works cannot still the conscience; Christ has paid for sin. The sacrament pledges this to those who know their sin, and the sick affirm it is Christ's body and blood.",
+   "limit": "Instruction given at a deathbed by a reforming writer; it states a doctrine, not what hearers believed."
+  },
+  {
+   "id": "p7",
+   "label": "Blessing and burial of the dead",
+   "ref": "Consecration and burial of the body",
+   "lines": [
+    17301,
+    17762
+   ],
+   "anchor": {
+    "line": 17327,
+    "words": "Och är thenne lekamelige dödhen"
+   },
+   "speaker": "The priest's address, prayers and hymns as set out",
+   "questions": [
+    "C12.S5",
+    "C3.S5",
+    "C3.S6"
+   ],
+   "establishes": "Mourners may grieve in measure, in hope of rising again. A collect commends the dead, praying for them if their state allows prayer to help.",
+   "limit": "A prescribed address and set prayers. The prayer for the dead is conditional; the graveside address says the dead rest in Christ's peace until the last judgment."
+  },
+  {
+   "id": "p8",
+   "label": "Preparing a condemned person for death",
+   "ref": "Those to be executed",
+   "lines": [
+    17763,
+    18066
+   ],
+   "anchor": {
+    "line": 17782,
+    "words": "est retzligha gudz fonge"
+   },
+   "speaker": "The priest's words as set out",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The prisoner is told that God has ordered his arrest, that a just execution serves the common good, and that the innocent may die gladly with Christ.",
+   "limit": "It assumes the magistrate's right to execute; it is pastoral counsel, not a treatise on punishment."
+  }
+ ]
+}

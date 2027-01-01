@@ -1,0 +1,400 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-man-s-perfection-in-righteousness-de-perfectione-justitia",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On Man's Perfection in Righteousness",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-man-s-perfection-in-righteousness-de-perfectione"
+ ],
+ "work_lines": [
+  8273,
+  9394
+ ],
+ "in_brief": "Augustine answers a paper of arguments, said to be by Caelestius, that a person can live without sin. He takes its points and Bible texts in turn. He holds that only God's grace heals the will, and that full righteousness comes after this life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface says Possidius and Fulgentius, early writers closely acquainted with Augustine's works, expressly name this work on the perfection of man's righteousness as his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8288,
+     "words": "expressly call this work"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Warfield's introduction dates it about the end of 415. The preface places it between a letter of 414 and the 418 Carthage council, probably soon after the paper it answers was sent, before midsummer 415.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1217,
+     "words": "Augustin at once (about the end of 415) wrote a treatise in answer"
+    },
+    {
+     "line": 8292,
+     "words": "at the conclusion of the present"
+    },
+    {
+     "line": 8297,
+     "words": "was written not long after the above-mentioned epistle"
+    },
+    {
+     "line": 8299,
+     "words": "soon afterwards wrote back to Eutropius and Paulus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Eutropius and Paulus, whom Augustine calls his holy brothers and fellow bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8332,
+     "words": "Augustin to his holy brethren and fellow-bishops Eutropius and Paulus."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Eutropius and Paulus gave Augustine a paper headed as definitions said to be by Caelestius, brought from Sicily, and he felt bound to answer it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8339,
+     "words": "has laid me under an obligation to reply to some definitions"
+    },
+    {
+     "line": 8339,
+     "words": "who have brought this work from Sicily"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Augustine does not think the paper's title is the author's own. He judges that the views are Caelestius's, or those of some of his associates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8339,
+     "words": "I take it that it is not his, but theirs"
+    },
+    {
+     "line": 8347,
+     "words": "That these views are, however, his, or those of some associates"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a point-by-point reply: sixteen short arguments, each quoted and answered, followed by the paper's Bible passages, taken in turn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8351,
+     "words": "unless I set forth also the propositions which I answer"
+    },
+    {
+     "line": 8679,
+     "words": "let us carefully attend to the passages which he whom we are answering has produced"
+    },
+    {
+     "line": 8586,
+     "words": "The Sixteenth Breviate."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is Augustine's side of the quarrel. The opposing arguments appear as he quotes them, inside his answer to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8350,
+     "words": "For the above-mentioned brief definitions, or rather propositions"
+    },
+    {
+     "line": 8351,
+     "words": "unless I set forth also the propositions which I answer"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "At the close Augustine argues against claims of sinless lives, yet will not press one form of the claim, which he cannot defend. Denying the need to pray against temptation he condemns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9389,
+     "words": "I do not deem it necessary to contest the point over much"
+    },
+    {
+     "line": 9392,
+     "words": "whose views on the subject I have not the courage to censure"
+    },
+    {
+     "line": 9392,
+     "words": "ought to be removed from the public"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The preface says that later, after the Carthage canons of 418, Augustine warned against the idea of sinless people as a dangerous error, as in Against Two Letters of the Pelagians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8294,
+     "words": "he cautions people against the opinion as a pernicious error"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The preface says all manuscripts open it with a letter's greeting, though it is received as a treatise. It thinks Augustine's Retractations omit it because it belonged with his letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8287,
+     "words": "Augustin has made no mention of this treatise in his book of Retractations"
+    },
+    {
+     "line": 8287,
+     "words": "for the reason, no doubt, that it belonged to the collection of the"
+    },
+    {
+     "line": 8287,
+     "words": "this work begins with his usual epistolary salutation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin, titled De perfectione justitiae hominis; this is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1990,
+     "words": "De perfectione justitiæ hominis"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Peter Holmes's translation from the Edinburgh series, revised by Benjamin Warfield for the Nicene and Post-Nicene Fathers, with a preface dated 1887.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "translated by Dr. Wallis; the others by Dr. Holmes"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    },
+    {
+     "line": 702,
+     "words": "New York, September, 1887."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Augustine's own position is that sin can be avoided only if God's grace heals our corrupted nature, and that full righteousness comes only when love is complete, after this life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8357,
+     "words": "sin can be avoided, if our corrupted nature be healed by"
+    },
+    {
+     "line": 8441,
+     "words": "Full righteousness, therefore, will only then be reached"
+    },
+    {
+     "line": 8606,
+     "words": "It is after this life, indeed, that the reward of perfection is bestowed"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the preface to the treatise, lines 8283-8309, its opening, lines 8332-8353, and its close, lines 9353-9394"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sin as lameness that only grace can heal",
+   "ref": "Breviates 1-6",
+   "lines": [
+    8355,
+    8421
+   ],
+   "anchor": {
+    "line": 8406,
+    "words": "When we see a lame man who has the opportunity of being cured"
+   },
+   "speaker": "Augustine, answering arguments he quotes from the paper",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Each argument that people must be able to live without sin gets one answer: the damaged nature can avoid sin only when God's grace through Christ heals it.",
+   "limit": "Augustine's reply in a controversy; the words after \"he says\" in each item are the opponent's case, not his."
+  },
+  {
+   "id": "p2",
+   "label": "From freedom to necessity, and back",
+   "ref": "Breviate 9",
+   "lines": [
+    8451,
+    8471
+   ],
+   "anchor": {
+    "line": 8454,
+    "words": "It came by the freedom of choice that man was with sin"
+   },
+   "speaker": "Augustine, after quoting the ninth argument",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Sin came by free choice; a penal corruption followed, and freedom turned into necessity, from which the Liberator frees believers.",
+   "limit": "A compressed statement of Augustine's view; it does not here set out how the corruption passes to children."
+  },
+  {
+   "id": "p3",
+   "label": "The daily righteousness of fasting, alms and prayer",
+   "ref": "Ch. VIII (18)",
+   "lines": [
+    8613,
+    8643
+   ],
+   "anchor": {
+    "line": 8633,
+    "words": "there is none except there be these three,—fasting, alms, prayers"
+   },
+   "speaker": "Augustine in his own voice",
+   "questions": [
+    "C7.S5",
+    "C10.S2",
+    "C4.S1"
+   ],
+   "establishes": "Life now is pressing toward perfect love by disciplining the body, giving and forgiving, and persistent prayer; even good deeds fall short, so the faithful ask forgiveness.",
+   "limit": "One bishop's account of Christian practice, set inside an argument; it shows what he urges, not what people did."
+  },
+  {
+   "id": "p4",
+   "label": "Walking blamelessly: grave sins and lesser ones",
+   "ref": "Ch. IX (20)",
+   "lines": [
+    8730,
+    8736
+   ],
+   "anchor": {
+    "line": 8730,
+    "words": "free from damnable sins, and at the same time not neglecting to cleanse by almsgiving"
+   },
+   "speaker": "Augustine in his own voice",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "He calls blameless the one pressing on, free from damnable sins, who cleanses venial sins by almsgiving and by prayer that truly forgives others.",
+   "limit": "A short explanation of Bible passages about being blameless; it does not list which sins are damnable."
+  },
+  {
+   "id": "p5",
+   "label": "When God's commandments feel heavy",
+   "ref": "Ch. X (21)",
+   "lines": [
+    8738,
+    8772
+   ],
+   "anchor": {
+    "line": 8770,
+    "words": "let him not be broken down by despair"
+   },
+   "speaker": "Augustine in his own voice",
+   "questions": [
+    "C14.S8",
+    "C4.S1",
+    "C7.S3"
+   ],
+   "establishes": "Love makes the commandments light and fear makes them heavy; whoever finds them grievous should not despair but ask, seek and pray for the gift.",
+   "limit": "Teaching about obeying God's commandments, not about illness of mind."
+  },
+  {
+   "id": "p6",
+   "label": "Willing, running and God's mercy",
+   "ref": "Ch. XIX (40)",
+   "lines": [
+    9230,
+    9261
+   ],
+   "anchor": {
+    "line": 9256,
+    "words": "Not that the result is without our will"
+   },
+   "speaker": "Augustine, quoting and answering his opponent's use of Scripture",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "The outcome does not happen without our will, but the will cannot accomplish it without God's help; that is why believers pray to be led and delivered.",
+   "limit": "The opponent's proof texts and Augustine's reading of them; one side of a dispute."
+  },
+  {
+   "id": "p7",
+   "label": "What may be conceded about sinless people, and what may not",
+   "ref": "Ch. XXI (44)",
+   "lines": [
+    9353,
+    9394
+   ],
+   "anchor": {
+    "line": 9377,
+    "words": "it would be unnecessary to put up such a prayer as this"
+   },
+   "speaker": "Augustine concluding the work",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "No one but Christ has lived without needing forgiveness; one narrower claim of sinlessness he will not press, but denying the need for God's help he condemns.",
+   "limit": "His position at this date; the preface in this edition says he later spoke more sharply."
+  }
+ ]
+}

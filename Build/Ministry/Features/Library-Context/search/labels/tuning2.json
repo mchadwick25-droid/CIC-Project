@@ -1,0 +1,704 @@
+{
+ "round": "tuning2",
+ "use": "development",
+ "scale": {
+  "3": "answers the question, or a real part of it, directly",
+  "2": "does not answer outright, but gives a reader evidence that really bears on the question",
+  "1": "touches the same subject, but would not help someone who asked this question",
+  "0": "has nothing to do with the question"
+ },
+ "items": [
+  {
+   "question_id": "lpc:C11.S6:C11-10",
+   "question": "Would you have tried to convert me? How?",
+   "grades": {
+    "optatus_against-the-donatists.txt#book-fifth/ch5#b118302c97d5": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CLXVI/line51376#2f9af642d3aa": 0,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.v.xliii#97ea483a0d87": 2,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xv/line5975#ea0816afa3a9": 2,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CCXXXII#8fbd9e4d16bb": 2,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vi.iv.xi#e7041fc656bb": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.LI/line6027#3e17a11f737a": 1,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter10/section1/part2#0f9de079c00c": 0
+   }
+  },
+  {
+   "question_id": "lpc:C4.S5:C4-06",
+   "question": "Only one chance at forgiveness after baptism? If mercy runs out once, what kind of God is that?",
+   "grades": {
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxii/line37353#ff85e4885727": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xviii.v.v#a705579a0676": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.iv.iv.x#dcacd2132c7c": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvii.vi.xii#80209af347b9": 2,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.iv.ix.xxxvii#9f145027761f": 0
+   }
+  },
+  {
+   "question_id": "lpc:C2.S5:C2-15",
+   "question": "Where did your people stand on Arius? Was the word 'homoousios' yours or forced on you?",
+   "grades": {
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter2/section3#245f0ba656c0": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxiv/line38045#2babf1957a64": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.xii.iv.cxix#df7db1821894": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.III.13#1187c25b51e3": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.c#462e2e1fc8b4": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.iv.v.xv#57ec87a79dc0": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.liii#03957c06cb28": 0,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.i.vii.vii#b788631b0f65": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXVI/line44348#30953c62bba7": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXVI/line44634#960eb2e00252": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.ii.iv#6bdc319565f4": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.III.11#4ab777845017": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.IV.6#a88b9ea133ee": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.III.3#1d8398aa8b00": 0
+   }
+  },
+  {
+   "question_id": "lpc:C6.S7:C6-17",
+   "question": "Did the emperor tell the church what to believe?",
+   "grades": {
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter8/section2/part2/dionysius-the-great-l21135#2f14a865da5d": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xv/line6073#2b6e7293630a": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xv.iii.xxiii#c7c6649d73be": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter4/section2/question1#03c6ccc82c42": 0,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.lxxvi#e68bebfdd272": 1,
+    "npnf108_augustine-exposition-psalms.xml#ii.LII/line6075#71abd93ca415": 1,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.xciv#9efcecb4a7a4": 1,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.cviii#5ace47b846b6": 2,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.lviii#8c13fe6e3f15": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.V.24#164d7bd7f76a": 1,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.lxxxvi#e732a8c31fd4": 1
+   }
+  },
+  {
+   "question_id": "lpc:C4.S1:C4-24",
+   "question": "Isn't 'saved by grace' just a way of saying nothing you do matters?",
+   "grades": {
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.x.xxvii#f3ef618805d9": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xix.iii.ii#0d0fbd8015c4": 3,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.ii.xcix#872d4ec7f1cb": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.ii.cviii#81e10bb6b78d": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xx.xl#879153f43f6f": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xix.iv.xii#94259d0bcb5b": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#xii.ix#eb20fda126f1": 1
+   }
+  },
+  {
+   "question_id": "lpc:C14.S7:C14-06",
+   "question": "If someone left your community for good, what would you have wanted them to know?",
+   "grades": {
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.i.xii.iv#fc8ac617c625": 0,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.ii.xxxiii#fe0ec4bf8738": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xl/line9575#db6908a9bbeb": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.vi.x#c04b6d269bbe": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iii.xviii#049e0c6150b0": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.xii.ii.vii#9e80aab40e58": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.XIII.XXVI#5787450f5e20": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.vii/line45351#f85bec70d728": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXLIV#e63c48627d0b": 2,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.xii#aa978f2a9a64": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.ii.xxvi#0b352576417e": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.v.i#3e4909a33579": 0,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.vi.xviii#ec6d96ed695d": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xiii.xxxv#8398ccf9b24d": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.LXXIII/line31990#81dbadd23e9f": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xxi.iii.xxvi#9175fe11bb7c": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.XIII.XXVI#aa43e6c2c196": 0
+   }
+  },
+  {
+   "question_id": "lpc:C11.S3:C11-21",
+   "question": "Did you ever quote a pagan author approvingly? Which one?",
+   "grades": {
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xiii/line5559#3d0f132d4e9e": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CII/line40715#f1fad3422ec3": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.iv.xxxi#2b21cd1db950": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xii.lxxv#908df370f975": 0
+   }
+  },
+  {
+   "question_id": "lpc:C6.S2:C6-10",
+   "question": "Did the bishop of Rome have the final say for you, or was he one bishop among many?",
+   "grades": {
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter8/section1/part2#3da6c6c1b7dc": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CCXIII#db221989a626": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter4/section2/question2#9aebe8d5a3eb": 3,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter1/section7#3ac5320c42e3": 1,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter7/section3/part2#8c531431cedc": 1,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter3/section1/question1#f295eb92e3da": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xxix#be37433798d5": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CCXIII#ae4daa5a07a4": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xxi.ii.viii#ad1278cbe77a": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxxi#6a35e1ba07dc": 0
+   }
+  },
+  {
+   "question_id": "lpc:C15.S7:C15-11",
+   "question": "What would you think of abortion laws today?",
+   "grades": {
+    "npnf101_augustine-confessions-letters.xml#vii.1.LXXV/line32729#e249175980fb": 0,
+    "optatus_against-the-donatists.txt#book-seventh/ch5#ccf6f7c964b7": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xi.xxiv#af9bfd077f5c": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.iii.lxviii#4f123c538daf": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xxi/line6821#b8f35b338b8d": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xxiv/line7414#c9ac26b66c8a": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xlvi/line6256#6893eec3ad12": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.XXXVI/line24676#a16437627be2": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter1/section11#c44bbb591d61": 0
+   }
+  },
+  {
+   "question_id": "lpc:C10.S4:C10-15",
+   "question": "How did you organize help for widows and orphans? Who ran it?",
+   "grades": {
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xxxv#cd5b358c4113": 3,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXX/line45756#41b63829d528": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.iv.xxvii#0a0c1c73dbed": 1
+   }
+  },
+  {
+   "question_id": "lpc:C15.S5:C15-07",
+   "question": "Would you have voted? What would you think of Christians in politics now?",
+   "grades": {
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter8/section4/part2#fd092a48127f": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.vi.iv#fe81a51d99d4": 2,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter8/section4/part2#fc1e3a0db04d": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXLIV#e63c48627d0b": 0,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.xvi#95a492a0bd28": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.xciii/line16011#6fc15479f3e5": 1,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter8/section2/part2/seventh-council-third-on-baptism-l21626#ed7487bb5ad7": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter8/section4/part2#b9d61ff9f503": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.v.i#3e4909a33579": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter6/section3#d00c969e1e98": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter8/section2/part2/seventh-council-third-on-baptism-l21626#da273c8675b4": 1
+   }
+  },
+  {
+   "question_id": "lpc:C1.S4:C1-06",
+   "question": "What did you believe happened at the resurrection — and what difference did it make?",
+   "grades": {
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vi.vi.xxv/line5782#a597e2f3e825": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XXII.7#4ee0d539f6d0": 3,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxiii/line3894#33259ba08129": 2,
+    "npnf108_augustine-exposition-psalms.xml#ii.LXVI/line7658#261bf5827baa": 3,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxxi/line4798#dbec5cfb71de": 3
+   }
+  },
+  {
+   "question_id": "lpc:C15.S2:C15-02",
+   "question": "What would you say about evolution?",
+   "grades": {
+    "npnf105_augustine-anti-pelagian-writings.xml#xvii.vii.xiv#e04bd3686ad5": 1,
+    "npnf107_augustine-homilies-john-soliloquies.xml#v.iv/line13014#2f3b509cf802": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.XIII.XX#9b8f9662bfde": 0,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.i.xii.i#7c150783a475": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvii.vii.iii#948578d12d0d": 1,
+    "npnf101_augustine-confessions-letters.xml#vi.XI.III#2f595d906b23": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvii.vii.iii#b7feae1cb178": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.XII.XXVII#cd05f3343adf": 2,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.iii/line6353#29c4dbcb3b17": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.v.x#1c89821693b9": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.XII.XX#ea0cb9495060": 2,
+    "npnf101_augustine-confessions-letters.xml#vi.VII.V#0f5e59c794ed": 1
+   }
+  },
+  {
+   "question_id": "lpc:C14.S5:R-14",
+   "question": "I never felt connected to anyone at church. Was belonging hard among you too?",
+   "grades": {
+    "npnf101_augustine-confessions-letters.xml#vii.1.CIV/line41930#8f5649317bb8": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.XXXI#5e6d00e71f34": 1,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter8/section3#b38a46e9309f": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.lxi#409a02666702": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxviii#2ee437b272aa": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXVI/line44673#0b98f79cfc95": 0,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.cxxxiv#2b4acd5ab82a": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.iv.viii.xl#db6505b80f24": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxiv/line38411#32b0068b5834": 0
+   }
+  },
+  {
+   "question_id": "lpc:C7.S5:C7-04",
+   "question": "How did your people fast, and what was it for?",
+   "grades": {
+    "npnf101_augustine-confessions-letters.xml#vii.1.XXXVI/line25192#c15621ceeae1": 3,
+    "npnf101_augustine-confessions-letters.xml#vii.1.XXXVI/line25090#c380cbe8dc2b": 2,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vi.v.xxviii#82931e2f2bf2": 1
+   }
+  },
+  {
+   "question_id": "lpc:C15.S1:C15-01",
+   "question": "What would you think of gay marriage?",
+   "grades": {
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.ii.xvi#05927ba5884c": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.ii.xviii#b0f54b979fba": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#xv.iv.xlii#c731f17e8c19": 2,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.ii.xi#4501bdd834cb": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.iv.xxvi#ac6fff78a9d5": 0,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.ii.xxv#b654f032a76f": 1
+   }
+  },
+  {
+   "question_id": "lpc:C2.S6:C2-05",
+   "question": "Could God be felt and experienced among your people, or only believed?",
+   "grades": {
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXXVI/line10457#2a013a19de46": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XIV.26#9752253f0c75": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xxi.iii.xxxv#8541a9075f4f": 2,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.viii.xv#83519b9a6382": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.vi.iii#cd96449dddce": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#v.iv/line12819#b7dc765755f8": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xcv#21b986e96535": 2,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxx/line4731#1e61b8884524": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.XCII#faa7d6afedf9": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XIII.15#33584a213805": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.v/line6730#35f803247e77": 3
+   }
+  },
+  {
+   "question_id": "lpc:C2.S3:C2-10",
+   "question": "what is the trinity in plain words",
+   "grades": {
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.i.xvii.iii#0301135f7e5d": 2,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.i.iii.iv#b4b75b810b79": 3,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.i.vii.viii#47cd9b110ef3": 2
+   }
+  },
+  {
+   "question_id": "lpc:C7.S3:R-34",
+   "question": "I'm anxious most of the time. Did prayer help your people with worry?",
+   "grades": {
+    "npnf108_augustine-exposition-psalms.xml#ii.CXLVI/line16817#d76a71df394a": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XIX.8#a9c25ac8b30e": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.ii.ix#4e2851821c84": 1,
+    "npnf107_augustine-homilies-john-soliloquies.xml#v.iv/line12867#1511cca1980d": 2,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXX/line45418#0f78da9a3efb": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXX/line45355#39b364a47a48": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.iii.xiv#aa19c8dcc58c": 0
+   }
+  },
+  {
+   "question_id": "lpc:C11.S2:C11-20",
+   "question": "did you get along with the romans",
+   "grades": {
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.V.17#0927908bfb19": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.II_1.13#cbffec5a4073": 1,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter10/section2/part2#fe10c98553c8": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.III.13#1187c25b51e3": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter11#ae8e676e5a36": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.II_1.13#6f940b54a60b": 1
+   }
+  },
+  {
+   "question_id": "lpc:C10.S1:C10-10",
+   "question": "Did you have to give everything away to follow Jesus, like the rich young man?",
+   "grades": {
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xiii/line7449#8680249cebeb": 1,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xxxviii/line9232#42c7f0ae954f": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.ii/line41616#57a38a6a30fd": 1,
+    "npnf108_augustine-exposition-psalms.xml#ii.LII/line6133#7ad0cbdc891b": 3,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.lxxv#ab9cd5a1ae5e": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.viii/line45720#be2b9a709d5c": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.viii/line45872#8c19ed975386": 2,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xciv/line13094#33bec078b4ae": 1,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xxxvii#2c8b6811b5b2": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.xii.iv.lxiii#1e4267200d6f": 1,
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXXVI/line10340#8b449bcc991b": 2,
+    "npnf108_augustine-exposition-psalms.xml#ii.CXI#09e5ef56b526": 3,
+    "npnf108_augustine-exposition-psalms.xml#ii.LII/line6133#6a8e7b064f88": 1,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xxxviii/line9174#17ba3f16d20e": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iii/line42277#d2ac743d28f4": 2,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xiii/line7457#bb358160b6a5": 3,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xxxvii#626c215b7ffe": 3,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXX/line44859#d5889522f680": 2
+   }
+  },
+  {
+   "question_id": "lpc:C14.S2:C14-04",
+   "question": "I pray and nothing happens. Did your people know that silence?",
+   "grades": {
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.ii.ix#4e2851821c84": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxxviii/line5480#6fe74f02061a": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.III_1/line770#997d9ae4a9cc": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xxi.iii.lxv#0725042ba6e9": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.lxxxix/line12789#a10d1809ca9d": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line43256#e846fe5a2327": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line43098#5468012583aa": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXX/line45483#c9d3436b796a": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line42988#591833515206": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line42952#6a59efc1becf": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXXI/line9952#ee70921a546c": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line43825#c6948b7e788b": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.XXXVIII/line4128#ff34a26f077b": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line43707#16f49e122316": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line43861#2b9264263bd7": 1,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xlv/line9946#1f3997dfa39b": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CLI/line49444#ef38afd4f425": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.xii.iv.xvi#c56e001c364e": 1,
+    "npnf108_augustine-exposition-psalms.xml#ii.XXXV/line3561#e46e6c3e77cb": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line43147#256c111a3dce": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxiii/line3854#a3d8760f7a47": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.CXLII/line16499#f6c49e2a7fd1": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line43098#58eb9be558f1": 1,
+    "npnf108_augustine-exposition-psalms.xml#ii.LVI/line6548#73ddc5d480c6": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line43179#867cbd766d93": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iv/line43743#ad8079006e5f": 2
+   }
+  },
+  {
+   "question_id": "lpc:C7.S1:C7-01",
+   "question": "How did a person actually become one of you? Walk me through it.",
+   "grades": {
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.ii.xliv#c13c53cd2c0c": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.iii.xix#85c4f92d0827": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxxix/line5578#04ad9b371638": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xv.iv.xliv#eff1bbcedce1": 1,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.lxii#6965f6d91707": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.cviii#d25f58a07326": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvi.v.xxxviii#5d83ec0ccf7a": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.iv.ix#9fc4682a4733": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.iv.ix#dd2d04f0e97a": 1,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.iii/line827#856ef7c1a06a": 0,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.ii.li#f65bf7c0ca9a": 1,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.cxi/line9995#451e138ee0b3": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.cxi/line9980#0c8c20d14001": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvii.iv.xx#7329351ca5df": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxiii/line37586#3dabfa86f379": 2,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.cxxv/line10907#a3d094830bad": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxiv/line38131#e751138ec699": 1,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.cxi/line9995#5e97899dde3c": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.iii.xxiii#64275c12373d": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.ii.liv#32b5b62e832e": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvii.v.xvii#6735c213f44c": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.i.vi.viii#4a707dfdbdec": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xlii/line9711#30920d16670b": 0,
+    "optatus_against-the-donatists.txt#book-second/ch7#3de60644881d": 0
+   }
+  },
+  {
+   "question_id": "lpc:C9.S2:C9-16",
+   "question": "What did you do with people who gave in under persecution and then wanted back?",
+   "grades": {
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.xix#e5954b825a47": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xxii#bf53ab3a79f1": 2,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CCXXVIII/line57298#b15a6d680dd2": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iii/line41992#f13c21a0a509": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xiv#d4d943399bb7": 3,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxiv/line38045#2babf1957a64": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XVIII.52#81594c690c3c": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter2/section1#b415ddb28cb8": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter2/section3#322304fc042e": 2,
+    "optatus_against-the-donatists.txt#book-second/ch14#9ff9badddff3": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter2/section8#b5d3bf63676a": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.xx#eb63d591f77a": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.ix#1440f4da320d": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lii#ff233f922a94": 3,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.x#82a85131f789": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.viii#cbb35098247e": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xiv#c3a6fb8137b3": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.ix#4f0ad908870b": 2,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter3#16ceac89f290": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iii.xviii#049e0c6150b0": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xviii#59b54298c9ff": 3,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxxix/line5492#bdf6976a665e": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.x#ca67271017e4": 3,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.xix#27c4a7661fd3": 0
+   }
+  },
+  {
+   "question_id": "lpc:C14.S8:C14-21",
+   "question": "How did you keep going when you were tired of being good?",
+   "grades": {
+    "npnf105_augustine-anti-pelagian-writings.xml#xviii.iv.xviii#fce346c07971": 1,
+    "npnf108_augustine-exposition-psalms.xml#ii.XXXIX/line4260#0b45d49b64f8": 1,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xxxvii#6b0b2e7cd1bf": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.iv.v#b27a042581b5": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XXII.23#8055cd2a4f55": 2,
+    "npnf108_augustine-exposition-psalms.xml#ii.XC/line11020#2e8a42db8676": 1,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.iv.xx#ec0139f1be31": 0,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.ii.xiv#058deea3fc89": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.x/line47355#913c503ad8f3": 1,
+    "npnf101_augustine-confessions-letters.xml#vi.VII.XII#068bd642ed03": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.ii.xi#cb6d550bdcb7": 1,
+    "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt#chapter13#60c0f92e9b7b": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.IX.II#c37a84ae0bf3": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvii.vi.xx#4074314e1509": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvi.v.xxxii#f709af86caad": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CCXI/line55583#c2e83ace937b": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xix.iv.vii#97d813826fce": 1,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.liii/line7129#d7993afc5719": 3,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XX.3#5a06abc7b9bc": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.X#0e27a04c4e06": 0
+   }
+  },
+  {
+   "question_id": "lpc:C6.S5:C6-12",
+   "question": "Who decided what was heresy, and what happened to the heretics?",
+   "grades": {
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.vi.i/line55047#e13b0bf583f6": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxiii/line37461#06f8f4f6a977": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.vi.i/line55528#1d7b3e6d513b": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.xcvi#7c06d3ad8f56": 2,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.iv.iv.vii#29938ddde947": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.vi.i/line55215#d5edfc66e14a": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xiv.lxv#95dfd4a4836d": 1,
+    "optatus_against-the-donatists.txt#book-first/ch9#f523f6c44088": 2,
+    "possidius_vita-augustini_weiskotten1919.txt#eng-chapter18#cdffb3aa5a82": 3,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxiii/line37496#dca6cafe8593": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.liv/line33097#c129ce0adf83": 3,
+    "optatus_against-the-donatists.txt#book-first/ch10#3eeafa39cc68": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.vi.i/line55441#e896d277d3bc": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxiv/line37917#94a84e770f29": 1,
+    "optatus_against-the-donatists.txt#book-first/ch12#7ef53ce0ac6c": 2,
+    "optatus_against-the-donatists.txt#book-fourth/ch5#81346ffe8aae": 2
+   }
+  },
+  {
+   "question_id": "lpc:C5.S7:C5-06",
+   "question": "The violence in some of these texts frightens me. Did it trouble your people?",
+   "grades": {
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xxiv/line7944#ffcac95b8c61": 2,
+    "npnf108_augustine-exposition-psalms.xml#ii.LVII/line6662#65b01c39fa0e": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.LXXIII/line31856#581d358e1113": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CIV/line42092#ad048d377771": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CLXXXIX#e11dffa7bcd3": 1,
+    "npnf101_augustine-confessions-letters.xml#vi.III.IX#949b2489a59e": 2,
+    "npnf101_augustine-confessions-letters.xml#vii.1.XXII/line22027#709309b26893": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.C#fed5c34a5899": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.xciii/line15978#b6cb8ad28847": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CLI/line49667#19978ef2cf8c": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XIX.7#9bffad02c95c": 2,
+    "optatus_against-the-donatists.txt#book-third/ch4#4f2ab644dead": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXXVIII/line47492#c85251c1f771": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lvi#99b7b1d49e90": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xxiv/line7936#f6bc44f8aa12": 3,
+    "npnf108_augustine-exposition-psalms.xml#ii.CXLVII/line17065#3ef7d4f42cff": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XIX.12#8846e1bdf02a": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.v.i#3e4909a33579": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XIX.12#360da09365d9": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.XI/line1586#8b999eaa4b79": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.CXIX.xxi#6ef251642a13": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CCXX/line56766#befec5070388": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xxiv/line7936#dd7742359fa1": 1,
+    "npnf108_augustine-exposition-psalms.xml#ii.LX/line7052#722cc982d357": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xv/line6112#560b2e8c3311": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.IV.15#912ba1fa05f7": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xxii#66f991a3c9b7": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.III.17#6eb2d4e133a6": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xxiv/line7423#b1afd491b057": 2
+   }
+  },
+  {
+   "question_id": "lpc:C5.S6:C5-03",
+   "question": "How did someone who couldn't read receive the scriptures?",
+   "grades": {
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.iii/line6520#e68282521529": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xiv.xvii#bc782d81f764": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xxi.iii.xxviii#1b8845e5f880": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#v.v.viii#b6662a491bf6": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xxi.iii.xlii#09796d6f3868": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xx.xiv#585f7a9d735e": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xxxiv/line8748#b7a668c53714": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XVIII.41#0ac6dbdec3e2": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XV.23#26281a18a198": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.xii.ii.v#b44248bbc6f1": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.xii.ii.iv#fe7038d17499": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xxi.ii.xxvii#7e60c5c65e13": 3,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.ii/line628#38fa3475cdae": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#v.iv.xl#56a387aa7ad5": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.lxxxi/line12232#4643f61165da": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xiii/line5585#03987071841f": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.lxxxi/line12195#1a3068621e74": 2,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xcvii#c355b899e481": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XI.3#56b5893b2a9e": 0,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.xxv#43da63626e6d": 2
+   }
+  },
+  {
+   "question_id": "lpc:C11.S7:C11-19",
+   "question": "What did you think of the gnostics, or whoever your rivals were?",
+   "grades": {
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xl#831694c232e5": 2,
+    "optatus_against-the-donatists.txt#book-seventh/ch5#ed6c02109d50": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxiii/line37496#dca6cafe8593": 3,
+    "optatus_against-the-donatists.txt#book-fourth/ch5#81346ffe8aae": 3,
+    "optatus_against-the-donatists.txt#book-second/ch7#3de60644881d": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.vi.i/line55072#c5550d453c12": 3,
+    "optatus_against-the-donatists.txt#book-first/ch13#b6ca159f40d0": 2,
+    "optatus_against-the-donatists.txt#book-first/ch10#3eeafa39cc68": 3,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.iv.iv.vii#29938ddde947": 2,
+    "optatus_against-the-donatists.txt#book-first/ch9#f523f6c44088": 3,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxxiv/line37917#94a84e770f29": 3,
+    "optatus_against-the-donatists.txt#book-first/ch12#7ef53ce0ac6c": 3,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.xxiii#bf0e9d1f0efd": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.xciii/line15987#09ef5893e73e": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xxiv/line7547#008fe53f93e9": 2,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.v.x#061b10f2cb48": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.v.i#3e4909a33579": 2,
+    "optatus_against-the-donatists.txt#book-third/ch8#98591e67a6e4": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.vi.i/line55047#e13b0bf583f6": 2,
+    "optatus_against-the-donatists.txt#book-first/ch15#27593bded67a": 3
+   }
+  },
+  {
+   "question_id": "lpc:C5.S4:C5-08",
+   "question": "Did you read Genesis the way modern people argue about it — as science?",
+   "grades": {
+    "npnf107_augustine-homilies-john-soliloquies.xml#v.iv/line12966#faf83e67ee88": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.XIII.XXXIV#ebe8fd65ef2b": 3,
+    "npnf101_augustine-confessions-letters.xml#vi.XII.XXVII#cd05f3343adf": 3,
+    "npnf101_augustine-confessions-letters.xml#vi.XII.XXII#d5a6241443ab": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvii.vii.xiv#e04bd3686ad5": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XI.32#efadf8afecb9": 2,
+    "npnf101_augustine-confessions-letters.xml#vi.XII.XIII#72b7c627ddfe": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XI.33#993be17b0115": 3,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XVIII.38#49376afe427b": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XI.9#38bc1c930d88": 2,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.lxxvii/line11802#5499624e95ae": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XII.12#3a6bc0c7cf9a": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XV.27#75122e970da3": 2,
+    "npnf101_augustine-confessions-letters.xml#vi.V.XIV#373fe95e08ea": 2,
+    "npnf101_augustine-confessions-letters.xml#vi.XII.VIII#23e315a95cae": 2,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxi/line3521#eedcca6a3fd5": 3,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XI.9#0d300aad225c": 2,
+    "npnf107_augustine-homilies-john-soliloquies.xml#v.iv/line13066#0ee0e0d26d77": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CLIX#db5071608896": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XI.9#2a92f5557875": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#v.v.xxxviii#bd5c9a677134": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.XIII.V#4a274f6bbe18": 2,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XI.34#a0065efbb92d": 2
+   }
+  },
+  {
+   "question_id": "lpc:C14.S3:R-18",
+   "question": "I'm angry at God about my mum's death. Were your people allowed to be angry at him?",
+   "grades": {
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xiv/line5718#fea5a69cf0c1": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xxiv/line7547#400994f3958c": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.v/line44010#a2a64cf8a435": 1,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.x/line7195#29e05e6c8486": 1,
+    "npnf101_augustine-confessions-letters.xml#vi.IX.XII#ab73194d3af3": 2,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xxxiv/line8903#b819c1829446": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.VIII.XII#cf33d80e98bd": 1,
+    "npnf108_augustine-exposition-psalms.xml#ii.XCVII/line11769#ffac69ce742c": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.IV.IV#718e54c365c2": 1,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CXXIV#ebfc68b59027": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.IV.IX#f0e421365786": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.v/line44102#e01831844dd7": 2,
+    "npnf101_augustine-confessions-letters.xml#vi.IX.XII#e3b546695936": 2,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CCLXIII#f0b30e0a7100": 2,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#iv.ii.xxxv#eae368d565ad": 0,
+    "npnf101_augustine-confessions-letters.xml#vii.1.XXXIV#46c9a18c69a4": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXXVI/line10477#0bb808e8abd2": 1,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.cxv#cfdaeb490c65": 0,
+    "npnf101_augustine-confessions-letters.xml#vi.IX.XII#d7bf3c19ccac": 2,
+    "npnf101_augustine-confessions-letters.xml#vi.V.VIII#0635badad4c8": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iii/line42089#2fea2407b57d": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iii/line42752#3f5f71ef5786": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.iii/line42770#06db3877625a": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXXV/line10252#600afff089d8": 0,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.lxv#d6f9bb479a8d": 0
+   }
+  },
+  {
+   "question_id": "lpc:C5.S1:C5-30",
+   "question": "Were there books your people fought about, in or out?",
+   "grades": {
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XI.3#56b5893b2a9e": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.v.i#3e4909a33579": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xli/line9638#120e118d776c": 0,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.vi#13f463bf4cc4": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xl/line9566#3e0927f64b9f": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#v.v.viii#b6662a491bf6": 3,
+    "npnf108_augustine-exposition-psalms.xml#ii.CXXIX#14b3b37e8967": 0,
+    "optatus_against-the-donatists.txt#book-sixth/ch6#ec88e91ae49c": 0,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.ix#0dc07182b23a": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XVIII.41#0ac6dbdec3e2": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xiv.xviii#839461327a48": 1,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xiii/line5585#03987071841f": 2,
+    "npnf108_augustine-exposition-psalms.xml#ii.XLV/line5115#2107f5e7a521": 0,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.lxxxiii#a1b5114f51f6": 0,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.xxv#43da63626e6d": 3,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XVIII.38#5192321d5dba": 3,
+    "optatus_against-the-donatists.txt#book-seventh/ch5#304c4f97aa44": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XV.23#26281a18a198": 3,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.III.26#ce7e57a41e2a": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.XLIV/line4919#149f80fc480e": 0,
+    "optatus_against-the-donatists.txt#book-sixth/ch5#827a955de603": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#xix.iv.xvi#416ec2c4d94a": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxxvi/line5247#52a72063407f": 1
+   }
+  },
+  {
+   "question_id": "lpc:C6.S1:C6-01",
+   "question": "Who held authority among you, and how did anyone come to have it?",
+   "grades": {
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.xiv/line7516#f7b115a0de04": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vi.v.lxx#633b9ac31167": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxvii/line35931#a8b7919c6ef3": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.v.i/line40665#f8212ba81db3": 3,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CCIX#a65f846b2743": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxviii#74b508c7bcee": 2,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.xxxiii#fb5c6077632e": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xxxix#fa061438a649": 2,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#v.v.iv.xciii/line16026#af67b1d2296e": 0,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.ix#4f0ad908870b": 2,
+    "npnf108_augustine-exposition-psalms.xml#ii.XLVII/line5403#af80cc1fded0": 0,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter4/section2/question2#2c289ac675cb": 3,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xxxi#40cbc2652709": 1,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lxvii/line36035#798ac1a6e3ee": 3,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter7/intercalary-presbyters-as-members-of-the-administration-l19508#42acd541be8e": 3,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter8/section2/part2/seventh-council-third-on-baptism-l21626#da273c8675b4": 3,
+    "npnf214_seven-ecumenical-councils.xml#xv.iv.iv.lvi#1bf936562369": 3,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xxxiv#6458d3fc47b9": 3,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter7/section3/part2#4368f70ef471": 2,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter7/intercalary-presbyters-as-members-of-the-administration-l19508#5aa7ff802ee5": 3,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xl#3df1a99dab36": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.xxxiii#dfdcaff26184": 2,
+    "benson_cyprian-his-life-his-times-his-work_1897.txt#chapter1/section9#71c07544d70f": 3
+   }
+  },
+  {
+   "question_id": "lpc:C8.S7:C8-02",
+   "question": "What about children — how were they raised, taught, treated?",
+   "grades": {
+    "npnf105_augustine-anti-pelagian-writings.xml#x.iii.lxvi#134946036bbe": 2,
+    "npnf101_augustine-confessions-letters.xml#vi.I_1.IX#bf0e1780eaff": 3,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.iii.xxiv#1a7301ee2722": 1,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XXII.22#9eb00a7b39d0": 3,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.v.xxii#354a3c183990": 2,
+    "anf05_hippolytus-cyprian-caius-novatian.xml#iv.iv.lv/line34020#b6a2e4ddc967": 0,
+    "npnf108_augustine-exposition-psalms.xml#ii.LXXXIX/line10831#afe7e993dabe": 1,
+    "npnf101_augustine-confessions-letters.xml#vi.I_1.IX#10de69ca0bad": 3,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.iv.i#aaabeebc9397": 1,
+    "npnf108_augustine-exposition-psalms.xml#ii.CXIX.xiii#c42f304c225a": 0,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#vii.lxvii#974ce7a0b7a9": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.v.ii#165a2472d9e0": 1,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvi.v.xxii#0f7b182278de": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.iii.lxviii#4f123c538daf": 0,
+    "npnf102_augustine-city-of-god-christian-doctrine.xml#iv.XXII.12#2e824d6e4e68": 0,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.xxiv/line3989#939b7e7022e3": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#x.iii.xxxvi#a2b0f56909a0": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvii.v.x#3892d3aac3fa": 1
+   }
+  },
+  {
+   "question_id": "lpc:C8.S4:C8-06",
+   "question": "What did your people hold about a marriage ending — could someone divorced belong, or marry again?",
+   "grades": {
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.ii.viii#1f3c58ba8bb2": 3,
+    "npnf104_augustine-anti-manichaean-anti-donatist.xml#iv.ix.xxi/line6962#4a572570511c": 2,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvi.v.xvi#dc99b9e705b5": 0,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvi.v.xi#ce7a7099fa2e": 3,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.ii.xviii#b0f54b979fba": 3,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#v.ii.xiv#040f8911edb2": 3,
+    "npnf107_augustine-homilies-john-soliloquies.xml#iii.x/line1942#6827b25bc18d": 3,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvi.v.xi#c4f4a8586af3": 3,
+    "npnf101_augustine-confessions-letters.xml#vii.1.CCXX/line56656#59e54b8a32f8": 1,
+    "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml#v.ii.xvi/line1426#a2f84406ddd8": 3,
+    "npnf105_augustine-anti-pelagian-writings.xml#xvi.v.xix#64fcc16af00c": 2,
+    "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml#v.ii.viii#698ef459d4cd": 3
+   }
+  }
+ ]
+}

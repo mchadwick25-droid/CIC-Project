@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "work_key": "knox-works-v2-laing1895/the-buke-of-discipline-the-first-book-of-discipline-1560",
+ "file": "knox_works-v2_laing1895.txt",
+ "title": "The First Book of Discipline (The Buke of Discipline, 1560), in Knox's History",
+ "row_ids": [
+  "knox_works-v2_laing1895--first-book-of-discipline-1560"
+ ],
+ "work_lines": [
+  7440,
+  10628
+ ],
+ "in_brief": "Scottish reforming ministers' plan to the Council for a national church: preaching, two sacraments, chosen ministers, schools, poor relief and discipline. Many nobles signed it, but it was refused when put forward for the Queen's approval. The held texts disagree on when it was commissioned.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Knox's History says Winram, Spottiswood, Willock, Douglas, Row and Knox himself were charged to draw up the Kirk's policy and discipline, and did so.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5286,
+     "words": "Commissioun and charge was gevin to Mr. Johne"
+    },
+    {
+     "line": 5290,
+     "words": "the Kirk, as weill as thei had done the Doctrin"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The preface says the Great Council charged the ministers to write their judgements on reforming religion, which they held had been utterly corrupted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7542,
+     "words": "FROME youre Honouris we receaved a charge"
+    },
+    {
+     "line": 7546,
+     "words": "oure jugementis tuiching the Reformatioun of Religioun"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface dates the charge 29 April 1560, and the conclusion is dated Edinburgh, 20 May. Knox's History places the commission after the August 1560 Parliament.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7542,
+     "words": "charge, daittit at Edinburgh, xxix"
+    },
+    {
+     "line": 10420,
+     "words": "The 20 of Maij 1560."
+    },
+    {
+     "line": 5284,
+     "words": "THE Parliament dissolved, consultatioun was had"
+    },
+    {
+     "line": 23711,
+     "words": "which met at Edinburgh in August 1560"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to the Great Council of Scotland, then admitted to government, by ministers who sign themselves its humble servants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7497,
+     "words": "TO THE GREAT COUNSALL OF SCOTLAND NOW ADMITTED"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A plan for a reformed national church, set out under heads: doctrine, sacraments, idolatry, ministers, provision, church wealth, discipline, elders and deacons, and order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7576,
+     "words": "THE FIRST HEAD, OF DOCTRINE."
+    },
+    {
+     "line": 9273,
+     "words": "THE SEVINT HEID, OF ECCLESIASTICALL DISCIPLINE."
+    },
+    {
+     "line": 9678,
+     "words": "THE NNYT HEADE, CONCERNYNG THE POLECIE"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Written by reforming ministers against what they call the Papistry. They ask the Council to admit nothing God's plain word does not approve, and to reject nothing it cannot disprove from that word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7556,
+     "words": "Goddis plane word sall not approve"
+    },
+    {
+     "line": 7562,
+     "words": "ye repudiat na thing for pleasour"
+    },
+    {
+     "line": 10360,
+     "words": "of thingis which heirtofoir have altogidder bene abused"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "A Council act of January 1560 (1561 new style) records signers approving it, provided bishops and beneficed men who joined them kept revenues for life while upholding the ministry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10428,
+     "words": "WE, quhilkis hes subscryvit thir Presentis"
+    },
+    {
+     "line": 10433,
+     "words": "Providing that the Bischoppis, Abbotis, Priouris"
+    },
+    {
+     "line": 10425,
+     "words": "of January 1560-1"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Knox's History says many nobles approved it, but others, gripping church property or wanting licence, resented it and mocked it as devout imaginations.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5292,
+     "words": "approved it, and willed the samyn"
+    },
+    {
+     "line": 5298,
+     "words": "some had greadelie gripped to the possessionis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Knox says the preachers urged that it be made law, and that he inserted the whole book in his History for later generations to judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7440,
+     "words": "The Preachearis vehementlie exhorted us"
+    },
+    {
+     "line": 7447,
+     "words": "we have thocht expedient to insert the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Knox's History says the book was later put forward for the Queen's ratification, scoffed at and refused. Laing says the greed of some nobles holding church lands kept its plan from being established.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12117,
+     "words": "Heirafter was the Buke of Discipline proponed"
+    },
+    {
+     "line": 12144,
+     "words": "perceaving that the Buke of Discipline was refused"
+    },
+    {
+     "line": 23724,
+     "words": "selfish rapacity of some"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Laing notes the Glasgow manuscript omits the book, and the later manuscripts of Knox that contain it copy Calderwood's printed edition of 1621.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7456,
+     "words": "are omitted in the Glasgow MS."
+    },
+    {
+     "line": 7457,
+     "words": "literally copied"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Laing's edition (1895 reissue of 1848). His notes compare the 1566 manuscript with Vautrollier's partial printing and the 1621 edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7505,
+     "words": "There is no separate title either in the MS. 1566"
+    },
+    {
+     "line": 3,
+     "words": "reissue of the Wodrow Society"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The text is in sixteenth-century Scots spelling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7542,
+     "words": "FROME youre Honouris we receaved a charge"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "It points readers to the Order of Geneva for ministering the sacraments and for the Catechism to be taught to children.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7654,
+     "words": "And albeit the Ordour of Geneva"
+    },
+    {
+     "line": 8565,
+     "words": "in the Booke of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The printed text includes notes marked Additio and records of what the Lords agreed to or referred, so not every line is the drafters' proposal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9213,
+     "words": "THE LORDIS CONDISCENDIS THAT THE MANSE"
+    },
+    {
+     "line": 10151,
+     "words": "REFERRES THIS ARTICLE TO THE JUDGMENT OF THE CHURCHE"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Laing warns that the copy in Spottiswood's History omits and alters many passages, though Spottiswood says he inserts it word by word.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23737,
+     "words": "with the copy inserted by Spottiswood"
+    },
+    {
+     "line": 23738,
+     "words": "how very little reliance can be placed"
+    },
+    {
+     "line": 23860,
+     "words": "implicit reliance should not be placed"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture alone, and abolishing holy days",
+   "ref": "First Head, of Doctrine",
+   "lines": [
+    7576,
+    7631
+   ],
+   "anchor": {
+    "line": 7599,
+    "words": "understand nott onlie the Scripturis"
+   },
+   "speaker": "The reforming ministers to the Council",
+   "questions": [
+    "C5.S1d",
+    "C7.S6",
+    "C9.S5"
+   ],
+   "establishes": "Old and New Testaments hold all things needful; vows of chastity, fasting days, prayer for the dead, saints' days and Christmas are to be abolished, and obstinate teachers of them punished by magistrates.",
+   "limit": "A proposal to government, asking state punishment. It does not show what was enforced."
+  },
+  {
+   "id": "p2",
+   "label": "Two sacraments, and how to give them",
+   "ref": "Second Head, of Sacraments",
+   "lines": [
+    7632,
+    7706
+   ],
+   "anchor": {
+    "line": 7676,
+    "words": "that sitting at a table is most convenient"
+   },
+   "speaker": "The reforming ministers to the Council",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Baptism and Supper only, after teaching in a known tongue; water alone in baptism; communicants sit at table, and all receive bread and wine.",
+   "limit": "A prescribed order for uniformity; it notes some churches already used Geneva's."
+  },
+  {
+   "id": "p3",
+   "label": "How a minister is chosen and tried",
+   "ref": "Fourth Head, of Ministers",
+   "lines": [
+    7736,
+    7812
+   ],
+   "anchor": {
+    "line": 7748,
+    "words": "It apperteneth to the Pepill"
+   },
+   "speaker": "The reforming ministers to the Council",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Each congregation elects its minister and candidates are examined, but a church that unreasonably refuses an approved man may be compelled to receive him.",
+   "limit": "The plan's rule, with the superintendent's council able to present a man if a church delays. Practice is not shown."
+  },
+  {
+   "id": "p4",
+   "label": "A school for every church",
+   "ref": "For the Schools",
+   "lines": [
+    8516,
+    8684
+   ],
+   "anchor": {
+    "line": 8558,
+    "words": "that everie severall Churche have a Scholmaister"
+   },
+   "speaker": "The reforming ministers to the Council",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Churches get schoolmasters, or in the country a reader or minister teaches; notable towns get colleges; the rich pay for their children, the poor are supported.",
+   "limit": "A plan asking government to act. It does not show schools that existed."
+  },
+  {
+   "id": "p5",
+   "label": "Spare the poor labourers from harsh tithes",
+   "ref": "Sixth Head, of the Patrimony",
+   "lines": [
+    9050,
+    9104
+   ],
+   "anchor": {
+    "line": 9060,
+    "words": "ye have respect to your pure brethren"
+   },
+   "speaker": "The reforming ministers to the Council",
+   "questions": [
+    "C10.S6",
+    "C10.S4"
+   ],
+   "establishes": "Ministers, poor and schools are to be funded by the church; labourers need reasonable tithes, and gentlemen oppressing tenants are rebuked.",
+   "limit": "An appeal to lords, some of whom it accuses. The note below records what the Lords concluded."
+  },
+  {
+   "id": "p6",
+   "label": "Discipline, excommunication and restoring the penitent",
+   "ref": "Seventh Head, of Discipline",
+   "lines": [
+    9273,
+    9530
+   ],
+   "anchor": {
+    "line": 9277,
+    "words": "As that no Commoun-wealth can flurische"
+   },
+   "speaker": "The reforming ministers to the Council",
+   "questions": [
+    "C7.S5",
+    "C14.S7"
+   ],
+   "establishes": "Public sins are reproved; the stubborn are excommunicated and shunned except by wife and family; penitents confess publicly and are embraced back; all ranks are subject.",
+   "limit": "Prescribed procedure for a new church. It also asks the civil sword to kill for some crimes."
+  },
+  {
+   "id": "p7",
+   "label": "Burial without prayers for the dead",
+   "ref": "Of Burial",
+   "lines": [
+    10125,
+    10204
+   ],
+   "anchor": {
+    "line": 10129,
+    "words": "BURIALL in all aiges hath bene holden"
+   },
+   "speaker": "The reforming ministers to the Council",
+   "questions": [
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "The dead are buried with sober company and no singing or reading, lest people think it helps the dead. Prayers for the dead are called idolatry; funeral sermons risk superstition and favouring the rich.",
+   "limit": "A proposal. An added note lets particular churches follow their own practice here with their ministry's consent, and the article is marked as referred to the church's judgement."
+  },
+  {
+   "id": "p8",
+   "label": "Marriage, consent and divorce",
+   "ref": "Of Marriage",
+   "lines": [
+    9970,
+    10122
+   ],
+   "anchor": {
+    "line": 9974,
+    "words": "Becaus that Mariage, the blessed ordinance"
+   },
+   "speaker": "The reforming ministers to the Council",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Children seek parents' consent; ministers or magistrates may overrule unreasonable refusal; minimum ages; public banns; divorce for adultery, with the innocent free.",
+   "limit": "A proposal that would have adulterers put to death. It is not a record of how marriages went."
+  }
+ ]
+}

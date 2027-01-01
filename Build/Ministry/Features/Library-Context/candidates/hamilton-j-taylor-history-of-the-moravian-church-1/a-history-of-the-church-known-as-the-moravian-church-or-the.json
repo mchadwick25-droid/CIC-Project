@@ -1,0 +1,398 @@
+{
+ "schema_version": 1,
+ "work_key": "hamilton-j-taylor-history-of-the-moravian-church-1/a-history-of-the-church-known-as-the-moravian-church-or-the",
+ "file": "hamilton-j-taylor_history-of-the-moravian-church_1900.txt",
+ "title": "A History of the Moravian Church in the eighteenth and nineteenth centuries (J. Taylor Hamilton, 1900)",
+ "row_ids": [
+  "hamilton-j-taylor_history-of-the-moravian-church_1900--a-history-of-the-church-known-as-the-moravian-church-or-the"
+ ],
+ "work_lines": [
+  25,
+  30213
+ ],
+ "in_brief": "A Moravian church historian's 1900 account of his church, from the background to its revival at Herrnhut down to the General Synod of 1899, including its inner life, missions and doctrine. It is an insider's history, which also criticises some of the church's past.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is J. Taylor Hamilton, named on the title page as professor of church history in the Moravian Theological Seminary at Bethlehem, Pennsylvania.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "Professor of Church History in the Moravian"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated at Bethlehem on 18 June 1900, and the title page carries the year 1900.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "Bethlehem, Pennsylvania, June"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The author says it was completed in the bicentenary year of Zinzendorf's birth and dedicates it to his memory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "Completed in the year memorable as the bicentenary"
+    },
+    {
+     "line": 72,
+     "words": "two hundred years that followed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A church history tracing the renewal, inner development and worldwide missions of the Moravian Church. Its chapters run from the background before Herrnhut to the General Synod of 1899.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "attempt to trace the renewal and development"
+    },
+    {
+     "line": 71,
+     "words": "spread of its missionary undertakings"
+    },
+    {
+     "line": 396,
+     "words": "The Development of Herrnhut, and the Resusci"
+    },
+    {
+     "line": 565,
+     "words": "The General Synod of 1899"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writing is from within the church: the preface calls Zinzendorf the instrument in God's hand for reviving the almost extinct Church of the Bohemian and Moravian Brethren.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "instrument in"
+    },
+    {
+     "line": 68,
+     "words": "God's hand for the resuscitation"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author also judges his own church's past: of the West Indian land purchases he says they began a policy of doubtful legitimacy and expediency.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9362,
+     "words": "inaugurated a policy of doubtful"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The author says the book enters what is largely a new field of history and asks readers to judge it leniently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "new field of history"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The bibliography lists the church's archives at Bethlehem, synod reports, congregation diaries and earlier histories among the chief sources.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "chief sources for the history of the Moravian"
+    },
+    {
+     "line": 97,
+     "words": "very extensive archives of the Moravian"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The preface thanks archivists and officers of the church at Bethlehem, Herrnhut, Fairfield and London for information.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "Archivist of the Brethren's Unity"
+    },
+    {
+     "line": 83,
+     "words": "To their kind assistance"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The book is written in English; its bibliography includes many German works and manuscripts.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "Completed in the year memorable"
+    },
+    {
+     "line": 249,
+     "words": "Geschichte der erneuerten Briiderkirche"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is the 1900 printing by the Times Publishing Company of Bethlehem, Pennsylvania, with two appendices: a list of bishops and the church's doctrinal position.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "TiMBS Publishing Company"
+    },
+    {
+     "line": 29640,
+     "words": "THE DOCTRINAL POSITION OF THE MORAVIAN"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Hamilton says the 'Period of Sifting', with its figurative theory of the Trinity and exaggerated view of the power of Christ's blood, added nothing permanent to the church's theology: Zinzendorf repudiated its main features.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9901,
+     "words": "\"Period of Sifting,\" with its figurative theory"
+    },
+    {
+     "line": 9904,
+     "words": "thoroughly repudiated as its main"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Hamilton's wording about native peoples carries his own judgments: in telling the fate of the Christian Indian villages on the Tuscarawas he writes of 'dusky converts' and 'savage neighbors'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13033,
+     "words": "the dusky converts"
+    },
+    {
+     "line": 13080,
+     "words": "savage neighbors"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title page and preface, lines 25-86"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The communion at Berthelsdorf, 13 August 1727",
+   "ref": "Chapter IV",
+   "lines": [
+    2472,
+    2571
+   ],
+   "anchor": {
+    "line": 2473,
+    "words": "in a realization of the presence of the Lord"
+   },
+   "speaker": "Hamilton, quoting a poem by Montgomery",
+   "questions": [
+    "C6.S9",
+    "C2.S6"
+   ],
+   "establishes": "Hamilton's account of the communion he calls the renewed church's spiritual birthday: confession, prayers for unity, absolution, and what he describes as a veritable baptism of the Spirit.",
+   "limit": "A Moravian historian's account written more than 170 years later. His religious reading of the day is part of the account."
+  },
+  {
+   "id": "p2",
+   "label": "Daily life of prayer and worship at Herrnhut",
+   "ref": "Chapter V",
+   "lines": [
+    2600,
+    2831
+   ],
+   "anchor": {
+    "line": 2601,
+    "words": "Intercession,\" called forth"
+   },
+   "speaker": "Hamilton",
+   "questions": [
+    "C7.S3",
+    "C7.S2",
+    "C12.S5",
+    "C7.S6"
+   ],
+   "establishes": "Round-the-clock intercession, bands, daily services, burial without mourning dress, open-air Easter, communion without explaining the words of institution, love feasts, daily texts and the lot.",
+   "limit": "Describes one community, Herrnhut, in about 1727 to 1732, with some later developments. It is a historian's summary, not the members' own words."
+  },
+  {
+   "id": "p3",
+   "label": "The call to preach to enslaved people in the West Indies",
+   "ref": "Chapter VI",
+   "lines": [
+    3061,
+    3174
+   ],
+   "anchor": {
+    "line": 3069,
+    "words": "condition of the slaves in the Danish"
+   },
+   "speaker": "Hamilton, quoting Spangenberg",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "After Zinzendorf reports what Anthony told him of the slaves in the Danish West Indies, Dober and Leopold resolve to go; Anthony then says reaching them would require becoming a slave.",
+   "limit": "The missionaries' motives as told by their own church. Anthony's words reach the reader only in summary."
+  },
+  {
+   "id": "p4",
+   "label": "Mission land and slavery in the Danish West Indies",
+   "ref": "Chapter XIX",
+   "lines": [
+    9354,
+    9378
+   ],
+   "anchor": {
+    "line": 9363,
+    "words": "Taking the institution of slavery as"
+   },
+   "speaker": "Hamilton",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Hamilton says missionaries at first made no protest against slavery as such, but sought to soften it by securing converts as mission labourers. This brought suspicion on them as both task-masters and teachers.",
+   "limit": "A retrospective judgment by a Moravian in 1900, about these islands in the mid-1700s. The praise of the converts' loyalty is also his."
+  },
+  {
+   "id": "p5",
+   "label": "The killing of Christian Indians at Gnadenhuetten",
+   "ref": "Chapter XXX",
+   "lines": [
+    13072,
+    13126
+   ],
+   "anchor": {
+    "line": 13115,
+    "words": "Christian and six"
+   },
+   "speaker": "Hamilton",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "American militia under Colonel Williamson killed ninety Christian and six non-Christian Indians, none striking a blow; the dead had been unjustly charged with frontier outrages.",
+   "limit": "A Moravian historian's account, sympathetic to the victims. It names militia and frontiersmen, and does not by itself show how others judged the event."
+  },
+  {
+   "id": "p6",
+   "label": "Zinzendorf's characteristic teaching as Hamilton sums it up",
+   "ref": "Chapter XX",
+   "lines": [
+    9937,
+    9983
+   ],
+   "anchor": {
+    "line": 9950,
+    "words": "the sacrifice of the God-man on the cross"
+   },
+   "speaker": "Hamilton",
+   "questions": [
+    "C1.S3",
+    "C4.S4",
+    "C4.S1"
+   ],
+   "establishes": "Christ as God and prayed to directly; atonement on the cross; assurance by faith with regeneration; continuing struggle with sin; daily fellowship with the Saviour.",
+   "limit": "A historian's summary of one leader's theology, not Zinzendorf's own words. Hamilton says these tenets were held fairly steadily from first to last, and that some of the terminology later became obsolete."
+  },
+  {
+   "id": "p7",
+   "label": "The church's stated doctrine: Scripture, Trinity, sin",
+   "ref": "Appendix B",
+   "lines": [
+    29636,
+    29775
+   ],
+   "anchor": {
+    "line": 29694,
+    "words": "constitutes the sole norm of faith"
+   },
+   "speaker": "Hamilton, quoting the General Synod of 1899 and a catechism",
+   "questions": [
+    "C5.S1d",
+    "C4.S2"
+   ],
+   "establishes": "Scripture as the only rule of faith, faith in the crucified Christ at the centre, a trinitarian position, and inherited sin affirmed without theories about it.",
+   "limit": "The official position around 1899 as presented by a church member. It does not show what Moravians in the 1700s taught in every point."
+  },
+  {
+   "id": "p8",
+   "label": "Death, resurrection, judgment and the end",
+   "ref": "Appendix B, close",
+   "lines": [
+    30120,
+    30213
+   ],
+   "anchor": {
+    "line": 30128,
+    "words": "conscious existence of every individual soul"
+   },
+   "speaker": "Hamilton, quoting the Easter Litany and the catechism",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S6"
+   ],
+   "establishes": "Synods had not defined eschatology, yet the church teaches conscious existence after death, bodily resurrection, Christ's return to judge, and everlasting punishment of those condemned.",
+   "limit": "The church's position as stated in 1900. Members could differ on the millennium; the text says both views were found among them."
+  }
+ ]
+}

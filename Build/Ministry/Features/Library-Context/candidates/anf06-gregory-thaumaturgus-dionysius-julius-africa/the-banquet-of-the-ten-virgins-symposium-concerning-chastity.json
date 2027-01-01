@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-banquet-of-the-ten-virgins-symposium-concerning-chastity",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "The Banquet of the Ten Virgins, or On Chastity",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-banquet-of-the-ten-virgins-symposium-concerning-chastity"
+ ],
+ "work_lines": [
+  29822,
+  34627
+ ],
+ "in_brief": "A dialogue printed as Methodius's, in which virgins at a garden banquet praise chastity in turn. It sets virginity above marriage without forbidding marriage, argues for free will against fate, and has a hymn to Christ near its end.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator calls the Banquet the only complete work of Methodius to survive. An editorial note judges it genuine, though it may have been corrupted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29775,
+     "words": "complete work of this writer which has come down to us is his"
+    },
+    {
+     "line": 37024,
+     "words": "The Banquet appears"
+    },
+    {
+     "line": 37026,
+     "words": "may have been corrupted"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The introduction says Methodius was martyred about the year 312. If the dialogue is his, it was written before then.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29763,
+     "words": "about the year 312, he suffered martyrdom"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a dialogue: Gregorion reports to Euboulios what Theopatra told her of a banquet in Arete's garden, where virgins each gave a discourse in praise of virginity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29878,
+     "words": "came here for this reason, do you want to hear"
+    },
+    {
+     "line": 29906,
+     "words": "am repeating the words of"
+    },
+    {
+     "line": 29973,
+     "words": "That each of you shall pronounce a discourse in"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The edition's note says the idea, and some ideas, are borrowed from Plato's Symposium, and that the work is designed to contrast with it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29827,
+     "words": "The idea, and some of the ideas borrowed from the"
+    },
+    {
+     "line": 29828,
+     "words": "Symposium of Plato, but designed to furnish a contrast"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The work sets virginity above marriage as the best way of life, while its second discourse insists that the Word did not abolish marriage or the begetting of children.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29994,
+     "words": "this best and noblest manner of life alone is the"
+    },
+    {
+     "line": 30280,
+     "words": "altogether abolish the generation of children"
+    },
+    {
+     "line": 30561,
+     "words": "he will know not to despise the procreation of children"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Thekla argues at length that people have free will and that neither stars nor fate cause sin, and that God is not the cause of evils.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33084,
+     "words": "free-will, and prove that"
+    },
+    {
+     "line": 33261,
+     "words": "Whoever has the least intelligence will confess that God"
+    },
+    {
+     "line": 33381,
+     "words": "in our own power, and not decided by the stars"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "An editorial note thinks the allegory was designed to answer painful discussions in the Church stirred by Origen's conduct. That is the editor's inference, not a stated purpose.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30005,
+     "words": "evidence abounds, in the course of this allegory, that it was"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The translator notes that certain phrases led some to think Methodius leaned to Arianism, and he rejects this, holding that Methodius meant the Son's earlier begetting as eternal.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 32843,
+     "words": "Certain phrases like this have led to the opinion that Methodius"
+    },
+    {
+     "line": 32844,
+     "words": "was inclined to Arianism. There is no ground"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The translator worked from a Greek text: a note explains that one English phrase is the obvious equivalent of the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30685,
+     "words": "This is the obvious English equivalent of the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This English translation follows Migne's text almost entirely; at Thekla's hymn to Christ, near the end, a note says Jahn's text is followed instead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29795,
+     "words": "The following translation has been made almost"
+    },
+    {
+     "line": 34181,
+     "words": "The text of Jahn is here followed"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The introduction says Combefis printed in 1644 only what Photius had preserved of the Banquet; Allatius first published the complete work in 1656 from a Vatican manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29789,
+     "words": "published an edition of his works in 1644; but only so much of the"
+    },
+    {
+     "line": 29791,
+     "words": "Leo Allatius published for the first time a"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The speakers are figures in a literary dialogue; an editorial note calls them allegorical beings, not women of flesh and blood. Their speeches are not records of real women talking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29964,
+     "words": "freedoms of the converse must offend unless we bear in mind that these"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Tusiane's speech disparages Jews, saying they have fallen from the hope of future good and calling them uncircumcised in heart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33537,
+     "words": "that the Jews have wonderfully fallen from the hope of"
+    },
+    {
+     "line": 33597,
+     "words": "uncircumcised in heart, think that the most beautiful"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The introduction says Methodius was also called Eubulius; the editor thinks this only a pen name taken for the Banquet, where Euboulios is a speaker. The closing talk also names a Methodios.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29754,
+     "words": "Methodius, who is also called Eubulius"
+    },
+    {
+     "line": 29755,
+     "words": "But this seems"
+    },
+    {
+     "line": 34389,
+     "words": "report is that she was present with Methodios"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Tusiane expects resurrection in the seventh thousand years, then a millennium of rest with Christ. An editorial note says Methodius did not adopt the Chiliasts' errors, but kept up witness to an early idea.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 33473,
+     "words": "the earth, which at length, in the seventh thousand of years"
+    },
+    {
+     "line": 33740,
+     "words": "millennium of rest"
+    },
+    {
+     "line": 33478,
+     "words": "Methodius did not adopt the errors of the Chiliasts"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "introduction, lines 29728-29820; the dialogue's opening, 29822-29983, and ending, 34371-34558"
+  },
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 29728-29820, and the dialogue's opening, 29822-29983"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ as first of virgins",
+   "ref": "Discourse I, chs. 4-5",
+   "lines": [
+    30172,
+    30261
+   ],
+   "anchor": {
+    "line": 30184,
+    "words": "Because it was reserved for the Lord alone to be the"
+   },
+   "speaker": "Marcella, a character in the dialogue",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Marcella argues that Christ first taught virginity, lived it, and leads a choir of virgins fewer than the countless other saints.",
+   "limit": "One character's case in a literary work; the next speaker disputes its claim that people should no longer beget children.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Marriage is not abolished",
+   "ref": "Discourse II, chs. 1-7",
+   "lines": [
+    30265,
+    30604
+   ],
+   "anchor": {
+    "line": 30280,
+    "words": "altogether abolish the generation of children"
+   },
+   "speaker": "Theophila, a character, with an interruption by Marcella",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Theophila defends marriage and childbearing as God's continuing work, while still placing virginity above them.",
+   "limit": "A character's argument within one book, not a ruling of any church; it includes frank talk of conception."
+  },
+  {
+   "id": "p3",
+   "label": "A gift not to be taken up rashly",
+   "ref": "Discourse III, chs. 13-14",
+   "lines": [
+    31152,
+    31263
+   ],
+   "anchor": {
+    "line": 31235,
+    "words": "Consider besides how, in addition to the words"
+   },
+   "speaker": "Thaleia, a character, expounding Paul",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Reading 1 Corinthians 7, Thaleia calls virginity a gift of God and says those unable to persevere should marry.",
+   "limit": "Her reading of Paul; it shows how this book handles the text, not how Christians generally lived."
+  },
+  {
+   "id": "p4",
+   "label": "The Church as mother giving birth in baptism",
+   "ref": "Discourse VIII, chs. 5-8",
+   "lines": [
+    32677,
+    32825
+   ],
+   "anchor": {
+    "line": 32729,
+    "words": "labouring and bringing forth natural men as spiritual men"
+   },
+   "speaker": "Thekla, a character",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "The woman of Revelation 12 is read as the Church, who gives birth to the baptised, stamped with Christ's likeness. Thekla denies that the child is Christ himself.",
+   "limit": "An allegorical reading of Revelation. The translator thinks taking the child as Christ is probably right; a bracketed note answers that Methodius has strong support among the ancients."
+  },
+  {
+   "id": "p5",
+   "label": "Free will against fate",
+   "ref": "Discourse VIII, chs. 13-17",
+   "lines": [
+    33036,
+    33394
+   ],
+   "anchor": {
+    "line": 33245,
+    "words": "Now those who decide that man is not possessed of"
+   },
+   "speaker": "Thekla, a character",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "Thekla argues that people choose good or evil by their own power, and that blaming the stars makes God the author of evil.",
+   "limit": "Its target is astrology and fate, so it answers a question about free will from that side only; it is one character's argument."
+  },
+  {
+   "id": "p6",
+   "label": "Resurrection as the feast of tabernacles",
+   "ref": "Discourse IX, chs. 1-3",
+   "lines": [
+    33424,
+    33640
+   ],
+   "anchor": {
+    "line": 33557,
+    "words": "will all our tabernacles be firmly set up, when again the body shall"
+   },
+   "speaker": "Tusiane, a character",
+   "questions": [
+    "C3.S6",
+    "C3.S8",
+    "C11.S1"
+   ],
+   "establishes": "The tabernacles feast is read as the bodily resurrection in the seventh thousand of years; the law shadows the Gospel, and Jews are said to misread it.",
+   "limit": "Typology from one speech, with sharp words about Jews; it is not a report of Jewish teaching."
+  },
+  {
+   "id": "p7",
+   "label": "Thekla's hymn to the Bridegroom",
+   "ref": "Discourse XI, ch. 2",
+   "lines": [
+    34167,
+    34370
+   ],
+   "anchor": {
+    "line": 34179,
+    "words": "her: “I keep myself pure for Thee"
+   },
+   "speaker": "Thekla, leading a chorus of virgins",
+   "questions": [],
+   "establishes": "A hymn with a repeated refrain in which virgins go with torches to meet Christ, naming biblical figures such as Joseph, Judith and Susanna.",
+   "limit": "A hymn inside a literary dialogue; it does not show that any congregation sang it."
+  },
+  {
+   "id": "p8",
+   "label": "Is the tempted or the untempted better?",
+   "ref": "Discourse XI, ch. 3 (closing talk)",
+   "lines": [
+    34371,
+    34558
+   ],
+   "anchor": {
+    "line": 34546,
+    "words": "the soul which is concupiscent, and exercises self-control"
+   },
+   "speaker": "Euboulios and Gregorion in conversation",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Euboulios persuades Gregorion that a soul which feels desire and masters it is better than one that feels none.",
+   "limit": "A closing debate between two characters; the note linking it to Origen is the editor's own view."
+  }
+ ]
+}

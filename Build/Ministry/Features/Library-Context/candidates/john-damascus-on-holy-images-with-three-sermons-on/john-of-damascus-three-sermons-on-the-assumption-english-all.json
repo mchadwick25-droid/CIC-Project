@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "john-damascus-on-holy-images-with-three-sermons-on/john-of-damascus-three-sermons-on-the-assumption-english-all",
+ "file": "john-damascus_on-holy-images-with-three-sermons-on-the-assumption_allies1898.txt",
+ "title": "John of Damascus, three sermons on the Assumption of Mary (Allies's English, 1898)",
+ "row_ids": [
+  "john-damascus_on-holy-images-with-three-sermons-on-the-assumption_allies1898--john-of-damascus-three-sermons-on-the-assumption-english-allies-1898"
+ ],
+ "work_lines": [
+  4786,
+  6732
+ ],
+ "in_brief": "Three festival sermons on Mary's death, burial and taking up to heaven, printed as John of Damascus's, though his authorship has been disputed. They praise her as God's Mother, say her body was not corrupted, and address her in prayer. The preacher marks some scenes as his own supposition or as something said by others.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermons are printed as John of Damascus's; the preacher speaks in the first person and calls the last one his third on Mary's departure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: John of Damascus; translated by Mary H. Allies"
+    },
+    {
+     "line": 4786,
+     "words": "SERMON I ON THE ASSUMPTION"
+    },
+    {
+     "line": 6707,
+     "words": "sermon on thy departure, in lowly reverence to"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "John's authorship has been disputed. A notice in Migne's 1860 volume reports that Cave called the second sermon spurious, and that Oudin held all three wrongly ascribed. The notice rejects Cave's argument.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3396,
+     "words": "Fallitur Caveus, qui eam homi",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    },
+    {
+     "line": 3402,
+     "words": "contendunt, homilias illas nullatenus posse ad Damasc. referri",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    },
+    {
+     "line": 3405,
+     "words": "ita ut auctor illarum sit plane incertus",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "These are three festival sermons of praise, mixing doctrine, scripture types, narrative of Mary's death and direct address to her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6449,
+     "words": "We keep to-day the feast of her blessed and"
+    },
+    {
+     "line": 5210,
+     "words": "waves. The burning bush was a figure of"
+    },
+    {
+     "line": 6158,
+     "words": "body was laid in the tomb. Then it was"
+    },
+    {
+     "line": 5488,
+     "words": "We, too, approach thee to-day, O Queen"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The date is uncertain. The 1898 preface says about 727. A note in Migne's Greek-Latin edition argues from Sermon II that John was already old.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "preached by the Saint in or about A.D. 727"
+    },
+    {
+     "line": 34976,
+     "words": "jam senior et aſſecta ætate erat",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "They were preached for the feast of Mary's passing from the world. The third speaks of a holy night.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6449,
+     "words": "We keep to-day the feast of her blessed and"
+    },
+    {
+     "line": 6426,
+     "words": "refreshment in keeping with this holy night"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preacher addresses hearers who are present. In the second sermon he says he speaks in obedience to the orders of 'most excellent pastors'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5546,
+     "words": "praises. This is in obedience to your orders"
+    },
+    {
+     "line": 5562,
+     "words": "Master. Bear with me you who hang upon"
+    },
+    {
+     "line": 6424,
+     "words": "her, but myself and you who are here present"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "A dissertation in Migne's 1860 volume says John gave these sermons in Jerusalem. The third sermon addresses Mount Sion and speaks of 'this tomb'.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 35208,
+     "words": "Dormitione Virginis Hierosolymis habuisse",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    },
+    {
+     "line": 6587,
+     "words": "divine existence. Rejoice holy and divine"
+    },
+    {
+     "line": 6527,
+     "words": "This tomb is more precious than the tabernacle"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preacher holds that Mary truly died and was buried, that her body was not corrupted, and that it was taken up after three days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6158,
+     "words": "body was laid in the tomb. Then it was"
+    },
+    {
+     "line": 5334,
+     "words": "death, nor is it the prey of corruption"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He calls Mary God's Mother and Queen and prays to her, yet says she is not proclaimed as God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6261,
+     "words": "celebrate her falling asleep, not proclaiming"
+    },
+    {
+     "line": 5520,
+     "words": "O Queen, the dwelling - place of our Lord"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "He marks some scenes as supposition: what the apostles 'may well have' said, and words Mary spoke 'as we may well conjecture'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5968,
+     "words": "Church may well have addressed some such"
+    },
+    {
+     "line": 5987,
+     "words": "her going home. And she, as we may well"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The story of a Jew who pulled down the bier, lost the use of his hands and was healed on repenting is told as something 'asserted by many', in hostile wording.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6115,
+     "words": "beside the mark to mention here a thing that"
+    },
+    {
+     "line": 6119,
+     "words": "opposite mountains, a certain Jew, the slave of"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "He reads Old Testament things as figures of Mary, including Jacob's ladder, the burning bush, the ark and the golden urn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5210,
+     "words": "waves. The burning bush was a figure of"
+    },
+    {
+     "line": 5235,
+     "words": "forgotten Jacob's ladder. Is it not evident to"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The sermons were translated from Greek, and footnotes give some of the Greek behind the English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "TRANSLATED FROM THE ORIGINAL GREEK"
+    },
+    {
+     "line": 5580,
+     "words": "* OVTW Koi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Allies's 1898 English leaves out a paragraph in the second sermon that a footnote calls unauthentic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6373,
+     "words": "An imauthentic paragraph omitted"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The English title says 'Assumption'. The notice in Migne's volume lists the sermons as on the Dormition, or falling asleep, of Mary, a phrase the second sermon also uses.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3353,
+     "words": "in Dormitionem B. Maria",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    },
+    {
+     "line": 6261,
+     "words": "celebrate her falling asleep, not proclaiming"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The translator's preface reads the sermons as proof of Catholic teaching against Protestant objections; that framing belongs to 1898.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "will astonish those who stigmatise the love of"
+    },
+    {
+     "line": 165,
+     "words": "writer of the eighth century bears full testimony"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "which Greek edition the translator used: title page, preface (lines 32-200) and file header"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Praying to Mary at her feast",
+   "ref": "Sermon I, close",
+   "lines": [
+    5488,
+    5528
+   ],
+   "anchor": {
+    "line": 5488,
+    "words": "We, too, approach thee to-day, O Queen"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The preacher and his hearers address Mary directly, ask her to watch over and save them, and end with praise of the Trinity.",
+   "limit": "One preacher's festal prayer; it shows devotion in this sermon, not the practice of all Christians."
+  },
+  {
+   "id": "p2",
+   "label": "The bier, the burial and the taking up after three days",
+   "ref": "Sermon II",
+   "lines": [
+    6067,
+    6204
+   ],
+   "anchor": {
+    "line": 6158,
+    "words": "body was laid in the tomb. Then it was"
+   },
+   "speaker": "The preacher, partly reporting what 'many' assert",
+   "questions": [
+    "C16.S2",
+    "C11.S1"
+   ],
+   "establishes": "He tells of the apostles carrying the body to Gethsemane, a story many assert about a Jew, burial, and assumption after three days, with reasons why this was fitting.",
+   "limit": "Sermon narrative and arguments from fitness; the Jew story is hearsay by his own wording and hostile to Jews."
+  },
+  {
+   "id": "p3",
+   "label": "Feasting for God's Mother, not for a goddess; mercy to the poor",
+   "ref": "Sermon II",
+   "lines": [
+    6206,
+    6293
+   ],
+   "anchor": {
+    "line": 6236,
+    "words": "we worship God, not God beginning His"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "He contrasts the feast with pagan mother-goddess rites, says Mary is not proclaimed God, and urges kindness to the poor as devotion to her.",
+   "limit": "His own distinction, made in praise; the description of pagan rites is polemical."
+  },
+  {
+   "id": "p4",
+   "label": "Imagined farewell, told as what may have happened",
+   "ref": "Sermon II",
+   "lines": [
+    5911,
+    6020
+   ],
+   "anchor": {
+    "line": 5968,
+    "words": "Church may well have addressed some such"
+   },
+   "speaker": "The preacher, voicing Adam and Eve, the saints, Mary and her Son",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He gives speeches to Adam and Eve, the saints, Mary and her Son, signalling with 'may well have', 'conjecture' and 'as we may believe' that he is supposing.",
+   "limit": "Not a record of speech. It shows that here the preacher flags reconstruction, not that all his narrative is so flagged.",
+   "read_with": "p2"
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "antony-of-choziba-vita-georgii-chozibitae-analecta/antony-of-choziba-life-of-george-of-choziba-vita-sancti-geor",
+ "file": "antony-of-choziba_vita-georgii-chozibitae-analecta-bollandiana-7-grc_1888.txt",
+ "title": "Life of George of Choziba, by Antony",
+ "row_ids": [
+  "antony-of-choziba_vita-georgii-chozibitae-analecta-bollandiana-7-grc_1888--life-of-george-of-choziba"
+ ],
+ "work_lines": [
+  8040,
+  38260
+ ],
+ "in_brief": "Antony, a monk close to George of Choziba, tells George's life: ascetic habits, encounters with evil spirits, the Persian invasion, spoken teaching and his death. The scanned Greek and Latin text is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The narrator is Antony, a member of George's monastic circle: George tells him things and calls for him by name as he is dying.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35363,
+     "words": "Antonio calamitates nar r at"
+    },
+    {
+     "line": 37865,
+     "words": "Ubi est Antonius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The 1888 editor finds plain marks of genuineness in the Life. A badly damaged editorial note seems, though, to suspect that something was sewn on to one chapter; its number is unclear in the scan.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7942,
+     "words": "sinceritatis characteres"
+    },
+    {
+     "line": 35385,
+     "words": "exqui itissimo studio"
+    },
+    {
+     "line": 35388,
+     "words": "Assuta A quoque fuisse capitulo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The editor reports a Greek manuscript of about the tenth century (Coislin collection) containing the Life, and prints it from a copy made by Papebroch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7876,
+     "words": "seculi circiter X"
+    },
+    {
+     "line": 7879,
+     "words": "bibliotheew Coisliniane"
+    },
+    {
+     "line": 7953,
+     "words": "Papebroc ochii"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is the Greek text printed in Analecta Bollandiana 7 (1888), with a Latin version added by the editors and notes on hard words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7954,
+     "words": "addit ersione latina"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Antony wrote in Greek. The editor says he uses late, non-classical words, some of them hard to find anywhere else.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7956,
+     "words": "in Antonii_ scripto adhibentur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Life was finished after George's death. It looks back on Abbot Dorotheus's later office under the patriarch Modestus, whom an editor's note places about 632, dying in 633 or 634.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10171,
+     "words": "qui postea staur ophylax"
+    },
+    {
+     "line": 10174,
+     "words": "patre nostro Modesto, patriarcha"
+    },
+    {
+     "line": 10208,
+     "words": "decessit a° 633 vel 634"
+    },
+    {
+     "line": 37800,
+     "words": "sanctus pater noster Geor gius in morbum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "An editor's note identifies the Persian invasion as the one made under King Chosroes II, when the cross was carried off from Jerusalem.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9201,
+     "words": "Chosroé II rege factam"
+    },
+    {
+     "line": 9207,
+     "words": "Hierosolym erucem secum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Near the end Antony speaks of writing out a few things from the old man's life, and of his own unworthiness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37960,
+     "words": "indigne pauea ex seribere"
+    },
+    {
+     "line": 37973,
+     "words": "qui mox indignus visus sum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The writing addresses monks: it speaks to \"venerable fathers\" and, near the close, to the chosen and beloved servants of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9195,
+     "words": "Venerandi patres"
+    },
+    {
+     "line": 37967,
+     "words": "Hee, electi ser Vi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "It is a monk's Life in chapters that mixes stories of George, miracles and the Persian invasion with long spoken teaching.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10680,
+     "words": "Malus spiritus a Georgio"
+    },
+    {
+     "line": 11558,
+     "words": "Invasiones ‘Persarum"
+    },
+    {
+     "line": 35345,
+     "words": "ine spirituales"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Antony writes as an admirer: he praises George as chaste, gentle and full of love toward everyone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37962,
+     "words": "Fu uit enim castus"
+    },
+    {
+     "line": 37965,
+     "words": "carita te plenus erga omnes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Antony is also a witness to part of the story: he tells how he left home secretly, came to Choziba with a companion and was tonsured there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11935,
+     "words": "Relictaque domo paterna"
+    },
+    {
+     "line": 11941,
+     "words": "ivimus Chozibam"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "After the Life the volume prints a separate piece under Antony's name, about the Virgin's miracles and the origin of the monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38275,
+     "words": "ANTONIO HOZEBITA AUCTORE"
+    },
+    {
+     "line": 38284,
+     "words": "monasterii Choribetici"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is rough: the Greek is often unreadable and the Latin damaged. The Library holds it only as a second witness, so wording should be checked against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11,
+     "words": "SECOND WITNESS ONLY"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Life is printed in two parts, far apart in the volume, with unrelated journal articles between them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13391,
+     "words": "42, Quadam die post"
+    },
+    {
+     "line": 35344,
+     "words": "Antonio -calamitates"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "An editor's note explains that Choziba was both a common-life house and a cluster of cells: monks trained first in the house, then moved to cells once advanced.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8280,
+     "words": "auram simpliciter fuisse, nec simpliciter"
+    },
+    {
+     "line": 8286,
+     "words": "coenobium collocatum, monachi_ primo"
+    },
+    {
+     "line": 8289,
+     "words": "in cells laure collocabat"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's preface, lines 7860-8040; the Life's closing chapters, lines 37797-38260"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "From orphan to Choziba",
+   "ref": "Chapter I",
+   "lines": [
+    8095,
+    8500
+   ],
+   "anchor": {
+    "line": 8174,
+    "words": "preecepta sanctorum patrum"
+   },
+   "speaker": "Antony, narrating",
+   "questions": [],
+   "establishes": "Orphaned, George slips away to his brother in the Calamon laura; still beardless, he is sent to Choziba. A master who strikes him has his hand wither, then healed at the saints' tomb.",
+   "limit": "A disciple's account of events from an elder's youth, told as a saint's story. Editor's footnotes are mixed into these lines, and the scan is damaged."
+  },
+  {
+   "id": "p2",
+   "label": "George's food and Sundays",
+   "ref": "The return to Choziba",
+   "lines": [
+    9150,
+    9215
+   ],
+   "anchor": {
+    "line": 9162,
+    "words": "Nemini vero, quamdiu mansit in cella"
+   },
+   "speaker": "Antony, narrating",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "George took no bread or oil in his cell, ate dried, pounded leftovers soaked in water, and on Sundays joined the monastery for the service, the holy mysteries and a meal.",
+   "limit": "One unusually strict ascetic as his disciple remembered him, not the ordinary diet of the monks. Read the Latin; the OCR is broken."
+  },
+  {
+   "id": "p3",
+   "label": "The spirit on the path",
+   "ref": "Chapter V",
+   "lines": [
+    10665,
+    10835
+   ],
+   "anchor": {
+    "line": 10680,
+    "words": "Malus spiritus a Georgio"
+   },
+   "speaker": "Antony, narrating",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "An evil spirit keeps trying to throw George down the rocks as he walks back at night; he orders it to carry him to his cell, and it obeys.",
+   "limit": "A miracle story told by a disciple. It shows how he pictured evil spirits and a holy man's power over them."
+  },
+  {
+   "id": "p4",
+   "label": "A brother and the magicians",
+   "ref": "The story of Epiphanius",
+   "lines": [
+    10040,
+    10600
+   ],
+   "anchor": {
+    "line": 10457,
+    "words": "inimici vite nostre, quibus valedizimus"
+   },
+   "speaker": "Antony narrating; George speaking",
+   "questions": [
+    "C13.S6",
+    "C13.S2"
+   ],
+   "establishes": "Friends take Epiphanius, a wrestler poisoned by rivals, to magicians. George says such recourse breaks with Christ, since one cannot share the Lord's cup and that of demons, and urges Epiphanius to stay.",
+   "limit": "One elder's teaching in one case, as a disciple reports it. The long passage is badly scanned; check the page before quoting."
+  },
+  {
+   "id": "p5",
+   "label": "The Persian invasion",
+   "ref": "Invasions of the Persians",
+   "lines": [
+    11558,
+    11900
+   ],
+   "anchor": {
+    "line": 11558,
+    "words": "Invasiones ‘Persarum"
+   },
+   "speaker": "Antony, narrating; George praying",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "George foresees the people's severe chastisement and prays for them. When the Persians come, monks flee; the aged Stephen the Syrian is killed, others are captured, and George is freed with bread and water.",
+   "limit": "A monk's account that reads the disaster as divine correction and includes visions. It shows one community's experience, not the whole war."
+  },
+  {
+   "id": "p6",
+   "label": "George counsels Antony",
+   "ref": "Antony's arrival at Choziba",
+   "lines": [
+    11900,
+    12070
+   ],
+   "anchor": {
+    "line": 11963,
+    "words": "non pater mater aut -cognati aut amici"
+   },
+   "speaker": "Antony narrating; George speaking",
+   "questions": [
+    "C12.S6",
+    "C4.S1"
+   ],
+   "establishes": "Antony, grieving for a companion who went to Raithu, is told that a monk should not seek a place, and that at the great judgment only one's deeds, not family or friends, will stand by.",
+   "limit": "Advice from one elder to one young monk who wanted to move elsewhere."
+  },
+  {
+   "id": "p7",
+   "label": "Against judging a neighbour",
+   "ref": "Teaching to the brothers",
+   "lines": [
+    12735,
+    12940
+   ],
+   "anchor": {
+    "line": 12830,
+    "words": "Quid vides festucam"
+   },
+   "speaker": "George, speaking; Antony reporting",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "George warns monks not to despise others, a layman included: years spent in a monastery do not make anyone clean of fault; he cites the speck and the beam.",
+   "limit": "An elder's exhortation to his own brothers, as a disciple reports it."
+  },
+  {
+   "id": "p8",
+   "label": "George's death",
+   "ref": "Final chapter and epilogue",
+   "lines": [
+    37797,
+    38260
+   ],
+   "anchor": {
+    "line": 37865,
+    "words": "Ubi est Antonius"
+   },
+   "speaker": "Antony",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "George asks for Antony, blesses, turns east and dies peacefully. Antony speaks of George interceding for them and the world, and asks readers to pray for him.",
+   "limit": "An admiring disciple's account of a holy death, showing this community's hope in the saint's prayers. Much of the Greek is unreadable in the scan."
+  }
+ ]
+}

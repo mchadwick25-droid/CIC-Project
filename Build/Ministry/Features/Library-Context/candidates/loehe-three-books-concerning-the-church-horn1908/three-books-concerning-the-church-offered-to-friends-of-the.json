@@ -1,0 +1,420 @@
+{
+ "schema_version": 1,
+ "work_key": "loehe-three-books-concerning-the-church-horn1908/three-books-concerning-the-church-offered-to-friends-of-the",
+ "file": "loehe_three-books-concerning-the-church_horn1908.txt",
+ "title": "Wilhelm Loehe, Three Books concerning the Church (English translation of 1908)",
+ "row_ids": [
+  "loehe_three-books-concerning-the-church_horn1908--three-books-concerning-the-church-offered-to-friends-of-the"
+ ],
+ "work_lines": [
+  36,
+  7553
+ ],
+ "in_brief": "A Lutheran pastor's case, prefaced December 1844, about the one Church, the divided churches, and the Lutheran Church. He argues that God's clear Word makes the Church one, and that the Lutheran Church is the purest in doctrine and confession. This is Edward Horn's English translation of 1908.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is by Wilhelm Loehe, a Lutheran pastor, translated from the German by Edward T. Horn.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "WILHELM LOEHE"
+    },
+    {
+     "line": 50,
+     "words": "Translated from the German by"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Horn's introduction says Loehe was born in 1808, became pastor at Neuendettelsau in Bavaria in 1837, and died in 1872.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "JOHN CONRAD WILHELM LOEHE was a"
+    },
+    {
+     "line": 184,
+     "words": "He was born February 21, 1808"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Loehe's own preface is dated 2 December 1844. The translation was published at Reading, Pennsylvania, in 1908.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 424,
+     "words": "2 December, 1844."
+    },
+    {
+     "line": 60,
+     "words": "READING, PA."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Loehe says everyone was talking about the Church while few knew what it is, and he wanted to prompt right thought and discussion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 339,
+     "words": "In ovr days all are talking about the"
+    },
+    {
+     "line": 389,
+     "words": "I propose only to suggest right thoughts"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Horn says the book came from sympathy with Lutherans who left State Churches over the enforced union of Lutheran and Reformed churches.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "It came out of a heart deeply"
+    },
+    {
+     "line": 281,
+     "words": "because of the enforced union of Lutheran"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The book is offered to friends of the Lutheran Church for consideration and discussion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "Offered to Friends of the Lutheran Church,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a work on the doctrine of the Church in three books of ten chapters each: the Church, the Churches, and the Lutheran Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "The First Book: THE CHURCH"
+    },
+    {
+     "line": 107,
+     "words": "The Second Book: THr CHURCHES"
+    },
+    {
+     "line": 155,
+     "words": "The Third Book: THE LUTHERAN CHURCH"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Loehe writes as a committed Lutheran: among the divisions of the visible Church he holds the Lutheran Church the purest in doctrine and confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7482,
+     "words": "among ithe divisions of the"
+    },
+    {
+     "line": 7475,
+     "words": "She is not identical with the invisible"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book was written in German and is held here in English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "Translated from the German by"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Horn says he added no notes, feels his English sentences have injured the original, and says the book was written early in Loehe's career.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "need a word of explanation. I have"
+    },
+    {
+     "line": 272,
+     "words": "was written early in Loehe's career"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The appendix to Book II, chapter one is quoted from Philip Nicolai's History of the Kingdom of Christ; its first person is Nicolai's, not Loehe's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3035,
+     "words": "Appendix to Chapter One"
+    },
+    {
+     "line": 3042,
+     "words": "hope that what I have said up to this"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Its judgments on Rome, the Reformed and others are a confessional Lutheran's arguments. They are not a neutral account of those churches.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4913,
+     "words": "Roman Church with its head, the Pope."
+    },
+    {
+     "line": 6181,
+     "words": "the doctrines of the Roman"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Loehe holds that there is one Church, visible and invisible at once, made one by the clear Word of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2810,
+     "words": "One eternally, always, everywhere, made"
+    },
+    {
+     "line": 2811,
+     "words": "One by the clear Word of God"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Horn published the translation for his own church's use too: as a tribute at the centennial of Loehe's birth and as a reply to Roman claims such as Cardinal Gibbons's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "on the centennial of his birth"
+    },
+    {
+     "line": 321,
+     "words": "such claims as the Roman Church is put"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Horn says colonies Loehe founded and ministers he sent helped form the Lutheran Synod of Missouri, and that the Synod of Iowa was his foundation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "he founded and the ministers he sent con"
+    },
+    {
+     "line": 233,
+     "words": "Synod of Iowa is his foundation"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, translator's introduction and author's preface, lines 36-424"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "title page, translator's introduction and preface, lines 36-424 (which German edition Horn translated)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture is clear and needs no tradition beside it",
+   "ref": "Book I, chapter 8",
+   "lines": [
+    1961,
+    2250
+   ],
+   "anchor": {
+    "line": 1973,
+    "words": "the Apostles besides"
+   },
+   "speaker": "Loehe",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Loehe argues that Scripture states all that salvation needs, and that no usable apostolic tradition or agreed voice of the Fathers exists to interpret it.",
+   "limit": "A nineteenth-century Lutheran argument against Roman claims; it reports opponents' positions in order to answer them."
+  },
+  {
+   "id": "p2",
+   "label": "God's call reaches all peoples",
+   "ref": "Book I, chapter 9",
+   "lines": [
+    2251,
+    2576
+   ],
+   "anchor": {
+    "line": 2316,
+    "words": "is the same thing, Word and Sacrament"
+   },
+   "speaker": "Loehe, setting his church's doctrine against predestinationism",
+   "questions": [
+    "C4.S3",
+    "C4.S6",
+    "C3.S7"
+   ],
+   "establishes": "He holds that God wills all to be saved, calls every people, and that the lost are lost through disregard of that call.",
+   "limit": "His dogmatic position, set above history: he grants that historical proof of the call may be lacking in some cases."
+  },
+  {
+   "id": "p3",
+   "label": "The visible and the invisible Church are one",
+   "ref": "Book I, chapter 10",
+   "lines": [
+    2577,
+    2823
+   ],
+   "anchor": {
+    "line": 2629,
+    "words": "between the Visible and the Invisible"
+   },
+   "speaker": "Loehe",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He joins the called to the chosen as one Church, like soul and body, and says there is no salvation outside the visible Church.",
+   "limit": "His own doctrine; read the next chapter for how widely he draws the visible Church."
+  },
+  {
+   "id": "p4",
+   "label": "Salvation is possible in other communions",
+   "ref": "Book II, chapter 1",
+   "lines": [
+    2827,
+    3034
+   ],
+   "anchor": {
+    "line": 2898,
+    "words": "yet possible to be saved in the communion"
+   },
+   "speaker": "Loehe, drawing on Nicolai and Gerhard",
+   "questions": [
+    "C3.S7",
+    "C6.S4"
+   ],
+   "establishes": "He holds that Baptism and fragments of the Word in other communions, even heretical ones, can bring people to salvation.",
+   "limit": "He speaks of these communions as mixed with error; the claim is about possibility only.",
+   "read_with": "Book II, chapter 2 (from line 3249), which calls this a hope to cling to when all else fails. The appendix between them (from line 3035) is Nicolai speaking."
+  },
+  {
+   "id": "p5",
+   "label": "Where was Lutheranism before Luther",
+   "ref": "Book II, chapter 6",
+   "lines": [
+    4152,
+    4460
+   ],
+   "anchor": {
+    "line": 4204,
+    "words": "was Lutheranism before"
+   },
+   "speaker": "Loehe, quoting a Roman challenge and answering it",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He denies that age or duration marks the true Church and claims for Lutheran doctrine the antiquity of Scripture itself.",
+   "limit": "A polemical reading of early church history from one side; the historical claims are asserted, not demonstrated here."
+  },
+  {
+   "id": "p6",
+   "label": "Against the Roman primacy and succession",
+   "ref": "Book II, chapter 8",
+   "lines": [
+    4891,
+    5369
+   ],
+   "anchor": {
+    "line": 4960,
+    "words": "the primacy of Peter"
+   },
+   "speaker": "Loehe, stating the Roman case before rejecting it",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "He argues that unity with the Pope is no mark of the Church, that Scripture and antiquity do not support a Roman primacy, and that true succession is of doctrine.",
+   "limit": "A Lutheran controversialist's case; he grants early Rome honour and prefers episcopal polity without claiming divine right for it.",
+   "read_with": "A footnote at line 5158 refers to the Vatican Council of 1870, later than the 1844 preface."
+  },
+  {
+   "id": "p7",
+   "label": "A reformation that kept what Scripture did not forbid",
+   "ref": "Book III, chapter 1",
+   "lines": [
+    5822,
+    6004
+   ],
+   "anchor": {
+    "line": 5873,
+    "words": "everything was regarded as an evil"
+   },
+   "speaker": "Loehe",
+   "questions": [
+    "C6.S4",
+    "C15.S4"
+   ],
+   "establishes": "He presents Luther's reform as keeping the church's inherited life wherever Scripture did not oppose it, while putting away novelties.",
+   "limit": "A Lutheran's own account of the Reformation, sharply critical of Rome; it contrasts Luther's way with Carlstadt's."
+  }
+ ]
+}

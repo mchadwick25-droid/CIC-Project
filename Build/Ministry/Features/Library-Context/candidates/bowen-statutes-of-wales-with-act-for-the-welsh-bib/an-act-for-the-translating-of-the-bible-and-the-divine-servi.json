@@ -1,0 +1,295 @@
+{
+ "schema_version": 1,
+ "work_key": "bowen-statutes-of-wales-with-act-for-the-welsh-bib/an-act-for-the-translating-of-the-bible-and-the-divine-servi",
+ "file": "bowen_statutes-of-wales-with-act-for-the-welsh-bible-1563_1908.txt",
+ "title": "The Act for putting the Bible and church services into Welsh (5 Elizabeth c. 28)",
+ "row_ids": [
+  "bowen_statutes-of-wales-with-act-for-the-welsh-bible-1563_1908--an-act-for-the-translating-of-the-bible-and-the-divine"
+ ],
+ "work_lines": [
+  13798,
+  13894
+ ],
+ "in_brief": "An Act of Elizabeth's Parliament ordering five bishops to have the whole Bible and the Prayer Book put into Welsh, for churches where Welsh was spoken. It set a date of 1 March 1566. Meanwhile parts of the service were to be read in Welsh.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "An Act of Parliament in three sections: the whole Bible and Prayer Book to be put into Welsh by 1 March 1566; readings in Welsh meanwhile; English copies kept in Welsh churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13800,
+     "words": "An  Act  for  the  Translating  of  the  Bible  and  the  Divine"
+    },
+    {
+     "line": 13846,
+     "words": "the  First  Day  of  March,  Anno  Dom."
+    },
+    {
+     "line": 13864,
+     "words": "2.  Be  it  further  enacted  by  the  Authority  aforesaid."
+    },
+    {
+     "line": 13883,
+     "words": "3.  And  one  Book  containing  the  Bible"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Act speaks as enacted by the Queen, the Lords Spiritual and Temporal and the Commons in Parliament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13831,
+     "words": "by  the  Queen  our  Sovereign  Lady,  the  Lords  Spiritual  and  Temporal"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bowen heads the Act 1562. Llewelyn, writing on the Welsh Bibles in 1768, says of the enactment \"1562 rather 1563\".",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13798,
+     "words": "A.D.  1562]  5  Elizabeth,  c.  28."
+    },
+    {
+     "file": "llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768.txt",
+     "line": 309,
+     "words": "In  the  year  1562  rather  1563"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The order is laid on the bishops of Hereford, St David's, St Asaph, Bangor and Llandaff, and their successors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13833,
+     "words": "That  the  Bishops  of  Hereford,  Saint"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preamble says most of the Queen's subjects in Wales do not understand English, so they lack God's word, which the English Prayer Book had given to those who understand it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13819,
+     "words": "Jewel  with  an  inspeakable  Joy"
+    },
+    {
+     "line": 13828,
+     "words": "Realm,  who  therefore  are  utterly  destituted  of  God's  Holy  Word"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is the Crown and Parliament's own case. It praises the Queen as godly and says those without English are in as much darkness as in \"the Time of Papistry\", or more.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13803,
+     "words": "like  a  most  godly"
+    },
+    {
+     "line": 13829,
+     "words": "and  do  remain  in  the  like  or  rather  more  Darkness  and  Ignorance"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The Act is in English. It orders Welsh services to differ in nothing, in order or form, from the English Book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13850,
+     "words": "in  the  said  British  or  Welsh  Tongue,  in  such  Manner  and  Form"
+    },
+    {
+     "line": 13851,
+     "words": "differing  nothing  in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This copy is from Ivor Bowen's collection of the Acts of Parliament concerning Wales, published in 1908. Bowen says older spellings are left unaltered where convenient.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13798,
+     "words": "A.D.  1562]  5  Elizabeth,  c.  28."
+    },
+    {
+     "line": 6833,
+     "words": "Where  convenient,  the  older  forms  of  spelling  are  left"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Bowen says the second section was repealed in 1863. His text still prints it, so not all of what follows stayed law.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5196,
+     "words": "By  the  2nd  section  of  this  Act  (which  section  was  repealed"
+    },
+    {
+     "line": 13864,
+     "words": "2.  Be  it  further  enacted  by  the  Authority  aforesaid."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Bowen reports that a Welsh New Testament and Prayer Book by William Salesbury and Richard Davies appeared in 1567, and William Morgan's whole Bible only in 1588.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5225,
+     "words": "version  of  the  Prayer  Book  were  published  by  William"
+    },
+    {
+     "line": 5227,
+     "words": "Welsh,  as  ordered  by  this  Act,  of  the  whole  Bible  did  not"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "An order is not proof it was carried out. Llewelyn warned that it does not follow the translation and printing were finished by March 1566 because Parliament ordered it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768.txt",
+     "line": 1046,
+     "words": "by  the  ill  of  March,  1566"
+    },
+    {
+     "file": "llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768.txt",
+     "line": 1052,
+     "words": "caufe  it  is  ordered  by  Parliament"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Bowen's summary says Welsh was to be used until the Bible was translated. The Act's own words run the interim readings until 1 March 1566; quote the Act.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5197,
+     "words": "in  1863)  it  was  also  provided  that  the  services  were  to  be"
+    },
+    {
+     "line": 13866,
+     "words": "Welsh  Tongue  is  commonly  used,  shall  from  the  Feast"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "The Act (lines 13798-13894) and Bowen's chronological table and introduction, for the day of royal assent or the date the session opened; no day was found there."
+  },
+  {
+   "field": "edition",
+   "looked_in": "File header and the Act's page in Bowen: which printing of the statute Bowen copied for this Act, and no original-spelling text of it was found among the passages checked."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why: the Welsh do not understand the English book",
+   "ref": "5 Eliz. c. 28, preamble",
+   "lines": [
+    13798,
+    13830
+   ],
+   "anchor": {
+    "line": 13820,
+    "words": "the  which  Tongue  is  not"
+   },
+   "speaker": "Parliament, in the Act's preamble",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "The Act's stated reason: the English Prayer Book lets people understand Scripture's threats and promises in their own language, but most people in Wales did not understand English.",
+   "limit": "The lawmakers' own justification. It does not report what Welsh people themselves said or thought."
+  },
+  {
+   "id": "p2",
+   "label": "The order: a Welsh Bible and Prayer Book in every church",
+   "ref": "5 Eliz. c. 28, section 1",
+   "lines": [
+    13830,
+    13862
+   ],
+   "anchor": {
+    "line": 13836,
+    "words": "that  the  whole"
+   },
+   "speaker": "Parliament, enacting",
+   "questions": [
+    "C5.S6b",
+    "C12.S2"
+   ],
+   "establishes": "The whole Bible and Prayer Book to be translated, approved and printed by 1 March 1566 for churches where Welsh was spoken, with Welsh services from then, costs shared and bishops fined for neglect.",
+   "limit": "What the law required, not what was done. The copies it requires are for churches and chapels; it is no evidence that people owned them.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "Meanwhile: readings aloud in Welsh, English copies in church",
+   "ref": "5 Eliz. c. 28, sections 2-3",
+   "lines": [
+    13864,
+    13894
+   ],
+   "anchor": {
+    "line": 13873,
+    "words": "of  Communion  declare  or  read  the  Epistle  and  Gospel"
+   },
+   "speaker": "Parliament, enacting",
+   "questions": [
+    "C5.S6a",
+    "C5.S6b"
+   ],
+   "establishes": "Until March 1566 clergy were to read set parts of the service aloud in Welsh. English books were also to lie open to readers in church, partly to help Welsh speakers learn English.",
+   "limit": "A legal requirement on clergy. It shows nothing about how often it was done or how hearers received it."
+  }
+ ]
+}

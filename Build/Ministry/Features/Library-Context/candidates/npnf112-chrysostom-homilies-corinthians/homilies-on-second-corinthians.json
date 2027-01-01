@@ -1,0 +1,356 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf112-chrysostom-homilies-corinthians/homilies-on-second-corinthians",
+ "file": "npnf112_chrysostom-homilies-corinthians.xml",
+ "title": "Chrysostom's homilies on Second Corinthians",
+ "row_ids": [
+  "npnf112_chrysostom-homilies-corinthians--homilies-on-second-corinthians"
+ ],
+ "work_lines": [
+  27067,
+  41241
+ ],
+ "in_brief": "John Chrysostom preaches through Second Corinthians in thirty homilies, explaining the text and urging his hearers. The 1848 editor reports a disagreement over whether they were preached at Antioch. The English uses Field's Greek text and was revised in 1889.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition gives these as homilies of St. John Chrysostom, and its title calls him archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27073,
+     "words": "of St. John Chrysostom,"
+    },
+    {
+     "line": 27075,
+     "words": "archbishop of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "The 1848 editor says the Benedictine editors held these were preached at Antioch, though Savile doubted it. He accepts an argument in Antioch's favour.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 506,
+     "words": "Homilies were delivered at Antioch in the opinion of the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The dispute turns on Homily XXVI, where the preacher speaks of Constantinople and presently says 'here'. Marriott argues he would hardly name the city that way if speaking in it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39631,
+     "words": "world? And this one may see take place not in Rome only, but in"
+    },
+    {
+     "line": 508,
+     "words": "depends on the interpretation of a passage near the end"
+    },
+    {
+     "line": 512,
+     "words": "while he was not likely to say"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "If preached at Antioch, they would fall in his years as presbyter there; Schaff's life dates his ordination as presbyter to 386.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+     "line": 1138,
+     "words": "There he was immediately ordained"
+    },
+    {
+     "line": 506,
+     "words": "Homilies were delivered at Antioch in the opinion of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preacher speaks mainly to baptized believers about praying for catechumens, turns to those who put off baptism until life's end, and complains of some scarcely seen in church once a year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28157,
+     "words": "although the Catechumens are as yet aliens"
+    },
+    {
+     "line": 28278,
+     "words": "Attend to this, ye who come to"
+    },
+    {
+     "line": 28299,
+     "words": "Wherefore I even blush for these who scarce once in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The work is a series of thirty homilies that go through the letter in order, from its opening to its thirteenth chapter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27089,
+     "words": "Homily I. 2 Cor. i. 1, 4"
+    },
+    {
+     "line": 40945,
+     "words": "Homily XXX. 2 Cor. xiii. 10"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Chrysostom reads much of the letter as Paul answering critics, and says one might call it a eulogy of Paul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36994,
+     "words": "And one would not be wrong in styling this Epistle"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He says some Jews at Corinth accused Paul as a boaster, and that the letter is severe only in parts near the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27150,
+     "words": "On which account the Epistle is not very severe"
+    },
+    {
+     "line": 27151,
+     "words": "towards the end. For there were even amongst them Jews who"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The homilies were composed in Greek: the editor speaks of an edition of the original and elsewhere of Chrysostom's Greek style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 501,
+     "words": "The edition of the original by Mr. Field"
+    },
+    {
+     "line": 415,
+     "words": "quality must vanish in translation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The translation, by J. Ashworth, had the advantage of Field's improved Greek text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "has afforded the advantage of an improved text"
+    },
+    {
+     "line": 515,
+     "words": "For the Translation the Editors are"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The 1889 American editor occasionally amended the translation for clarity and smoothness, and marks his own notes in square brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 536,
+     "words": "In both Epistles he has occasionally amended the"
+    },
+    {
+     "line": 545,
+     "words": "Editor’s notes have been enclosed in square brackets"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The full Prayer for the Catechumens printed in a footnote to Homily II was put together by an editor from the homily. It is a reconstruction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28074,
+     "words": "The whole Prayer for the Catechumens, as gathered"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The English wording of Paul's letters here was conformed to the Revised Edition of 1881, except where the Greek text Chrysostom used differed from that of recent editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 548,
+     "words": "The English text of the Epistles has been sedulously"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the prefaces (lines 374-564) and the opening of Homily I (27089-27180), which explains why Paul wrote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The people's part in praying for catechumens",
+   "ref": "Homily II, on 2 Cor. 1:6-7, closing part",
+   "lines": [
+    28069,
+    28468
+   ],
+   "anchor": {
+    "line": 28172,
+    "words": "addressed to the priests alone, but also to those that make up the"
+   },
+   "speaker": "Chrysostom, preaching; he quotes the deacon's bidding prayer clause by clause",
+   "questions": [
+    "C7.S3",
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "He walks through the prayer for catechumens: the deacon calls, the faithful pray, catechumens kneel, stand, pray and are blessed; baptism is new birth.",
+   "limit": "Evidence for the rite as this preacher explains it to his own church; the comments are his, the quoted clauses the liturgy's. The long prayers in the footnote are the editor's addition."
+  },
+  {
+   "id": "p2",
+   "label": "Taking back a penitent offender",
+   "ref": "Homily IV, on 2 Cor. 2:6-9",
+   "lines": [
+    29523,
+    29573
+   ],
+   "anchor": {
+    "line": 29569,
+    "words": "the penance, not only by the nature of the sins, but by the"
+   },
+   "speaker": "Chrysostom, expounding Paul",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He says the offender is to be forgiven and comforted lest he despair, and that penance should fit the sinner's disposition as well as the sin.",
+   "limit": "His reading of one Pauline case and a principle drawn from it; not a description of set penance rules."
+  },
+  {
+   "id": "p3",
+   "label": "Picturing the judgment seat of Christ",
+   "ref": "Homily X, on 2 Cor. 5:10",
+   "lines": [
+    32657,
+    32730
+   ],
+   "anchor": {
+    "line": 32680,
+    "words": "For suppose there were no hell, yet in the"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "He asks hearers to imagine the judgment now: exclusion from glory as punishment even apart from hell, and hell as darkness, chains and fire.",
+   "limit": "A preacher's vivid appeal to move conduct; it shows how judgment was preached by him."
+  },
+  {
+   "id": "p4",
+   "label": "What priest and people share in worship and decisions",
+   "ref": "Homily XVIII, on 2 Cor. 8:24",
+   "lines": [
+    36126,
+    36228
+   ],
+   "anchor": {
+    "line": 36133,
+    "words": "But there are occasions in which there is no difference"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C6.S3",
+    "C7.S2"
+   ],
+   "establishes": "He says laity share one table and cup with the priest, pray with him, and add votes and acclaim at ordinations. He urges leaders to accept good advice even from the lowliest.",
+   "limit": "One preacher's account of his church's worship, joined to an ideal he urges with examples from Acts and Moses. He laments that his hearers are divided and fall short of it."
+  },
+  {
+   "id": "p5",
+   "label": "The poor as an altar greater than the church's",
+   "ref": "Homily XX, on 2 Cor. 9:10, closing part",
+   "lines": [
+    36899,
+    36960
+   ],
+   "anchor": {
+    "line": 36913,
+    "words": "This altar is composed of"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "He calls a needy believer an altar made of Christ's members, more awful than the stone altar, and tells hearers to honour beggars.",
+   "limit": "Preaching meant to move giving; he speaks here of a poor believer, and it does not report what was given."
+  },
+  {
+   "id": "p6",
+   "label": "Rulers at the tombs of the apostles",
+   "ref": "Homily XXVI, on 2 Cor. 12:9-10, closing part",
+   "lines": [
+    39609,
+    39682
+   ],
+   "anchor": {
+    "line": 39619,
+    "words": "that wears the purple himself goes to embrace those tombs"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "He says crowds throng the apostles' tombs, the emperor begs the dead saints to plead with God for him, and at martyrs' shrines demons are tortured and people they bind are freed.",
+   "limit": "The preacher's own claims in praise of the saints, made to argue for Christ's power after death. It is a sermon's rhetoric, not a record of particular healings."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"file":"firth_clarke-papers-v1-putney-debates_camden1891.txt","sha256":"aa3aa836f6f22a9d551c9cfc789c016a720b0886aa993a0352e4fb96ff03ea8b","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":188595,"covered":0.608,"families":{"question":{"n":5,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":218,"ok":true}},"contents_lines":[[518,602],[3115,8624],[4909,4931],[8529,8540],[8641,8727],[10110,10121],[12501,12515],[21854,21938],[22230,23983],[24007,24024],[26290,26298]]},"sections":[
+["preface",1,"PREFACE* «",277,9166,62203,5,"ed878f92b701"],
+["question1",1,"1\"* Question.",9168,9180,78,0,"681d4fbf2928"],
+["question2",1,"2^ Question.",9182,9239,317,0,"3c8abd5a4263"],
+["question3",1,"3*\" Question.",9241,9266,119,0,"2c38df6f5f14"],
+["question4",1,"4*^ Question.",9268,9316,351,0,"6f2bc462d166"],
+["question5",1,"5^^ Question,",9318,24664,113857,4,"9e38b4f73ed6"],
+["appendix",1,"APPENDIX.",24667,26429,10708,1,"e7197d9c9c74"]
+]}

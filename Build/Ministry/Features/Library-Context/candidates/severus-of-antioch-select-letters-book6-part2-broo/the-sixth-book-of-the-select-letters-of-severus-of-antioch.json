@@ -1,0 +1,502 @@
+{
+ "schema_version": 1,
+ "work_key": "severus-of-antioch-select-letters-book6-part2-broo/the-sixth-book-of-the-select-letters-of-severus-of-antioch",
+ "file": "severus-of-antioch_select-letters-book6-part2_brooks1904.txt",
+ "title": "The Sixth Book of the Select Letters of Severus of Antioch, Part II",
+ "row_ids": [
+  "severus-of-antioch_select-letters-book6-part2_brooks1904--the-sixth-book-of-the-select-letters-of-severus-of-antioch"
+ ],
+ "work_lines": [
+  398,
+  10990
+ ],
+ "in_brief": "Letters of Severus, patriarch of Antioch, on communion, converts, convents, baptism and marriage, in Brooks's 1904 English from a Syriac version. They show one party's leader deciding cases. Read what he says of opponents as his side's view.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "A closing line calls the book the end of the sixth book of select letters of the holy Severus, patriarch of Antioch in Syria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10896,
+     "words": "The end of the sixth book of the select"
+    },
+    {
+     "line": 10898,
+     "words": "patriarch of Antioch in Syria."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Part II holds the third to eleventh sections, arranged by subject: among them communion with heretics, converts, monks and nuns, doubtful baptisms, and marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 398,
+     "words": "That one ought not to hesitate"
+    },
+    {
+     "line": 1127,
+     "words": "That one must not communicate"
+    },
+    {
+     "line": 6353,
+     "words": "About monks and nuns."
+    },
+    {
+     "line": 8741,
+     "words": "IX. Ninth section"
+    },
+    {
+     "line": 10708,
+     "words": "XI. Eleventh section"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The letters go to many readers, among them bishops, monks, deaconesses who head convents, lay officials and women of rank.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 250,
+     "words": "To Valeriana deaconess and archimandritess"
+    },
+    {
+     "line": 8876,
+     "words": "Of the same to Theodore bishop of Olbe."
+    },
+    {
+     "line": 10716,
+     "words": "Of the same to Misael the chamberlain"
+    },
+    {
+     "line": 2210,
+     "words": "10. Of the same to Cassaria the patrician."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Letter headings place them before Severus was bishop, while he was bishop, or after his banishment. Brooks adds years in the margins, running from 489 to 538.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2343,
+     "words": "in the name ^ 489-508."
+    },
+    {
+     "line": 1465,
+     "words": "Dioscorus archbishop of Alexandria. 516."
+    },
+    {
+     "line": 2093,
+     "words": "Sept. 537. I said,"
+    },
+    {
+     "line": 9010,
+     "words": "from those 519-38"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Many letters answer questions put to Severus, such as what to do about a bought slave who was unsure whether he had been baptised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8880,
+     "words": "The questions asked by your love of God no one"
+    },
+    {
+     "line": 8902,
+     "words": "the barbarian slaves bought with money"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Severus writes as leader of one side. He calls his own people orthodox and treats those who accept Chalcedon's two natures as heretics to be kept apart from.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1127,
+     "words": "That one must not communicate"
+    },
+    {
+     "line": 1517,
+     "words": "of confessing the orthodox faith and anathema"
+    },
+    {
+     "line": 1521,
+     "words": "who speak of two natures after the union"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "A closing note says Athanasius of Nisibis translated the book from Greek into Syriac in the year 980 of the Greeks. Brooks gives this as 669.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10932,
+     "words": "from Greek into Syriac by the religious"
+    },
+    {
+     "line": 10938,
+     "words": "nine hundred and eighty of the Greeks"
+    },
+    {
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt",
+     "line": 279,
+     "words": "A.S. 980 (669) by the presbyter Athanasius of Nisibis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Brooks reckons Severus's letters once numbered at least 3759, of which the sixth book of the selection holds only 123.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt",
+     "line": 255,
+     "words": "3759- Of these the version of Athanasius comprises"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The English is made from the Syriac. Brooks always renders three theological terms as \"essence\", \"substance\" and \"person\", so \"three substances\" here means the Father, the Son and the Holy Spirit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt",
+     "line": 333,
+     "words": "theological terms I have invariably translated"
+    },
+    {
+     "line": 3,
+     "words": "in the Syriac Version of Athanasius of Nisibis"
+    },
+    {
+     "line": 3337,
+     "words": "in the name of the three substances, the Father, the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is E. W. Brooks's 1904 English translation, Part II, companion to Part I of 1903, where his introduction stands.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "1904). English translation volume, Part II of II."
+    },
+    {
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt",
+     "line": 76,
+     "words": "INTRODUCTION"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held scan passes from printed page 243 to page 246. The end of letter III.3 and the opening of III.4, to Caesaria, are missing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 956,
+     "words": "communion that was offered by so-and-so the"
+    },
+    {
+     "line": 969,
+     "words": "246 SELECT LETTERS OF THE HOLY SEVERUS. III. 4."
+    },
+    {
+     "line": 171,
+     "words": "4 To Caesaria the patrician"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Some letters are only extracts: the text jumps with \"And after other things\", and some close with \"Not the end\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 484,
+     "words": "And after other things."
+    },
+    {
+     "line": 619,
+     "words": "about them. Not the end."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Brooks's addenda correct some of his margin dates, so check the list at the back before relying on a year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15280,
+     "words": "ADDENDA AND CORRIGENDA."
+    },
+    {
+     "line": 15292,
+     "words": "marg- For ‘519’ read ‘521’"
+    },
+    {
+     "line": 15307,
+     "words": "this letter should be placed in 513."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Brooks says Severus fled Antioch in 518, lived mostly in hiding in Egypt, was expelled from Constantinople in 536 after a stay there, and died in Egypt in 538. His own party still recognised him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt",
+     "line": 200,
+     "words": "who on Sept. 29 fled from Antioch"
+    },
+    {
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt",
+     "line": 201,
+     "words": "of his life lived for the most part in hiding in Egypt"
+    },
+    {
+     "line": 238,
+     "words": "Mar. 536 Anthimus was deposed, and he and Severus",
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt"
+    },
+    {
+     "line": 241,
+     "words": "538 Severus died in Egypt",
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Brooks allows that some letters may be lost from the tenth section.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "Unless there are some lost in sect. x.",
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Brooks reports at least two other Syriac versions of Severus's letters, surviving only in single letters and fragments. Letter V.6 exists in all three versions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 298,
+     "words": "Besides the version of Athanasius at least two other",
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt"
+    },
+    {
+     "line": 311,
+     "words": "we see in the case of v. 6 of our collection",
+     "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Does the priest's character change the eucharist?",
+   "ref": "III.3",
+   "lines": [
+    621,
+    961
+   ],
+   "anchor": {
+    "line": 700,
+    "words": "It is not the offerer himself who, as by"
+   },
+   "speaker": "Severus, to the deacon Misael",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Severus says Christ's commanded words make the offering his body and blood. A priest's lax life takes nothing away if his faith is sound, but priests under open scandal are to be avoided.",
+   "limit": "Part of his refusal of a request to send consecrated elements. The letter's end is missing from the scan, and he speaks only of priests he counts orthodox."
+  },
+  {
+   "id": "p2",
+   "label": "A church is people, not a building",
+   "ref": "IV.1",
+   "lines": [
+    1136,
+    1294
+   ],
+   "anchor": {
+    "line": 1179,
+    "words": "is a collection of pious men"
+   },
+   "speaker": "Severus, to Zacharias of Pelusium; he quotes Gregory of Nazianzus and Isidore of Pelusium",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Severus tells a giver that holding prayer-house buildings does not make a church, and quotes Isidore that the apostles' church had no church-buildings but was rich in gifts.",
+   "limit": "An argument against his opponents, who hold the buildings. The history of early church-buildings here is Isidore's remark."
+  },
+  {
+   "id": "p3",
+   "label": "Must converts from Chalcedon be anointed again?",
+   "ref": "V.6",
+   "lines": [
+    3226,
+    3576
+   ],
+   "anchor": {
+    "line": 3356,
+    "words": "three substances, should not be re-baptized"
+   },
+   "speaker": "Severus, answering someone who holds that they must be re-anointed; he quotes Cyprian and others",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Severus argues from Cyprian, Dionysius, Nicaea and Ephesus that different heresies got different cures, and that for Nestorians an anathema was judged enough.",
+   "limit": "His own argument and his reading of earlier councils. The letter goes on to ordinations and more, well past these lines, where he names converts from Chalcedon's side as Nestorians.",
+   "read_with": "V.6 as a whole, to line 4261"
+  },
+  {
+   "id": "p4",
+   "label": "Rules for the head of a convent",
+   "ref": "VII.1",
+   "lines": [
+    6356,
+    6511
+   ],
+   "anchor": {
+    "line": 6420,
+    "words": "neither let any of them keep a bondwoman within to"
+   },
+   "speaker": "Severus, to Valeriana, deaconess and head of a convent",
+   "questions": [
+    "C8.S1",
+    "C8.S3"
+   ],
+   "establishes": "Only the officiating priest may enter. The virgins eat together, keep no bondwoman and work with their hands. A bondwoman who takes the vow lives free; one who stays to serve her mistress is expelled.",
+   "limit": "One bishop's instructions to one convent's head, in an extract with a marked cut. He argues that the servile character corrupts the freeborn. It shows what was asked, not what the sisters did."
+  },
+  {
+   "id": "p5",
+   "label": "Reading the praises of the saints in church",
+   "ref": "VIII.1",
+   "lines": [
+    7583,
+    7675
+   ],
+   "anchor": {
+    "line": 7636,
+    "words": "That the praises of the saints are read even in"
+   },
+   "speaker": "Severus, to Stephen the reader",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Severus names praises of saints read in churches, among them Basil on the forty martyrs at Berytus. He lets Stephen leave out difficult parts near the start of Severus's own sermon on Simeon.",
+   "limit": "His report of custom in the places he names. It does not show the custom was everywhere."
+  },
+  {
+   "id": "p6",
+   "label": "A slave unsure whether he was baptised",
+   "ref": "IX.2",
+   "lines": [
+    8876,
+    9008
+   ],
+   "anchor": {
+    "line": 8968,
+    "words": "is absolutely necessary to follow the safe course"
+   },
+   "speaker": "Severus, to Theodore bishop of Olbe; he relays a story heard from Alexandrian monks",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Severus finds no written rule. He tells how Cyril baptised two infants conditionally, and how a monk long at communion was judged fit for baptism. He advises Cyril's form: baptised if not already baptised.",
+   "limit": "One bishop's counsel on a doubtful case. The Cyril story came to him by word of mouth from old monks."
+  },
+  {
+   "id": "p7",
+   "label": "A husband who put his wife out on suspicion",
+   "ref": "X.1",
+   "lines": [
+    9190,
+    9464
+   ],
+   "anchor": {
+    "line": 9294,
+    "words": "so: but exactly the contrary."
+   },
+   "speaker": "Severus, before he was a bishop, to Alypius",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Severus says only proven fornication allows putting a wife away, says a woman should be forgiven sooner than a man, and urges Alypius to take her back even if she confesses.",
+   "limit": "Private counsel on one marriage, from a gap-marked extract. He still calls the woman the weaker vessel and the man her head."
+  },
+  {
+   "id": "p8",
+   "label": "May the orthodox sit in on heretics' services?",
+   "ref": "IV.10",
+   "lines": [
+    2210,
+    2336
+   ],
+   "anchor": {
+    "line": 2256,
+    "words": "receive an indulgence, if, when they go in with them and"
+   },
+   "speaker": "Severus, to Caesaria the patrician",
+   "questions": [],
+   "establishes": "Severus states the strict rule against praying with heretics, then allows officials who must attend rulers to hear the lesson and prayers without taking communion, on the pattern of Naaman.",
+   "limit": "An allowance for office-holders, which Severus offers as his own reading of scripture alongside the stricter canons."
+  }
+ ]
+}

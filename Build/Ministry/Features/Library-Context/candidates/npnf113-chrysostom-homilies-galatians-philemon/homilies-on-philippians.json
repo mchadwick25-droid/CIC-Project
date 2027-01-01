@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf113-chrysostom-homilies-galatians-philemon/homilies-on-philippians",
+ "file": "npnf113_chrysostom-homilies-galatians-philemon.xml",
+ "title": "Chrysostom's homilies on Paul's letter to the Philippians",
+ "row_ids": [
+  "npnf113_chrysostom-homilies-galatians-philemon--homilies-on-philippians"
+ ],
+ "work_lines": [
+  18825,
+  25897
+ ],
+ "in_brief": "An introduction and fifteen sermons by John Chrysostom on Philippians. They treat church offices, Christ's divinity, mourning, clergy support and much moral advice. Editors place them at Constantinople, and one judges they were mostly taken down by reporters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition attributes these homilies to John Chrysostom, under the heading archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18827,
+     "words": "homilies of St. John Chrysostom,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "An introductory discourse and fifteen homilies go through Philippians, joining explanation of the verses to moral appeals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18847,
+     "words": "The Philippians are of a city in Macedonia"
+    },
+    {
+     "line": 19093,
+     "words": "Philippians i. 1, 2"
+    },
+    {
+     "line": 25281,
+     "words": "Philippians iv. 10–14"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The 1843 preface says the homilies on Philippians, Colossians and Thessalonians were delivered at Constantinople. For Philippians it relies on the end of Homily 9, as spoken by one presiding in the church.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18743,
+     "words": "It consists entirely of Homilies"
+    },
+    {
+     "line": 18746,
+     "words": "He refers several times to his responsibility as presiding in"
+    },
+    {
+     "line": 18749,
+     "words": "The end of Hom. ix. on the Philippians"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Another held edition gives Chrysostom's time as bishop of Constantinople as 398 to 404. If the preface is right about the city, these homilies fall within those years.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 752,
+     "words": "Constantinople, 398–404. (5) His exile to his death,",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 18743,
+     "words": "It consists entirely of Homilies"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "In Homily 15 he speaks of the ruler 'who now rules' as troubled since his crowning. A note signed 'Montf.' identifies the reigning emperor as Arcadius.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25817,
+     "words": "who now rules, from the time he received the"
+    },
+    {
+     "line": 25791,
+     "words": "The reigning emperor was Arcadius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He addresses a gathered congregation, and in one place answers hearers who accused their priests of being greedy for gain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23216,
+     "words": "They receive much, they are"
+    },
+    {
+     "line": 21343,
+     "words": "yourselves then to behold so great a spectacle"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The American editor says the preacher at Constantinople was burdened with administration and court intrigues, so these sermons were often less carefully prepared than earlier ones.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 418,
+     "words": "instructive, if not really more so. Here at Constantinople the great"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The American editor judges that the sermons seem mostly to have been left to shorthand reporters and to editors who published them during his banishment or after his death.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "his earlier careful preparation, and seem to have been generally"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The Greek exists in a rougher and a smoothed form. The American editor, following Field, holds the rougher one generally correct and conformed Philippians to Field's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 544,
+     "words": "Colossians before he saw clearly that the Verona text as rewrought by"
+    },
+    {
+     "line": 552,
+     "words": "by which the altered text printed by Savile and his followers sought to"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Chrysostom reads Philippians as Paul's letter from imprisonment, written to a church he praises and does not rebuke.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18866,
+     "words": "But when he wrote to them, it happened that he was in bonds."
+    },
+    {
+     "line": 18950,
+     "words": "But he appears in writing to be doing"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The homilies are Greek, given here in English. The editor explains that the translation was altered where the Greek syntax seemed misunderstood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 599,
+     "words": "English expression. Besides the numerous cases of differences in text,"
+    },
+    {
+     "line": 517,
+     "words": "text. The Oxford translation of the Homilies on these Epistles was"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Oxford translation of 1843, by W. C. Cotton for Philippians, revised with added notes by John A. Broadus. Square-bracketed notes are the American editor's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18801,
+     "words": "For the Translation of the"
+    },
+    {
+     "line": 18725,
+     "words": "The Oxford Translation Revised,"
+    },
+    {
+     "line": 608,
+     "words": "The foot-notes in square"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A bracketed note remarks that Chrysostom often slips when quoting from memory, so his wording of Bible passages should be checked.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18852,
+     "words": "prison.” Chrysostom not unfrequently makes slips in quoting from"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Where he attacks Arius, Sabellius, Marcion and others, their teaching is given in his own brief summaries, inside a polemic that pictures them overthrown.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21339,
+     "words": "has laid low the followers of Arius of Alexandria"
+    },
+    {
+     "line": 21356,
+     "words": "And if it seem good to you, we"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the year within the Constantinople period: volume preface and Introductory Discourse, lines 18735-19085, and the close of the last homily, lines 25740-25895"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bishops and presbyters shared names",
+   "ref": "Homily 1, Philippians 1:1",
+   "lines": [
+    19087,
+    19165
+   ],
+   "anchor": {
+    "line": 19139,
+    "words": "were there several Bishops of one city?"
+   },
+   "speaker": "Chrysostom, expounding",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Paul's 'bishops' at Philippi were presbyters, he says, since the titles were then used interchangeably; in his own day each office has its own name.",
+   "limit": "His explanation of earlier usage, drawn from the letters themselves. A note says his reading 'fellow-bishops' differs from the early documents and modern critics."
+  },
+  {
+   "id": "p2",
+   "label": "Mourning, and prayer for the dead",
+   "ref": "Homily 3, Philippians 1:24 and moral",
+   "lines": [
+    20325,
+    20446
+   ],
+   "anchor": {
+    "line": 20396,
+    "words": "remembrance should be made of the"
+   },
+   "speaker": "Chrysostom, exhorting",
+   "questions": [
+    "C3.S5",
+    "C12.S5",
+    "C3.S7"
+   ],
+   "establishes": "Weep quietly for those who die in sin or unbaptised, he says; help them by prayers and alms. Remembrance in the Eucharist benefits the faithful dead; catechumens may be helped only by alms.",
+   "limit": "A preacher's teaching, with his claim that the apostles ordered it. It shows what he urged about mourning, not what everyone did."
+  },
+  {
+   "id": "p3",
+   "label": "Christ equal with the Father, against many opponents",
+   "ref": "Homily 6, Philippians 2:5-8",
+   "lines": [
+    21289,
+    21520
+   ],
+   "anchor": {
+    "line": 21372,
+    "words": "Arius confesses indeed the Son,"
+   },
+   "speaker": "Chrysostom, arguing against named teachers",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "From 'form of God' and 'form of a servant' he argues that Christ is truly God and truly man, equal to the Father and distinct from him.",
+   "limit": "Polemical preaching. Opponents' views are summed up by their adversary and the passage continues beyond these lines."
+  },
+  {
+   "id": "p4",
+   "label": "Do not lament the righteous dead",
+   "ref": "Homily 8, Philippians 2:12-16",
+   "lines": [
+    22801,
+    22857
+   ],
+   "anchor": {
+    "line": 22820,
+    "words": "So that the death of the just is"
+   },
+   "speaker": "Chrysostom, consoling and exhorting",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "The death of the just calls for joy, he says, and even more so the death of the desperately wicked, since it cuts short their sins; mourners should stop lamenting and thank God.",
+   "limit": "Exhortation on how mourners ought to feel. A translator's note says he rather strains his principle here, since while there is life there is hope."
+  },
+  {
+   "id": "p5",
+   "label": "Should clergy be supported? Answering accusations of greed",
+   "ref": "Homily 9, moral",
+   "lines": [
+    23208,
+    23464
+   ],
+   "anchor": {
+    "line": 23253,
+    "words": "If he act so, I too accuse him, and"
+   },
+   "speaker": "Chrysostom, answering critics among his hearers",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "He defends a teacher's modest support, grants that one living in luxury is unworthy of the priesthood, and argues that Christ's command to carry nothing was for a season.",
+   "limit": "A clergyman's defence of clergy, with the charges as he reports them. He says accusing priests harms the accuser whether the charge is true or false."
+  },
+  {
+   "id": "p6",
+   "label": "Women who laboured with Paul",
+   "ref": "Homily 13, Philippians 4:2-3",
+   "lines": [
+    24804,
+    24853
+   ],
+   "anchor": {
+    "line": 24820,
+    "words": "These women seem to me to be the chief of the Church"
+   },
+   "speaker": "Chrysostom, expounding",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Euodia and Syntyche seem to him to have been the chief of the church at Philippi; he stresses that women laboured with Paul and deserve honour.",
+   "limit": "A short comment on two verses, offered as what seems to him. It speaks of Paul's time, not of arrangements in his own church."
+  }
+ ]
+}

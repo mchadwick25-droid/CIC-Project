@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "work_key": "ludolf-commentarius-ad-historiam-aethiopicam-lat-1/confession-of-faith-of-king-claudius-galawdewos-of-ethiopia",
+ "file": "ludolf_commentarius-ad-historiam-aethiopicam-lat_1691.txt",
+ "title": "The Confession of Faith of King Claudius (Galawdewos) of Ethiopia, in Ludolf's Latin with the Ge'ez",
+ "row_ids": [
+  "ludolf_commentarius-ad-historiam-aethiopicam-lat_1691--confession-of-faith-of-king-claudius-gal"
+ ],
+ "work_lines": [
+  24072,
+  24611
+ ],
+ "in_brief": "A short confession in which King Claudius states his creed and defends Ethiopian Sabbath keeping, circumcision and food custom. Ludolf prints it with a Latin version and judges it genuine, though one scholar had doubted it. He links it to disputes with the Portuguese.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The confession speaks in the first person as Claudius, King of Ethiopia, giving his reign name Atnaf Sagad and his descent from Wanag Sagad and Naod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24225,
+     "words": "CLAUDIUS Rex a£thinpiz"
+    },
+    {
+     "line": 24226,
+     "words": "nomen regni meiAtenaf-Saghed"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The closing lines date it 23 June at Damot, in a year the damaged scan gives as 'MD-LF', which appears to be 1555.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24608,
+     "words": "MD-LF.tnnod notivitote Domini"
+    },
+    {
+     "line": 24609,
+     "words": "die X XIII. lunii"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a confession of faith: a creed, a statement of which councils the king follows, and a defence of Ethiopian practice on the Sabbath, circumcision and food.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24086,
+     "words": "In nomine Patris , & Filii"
+    },
+    {
+     "line": 24216,
+     "words": "Nos .luteiii incedimus in via regia"
+    },
+    {
+     "line": 24444,
+     "words": "non utique circumcidimur"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Ludolf holds that Claudius wrote it to answer the charge, repeated in disputes with the Portuguese, that Ethiopians judaized by keeping the Sabbath, circumcising and distinguishing foods.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27605,
+     "words": "circumcifunt, d"
+    },
+    {
+     "line": 27611,
+     "words": "His ergo rcipondere voluit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Ludolf reports that the closing line names no recipient. He thinks it credible that the king gave it to the departing Gonsalo Rodrigues for the Portuguese viceroy of India.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27573,
+     "words": "tamcnnemonominaretur"
+    },
+    {
+     "line": 27613,
+     "words": "Finitis igitur difecptationibus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Ludolf prints the Ge'ez text beside a Latin version; in this scan the Ge'ez is unreadable noise and only the Latin can be read.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24072,
+     "words": "CONFESSIO FIDEI"
+    },
+    {
+     "line": 6,
+     "words": "the Ge'ez script is not recovered by the OCR"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Ludolf says he found it in 1659 at the end of a parchment Ethiopic book, the Organ of the Virgin Mary, shown to him by Ezra Edzard in Hamburg.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27559,
+     "words": "hujusfeculi quinqua"
+    },
+    {
+     "line": 27567,
+     "words": "In calce libri reperi Confeffoium ifium Fidei"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "It stands as number XXIX in Ludolf's Commentary on his Ethiopian History (Frankfurt, 1691). He says it was first printed in England with his Ethiopic lexicon and grammar, and reprinted here with his notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24072,
+     "words": "CONFESSIO FIDEI"
+    },
+    {
+     "line": 27533,
+     "words": "Hanefupradenuototam"
+    },
+    {
+     "line": 27535,
+     "words": "Lexicofif Grammatica mea"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Ludolf judges it genuine from its content and style. He reports that Andreas Müller Greiffenhagen alone had listed it among doubtful confessions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 27549,
+     "words": "Greiflenhagius"
+    },
+    {
+     "line": 27576,
+     "words": "vere genuina deprehenderem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Ludolf notes that Claudius shaped his creed on the Apostles' Creed, which Ethiopians do not use; they commonly use the Nicene.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24242,
+     "words": "ad exemplum SpmhaU Apeflaha"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "This is the king's own defence of his church to critics: it says what he held and taught, not how every Ethiopian Christian believed or behaved.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 24225,
+     "words": "ego CLAUDIUS Rex"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan reads long s as f and mixes Ludolf's footnotes into the pages; check any wording against the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 24086,
+     "words": "In nomine Patris , & Filii"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Ludolf notes that the day and month are not given in the Ethiopian way but in the European one, by the years of Christ. He explains that the royal scribe wished to suit the Portuguese.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27573,
+     "words": "Dies quoque & menGs"
+    },
+    {
+     "line": 27581,
+     "words": "accommodare voluit LuGtanis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The king names Nicaea, Constantinople and Ephesus as his councils. Ludolf's note says Chalcedon is left out because Ethiopia did not receive it but rejected it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24222,
+     "words": "congregati fuerunt Nicea"
+    },
+    {
+     "line": 24248,
+     "words": "quia non receptum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Ludolf reports that the book holding the confession later reached Portugal, passed through private hands and then Jewish owners, and was sold to Edzard.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27616,
+     "words": "in Lufitaniam delatus"
+    },
+    {
+     "line": 27618,
+     "words": "Edzjrdo vendiderunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The creed and the councils the king follows",
+   "ref": "Numerus XXIX, opening",
+   "lines": [
+    24072,
+    24253
+   ],
+   "anchor": {
+    "line": 24086,
+    "words": "In nomine Patris , & Filii"
+   },
+   "speaker": "King Claudius",
+   "questions": [
+    "C1.S2",
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "One God, Father, Son and Spirit; the Son came without leaving his divine throne and became man; the Spirit proceeds from the Father. He follows the apostles and the councils of Nicaea, Constantinople, Ephesus.",
+   "limit": "A royal confession in Ludolf's Latin. Footnotes, including Ludolf's on omitted Chalcedon, are his, not the king's."
+  },
+  {
+   "id": "p2",
+   "label": "Keeping the Sabbath and the Lord's day",
+   "ref": "Numerus XXIX, on the Sabbath",
+   "lines": [
+    24305,
+    24330
+   ],
+   "anchor": {
+    "line": 24309,
+    "words": "crucifixerunt Chriftum"
+   },
+   "speaker": "King Claudius",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Ethiopians keep the Sabbath, the king says, not as Jews do, but with the Supper and love feasts, as the apostles taught. They keep it differently from the first day, when the Lord rose.",
+   "limit": "The king's account of his church's custom. That it answers a charge of judaizing is Ludolf's reading. It contains hostile language about Jews."
+  },
+  {
+   "id": "p3",
+   "label": "Circumcision, pork and food",
+   "ref": "Numerus XXIX, on circumcision and food",
+   "lines": [
+    24443,
+    24611
+   ],
+   "anchor": {
+    "line": 24445,
+    "words": "quia nos fcimus verba doArinz"
+   },
+   "speaker": "King Claudius",
+   "questions": [
+    "C11.S1",
+    "C12.S1"
+   ],
+   "establishes": "Circumcision is called a regional custom, like face-marking, not observance of Moses' law. Pork is not forbidden as for Jews: eaters are not scorned, abstainers not forced. The king closes by dating the confession.",
+   "limit": "The king's own explanation of practice; that it answers Portuguese critics is Ludolf's reading. Ludolf's footnotes stand among the lines."
+  }
+ ]
+}

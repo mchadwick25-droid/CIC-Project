@@ -1,0 +1,485 @@
+{
+ "schema_version": 1,
+ "work_key": "facundus-ferrandus-caesarius-dionysius-pl67-lat-mi/ferrandus-of-carthage-letters-and-breviatio-canonum",
+ "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt",
+ "title": "Ferrandus of Carthage: letters, advice to a military commander, and a digest of church canons",
+ "row_ids": [
+  "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865--ferrandus-letters-breviatio"
+ ],
+ "work_lines": [
+  67747,
+  74107
+ ],
+ "in_brief": "Latin letters by a Carthaginian deacon on Christ and the Trinity, on defending a letter the council of Chalcedon had accepted, and on living as a Christian soldier and commander, followed by a short digest of 232 church rules. The first two letters are not printed in full here.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor's notice calls Ferrandus a disciple of Fulgentius of Ruspe. It quotes Noris that he shared the Sardinian exile and became deacon of Carthage; the exile rests on the Life, whose authorship is disputed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 67842,
+     "words": "Y. Fulgentius Ferrandus, si Chiffletium audias"
+    },
+    {
+     "line": 67848,
+     "words": "persuadet, Inter discipulos saneti Fulgentii eminuit"
+    },
+    {
+     "line": 67852,
+     "words": "scopos in Sardiniam"
+    },
+    {
+     "line": 67864,
+     "words": "diaconus inauguratus"
+    },
+    {
+     "line": 68659,
+     "words": "ea enim nuspiam alibi legas"
+    },
+    {
+     "file": "fulgentius-ruspe_opera-contra-arianos-pl65-lat_migne1847.txt",
+     "line": 7964,
+     "words": "Alios tamen hx non con"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor argues he was dead by 547, when Facundus wrote of him as of praiseworthy memory; he rejects two scholars who had him alive until 548.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 67895,
+     "words": "dum usque ad annum 548 asserunt"
+    },
+    {
+     "line": 49121,
+     "words": "sia Dei gerentes, laudabilis in Christo memori"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Facundus reports that the Roman deacons Pelagius and Anatolius asked Ferrandus to advise, with Carthage's bishop and others, and that he said the approved letter must not be reopened.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49119,
+     "words": "venerabiles Pelagius et Anatolius, Romani diaconi"
+    },
+    {
+     "line": 49134,
+     "words": "fuerat rescribens interrogantibus, retractandam"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "His letters go to Fulgentius, the Roman deacons Anatolius and Pelagius, the presbyter Eugippius, a Constantinople advocate Severus, and Count Reginus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68768,
+     "words": "AD ANATOLIUM DIACONUS URBIS ROM"
+    },
+    {
+     "line": 70154,
+     "words": "Domino beatissimo fratri Eugippio presbytero"
+    },
+    {
+     "line": 71098,
+     "words": "Pelagio et Auatolio Ferrandus exiguus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The letter on Ibas answers the Roman deacons' request; he says he hesitated to speak while the African churches were still silent on this new question.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71096,
+     "words": "Dominis beatissimis et devotis obsequiis"
+    },
+    {
+     "line": 71120,
+     "words": "nuper exorta, silentibus sed adhue"
+    },
+    {
+     "line": 71121,
+     "words": "ante tempus proferre sermonem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The collection holds doctrinal letters, a moral treatise for a Christian commander, and a numbered digest of canons with the councils named after each rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68771,
+     "words": "De duabus in. Christo naturis"
+    },
+    {
+     "line": 73076,
+     "words": "Ut quieunque laieus ad episcopatum eligitur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He defends Chalcedon's judgements as settled: universal councils, above all those the Roman church accepted, hold second place of authority after the canonical books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71363,
+     "words": "Universalia concilia"
+    },
+    {
+     "line": 71365,
+     "words": "auctoritatis locum post canonicos libros"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Asked whether Christ is one of the Trinity, he told Severus to consult above all the bishop of the apostolic see, saying he himself was there to learn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70327,
+     "words": "docendi auctoritatem tribuit"
+    },
+    {
+     "line": 70330,
+     "words": "principaliter apostolice sedis antistitem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The digest draws on the councils of Nicaea, Antioch, Laodicea, Sardica, Carthage and others, noting each source in brackets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73074,
+     "words": "ait. 9; conc. Sardic."
+    },
+    {
+     "line": 73076,
+     "words": "Ut quieunque laieus ad episcopatum eligitur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The editor reports that Christian Lupus hesitated over whether the digest is really Ferrandus's; the wording suggests the editor saw little ground for doubt.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 68466,
+     "words": "videtur Christianus Lupus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Only the openings of his first two letters are printed here; readers are sent to Fulgentius's works in volume 65. The letter to Eugippius breaks off unfinished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68763,
+     "words": "prohibuit, etc. — Reliqua videsis inter Opera"
+    },
+    {
+     "line": 70277,
+     "words": "(4 Cor. vint, 5). — Desunt reliqua."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The letters and digest are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68775,
+     "words": "Post epistolam beati papse. Leonis, et salubria"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The editor's notice quotes Chifflet on correcting and first publishing some letters from manuscripts; the held copy is uncorrected scan text with columns and notes run together.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68206,
+     "words": "purgatamque porrigimus ex codice sancti Augendi"
+    },
+    {
+     "line": 68303,
+     "words": "Arvernensis paulo ante memoratis in lucem"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The editor, following earlier scholars, thinks the digest of 232 chapters the oldest surviving Latin canon collection, but says the year Ferrandus made it is unknown.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 68470,
+     "words": "vant, Ferrandi colieetione nullam"
+    },
+    {
+     "line": 68488,
+     "words": "opus Ferrandi es-e duntaxat duceutorum"
+    },
+    {
+     "line": 68566,
+     "words": "plane incompertum habemus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Whether Ferrandus wrote the Life of Fulgentius, not printed here, is disputed: the editor and Chifflet say yes; Noris and others said no, though the editor thinks Noris later changed his mind.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 68594,
+     "words": "Hane Vitam quie hactenus"
+    },
+    {
+     "line": 68651,
+     "words": "sententiam mutasse"
+    },
+    {
+     "line": 68678,
+     "words": "Aliter tamen censuit Norisius"
+    },
+    {
+     "line": 74108,
+     "words": "VITA SANCTI FULGENTII"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Count Reginus had first asked Fulgentius of Ruspe how a soldier should live. Fulgentius died before answering that question, so Reginus turned to Ferrandus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71651,
+     "words": "venerabilis memorie Fulgentium"
+    },
+    {
+     "line": 71661,
+     "words": "Modo autem quia semipleni"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the notice and the letters' openings, lines 67747-73066; no line says where each was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ's flesh truly taken from Mary",
+   "ref": "Letter 3, to Anatolius, sect. 1-3",
+   "lines": [
+    68767,
+    68964
+   ],
+   "anchor": {
+    "line": 68771,
+    "words": "De duabus in. Christo naturis"
+   },
+   "speaker": "Ferrandus, to the Roman deacon Anatolius",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "Against Eutyches he argues that the Word took real flesh from the Virgin Mary, or Christ could not be called son of man or seed of David.",
+   "limit": "A deacon's theological argument from scripture, written at the request of the deacon Anatolius."
+  },
+  {
+   "id": "p2",
+   "label": "Arians and catholics on the Trinity",
+   "ref": "Letter 4, to Eugippius",
+   "lines": [
+    70149,
+    70279
+   ],
+   "anchor": {
+    "line": 70155,
+    "words": "Ferrandus exiguus, in Domino salutem"
+   },
+   "speaker": "Ferrandus, to Eugippius",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "He contrasts Arians' three substances with catholics' three persons of one substance, then explains how the one Christ is both equal to and less than the Father.",
+   "limit": "The letter breaks off unfinished; Arian views are stated by an opponent."
+  },
+  {
+   "id": "p3",
+   "label": "Unsure himself, ask Rome and other bishops",
+   "ref": "Letter 5, to Severus, sect. 1-2",
+   "lines": [
+    70280,
+    70425
+   ],
+   "anchor": {
+    "line": 70330,
+    "words": "principaliter apostolice sedis antistitem"
+   },
+   "speaker": "Ferrandus, to the advocate Severus",
+   "questions": [
+    "C6.S2",
+    "C2.S3"
+   ],
+   "establishes": "He declines to teach, sends Severus first to the Roman bishop and then to many others, and gives a plain confession of Father, Son and Spirit.",
+   "limit": "A deacon's modest answer; he goes on to argue the question himself."
+  },
+  {
+   "id": "p4",
+   "label": "Why a council's decisions must stand",
+   "ref": "Letter 6, to Pelagius and Anatolius",
+   "lines": [
+    71087,
+    71460
+   ],
+   "anchor": {
+    "line": 71364,
+    "words": "pue illa quibus Ecclesi: Roman: consensus accessit"
+   },
+   "speaker": "Ferrandus, to two Roman deacons",
+   "questions": [
+    "C6.S3",
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Reopening Chalcedon would endanger every council; councils stand second after scripture, and someone accused, acquitted and dead in the church's peace cannot be condemned by human judgement.",
+   "limit": "One side of the Three Chapters dispute, argued for Roman deacons who had asked."
+  },
+  {
+   "id": "p5",
+   "label": "Soldiers of God and soldiers of the world",
+   "ref": "Letter 7, to Count Reginus, sect. 1-3",
+   "lines": [
+    71557,
+    71760
+   ],
+   "anchor": {
+    "line": 71571,
+    "words": "Deo implicat se negotiis secularibus"
+   },
+   "speaker": "Ferrandus, to the commander Reginus",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "A military officer can serve God among worldly soldiers; he sets out seven rules, from trusting grace to remembering he is a Christian.",
+   "limit": "Advice to one commander who asked for it; it assumes Christians may command troops."
+  },
+  {
+   "id": "p6",
+   "label": "Punish with mercy: remember you are a Christian",
+   "ref": "Rule 7",
+   "lines": [
+    72939,
+    73066
+   ],
+   "anchor": {
+    "line": 72942,
+    "words": "Memento te esse Christianum, quo facilius pos"
+   },
+   "speaker": "Ferrandus, to the commander Reginus",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "When duty compels the sword, the commander must punish without anger or excess, strike mercifully, and wish to destroy the vice, not the man, though the guilty man perishes. He must shun lust and perjury.",
+   "limit": "A moral ideal for an officer with power over offenders, not a record of practice."
+  },
+  {
+   "id": "p7",
+   "label": "Church rules on choosing bishops and on clergy and their wives",
+   "ref": "Breviatio canonum, opening canons",
+   "lines": [
+    73067,
+    73200
+   ],
+   "anchor": {
+    "line": 73076,
+    "words": "Ut quieunque laieus ad episcopatum eligitur"
+   },
+   "speaker": "Ferrandus, summarising council canons",
+   "questions": [
+    "C6.S1",
+    "C6.S6"
+   ],
+   "establishes": "A layman chosen bishop first passes through the grades for a year; three bishops ordain; a bishop may not move or seize another's people; bishops, presbyters and deacons are to abstain from their wives.",
+   "limit": "Summaries of older councils' rules; they show what was laid down, not what was kept."
+  },
+  {
+   "id": "p8",
+   "label": "Rules on Lent, offerings, readings and women",
+   "ref": "Breviatio canonum, late canons",
+   "lines": [
+    74000,
+    74106
+   ],
+   "anchor": {
+    "line": 74062,
+    "words": "Ut mulieres qux» apud Grecos"
+   },
+   "speaker": "Ferrandus, summarising council canons",
+   "questions": [
+    "C7.S6",
+    "C8.S2",
+    "C7.S4"
+   ],
+   "establishes": "No Lent weddings; only scripture and, on their feasts, martyrs' passions are read; women the Greeks call presbyterae, Africans older widows, may not be set up as if ordained, nor may women approach the altar.",
+   "limit": "Short headings drawn from several councils, including eastern ones; the fuller canons are not quoted."
+  }
+ ]
+}

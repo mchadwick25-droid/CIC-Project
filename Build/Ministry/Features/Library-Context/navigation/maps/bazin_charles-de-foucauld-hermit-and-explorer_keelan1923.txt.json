@@ -1,0 +1,16 @@
+{"file":"bazin_charles-de-foucauld-hermit-and-explorer_keelan1923.txt","sha256":"e4e0b9f183bf738ea3014621e0dfd199da3cd0035bf127ee82a692287aff04e0","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":160897,"covered":0.992,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":8796,"ok":true}},"contents_lines":[[82,107],[82,109],[86,88],[16918,16936]]},"sections":[
+["contents",1,"CONTENTS",74,251,664,1,"54939ce23937"],
+["chapter1",1,"CHAPTER I",254,1016,6355,0,"c3c436a6138d"],
+["chapter2",1,"CHAPTER II",1019,1956,8623,0,"58f71cc595b1"],
+["chapter3",1,"CHAPTER III / The Explorer",1959,3331,12193,0,"b08e1f86e818"],
+["chapter4",1,"CHAPTER IV / His Conversion",3334,4165,7020,0,"7ede0d638536"],
+["chapter5",1,"CHAPTER V",4168,5930,15463,0,"069577a6e70e"],
+["chapter6",1,"CHAPTER VI / Nazareth and Jerusalem",5933,7319,12386,0,"bc46dd30368a"],
+["chapter7",1,"CHAPTER VII",7322,8098,6168,0,"94ca270ca20c"],
+["chapter8",1,"CHAPTER VIII",8101,11365,27680,0,"967aebfbe60a"],
+["chapter9",1,"CHAPTER IX",11368,12392,8796,0,"7f46773c78f2"],
+["chapter10",1,"CHAPTER X",12395,14647,19118,0,"97e6a78c628c"],
+["chapter11",1,"CHAPTER XI",14650,15085,2399,0,"32f2c2892d34"],
+["chapter12",1,"CHAPTER XII",15088,19169,33454,0,"ff53cad511b2"],
+["appendix",1,"APPEN DIX",19172,19243,506,1,"c7d8f406882d"]
+]}

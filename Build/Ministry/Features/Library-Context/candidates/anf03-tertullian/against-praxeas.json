@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/against-praxeas",
+ "file": "anf03_tertullian.xml",
+ "title": "Against Praxeas (Tertullian on Father, Son and Spirit)",
+ "row_ids": [
+  "anf03_tertullian--against-praxeas",
+  "anf03_tertullian--against-praxeas-2",
+  "anf03_tertullian--against-praxeas-3"
+ ],
+ "work_lines": [
+  50986,
+  53648
+ ],
+ "in_brief": "Tertullian attacks Praxeas, who taught that the Father himself was born and suffered as Jesus. He argues that Father, Son and Spirit are distinct yet one in substance. He writes as an adherent of the New Prophecy, and some of his expressions were avoided by later writers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints the treatise as Tertullian's, in Holmes's translation. It is written in the first person against Praxeas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51004,
+     "words": "[Translated by Dr. Holmes.]"
+    },
+    {
+     "line": 53660,
+     "words": "contains all Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A note in this edition puts its probable date no earlier than 208.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 51001,
+     "words": "[Probable date not earlier than a.d . 208]."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Neander, quoted in a note, takes the words about Praxeas' seed bearing fruit 'here also', after Rome, to show Tertullian wrote from Carthage.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 51061,
+     "words": "Tertullian expresses himself as if he had written from the very spot"
+    },
+    {
+     "line": 51062,
+     "words": "Hence we are led to conclude that it"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Praxeas' teaching, as Tertullian gives it: the Father himself came down into the Virgin, was born of her, suffered, and was Jesus Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51014,
+     "words": "He says that"
+    },
+    {
+     "line": 51016,
+     "words": "Himself suffered, indeed was Himself Jesus Christ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Tertullian says Praxeas first brought this teaching from Asia to Rome, and made the Roman bishop recall his letter of peace and give up acknowledging the prophecy of Montanus, Prisca and Maximilla.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51038,
+     "words": "the first to import into Rome from Asia"
+    },
+    {
+     "line": 51046,
+     "words": "had acknowledged the prophetic gifts of Montanus"
+    },
+    {
+     "line": 51052,
+     "words": "compelled him to recall"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Tertullian writes as a follower of the New Prophecy: he says his side withdrew from the 'carnally-minded' for acknowledging the Paraclete.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51074,
+     "words": "We indeed, on our part, subsequently withdrew from the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A polemical treatise defending one God in three, Father, Son and Holy Spirit, distinct but of one substance, against the claim that they are one Person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51139,
+     "words": "in thinking that one cannot believe in One Only God"
+    },
+    {
+     "line": 51148,
+     "words": "yet of one substance, and of one condition"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "He writes partly to instruct and protect others, and addresses worries of ordinary believers, the majority, who feared that three meant dividing God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51133,
+     "words": "instruction and protection of divers persons"
+    },
+    {
+     "line": 51162,
+     "words": "The simple, indeed, (I will not call them unwise and"
+    },
+    {
+     "line": 51169,
+     "words": "The numerical order and distribution of the Trinity they assume"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Written in Latin with some Greek terms, such as the word for dispensation; the preface speaks of Tertullian's difficult Latin. This is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    },
+    {
+     "line": 51004,
+     "words": "[Translated by Dr. Holmes.]"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "ANF volume 3 prints Holmes's translation and adds the American editor's elucidations, with Bishop Kaye's assessment of the Trinity doctrine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53713,
+     "words": "I am glad for many reasons that Dr. Holmes appends the"
+    },
+    {
+     "line": 53716,
+     "words": "On the doctrine of the blessed Trinity"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Kaye judges Tertullian generally orthodox on the Trinity but says some expressions, such as the Son as a portion of the whole, were later avoided.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53734,
+     "words": "he sometimes uses expressions which in after times"
+    },
+    {
+     "line": 53737,
+     "words": "substance—the Son a derivation from or portion of the"
+    },
+    {
+     "line": 53741,
+     "words": "opinions were generally coincident with the orthodox"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The work argues that God is a body, and calls the Father the entire substance and the Son a derivation and portion of it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51479,
+     "words": "that God is a body, although"
+    },
+    {
+     "line": 51603,
+     "words": "For the Father is"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "On whether chapter XXV echoes the disputed 'three witnesses' verse, 1 John 5:7, Kaye says Tertullian knew nothing of it; the American editor disagrees.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53882,
+     "words": "furnishes most decisive proof"
+    },
+    {
+     "line": 53894,
+     "words": "It appears to me very clear that Tertullian is quoting"
+    },
+    {
+     "line": 53102,
+     "words": "These Three are one"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "He appeals to a rule of faith handed down from the beginning of the gospel, and treats lateness as a mark of heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51120,
+     "words": "That this rule of faith has come down"
+    },
+    {
+     "line": 51129,
+     "words": "spurious which is later in date"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "An editor of Athanasius holds that Tertullian, under the name of Praxeas, is also answering a modified form of the teaching held by Callistus of Rome.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf204_athanasius-select-works-letters.xml",
+     "line": 2756,
+     "words": "Tertullian is combating also the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The headnote says opponents called Praxeas' followers Patripassians, for making the Father suffer. Another note reports that chapter XXIX convinced Lardner that Praxeas was not one.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 50999,
+     "words": "his opponents gave him and his followers the name of"
+    },
+    {
+     "line": 53521,
+     "words": "convinces Lardner that Praxeas was not a Patripassian"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Praxeas' teaching reached Rome and spread",
+   "ref": "Chapter I",
+   "lines": [
+    51007,
+    51087
+   ],
+   "anchor": {
+    "line": 51037,
+    "words": "instigates in his own way; as, for instance, Praxeas"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C6.S5",
+    "C2.S4"
+   ],
+   "establishes": "Tertullian's story of Praxeas: proud of a short imprisonment for the faith, he brought heresy from Asia to Rome, turned its bishop against the New Prophecy, and later renounced his error in writing.",
+   "limit": "A hostile, partisan account by a follower of the New Prophecy. The bishop is called only Bishop of Rome here; the editor's note guesses Victor."
+  },
+  {
+   "id": "p2",
+   "label": "The rule of faith: one God, three Persons",
+   "ref": "Chapter II",
+   "lines": [
+    51091,
+    51155
+   ],
+   "anchor": {
+    "line": 51142,
+    "words": "All are of One, by unity"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "States a rule of faith about Father, Son and Spirit, and how the one God is three in degree and form but one in substance and power.",
+   "limit": "One African writer's formulation, before the councils; he says the Paraclete has better instructed his side."
+  },
+  {
+   "id": "p3",
+   "label": "Simple believers' fear of three gods",
+   "ref": "Chapter III",
+   "lines": [
+    51159,
+    51234
+   ],
+   "anchor": {
+    "line": 51172,
+    "words": "They are constantly throwing out against us that we"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Records an objection that his side preaches two or three gods, and answers that a single rule can be shared with a son and administered by others.",
+   "limit": "The objectors' words are reported by their opponent; the answer uses the image of a monarchy."
+  },
+  {
+   "id": "p4",
+   "label": "Reason, Word and Wisdom becoming the Son",
+   "ref": "Chapters V-VI",
+   "lines": [
+    51284,
+    51394
+   ],
+   "anchor": {
+    "line": 51302,
+    "words": "For before all things God"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "Explains that God was never without his Reason, within which was the Word, later put forth to create; a comparison with human thought.",
+   "limit": "Speculative reasoning of one writer. It says God had Reason, but not yet the Word, from the beginning; Kaye and Bull, quoted in this edition, discuss how to square such language with later belief.",
+   "read_with": "Chapter VII"
+  },
+  {
+   "id": "p5",
+   "label": "Root, river and ray: distinct, not separated",
+   "ref": "Chapter VIII",
+   "lines": [
+    51496,
+    51579
+   ],
+   "anchor": {
+    "line": 51547,
+    "words": "the Paraclete also declares, just as the root"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Uses root and tree, fountain and river, sun and ray to show the Son comes from the Father without being cut off from him.",
+   "limit": "Illustrations, not proofs; he distinguishes his meaning from Valentinus' separated emanations."
+  },
+  {
+   "id": "p6",
+   "label": "Read the few texts in light of the many",
+   "ref": "Chapter XX",
+   "lines": [
+    52550,
+    52574
+   ],
+   "anchor": {
+    "line": 52565,
+    "words": "entire revelation of both Testaments yield to these three"
+   },
+   "speaker": "Tertullian, answering Praxeas' side",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "Names three passages his opponents rest on and argues that the few statements should be understood in the light of the many.",
+   "limit": "The opponents' use of these texts is as Tertullian describes it."
+  },
+  {
+   "id": "p7",
+   "label": "One Person, God and man",
+   "ref": "Chapter XXVII",
+   "lines": [
+    53256,
+    53384
+   ],
+   "anchor": {
+    "line": 53344,
+    "words": "plainly the twofold state, which is not confounded"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Argues that Jesus is God and man, two substances joined in one Person without being mixed, each keeping its own works.",
+   "limit": "Argued against a particular opposing reading; later councils' wording should not be read back into it."
+  },
+  {
+   "id": "p8",
+   "label": "Christ died; did the Father suffer?",
+   "ref": "Chapter XXIX",
+   "lines": [
+    53476,
+    53556
+   ],
+   "anchor": {
+    "line": 53525,
+    "words": "incapable of suffering, He. is incapable of suffering"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Argues that Christ died according to the flesh, the Father cannot suffer, and the Father did not even share the Son's suffering.",
+   "limit": "An answer to opponents; it concerns who suffered, not the whole meaning of the death.",
+   "read_with": "Chapter XXX"
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-4-410-4/hippo-regiense-council-in-mansi-tom-4",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+ "title": "Canons of a council of Hippo Regius",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901--hippo-regiense-council-in-mansi-tom-4"
+ ],
+ "work_lines": [
+  44096,
+  44132
+ ],
+ "in_brief": "Four short church rules printed under a council of Hippo Regius: on bishops excommunicated by a synod and on handling church property. They are copied from Ferrandus's collection. Mansi's volume places them among African councils of uncertain year, while other notes in it date the council to 427.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are brief rules, numbered III, V, VIII and IX, about a bishop excommunicated by a synod and about church property.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44098,
+     "words": "CONCILIUM HIPPONIREGIENSE."
+    },
+    {
+     "line": 44124,
+     "words": "Ut epifcopus matricis non ufurpet quic-"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "They are printed as canons of a council of Hippo Regius, not under one author's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44098,
+     "words": "CONCILIUM HIPPONIREGIENSE."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The editor of this group says the canons printed are copied from Ferrandus. Ferrandus's own collection, held in Migne, gives these rules with Hippo Regius cited as the source.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43957,
+     "words": "bita funt aliquot Africane Ecclefie"
+    },
+    {
+     "line": 43963,
+     "words": "defcribere canones, qui ex iifdem Conciliis"
+    },
+    {
+     "line": 73235,
+     "words": "Ut episcopi sive presbyteri ea",
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt"
+    },
+    {
+     "line": 73251,
+     "words": "Ut episcopus matricis non usurpet quidquid",
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor says the year of these councils cannot be fixed. The Ballerini notes elsewhere in the volume date the Hippo Regius synod to 427.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43961,
+     "words": "putem celebrata fuifle , quia tamen certus"
+    },
+    {
+     "line": 45254,
+     "words": "niregienfi an. 427. tit. 8. ex Ferrando"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The Ballerini notes say that canons of Carthage councils under Aurelius, of 419 and 421, were renewed at Hippo Regius in 427, citing Ferrandus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45213,
+     "words": "novatus fuit etiam in Synodo Hipponiregienfi an. 427."
+    },
+    {
+     "line": 45226,
+     "words": "Hipponiregienfi anni 427. tit. 5. laudatur a Ferrando"
+    },
+    {
+     "line": 45243,
+     "words": "Hic canon cum in anterioribus Conciliis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Compared here, canons III, V, VIII and IX run close to canons I, IV, V and IX with X of the Carthage council of 421 printed in this volume.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 44852,
+     "words": "SUB AURELIO XVIII"
+    },
+    {
+     "line": 44963,
+     "words": "Placuit univerfo Concilio, ut qui"
+    },
+    {
+     "line": 45002,
+     "words": "Item placuit, ut epifcopi, five"
+    },
+    {
+     "line": 45125,
+     "words": "Item placuit , ut eo modo non"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The volume also has a notice of a Hippo council of 24 September 427. The Ballerini and Hardouin assign to it Ferrandus's numbers 54 and 35, which match canons III and VIII here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54519,
+     "words": "datore Coff: VIII. Kal. Odtob."
+    },
+    {
+     "line": 54530,
+     "words": "rini itemque Harduinus Canonem LIV. &"
+    },
+    {
+     "line": 54532,
+     "words": "illum, quem Ferrandus ponit num."
+    },
+    {
+     "line": 73320,
+     "words": "Utsi quis epi«copus a synodo fuerit",
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt"
+    },
+    {
+     "line": 73239,
+     "words": "quidquid nomine suo comyparave",
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The rules speak about bishops and presbyters and their handling of church goods, so they are aimed at clergy.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 44105,
+     "words": "Ut Epifcopi five Presbyteri ea que funt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "They give the view of church authority disciplining its own bishops and priests.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 44099,
+     "words": "IIL a, fi quis epifcopus a fynodo fuerit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The canons are given in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44105,
+     "words": "Ut Epifcopi five Presbyteri ea que funt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This printing is in the fourth volume of Mansi's collection, read from a 1901 facsimile. The scan is uncorrected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Facsimile reproduction (anastatic process"
+    },
+    {
+     "line": 8,
+     "words": "stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Canon VIII is damaged in this scan. Ferrandus's text in Migne reads clearly: bishops must be made to return to the church whatever they have bought in their own name.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44115,
+     "words": "comparaverint, satinde Rete refundere"
+    },
+    {
+     "line": 73239,
+     "words": "quidquid nomine suo comyparave",
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt"
+    },
+    {
+     "line": 73240,
+     "words": "cogantur. Ecclesix refundere",
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Ferrandus also credits Hippo Regius with a rule not printed among these four: an accuser who fears violence where the accused is may choose a nearby place.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73972,
+     "words": "Ut aceusator, si in loco ubi est",
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt"
+    },
+    {
+     "line": 73974,
+     "words": "Conc. Hippouireg., tit. 5",
+     "file": "facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the entry, lines 44096-44132, and the editor's note on this group, lines 43955-43968"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The four canons",
+   "ref": "Canons III, V, VIII, IX",
+   "lines": [
+    44096,
+    44132
+   ],
+   "anchor": {
+    "line": 44105,
+    "words": "Ut Epifcopi five Presbyteri ea que funt"
+   },
+   "speaker": "the council's canons",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "An excommunicated bishop may not take communion. Clergy must give reasons to move local property and consult or inform superiors before selling church property. Bishops may not take gifts made to diocesan churches.",
+   "limit": "Short rules copied from a later collection. They show what was forbidden, not how often it happened or was enforced. Canon VIII is damaged; Ferrandus in Migne has it whole.",
+   "read_with": "Carthage council of 421, canons I, IV, V, IX and X, in this volume, lines 44963-45140, for fuller wording of closely related rules"
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "schema_version": 1,
+ "work_key": "paiva-manso-historia-do-congo-documentos-por-1877/letters-charters-and-inquests-of-d-afonso-i-mvemba-a-nzinga",
+ "file": "paiva-manso_historia-do-congo-documentos-por_1877.txt",
+ "title": "Letters and records of King Afonso I of Kongo, 1512-1540",
+ "row_ids": [
+  "paiva-manso_historia-do-congo-documentos-por_1877--letters-charters-and-inquests-of-d-afonso-i-of-kongo",
+  "paiva-manso_historia-do-congo-documentos-por_1877--letters-charters-and-inquests-of-d-afonso-i-of-kongo-2"
+ ],
+ "work_lines": [
+  274,
+  3459
+ ],
+ "in_brief": "Portuguese letters, decrees and inquests in the name of the Christian king of Kongo, printed in 1877. He tells how he came to rule, asks for priests, teachers and physicians, and complains of traders, clergy and the seizing of his people. He also sends captives himself.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The documents run in the name of D. Afonso, king of Kongo, and many close with the signature 'ElRey dom affonso'. Secretaries such as Dom João Teixeira and Gonçalo Nunes wrote several of them out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2328,
+     "words": "dom Joham Teyxeira escryvam da poridade a fez"
+    },
+    {
+     "line": 2144,
+     "words": "gonçalo nunez esprivam da porydade o fez"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1514 letter says one of the king's school youths wrote it, because those who knew more were all somehow at fault, and it asks pardon for not knowing Portuguese forms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1343,
+     "words": "nam sabemos os estyllos de portugall"
+    },
+    {
+     "line": 1344,
+     "words": "moço da escolla porque com nenhum homem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The same stretch of the volume also holds other writers' documents, among them papal texts, a letter of D. João III to the pope and letters from Portuguese in Kongo. Headings show whose each is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2034,
+     "words": "Bulia do Papa Leão X"
+    },
+    {
+     "line": 2730,
+     "words": "Carta d'elrei D. João m ao Papa Clemente Vil"
+    },
+    {
+     "line": 2958,
+     "words": "Carta de Manuel Pacheco, escripta do Congo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "By the editor's headings, the documents in Afonso's name run from 1512 to 17 December 1540.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 278,
+     "words": "aos prinoipaes senhores do seu reino — 1512"
+    },
+    {
+     "line": 3389,
+     "words": "17 de dezembro de 1540"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Some heading dates clash with the text below them: XIV is headed 1516 but its text says 1515; XXV is headed 1520 but its text says 1526.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1465,
+     "words": "31 de maio de 1516"
+    },
+    {
+     "line": 1492,
+     "words": "mil quynhentos e quinze anos"
+    },
+    {
+     "line": 2168,
+     "words": "vestidos — 18 de janeiro de 1520"
+    },
+    {
+     "line": 2188,
+     "words": "myll quinhentos vinte e seis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "XXXII is dated February 1532 yet addresses Paul III, while the next document has Portugal's king writing to Clement VII that May. A 1539 commission to Paul III names overlapping envoys. The date needs checking.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2725,
+     "words": "de mil quinhentos e trinta e dois"
+    },
+    {
+     "line": 2664,
+     "words": "Samlyissimo e muyto bem aventurado padre e Senhor paullo III"
+    },
+    {
+     "line": 2730,
+     "words": "ao Papa Clemente Vil dando-lhe"
+    },
+    {
+     "line": 3073,
+     "words": "Senhor paullo III ora na Igreja"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The pieces are of several kinds: a manifesto to the lords, a royal decree on arms, letters, a safe-conduct order, a receipt for clothes, inquest records and a commission to envoys.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 277,
+     "words": "Manifesto ou Carta notiflcatoria"
+    },
+    {
+     "line": 1641,
+     "words": "Auto de averiguação feito por ordem do rei do Congo"
+    },
+    {
+     "line": 2166,
+     "words": "Alvará de lembrança, passado por D"
+    },
+    {
+     "line": 3060,
+     "words": "pela qual nomeou embaixadores"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "They address the lords of the kingdom, the kings D. Manuel and D. João III of Portugal, popes, and Portuguese officials on the island of São Tomé.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 278,
+     "words": "aos prinoipaes senhores do seu reino"
+    },
+    {
+     "line": 533,
+     "words": "Carta do rei do Congo D. Afíbnso para o Papa"
+    },
+    {
+     "line": 2207,
+     "words": "pedindo a el-rei de Portugal"
+    },
+    {
+     "line": 2123,
+     "words": "mais justiças da ilha de S. Thomé"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Many of the letters ask for something or report a wrong: priests and teachers, building workers, church goods, a ship, wine and flour for the sacrament, physicians, and redress against Portuguese.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1375,
+     "words": "lhe mandasse pedreiros e carpinteiros"
+    },
+    {
+     "line": 1959,
+     "words": "licença para comprar um navio"
+    },
+    {
+     "line": 1993,
+     "words": "varias cousas para a egreja do Congo"
+    },
+    {
+     "line": 2341,
+     "words": "pedindo-lhe vinho e farinha"
+    },
+    {
+     "line": 2495,
+     "words": "pedindo-lhe physicos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The king writes as a convinced Catholic and as a party to each quarrel. His accounts of captains, traders and priests are his own charges, one side of each dispute.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 313,
+     "words": "hum só Deos, que firmemente"
+    },
+    {
+     "line": 2583,
+     "words": "sobre o procedimento dos portuguezes"
+    },
+    {
+     "line": 2589,
+     "words": "apontamentos meus Em os quaes dou comta"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "On captives the letters do not speak with one voice: the king protests the seizure of his people, yet also gives captives to Portuguese and asks to ship some 'peças' (pieces) duty-free.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2412,
+     "words": "nam aja trato de esprauos nem sayda pêra elles"
+    },
+    {
+     "line": 1961,
+     "words": "podesse metter certas peças sem"
+    },
+    {
+     "line": 674,
+     "words": "oytocentas manilhas e cincoenta esprivos"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The king's documents are printed in Portuguese with old, unsettled spelling. Papal texts in the same stretch are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2213,
+     "words": "Senhor— Nos dom affomso per graça de deus Rey de comgo"
+    },
+    {
+     "line": 2040,
+     "words": "Leo episcopns, servus servorum Dei"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Footnotes give sources: Damião de Góes's chronicle for the 1512 manifesto and pope letter, an Évora manuscript, said to differ from it, for the arms decree, and Lisbon's National Archive for many later letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 459,
+     "words": "Damião de Góes : Chron. de D. Mamei"
+    },
+    {
+     "line": 555,
+     "words": "Damirio (IcGocs: Chrou. df H. Manuel^ pari. 111, cap."
+    },
+    {
+     "line": 463,
+     "words": "Ms. da Bibliotheca d^Evora"
+    },
+    {
+     "line": 466,
+     "words": "do documento num."
+    },
+    {
+     "line": 1392,
+     "words": "Arch. Nac. Corp. Ghron."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The text is Historia do Congo (Documentos), a posthumous work of the Visconde de Paiva Manso, published by the Lisbon Academy of Sciences in 1877.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "OBRA POSTHUMA"
+    },
+    {
+     "line": 38,
+     "words": "VISCONDE DE PAIVA MANSO"
+    },
+    {
+     "line": 1,
+     "words": "publicada pela Academia Real das Sciencias de Lisboa"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is scan text with visible misreadings, such as 'Afibnso' and 'Afitonso' for the king's name, so check any wording against a page image before quoting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "para D. Afitonso rei do Congo"
+    },
+    {
+     "line": 533,
+     "words": "rei do Congo D. Afíbnso"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The 1526 letters of March, July and October say they were written in the king's city of Congo.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2327,
+     "words": "escryta em esta nossa cydade de congo a desoito"
+    },
+    {
+     "line": 2417,
+     "words": "desta nosa cydade de congo escryta aos seis dias de julho"
+    },
+    {
+     "line": 2571,
+     "words": "desta nossa cidade de Congo esprita aos desoito dias de oytubro"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the headings of the documents between lines 274 and 3459, for who first read or received them beyond the named addressees"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Afonso tells how he took the throne as a Christian",
+   "ref": "Doc. IX, manifesto, 1512",
+   "lines": [
+    274,
+    438
+   ],
+   "anchor": {
+    "line": 361,
+    "words": "viram no ar huma Cruz branca"
+   },
+   "speaker": "D. Afonso, to the lords of his kingdom and neighbouring rulers",
+   "questions": [
+    "C6.S9",
+    "C13.S3"
+   ],
+   "establishes": "He tells how his father took up Christian teaching and then fell away, his own exile for the faith, and a victory over his brother credited to a white cross and Saint James.",
+   "limit": "The victor's own account, written to justify his rule; the vision is reported as testimony of those who fled. The editor's footnote says it comes from Góes's chronicle."
+  },
+  {
+   "id": "p2",
+   "label": "Burning idols, preaching, a boys' school, and priests who trade",
+   "ref": "Doc. XII, letter of 5 October 1514",
+   "lines": [
+    652,
+    782
+   ],
+   "anchor": {
+    "line": 694,
+    "words": "começamos a quoymar todollos ydoUos"
+   },
+   "speaker": "D. Afonso, writing to D. Manuel",
+   "questions": [
+    "C9.S5",
+    "C8.S7",
+    "C6.S8"
+   ],
+   "establishes": "He says he burned idols, preached to his people, enclosed some four hundred youths to be taught, and that priests then traded, bought captives and kept women.",
+   "limit": "One side of a long complaint, told after the events. The priests do not answer here. The scan is rough in places."
+  },
+  {
+   "id": "p3",
+   "label": "A plea for help with marriage, churches and schooling",
+   "ref": "Doc. XII, close of the 1514 letter",
+   "lines": [
+    1305,
+    1369
+   ],
+   "anchor": {
+    "line": 1313,
+    "words": "que nos nom desemparem"
+   },
+   "speaker": "D. Afonso, writing to D. Manuel",
+   "questions": [
+    "C8.S4",
+    "C8.S7"
+   ],
+   "establishes": "He says he and nearby nobles have married, distant ones refuse, pupils learn better away from parents, and two lords each have a church and schoolboys.",
+   "limit": "A king's report and request, including a plea to be given São Tomé. It shows what he asked, not what Portugal did."
+  },
+  {
+   "id": "p4",
+   "label": "Asking for fifty priests",
+   "ref": "Doc. XXVI, 18 March 1526",
+   "lines": [
+    2205,
+    2335
+   ],
+   "anchor": {
+    "line": 2240,
+    "words": "cynquoenta padres"
+   },
+   "speaker": "D. Afonso, writing to D. João III",
+   "questions": [],
+   "establishes": "He asks for fifty priests to place through the lordships, names several, says his son the bishop has four priests, and fears the son would be poisoned if he travelled.",
+   "limit": "A request, with its plan for placing priests; it does not show that any came. His picture of his people is that of a court seeking help."
+  },
+  {
+   "id": "p5",
+   "label": "Traders, kidnapping and the wish to end the slave trade",
+   "ref": "Doc. XXVII, 6 July 1526",
+   "lines": [
+    2337,
+    2428
+   ],
+   "anchor": {
+    "line": 2412,
+    "words": "nam aja trato de esprauos nem sayda"
+   },
+   "speaker": "D. Afonso, writing to D. João III",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He says thieves seize his people, even nobles' sons and his kin, to sell for Portuguese goods; he asks for priests, teachers, wine and flour, and no merchants or slave trade.",
+   "limit": "His complaint and wish at one date. Read it with the October law, which lets purchases go on after inspection.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p6",
+   "label": "Physicians, herbal healing and a law to check captives",
+   "ref": "Doc. XXIX, 18 October 1526",
+   "lines": [
+    2492,
+    2579
+   ],
+   "anchor": {
+    "line": 2550,
+    "words": "possemos por ley"
+   },
+   "speaker": "D. Afonso, writing to D. João III",
+   "questions": [
+    "C12.S4",
+    "C8.S3"
+   ],
+   "establishes": "He asks for physicians, apothecaries and a surgeon, regrets that others turn to herbs, and orders buyers to have three officials check whether captives are slaves or free.",
+   "limit": "The law protects free people from sale; by these words captives judged to be slaves may still be shipped.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p7",
+   "label": "Youths sent abroad, some lost",
+   "ref": "Doc. XL, 25 March 1539",
+   "lines": [
+    3129,
+    3191
+   ],
+   "anchor": {
+    "line": 3168,
+    "words": "vimte e tamtos moços"
+   },
+   "speaker": "D. Afonso, writing to D. João III",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He sends six relatives to study, serve the Rome embassy or take minor orders, and says of twenty-odd sent earlier only ten reached Portugal, their fate unknown.",
+   "limit": "The king's account of his own relatives; his explanation of the loss is, in his words, a presumption."
+  },
+  {
+   "id": "p8",
+   "label": "An attempt on the king at Easter Mass",
+   "ref": "Doc. XLIV, 17 December 1540",
+   "lines": [
+    3383,
+    3459
+   ],
+   "anchor": {
+    "line": 3426,
+    "words": "hum dia de páscoa"
+   },
+   "speaker": "D. Afonso, writing to D. João III",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He accuses a priest, frey Álvaro, of arranging for white men to shoot him during Mass, and Álvaro Peçanha of a further plot.",
+   "limit": "An accusation by the intended victim; no inquiry or reply appears in these lines. The next document (XLV, March 1541, lines 3463-3552), from Portuguese living in Kongo, calls the charge against Peçanha false."
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "john-of-the-cross-cautelas-avisos-cartas-poesias-s/cautelas-avisos-y-sentencias-espirituales-dictamenes-de-espi",
+ "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt",
+ "title": "John of the Cross: precautions, sayings, opinions, letters and documents (Spanish)",
+ "row_ids": [
+  "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914--cautelas-avisos-cartas"
+ ],
+ "work_lines": [
+  1492,
+  7231
+ ],
+ "in_brief": "Short Spanish counsels, sayings, letters and records from John of the Cross, in an edition published at Toledo in 1914. Much is addressed to Carmelite nuns and friars; some letters go to laywomen. The Opinions are others' reports of his teaching, and some documents are not wholly his.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This part of the volume gathers counsels of different kinds: precautions, sayings, recorded opinions, spiritual letters, assorted documents and records of nuns' professions.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "Este Tratadülo fué escrito a instancias"
+    },
+    {
+     "line": 1373,
+     "words": "Aunque este Tratadillo no le escribió"
+    },
+    {
+     "line": 4879,
+     "words": "Cartas espirituales escritas a diferentes personas"
+    },
+    {
+     "line": 6217,
+     "words": "Censura y parecer que dio el Beato Padre"
+    },
+    {
+     "line": 6950,
+     "words": "Profesión de la Hermana María de la Cruz"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The 1914 editor says the Precautions (Cautelas) were written at the request of the Discalced Carmelite nuns of Beas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "Este Tratadülo fué escrito a instancias de las Carmelitas Descal"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor places the Precautions with fair probability in 1578-1579, when John was vicar of El Calvario and heard the Beas nuns' confessions.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "composición puede colocarse con bastante probabilidad"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The editor says no autograph of the Precautions survives. He follows old copies, which he trusts above the differing printed text, and suspects its first Spanish publisher retouched it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 242,
+     "words": "El autógrafo no se conserva"
+    },
+    {
+     "line": 295,
+     "words": "es lo cierto que más fe merecen los"
+    },
+    {
+     "line": 289,
+     "words": "Yo sospecho que el primero que publicó el tratado en"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "John did not write the Opinions on spiritual matters (Dictámenes). The editor prints them as teaching John often repeated to his religious.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1373,
+     "words": "Aunque este Tratadillo no le escribió el Santo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The first set of Opinions is a declaration by Fray Elíseo de los Mártires, who had known John, dated at Mexico on 26 March 1618.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4072,
+     "words": "N virtud del precepto que se me ha intimado"
+    },
+    {
+     "line": 4413,
+     "words": "avisaré a N. P. General en cumplimiento de su precepto"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The Andújar autograph of the Sayings is incomplete, the editor says; he also prints sayings from other sources, marking with a star those drawn from John's books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 625,
+     "words": "Este tratado contenia, sin duda, más hojas"
+    },
+    {
+     "line": 1315,
+     "words": "las sacadas de los libros del Santo, por orden de materias"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The editor says John wrote his letters mainly to his spiritual daughters, usually to answer doubts and encourage them. Some printed here go to laywomen, such as Doña Juana de Pedraza.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4600,
+     "words": "De que su correspondencia la"
+    },
+    {
+     "line": 5857,
+     "words": "Para una señora de Granada llamada"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Letter I is dated from Baeza, 6 July 1581; letter XXII, from La Peñuela, 21 September 1591, speaks of a fever John is going to Úbeda to treat.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4897,
+     "words": "De Baezay Julio 6 de 1581"
+    },
+    {
+     "line": 6106,
+     "words": "De la Peñuela y Septiembre 21 de 1591"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Few letters survive. The editor blames chiefly a hostile inquiry by the Visitor General Diego Evangelista, when frightened religious burned letters; he thinks others perished otherwise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4796,
+     "words": "La causa principal de esta lamentable pérdida"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "authorship",
+   "statement": "The letter on regular life is issued by the Vicar General and his council, John among them. The editor says it is not properly John's work, though he surely had a large share.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6376,
+     "words": "Aunque no sea obra propiamente suya"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "These are a Discalced Carmelite friar's counsels, much of it to nuns and religious under vows: obedience, detachment from the community's affairs and mortification.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1495,
+     "words": "que há menester traer siempre delante de sí"
+    },
+    {
+     "line": 1693,
+     "words": "La primera cautela sea entender que no has venido al convento"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The texts are printed in Spanish, not in translation; the editor remarks on the style of John's letters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1531,
+     "words": "Para librarte perfectamente del daño"
+    },
+    {
+     "line": 4616,
+     "words": "Por lo que toca al estilo, es generalmente más aliñado"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is volume three of the critical edition by the Discalced Carmelite Gerardo de San Juan de la Cruz (Toledo, 1914).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "EDICIÓN CRITICA"
+    },
+    {
+     "line": 103,
+     "words": "TOLEDO-19I4 IMPRENTA, LIBRERÍA"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Some letters are damaged or cut. The nuns mutilated letter XIV's autograph, and the gaps are filled by conjecture; the editor says a passage of letter II is left out for charity's sake.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5638,
+     "words": "Esta Carta no se ha publicado hasta el presente"
+    },
+    {
+     "line": 4994,
+     "words": "Aquí se omite un pasaje"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The editor thinks the autograph collection of Sayings was probably for Mother Francisca of the Beas convent. He says nobody knows for whom John wrote the Four Counsels, and infers a lay brother.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "toda probabilidad parece haber sido la Madre Francisca"
+    },
+    {
+     "line": 1747,
+     "words": "Este escrito no se sabe a quién le dirigió el Santo"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "editor's introduction on the Sayings and the Opinions, lines 590-720 and 1360-1480, for when the Sayings were written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Precautions against the world, the devil and the flesh",
+   "ref": "Cautelas",
+   "lines": [
+    1492,
+    1727
+   ],
+   "anchor": {
+    "line": 1622,
+    "words": "engañar a los espirituales, la más ordinaria es engañarlos debajo de"
+   },
+   "speaker": "John of the Cross, writing for the nuns of Beas",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "Against world, devil and flesh: the devil deceives under a show of good, met by obedience and humility; the flesh by accepting others' shaping and not choosing by taste.",
+   "limit": "Counsel for people under vows in a convent; its demands on obedience and family ties are not addressed to all Christians."
+  },
+  {
+   "id": "p2",
+   "label": "Prayer of a soul in love",
+   "ref": "Avisos y sentencias, after saying 25",
+   "lines": [
+    2184,
+    2228
+   ],
+   "anchor": {
+    "line": 2212,
+    "words": "Míos son los cielos y mía es la tierra"
+   },
+   "speaker": "John of the Cross, as a prayer to God",
+   "questions": [
+    "C7.S3",
+    "C4.S1"
+   ],
+   "establishes": "A prayer that rests its request on grace and mercy in the Son more than on the works of the one praying, and claims all things as given in Christ.",
+   "limit": "A devotional prayer, not a treatise on grace; it shows one way John prays."
+  },
+  {
+   "id": "p3",
+   "label": "Two ways of resisting temptation",
+   "ref": "Dictámenes de espíritu, fifth opinion",
+   "lines": [
+    4127,
+    4213
+   ],
+   "anchor": {
+    "line": 4164,
+    "words": "que donde anima, divinamente hurtó el cuerpo a la tentación"
+   },
+   "speaker": "Fray Elíseo de los Mártires, reporting John's teaching",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "Temptation may be met by the opposite virtue or, better, by an act of love that lifts the soul to God. Beginners who find that is not enough should use every other help.",
+   "limit": "A report of John's teaching by one friar, declared in 1618, not John's own writing."
+  },
+  {
+   "id": "p4",
+   "label": "To a woman in spiritual darkness",
+   "ref": "Carta XVIII, to Doña Juana de Pedraza, 1589",
+   "lines": [
+    5855,
+    5922
+   ],
+   "anchor": {
+    "line": 5908,
+    "words": "ley de Dios y de la Iglesia, y sólo vivir en Fe oscura y verdadera"
+   },
+   "speaker": "John of the Cross to a laywoman he had confessed in Granada",
+   "questions": [
+    "C4.S1",
+    "C2.S6"
+   ],
+   "establishes": "John tells her that feeling abandoned and dry can be God's gift; serving God means avoiding evil, keeping the commandments and living in faith, hope and charity.",
+   "limit": "One director's letter to one person whose situation he knew; it is not a general rule for every dryness."
+  },
+  {
+   "id": "p5",
+   "label": "Guidance for a nun with scruples",
+   "ref": "Carta XXIII, to a Discalced Carmelite nun",
+   "lines": [
+    6113,
+    6165
+   ],
+   "anchor": {
+    "line": 6132,
+    "words": "y sin querer parar con advertencia en ellos, no los confiese"
+   },
+   "speaker": "John of the Cross to an unnamed nun",
+   "questions": [
+    "C7.S5",
+    "C14.S8"
+   ],
+   "establishes": "John tells her not to confess thoughts and impulses she neither willed nor welcomed, at most a general lack of care; to confess faults of speech and motive; and to leave herself to God.",
+   "limit": "Advice to one scrupulous nun; it is pastoral direction within the sacrament, not a general doctrine of confession."
+  },
+  {
+   "id": "p6",
+   "label": "Judging a nun's claimed experiences in prayer",
+   "ref": "Censura y parecer",
+   "lines": [
+    6217,
+    6279
+   ],
+   "anchor": {
+    "line": 6268,
+    "words": "Lo quinto, que el estilo y lenguaje que aquí lleva no parece del espí"
+   },
+   "speaker": "John of the Cross, giving his written judgment",
+   "questions": [
+    "C13.S3",
+    "C2.S6"
+   ],
+   "establishes": "John finds five faults in a nun's account of her prayer, chiefly the lack of humility, and advises testing her by plain virtues instead of encouraging her writing.",
+   "limit": "A judgment on one case, given at a superior's request; the introductory account of the case is the editor's footnote."
+  }
+ ]
+}

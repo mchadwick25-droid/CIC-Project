@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "garcilaso-de-la-vega-primera-parte-de-los-commenta/primera-parte-de-los-commentarios-reales-lisboa-1609",
+ "file": "garcilaso-de-la-vega_primera-parte-de-los-commentarios-reales-spa_lisboa1609.txt",
+ "title": "Royal Commentaries of the Incas, First Part (Lisbon, 1609)",
+ "row_ids": [
+  "garcilaso-de-la-vega_primera-parte-de-los-commentarios-reales-spa_lisboa1609--commentarios-reales-primera-parte-1609"
+ ],
+ "work_lines": [
+  325,
+  67677
+ ],
+ "in_brief": "An Inca from Cuzco, writing in Spain as a Catholic, describes in Spanish the Incas' origins, religion, laws and rule. He draws on relatives, memory, schoolfellows' reports and earlier writers, and often corrects the Spaniards' grasp of his language.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says these Royal Commentaries, on the origin, religion and rule of the Incas, were written by the Inca Garcilaso de la Vega, native of Cuzco.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "Efcritos  por  elYnca  Cdrcila/fo"
+    },
+    {
+     "line": 137,
+     "words": "natural  del  Qo^co"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "He speaks as an Inca Indian and a Catholic Christian, and presents the work as serving Christendom, thanking God for bringing these nations out of idolatry into the Roman church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8770,
+     "words": "mizque  foy  Yndío  Chriftianoca"
+    },
+    {
+     "line": 354,
+     "words": "a  la  república  Lhristiana"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "He says he was born eight years after the Spaniards won his land, lived there until twenty, and saw some of the old religion himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6495,
+     "words": "fe  auian  acabado  del  todo.  Yo  naf"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says love of his homeland moved him, because Spanish writers had touched on Peru so briefly that even things well known to him were hard to understand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 339,
+     "words": "rPor  lo  qualf oreado  del  amor  natural"
+    },
+    {
+     "line": 337,
+     "words": "efcriuen  las  tan  cortamente"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "His sources were his mother's Inca uncle and other relatives, what he saw, accounts from former schoolfellows, Spanish historians, and the damaged Latin papers of the Jesuit Blas Valera.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6143,
+     "words": "de  mi  madre ,  aquien"
+    },
+    {
+     "line": 6509,
+     "words": "fe  ofereuir  efta  híftoria"
+    },
+    {
+     "line": 6597,
+     "words": "que  mame  en  la  Jechc"
+    },
+    {
+     "line": 3469,
+     "words": "reliquias  que  de  fus"
+    },
+    {
+     "line": 3504,
+     "words": "el  Padre  Blas"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "He calls it Commentaries: history that glosses and fills out the Spanish historians and interprets Indian words, which he says Spaniards often misunderstood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 349,
+     "words": "que  mi  intención  no  es  contradecirles"
+    },
+    {
+     "line": 350,
+     "words": "comento  y  glofijy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "It is in Spanish with many Indian words. He opens with notes on the general language of Peru and how to pronounce and write it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 472,
+     "words": "DE    LA    LENGVA  GENERAL"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The book is dedicated to Princess Catherine of Portugal, Duchess of Braganza, and its preface addresses the reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "DIRIGIDOS  A  LA  SERENISSIMA  PRIN"
+    },
+    {
+     "line": 325,
+     "words": "PROEMIO  AL   LECTOR"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "He writes in Spain: he speaks of pointing out from Spain the first principles of his language, and in Book I he calls Cordoba \"this city\", in the year 1600.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 535,
+     "words": "de  Efpaña  los  principios  de  fu  lengua"
+    },
+    {
+     "line": 3479,
+     "words": "Efcrítuta  en  cfta  ciudad  ue  Ccr"
+    },
+    {
+     "file": "garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt",
+     "line": 2730,
+     "words": "este  año  de  mil  y  seiscientos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The title page is dated 1609 and the colophon reads 1608. A Portuguese approval is dated November 1604.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "AííodeM.DClX."
+    },
+    {
+     "line": 67677,
+     "words": "Año  de  MDC  VIH"
+    },
+    {
+     "line": 201,
+     "words": "bro  de  604."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "In the last chapter, which he says he added many days after finishing Book IX, he dates his writing to the end of March, in the year he calls 1604.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67339,
+     "words": "uenia  a  la  hiftoría,  y  afsi  lo  añadí"
+    },
+    {
+     "line": 67543,
+     "words": "cipio deíle  año  de  íeys  cientos"
+    },
+    {
+     "line": 67564,
+     "words": "que  es  fin"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The preface says two more books, on events among the Spaniards in his land up to 1560, are still being written.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 360,
+     "words": "Otros  dos  libros  fe  quedan  efcriuiendo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This Lisbon printing by Pedro Crasbeeck holds nine books of the First Part, ending before a tenth on the Spanish conquest, which it announces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "EN      LISBOA"
+    },
+    {
+     "line": 67567,
+     "words": "entraremos  en  el  libro  déci"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is poor to fair: long s reads as f, words break apart and margin marks intrude. Check any quotation against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR poor to fair"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "He presents the Incas as preparing their people for the Gospel. He calls the earlier peoples brutish and the Incas' own religion vain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5391,
+     "words": "mas  dóciles  para"
+    },
+    {
+     "line": 342,
+     "words": "Vana  religión"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "His mother's Inca kin counted themselves descendants of the first kings. He has one elder, her uncle, speak to him of the empire \"your father and his companions took from us\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6091,
+     "words": "que  tu  padre"
+    },
+    {
+     "line": 6098,
+     "words": "mos  defeéndemos  todos  nofotros"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he wrote, and his promise about the truth",
+   "ref": "Preface to the reader",
+   "lines": [
+    325,
+    364
+   ],
+   "anchor": {
+    "line": 339,
+    "words": "rPor  lo  qualf oreado  del  amor  natural"
+   },
+   "speaker": "Garcilaso",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He states his aim, his claim to fuller knowledge as a native of Cuzco, his limit to the Inca empire, and his promise to support great matters from Spanish historians.",
+   "limit": "The author's own statement of intent. It is a promise about method, not proof that he kept it."
+  },
+  {
+   "id": "p2",
+   "label": "An Inca elder tells him where the kings came from",
+   "ref": "Book I, chs. 15-17",
+   "lines": [
+    5410,
+    6175
+   ],
+   "anchor": {
+    "line": 5496,
+    "words": "noticia  teneys  deí"
+   },
+   "speaker": "Garcilaso; the origin account is spoken by an Inca, his mother's uncle",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He describes family talk at Cuzco about the lost empire and gives the elder's answer: the Sun sent a first king and queen to teach savage people.",
+   "limit": "A family's royal tradition, recalled and translated decades later; he says he shortened it and removed some things."
+  },
+  {
+   "id": "p3",
+   "label": "How he gathered his information",
+   "ref": "Book I, ch. 19",
+   "lines": [
+    6426,
+    6683
+   ],
+   "anchor": {
+    "line": 6597,
+    "words": "que  mame  en  la  Jechc"
+   },
+   "speaker": "Garcilaso",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "He sets out his sources, what he saw before he was twelve or thirteen, accounts schoolfellows sent, and why Spaniards who knew the language poorly went wrong.",
+   "limit": "His own account of his authority, written partly against other writers. He grants that some of what he tells may seem fabulous."
+  },
+  {
+   "id": "p4",
+   "label": "Pachacamac as the true God",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    8515,
+    8922
+   ],
+   "anchor": {
+    "line": 8770,
+    "words": "mizque  foy  Yndío  Chriftianoca"
+   },
+   "speaker": "Garcilaso, quoting some Spanish writers",
+   "questions": [
+    "C11.S2",
+    "C2.S6"
+   ],
+   "establishes": "He argues the Incas traced by natural reason a supreme creator, Pachacamac, whose name is Peru's proper word for God. He says they built him no temple, yet mentions a famous one.",
+   "limit": "A contested reading by a Christian Inca; he reports that Spanish writers took the name to mean the Devil."
+  },
+  {
+   "id": "p5",
+   "label": "Gods, sacred things and Spanish mistakes",
+   "ref": "Book II, chs. 4-5",
+   "lines": [
+    9160,
+    9742
+   ],
+   "anchor": {
+    "line": 9716,
+    "words": "es  inuentado  per  los  Indios"
+   },
+   "speaker": "Garcilaso, answering Spanish historians",
+   "questions": [
+    "C16.S2",
+    "C11.S2"
+   ],
+   "establishes": "He says the only god the Incas worshipped outwardly was the Sun, explains the word huaca, and rejects reports of a Peruvian Trinity and confessors as inventions told to please Spaniards.",
+   "limit": "His own judgement as a native speaker, mainly about Peru; other writers said otherwise."
+  },
+  {
+   "id": "p6",
+   "label": "Belief in the soul and the rising of bodies",
+   "ref": "Book II, ch. 7",
+   "lines": [
+    10195,
+    10368
+   ],
+   "anchor": {
+    "line": 10285,
+    "words": "dcfpues  de  auer  eferito  yo"
+   },
+   "speaker": "Garcilaso, quoting Indians he questioned",
+   "questions": [],
+   "establishes": "He reports Inca belief in an immortal soul, reward and punishment, and bodies rising again to this same earthly life, and why they saved cut hair and nails.",
+   "limit": "He says he does not know how they came by this belief. It concerns Inca religion, not Christian teaching."
+  },
+  {
+   "id": "p7",
+   "label": "How babies were raised",
+   "ref": "Book IV, ch. 12",
+   "lines": [
+    25275,
+    25430
+   ],
+   "anchor": {
+    "line": 25292,
+    "words": "Al  darles  la  leche"
+   },
+   "speaker": "Garcilaso",
+   "questions": [],
+   "establishes": "He describes cold washing, swaddled arms, no holding in the lap, feeding three times a day, mothers nursing their own children, and births without midwives.",
+   "limit": "A general description of Peruvian custom, not of Christian upbringing, with one remembered case; he presents it as deliberate hardening."
+  },
+  {
+   "id": "p8",
+   "label": "The surviving Inca line asks the king for relief",
+   "ref": "Book IX, chs. 39-40",
+   "lines": [
+    67227,
+    67570
+   ],
+   "anchor": {
+    "line": 67363,
+    "words": "de  otras  vexacíones"
+   },
+   "speaker": "Garcilaso, with an Inca elder's angry words about Atahualpa",
+   "questions": [],
+   "establishes": "An elder rejects kinship with Atahualpa's son, and Inca descendants in 1603 ask through Garcilaso and two others to be freed from tribute and other burdens.",
+   "limit": "Told from the side of the Cuzco royal kin, hostile to Atahualpa. He reports a grant approved for one Inca, Melchior Carlos, but knows of nothing yet carried out."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{"file":"swedenborg_vera-christiana-religio-lat_1771.txt","sha256":"9d3cad2f219dcd0a559660fba47046eb72ff9025b5b638f713e47f875bb5a34a","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",1,1,3918]],"evidence":{"words":344054,"covered":0.881,"families":{"chapter":{"n":11,"missing":1,"resets":0,"quality":1.0,"clean":1.0,"median_words":21796,"ok":true}},"contents_lines":[[30620,31407],[30628,30670],[30688,30702],[30712,30728],[30775,30799],[30807,30829],[31022,31037],[31044,31075],[31227,33162],[31246,31259],[31270,31315],[31335,31354],[31370,31409],[31416,31466],[31441,31603],[31473,31535],[31635,31856],[32210,32321]]},"sections":[
+["chapter2",1,"CAPUT SECUNDUm'' / DE DOMINO REDEMPTORE.",3918,6742,29921,0,"bedbf00029d4"],
+["chapter3",1,"CAPUT TERTIUM / D E / S PIR I T U S ANCTO, / E T D E",6744,8999,24213,0,"b39f46facde0"],
+["chapter4",1,"CAPUT QUARTUM / D E / S C R I P T U RA S A CR A / S E U",9002,11634,27704,0,"46ae1207b11e"],
+["chapter5",1,"CAPUT QUINTUM / C A T E C H I S M U S / S E U / D E C A L O G U S;",11637,13206,16978,0,"848fd8f2041a"],
+["chapter6",1,"CAPUT SEXTUM / D E / F I D E.",13209,15782,28424,0,"169953de0706"],
+["chapter7",1,"CAPUT SEPTIMUM / D E",15785,18303,26598,0,"516453b10e5d"],
+["chapter8",1,"CAPUT OCTAVUM / D E / L T B E R O A R B I T R I O.",18305,20187,19380,0,"460bd277d6a2"],
+["chapter9",1,"CAPUT NONUM / D E / P iE N I T E N T I A.",20190,21678,14216,0,"a2e0a02f2073"],
+["chapter10",1,"CAPUT DECIMUM / D E",21681,23399,17662,0,"a656be7c5c97"],
+["chapter11",1,"CAPUT UNDECIMUM / D E / IMPUTATIONE.",23401,24813,15149,0,"09277c175fa2"],
+["chapter12",1,"CAPUT DUODECIMUM / D E / B A P T I S M O.",24815,33451,82792,0,"883fbed80c6b"]
+]}

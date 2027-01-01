@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "enders-aus-dem-kampf-der-schwaermer-gegen-luther-w/luther-ein-brief-an-die-f-rsten-zu-sachsen-von-dem-aufr-hrer",
+ "file": "enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt",
+ "title": "Luther's letter to the Saxon princes on the rebellious spirit, and Ickelsamer's complaint for Carlstadt",
+ "row_ids": [
+  "enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893--luther-ein-brief-an-die-fursten-zu-sachsen-von-dem"
+ ],
+ "work_lines": [
+  822,
+  3177
+ ],
+ "in_brief": "Two German pamphlets from the quarrel among reformers. Luther asks the Saxon princes to stop preachers at Allstedt from using force. Ickelsamer then accuses Luther of reviling Carlstadt unheard. Müntzer's separate reply stands between them in this volume.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are two pamphlets from one quarrel: Luther's printed letter to the Saxon princes against a rebellious spirit, and Valentin Ickelsamer's complaint to all Christians on Carlstadt's behalf.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 822,
+     "words": "Cyn brieff an die Fiir"
+    },
+    {
+     "line": 2509,
+     "words": "Clag etlider brider"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Luther signs the letter. Ickelsamer names himself on his title page as of Rothenburg on the Tauber, and speaks of brothers who issue the booklet with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1433,
+     "words": "Vntertheniger Martinus Luther"
+    },
+    {
+     "line": 2516,
+     "words": "Valentinus Bcfelfhamer 3"
+    },
+    {
+     "line": 3127,
+     "words": "Meine, vnd meiner briider"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Luther writes to Frederick, Elector of Saxony, and Duke John of Saxony, whom he calls his most gracious lords.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 840,
+     "words": "Herrn Frideric)"
+    },
+    {
+     "line": 841,
+     "words": "Hergbogen zu Sadjen, Landgraffen ynn Diringen"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Luther says he writes because he has heard, and learned from their writing, that the Allstedt spirit means to use force and raise open revolt against the authorities.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 946,
+     "words": "brieff an ©. J. ©. alleyn aus der vrjach geichrieben"
+    },
+    {
+     "line": 950,
+     "words": "gu begeben, vnd wolle fic) mit gewallt feben widder die"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Ickelsamer's title states his cause: the great injustice and tyranny that Luther at Wittenberg is now doing to Andreas Bodenstein of Carlstadt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2510,
+     "words": "ftet bom der groffen vugerechticeyt"
+    },
+    {
+     "line": 2512,
+     "words": "Carolftat yebo von Luther"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Luther's title page reads 1524. Enders dates it to late July, not the often-given 21 August, because Müntzer's letter of 3 August already refers to it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 835,
+     "words": "Wittemberg. 1524."
+    },
+    {
+     "line": 216,
+     "words": "in den letzten Tagen des Juli, wohl sofort"
+    },
+    {
+     "line": 222,
+     "words": "und nicht erst am 21. August"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Enders dates Ickelsamer's pamphlet to the first half of March 1525, since it cites Luther's book against the heavenly prophets, which reached Rothenburg on 26 February.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 665,
+     "words": "In die Zeit seines heimlichen Aufenthalts in Rothenburg"
+    },
+    {
+     "line": 667,
+     "words": "die erst am 26. Februar nach"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Both write as opponents. Luther calls the Allstedt spirit a lying devil; Ickelsamer calls Luther's writing against Carlstadt unchristian and devilish. Each describes the other side as an adversary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1126,
+     "words": "das dijer gent, gewifs eyn Ligenhafftiger teuffel ijt"
+    },
+    {
+     "line": 3066,
+     "words": "eyner andern jdrifften befenneft"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Luther draws on the opponents' own writing, quoting it as written against the last chapter of Mark on baptism, and says it rejects water baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1215,
+     "words": "Contra Marcum vltimo cap."
+    },
+    {
+     "line": 1220,
+     "words": "verwerffen fhledjts die leypliche tauffe ym waffer"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Müntzer's answer, printed next in this volume, is aimed at Wittenberg. Enders quotes his letter of 3 August calling Luther's letter a shameful one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 228,
+     "words": "Wie itzt der vorlogene Luther thut in seinem Schandbrief"
+    },
+    {
+     "line": 1464,
+     "words": "vnd antwwort, wider das Gaiftlobe Ganfft"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Ickelsamer says he was long bound to Luther's books, and once approved his writing against the king of England and certain bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2631,
+     "words": "Lang bin id mit deinen biidhlin gebunden"
+    },
+    {
+     "line": 2633,
+     "words": "du wyder den fiinig von Engelland"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Ickelsamer says he studied at Wittenberg, but Enders reports that his name does not appear in the university's matriculation book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 693,
+     "words": "dem Valentin Ickelsamer in Wittenberg studiert hatte"
+    },
+    {
+     "line": 694,
+     "words": "sein Name kommt aber im Universitits-Album"
+    },
+    {
+     "line": 2809,
+     "words": "dann ic weyf deiner handlung vyl"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Both pamphlets are in the German of the 1520s.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 846,
+     "words": "Das glud hat allwege das heylig Gotte3 wort"
+    },
+    {
+     "line": 2537,
+     "words": "Die weil du, Lieber briider, den Carolftat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Enders's edition was published at Halle in 1893. For Luther he used Cranach's first printing; of Ickelsamer's very rare pamphlet he knew only one printing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Halle a. S.: Max Niemeyer"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1893"
+    },
+    {
+     "line": 797,
+     "words": "zu Grunde gelegt: fiir die Luthers die von Lucas Cranach in"
+    },
+    {
+     "line": 801,
+     "words": "allerseltensten gehéren, existirt nur Ein Druck."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor's introduction is openly hostile to Carlstadt and Müntzer: it explains Carlstadt's ideas by his vanity, and has Müntzer hiding behind lame excuses at his hearing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "konnten, wenn nicht die Eitelkeit Carlstadts"
+    },
+    {
+     "line": 247,
+     "words": "allerlei faule Ausreden"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Enders says Ickelsamer wrote in Carlstadt's interest, perhaps with his help. When Ickelsamer sought peace in August 1527, Luther wrote that all had long been forgiven him.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 709,
+     "words": "schrieb damals in seinem Interesse, vielleicht nicht ohne seine Beihilfe"
+    },
+    {
+     "line": 749,
+     "words": "schreibt Luther am 12. August 1527 an Menius"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "both pamphlets' title pages and endings, lines 822-842, 1414-1436, 2509-2520 and 3170-3185, for a stated place of writing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Luther writes: a spirit that would use force",
+   "ref": "Luther, opening of the letter",
+   "lines": [
+    839,
+    1000
+   ],
+   "anchor": {
+    "line": 946,
+    "words": "brieff an ©. J. ©. alleyn aus der vrjach"
+   },
+   "speaker": "Martin Luther to the Saxon princes",
+   "questions": [
+    "C2.S4",
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Luther calls the Allstedt spirit Satan's latest attack on God's word, reports its claim to hear God directly, and asks the princes to prevent revolt.",
+   "limit": "One side of a bitter quarrel, written to move rulers to act; the opponents' views are reported by their adversary."
+  },
+  {
+   "id": "p2",
+   "label": "Testing the spirit, and Luther's own trials",
+   "ref": "Luther, on answering before others",
+   "lines": [
+    1002,
+    1171
+   ],
+   "anchor": {
+    "line": 1088,
+    "words": "Denn id byn gu Leypwie geftanden gu difputirer"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Luther argues that a true spirit submits to testing, contrasts his appearances at Leipzig, Augsburg and Worms, and faults the Allstedt preacher for refusing to answer before a few or a hostile crowd.",
+   "limit": "Luther's own telling of his courage and of his opponent's conduct, made to win the argument."
+  },
+  {
+   "id": "p3",
+   "label": "The Spirit, the outward word and the sacraments",
+   "ref": "Luther, on the teaching of the Allstedt spirit",
+   "lines": [
+    1173,
+    1284
+   ],
+   "anchor": {
+    "line": 1200,
+    "words": "fey, Wie wyr denn auch difen Liigen geyft"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Luther says the opponents would set aside Scripture, preaching and sacraments for a direct voice from heaven, and answers that a spirit shows itself by fruits such as love, faith and patience.",
+   "limit": "A hostile summary of others' teaching; Luther also concedes that his own side does not do all it should."
+  },
+  {
+   "id": "p4",
+   "label": "Preach freely, but stop the fist",
+   "ref": "Luther, his request to the princes",
+   "lines": [
+    1286,
+    1435
+   ],
+   "anchor": {
+    "line": 1288,
+    "words": "das &. J. G. fol nicht weren dem ampt des worts"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C9.S5",
+    "C6.S5",
+    "C7.S4"
+   ],
+   "establishes": "Luther asks that preaching not be hindered, but that anyone on either side who uses force be banished. Hearts must be won first; commands to destroy altars were given to the Jews, not Christians.",
+   "limit": "Luther's advice to two princes in one crisis; it shows what he asked for, not what they did."
+  },
+  {
+   "id": "p5",
+   "label": "Ickelsamer rebukes Luther for reviling Carlstadt",
+   "ref": "Ickelsamer, opening of the complaint",
+   "lines": [
+    2509,
+    2649
+   ],
+   "anchor": {
+    "line": 2538,
+    "words": "gifftigem jdreiben vberlauffft"
+   },
+   "speaker": "Valentin Ickelsamer to Luther",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "A Carlstadt supporter charges Luther with attacking a brother unheard with abuse, and recalls his own earlier approval of Luther's books.",
+   "limit": "A partisan's open rebuke; it states how one follower of Carlstadt saw Luther in 1525."
+  },
+  {
+   "id": "p6",
+   "label": "Charges against well-paid preachers",
+   "ref": "Ickelsamer, on Wittenberg preachers",
+   "lines": [
+    2717,
+    2865
+   ],
+   "anchor": {
+    "line": 2743,
+    "words": "Warumb? Es fein der armen 3 vyl allenthalben"
+   },
+   "speaker": "Valentin Ickelsamer",
+   "questions": [
+    "C10.S6",
+    "C6.S8",
+    "C14.S5"
+   ],
+   "establishes": "Ickelsamer faults preachers for fine dress and large stipends while the poor lack food, and criticises life at Wittenberg.",
+   "limit": "Accusations from an opponent, partly from hearsay and his own student memories; the other side is not heard here."
+  },
+  {
+   "id": "p7",
+   "label": "Appeal to hear Carlstadt, not use force",
+   "ref": "Ickelsamer, closing appeal",
+   "lines": [
+    3014,
+    3177
+   ],
+   "anchor": {
+    "line": 3088,
+    "words": "Bitt auch vnd erman freiintlich, durch das bliit"
+   },
+   "speaker": "Valentin Ickelsamer and his brothers",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "They ask Luther to withdraw his attack and win Carlstadt safe conduct, and ask princes, lords and cities to hear the case rather than use force.",
+   "limit": "A plea by supporters of the expelled man; it shows their fears and hopes, not what the princes did."
+  }
+ ]
+}

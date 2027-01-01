@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "morris-john-troubles-of-our-catholic-forefathers-s/a-true-report-of-the-life-and-martyrdom-of-mrs-margaret-clit",
+ "file": "morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt",
+ "title": "A True Report of the Life and Martyrdom of Mrs. Margaret Clitherow (John Mush), with John Morris's introduction",
+ "row_ids": [
+  "morris-john_troubles-of-our-catholic-forefathers-ser3_1877--mush-life-of-margaret-clitherow"
+ ],
+ "work_lines": [
+  15726,
+  20669
+ ],
+ "in_brief": "A life of Margaret Clitherow of York, charged with harbouring priests and pressed to death in 1586 after refusing jury trial. The writer was her confessor; Morris names him as John Mush. It praises her as a martyr, attacks Protestants sharply, and relies on witnesses for her arrest, trial and death.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Morris, the editor, names John Mush, a Yorkshire-born secular priest trained at Douay and Rome, as the writer of this life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17036,
+     "words": "John  Mush,  the  writer  of  this  life  was  a distinguished  secular"
+    },
+    {
+     "line": 17049,
+     "words": "birth,  and  having  commenced  his  studies  at  the  English  College,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The writer was her confessor, who says he had known her over some years of conversation. He writes as her admirer and asks for her intercession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17424,
+     "words": "I saw  and  well  knew  in  her  myself  by  some  years"
+    },
+    {
+     "line": 20642,
+     "words": "times  past  thine  unworthy  Father"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "He says her life rests on what he saw himself, but her arrest, imprisonment, trial and death on reports from persons who witnessed them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17429,
+     "words": "than  that  which  I have  received  from  the  mouths  of  divers"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Morris argues the original of the Middelton manuscript left the author's hands before Francis Ingleby suffered, under three months after Clitherow's death on 25 March 1586.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17012,
+     "words": "dom that  it  was  out  of  the  author’s  hands  before  Francis"
+    },
+    {
+     "line": 16966,
+     "words": "martyrdom  was  on  that  day"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Morris prints from William Middelton's contemporary manuscript. A York convent copy, transcribed in 1654 and edited in 1849, differs in many words and has a later passage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16980,
+     "words": "The  following  narrative  is  printed  by  the  kind  permission  of"
+    },
+    {
+     "line": 16986,
+     "words": "title  page  it  is  said  to  be"
+    },
+    {
+     "line": 17019,
+     "words": "This  passage  in  the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Morris's 1877 text leaves out pages of the author's declamation; footnotes in the last chapter mark six pages and five pages omitted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20339,
+     "words": "Six  pages  of  declamation  to  the  same  effect  are  here  omitted"
+    },
+    {
+     "line": 20524,
+     "words": "Five  pages  are  here  omitted"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a martyr's life written to praise her virtues and patient death so that readers will thank God and imitate her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17082,
+     "words": "a laudable  custom  in  all  ages"
+    },
+    {
+     "line": 17111,
+     "words": "diligently  endeavour  by  our"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "It was written after she was charged with harbouring priests and pressed to death for refusing jury trial. The author presents this as martyrdom for receiving priests, under new penal statutes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17297,
+     "words": "they  have  martyred  of  late  divers  good"
+    },
+    {
+     "line": 17421,
+     "words": "martyr  for  receiving"
+    },
+    {
+     "line": 19494,
+     "words": "to  a sharp  death  for  want  of  trial"
+    },
+    {
+     "line": 19610,
+     "words": "to  death,  your  hands  and  feet  tied"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The author writes for fellow Christians, hoping the account will be a profitable example to others still facing the same terror.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17303,
+     "words": "the  profitable  example  of  other  Christians  not  free  as"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The author calls Protestants heretics and attacks them fiercely. Morris says Mush is not sparing in strong words, and that he left out many pages of declamation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "Mush  are  not  sparing  in  strong  words"
+    },
+    {
+     "line": 123,
+     "words": "a considerable  number  of  pages"
+    },
+    {
+     "line": 17207,
+     "words": "the  fury  of  all  sorts  of  heretics"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in English; words in square brackets in this printing appear to be editorial additions or glosses.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17521,
+     "words": "[£  e.  strengthened]  her  former  weakness"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The narrative itself speaks of Mr. John Mush of Rome in the third person, as one of two priests named in the rumour that she harboured priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19382,
+     "words": "of  Rheims,  and  Mr.  John  Mush  of  Rome."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The author argues that pressing her was unlawful even by English law. Morris answers in a footnote that this view would be difficult to defend.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20571,
+     "words": "It  would  be  difficult"
+    },
+    {
+     "line": 20516,
+     "words": "be  unjust  by  your  own  law"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Morris's introduction, lines 15726-17060, and the Life, chapter I"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Which manuscript is printed, and when it was written",
+   "ref": "Morris's introduction",
+   "lines": [
+    16975,
+    17074
+   ],
+   "anchor": {
+    "line": 16980,
+    "words": "The  following  narrative  is  printed"
+   },
+   "speaker": "John Morris, editor, 1877",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Morris names his manuscript, a York convent copy and an 1849 edition, argues that the older original dates from within three months of her death, and sketches Mush's life.",
+   "limit": "A Jesuit editor's judgment from 1877. His guess that Mush also wrote another narrative in the volume is offered only as conjecture."
+  },
+  {
+   "id": "p2",
+   "label": "What the writer saw and what he heard",
+   "ref": "Life, end of chapter I",
+   "lines": [
+    17405,
+    17433
+   ],
+   "anchor": {
+    "line": 17422,
+    "words": "God’s  priests.  In  whose  life  I will  not"
+   },
+   "speaker": "The writer, her confessor",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He limits his account of her life to what he knew from years of conversation, and his account of her arrest, trial and death to reports from witnesses.",
+   "limit": "His own statement of method; he writes as an admirer, and the witnesses are not named here."
+  },
+  {
+   "id": "p3",
+   "label": "Places she prepared so priests could serve God",
+   "ref": "Life, chapter VII",
+   "lines": [
+    18254,
+    18333
+   ],
+   "anchor": {
+    "line": 18299,
+    "words": "chambers,  the  one  adjoining  to  her  own  house"
+   },
+   "speaker": "The writer, with words he says he heard her speak",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "She prepared one chamber adjoining her house and a second secret one for dangerous times, and said she would not refuse priests who dared to come.",
+   "limit": "One York household as her confessor describes it, in praise of her zeal."
+  },
+  {
+   "id": "p4",
+   "label": "Her daily prayer, Mass, confession and reading",
+   "ref": "Life, chapter IX",
+   "lines": [
+    18402,
+    18584
+   ],
+   "anchor": {
+    "line": 18423,
+    "words": "one  hour  and  a half,  or  most  often  two  hours"
+   },
+   "speaker": "The writer, her confessor",
+   "questions": [
+    "C7.S3",
+    "C7.S5",
+    "C7.S2",
+    "C5.S6"
+   ],
+   "establishes": "He describes long morning prayer, Mass when a priest was there, evening prayer with her children, frequent confession and communion, and reading the Rheims New Testament.",
+   "limit": "One devout woman's practice as her confessor describes it, not evidence of what Catholics generally did."
+  },
+  {
+   "id": "p5",
+   "label": "Arraignment and refusal of trial by jury",
+   "ref": "Life, chapter XIX",
+   "lines": [
+    19415,
+    19680
+   ],
+   "anchor": {
+    "line": 19415,
+    "words": "CHAPTER  XIX."
+   },
+   "speaker": "The writer, reporting the judges, others and Clitherow",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "She would not be tried by a jury; a Puritan preacher objected to condemning her on a child's word; the judge sentenced her to be pressed to death.",
+   "limit": "Reported from witnesses by a partisan writer; the speeches are not a court record. Her reasons for refusing come later, and Morris doubts the writer's legal argument.",
+   "read_with": "Life, chapter XXI, lines 20450-20470, for reasons the writer gives as her own words."
+  },
+  {
+   "id": "p6",
+   "label": "Ministers argue with her about the church and sacraments",
+   "ref": "Life, chapter XIX, after sentence",
+   "lines": [
+    19754,
+    19884
+   ],
+   "anchor": {
+    "line": 19762,
+    "words": "The  second  day  after  her  condemnation  came  Bunney,"
+   },
+   "speaker": "The writer, reporting Clitherow and the ministers who visited her",
+   "questions": [
+    "C6.S4",
+    "C7.S4",
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "Condemned, she defines the true church by the Word, the apostles' successors and seven sacraments, explains images as reminders of holy people, and says she cannot be assured while she lives.",
+   "limit": "Exchanges as a Catholic writer reports them; the ministers' side is told by their opponent."
+  },
+  {
+   "id": "p7",
+   "label": "Her death by pressing",
+   "ref": "Life, chapter XX",
+   "lines": [
+    20123,
+    20303
+   ],
+   "anchor": {
+    "line": 20179,
+    "words": "About  eight  of  the  clock  the  sheriffs  came"
+   },
+   "speaker": "The writer, reporting witnesses",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "Stripped, with a linen habit laid over her, she was pressed to death. Beforehand she prayed for the Catholic church, the pope and especially Queen Elizabeth's conversion, and denied dying for treason.",
+   "limit": "A martyr narrative's account of one execution, from reports, shaped to show her as victorious."
+  }
+ ]
+}

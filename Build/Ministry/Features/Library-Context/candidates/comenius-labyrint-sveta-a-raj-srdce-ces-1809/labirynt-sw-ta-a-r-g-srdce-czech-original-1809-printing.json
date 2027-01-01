@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "comenius-labyrint-sveta-a-raj-srdce-ces-1809/labirynt-sw-ta-a-r-g-srdce-czech-original-1809-printing",
+ "file": "comenius_labyrint-sveta-a-raj-srdce-ces_1809.txt",
+ "title": "The Labyrinth of the World and the Paradise of the Heart (Czech, 1809 printing)",
+ "row_ids": [
+  "comenius_labyrint-sveta-a-raj-srdce-ces_1809--labirynt-sw-ta-a-r-g-srdce-czech-original-1809-printing"
+ ],
+ "work_lines": [
+  73,
+  13632
+ ],
+ "in_brief": "Comenius's Czech allegory, dedicated in December 1623: a pilgrim surveys the world, despairs of it, and finds rest with Christ in his own heart. This 1809 Prague printing survives here in a badly garbled scan, so use Lutzow's English for wording.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Latin dedication is signed J. A. Comenius, and the bookseller's list at the back names the book as Jan Amos Komensky's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "J, A, COMENIUS"
+    },
+    {
+     "line": 13747,
+     "words": "r todofii je rich (es. Jana Amssa Kome"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The dedication is dated under the hill Klopot on the Ides of December 1623, that is 13 December.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "Idibus Dec. 1623"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The dedication addresses Charles of Zerotin the elder. A preface then speaks to any reader, calling on him as a dear Christian at its close.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "DOMENO CAROLO"
+    },
+    {
+     "line": 166,
+     "words": "BARON A ZEROTIN"
+    },
+    {
+     "line": 2401,
+     "words": "Farewell, dear Christian",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 449,
+     "words": "Nenj báfeň, Čtenáři"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "In the dedication Comenius says that, in a troubled time, withdrawn and cut off from the cares of his calling, he began to reflect on the vanity of the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "V Erecundarer egvidem hoe nimium tur"
+    },
+    {
+     "line": 2211,
+     "words": "and my painful inactivity, separated as I am from the cares",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 2213,
+     "words": "reflect on the vanity of the",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is an imagined pilgrimage in two parts: first the world's follies, until the pilgrim gives up hope, then the happiness of God's children, as Christ meets him in his own heart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "Cujus pars prima"
+    },
+    {
+     "line": 187,
+     "words": "Posterior, par"
+    },
+    {
+     "line": 2340,
+     "words": "show it to others, I have imagined this pilgrimage",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 10259,
+     "words": "All my hopes are",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 10488,
+     "words": "I have brought thee to thy own self",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Comenius tells the reader this is no mere fiction, though it looks like one: it mostly depicts things he met in his own life, with some he saw in others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 449,
+     "words": "Nenj báfeň, Čtenáři"
+    },
+    {
+     "line": 2363,
+     "words": "I have mainly depicted the adventures that I have",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 2366,
+     "words": "cidents that I have seen in others",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "He says the happiness of devoted hearts is described rather as an ideal, and that he does not mean all of it befalls all the chosen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 491,
+     "words": "in Idea wypsdno gest"
+    },
+    {
+     "line": 2397,
+     "words": "and I do not wish to infer that all this",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The book is in Czech, with a Latin dedication. This printing is the Czech text, not a translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 449,
+     "words": "Nenj báfeň, Čtenáři"
+    },
+    {
+     "line": 177,
+     "words": "in hoc feceffir & ingrate otio"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The title page calls this the fifth printing and dates it at Prague in 1809.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "Po páté stlacen"
+    },
+    {
+     "line": 13748,
+     "words": "po páté tlačen, w Praze, 1809"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A note for the fifth edition, dated Prague 1808, says the book was printed word for word, without change, after the Amsterdam edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 520,
+     "words": "f pátému wyddni"
+    },
+    {
+     "line": 529,
+     "words": "näkladem dle Amsterodam"
+    },
+    {
+     "line": 530,
+     "words": "wydaͤnj slowo od"
+    },
+    {
+     "line": 534,
+     "words": "W Praze, dae"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Lutzow says the book was first printed in 1631 and enlarged at Amsterdam in 1663, and that the censor-approved 1809 Prague edition was suppressed in 1820.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2025,
+     "words": "finished in 1623, the book, as already mentioned, was",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 2026,
+     "words": "A second enlarged edition",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 2030,
+     "words": "The latter edition,",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 2034,
+     "words": "pressed in 1820",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "In 1901 Lutzow said it was not yet certain which chapters belonged to the book as first written, and reported one scholar's doubt about chapters 29 to 35.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2001,
+     "words": "yet quite certain what chapters",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 2005,
+     "words": "suggests that chapters xxix. to xxxv. did not form",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The verses after the last chapter are not Comenius's: their heading says another writer composed them after reading the Labyrinth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13491,
+     "words": "Pjsnicka à diwnem"
+    },
+    {
+     "line": 13494,
+     "words": "přečten Labiryntu od P. F. Kassya"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held copy is a poor reading of blackletter type, with many wrong letters. Check any wording against the page image; Lutzow's English is the readable witness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND WITNESS: the OCR reads blackletter poorly"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Lutzow says Comenius, a minister of the Unity of Brethren, lost his house and books when Spanish troops took Fulneck in 1621, and wrote this while sheltered by Zerotin at Brandeis.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1432,
+     "words": "and was appointed a minister of his Church in 1616",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 1467,
+     "words": "almost a greater loss",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 1470,
+     "words": "refuge with Charles, Lord of Zerotin, at Brandeis",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Amsterdam text this printing follows is not simply the 1623 text. Lutzow says it contains additions, among them the shipwreck in chapter 8, which first appears there.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 529,
+     "words": "näkladem dle Amsterodam"
+    },
+    {
+     "line": 2008,
+     "words": "The description of a shipwreck in chapter",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 7081,
+     "words": "from which I translate, contains additions",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who signed the note for the fifth edition: the note, lines 519-534, and the bookseller's list, lines 13669-13748"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Latin dedication: why and when the book was written",
+   "ref": "Dedication to Charles of Zerotin",
+   "lines": [
+    160,
+    272
+   ],
+   "anchor": {
+    "line": 177,
+    "words": "in hoc feceffir & ingrate otio"
+   },
+   "speaker": "Comenius, to his patron",
+   "questions": [],
+   "establishes": "Comenius presents a work born in enforced idleness, meant to settle minds in God, and sketches its two parts: the world's vanity and the happiness of God's children.",
+   "limit": "A dedication to a patron, in courteous form. The scan of the Latin is damaged; Lutzow gives an English version.",
+   "read_with": "Lutzow, Dedication, from line 2195"
+  },
+  {
+   "id": "p2",
+   "label": "To the reader: where true rest is found",
+   "ref": "Preface to the reader",
+   "lines": [
+    283,
+    516
+   ],
+   "anchor": {
+    "line": 449,
+    "words": "Nenj báfeň, Čtenáři"
+   },
+   "speaker": "Comenius, to the reader",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Comenius says people seek rest of mind in riches, pleasure, honour or learning, but it is found in God alone, and that the book draws largely on his own life.",
+   "limit": "The author's own framing of his allegory. The Czech scan is damaged; read with Lutzow's English.",
+   "read_with": "Lutzow, To the Reader, from line 2274"
+  },
+  {
+   "id": "p3",
+   "label": "The pilgrim sees Christians and their quarrels",
+   "ref": "Chapter 18, on the Christian religion",
+   "lines": [
+    5980,
+    6664
+   ],
+   "anchor": {
+    "line": 6028,
+    "words": "widjm ze bránu"
+   },
+   "speaker": "The pilgrim narrating, with his guide and interpreter",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "The allegory shows baptism and a shared holy rite, then open vice among people and clergy, then quarrels over faith and rival chapels; a quiet, mocked group is passed by.",
+   "limit": "Satire by a member of the Unity of Brethren, who favours the quiet group. Lutzow conjectures that its closing scene is drawn from Comenius's own life. The scan is badly damaged; use Lutzow for wording.",
+   "read_with": "Lutzow, Chapter XVIII, from line 6477"
+  },
+  {
+   "id": "p4",
+   "label": "Despair at the world's end, and a call home",
+   "ref": "Chapters 36 and 37",
+   "lines": [
+    10369,
+    10599
+   ],
+   "anchor": {
+    "line": 10492,
+    "words": "Paurtnjfk domů trefil"
+   },
+   "speaker": "The pilgrim narrating, with his guides and a voice calling him back",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "The pilgrim would rather die than see the world's cruelty, faces the dark beyond death, cries for mercy, and is called to return into his own heart.",
+   "limit": "Allegory, not a report of an event. It moves straight from despair to rescue and does not give advice for someone in distress.",
+   "read_with": "Lutzow, Chapters XXXVI-XXXVII, from line 10245"
+  },
+  {
+   "id": "p5",
+   "label": "Christ claims the pilgrim as his own",
+   "ref": "Chapter 39",
+   "lines": [
+    10691,
+    11123
+   ],
+   "anchor": {
+    "line": 10692,
+    "words": "Nämluwa gegich"
+   },
+   "speaker": "Christ speaking to the pilgrim, in the allegory; the pilgrim answers at the end",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Christ asks the pilgrim to leave everything and cling to him, to hand him the world's struggles, to do his one calling quietly, and to find peace there.",
+   "limit": "Words Comenius puts in Christ's mouth; they show his ideal of the inward Christian, not how any community lived.",
+   "read_with": "Lutzow, Chapter XXXIX, from line 10525"
+  },
+  {
+   "id": "p6",
+   "label": "Received into God's household, still in the world",
+   "ref": "Chapters 53 and 54",
+   "lines": [
+    13305,
+    13490
+   ],
+   "anchor": {
+    "line": 13310,
+    "words": "Spasytel můg"
+   },
+   "speaker": "Christ, then the pilgrim in thanksgiving",
+   "questions": [],
+   "establishes": "Christ tells the pilgrim to stay in the world as a stranger, tender toward others' suffering and hardy under wrongs done to himself; the pilgrim answers with praise and self-surrender.",
+   "limit": "The closing vision of an allegory. The scan is badly damaged; take wording from Lutzow's English, not from this text.",
+   "read_with": "Lutzow, Chapters LIII-LIV, from line 12585"
+  }
+ ]
+}

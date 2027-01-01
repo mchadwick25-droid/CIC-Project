@@ -1,0 +1,481 @@
+{
+ "schema_version": 1,
+ "work_key": "origen-de-oratione-grc-koetschau1899/de-oratione-on-prayer",
+ "file": "origen_de-oratione-grc_koetschau1899.txt",
+ "title": "On Prayer, by Origen (Koetschau's Greek text)",
+ "row_ids": [
+  "origen_de-oratione-grc_koetschau1899--de-oratione-on-prayer"
+ ],
+ "work_lines": [
+  146,
+  7334
+ ],
+ "in_brief": "Origen's Greek treatise on prayer, addressed to Ambrose and Tatiana. It answers objections that prayer is useless, explains the Lord's Prayer, and advises on posture, place, direction and the order of a prayer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Koetschau prints the work as Origen's. The title is missing in manuscript T; he supports it from the work's own words and from Pamphilus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "Die Überschrift, welche in T fehlt"
+    },
+    {
+     "line": 176,
+     "words": "sicut habet vel de martyrio vel de oratione"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The writer addresses Ambrose and Tatiana, and at the close calls them most eager to learn and most genuine brethren in godliness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 220,
+     "words": "᾿Αμβρόσιε ϑεοσεβέστατε καὶ φιλοπονώτατε"
+    },
+    {
+     "line": 7326,
+     "words": "ἐν ϑεοσεβείᾳ ἀδελφοὶ, ᾿Αμβρόσιε καὶ Τατιανή"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "A note in Lommatzsch's 1846 edition thinks Tatiana was probably Ambrose's sister rather than his wife, but will not hold this as certain.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10964,
+     "words": "in proximo conjunctionis, sororis nimirum gradu statua-",
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt"
+    },
+    {
+     "line": 10972,
+     "words": "non pro certis tamen ha-",
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Origen says he will set out the arguments of those who think prayer achieves nothing, as his two addressees had bidden him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 918,
+     "words": "ὥσπερ ἐκελεύσατε, ἐκϑέσϑαι"
+    },
+    {
+     "line": 920,
+     "words": "τῶν οἰομένων μηδὲν ἀπὸ τῶν εὐχῶν ἀνύεσϑαι"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Origen says he has treated a point more fully when examining Genesis, so that study came before this part of the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3963,
+     "words": "διειλήφαμεν, ἐξετάζοντες τὰ εἰς τὴν Γένεσιν"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "McGiffert, annotating Eusebius in 1890, says it was written after the Genesis commentary, but whether before or after Origen left Alexandria he cannot tell.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51939,
+     "words": "that it was written after the composition of the commentary on Genesis",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 51941,
+     "words": "departure from Alexandria we cannot tell",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 990,
+     "words": "April 15, 1890",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A treatise. It says it has covered the problem of prayer, the Gospel prayer and Matthew's lead-in. Its last part treats posture, place, direction and the order of a prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7323,
+     "words": "εἰς τὸ τῆς εὐχῆς πρόβλημα"
+    },
+    {
+     "line": 7324,
+     "words": "τὴν ἐν τοῖς εὐαγγελίοις εὐχὴν"
+    },
+    {
+     "line": 6831,
+     "words": "περὶ τῆς καταστάσεως καὶ τοῦ σχήματος"
+    },
+    {
+     "line": 7209,
+     "words": "τέσσαρες δή μοι τόποι ὑπο-"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Origen argues against rejecting prayer. He says champions of that view use neither baptism nor the eucharist and misrepresent the scriptures; this is his hostile account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 939,
+     "words": "καὶ περὶ τοῦ μὴ δεῖν εὔχεσϑαι δεδύνηται πεῖσαί"
+    },
+    {
+     "line": 942,
+     "words": "χαὶ μήτε βαπτίσματι μήτε εὐχαριστίᾳ χρώμενοι"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He holds that prayer in the strict sense goes to the Father alone, not to Christ himself, yet not apart from Christ as high priest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2700,
+     "words": "προσευχτέον ἐστὶν οὐδὲ αὐτῷ τῷ Χριστῷ ἀλλὰ"
+    },
+    {
+     "line": 2758,
+     "words": "ἀλλὰ μὴ χωρὶς τοῦ ἀρχιερέως"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Origen writes in Greek. He says epiousios, the prayer's word for the bread we ask for, is found in no Greek learned or everyday use, and seems coined by the evangelists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4923,
+     "words": "ὅτι ἡ λέξις ἡ ,ἐπιούσιον““ παρ᾽ οὐδενὶ τῶν ᾿Ελλή-"
+    },
+    {
+     "line": 4970,
+     "words": "πεπλάσϑαι ὑπὸ τῶν εὐαγγελιστῶν"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The file holds Koetschau's 1899 Greek text with German apparatus, only pages 295 to 403 of a volume in the Berlin Academy's Church Fathers series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Die griechischen christlichen Schriftsteller"
+    },
+    {
+     "line": 21,
+     "words": "THIS FILE IS pp. 295-403"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The file header calls T the only complete manuscript. The apparatus reports gaps in it; one, in chapter I, is about three and a half lines long, and earlier editors tried to fill it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "T = the sole complete manuscript"
+    },
+    {
+     "line": 232,
+     "words": "hinter χαρίζεται eine Lücke von 31/, Zeilen"
+    },
+    {
+     "line": 235,
+     "words": "versucht die Lücke so auszufüllen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan has reading errors, and apparatus and page heads are mixed into the text. Check Greek quotations against the page image; English drawn from it is new rendering.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "should still be eye-checked against the page image"
+    },
+    {
+     "line": 61,
+     "words": "wording drawn from it is a session's own rendering"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "He quotes two objections from a letter sent to him: prayer is vain if God foreknows what must happen, and vain if everything happens by God's unchangeable will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1152,
+     "words": "αὐταῖς λέξεσιν ἅπερ διὰ τῶν"
+    },
+    {
+     "line": 1155,
+     "words": "δεύτερον\" εἰ πάντα κατὰ βούλησιν ϑεοῦ γίνεται"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "In arguing that prayer goes to the Father alone, he says the Son is other than the Father in essence and in subject, a point he says is shown elsewhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2748,
+     "words": "εἰ γὰρ ἕτερος, ος ἐν ἄλλοις δείκνυται"
+    },
+    {
+     "line": 2749,
+     "words": "οὐσίαν καὶ ὑποκείμενόν ἐστιν ὁ υἱὸς"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Praying to the Father alone was later condemned. A held English summary of Theophilus's synodical letter of 400 lists it among Origen's errors, found mainly in his On First Principles.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19801,
+     "words": "The synodical letter of the council held at Alexandria",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 19847,
+     "words": "We ought to pray to the Father alone, not to the Son",
+     "file": "npnf206_jerome-principal-works.xml"
+    },
+    {
+     "line": 19838,
+     "words": "The following are his chief errors",
+     "file": "npnf206_jerome-principal-works.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the file header and opening, lines 1-240; the closing chapter, lines 7323-7346; McGiffert's note, npnf201 lines 51925-51945"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The case against praying: God already knows and has already ordered all things",
+   "ref": "ch. V",
+   "lines": [
+    918,
+    1160
+   ],
+   "anchor": {
+    "line": 988,
+    "words": "τίς οὖν χρεία ἀναπέμ-"
+   },
+   "speaker": "Origen, stating the case of those who reject prayer",
+   "questions": [],
+   "establishes": "Objections are set out: God foreknows and cares without being asked; praying for what will happen anyway is as foolish as praying for sunrise; if people are chosen or rejected before birth, prayer changes nothing.",
+   "limit": "These are opponents' arguments, partly quoted from a letter to Origen, stated by him in order to answer them. They are not his view. Gaps in the manuscript interrupt the Greek.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Free choice and God's foreknowledge: why prayer is not pointless",
+   "ref": "ch. VI",
+   "lines": [
+    1161,
+    1457
+   ],
+   "anchor": {
+    "line": 1293,
+    "words": "εἰ δὴ τὸ ἐφ᾽ ἡμῖν σῴζεται"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C4.S3",
+    "C7.S3"
+   ],
+   "establishes": "Origen answers that rational beings move themselves; God foreknows free choices without causing them, and orders events, including answers to prayer, in view of them.",
+   "limit": "One teacher's philosophical argument in his own terms. Printed apparatus interrupts the Greek in this file.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Christ, angels and departed saints pray with those who pray",
+   "ref": "ch. XI",
+   "lines": [
+    1886,
+    2088
+   ],
+   "anchor": {
+    "line": 1887,
+    "words": "χαίροντες ἄγγελοι, ἐπὶ ἑνὶ ἁμαρτωλῷ"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C7.S7",
+    "C13.S5",
+    "C13.S4"
+   ],
+   "establishes": "Origen holds that the high priest, angels and the souls of departed saints pray along with those who pray sincerely, citing Tobit and Maccabees. Each person's own angel also prays with them and helps.",
+   "limit": "His teaching on their joining in prayer and helping. It does not by itself show people asking departed saints for help; read with p5.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p4",
+   "label": "Praying without ceasing, and at set times",
+   "ref": "ch. XII",
+   "lines": [
+    2089,
+    2151
+   ],
+   "anchor": {
+    "line": 2104,
+    "words": "ἀδιαλείπτως“ δὲ προσεύχεται, καὶ τῶν ἔργων"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "A holy life of good deeds joined to prayer is one great prayer; set prayer should still be made no less than three times each day, and also at night.",
+   "limit": "Origen's counsel, argued from Daniel, Peter, the Psalms and Paul. It shows what he urged, not what Christians in general did."
+  },
+  {
+   "id": "p5",
+   "label": "To whom prayer goes: the Father, through the Son",
+   "ref": "ch. XIV.6 to XVI.1",
+   "lines": [
+    2682,
+    2920
+   ],
+   "anchor": {
+    "line": 2700,
+    "words": "προσευχτέον ἐστὶν οὐδὲ αὐτῷ τῷ Χριστῷ ἀλλὰ"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C7.S3",
+    "C1.S2"
+   ],
+   "establishes": "Intercession and thanks may be offered to anyone, supplication only to holy ones or someone we have wronged; all three also to Christ; prayer in the strict sense only to the Father, through the Son.",
+   "limit": "Origen's own distinction, resting on his view that the Son is other than the Father. He argues against some who pray to the Son. A later council condemned such teaching."
+  },
+  {
+   "id": "p6",
+   "label": "'Daily bread' read as the living Word",
+   "ref": "ch. XXVII.1-10",
+   "lines": [
+    4712,
+    5160
+   ],
+   "anchor": {
+    "line": 4714,
+    "words": "τινες ὑπολαμβάνουσι περὶ τοῦ"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C5.S2b",
+    "C7.S3"
+   ],
+   "establishes": "Against those who take the petition to mean bodily bread, Origen argues from John 6 that it asks for the bread that feeds the rational soul, the Word of God.",
+   "limit": "His interpretation, set against others who read it of ordinary food. It expounds a petition of the Lord's Prayer."
+  },
+  {
+   "id": "p7",
+   "label": "Who may forgive which sins",
+   "ref": "ch. XXVIII.8-10",
+   "lines": [
+    5766,
+    5900
+   ],
+   "anchor": {
+    "line": 5885,
+    "words": "οὐχ old’ ὅπως ἑαυτοῖς τινες ἐπιτρέψαντες"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C4.S8",
+    "C7.S5"
+   ],
+   "establishes": "All may forgive wrongs done to them. Those inspired like the apostles forgive what God forgives and retain incurable sins. Some, Origen protests, exceed priestly rank, boasting of remitting idolatry, adultery and fornication.",
+   "limit": "One writer's protest, which shows that some claimed this power. The sentence says only 'some'; his view is not a church ruling."
+  },
+  {
+   "id": "p8",
+   "label": "Posture, place, direction and order of prayer",
+   "ref": "ch. XXXI-XXXIII",
+   "lines": [
+    6829,
+    7322
+   ],
+   "anchor": {
+    "line": 6831,
+    "words": "περὶ τῆς καταστάσεως καὶ τοῦ σχήματος"
+   },
+   "speaker": "Origen",
+   "questions": [
+    "C7.S4",
+    "C7.S3",
+    "C13.S4"
+   ],
+   "establishes": "Stretched hands and raised eyes are best, though illness or travel permits otherwise; kneel to confess sins; any place serves, but angels attend gathered believers; face east; order prayer as praise, thanks, confession, requests, praise.",
+   "limit": "Offered as introductory advice by one teacher, argued largely from scripture. It does not show how widely these customs were kept."
+  }
+ ]
+}

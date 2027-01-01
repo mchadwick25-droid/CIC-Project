@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "jameson-narratives-of-new-netherland-1609-1664-190/jameson-ed-narratives-of-new-netherland-michaelius-s-letter",
+ "file": "jameson_narratives-of-new-netherland-1609-1664_1909.txt",
+ "title": "Michaelius's letter from Manhattan (1628) and Megapolensis's account of the Mohawks (1644)",
+ "row_ids": [
+  "jameson_narratives-of-new-netherland-1609-1664_1909--michaelius-and-megapolensis"
+ ],
+ "work_lines": [
+  5865,
+  8521
+ ],
+ "in_brief": "Two Dutch Reformed ministers write from New Netherland. Michaelius, in 1628, reports a new church, his wife's death and his view of Native people. Megapolensis, in 1644, describes the land and the Mohawks. Both are read in English, and both judge others harshly.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Two separate pieces by Dutch ministers: a letter signed by Jonas Michaelius and an account of the Mohawks by Johannes Megapolensis the younger. Another narrative stands between them in this volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5974,
+     "words": "LETTER OF REVEREND JONAS MICHAELIUS,"
+    },
+    {
+     "line": 6511,
+     "words": "Jonas Michaelius."
+    },
+    {
+     "line": 7974,
+     "words": "Netherland, by Johannes Megapolensis the younger. Preacher"
+    },
+    {
+     "line": 6515,
+     "words": "MOHAWK AND ONEIDA COUNTRY"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Michaelius dates his letter from Manhattan, 11 August 1628. Megapolensis's title gives 26 August 1644 for sending his account from New Netherland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6507,
+     "words": "From the island of Manhatas in New Netherland, this 11th"
+    },
+    {
+     "line": 7973,
+     "words": "described and recently, August 26, 1644, sent out of New"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Michaelius writes to Adrianus Smoutius, a minister in Amsterdam, and asks him to share the news with the brethren of the consistory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5978,
+     "words": "The Reverend, Learned and Pious Mr. Adrianus Smoutius,"
+    },
+    {
+     "line": 6470,
+     "words": "the Reverend Domine Triglandius, and to all the Brethren of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Megapolensis writes for readers in the Netherlands: he compares hills, grapes and clock time with those of Holland, and speaks of the reader's time there.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8139,
+     "words": "west of Holland that I judge you are about four hours in"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Michaelius says a chance to send a letter has come and he writes as he promised, beginning with his wife's death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5988,
+     "words": "The favorable opportunity which now presents itself of"
+    },
+    {
+     "line": 5990,
+     "words": "it, according to my promise."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The 1909 introduction reports Van der Donck's statement that the Megapolensis account came from letters to friends, printed without his consent, and that De Vries borrowed pages from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7918,
+     "words": "has told me) without his consent, but may be fully credited,"
+    },
+    {
+     "line": 7920,
+     "words": "(David Pietersen de Vries thought so well of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The introduction says Michaelius's letter was discovered in Amsterdam about half a century before 1909 and then printed; the original was by 1909 in the New York Public Library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5923,
+     "words": "About half a century ago the following precious letter of"
+    },
+    {
+     "line": 5951,
+     "words": "The original is in the New York Public Library (Lenox Building)."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Both were written in Dutch. The introductions say Fagg's translation of Michaelius is mainly followed, and Crowell revised the Megapolensis translation from Hartgers's 1651 reprint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5947,
+     "words": "1901 the Dutch text with Reverend Mr. Fagg's translation"
+    },
+    {
+     "line": 5971,
+     "words": "translation has in the main been followed."
+    },
+    {
+     "line": 7947,
+     "words": "from the text of Hartgers, by Professor A. CHnton Crowell of"
+    },
+    {
+     "line": 7924,
+     "words": "at Alkmaar in 1644 a pamphlet entitled Een kort Ontwerp vande"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The English texts are printed in Narratives of New Netherland, 1609-1664, edited by J. Franklin Jameson and published by Charles Scribner's Sons in 1909.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "edited by J. Franklin Jameson (title page)"
+    },
+    {
+     "line": 3,
+     "words": "Charles Scribner's Sons (title page)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "One is a private letter mixing personal news, the forming of a church and reports of the colony; the other a descriptive account of the land and the Mohawks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5990,
+     "words": "it, according to my promise. And, first to unburden myself"
+    },
+    {
+     "line": 6068,
+     "words": "From the beginning we established the form of a church;"
+    },
+    {
+     "line": 7971,
+     "words": "A Short Account of the Mohawk Indians, their Country,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Both are Dutch Reformed ministers in a company colony. Michaelius, the first minister sent there, was under the Classis of Amsterdam; Megapolensis was sent out by the patroon Van Rensselaer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5888,
+     "words": "New Netherland was placed under the jurisdiction of the Classis"
+    },
+    {
+     "line": 7877,
+     "words": "Rensselaer selected the writer of the following piece and sent"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Both write of Native people with contempt in places, and Michaelius of enslaved Angolan women too. These are the ministers' judgements, not reliable descriptions of the people judged.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6196,
+     "words": "stupid as garden poles, proficient in all wickedness and"
+    },
+    {
+     "line": 8172,
+     "words": "are very stupid, I sometimes cannot make them understand"
+    },
+    {
+     "line": 6336,
+     "words": "whom they can advise me to take; and the Angola slave"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Megapolensis tells how the Dutch released a captured Jesuit and sent him to France; the 1909 note identifies him as Isaac Jogues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8295,
+     "words": "were bitten,) we released, and sent him to France by a yacht"
+    },
+    {
+     "line": 8323,
+     "words": "the celebrated Father Isaac Jogues, of whom a fuller account appears later, in the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Michaelius also wrote on 8 August 1628 to Jan Foreest; Eekhof's 1913 study gives Dutch excerpts from his letters.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1617,
+     "words": "gezonden aan Joannes Foreest, secretaris van de E.E.",
+     "file": "eekhof_hervormde-kerk-in-noord-amerika-1624-1664-v1-nld_1913.txt"
+    },
+    {
+     "line": 1734,
+     "words": "Nederland was aangekomen, gaf hij van zijne reis en zijn",
+     "file": "eekhof_hervormde-kerk-in-noord-amerika-1624-1664-v1-nld_1913.txt"
+    },
+    {
+     "line": 5960,
+     "words": "But a letter of three days earlier was recently discovered, which"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "both texts and their introductions in this volume (lines 5865-6511 and 7860-8521)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why Megapolensis first wrote: his introduction and account (lines 7860-8521) and Eekhof's summary (lines 5200-5245)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Forming a church on Manhattan: elders, members and communion",
+   "ref": "Michaelius to Smoutius",
+   "lines": [
+    6068,
+    6192
+   ],
+   "anchor": {
+    "line": 6068,
+    "words": "From the beginning we established the form of a church;"
+   },
+   "speaker": "Michaelius",
+   "questions": [
+    "C6.S1",
+    "C7.S2"
+   ],
+   "establishes": "Two elders were chosen, one to retire next year and be replaced from nominees put to the congregation; about fifty Walloons and Dutch received the first Supper, held every four months, in French for some.",
+   "limit": "One minister's report four months after arriving. He calls the four-monthly Supper provisional and says a new church cannot keep every formality."
+  },
+  {
+   "id": "p2",
+   "label": "How Michaelius thought Native people might be brought to faith",
+   "ref": "Michaelius to Smoutius",
+   "lines": [
+    6194,
+    6330
+   ],
+   "anchor": {
+    "line": 6282,
+    "words": "It would be well then to leave the parents as they are, and"
+   },
+   "speaker": "Michaelius",
+   "questions": [
+    "C11.S6",
+    "C8.S7"
+   ],
+   "establishes": "He would leave adults as they are and proposes taking children from parents and nation, with presents and consent, to be schooled in Dutch and Christianity while keeping their own language.",
+   "limit": "A proposal, made with harsh contempt, that he admits parents resisted. It shows one minister's view, not what the colony carried out."
+  },
+  {
+   "id": "p3",
+   "label": "A minister's wife dies weeks after landing",
+   "ref": "Michaelius to Smoutius, opening",
+   "lines": [
+    5986,
+    6045
+   ],
+   "anchor": {
+    "line": 5992,
+    "words": "the Lord, seven weeks after we arrived in this country, to take"
+   },
+   "speaker": "Michaelius",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He says the Lord took his wife, that no one can oppose him, that all things work for good, and that he hopes to bear his cross with God's help.",
+   "limit": "His own words to a fellow minister about his own loss. He goes on to blame a captain for her hard voyage."
+  },
+  {
+   "id": "p4",
+   "label": "Household hardship and the enslaved women",
+   "ref": "Michaelius to Smoutius",
+   "lines": [
+    6332,
+    6382
+   ],
+   "anchor": {
+    "line": 6336,
+    "words": "whom they can advise me to take; and the Angola slave"
+   },
+   "speaker": "Michaelius",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "With no maidservants to be had, he dismisses enslaved Angolan women as thieving and lazy, and complains of poor food and unusable promised land.",
+   "limit": "A passing insult from a minister. It gives nothing of the women's own side, and does not show that he held any enslaved person."
+  },
+  {
+   "id": "p5",
+   "label": "Learning the Mohawk language in order to preach",
+   "ref": "Megapolensis, Short Account",
+   "lines": [
+    8160,
+    8199
+   ],
+   "anchor": {
+    "line": 8164,
+    "words": "This nation has a very difficult language, and it costs me great"
+   },
+   "speaker": "Megapolensis",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "He is compiling a word list by asking how things are called, struggles with grammatical forms, and has no one to correct him, though he means to preach in the language.",
+   "limit": "His own account of early study; his insult about their stupidity is his frustration, not a finding."
+  },
+  {
+   "id": "p6",
+   "label": "War captives and the release of a Jesuit",
+   "ref": "Megapolensis, Short Account",
+   "lines": [
+    8272,
+    8307
+   ],
+   "anchor": {
+    "line": 8291,
+    "words": "Last year, our Indians got a great booty from the French on"
+   },
+   "speaker": "Megapolensis",
+   "questions": [],
+   "establishes": "He describes torture of captives, then tells that a captured Jesuit, maimed, was released and sent to France, and that Mohawks slept peacefully in his house.",
+   "limit": "A Dutch observer's report; the account of treatment of captives is from one side and partly general."
+  },
+  {
+   "id": "p7",
+   "label": "Religion, prayer and a question about Christians",
+   "ref": "Megapolensis, Short Account",
+   "lines": [
+    8391,
+    8458
+   ],
+   "anchor": {
+    "line": 8423,
+    "words": "there alone and make so many words, while none of the rest"
+   },
+   "speaker": "Megapolensis, reporting Mohawk replies",
+   "questions": [
+    "C11.S6",
+    "C11.S8"
+   ],
+   "establishes": "He calls their worship devil worship; some laughed at prayer, and when he preached against theft, drunkenness and murder they asked why so many Christians did these things.",
+   "limit": "Mohawk words reach us only through a minister who was still learning the language and judged their beliefs as fables."
+  },
+  {
+   "id": "p8",
+   "label": "Government without laws, compared with Christian lands",
+   "ref": "Megapolensis, Short Account, close",
+   "lines": [
+    8484,
+    8521
+   ],
+   "anchor": {
+    "line": 8499,
+    "words": "made by presents to the next of kin. But although they are so"
+   },
+   "speaker": "Megapolensis",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "Though they have no punishment for wrongdoers and each avenges himself, he says they commit not half as many crimes and murders as Christians, despite the severe laws in the Netherlands.",
+   "limit": "An impression from one observer, who also calls them cruel. It is not a count of anything."
+  }
+ ]
+}

@@ -1,0 +1,306 @@
+items:
+- id: lat-01
+  language: lat
+  file: augustine_confessiones-lat_knoll-csel33.txt
+  division: liber7/caput7
+  question: If God is good, where does evil come from, and how did Augustine agonise over it?
+- id: lat-02
+  language: lat
+  file: augustine_confessiones-lat_knoll-csel33.txt
+  division: liber8/caput5
+  question: What did Augustine feel when he heard the story of Victorinus, and what habit was holding him back?
+- id: lat-03
+  language: lat
+  file: augustine_confessiones-lat_knoll-csel33.txt
+  division: liber6/caput9
+  question: Who was arrested by mistake as a thief in the marketplace at Carthage?
+- id: lat-04
+  language: lat
+  file: augustine_confessiones-lat_knoll-csel33.txt
+  division: liber7/caput4
+  question: Why must God be beyond decay or corruption?
+- id: lat-05
+  language: lat
+  file: augustine_confessiones-lat_knoll-csel33.txt
+  division: liber6/caput8
+  question: Which friend got hooked on watching gladiators fight after his mates dragged him along?
+- id: lat-06
+  language: lat
+  file: augustine_confessiones-lat_knoll-csel33.txt
+  division: liber13/caput3
+  question: What did Augustine think 'let there be light' meant?
+- id: lat-07
+  language: lat
+  file: augustine_confessiones-lat_knoll-csel33.txt
+  division: liber13/caput33
+  question: Did God make the world out of nothing?
+- id: lat-08
+  language: lat
+  file: augustine_confessiones-lat_knoll-csel33.txt
+  division: liber5/caput2
+  question: Can wicked people ever run away from God?
+- id: lat-09
+  language: lat
+  file: augustine_confessiones-lat_knoll-csel33.txt
+  division: liber7/caput17
+  question: How did Augustine's mind climb step by step from bodies to the soul to what never changes?
+- id: lat-10
+  language: lat
+  file: augustine_confessiones-lat_knoll-csel33.txt
+  division: liber10/caput18
+  question: How can you recognise something you lost unless you still remember it?
+- id: lat-11
+  language: lat
+  file: augustine_civitate-dei-14-22-lat_hoffmann-csel40-2.txt
+  division: liber16/caput20
+  question: Why did Abraham and Lot split up?
+- id: lat-12
+  language: lat
+  file: augustine_civitate-dei-14-22-lat_hoffmann-csel40-2.txt
+  division: liber22/caput30
+  question: What will life in heaven be like, with no more evil and endless rest?
+- id: lat-13
+  language: lat
+  file: augustine_civitate-dei-14-22-lat_hoffmann-csel40-2.txt
+  division: liber21/caput25
+  question: Can someone baptised who goes on living badly still count on escaping eternal punishment?
+- id: lat-14
+  language: lat
+  file: augustine_civitate-dei-14-22-lat_hoffmann-csel40-2.txt
+  division: liber14/caput2
+  question: What does it mean to live according to the flesh? Is it only about bodily pleasure?
+- id: lat-15
+  language: lat
+  file: augustine_civitate-dei-14-22-lat_hoffmann-csel40-2.txt
+  division: liber18/caput23
+  question: Did a pagan prophetess foretell Christ in her verses?
+- id: lat-16
+  language: lat
+  file: augustine_civitate-dei-1-13-lat_hoffmann-csel40-1.txt
+  division: liber3/caput15
+  question: How did the early kings of Rome die?
+- id: lat-17
+  language: lat
+  file: augustine_civitate-dei-1-13-lat_hoffmann-csel40-1.txt
+  division: liber12/caput1
+  question: Do good and bad angels share the same nature?
+- id: lat-18
+  language: lat
+  file: augustine_civitate-dei-1-13-lat_hoffmann-csel40-1.txt
+  division: liber5/caput24
+  question: What makes a Christian emperor truly happy?
+- id: lat-19
+  language: lat
+  file: augustine_civitate-dei-1-13-lat_hoffmann-csel40-1.txt
+  division: liber6/caput7
+  question: Were the gods of the theatre any different from the gods of the temples?
+- id: lat-20
+  language: lat
+  file: augustine_civitate-dei-1-13-lat_hoffmann-csel40-1.txt
+  division: liber12/caput6
+  question: What made the bad angels turn bad?
+- id: lat-21
+  language: lat
+  file: cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt
+  division: section25
+  question: Tell me about the baby girl whose nurse fed her food from an idol sacrifice.
+- id: lat-22
+  language: lat
+  file: cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt
+  division: section12
+  question: Did loving money and property keep people from following Christ in the persecution?
+- id: lat-23
+  language: lat
+  file: cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt
+  division: section22
+  question: What about people who had given in and then angrily demanded communion straight away?
+- id: lat-24
+  language: lat
+  file: cyprian_de-mortalitate-lat_hartel1868-csel3-tei.txt
+  division: section12
+  question: What does Abraham offering his son teach people who lose their own children?
+- id: lat-25
+  language: lat
+  file: cyprian_de-mortalitate-lat_hartel1868-csel3-tei.txt
+  division: section4
+  question: Is everyday life a constant fight against the devil and our own vices?
+- id: lat-26
+  language: lat
+  file: cyprian_de-mortalitate-lat_hartel1868-csel3-tei.txt
+  division: section3
+  question: Should a believer be afraid to die, or be like old Simeon in the temple?
+- id: lat-27
+  language: lat
+  file: cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt
+  division: section18
+  question: I have lots of children to feed. Do I still have to give to the poor?
+- id: lat-28
+  language: lat
+  file: cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt
+  division: section25
+  question: Did the first believers really sell their houses and share everything?
+- id: lat-29
+  language: lat
+  file: cyprian_de-dominica-oratione-lat_hartel1868-csel3-tei.txt
+  division: section17
+  question: What does 'on earth as in heaven' mean when we pray for our enemies?
+- id: lat-30
+  language: lat
+  file: cyprian_de-dominica-oratione-lat_hartel1868-csel3-tei.txt
+  division: section35
+  question: At what times of day should Christians pray?
+- id: grc-01
+  language: grc
+  file: justin-martyr_first-apology-grc_rauschen1911.txt
+  division: chapter63
+  question: Who spoke to Moses out of the burning bush?
+- id: grc-02
+  language: grc
+  file: justin-martyr_first-apology-grc_rauschen1911.txt
+  division: chapter29
+  question: Did Christians abandon newborn babies, and why did they marry?
+- id: grc-03
+  language: grc
+  file: justin-martyr_first-apology-grc_rauschen1911.txt
+  division: chapter31
+  question: How did the Hebrew prophets' books come to be translated into Greek in Egypt?
+- id: grc-04
+  language: grc
+  file: justin-martyr_first-apology-grc_rauschen1911.txt
+  division: chapter15
+  question: What did Jesus teach about lust and chastity?
+- id: grc-05
+  language: grc
+  file: justin-martyr_first-apology-grc_rauschen1911.txt
+  division: chapter6
+  question: Were Christians called atheists?
+- id: grc-06
+  language: grc
+  file: justin-martyr_first-apology-grc_rauschen1911.txt
+  division: chapter7
+  question: Is it fair to condemn all Christians because some were found guilty of crimes?
+- id: grc-07
+  language: grc
+  file: justin-martyr_first-apology-grc_rauschen1911.txt
+  division: chapter57
+  question: Are Christians afraid of being put to death by those who hate them?
+- id: grc-08
+  language: grc
+  file: justin-martyr_first-apology-grc_rauschen1911.txt
+  division: chapter65
+  question: What happened right after someone was baptised? Was there a kiss, bread and wine?
+- id: grc-09
+  language: grc
+  file: justin-martyr_first-apology-grc_rauschen1911.txt
+  division: chapter47
+  question: Did the prophets say that Jerusalem would be left in ruins?
+- id: grc-10
+  language: grc
+  file: justin-martyr_first-apology-grc_rauschen1911.txt
+  division: chapter38
+  question: Where do the prophets speak as if Christ himself were talking about being whipped and mocked?
+- id: grc-11
+  language: grc
+  file: justin-martyr_dialogue-with-trypho-grc_archambault1909.txt
+  division: chapter113
+  question: Why was Joshua given the same name as Jesus?
+- id: grc-12
+  language: grc
+  file: justin-martyr_dialogue-with-trypho-grc_archambault1909.txt
+  division: chapter138
+  question: How is Noah's ark like the cross and baptism?
+- id: grc-13
+  language: grc
+  file: justin-martyr_dialogue-with-trypho-grc_archambault1909.txt
+  division: chapter20
+  question: Why were the Jews told not to eat certain foods?
+- id: grc-14
+  language: grc
+  file: justin-martyr_dialogue-with-trypho-grc_archambault1909.txt
+  division: chapter26
+  question: Will Gentiles who do not keep the Sabbath or circumcision share in the inheritance?
+- id: grc-15
+  language: grc
+  file: justin-martyr_dialogue-with-trypho-grc_archambault1909.txt
+  division: chapter85
+  question: Can demons be driven out in the name of Jesus?
+- id: grc-16
+  language: grc
+  file: justin-martyr_dialogue-with-trypho-grc_archambault1909.txt
+  division: chapter23
+  question: If Abraham was righteous before he was circumcised, why is circumcision needed?
+- id: grc-17
+  language: grc
+  file: athenagoras_legatio-grc_otto1857.txt
+  division: chapter30
+  question: Were some of the pagan gods just human beings who were worshipped after death?
+- id: grc-18
+  language: grc
+  file: athenagoras_legatio-grc_otto1857.txt
+  division: chapter6
+  question: Did Plato and the Greek philosophers believe in one God?
+- id: grc-19
+  language: grc
+  file: athenagoras_legatio-grc_otto1857.txt
+  division: chapter35
+  question: Were Christians murderers and cannibals? What did they think of gladiator shows and abortion?
+- id: grc-20
+  language: grc
+  file: athenagoras_legatio-grc_otto1857.txt
+  division: chapter7
+  question: Why trust prophets rather than philosophers and poets about God?
+- id: grc-21
+  language: grc
+  file: pseudo-justin_epistle-to-diognetus-grc_lake1917.txt
+  division: chapter5
+  question: Did Christians live differently from their neighbours, with their own cities or clothes or language?
+- id: grc-22
+  language: grc
+  file: pseudo-justin_epistle-to-diognetus-grc_lake1917.txt
+  division: chapter8
+  question: What did people know about God before Christ came?
+- id: grc-23
+  language: grc
+  file: pseudo-justin_epistle-to-diognetus-grc_lake1917.txt
+  division: chapter9
+  question: Why did God wait so long before sending his Son?
+- id: grc-24
+  language: grc
+  file: pseudo-justin_epistle-to-diognetus-grc_lake1917.txt
+  division: chapter2
+  question: What is wrong with worshipping statues made of stone and bronze?
+- id: syr-01
+  language: syr
+  file: synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt
+  division: line7757
+  question: What should be given to people once they have been baptised?
+- id: syr-02
+  language: syr
+  file: synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt
+  division: line10198
+  question: Could church people grow their money by charging interest?
+- id: syr-03
+  language: syr
+  file: synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt
+  division: line12556
+  question: What did they confess about God, the maker of everything seen and unseen?
+- id: syr-04
+  language: syr
+  file: synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt
+  division: line4243
+  question: What was the punishment for someone who stirred up trouble in the church?
+- id: syr-05
+  language: syr
+  file: synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt
+  division: line2840
+  question: What happened when two bishops claimed the same city?
+- id: syr-06
+  language: syr
+  file: synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt
+  division: line38035
+  question: If Christ was human, does that add a fourth person to the Trinity?
+- id: syr-07
+  language: syr
+  file: synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt
+  division: line10577
+  question: Could Christians join in the festivals of the Jews?

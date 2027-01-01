@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "kralice-bible-biblj-svata-kralicka-ces-bfbs1887/bible-of-kralice-text-of-the-1613-edition-printed-1887",
+ "file": "kralice-bible_biblj-svata-kralicka-ces_bfbs1887.txt",
+ "title": "Bible of Kralice, text of the 1613 edition (printed 1887)",
+ "row_ids": [
+  "kralice-bible_biblj-svata-kralicka-ces_bfbs1887--bible-of-kralice-text-of-the-1613-edition-printed-1887"
+ ],
+ "work_lines": [
+  29,
+  168700
+ ],
+ "in_brief": "The Czech Bible of the Unity of Brethren, in a Prague printing of 1887 that follows the last Kralice edition of 1613. Cranz dates the new translation from the original text to 1579-93. Lützow says exiles carried it with them. The scan needs checking before quotation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "The title page calls this the whole Holy Scripture of the Old and New Testaments according to the last Kralice edition of 1613.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "YSECKA  SVATA  PÍSMA"
+    },
+    {
+     "line": 41,
+     "words": "PODLÉ  POSLEDNÍHO  VYDÁNÍ  KEALICKÉHO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is a later printing, issued in Prague in 1887 at the expense of the British and Foreign Bible Society. It is not the Unity's first edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "NÁKLADEM  BRITICKÉ  I  ZAHKANIČNÉ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Lützow, writing in 1901, calls the Bible of Kralice the joint work of several divines of the Unity, assembled at Kralice in Moravia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt",
+     "line": 579,
+     "words": "This refers to a translation of the Bible"
+    },
+    {
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt",
+     "line": 580,
+     "words": "several divines of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "Cranz says the new translation was made at Baron Sheretin's expense, under Bishop John Aeneas and his assistants, and that Bishop Zacharias Ariston revised it and added notes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cranz_ancient-and-modern-history-of-the-brethren_latrobe1780.txt",
+     "line": 2239,
+     "words": "the  expence  of  baron  Sheretin"
+    },
+    {
+     "file": "cranz_ancient-and-modern-history-of-the-brethren_latrobe1780.txt",
+     "line": 2243,
+     "words": "revifed  and  furnifhed  with  ufeful  annotations"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Cranz's history, in its 1780 English form, says the new translation appeared in six parts from 1579 to 1593, and that a revised, annotated second edition followed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cranz_ancient-and-modern-history-of-the-brethren_latrobe1780.txt",
+     "line": 2241,
+     "words": "which was  publifhed"
+    },
+    {
+     "file": "cranz_ancient-and-modern-history-of-the-brethren_latrobe1780.txt",
+     "line": 2244,
+     "words": "patted  a  fecond  edition"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Cranz says the Brethren used a Bohemian Bible translated from the Vulgate for a hundred years before undertaking a new translation from the original text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cranz_ancient-and-modern-history-of-the-brethren_latrobe1780.txt",
+     "line": 2237,
+     "words": "was  a  tranflation  of  the  Vulgate"
+    },
+    {
+     "file": "cranz_ancient-and-modern-history-of-the-brethren_latrobe1780.txt",
+     "line": 2240,
+     "words": "a  new  tranflation  from"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Cranz says the Brethren sent young students to Wittenberg and Basel to learn the original languages for the new translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cranz_ancient-and-modern-history-of-the-brethren_latrobe1780.txt",
+     "line": 3376,
+     "words": "Hereupon  the  Brethren  took  in  hand"
+    },
+    {
+     "file": "cranz_ancient-and-modern-history-of-the-brethren_latrobe1780.txt",
+     "line": 3379,
+     "words": "young  ftudents  to  Wittenberg  and  Bafil"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The text is in Czech. Lützow calls the translation a model of Bohemian diction and says Comenius largely modelled his style on it in writing his Labyrinth.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt",
+     "line": 582,
+     "words": "model of Bohemian diction"
+    },
+    {
+     "line": 165,
+     "words": "Na  *  počátku  stvořil  t  Bůh"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Lützow says Bohemian exiles often took the Kralice Bible and Comenius's Labyrinth with them, and cites their song that these were nearly all they had.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt",
+     "line": 563,
+     "words": "The many Bohemian exiles"
+    },
+    {
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt",
+     "line": 566,
+     "words": "it was almost their"
+    },
+    {
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt",
+     "line": 567,
+     "words": "only worldly possession"
+    },
+    {
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt",
+     "line": 127,
+     "words": "We have but our bible of Kralice,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a Bible with a contents list, short summaries at the head of chapters, numbered verses and cross-references set among the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "stvoření  a  zporidání  od  Boha"
+    },
+    {
+     "line": 167,
+     "words": "*Jan.l,1.3.  Ž.<am.90,2;"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The printed contents run from Genesis to Malachi for the Old Testament, then list the New Testament. They should not be taken to show what the 1613 volume itself contained.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "Proroctví  Jlalachiááe  proroka"
+    },
+    {
+     "line": 125253,
+     "words": "Evangelium  S.  Matouše"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scanned text has misread letters, and cross-references and page headings break into the verses. Check each wording against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "VYDÁNÍ  KEALICKÉHO"
+    },
+    {
+     "line": 42,
+     "words": "Z  ROKU  1G13."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The chapter summaries read the Old Testament as Christians do. The one at Malachi 4 calls the promise of Elijah a prophecy of the coming of John the Baptist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125185,
+     "words": "5.  Proroctví  o  přlétí  Jana  Křtitele"
+    },
+    {
+     "line": 125062,
+     "words": "Proroctví  o  příchodu  Jana  Křtitele  i  Krista  Pána"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Creation in seven days",
+   "ref": "Genesis 1:1 to 2:4",
+   "lines": [
+    161,
+    345
+   ],
+   "anchor": {
+    "line": 165,
+    "words": "Na  *  počátku  stvořil  t  Bůh"
+   },
+   "speaker": "The biblical text, in the Czech of this printing",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "The wording of the creation account in this Bible, including the chapter summary that speaks of the creation and ordering of all things by God in six days.",
+   "limit": "The biblical text in one translation and printing. The chapter summary is an aid, not scripture, and it is not a statement of how the Brethren read the days."
+  },
+  {
+   "id": "p2",
+   "label": "By the rivers of Babylon",
+   "ref": "Psalm 137",
+   "lines": [
+    86140,
+    86194
+   ],
+   "anchor": {
+    "line": 86148,
+    "words": "1.  Při  řekách  Babylonských"
+   },
+   "speaker": "The biblical text, in the Czech of this printing",
+   "questions": [
+    "C5.S7b"
+   ],
+   "establishes": "The whole psalm, including the closing blessing on the one who dashes Babylon's children against the rock.",
+   "limit": "A translation of the psalm. It does not show how the Brethren explained or sang its ending. The scan cuts letters and some verse numbers off at the page edge."
+  },
+  {
+   "id": "p3",
+   "label": "Secret prayer and the Lord's Prayer",
+   "ref": "Matthew 6:6-15",
+   "lines": [
+    126130,
+    126184
+   ],
+   "anchor": {
+    "line": 126145,
+    "words": "A  protož  vy  takto  se  modlte"
+   },
+   "speaker": "The biblical text, in the Czech of this printing",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The wording of the Lord's Prayer here, with daily bread, forgiveness of faults (viny), and the closing words ascribing kingdom, power and glory to God.",
+   "limit": "It gives the Bible's wording, not the Unity's customs of prayer."
+  },
+  {
+   "id": "p4",
+   "label": "Peter and the rock",
+   "ref": "Matthew 16:13-20",
+   "lines": [
+    128197,
+    128250
+   ],
+   "anchor": {
+    "line": 128221,
+    "words": "18.  I  jáť  pravím  tobě"
+   },
+   "speaker": "The biblical text, in the Czech of this printing",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "How this Bible words the saying on Peter and the rock, the keys, and binding and loosing.",
+   "limit": "Wording only. It does not show whom or what the Brethren took the rock to be."
+  },
+  {
+   "id": "p5",
+   "label": "Bread of life, flesh and spirit",
+   "ref": "John 6:48-69",
+   "lines": [
+    141643,
+    141745
+   ],
+   "anchor": {
+    "line": 141653,
+    "words": "51.  Jáť  jsem  *  ten  chléb  živý"
+   },
+   "speaker": "The biblical text, in the Czech of this printing",
+   "questions": [],
+   "establishes": "The wording of the discourse on eating the flesh and drinking the blood, and the saying that the spirit gives life and the flesh profits nothing.",
+   "limit": "The gospel text only. It does not state the Unity's teaching on the Lord's Supper."
+  },
+  {
+   "id": "p6",
+   "label": "Jacob, Esau and the potter",
+   "ref": "Romans 9:9-26",
+   "lines": [
+    151556,
+    151640
+   ],
+   "anchor": {
+    "line": 151574,
+    "words": "13.  Jakož  psáno  jest"
+   },
+   "speaker": "The biblical text, in the Czech of this printing",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "How this Bible words Paul's argument on election: Jacob loved and Esau hated, mercy on whom God wills, and the potter's right over the clay.",
+   "limit": "A translation of Paul, not a doctrine of the Brethren on predestination."
+  },
+  {
+   "id": "p7",
+   "label": "Faith without works",
+   "ref": "James 2:14-26",
+   "lines": [
+    163707,
+    163770
+   ],
+   "anchor": {
+    "line": 163758,
+    "words": "24.  Vidíte-liž  tedy"
+   },
+   "speaker": "The biblical text, in the Czech of this printing",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The wording of James on faith without works being dead and a person being justified by works and not by faith alone.",
+   "limit": "One letter's argument in this translation. It does not show how the Brethren set it beside Paul."
+  }
+ ]
+}

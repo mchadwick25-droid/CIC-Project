@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "dedham-classis-minute-book-usher1905/minute-book-of-the-dedham-classis-1582-1589-with-the-letters",
+ "file": "dedham-classis_minute-book_usher1905.txt",
+ "title": "Minute Book of the Dedham Classis, 1582-1589, with its letters and papers",
+ "row_ids": [
+  "dedham-classis_minute-book_usher1905--minute-book-of-the-dedham-classis-1582-1589"
+ ],
+ "work_lines": [
+  3088,
+  7103
+ ],
+ "in_brief": "The record of a local conference of Elizabethan ministers who met from 1582 to 1589, with letters and papers. It holds their opening agreements, the questions members raised and the answers given. Usher says Richard Parker, a member, wrote it out, finishing in 1604.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work holds the group's opening agreements, dated entries for its meetings with questions members raised and answers given, and then letters and papers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3101,
+     "words": "SUCH THINGES AS ARE AGREED UPON"
+    },
+    {
+     "line": 3227,
+     "words": "THE MATTERS CONCLUDED OF IN OUR MEETINGES"
+    },
+    {
+     "line": 5737,
+     "words": "LETTERS AND PAPEES ILLUSTRATIVE OF"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Usher says the whole manuscript is in the handwriting of Richard Parker, a member and probably secretary of the group.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "whole is in the handwriting of the author"
+    },
+    {
+     "line": 1806,
+     "words": "He was the secretary of the Classis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The recorder writes as a member: he notes one meeting he missed, and says he was called to London and examined about the meetings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5391,
+     "words": "At which meetinge I was absent"
+    },
+    {
+     "line": 5725,
+     "words": "I was called up to London and examyned of it"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The entries run from a preparatory conference on 22 October 1582 to the eightieth meeting on 2 June 1589.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3106,
+     "words": "the xxijth of October 1582 as a preparation"
+    },
+    {
+     "line": 5708,
+     "words": "The 2 of June was our 80 meeting"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Usher quotes Parker's note that he finished this book on 10 July 1604, and judges it was composed from notes taken at the time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "This booke I fynished"
+    },
+    {
+     "line": 469,
+     "words": "The book was composed from"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Meetings moved between members' houses and towns, among them Dedham, Stratford, Boxted and Colchester.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3256,
+     "words": "at Dedham,] at D. Chapman's"
+    },
+    {
+     "line": 3299,
+     "words": "[Fourth meetinge. 4 March at Boxted]"
+    },
+    {
+     "line": 3322,
+     "words": "6 May. Colchester.]"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The founders agreed to meet monthly to expound Scripture, pray and decide questions, to further the gospel and prevent evil as far as their callings allowed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3113,
+     "words": "a day of meetinge wherin some portion of scripture"
+    },
+    {
+     "line": 3136,
+     "words": "for the further-Inge of the gospell"
+    },
+    {
+     "line": 3177,
+     "words": "first Monday after the first Sunday"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The appended letters go to named readers, among them Thomas Cartwright, the ministers of Suffolk and Essex, brethren in London and the Archdeacon of Colchester.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5834,
+     "words": "Edmund Chapman to Thomas Cartwright"
+    },
+    {
+     "line": 5992,
+     "words": "Suffolke and Essex to be directed"
+    },
+    {
+     "line": 6335,
+     "words": "faithfull frind Mr D. Withers"
+    },
+    {
+     "line": 6700,
+     "words": "mynisters of the word of god in"
+    },
+    {
+     "line": 6380,
+     "words": "Certain requests to be moued to D. Withers Archdeacon of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Members were to keep silent about the meeting and its business unless the rest were told first; a later entry says the meetings were known and threatened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3174,
+     "words": "silence also to be kepte aswell of"
+    },
+    {
+     "line": 3418,
+     "words": "meetinges were knowen and thretned"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Usher calls this a member's account, favourable to the movement, and sets it beside Richard Bancroft's hostile narrative.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "the Dedham Classis, an account written by"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Usher reads the opening order as almost literally one for a 'prophesy', like those suppressed in 1577. He says the group's discussion of discipline shows a decidedly different character, yet not a classis or presbytery.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3124,
+     "words": "is almost literally an order for a"
+    },
+    {
+     "line": 3286,
+     "words": "This and the continual discussion of other matters of discipline"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The minute book is in English, in the old and irregular spelling of the manuscript, with many abbreviations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3105,
+     "words": "There was a conference had by some of the godly brethren"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Roland Usher's 1905 Royal Historical Society edition, which he says prints the Minute Book for the first time, from J. F. Gurney's manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "ROLAND G. USHEK"
+    },
+    {
+     "line": 98,
+     "words": "is printed for the first"
+    },
+    {
+     "line": 459,
+     "words": "the property of Mr. J. F. Gurney"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The letters and papers are not complete: Usher says he printed selections from the long doctrinal disputes and many letters in full.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5771,
+     "words": "Selections have been made from"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Usher calls the opening agreement the original document, with the members' own signatures. The letters he calls Parker's copies, apparently from the originals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3121,
+     "words": "This first paper is the original document"
+    },
+    {
+     "line": 5864,
+     "words": "All of these are copies by Parker"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The dates and headings placed before the meetings stand at the side of the manuscript's page, and heavily bracketed parts are in a different ink and larger letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3242,
+     "words": "The dates and sentences placed as headings"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "preface and introduction on the Minute Book, lines 57-105 and 455-475; opening order, lines 3101-3222; closing entry, lines 5708-5730"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The rules agreed for the meetings",
+   "ref": "A note of such things as are agreed upon",
+   "lines": [
+    3101,
+    3222
+   ],
+   "anchor": {
+    "line": 3174,
+    "words": "silence also to be kepte aswell of"
+   },
+   "speaker": "the founding brethren's agreed order",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A moderator is chosen for each meeting; no one joins without general consent; on fast days members may be admonished about ministry, doctrine or life.",
+   "limit": "The agreed order of one local group of ministers in 1582; it shows what they intended, not how faithfully it was kept."
+  },
+  {
+   "id": "p2",
+   "label": "Divorce, remarriage, own pastors and the Lord's day",
+   "ref": "Second to fourth meetings, 1583",
+   "lines": [
+    3244,
+    3317
+   ],
+   "anchor": {
+    "line": 3299,
+    "words": "[Fourth meetinge. 4 March at Boxted]"
+   },
+   "speaker": "the recorder, Richard Parker, reporting the brethren",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "The brethren concluded that a man justly divorced might remarry in the Lord, and that congregations should join their own pastors in word and sacraments.",
+   "limit": "One small group's conclusions, briefly minuted without the arguments; the question on the Sabbath is left undetermined here."
+  },
+  {
+   "id": "p3",
+   "label": "Whether a pastor may leave his people",
+   "ref": "Extraordinary meeting, February 1584/5, and the 28th meeting",
+   "lines": [
+    4071,
+    4222
+   ],
+   "anchor": {
+    "line": 4074,
+    "words": "This extraordenary meetinge was at Edmund Sherman's house"
+   },
+   "speaker": "several ministers in turn, as minuted by Parker",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The brethren disagreed over Andrewes leaving Wenham for Yarmouth; several argued that pastor and people were closely bound, and he left without the brethren's consent. Negus says his Ipswich parish thrust him out.",
+   "limit": "One case in one group. Chapman and Lewis argued the other way, so no single view is the group's."
+  },
+  {
+   "id": "p4",
+   "label": "Who may come to communion, and hard pastoral cases",
+   "ref": "72nd to 75th meetings, 1588-1589",
+   "lines": [
+    5556,
+    5660
+   ],
+   "anchor": {
+    "line": 5556,
+    "words": "The 7 of October was our 72 meeting"
+   },
+   "speaker": "members' questions and the brethren's answers, minuted by Parker",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Members asked about admitting quarrelling parishioners, a man who beat his wife, and visiting families; some questions were answered and others deferred.",
+   "limit": "Brief minutes of advice among ministers; the question about the wife-beater is deferred, not decided, in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "How Parker says the meetings ended",
+   "ref": "After the 80th meeting",
+   "lines": [
+    5708,
+    5730
+   ],
+   "anchor": {
+    "line": 5722,
+    "words": "Thus longe contynued through godes mercie"
+   },
+   "speaker": "Richard Parker",
+   "questions": [],
+   "establishes": "Parker blames the malice of Satan, gives complaints to the Bishop of London as one cause, and as the chief one the death and departure of members.",
+   "limit": "One member's account, in a book Usher says Parker finished in 1604."
+  },
+  {
+   "id": "p6",
+   "label": "Chapman asks Cartwright for a milder way",
+   "ref": "Letter of 4 November 1584",
+   "lines": [
+    6016,
+    6080
+   ],
+   "anchor": {
+    "line": 6016,
+    "words": "To my most lovinge frind and Christian brother"
+   },
+   "speaker": "Edmund Chapman, to Thomas Cartwright",
+   "questions": [],
+   "establishes": "Chapman dislikes the hot and violent manner of both parties over church government and asks whether a gentler, brotherly course should be taken.",
+   "limit": "A private letter: Chapman says he will tell no other brother what he thinks until he hears back."
+  },
+  {
+   "id": "p7",
+   "label": "An attack on the bishops' authority",
+   "ref": "Letter to Chapman, Crick and others, 2 February",
+   "lines": [
+    6297,
+    6334
+   ],
+   "anchor": {
+    "line": 6297,
+    "words": "To the reverend brethren and faithfull mynisters"
+   },
+   "speaker": "a writer who signs 'W. TYE' in this scan; Usher's introduction points to this page under Thomas Tye",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The writer says Antichrist is tyrannising the church through the bishops, and asks whether their sin is greater than that of Diotrephes.",
+   "limit": "One writer's strong view, put as questions to the others; not a resolution of the meeting."
+  },
+  {
+   "id": "p8",
+   "label": "Orders for the town of Dedham",
+   "ref": "Orders agreed 9 August",
+   "lines": [
+    6922,
+    7016
+   ],
+   "anchor": {
+    "line": 6922,
+    "words": "Orders agreed upon the ix of August"
+   },
+   "speaker": "Chapman, Parker and the elders of the Dedham congregation",
+   "questions": [
+    "C7.S2",
+    "C7.S6",
+    "C10.S4",
+    "C8.S7"
+   ],
+   "establishes": "The orders set out Sunday observance, monthly communion, a collection for the poor, examination in the catechism and teaching all young children to read English.",
+   "limit": "Rules one town's ministers and elders agreed; they show what was required, not how well it was obeyed."
+  }
+ ]
+}

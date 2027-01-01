@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/on-the-flesh-of-christ",
+ "file": "anf03_tertullian.xml",
+ "title": "On the Flesh of Christ",
+ "row_ids": [
+  "anf03_tertullian--on-the-flesh-of-christ",
+  "anf03_tertullian--on-the-flesh-of-christ-2"
+ ],
+ "work_lines": [
+  44611,
+  46572
+ ],
+ "in_brief": "Tertullian argues against Marcion, Apelles and Valentinus that Christ was truly born and had real human flesh, because the resurrection of our flesh depends on it. Opponents appear only as he presents them. This is Holmes's English translation, adjusted in places by the volume's editor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as Tertullian's, translated by Dr. Holmes. An editor's note says Tertullian refers to it in On the Resurrection of the Flesh.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 44633,
+     "words": "[Translated by Dr. Holmes.]"
+    },
+    {
+     "line": 44618,
+     "words": "<i>On the Resurrection of the Flesh</i> (chap. ii.), Tertullian refers"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A bracketed editor's note says it mentions works written in the author's Montanist time, has no positive Montanism, and should not be dated before AD 207.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44625,
+     "words": "Montanism. It should not be dated earlier than"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "It answers those who deny that Christ's flesh was real or human, which the writer says they do so as to deny the resurrection of the flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44640,
+     "words": "They who are so anxious to"
+    },
+    {
+     "line": 44649,
+     "words": "apprehensive that, if it be once determined"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A polemical treatise against Marcion, Apelles and Valentinus, arguing from Scripture and reason, often addressing opponents directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44662,
+     "words": "Marcion, in order that he might deny the flesh"
+    },
+    {
+     "line": 44894,
+     "words": "you, O Marcion,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Opponents are seen only through this writer's attack. Their voices, such as a mocking speech put in Marcion's mouth, are his own composition or report.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 44702,
+     "words": "with that eternal plaguey taxing of"
+    },
+    {
+     "line": 44718,
+     "words": "fashion as this, I suppose you have had, O Marcion"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "It attacks opponents personally: it says Apelles first fell with a woman, then was shipwrecked in spirit on the virgin Philumene. These are a hostile writer's charges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45089,
+     "words": "This man having first fallen from the principles"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "It closes by calling itself a general preface to a further treatise on the resurrection of our own flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46519,
+     "words": "The resurrection, however, of our own flesh"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He says he has already answered these heresies with rules of prescription in another treatise, and refers to an earlier answer to Marcion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44747,
+     "words": "we have already in another"
+    },
+    {
+     "line": 45208,
+     "words": "what was our answer to Marcion in that little work"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "A note gives a Latin title, De Carne Domini adversus quatuor haereses, and names the four heresies as Marcion, Apelles, Basilides and Valentinus; the text here is English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44619,
+     "words": "to this tract, and calls it “De Carne Domini adversus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The volume's editor has altered the translation in places; at one note he says he would not let the words that follow stand in the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44933,
+     "words": "[I cannot let"
+    },
+    {
+     "line": 44752,
+     "words": "for which I have said <i>large</i>"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The second Elucidation after the text uses chapter 7 to argue about the honour due to Mary. That is the editor's argument, not Tertullian's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 46554,
+     "words": "It is not possible that the author of this chapter"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "Neander and Kaye both place it among the works Tertullian wrote as a Montanist.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1078,
+     "words": "23. De Carne Christi."
+    },
+    {
+     "line": 1127,
+     "words": "15. De Carne Christi."
+    },
+    {
+     "line": 1108,
+     "words": "II. Montanist (certainly)."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The library also holds a Latin text of this treatise, in Oehler's edition of 1853, as raw scan text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Content note: Contents per the volume's own Index",
+     "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the treatise and notes, lines 44611-46523"
+  },
+  {
+   "field": "place",
+   "looked_in": "the treatise and notes, lines 44611-46523"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Christ's flesh matters for the resurrection",
+   "ref": "ch. 1",
+   "lines": [
+    44636,
+    44684
+   ],
+   "anchor": {
+    "line": 44659,
+    "words": "that is in question. Its verity and quality"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "The quarrel is over whether Christ's flesh was real and human, since proving it would settle that our flesh rises too.",
+   "limit": "His account of his opponents' motive; they are not heard in their own words."
+  },
+  {
+   "id": "p2",
+   "label": "God loved the flesh he came to redeem",
+   "ref": "ch. 4",
+   "lines": [
+    44864,
+    44957
+   ],
+   "anchor": {
+    "line": 44910,
+    "words": "For his sake"
+   },
+   "speaker": "Tertullian, against Marcion",
+   "questions": [
+    "C1.S6",
+    "C11.S7"
+   ],
+   "establishes": "Marcion finds birth disgusting; the writer answers that Christ loved human beings, birth and flesh included.",
+   "limit": "A rhetorical defence against one opponent, with vivid physical language."
+  },
+  {
+   "id": "p3",
+   "label": "A crucified and risen God, truly in flesh",
+   "ref": "ch. 5",
+   "lines": [
+    44961,
+    45071
+   ],
+   "anchor": {
+    "line": 45005,
+    "words": "was crucified; I am not ashamed"
+   },
+   "speaker": "Tertullian, against Marcion",
+   "questions": [
+    "C1.S2",
+    "C1.S4",
+    "C11.S7"
+   ],
+   "establishes": "If Christ's flesh was a phantom, his death, burial and rising were unreal and Christian hope is empty. Christ is both man and God, shown by his sufferings and his powers.",
+   "limit": "An argument against Marcion, not eyewitness evidence. \"By all means to be believed, because it is absurd\" stands inside that argument; a note gives the Latin word as ineptum."
+  },
+  {
+   "id": "p4",
+   "label": "Who are my mother and my brethren?",
+   "ref": "ch. 7",
+   "lines": [
+    45202,
+    45324
+   ],
+   "anchor": {
+    "line": 45265,
+    "words": "ground for thinking that Christ"
+   },
+   "speaker": "Tertullian, against Apelles and Marcion",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "He reads the saying as showing real relatives who then stood apart, and takes the mother and brethren as also figuring the synagogue and Israel.",
+   "limit": "One polemical reading; it says his brothers did not yet believe and finds no evidence of his mother's adherence."
+  },
+  {
+   "id": "p5",
+   "label": "An ordinary body without beauty",
+   "ref": "ch. 9",
+   "lines": [
+    45392,
+    45457
+   ],
+   "anchor": {
+    "line": 45433,
+    "words": "they who despised His outward form. His body"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "Christ's flesh was earthy like ours; it hungered, thirsted and wept, and had no human beauty or heavenly glory.",
+   "limit": "His view of Christ's appearance rests on prophecy and the sufferings, not on any description by a witness."
+  },
+  {
+   "id": "p6",
+   "label": "Born of a virgin: Eve and Mary",
+   "ref": "ch. 17",
+   "lines": [
+    45946,
+    46006
+   ],
+   "anchor": {
+    "line": 45992,
+    "words": "sex, might by the selfsame sex be recovered"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The virgin birth begins a new order of birth; as Eve believed the serpent, Mary believed the angel and by believing effaced the wrong.",
+   "limit": "An argument from type and analogy, offered to prove that Christ's flesh was human."
+  },
+  {
+   "id": "p7",
+   "label": "Virgin and not virgin: a womb truly opened",
+   "ref": "ch. 23",
+   "lines": [
+    46371,
+    46445
+   ],
+   "anchor": {
+    "line": 46405,
+    "words": "She who bare"
+   },
+   "speaker": "Tertullian, against heretics",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He holds Mary conceived as a virgin but by giving birth opened her womb, and so was then a wife.",
+   "limit": "His wording serves an argument for a real birth against heretics; the translated lines are dense wordplay."
+  }
+ ]
+}

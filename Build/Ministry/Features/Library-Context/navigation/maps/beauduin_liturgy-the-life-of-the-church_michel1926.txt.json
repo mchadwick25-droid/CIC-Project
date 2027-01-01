@@ -1,0 +1,15 @@
+{"file":"beauduin_liturgy-the-life-of-the-church_michel1926.txt","sha256":"5ade260d12183b81df30da5de671cd472b782d42604568015d18fc56aa2a6984","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":31046,"covered":0.957,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":14245,"ok":true},"chapter":{"n":9,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":2575,"ok":true}},"contents_lines":[[231,255],[234,271],[236,271],[2163,2175],[2538,2951],[3578,3595],[3849,3905]]},"sections":[
+["preface",1,"PREFACE",81,225,1037,1,"5ee21b2d811a"],
+["contents",1,"CONTENTS",228,282,206,1,"4fe7c15fd5c1"],
+["part1",1,"PART ONE / THE RESTORATION OF THE LITURGY",285,2242,14245,0,"86b38d17b9f4"],
+["part1/chapter1",2,"Chapter I / THE FUNDAMENTAL PRINCIPLE",291,578,2072,0,"4ee956fbc962"],
+["part1/chapter2",2,"Chapter II / PRESENT CONDITION: NATURE OF THE EVIL",581,741,1217,0,"cbf623079a84"],
+["part1/chapter3",2,"Chapter III / SAD CONSEQUENCES OF THE PRESENT CONDITION",744,1161,3079,0,"bc449cc96db1"],
+["part1/chapter4",2,"Chapter IV / ADVANTAGES OF A LITURGICAL PIETY",1164,1979,6176,0,"0e892473424a"],
+["part1/chapter5",2,"Chapter V / THE LITURGICAL MOVEMENT",1982,2242,1694,0,"8403138af908"],
+["part2",1,"PART TWO / SECONDARY MISSIONS OF / THE LITURGY",2245,4457,15474,0,"e75d81bb28a2"],
+["part2/chapter6",2,"Chapter VI / THE LITURGY AND ASCETICISM",2262,2787,4016,0,"567676fc02f1"],
+["part2/chapter7",2,"Chapter VII / THE LITURGY AND PRAYER",2790,3565,5793,0,"2d7b5e1ce1d4"],
+["part2/chapter8",2,"Chapter VIII / THE LITURGY AND PREACHING",3568,3837,2001,0,"7d2cdc29f559"],
+["part2/chapter9",2,"Chapter IX / THE LITURGY AND THE SCIENCE OF THEOLOGY",3840,4457,3585,0,"323f7a3e2ba2"]
+]}

@@ -1,0 +1,488 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-25-1300/mansi-tomus-25-1300-1344-the-councils-of-sis-1307-and-adana",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-25-1300-1344-lat_welter-facsimile1903.txt",
+ "title": "The acts of the Armenian councils of Sis (1307) and Adana, in Latin (Mansi, volume 25)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-25-1300-1344-lat_welter-facsimile1903--mansi-tomus-25-1300-1344-the-councils-of-sis-1307-and-adana"
+ ],
+ "work_lines": [
+  12653,
+  63108
+ ],
+ "in_brief": "Latin acts of two Cilician Armenian councils, at Sis in 1307 and later at Adana, accepting water in the cup, two natures in Christ and shared feast dates. They are the supporters' account and record that opposition followed Sis. A printed letter of Patriarch Gregory accompanies them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are Latin conciliar acts: a narrative, a summary of the patriarch's letter, attendance lists, decrees and signatures, for councils at Sis and at Adana.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12653,
+     "words": "ACTA CONCILII SISENSIS ARMENI"
+    },
+    {
+     "line": 12933,
+     "words": "Coram omnibus igitur nobis Rex epiftolam"
+    },
+    {
+     "line": 61813,
+     "words": "ACTA CONCILII ADANEN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Sis acts are headed 1307; the decree was issued at Sis on 19 March, Armenian year 756.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12658,
+     "words": "anno Dommi MCCCVIL"
+    },
+    {
+     "line": 13356,
+     "words": "Editum vero fuit anno Ar"
+    },
+    {
+     "line": 13357,
+     "words": "die 19. M. Martii in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The heading says the Sis council met, on the order of Patriarch Gregory and King Leo, to unite the Armenian church with the Roman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12654,
+     "words": "JUSSU * GREGORII PATRIARCH"
+    },
+    {
+     "line": 12657,
+     "words": "Ad uniendam Armenam Ecclefiam cum Romana"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The acts say Gregory died before he could hold the council, so King Leo called it, with Gregory's letter laid before it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12732,
+     "words": "quippe interitu praoccupatus"
+    },
+    {
+     "line": 12737,
+     "words": "quam cito convocandum exiftimavit"
+    },
+    {
+     "line": 12933,
+     "words": "Coram omnibus igitur nobis Rex epiftolam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The Sis decree speaks for bishops, teachers and abbots, with King Leo and his father Hayton present. It accepts the patriarch's letter and forbids opposing it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13247,
+     "words": "Quapropter nos omnes, hic pleno Concilio"
+    },
+    {
+     "line": 13330,
+     "words": "atque mandato nemo audeat in pofterum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The Sis fathers order that the patriarch's letter be received and kept by all the Armenian churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13262,
+     "words": "meniorum Ecclefiis recipi, & obfervari jubemus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The printed letter is in Gregory's name, to Hayton, a monk and the king's father, and says it is in his own hand. A note says the acts do not identify which letter was read.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13485,
+     "words": "ni propoftam epiftolam patriarchalem. Que hac"
+    },
+    {
+     "line": 13498,
+     "words": "Patriarch ad Haytonem patrem Leonis regis"
+    },
+    {
+     "line": 13831,
+     "words": "hac non alterius, fed proprie noftre"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "A note says the Venetian editor of Labbe's collection had the Sis acts from Galano, and that this letter is supplied from Galano too.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13483,
+     "words": "editor a Galano accepit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Ormanian in 1912 says the king made the new patriarch adopt Gregory VII's programme, which was ill-suited to Gregory's learning yet passed as his work. The acts present the letter as Gregory's own.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3865,
+     "words": "made  him  adopt  the  syllabus",
+     "file": "ormanian_church-of-armenia_gregory1912.txt"
+    },
+    {
+     "line": 3867,
+     "words": "was  ill-suited  to  the  learning",
+     "file": "ormanian_church-of-armenia_gregory1912.txt"
+    },
+    {
+     "line": 12933,
+     "words": "Coram omnibus igitur nobis Rex epiftolam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Chamich's history says the people resisted the Sis canons, with several killings, and kept their old customs after Adana too. Ormanian says the church stayed free of Roman Catholic principles.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13264,
+     "words": "solutely opposing them, so that several murders",
+     "file": "chamich_history-of-armenia-v2_avdall1827.txt"
+    },
+    {
+     "line": 13271,
+     "words": "the same afterward as before, determined to",
+     "file": "chamich_history-of-armenia-v2_avdall1827.txt"
+    },
+    {
+     "line": 3900,
+     "words": "ceeded  in  keeping  herself  definitively  free",
+     "file": "ormanian_church-of-armenia_gregory1912.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "The date of Adana is disputed. A margin in Mansi gives 1320; the 1869 French editor of the Armenian crusade documents gives 1314; Chamich's history puts it after nine years of strife over Sis.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62426,
+     "words": "1320. que ped aay"
+    },
+    {
+     "line": 5809,
+     "words": "TENU EN 1314, SOUS LE RÈGNE",
+     "file": "rhc-armeniens_documents-armeniens-t1-fra_academie1869.txt"
+    },
+    {
+     "line": 13265,
+     "words": "were committed on their account. After nine",
+     "file": "chamich_history-of-armenia-v2_avdall1827.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "The Adana acts say opponents held meetings against the Sis decree, calling it contrary to the apostles' rules and to Gregory the Illuminator; King Oshin then had a general council called.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62836,
+     "words": "Conftitutionibus Apoftolicis, et S."
+    },
+    {
+     "line": 62915,
+     "words": "Verum enimvero Diabolus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Adana is told by the side that prevailed: it calls its opponents foolish enemies of truth and separates those who resist until they repent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62922,
+     "words": "quofdam infipientes , ac veritatis oppugnatores"
+    },
+    {
+     "line": 63076,
+     "words": "a catholica et apoftolica Romana ecclefia"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "These items are held in Latin. The 1869 French editor speaks of an Armenian text in Galano beside the Latin, and Galano's margin notes cite Armenian readings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12657,
+     "words": "Ad uniendam Armenam Ecclefiam cum Romana"
+    },
+    {
+     "line": 7039,
+     "words": "lexte armémien de Galanus; il y a dans le latin",
+     "file": "rhc-armeniens_documents-armeniens-t1-fra_academie1869.txt"
+    },
+    {
+     "line": 14396,
+     "words": "mundis judaizant . Galan"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The file is Mansi's volume 25, Venice 1782, in Welter's 1903 facsimile: uncorrected scan text, its columns often mixed together. Other councils stand between the Sis and Adana items.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Facsimile reproduction for H. Welter"
+    },
+    {
+     "line": 9,
+     "words": "Nothing was normalised, stripped, corrected"
+    },
+    {
+     "line": 35558,
+     "words": "CONCILIUM VIENN"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "As the acts report it, Gregory's letter asks for two natures in Christ, shared feast dates and water mixed with the wine. Sis orders the letter kept, and Adana confirms Sis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12943,
+     "words": "duas naturas, voluntates, & operationes in unam"
+    },
+    {
+     "line": 12944,
+     "words": "ut in celebra"
+    },
+    {
+     "line": 12972,
+     "words": "fimo Euchariftiz Sacramento conficiendo , aquam"
+    },
+    {
+     "line": 13258,
+     "words": "reverenter fufcipimus ejufdem noftri"
+    },
+    {
+     "line": 63054,
+     "words": "in canfirmatio"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the Adana acts, lines 61757-63108, for a year stated in the acts' own words as against the margins"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the council of Sis came to meet",
+   "ref": "Acta Concilii Sisensis, opening",
+   "lines": [
+    12653,
+    12932
+   ],
+   "anchor": {
+    "line": 12732,
+    "words": "quippe interitu praoccupatus"
+   },
+   "speaker": "The writers of the Sis acts",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Gregory's letter to King Leo, its main demands, Gregory's death, the king's summons to Sis, and the list of those present.",
+   "limit": "The council's own account, as printed in Latin. A damaged margin note would have Gregory's letter go to Hayton instead of the king. The names are badly scanned."
+  },
+  {
+   "id": "p2",
+   "label": "What the patriarch's letter asked and why water in the cup",
+   "ref": "Acta Sisensis, reading of the letter",
+   "lines": [
+    12933,
+    13141
+   ],
+   "anchor": {
+    "line": 12943,
+    "words": "duas naturas, voluntates, & operationes in unam"
+   },
+   "speaker": "The Sis fathers, reporting and supporting Gregory's letter",
+   "questions": [
+    "C7.S2",
+    "C7.S6"
+   ],
+   "establishes": "Two natures, wills and operations, shared feast dates, vestments, fasting rules and water mixed with the wine, defended from Fathers and liturgies.",
+   "limit": "An argument for one side; the patristic quotations are as the acts give them."
+  },
+  {
+   "id": "p3",
+   "label": "Rome's headship and the Sis decree",
+   "ref": "Acta Sisensis, end and signatures",
+   "lines": [
+    13142,
+    13359
+   ],
+   "anchor": {
+    "line": 13247,
+    "words": "Quapropter nos omnes, hic pleno Concilio"
+   },
+   "speaker": "The Sis fathers",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Ambrose is cited for obeying the Roman church. The fathers receive the letter, say they are restoring customs once held from Gregory the Illuminator, warn opponents of God's anger, and date the decree.",
+   "limit": "A decree of 1307 by those assembled; it does not show how widely it was accepted.",
+   "read_with": "p7"
+  },
+  {
+   "id": "p4",
+   "label": "Gregory's letter to Hayton on water and union",
+   "ref": "Epistola Gregorii Sisensis, opening to the call for a council",
+   "lines": [
+    13498,
+    13832
+   ],
+   "anchor": {
+    "line": 13682,
+    "words": "Quapropter ex preterito jam anno"
+   },
+   "speaker": "Gregory, patriarch, as printed",
+   "questions": [
+    "C7.S2",
+    "C6.S3"
+   ],
+   "establishes": "Gregory says he once resisted the Latin demand, then resolved the year before to add water, at least secretly, until a council decided. Fearing excommunication, he asks Hayton to call one.",
+   "limit": "A letter supplied from Galano; its identity with the letter read at Sis is not established."
+  },
+  {
+   "id": "p5",
+   "label": "What Gregory accepts from Rome and what he does not",
+   "ref": "Epistola Gregorii, end",
+   "lines": [
+    14313,
+    14417
+   ],
+   "anchor": {
+    "line": 14350,
+    "words": "comixtionem modo recipimus, ficut ab eadem"
+   },
+   "speaker": "Gregory, as printed",
+   "questions": [
+    "C7.S2",
+    "C6.S4",
+    "C6.S6"
+   ],
+   "establishes": "He takes water in the cup from Rome, keeps Armenian fasting and married priests, and accepts Roman Christians. He will neither slander nor praise the Jacobites, and he anathematizes Nestorians.",
+   "limit": "Two-column scan; check wording against the page image. The letter is supplied from Galano; its identity with the letter read at Sis is not established."
+  },
+  {
+   "id": "p6",
+   "label": "Adana states the three disputes",
+   "ref": "Acta Concilii Adanensis, opening",
+   "lines": [
+    61757,
+    61945
+   ],
+   "anchor": {
+    "line": 61878,
+    "words": "illa refultantem . Huic igitur noftre"
+   },
+   "speaker": "The Adana fathers",
+   "questions": [
+    "C7.S2",
+    "C7.S6"
+   ],
+   "establishes": "The fathers name three differences from the wider church: water in the cup, the Nativity and Epiphany dates, and one or two natures, and report opponents' reasons.",
+   "limit": "The opponents' case is given by those who reject it."
+  },
+  {
+   "id": "p7",
+   "label": "Opposition to Sis and the council at Adana",
+   "ref": "Acta Adanensis, end",
+   "lines": [
+    62804,
+    63108
+   ],
+   "anchor": {
+    "line": 62930,
+    "words": "Transfigurationis Domini noftri Jefu Chrifti"
+   },
+   "speaker": "The Adana fathers",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C6.S5"
+   ],
+   "establishes": "After Sis, opponents gathered against it; King Oshin had a council called at Adana, which confirmed Sis and excluded resisters, under oath.",
+   "limit": "Confirms that the Sis decree met resistance, from the confirming side only.",
+   "read_with": "p3"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{"file":"benrath_bernardino-ochino-of-siena_zimmern1876.txt","sha256":"be1f8fc6d21bdae1e1c37000b2fa85e154fc0e3fb5eac4b3f9977ed9432edde9","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":122582,"covered":0.927,"families":{"chapter":{"n":9,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":12257,"ok":true}},"contents_lines":[[515,628],[527,639],[13665,13702]]},"sections":[
+["contents",1,"CONTENTS.",512,642,886,1,"4ac7c7479b1d"],
+["chapter1",1,"CHAPTER I. / THE CAPUCIJf.",645,1913,11371,0,"28ab33925e93"],
+["chapter2",1,"CHAPTER II. / OCHINO AS A PREACHER",1916,2936,9396,0,"b0bb32370820"],
+["chapter3",1,"CHAPTEE III. / CHANGE OF OPINIONS.",2939,4449,13953,0,"22545ff6630d"],
+["chapter4",1,"CHAPTER IV. / THE CATASTROPHE — CITATION — AND FLIGHT.",4452,5509,9807,0,"df6c9dcb928b"],
+["chapter5",1,"CHAPTER V. / IMPKESSION MADE BY THIS FLIGHT — ATTACKS AND DEFENCES.",5512,6776,11777,0,"859077bb0a41"],
+["chapter6",1,"CHAPTEE VI. / GENEVA AND AUGSBURG, 1542-1547.",6779,8218,13502,0,"db54f7591c5d"],
+["chapter7",1,"CHAPTER VII. / ENGLAND, 1547-1553.",8221,9634,12737,0,"6100c922dea6"],
+["chapter8",1,"CHAPTER VIII. / BASLE AND ZURICH, 1554-1563.",9637,11629,18230,0,"308ec1d25d6f"],
+["chapter9",1,"CHAPTER IX. / THE END, 1563-1564.",11632,13029,12823,0,"553e2d4056be"],
+["appendix",1,"APPENDIX.",13032,13714,4467,1,"f253b3ed12f3"]
+]}

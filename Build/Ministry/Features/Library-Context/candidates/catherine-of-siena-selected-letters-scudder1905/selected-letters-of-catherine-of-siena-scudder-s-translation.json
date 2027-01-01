@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "catherine-of-siena-selected-letters-scudder1905/selected-letters-of-catherine-of-siena-scudder-s-translation",
+ "file": "catherine-of-siena_selected-letters_scudder1905.txt",
+ "title": "Saint Catherine of Siena as seen in her Letters (Vida Scudder's selection in English)",
+ "row_ids": [
+  "catherine-of-siena_selected-letters_scudder1905--selected-letters-of-catherine-of-siena-scudder-s-translation"
+ ],
+ "work_lines": [
+  475,
+  13140
+ ],
+ "in_brief": "A selection of Catherine of Siena's letters to family, followers, rulers and two popes, in Vida Scudder's English of 1905. Scudder says Catherine often dictated them. Scudder's introductions stand beside Catherine's words and should be kept apart from them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are Catherine Benincasa's. Scudder, the editor, says they were talked rather than written, and often dictated to young noblemen who served her as secretaries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 518,
+     "words": "Her letters were talked rather"
+    },
+    {
+     "line": 521,
+     "words": "her correspondence, sometimes two or three letters"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Scudder's outline puts Catherine's birth in 1347 and her death on 30 April 1380. The letter to Florence's Eight of War carries its own date: Avignon, 28 June 1376.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1258,
+     "words": "Catherine,  and  a  twin-sister  who"
+    },
+    {
+     "line": 1395,
+     "words": "she  dies,  in  the  presence  of  her  disciples"
+    },
+    {
+     "line": 6802,
+     "words": "Given  in  Avignon,  the  28th  day  of  June,  1376"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Scudder lists among her correspondents prisoners, nobles, business men, physicians, lawyers, soldiers of fortune, kings, queens, cardinals, popes and recluses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 586,
+     "words": "wrote to prisoners and outcasts"
+    },
+    {
+     "line": 588,
+     "words": "to kings and queens and cardinals"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Letters in the selection answer particular needs: a critic of her fasting, a mercenary captain, Florence's war magistrates, two popes, and her confessor after an execution.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3250,
+     "words": "WHO WAS SHOCKED AT HER ASCETIC"
+    },
+    {
+     "line": 4088,
+     "words": "So runs the old heading to this letter"
+    },
+    {
+     "line": 6710,
+     "words": "TO   THE   EIGHT   OF   WAR   CHOSEN"
+    },
+    {
+     "line": 9163,
+     "words": "TO   URBAN  VI"
+    },
+    {
+     "line": 4889,
+     "words": "TO   GREGORY   XI"
+    },
+    {
+     "line": 4460,
+     "words": "him whom you know"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are letters of spiritual counsel and of public business. Scudder says some are elaborate religious or political treatises, while others to family and friends are simple and homely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 568,
+     "words": "Some of her letters, indeed, are elabo-"
+    },
+    {
+     "line": 770,
+     "words": "Some of them, especially those to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Scudder says Catherine saw submission to the Catholic Church's authority as the only cure for Italy's woes, while she denounced its corruption and pressed for reform.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 920,
+     "words": "only by submission to its authority could"
+    },
+    {
+     "line": 1072,
+     "words": "her denunciations of the corruptions of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "This is an English translation from Italian. Scudder leaves the pet name 'Babbo', which Catherine uses for Gregory XI, in Italian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4894,
+     "words": "The little pet name, \"  Babbo,\""
+    },
+    {
+     "line": 4896,
+     "words": "sound so strange in English ears"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Vida Scudder translated and edited the selection. She used Girolamo Gigli's edition of 1707. The held scan is a 1911 reprint of the 1905 first edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13132,
+     "words": "The text used for these translations"
+    },
+    {
+     "line": 60,
+     "words": "First  Edition        .        .        .     1905"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Short introductions by Scudder stand before many letters and give her own readings and history. Quote Catherine only from the letter text, after the invocation of Christ and Mary.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4341,
+     "words": "The following is one of the famous letters"
+    },
+    {
+     "line": 4404,
+     "words": "In the Name of Jesus Christ crucified"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "At least one letter carries an older heading, not Catherine's, telling what came of it. Scudder prints it before the letter to the captain John.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4080,
+     "words": "Which letter is one of credentials"
+    },
+    {
+     "line": 4088,
+     "words": "So runs the old heading to this letter"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Scudder's introduction is her own interpretation. She rejects the claim that Catherine, born later, would have been a Protestant, and thinks history has rejected Catherine's dream of unity under one head.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1068,
+     "words": "It has been claimed that Catherine"
+    },
+    {
+     "line": 1070,
+     "words": "but  the  view  hardly  commends  itself"
+    },
+    {
+     "line": 1132,
+     "words": "History, as some of us think, has rejected"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Scudder calls Raimondo of Capua Catherine's confessor and biographer. Catherine sent him with her letter to the captain John, and wrote to him about her own experiences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1316,
+     "words": "meets at this time Fra Raimondo of Capua"
+    },
+    {
+     "line": 1033,
+     "words": "Confessor, with which this selection closes"
+    },
+    {
+     "line": 4158,
+     "words": "Raimondo,  who  brings  you  this  letter"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "In her last letter here, Catherine asks Raimondo and others to gather up 'the book' and any writing of hers they find, and to do with them what honours God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13089,
+     "words": "gather  together  in  your  hands  the  book,  and  any  writing  of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "letter headings and editorial introductions read for the chosen letters, and the front matter, lines 475-1400; places differ letter by letter"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "To Gregory XI: self-love and the shepherd who will not correct",
+   "ref": "First letter to Gregory XI",
+   "lines": [
+    4671,
+    4886
+   ],
+   "anchor": {
+    "line": 4726,
+    "words": "Oh me, oh me, sweetest \"  Babbo \" mine"
+   },
+   "speaker": "Catherine, writing to Pope Gregory XI",
+   "questions": [
+    "C6.S8",
+    "C6.S2"
+   ],
+   "establishes": "Catherine tells the Pope that a shepherd who loves himself leaves sins uncorrected. She urges good appointments, the return to Rome, a crusade and peace with the rebels.",
+   "limit": "One laywoman's appeal to one pope. Scudder dates it 1375; her introduction before it is not Catherine's."
+  },
+  {
+   "id": "p2",
+   "label": "To Gregory XI at Avignon: come, and do not be afraid",
+   "ref": "Letter to Gregory XI written at Avignon",
+   "lines": [
+    6424,
+    6476
+   ],
+   "anchor": {
+    "line": 6429,
+    "words": "with desire to see you free from any servile"
+   },
+   "speaker": "Catherine, writing to Gregory XI",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "She urges the Pope to return despite warnings that he will die, to decide for himself as Christ's vicar, and to fear no one.",
+   "limit": "Her counsel to one pope at one moment. That it was written at Avignon rests on the editor's introduction."
+  },
+  {
+   "id": "p3",
+   "label": "To Florence's Eight of War: humble yourselves to the Pope",
+   "ref": "Letter to the Eight of War",
+   "lines": [
+    6714,
+    6800
+   ],
+   "anchor": {
+    "line": 6738,
+    "words": "you have imposed a tax upon the clergy"
+   },
+   "speaker": "Catherine, writing to Florence's war magistrates",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Writing from Avignon, she calls the magistrates to humility toward the Pope, objects to a reported tax on the clergy, and says the Pope heard her graciously and showed a love of peace.",
+   "limit": "Her own account of a negotiation. The tax is something she has heard: 'if it is true what is said'.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "To Urban VI: justice with mercy, and a reformed clergy",
+   "ref": "First letter to Urban VI in this selection",
+   "lines": [
+    9190,
+    9383
+   ],
+   "anchor": {
+    "line": 9297,
+    "words": "Oh me, sweet my Babbo, bring us a remedy"
+   },
+   "speaker": "Catherine, writing to Pope Urban VI",
+   "questions": [
+    "C6.S8",
+    "C6.S2"
+   ],
+   "establishes": "She asks Urban to join justice with mercy, to correct simony and vice among clergy, to appoint holy cardinals and to take back the rebels gently.",
+   "limit": "Her view of the clergy in one urgent letter; it is a reformer's complaint, not a measure of how widespread the faults were."
+  },
+  {
+   "id": "p5",
+   "label": "To a religious man troubled by her fasting",
+   "ref": "Letter to a religious man in Florence",
+   "lines": [
+    3252,
+    3313
+   ],
+   "anchor": {
+    "line": 3265,
+    "words": "concerning my behaviour about"
+   },
+   "speaker": "Catherine, answering a religious man in Florence",
+   "questions": [
+    "C8.S5",
+    "C13.S1",
+    "C8.S1"
+   ],
+   "establishes": "She answers that she too fears being deceived by the devil, says she forces herself to eat once or twice daily, and asks for his prayers and any remedy.",
+   "limit": "Her own account of her eating, written to a doubter. It does not give medical facts or the critic's letter."
+  },
+  {
+   "id": "p6",
+   "label": "To Raimondo: she attends a condemned man to the block",
+   "ref": "Letter to Raimondo of Capua on an execution",
+   "lines": [
+    4404,
+    4561
+   ],
+   "anchor": {
+    "line": 4460,
+    "words": "him whom you know"
+   },
+   "speaker": "Catherine, writing to Raimondo of Capua",
+   "questions": [],
+   "establishes": "She tells how she visited a condemned man, brought him to confession and Communion, waited at the place of execution and received his head, then describes a vision of his reception.",
+   "limit": "Her own intense account. The man's name, Niccolo Tuldo, and his offence come from Scudder's introduction, not from the letter."
+  },
+  {
+   "id": "p7",
+   "label": "To the captain John: stop fighting Christians, join the crusade",
+   "ref": "Letter to Messer John, soldier of fortune",
+   "lines": [
+    4113,
+    4164
+   ],
+   "anchor": {
+    "line": 4130,
+    "words": "so that you may be Christ's company"
+   },
+   "speaker": "Catherine, writing to a mercenary captain",
+   "questions": [
+    "C9.S4",
+    "C11.S4"
+   ],
+   "establishes": "She asks him to leave the devil's pay, stop making war on Christians and march in the crusade ordered against those she calls 'infidel dogs' holding the holy places.",
+   "limit": "Her support for one crusade, in harsh language for the non-Christians holding the Holy Place. Scudder identifies the captain as John Hawkwood."
+  },
+  {
+   "id": "p8",
+   "label": "To Raimondo, in her last months: visions, demons, offering for the Church",
+   "ref": "Letter to Master Raimondo of Capua",
+   "lines": [
+    12884,
+    13127
+   ],
+   "anchor": {
+    "line": 13027,
+    "words": "my life is"
+   },
+   "speaker": "Catherine, writing to Raimondo of Capua",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "She describes seeming to leave her body, attacks of demons, going daily to St Peter's while taking neither food nor water, and offering her life for the Church.",
+   "limit": "Her own report of inner experience while gravely ill; it shows how she understood it."
+  }
+ ]
+}

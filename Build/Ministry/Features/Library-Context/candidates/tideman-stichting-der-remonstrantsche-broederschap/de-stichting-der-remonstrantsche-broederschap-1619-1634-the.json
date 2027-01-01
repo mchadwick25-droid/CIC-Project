@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "work_key": "tideman-stichting-der-remonstrantsche-broederschap/de-stichting-der-remonstrantsche-broederschap-1619-1634-the",
+ "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt",
+ "title": "The founding of the Remonstrant Brotherhood, 1619-1634 (Tideman, with the records)",
+ "row_ids": [
+  "tideman_stichting-der-remonstrantsche-broederschap-nld_1871--de-stichting-der-remonstrantsche-broederschap-1619-1634-the-2",
+  "tideman_stichting-der-remonstrantsche-broederschap-nld_1871--de-stichting-der-remonstrantsche-broederschap-1619-1634-the"
+ ],
+ "work_lines": [
+  122,
+  46145
+ ],
+ "in_brief": "Joannes Tideman's 1871-1872 Dutch history of how the banished Remonstrant ministers founded their Brotherhood between 1619 and 1634, printing many of their records. The documents speak for their makers; Tideman writes as a later sympathiser. The scan has many errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Joannes Tideman, styled professor on the title page, narrates the Brotherhood's founding and prints records inside his account. The quoted records and his own prose are by different hands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "Hoogleeraar JOANNES TIDEMAN."
+    },
+    {
+     "line": 282,
+     "words": "mijne hoofdbron zijn. En het mededeelen van de"
+    },
+    {
+     "line": 1583,
+     "words": "Wij laten ze hier naar de Sta ten-uitgave in haar"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The first part was published at Amsterdam in 1871 and the second, on 1624 to 1634, in 1872.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1871 (eerste deel) and 1872 (tweede deel)"
+    },
+    {
+     "line": 149,
+     "words": "AMSTERDAM, Y. R"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A history with documents: Tideman says his main sources are the acts of the constituting assemblies and of the directors, and official letters, the chief of which he prints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "eieele bescheiden , d. i. de Handelingen van de"
+    },
+    {
+     "line": 282,
+     "words": "mijne hoofdbron zijn. En het mededeelen van de"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Tideman says Brandt's detailed history stops in 1623, so part of the Brotherhood's fifteen years of founding, 1619 to 1634, had stayed fairly unknown.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 203,
+     "words": "vrij onbekend. Gelijk men weet, gaat het verhaal van"
+    },
+    {
+     "line": 210,
+     "words": "1619 — 1634. Maar omdat Brandt van dat eerste tijdperk"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Tideman writes only of how the Brotherhood was founded. He admires the Remonstrants' struggle and says we must disapprove of the opposition, though it too may have rested on convictions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "zaakt door een tegenstand , dien wij hebben af te keuren"
+    },
+    {
+     "line": 269,
+     "words": "Ik voor mij dacht bij het ondernemen van dit mijn werk"
+    },
+    {
+     "line": 173,
+     "words": "ook deze kan zijn grond gehad hebben in overtuigingen"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Tideman writes for readers who may not all know his sources, and gives short titles a key on that account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "niet voor alle lezers evenzeer zijn zullen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The narrative is in nineteenth-century Dutch. Many documents keep seventeenth-century Dutch spelling, with some Latin titles and passages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1590,
+     "words": "Alsü eenige Kercken-dienaers, Ouderlinghen ende"
+    },
+    {
+     "line": 8381,
+     "words": "Confessio sive declaratio sententise pastorum eorum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held file is a Google scan of one Harvard copy, both parts together, published by Y. Rogge at Amsterdam. Scan errors are frequent and were not corrected.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Amsterdam: Y. Rogge"
+    },
+    {
+     "line": 7,
+     "words": "a Google Books scan of the Harvard University copy"
+    },
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "For the Rotterdam agreement of March 1619 Tideman follows the States' printing. He calls it more exact, even in single words, than the Remonstrants' own, which he thinks Grevinkhoven probably issued.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1555,
+     "words": "waarschijnlijk door Grevinkhoven uitgegeven"
+    },
+    {
+     "line": 1563,
+     "words": "zij ook van wege de Staten"
+    },
+    {
+     "line": 1583,
+     "words": "Wij laten ze hier naar de Sta ten-uitgave in haar"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Tideman says he did not use all the newly catalogued Rotterdam manuscripts, given his age, and leaves much for later writers to fill in and correct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "bepaaldelijk kiezen moest tusschen twee"
+    },
+    {
+     "line": 321,
+     "words": "voorbij was. Ik koos dus het laatste"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Tideman sets his work apart from a continuation of G. Brandt's History of the Reformation, on which he still leans for the years to 1623.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "Ik voor mij dacht bij het ondernemen van dit mijn werk"
+    },
+    {
+     "line": 298,
+     "words": "meer naar Brandt kon verwijzen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Who called the Rotterdam assembly of 1619 is unknown to Tideman; he judges it very likely that Grevinkhoven was largely behind it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1432,
+     "words": "Maar van wie die aanschrijving is uitgegaan weten"
+    },
+    {
+     "line": 1498,
+     "words": "er voor mij nauwelijks twijfel overig of deze zaak is voor een"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Tideman does not always keep the old spelling: the letter of 17 March 1623 is quoted in nineteenth-century spelling with breaks marked by dashes. Spelling alone does not separate document from narrator.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13331,
+     "words": "Daar lezen wij : wie zou"
+    },
+    {
+     "line": 13333,
+     "words": "zoo verre zou verloopen"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages (lines 122-160, 20118-20160) and preface (lines 165-420) for where Tideman wrote; the title pages give Amsterdam only as the place of publication"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rotterdam 1619: the grievances and the resolve to meet",
+   "ref": "Part 1, Act of Rotterdam, 5 March 1619, preamble",
+   "lines": [
+    1587,
+    1723
+   ],
+   "anchor": {
+    "line": 1651,
+    "words": "Conscientie ende onses Vaderlandts"
+   },
+   "speaker": "Remonstrant ministers, elders and deacons who met at Rotterdam",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "They charge the Contra-Remonstrants with pressing their view and formularies, urging magistrates to punish those judged heretics, forming separate churches and removing Remonstrant ministers, and distrust the Synod of Dordrecht as made up of opponents.",
+   "limit": "One side's charges, drawn up while the synod sat. The same text was printed by the States against its makers."
+  },
+  {
+   "id": "p2",
+   "label": "Rotterdam 1619: Scripture alone, predestination, conscience",
+   "ref": "Part 1, Act of Rotterdam, articles I to VII and conditions I to VIII",
+   "lines": [
+    1725,
+    1912
+   ],
+   "anchor": {
+    "line": 1728,
+    "words": "gheen ander regel noch"
+   },
+   "speaker": "Remonstrant ministers, elders and deacons who met at Rotterdam",
+   "questions": [
+    "C5.S1d",
+    "C4.S3",
+    "C9.S5"
+   ],
+   "establishes": "Scripture is the only rule; human writings stay examinable; the synod is no fit judge; return requires condemning absolute predestination and magistrates forcing faith, though disorder may be curbed.",
+   "limit": "A party's terms of 1619, not the later Confession. The scan garbles some words."
+  },
+  {
+   "id": "p3",
+   "label": "The Court of Holland banishes ministers of the Rotterdam meeting",
+   "ref": "Part 1, sentence and resolution of 19 July 1619",
+   "lines": [
+    2100,
+    2199
+   ],
+   "anchor": {
+    "line": 2147,
+    "words": "desen in den Name ende van wegen de Hooghe"
+   },
+   "speaker": "The Court of Holland, then the States General",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The Court calls the Rotterdam articles a harmful plot against public peace and orders seven ministers led out of Holland, Zeeland, Friesland and Utrecht. The States General widen this to all the United Netherlands.",
+   "limit": "The hostile authorities' ruling and their own account of the meeting. Others the sentence names as present are not among the seven banished."
+  },
+  {
+   "id": "p4",
+   "label": "Uytenbogaert urges the Waalwijk brethren to meet",
+   "ref": "Part 1, letter of 21 July 1619",
+   "lines": [
+    4627,
+    4737
+   ],
+   "anchor": {
+    "line": 4703,
+    "words": "niettegenstaende t'generale placaet"
+   },
+   "speaker": "Johannes Uytenbogaert, writing with a colleague to the Remonstrants at Waalwijk",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He proposes a meeting soon, by all or by deputies, warns that travel is dangerous for him, and asks whether congregations should still be served with God's word despite the general placard; he judges yes.",
+   "limit": "One leader's proposals, put forward for the brethren's judgement. This letter does not show what they decided."
+  },
+  {
+   "id": "p5",
+   "label": "Antwerp 1619: confession, Lutherans, petitions, schools",
+   "ref": "Part 1, Acts of the Antwerp assembly, articles 12 to 17",
+   "lines": [
+    5308,
+    5420
+   ],
+   "anchor": {
+    "line": 5342,
+    "words": "Kielliub gecomm. om soodanige"
+   },
+   "speaker": "The assembly of banished Remonstrant ministers",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "They set up a directing college at Antwerp, commission a confession, keep their churches apart from the Lutherans without giving offence, delay a new petition, and tell ministers to warn parents off Calvinist schoolmasters.",
+   "limit": "Resolutions of exiles; how far they were carried out is not shown here."
+  },
+  {
+   "id": "p6",
+   "label": "Adopting and publishing the Confession",
+   "ref": "Part 1, on the Confession of 1620 to 1621",
+   "lines": [
+    8252,
+    8445
+   ],
+   "anchor": {
+    "line": 8383,
+    "words": "articulis religionis christianae"
+   },
+   "speaker": "Tideman, quoting the assembly's resolutions",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Objections from some Remonstrants are noted; the assembly approves the Latin confession in its members' names, seeks a Dutch translation and the approval of brethren still in the country.",
+   "limit": "Tideman's account with quoted acts; the men present were not all the Remonstrants."
+  },
+  {
+   "id": "p7",
+   "label": "After the 1623 plot: violence rejected",
+   "ref": "Part 1, letter of 17 March 1623",
+   "lines": [
+    13326,
+    13418
+   ],
+   "anchor": {
+    "line": 13333,
+    "words": "is dat Christus"
+   },
+   "speaker": "Uytenbogaert and Episcopius to v. d. Borre, within Tideman's narrative",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "They are appalled that one said to be theirs took part, look for no earthly deliverance or a lawful one only, and expect the whole body to be blamed though innocent.",
+   "limit": "Their private letter within Tideman's frame, given in modern Dutch with breaks marked by dashes. The claim of innocence is their own."
+  },
+  {
+   "id": "p8",
+   "label": "Setting up settled ministry, 1632",
+   "ref": "Part 2, introduction of the fixed service",
+   "lines": [
+    33711,
+    33823
+   ],
+   "anchor": {
+    "line": 33729,
+    "words": "vingen gecommitteerden hun bezwaarlijk werk aan"
+   },
+   "speaker": "Tideman, reporting the commissioners' notes",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "From February 1632 commissioners work to settle ministers with congregations. They hear members' wishes, such as Nieuwkoop's to keep its minister, and local troubles, such as Langerack's with the bailiff of Gouda.",
+   "limit": "Tideman's selection from brief notes of negotiations, not the whole record."
+  }
+ ]
+}

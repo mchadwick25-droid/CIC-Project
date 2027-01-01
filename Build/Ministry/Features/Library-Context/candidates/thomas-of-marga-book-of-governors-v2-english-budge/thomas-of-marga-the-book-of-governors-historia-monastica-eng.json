@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-of-marga-book-of-governors-v2-english-budge/thomas-of-marga-the-book-of-governors-historia-monastica-eng",
+ "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+ "title": "Thomas of Marga, The Book of Governors (a history of the monks of Beth 'Abhe), in English",
+ "row_ids": [
+  "thomas-of-marga_book-of-governors-v2-english_budge1893--book-of-governors--voice",
+  "thomas-of-marga_book-of-governors-v2-english_budge1893--book-of-governors"
+ ],
+ "work_lines": [
+  154,
+  30201
+ ],
+ "in_brief": "A ninth-century history, in Syriac, of the holy men of the monastery of Beth 'Abhe, by the monk and later bishop Thomas of Marga. It draws on spoken and written accounts, praises its subjects and reports many wonders. This is Budge's 1893 English translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book's heading names Mar Thomas, bishop of Marga, as the one who composed these histories of the holy men of the monastery of Beth 'Abhe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "were composed by the pious Mar Thomas"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Budge says Thomas entered Beth 'Abhe in 832, served as secretary to the patriarch Abraham from 837, and was later made bishop of Marga and then metropolitan of Beth Garmai.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "A. H. = 832 A. D., the year in which Sabhr-Ish6' II"
+    },
+    {
+     "line": 188,
+     "words": "222 == 837 A. D. he acted as secretary"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Budge's title page places Thomas, as bishop of Marga, in A.D. 840. Thomas recalls the time 'when I was secretary to Mar Abraham', so he wrote that passage after 837, by Budge's dating.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "BISHOP OF MARGA A. D. 840"
+    },
+    {
+     "line": 20163,
+     "words": "of San a^ when I was secretary"
+    },
+    {
+     "line": 188,
+     "words": "222 == 837 A. D. he acted as secretary"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Thomas says a brother, 'Abhd-Isho', urged him for years, by voice and by letter, to write down the unwritten histories so that they would not be forgotten; he at first refused.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 815,
+     "words": "that their unwritten histories"
+    },
+    {
+     "line": 834,
+     "words": "sometimes by many-lined epistles which thou"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The first book addresses 'Abhd-Isho'. The third book's preface addresses Mar Hasan, a young nobleman, who asked for the history of the bishop Maran-'ammeh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12760,
+     "words": "O most noble Mar Has"
+    },
+    {
+     "line": 12818,
+     "words": "I will write"
+    },
+    {
+     "line": 810,
+     "words": "brother ' Abhd-lsh6^ thy mind was filled"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Lives and stories of holy men, in books and numbered chapters, with a homily in verse on Maran-'ammeh. A closing line ends five books; a sixth follows on Cyprian and Gabriel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "THE EXCELLENT HISTORIES AND STORIES CONCERNING THE"
+    },
+    {
+     "line": 25228,
+     "words": "Here endeth the history of the holy men who lived"
+    },
+    {
+     "line": 15386,
+     "words": "A METRICAL HOMILY* ALSO UPON THE HOLY MARAN"
+    },
+    {
+     "line": 25245,
+     "words": "Here end the five Books"
+    },
+    {
+     "line": 25257,
+     "words": "THE HISTORIES OF RABBAN CYPRIAN AND OF RABBAN GABRIEL"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Thomas says he drew on spoken accounts from venerable men and on written histories and traditions of others, adding matters that earlier compilers had left out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 970,
+     "words": "concerning them, formed of the matters omitted by"
+    },
+    {
+     "line": 1070,
+     "words": "the living speech, and from the written state"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A monk of long standing at Beth 'Abhe, Thomas writes at the brethren's command to praise its holy men, and asks readers to accept the unseen wonders in faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 964,
+     "words": "by the holy brethren"
+    },
+    {
+     "line": 1051,
+     "words": "must accept the saying concerning them in faith"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He writes as a member of his own church: Babhai of Izla is praised for arguing against heresies, and Sahdona is described as turning aside from the orthodox faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4183,
+     "words": "arguing against heresies"
+    },
+    {
+     "line": 5695,
+     "words": "OF HOW SAHDONA [fOOLISHLY] TURNED ASIDE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work was written in Syriac; the title page says Budge edited it from Syriac manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "EDITED FROM SYRIAC MANUSCRIPTS IN THE BRITISH"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Budge says his edition rests on Syriac manuscripts in the British Museum and other libraries; his footnotes report variant readings among them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "EDITED FROM SYRIAC MANUSCRIPTS IN THE BRITISH"
+    },
+    {
+     "line": 98,
+     "words": "MUSEUM AND OTHER LIBRARIES"
+    },
+    {
+     "line": 2790,
+     "words": "All the MSS. have"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is volume II of Budge's 1893 edition, the English translation, held as uncorrected scan text. Long footnotes run between the pages of the translation, and their Syriac and Arabic is badly garbled.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "THE ENGLISH TRANSLATION."
+    },
+    {
+     "line": 11,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In Book II, Budge inserts letters of the catholicus Isho'-yahbh, in Syriac, about Sahdona and a dispute in Persia and Qatar. They are not Thomas's narrative and are unreadable here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5838,
+     "words": "of Marga, it has been thought proper to give the full texts"
+    },
+    {
+     "line": 5876,
+     "words": "LETTERS OF MAR ISH"
+    },
+    {
+     "line": 6816,
+     "words": "The full text of these letters is given at the end"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Thomas says he learned from the patriarch Timothy's letters that David, from this monastery, became metropolitan of Beth Sinaye (Budge: China). David's disciple Peter was later bishop in Yemen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20159,
+     "words": "was elected to be Metropolitan of Beth Sinaye"
+    },
+    {
+     "line": 20160,
+     "words": "learned concerning this man from the Epistles"
+    },
+    {
+     "line": 20163,
+     "words": "of San a^ when I was secretary"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, Book I chapters 1-2 (lines 740-1143), Book III preface (lines 12758-12858) and closing colophon (lines 30170-30201)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how the author wrote",
+   "ref": "Book I, chapter 2",
+   "lines": [
+    890,
+    1143
+   ],
+   "anchor": {
+    "line": 1067,
+    "words": "men which my narrative recounts are not vain imagin"
+   },
+   "speaker": "Thomas",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Thomas states his sources, his promise not to repeat untrue things, and his plan to set each story apart in numbered chapters.",
+   "limit": "His own claim about his method, in a work that also asks for faith in miracles; it does not test the sources."
+  },
+  {
+   "id": "p2",
+   "label": "Abraham founds the monastic life on Mount Izla",
+   "ref": "Book I, chapter 4",
+   "lines": [
+    1618,
+    1880
+   ],
+   "anchor": {
+    "line": 1755,
+    "words": "and dwelt in a secret"
+   },
+   "speaker": "Thomas, citing earlier writers",
+   "questions": [],
+   "establishes": "Tells how Abraham took up the ascetic life in the desert of Scete, settled on Mount Izla near Nisibis, drew disciples who founded monasteries, and gave them a crown-shaped tonsure.",
+   "limit": "Written long after the events, resting on earlier histories Thomas names; the page's footnotes are Budge's, not Thomas's."
+  },
+  {
+   "id": "p3",
+   "label": "Monks rebuke their head for expelling Jacob",
+   "ref": "Book I, chapters 12-13",
+   "lines": [
+    2633,
+    2882
+   ],
+   "anchor": {
+    "line": 2770,
+    "words": "monastery and strove with him, saying"
+   },
+   "speaker": "Thomas, with a speech by the monks of Izla to Babhai",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Jacob is banished on suspicion of sheltering wrongdoers; the monks rebuke Babhai, threaten to leave, and argue from Scripture that sinners should be corrected with mercy.",
+   "limit": "A story sympathetic to Jacob of Beth 'Abhe, told by a monk of that house; the monks' speech is reported long after."
+  },
+  {
+   "id": "p4",
+   "label": "Rabban Babhai restores and founds village schools",
+   "ref": "Book III, chapters 1-2 (on Babhai)",
+   "lines": [
+    12859,
+    13330
+   ],
+   "anchor": {
+    "line": 13292,
+    "words": "the instruction [of children] in divine things their care"
+   },
+   "speaker": "Thomas",
+   "questions": [
+    "C12.S3",
+    "C7.S4"
+   ],
+   "establishes": "Shows a teacher founding and restoring schools in Marga, bringing order to church singing, and believers giving property and funds to maintain the schools.",
+   "limit": "An admiring account. The totals of sixty teachers and sixty schools are what 'some say', and 'of children' in the line on teaching is the translator's addition."
+  },
+  {
+   "id": "p5",
+   "label": "A famine, alms for orphans, and thieves",
+   "ref": "Book III, chapter 9",
+   "lines": [
+    14959,
+    15175
+   ],
+   "anchor": {
+    "line": 15037,
+    "words": "wherewith he might feed the orphans and poor people"
+   },
+   "speaker": "Thomas",
+   "questions": [
+    "C10.S4",
+    "C13.S3"
+   ],
+   "establishes": "In a drought the old bishop Maran-'ammeh begs money from believers to feed orphans and widows; a wonder stops thieves, and he then gives them alms too.",
+   "limit": "A miracle story about one bishop, told to praise him."
+  },
+  {
+   "id": "p6",
+   "label": "Sending monks as bishops to Gilan and Dailom",
+   "ref": "Book V, chapter 7",
+   "lines": [
+    21895,
+    22159
+   ],
+   "anchor": {
+    "line": 21971,
+    "words": "the grace of Christ, many nations have been converted"
+   },
+   "speaker": "Thomas, quoting letters between a metropolitan and the catholicus",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Two monks go as metropolitans to Gilan and Dailom. The catholicus Timothy lets them ordain the first further bishop with the Gospel book standing in for the third bishop.",
+   "limit": "The letters are quoted by Thomas, who says he read them; the success claimed is the missionaries' and Thomas's own report."
+  },
+  {
+   "id": "p7",
+   "label": "A bishop kept as a camel herd by Arabs",
+   "ref": "Book II, chapter 41",
+   "lines": [
+    12179,
+    12532
+   ],
+   "anchor": {
+    "line": 12306,
+    "words": "cation and entreaty to God. And those Arabs who"
+   },
+   "speaker": "Thomas, with the captive bishop's own story as told in it",
+   "questions": [],
+   "establishes": "A bishop taken captive by desert Arabs when he went out to pray for rain has herded camels for forty years, and still keeps the church's festival services alone.",
+   "limit": "A story shaped to edify, told within that of Bishop Maran-zekha. The text places his see in Egypt, which the editor doubts."
+  }
+ ]
+}

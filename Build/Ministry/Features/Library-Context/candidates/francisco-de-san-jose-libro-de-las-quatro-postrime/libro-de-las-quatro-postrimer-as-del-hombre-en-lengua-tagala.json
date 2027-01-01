@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "francisco-de-san-jose-libro-de-las-quatro-postrime/libro-de-las-quatro-postrimer-as-del-hombre-en-lengua-tagala",
+ "file": "francisco-de-san-jose_libro-de-las-quatro-postrimerias-tgl_manila1734.txt",
+ "title": "Book of the Four Last Things, in Tagalog (Francisco de San José; 1734 printing)",
+ "row_ids": [
+  "francisco-de-san-jose_libro-de-las-quatro-postrimerias-tgl_manila1734--libro-de-las-quatro-postrimerias-del-hombre-en-lengua-tagala",
+  "francisco-de-san-jose_libro-de-las-quatro-postrimerias-tgl_manila1734--libro-de-las-quatro-postrimerias-del-hombre-en-lengua-tagala-2"
+ ],
+ "work_lines": [
+  48,
+  10555
+ ],
+ "in_brief": "A Dominican preacher's Tagalog devotional book on death, judgement, hell and glory, with a Spanish letter to fellow ministers and closing Tagalog verses. This copy was printed at Manila in 1734. The scan is badly damaged, so wording needs checking against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says it was composed by Fray Francisco de San José, preacher general of the Dominican province of the Holy Rosary in the Philippines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "COMPVESTO POR EL PADRB"
+    },
+    {
+     "line": 60,
+     "words": "Fray Francilco de San lofeph Predicador"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Edwin Wolf, writing in 1947, says Francisco de San José is more often called Blancas de San José, who came to the Philippines in 1595.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 394,
+     "words": "As for Francisco de San Joseph, or Blancas de San José as he is more",
+     "file": "doctrina-christiana_manila-1593-tgl-spa_wolf1947.txt"
+    },
+    {
+     "line": 454,
+     "words": "Blancas de San José, [21] as we have noted, came to the Philippines in",
+     "file": "doctrina-christiana_manila-1593-tgl-spa_wolf1947.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "This printing is dated 1734.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76,
+     "words": "Correa de Cafiro ajig de s734"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The chronicler Aduarte lists a book on the four last things among Blancas's printed works. If it is this one, it was written well before 1734.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "printed these books. . . . He [Blancas de San José] printed",
+     "file": "doctrina-christiana_manila-1593-tgl-spa_wolf1947.txt"
+    },
+    {
+     "line": 447,
+     "words": "Christian life, a book on the four last things, another on the",
+     "file": "doctrina-christiana_manila-1593-tgl-spa_wolf1947.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "It was printed with licence at Manila, at the College and University of Santo Tomás, by Gerónimo Correa de Castro.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "Coa lizencia en Manila"
+    },
+    {
+     "line": 76,
+     "words": "Correa de Cafiro ajig de s734"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "A Spanish letter offers the little work to the fathers who are ministers of the Gospel, to help the people's salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "A los Padres Miniftros"
+    },
+    {
+     "line": 236,
+     "words": "gelio de lefu Chrifto, efta ebrita por mus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Tagalog text speaks directly to its reader, calling him \"capatid cong Christiano\", my Christian brother. One chapter is marked as addressed to men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1429,
+     "words": "Y aba, capatid Cong Chriftis"
+    },
+    {
+     "line": 1428,
+     "words": "applicada 4los Varones"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The letter reports that the friars now have full printing, so they can teach in writing as well as by preaching, in Spanish letters or Tagalog characters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "imorefsion entera,"
+    },
+    {
+     "line": 198,
+     "words": "lino tambitn por efcrito"
+    },
+    {
+     "line": 199,
+     "words": "ora ea characteres Efpaholes, para los que"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The writer says he had larger and more worked pieces ready before this one, including a full confession manual and sermons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "Otras obras mayores, y mas trabajadas te"
+    },
+    {
+     "line": 207,
+     "words": "fellonatio copiolo, Sermones, Reglas de"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "It is a devotional book in four parts on death, judgement, hell and glory, followed by verses on the same themes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 657,
+     "words": "QVE ES LA MVERTE"
+    },
+    {
+     "line": 4464,
+     "words": "que es el Juicto"
+    },
+    {
+     "line": 6565,
+     "words": "DELA TERGERA POSTRIME"
+    },
+    {
+     "line": 8289,
+     "words": "que es la gloria"
+    },
+    {
+     "line": 10113,
+     "words": "Coplas a fu modo,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It gives a Dominican friar's preaching to Tagalog Christians, urging them to think on their end; it does not record their own views.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "Fray Francilco de San lofeph Predicador"
+    },
+    {
+     "line": 1429,
+     "words": "Y aba, capatid Cong Chriftis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in Tagalog in Spanish letters, with a Spanish letter to ministers and Spanish headings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "EN LENGVA TAGALA,YLETRA"
+    },
+    {
+     "line": 177,
+     "words": "A los Padres Miniftros"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is uncorrected machine reading of a Newberry Library copy from the Ayer collection, with the long s often read as f.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "usable OCR of the Tagalog with the long s read as f"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Many pages are badly garbled, and the opening leaves seem out of order: the letter's close stands before its beginning. Do not quote or translate without the page images and a reader of old Tagalog.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "no OCR error corrected, nothing retyped"
+    },
+    {
+     "line": 183,
+     "words": "pai agv R.S. de como Ya teneMgs por"
+    },
+    {
+     "line": 114,
+     "words": "El Efpiritw Santo (2a fiempre con V,R.S"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The letter treats full printing as something the friars now have, and calls this book a sample of the new printing. That fits a first edition well before 1734.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "imorefsion entera,"
+    },
+    {
+     "line": 237,
+     "words": "eftra como digo de la nueva hinpreision"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The writer's letter to fellow ministers",
+   "ref": "Spanish letter before the first part",
+   "lines": [
+    177,
+    270
+   ],
+   "anchor": {
+    "line": 198,
+    "words": "lino tambitn por efcrito"
+   },
+   "speaker": "The author, writing in Spanish to ministers of the Gospel",
+   "questions": [],
+   "establishes": "Writing can now add to preaching, in Spanish or Tagalog characters; the writer offers this small book as help for the people's salvation.",
+   "limit": "A friar's view of his mission. The scan is damaged, and what seems to be the letter's close stands earlier, at lines 105-122."
+  },
+  {
+   "id": "p2",
+   "label": "Remembering death as medicine for every sin",
+   "ref": "Opening exhortation",
+   "lines": [
+    279,
+    650
+   ],
+   "anchor": {
+    "line": 305,
+    "words": "cun ang pagaalala (@ cematas"
+   },
+   "speaker": "The preacher to his readers",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Urges readers to keep their last end in mind as a remedy against sins that rise from within the heart.",
+   "limit": "One preacher's exhortation. Badly scanned; follow the general argument only. Its first page stands earlier, at lines 126-157."
+  },
+  {
+   "id": "p3",
+   "label": "The conversion of Francisco de Borja",
+   "ref": "First part, on death",
+   "lines": [
+    1053,
+    1414
+   ],
+   "anchor": {
+    "line": 1054,
+    "words": "cel Padre Ftanc'fco de Borja de"
+   },
+   "speaker": "The preacher, retelling an example",
+   "questions": [],
+   "establishes": "Tells how Borja, escorting the dead Queen Isabel to Granada, looked on her changed body, resolved to leave worldly things, and later entered the Society of Jesus.",
+   "limit": "A story told to move hearers, about a Spanish noble; not a source for Borja's life or for Philippine events."
+  },
+  {
+   "id": "p4",
+   "label": "Judgement at each death and at the last day",
+   "ref": "Second part, opening",
+   "lines": [
+    4461,
+    4640
+   ],
+   "anchor": {
+    "line": 4472,
+    "words": "patia,ay ang paghohocom fa atia rang Fa."
+   },
+   "speaker": "The preacher to his readers",
+   "questions": [
+    "C3.S1",
+    "C3.S5"
+   ],
+   "establishes": "Christ judges each person at death, at once, and sends the guilty soul to purgatory or hell; he will judge everyone together on the last day, after raising them.",
+   "limit": "Only the opening of a long part, in damaged scan."
+  },
+  {
+   "id": "p5",
+   "label": "The fire of hell compared with earthly fire",
+   "ref": "Third part, on hell",
+   "lines": [
+    6565,
+    6830
+   ],
+   "anchor": {
+    "line": 6678,
+    "words": "lupa hindi apuy matotoo, cad di larawan"
+   },
+   "speaker": "The preacher to his readers",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Earthly fire is only a picture of hell's fire, which does not end; after the resurrection body and soul suffer together.",
+   "limit": "Vivid preaching meant to frighten; it shows how hell was preached, not how hearers responded."
+  },
+  {
+   "id": "p6",
+   "label": "A prayer: punish me here, not in hell",
+   "ref": "Third part, near its end",
+   "lines": [
+    8190,
+    8285
+   ],
+   "anchor": {
+    "line": 8263,
+    "words": "na aco fa lupa papagdalitain ino PanBi."
+   },
+   "speaker": "A prayer in the first person, put before readers",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "The speaker repeatedly refuses the pains of hell and asks God to make him suffer on earth instead.",
+   "limit": "A model prayer in a devotional book, not a record of anyone's own experience."
+  },
+  {
+   "id": "p7",
+   "label": "Heaven's glory is beyond describing",
+   "ref": "Fourth part, opening",
+   "lines": [
+    8287,
+    8470
+   ],
+   "anchor": {
+    "line": 8299,
+    "words": "BCit, at cun again tinta man ang tanang"
+   },
+   "speaker": "The preacher to his readers",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Even with the sky as paper, the waters as ink and all the angels as writers, heaven could not be fully told. Augustine learns the same from Jerome, newly dead.",
+   "limit": "A figure of speech and a retold legend opening a long part; it does not by itself set out what heaven is."
+  },
+  {
+   "id": "p8",
+   "label": "Verses to sing instead of harmful songs",
+   "ref": "Coplas, at the end",
+   "lines": [
+    10091,
+    10555
+   ],
+   "anchor": {
+    "line": 10119,
+    "words": "aTicionaile 3 cantar efias"
+   },
+   "speaker": "The author, in Spanish heading and Tagalog verse",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Offers verses on death, judgement, hell and glory for those fond of singing, to replace songs that harm their souls. The hell verses describe fire, hunger and beating without end.",
+   "limit": "Songs meant to replace popular ones; the heading does not place them in church worship. Not evidence that people sang them."
+  }
+ ]
+}

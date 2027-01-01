@@ -1,0 +1,9 @@
+{"file":"apess-william_son-of-the-forest_1829.txt","sha256":"7622726129839340a30b19675d5df4c226f42a789c8bbf780bb05c8a4e0bd48c","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":49863,"covered":0.718,"families":{"chapter":{"n":6,"missing":0,"resets":0,"quality":1.0,"clean":0.83,"median_words":2606,"ok":true}},"contents_lines":[]},"sections":[
+["chapter1",1,"CHAPTER I.",102,428,2299,0,"d97981f0fb32"],
+["chapter2",1,"CHAPTER II.",431,1821,9912,0,"6b07ee9b4453"],
+["chapter3",1,"CHAPTER III.",1823,2198,2606,0,"96c803fe650b"],
+["chapter4",1,"CHAPTER IV.",2201,2380,1253,0,"254356b4376d"],
+["chapter5",1,"CHAPTER V.",2383,2782,2857,0,"b2515405b3d3"],
+["chapter6",1,"CHAPTER VL",2785,5330,16872,0,"841a2b844051"],
+["appendix",1,"APPENDIX.",5333,7503,13721,5,"0df286f17815"]
+]}

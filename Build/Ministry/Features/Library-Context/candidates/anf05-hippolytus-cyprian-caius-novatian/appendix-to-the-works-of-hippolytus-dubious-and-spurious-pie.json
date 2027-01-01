@@ -1,0 +1,487 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/appendix-to-the-works-of-hippolytus-dubious-and-spurious-pie",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Dubious and spurious pieces printed under the name of Hippolytus",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--appendix-to-the-works-of-hippolytus-dubious-and-spurious"
+ ],
+ "work_lines": [
+  25323,
+  27357
+ ],
+ "in_brief": "An appendix of pieces carrying Hippolytus's name that the edition calls dubious or spurious. It holds a long discourse on the end of the world, lists of the apostles and of the seventy, and two sets of church canons. Harnack in 1904 dates the discourse a few centuries after Hippolytus.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The appendix holds a discourse on the end of the world, a list of the twelve apostles, a list of the seventy, and two sets of canons, one Ethiopian and one Alexandrian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25337,
+     "words": "by the most blessed Hippolytus"
+    },
+    {
+     "line": 26809,
+     "words": "Hippolytus on the Twelve Apostles"
+    },
+    {
+     "line": 26885,
+     "words": "The same Hippolytus on the Seventy"
+    },
+    {
+     "line": 27001,
+     "words": "Heads of the Canons of Abulide or Hippolytus"
+    },
+    {
+     "line": 27135,
+     "words": "Canons of the Church of Alexandria."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The edition gathers these under a heading that calls them dubious and spurious pieces, although they are attached to the name of Hippolytus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25328,
+     "words": "Appendix to the"
+    },
+    {
+     "line": 25330,
+     "words": "Containing Dubious and Spurious"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The discourse's authenticity is argued in the notes: Migne, as reported, finds one late-sounding title for Mary weak evidence against it; another note finds its mention of monks unfitting for Hippolytus.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25361,
+     "words": "Hippolytus. But, as Migne observes, if there were no other"
+    },
+    {
+     "line": 25560,
+     "words": "not agree with the age of Hippolytus."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The Alexandrian canons claim to be ordinances Hippolytus wrote, but the heading over them says they are wrongly ascribed to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27136,
+     "words": "scribed to Hippolytus"
+    },
+    {
+     "line": 27142,
+     "words": "which Hippolytus wrote, by whom the Church speaketh"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "A note on the list of the seventy calls it probably spurious but still ancient.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26892,
+     "words": "[Probably spurious, but yet antique.]"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The discourse means to tell its hearers about the end, the world's seduction by the devil and Christ's second coming, so that they will care for their souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25397,
+     "words": "For I shall unfold to you to-day a narration"
+    },
+    {
+     "line": 25689,
+     "words": "apostles, and from the Lord Himself, and yet will give no heed to the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The discourse speaks to hearers it calls beloved and friends of Christ. A note reports Fabricius's view that it seems to have been a sermon to the people.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25335,
+     "words": "This discourse seems to have been a homily addressed to the"
+    },
+    {
+     "line": 25406,
+     "words": "ye friends of Christ, shall I begin?"
+    },
+    {
+     "line": 25422,
+     "words": "You see, beloved"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The discourse expects an Antichrist from the tribe of Dan who will copy Christ, rule three and a half years, and persecute those who refuse him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25915,
+     "words": "so Antichrist shall be born of the tribe of Dan"
+    },
+    {
+     "line": 25924,
+     "words": "that deceiver seeks to make himself"
+    },
+    {
+     "line": 26141,
+     "words": "three years and a half"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Harnack, 1904, calls the thirty-eight Canons of Hippolytus, as they stand, an Egyptian church order with many rules later than Nicaea. He thinks it very likely that real rules of Hippolytus lie behind such collections.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 28355,
+     "words": "ist eine ägyptische Kirchenordnung"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 28357,
+     "words": "vornicänisch sein kann"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 28654,
+     "words": "machen es überaus wahrscheinlich"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A note says the list of the seventy is in a Baroccian manuscript and in two Coislin manuscripts with the list of the twelve. The text marks a gap after Cephas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26887,
+     "words": "In the Codex Baroccian. 206."
+    },
+    {
+     "line": 26976,
+     "words": "In the manuscript there is a lacuna here."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Notes printed with most of the Ethiopian headings point to places in the Apostolic Constitutions that treat the same matters. A few are marked as wanting there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27010,
+     "words": "He has also noted the passages in the Constitutions"
+    },
+    {
+     "line": 27014,
+     "words": "lib. vi. ch. 11, etc."
+    },
+    {
+     "line": 27047,
+     "words": "princes shall occupy in the temple. Wanting."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The notes to the discourse compare Greek words and readings from different manuscripts. What is held here is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25348,
+     "words": "Codex Baroccianus gives"
+    },
+    {
+     "line": 25478,
+     "words": "Manuscript E gives the better reading"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text of the discourse is uncertain in places: notes propose corrections, and at one passage about denying Christ a note says the Greek is in confusion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26240,
+     "words": "text is in confusion"
+    },
+    {
+     "line": 25587,
+     "words": "suggest some such correction"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some bracketed notes in this printing argue against later Roman Catholic practice; they are modern comment printed beside the ancient pieces.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26328,
+     "words": "Note this. The faithful are to have the Holy Scriptures"
+    },
+    {
+     "line": 27313,
+     "words": "for Mariolatry"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is the English of volume 5 of the Ante-Nicene Fathers, where the appendix follows the extant works and fragments of Hippolytus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "ANF05. Fathers of the Third Century: Hippolytus,"
+    },
+    {
+     "line": 25328,
+     "words": "Appendix to the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Harnack counts the discourse and the list of the twelve as spurious. He puts the discourse a few centuries after Hippolytus, built on his Antichrist treatise and on Ephraem.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14322,
+     "words": "notabelsten unechten Schriften Hippolyts"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14325,
+     "words": "ein paar Jahrhunderte nach Hippolyt"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14330,
+     "words": "undenkbar, daß bereits 100 Jahre vor"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year for any of the pieces: headings and notes, lines 25325-25366, 26885-26895, 27001-27012 and 27135-27140, and Harnack 1904, lines 14298-14336 and 28344-28698"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Signs of the end, inside the church too",
+   "ref": "chs. VI-VIII",
+   "lines": [
+    25476,
+    25615
+   ],
+   "anchor": {
+    "line": 25544,
+    "words": "The temples of God will be like houses"
+   },
+   "speaker": "The preacher of the discourse, under Hippolytus's name",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "He foretells broken families, cruel masters, overturned churches, false prophets, wolfish shepherds and hard-hearted rich, then disasters in nature, with warnings not to be deceived.",
+   "limit": "A prediction of the last days in a piece the edition calls doubtful. It is not a report of conditions in any known church."
+  },
+  {
+   "id": "p2",
+   "label": "How the Antichrist will copy Christ",
+   "ref": "chs. XVIII-XXI",
+   "lines": [
+    25839,
+    26007
+   ],
+   "anchor": {
+    "line": 25924,
+    "words": "that deceiver seeks to make himself"
+   },
+   "speaker": "The preacher of the discourse",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "The Antichrist comes from Dan and imitates Christ point by point; Enoch, Elias and John return to preach against him and are killed.",
+   "limit": "One writer's end-time scheme. It ties the deceiver closely to the Jews, a hostile strand a reader should notice."
+  },
+  {
+   "id": "p3",
+   "label": "The seal that means I deny",
+   "ref": "chs. XXVII-XXX",
+   "lines": [
+    26183,
+    26296
+   ],
+   "anchor": {
+    "line": 26257,
+    "words": "will be the seal, the tenor of which"
+   },
+   "speaker": "The preacher of the discourse",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Famine drives people to take the mark, which renounces God and baptism. Those who refuse are tortured, and those who overcome receive the higher honour.",
+   "limit": "A forecast, not an account of a real persecution, though it recalls earlier martyrs told to deny Christ."
+  },
+  {
+   "id": "p4",
+   "label": "The raising of all and the judge's throne",
+   "ref": "chs. XXXVI-XL",
+   "lines": [
+    26426,
+    26574
+   ],
+   "anchor": {
+    "line": 26525,
+    "words": "For both the righteous and the wicked shall be raised"
+   },
+   "speaker": "The preacher of the discourse",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S8"
+   ],
+   "establishes": "All are raised; rulers, priests, soldiers, tax collectors and cheats must answer; the righteous live eternally and the wicked are punished eternally.",
+   "limit": "Sermon imagery built from Scripture, in a doubtful work. It includes hard words about the Hebrew people."
+  },
+  {
+   "id": "p5",
+   "label": "Who is welcomed and who is sent away",
+   "ref": "chs. XLI-XLVIII",
+   "lines": [
+    26579,
+    26777
+   ],
+   "anchor": {
+    "line": 26768,
+    "words": "Then shall He make answer to them"
+   },
+   "speaker": "The preacher, speaking for Christ as judge",
+   "questions": [
+    "C3.S1",
+    "C4.S1",
+    "C10.S4"
+   ],
+   "establishes": "The welcomed cared for the poor, sick and prisoners and kept the faith. Some who were baptised, kept virginity and cast out demons are refused for lacking mercy.",
+   "limit": "An expansion of Matthew 25 as exhortation. It shows what this preacher urged, not how his hearers lived."
+  },
+  {
+   "id": "p6",
+   "label": "Where the apostles preached and died",
+   "ref": "On the Twelve Apostles",
+   "lines": [
+    26809,
+    26881
+   ],
+   "anchor": {
+    "line": 26814,
+    "words": "Peter preached the Gospel in Pontus"
+   },
+   "speaker": "An unnamed compiler, under Hippolytus's name",
+   "questions": [],
+   "establishes": "Short entries say where most of the apostles preached, how they died and where they were buried, with Matthias and Paul added.",
+   "limit": "Traditions of uncertain age in a piece classed as doubtful. A note here reports a different tradition about Bartholomew's death."
+  },
+  {
+   "id": "p7",
+   "label": "How a bishop is chosen",
+   "ref": "Alexandrian canons 1-2",
+   "lines": [
+    27140,
+    27173
+   ],
+   "anchor": {
+    "line": 27168,
+    "words": "Canon Second. Of bishops. A bishop should be"
+   },
+   "speaker": "A set of canons written in Hippolytus's name",
+   "questions": [
+    "C6.S1",
+    "C6.S5"
+   ],
+   "establishes": "The first canon confesses an equal Trinity, separates those who disagree and leaves them to God's judgement. The second requires election by all the people, who declare they want him, then pray.",
+   "limit": "The heading says wrongly ascribed to Hippolytus. Harnack, 1904, hears him in the first canon, but calls its equal-Trinity sentence a later addition. The rules state what should happen, at a date not given here.",
+   "read_with": "Harnack 1904, lines 28344-28477 (claim c9)"
+  },
+  {
+   "id": "p8",
+   "label": "Ethiopian canon headings on conduct",
+   "ref": "Heads of canons",
+   "lines": [
+    27000,
+    27131
+   ],
+   "anchor": {
+    "line": 27049,
+    "words": "That it is not meet for Christians to"
+   },
+   "speaker": "Headings used by Ethiopian Christians",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Thirty-eight headings on clergy, converts, forbidden work, arms, marriage, fasting, care of the sick, communion and daily prayer, including that Christians should not bear arms.",
+   "limit": "Titles only, with no rulings argued, and no date given with them. The Alexandrian set differs: its canon 14 lets a Christian become a soldier only by order.",
+   "read_with": "Alexandrian canons 13 and 14, lines 27197-27200"
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v4-no2-may-1923/catholicos-ambrose-of-georgia-memorandum-to-the-genoa-confer",
+ "file": "christian-east_v4-no2-may-1923.txt",
+ "title": "Catholicos Ambrose of Georgia's appeal to the Genoa Conference (1922)",
+ "row_ids": [
+  "christian-east_v4-no2-may-1923--catholicos-ambrose-of-georgia-memorandum-to-the-genoa"
+ ],
+ "work_lines": [
+  4203,
+  4346
+ ],
+ "in_brief": "The head of the Georgian Church appeals to the Genoa Conference against the occupation of his country. He tells its history, lists wrongs done to people and Church, and demands that Russian troops leave. It is one side's plea, held here in English.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The memorandum speaks in the name of Ambrose, Catholicos-Patriarch of All Georgia, and is signed with that title.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4206,
+     "words": "Conference of Genoa, Ambrose,"
+    },
+    {
+     "line": 4346,
+     "words": "AmBROSIOS, Catholscos-Patriarch of Georgia."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It addresses \"Civilised Humanity\" as represented at the Conference of Genoa and hopes that the conference will not pass over Georgia's claims.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4206,
+     "words": "O Civilised Humanity represented at the Conference of Genoa"
+    },
+    {
+     "line": 4337,
+     "words": "We are strong in the hope that the Very Honourable Conference"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "An account in The Christian East for October 1922 says Ambrose sent the letter to Genoa from occupied Tiflis on 7 February 1922.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v3-no3-october-1922.txt",
+     "line": 3780,
+     "words": "lessly addressed (February 7, 1922) from occupied Tiflis a letter to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says that Russia sent an army against independent Georgia and on 25 February 1921 imposed a humiliating yoke on it again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4261,
+     "words": "Against the frontiers of Georgia she hurled an invading and occupying army"
+    },
+    {
+     "line": 4262,
+     "words": "25th February, 1921, imposed anew"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a public appeal: a short national history, a list of wrongs, then two demands to the conference.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4298,
+     "words": "we cousider it our Archipastoral duty to proclaim"
+    },
+    {
+     "line": 4307,
+     "words": "therefore, demand"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Ambrose says that as the Church's representative he does not judge between forms of political life, yet he asks for troops to leave and for Georgia to order itself freely.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4301,
+     "words": "We, as representative of the Church of God, do not concern ourselves"
+    },
+    {
+     "line": 4331,
+     "words": "That it be made possible for the Georgian nation to organise its life freely"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer is a party to the quarrel: he calls himself Georgia's spiritual father and sole true shepherd, and disputes the invaders' claim to have liberated it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4266,
+     "words": "It is true that the invaders endeavour to prove"
+    },
+    {
+     "line": 4267,
+     "words": "we, her spiritual Father"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The memorandum is held here in English, printed in The Christian East for May 1923 under the heading \"The Bitter Cry of the Georgian Catholicos\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4203,
+     "words": "THE BITTER CRY OF THE GEORGIAN CATHOLICOS"
+    },
+    {
+     "line": 4211,
+     "words": "Even before the Christian era"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The journal's editorial in the same number points readers to this \"Bitter Cry\" on page 99 and reports that the Catholicos and other bishops are in prison.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 722,
+     "words": "will be found on page 99"
+    },
+    {
+     "line": 705,
+     "words": "and with him the Metropolitan of Kutania and other bishops are in"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Raphael Ivanitsky, of the Catholicos's Council, wrote in August 1923 that the Bolsheviks held the memorandum counter-revolutionary and that Ambrose and his Council were to be tried.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v4-no3-august-1923.txt",
+     "line": 1603,
+     "words": "The Memorandum of the Catholicos to the Genoa Conference is"
+    },
+    {
+     "file": "christian-east_v4-no3-august-1923.txt",
+     "line": 1606,
+     "words": "and the Catholicos and his Council are to be tried"
+    },
+    {
+     "file": "christian-east_v4-no3-august-1923.txt",
+     "line": 1707,
+     "words": "RAPHAEL IVANITSKY"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The memorandum as scanned dates Georgia's treaty with Catherine of Russia to 1795. An article in the same journal (July 1922) gives 1783 for the treaty with Russia.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4244,
+     "words": "cluded in 1795, between Irakly, King of Georgia, and Catherine"
+    },
+    {
+     "file": "christian-east_v3-no2-july-1922.txt",
+     "line": 1535,
+     "words": "By a treaty, signed in 1783"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The scan is broken by stray marks and a page head, and the file's own header says the text breaks off. In fact the second demand, a closing hope, a blessing and the signature follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "it breaks off at about line 4310"
+    },
+    {
+     "line": 4328,
+     "words": "AMERICAN LETTER IOI"
+    },
+    {
+     "line": 4331,
+     "words": "(ii) That it be made possible"
+    },
+    {
+     "line": 4343,
+     "words": "May the Blessing of the Lord rest on you"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The Soviet accusation, reprinted in the journal's May 1924 number, says the Catholicos and his Council drew up the appeal in February 1922, and that an inquiry found it in his own handwriting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v5-no2-may-1924.txt",
+     "line": 1891,
+     "words": "In February, 1922, the Catholicos and his Council drew up"
+    },
+    {
+     "file": "christian-east_v5-no2-may-1924.txt",
+     "line": 1959,
+     "words": "Then follows the text of the Appeal by the Catholicos"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The accusation quotes the appeal in words that differ from this English text, such as \"the heavy yoke of shameful slavery\" for \"a humiliating yoke\". Exact wording should not be pressed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v5-no2-may-1924.txt",
+     "line": 1898,
+     "words": "obliged to submit to the heavy yoke of shameful slavery"
+    },
+    {
+     "line": 4263,
+     "words": "a humiliating yoke such as she had never experienced"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The journal reported in May 1924 that the Catholicos and those with him were condemned in March to seven years' imprisonment, and that this appeal had bulked large in his indictment.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v5-no2-may-1924.txt",
+     "line": 1853,
+     "words": "him were condemned in March, but the sentence was to seven"
+    },
+    {
+     "file": "christian-east_v5-no2-may-1924.txt",
+     "line": 1858,
+     "words": "which bulked. so largely in his indictment"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "For the language Ambrose wrote in and for a translator: memorandum, lines 4203-4346; editorial, lines 687-708; header, lines 1-9"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Georgia's history, independence and invasion",
+   "ref": "The opening",
+   "lines": [
+    4203,
+    4270
+   ],
+   "anchor": {
+    "line": 4239,
+    "words": "Towards the end of the Eighteenth Century"
+   },
+   "speaker": "Ambrose, Catholicos-Patriarch of Georgia",
+   "questions": [],
+   "establishes": "How the writer tells Georgia's past: protection under Russia, oppression, independence in 1917 and the invasion of 1921.",
+   "limit": "A church leader's own case, made to win foreign support; the history is his summary, and its treaty date differs from another held text."
+  },
+  {
+   "id": "p2",
+   "label": "What occupation is doing to people and Church",
+   "ref": "The middle",
+   "lines": [
+    4272,
+    4296
+   ],
+   "anchor": {
+    "line": 4289,
+    "words": "The clergy are outrageously persecuted"
+   },
+   "speaker": "Ambrose, Catholicos-Patriarch of Georgia",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "His charges: seizure of livelihoods, deportation, profaning of language and faith, persecution of clergy and loss of the Church's rights.",
+   "limit": "One side's charges, stated in general terms, about roughly the year after the invasion."
+  },
+  {
+   "id": "p3",
+   "label": "A church leader's political demands",
+   "ref": "The end",
+   "lines": [
+    4298,
+    4346
+   ],
+   "anchor": {
+    "line": 4310,
+    "words": "That the Russian troops of occupation be forthwith withdrawn"
+   },
+   "speaker": "Ambrose, Catholicos-Patriarch of Georgia",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "A head of a church states why he speaks on a public matter and asks an international conference for withdrawal of troops and national freedom.",
+   "limit": "One leader's stance during an occupation, not a general teaching on church and politics."
+  }
+ ]
+}

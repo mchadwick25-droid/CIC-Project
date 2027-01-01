@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "bacci-life-of-st-philip-neri-v2-with-letters-antro/philip-neri-letters-english",
+ "file": "bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt",
+ "title": "Letters of Saint Philip Neri, in English",
+ "row_ids": [
+  "bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902--philip-neri-letters-english"
+ ],
+ "work_lines": [
+  13989,
+  15890
+ ],
+ "in_brief": "Personal letters from Philip Neri to nuns, a woman in Naples, Charles Borromeo, bishops and others, dated 1556 to 1595. They give advice, comfort and practical business. They are printed in English in the second volume of Antrobus's 1902 edition of Bacci's Life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are given as Philip Neri's own and are signed with his name, often with 'uncle', 'father', 'brother' or 'servant' to fit the reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14105,
+     "words": "Rome, November 6, 1556"
+    },
+    {
+     "line": 14374,
+     "words": "Rome, December 8, 1575"
+    },
+    {
+     "line": 14370,
+     "words": "Your loving uncle"
+    },
+    {
+     "line": 14466,
+     "words": "most humble servant"
+    },
+    {
+     "line": 14600,
+     "words": "brother in Christ"
+    },
+    {
+     "line": 15005,
+     "words": "Your father in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Not all were written by his own hand. The first says Simone and Lodovico Cancellieri wrote it for him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14100,
+     "words": "Simone and Lodovico Cancellieri, who have written this"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The 1794 Venetian editor says Philip sometimes dictated word by word, or told Gallonio or another what to write, then read and corrected the letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1597,
+     "words": "hand, at times dictating word by word"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1599,
+     "words": "contents of the letter should be"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The dated letters run from 6 November 1556 to 19 May 1595. They are not printed in strict date order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14105,
+     "words": "Rome, November 6, 1556"
+    },
+    {
+     "line": 15885,
+     "words": "Rome, May 19, 1595"
+    },
+    {
+     "line": 15009,
+     "words": "Rome, August 30, 1585"
+    },
+    {
+     "line": 15044,
+     "words": "Rome, November 3, 1583"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Readers include nuns he calls niece, a woman he says is like his first-born daughter, Charles and Federigo Borromeo, bishops, and a member thinking of leaving.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14190,
+     "words": "NiEcE,—who art to me as a very dear daughter"
+    },
+    {
+     "line": 14114,
+     "words": "like my first-born"
+    },
+    {
+     "line": 14438,
+     "words": "TO ST. CHARLES BORROMEO, MILAN"
+    },
+    {
+     "line": 15663,
+     "words": "TO CARDINAL FEDERIGO BORROMEO, ARONA"
+    },
+    {
+     "line": 15380,
+     "words": "He exhorts him not to leave the Congregation"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are personal letters: spiritual advice and comfort beside business such as sending rosaries, asking legal help for his sister and recommending a priest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14191,
+     "words": "hundred and thirty"
+    },
+    {
+     "line": 14142,
+     "words": "Isabella Cioni, my sister"
+    },
+    {
+     "line": 15025,
+     "words": "Paolo Emilio San Marco"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as head of a Congregation that counts saving souls its first thought, and he insists that it keeps its obedience to the pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15352,
+     "words": "The saving of souls being the first"
+    },
+    {
+     "line": 14679,
+     "words": "the obedience due to our Lord the Pope"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The letters are read here in English, in a volume translated from Italian. Some Latin phrases and the Italian name for the Lord God are kept in places.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14256,
+     "words": "Messer. Domineddio"
+    },
+    {
+     "line": 15416,
+     "words": "dimissis omnibus, if you lose your spirit"
+    },
+    {
+     "line": 395,
+     "words": "FROM THE ITALIAN OF"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The 1902 edition reprints the Letters that the 1868 second English edition had left out, in the second of its two volumes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 408,
+     "words": "after his death, and the Letters were omitted"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 424,
+     "words": "reprint the Fifth and Sixth Books and the Letters"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The 1794 Venetian editor says of his own set that Biscioni printed letters in 1737, that he added as many from originals, and that Philip certainly wrote more.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1571,
+     "words": "they were all published"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1575,
+     "words": "add as many more"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1577,
+     "words": "wrote many more letters than those placed here"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Venetian editor says faded or heavily erased words were left as dots and not supplied. Some letters here have such gaps.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1583,
+     "words": "erasures made by the Saint himself"
+    },
+    {
+     "line": 15397,
+     "words": "literary pursuits you did... so that according to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The short summary above each letter speaks of Philip as 'he', so it is an editor's or translator's line, not part of the letter.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14005,
+     "words": "He exhorts this his spiritual son to return"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The 1902 preface says a Florence edition of 1851 added twelve letters unknown to earlier editors. So the Venetian editor's remarks of 1794 may not cover every letter here.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 395,
+     "words": "In 1851 a new edition"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 400,
+     "words": "twelve additional Letters of the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the headings and text of the letters, lines 13989-15890, for any single occasion behind the collection; each letter has its own"
+  },
+  {
+   "field": "edition",
+   "looked_in": "for who translated the letters and from which Italian printing: volume I prefaces, lines 373-450 and 1565-1620, and the letters' own pages"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Come and take up the cross",
+   "ref": "Letter I, to Francesco Vai, 1556",
+   "lines": [
+    14001,
+    14106
+   ],
+   "anchor": {
+    "line": 14044,
+    "words": "There is no"
+   },
+   "speaker": "Philip Neri",
+   "questions": [],
+   "establishes": "Philip chides a spiritual son for staying away from fear, urges him past first sweetness to the cross, then leaves the decision to return with him.",
+   "limit": "One teasing, pointed letter to one man in wartime; its reproach should not be read as a rule for others."
+  },
+  {
+   "id": "p2",
+   "label": "A death, a confessor and a sick nun",
+   "ref": "Letter V, to Sister Maria Vittoria Trievi, 1575",
+   "lines": [
+    14234,
+    14379
+   ],
+   "anchor": {
+    "line": 14322,
+    "words": "hands, all that you have to do is to pray"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C7.S5",
+    "C12.S5",
+    "C14.S1"
+   ],
+   "establishes": "He comforts his niece on her father's death, tells her to hear God in her one confessor, and allows a sick nun's wish for a cure only if God wills it.",
+   "limit": "Counsel to an enclosed nun about her own house; his words on obeying superiors belong to that setting."
+  },
+  {
+   "id": "p3",
+   "label": "No Oratory outside Rome yet",
+   "ref": "Letter IX, to the Bishop of Fermo, 1580",
+   "lines": [
+    14515,
+    14572
+   ],
+   "anchor": {
+    "line": 14532,
+    "words": "outside Rome, despite very pressing demands from"
+   },
+   "speaker": "Philip Neri",
+   "questions": [],
+   "establishes": "He declines to found an Oratory at Fermo, as he has at Milan and Bologna, and offers to train two of the bishop's priests in Rome.",
+   "limit": "It states the position in January 1580 only."
+  },
+  {
+   "id": "p4",
+   "label": "Stripping off self-love",
+   "ref": "Letter XIII, to Sister Anna Maria Trievi, 1585",
+   "lines": [
+    14725,
+    15010
+   ],
+   "anchor": {
+    "line": 14739,
+    "words": "you have not yet given up self"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C7.S3",
+    "C7.S2",
+    "C13.S1"
+   ],
+   "establishes": "He tells a nun to cut away self-love and avarice, seek prayer and communion for humility rather than sweet feeling, and guard peace against the devil's divisions.",
+   "limit": "Hard direction to one nun about her own faults; its remark that women are by nature avaricious is his."
+  },
+  {
+   "id": "p5",
+   "label": "Leaving the sea of the world",
+   "ref": "Letter XV, to Sister Maria Vittoria, 1585",
+   "lines": [
+    15048,
+    15331
+   ],
+   "anchor": {
+    "line": 15111,
+    "words": "Job had wives and sons"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C10.S1",
+    "C3.S1",
+    "C12.S6"
+   ],
+   "establishes": "He praises the vowed life: patriarchs held riches without clinging, the apostles gave all up, she must forget her family, and at the judgment worldly people burn for ever while faithful religious sit enthroned.",
+   "limit": "Written to strengthen a nun in her vocation; it ranks that life very high and draws its contrast with the world sharply."
+  },
+  {
+   "id": "p6",
+   "label": "Do not leave the house",
+   "ref": "Letter XVII, a fragment to Tiberio",
+   "lines": [
+    15373,
+    15436
+   ],
+   "anchor": {
+    "line": 15431,
+    "words": "want persons here by force"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "He urges a member not to go home to family and law studies, warns of losing his spirit, but says the house keeps no one by force.",
+   "limit": "A fragment with many gaps and no date; Tiberio's side is not heard."
+  },
+  {
+   "id": "p7",
+   "label": "An indulgence and the way to love God",
+   "ref": "Letter XXIII, to Sister Anna Maria Trievi, 1594",
+   "lines": [
+    15697,
+    15737
+   ],
+   "anchor": {
+    "line": 15722,
+    "words": "there is no truer and"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "He asks which indulgence her church already has before seeking a plenary one, and says detachment from small things and self-love is the shortest way to love God.",
+   "limit": "A short practical reply; it does not explain how indulgences work."
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-diatessaron-of-tatian",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The Diatessaron of Tatian (a single gospel woven from the four)",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-diatessaron-of-tatian"
+ ],
+ "work_lines": [
+  2100,
+  10443
+ ],
+ "in_brief": "Tatian's weaving of the four gospels into one story, long read in Syriac churches. Its translator, writing in 1895, knew of no Syriac copy; this English comes from a later Arabic version. Use it for the harmony's shape, not Tatian's exact words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A single gospel narrative woven from the four gospels. In its surviving form its translator finds it draws on all four and very little else.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1968,
+     "words": "In its present form the Harmony draws from all"
+    },
+    {
+     "line": 10423,
+     "words": "a compilation from"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The closing notes of the two Arabic manuscripts name the compiler, one as Tatianus and one as Titianus. Eusebius credits Tatian with the Diatessaron, and the editor identifies him as Justin Martyr's pupil.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10422,
+     "words": "Here endeth the Gospel which Tatianus compiled"
+    },
+    {
+     "line": 10441,
+     "words": "that Titianus compiled from the four Gospels"
+    },
+    {
+     "line": 1955,
+     "words": "a pupil of Justin Martyr, professed Christianity"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26425,
+     "words": "formed a certain combination and collection of the Gospels"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editor relates that Tatian says he was born in Assyria and brought up a heathen, studied at Rome under Justin, and later returned to Mesopotamia.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1952,
+     "words": "he tells us himself that he was born"
+    },
+    {
+     "line": 1961,
+     "words": "after Justin"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 7460,
+     "words": "I was born in the land of the Assyrians"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The volume's preface places the harmony in the second century. The introduction puts its probable issue after Tatian left Rome, following Justin's death.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 352,
+     "words": "harmony of the four canonical gospels has also been"
+    },
+    {
+     "line": 1962,
+     "words": "It was probably here that he issued in Syriac"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The editor says a growing majority of scholars held that it was written in Syriac, and leaves the original language among open problems.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1995,
+     "words": "In what language"
+    },
+    {
+     "line": 1996,
+     "words": "On the view favoured by an increasing majority of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editor knows of no surviving Syriac copy. This English comes from an Arabic translation of a Syriac text, known in two manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1732,
+     "words": "copy of a Syriac Diatessaron has yet been shown to have"
+    },
+    {
+     "line": 1557,
+     "words": "Only two Arabic"
+    },
+    {
+     "line": 10429,
+     "words": "Syriac into Arabic, from an exemplar written by"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The Borgian manuscript says Abu'l Faraj ibn-at-Tayyib made the Arabic translation. The editor calls it a late witness that most probably keeps a genuine tradition, though not necessarily correct in every point.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1658,
+     "words": "The Introductory Notice and Subscription to the Borgian"
+    },
+    {
+     "line": 1667,
+     "words": "is a late witness, and although it most probably"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editor says the text was more or less rapidly assimilated to the Peshitta, the Syriac Bible that became dominant. Its wording cannot be taken as Tatian's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1942,
+     "words": "that this long life was secured at the expense of a more or less rapid"
+    },
+    {
+     "line": 1943,
+     "words": "assimilation of the text to that of the great Syriac Bible"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor says the Armenian form of Ephraem's commentary shows a text much closer to the original than the Arabic does, though their order largely agrees.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1816,
+     "words": "Cambridge.  A comparison of this document with our Arabic text"
+    },
+    {
+     "line": 1899,
+     "words": "show that the Armenian text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Isho'dad of Merv, as the editor quotes him, says Ephraem wrote a commentary on this gospel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1765,
+     "words": "Tatian, disciple of Justin, the philosopher and"
+    },
+    {
+     "line": 1768,
+     "words": "upon this gospel Mar Ephraem commented."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The editor concludes that Syriac churches very widely read it as the gospel, and that some church leaders later tried hard to suppress it.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1929,
+     "words": "a quite early stage the Diatessaron was very widely if not"
+    },
+    {
+     "line": 1931,
+     "words": "that in time it fell under the condemnation of some at"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Theodoret, as quoted, says Tatian cut out the genealogies and passages showing Jesus' descent from David. The editor says the latter conflicts with all three texts he compares.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1792,
+     "words": "out the genealogies and whatever other passages show that the Lord was"
+    },
+    {
+     "line": 1850,
+     "words": "Ephraem source; the same is true of 2; while 3 conflicts with all"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The editor reports G. F. Moore's count for the Arabic text: half of Mark, two thirds of Luke, three quarters of Matthew, and 96 percent of John.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1979,
+     "words": "Arabic text contains 50 percent of Mark"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The editor calls it so impersonal a work that little needs to be known about its compiler. He adds that Greek scholars came more and more to regard Tatian as a heretic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1947,
+     "words": "Diatessaron is such an impersonal work that we do not need to"
+    },
+    {
+     "line": 1964,
+     "words": "Among the Greek scholars, however, he became more"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "An English translation by Hope W. Hogg and his wife, who he says did considerably more than half. It aims to be literal, and follows Ciasca's 1888 Arabic text, not a critical edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1521,
+     "words": "translation into English of an Arabic text"
+    },
+    {
+     "line": 2031,
+     "words": "The aim has been to make a literal translation."
+    },
+    {
+     "line": 1566,
+     "words": "text, but he does not profess to have produced a critical"
+    },
+    {
+     "line": 2007,
+     "words": "considerably more than half of it is the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editor sees the text growing over time. The genealogies stand inside one Arabic manuscript but after the end in the other, and he thinks the Arabic first began with John 1:1.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1863,
+     "words": "We seem thus to detect a process of gradual accretion"
+    },
+    {
+     "line": 1858,
+     "words": "make it almost certain that the genuine Arabic"
+    },
+    {
+     "line": 1865,
+     "words": "genealogies illustrate the same process"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Preface lines 336-396, introduction lines 1505-2097, introductory notes and subscriptions, lines 2105-2184 and 10420-10443"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The editor on its use in the Syriac churches",
+   "ref": "Introduction, §16",
+   "lines": [
+    1902,
+    1945
+   ],
+   "anchor": {
+    "line": 1914,
+    "words": "A few years earlier Rabbula, Bishop of Edessa"
+   },
+   "speaker": "Hope W. Hogg, introducing, quoting Theodoret, Rabbula and others",
+   "questions": [
+    "C1.S7"
+   ],
+   "establishes": "It was long read in Syriac churches as the gospel; Rabbula ordered the separate gospels read, and Theodoret found over two hundred copies.",
+   "limit": "The editor's reconstruction from a few witnesses. It shows Syriac use and pressure against it, not every church's practice.",
+   "read_with": "Introduction, §§10-13"
+  },
+  {
+   "id": "p2",
+   "label": "The opening: the Word, then Zacharias and Mary",
+   "ref": "Section I",
+   "lines": [
+    2194,
+    2292
+   ],
+   "anchor": {
+    "line": 2196,
+    "words": "the Word was with God"
+   },
+   "speaker": "The harmony, using the gospels' wording",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "In this form the harmony opens with John's first verses on the Word, then turns to Luke: the angel's message to Zacharias, and to Mary, whose child will be called the Son of God.",
+   "limit": "An Arabic-derived text. Other witnesses and the manuscripts differ about the opening, so it is not certain how Tatian began."
+  },
+  {
+   "id": "p3",
+   "label": "The last supper woven with the farewell words",
+   "ref": "Section XLV",
+   "lines": [
+    8753,
+    8841
+   ],
+   "anchor": {
+    "line": 8785,
+    "words": "Jesus took bread, and blessed, and divided"
+   },
+   "speaker": "The harmony, mostly in Jesus' words",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The harmony joins the bread and cup to the farewell talk, with 'do ye in remembrance of me' after the cup.",
+   "limit": "It shows a narrative of the meal, not how any church celebrated it. The wording has passed through Arabic and may have been adjusted."
+  },
+  {
+   "id": "p4",
+   "label": "Death, burial and the empty tomb as one story",
+   "ref": "Section LII",
+   "lines": [
+    9871,
+    10036
+   ],
+   "anchor": {
+    "line": 9886,
+    "words": "My Father, forgive them; for they know not"
+   },
+   "speaker": "The harmony, combining the four gospels",
+   "questions": [
+    "C1.S4",
+    "C1.S7"
+   ],
+   "establishes": "It shows the method: sayings and details from different gospels set in one sequence from the death to the women at the tomb.",
+   "limit": "The sequence is the compiler's arrangement, or a later copyist's. It is not an independent witness to the events."
+  },
+  {
+   "id": "p5",
+   "label": "The commission, ascension and close",
+   "ref": "Section LV",
+   "lines": [
+    10360,
+    10409
+   ],
+   "anchor": {
+    "line": 10375,
+    "words": "unto them, I have been given all authority in heaven"
+   },
+   "speaker": "The harmony, ending in the narrator's voice",
+   "questions": [
+    "C1.S4"
+   ],
+   "establishes": "The harmony ends with the command to baptize all peoples, the ascension, the disciples preaching, and John's closing words.",
+   "limit": "This is an edited combination of endings. Its order should not be read as any one gospel's."
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/the-divine-liturgy-of-james",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "The Liturgy of St. James (the Greek eucharistic service of Jerusalem)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--the-divine-liturgy-of-james"
+ ],
+ "work_lines": [
+  18946,
+  20046
+ ],
+ "in_brief": "A service for the Eucharist, with words for priest, deacon, people and singers, printed in English under James's name. The volume reports sharp disagreement about its age and apostolic origin. Its editor says the text carries additions from later ages and marks several.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The liturgy bears James's name, but scholars the volume lists disagree: James wrote its main structure, or all of it, or none. The American editor finds the weight of authorities against apostolic origin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18547,
+     "words": "think that the main structure of this liturgy"
+    },
+    {
+     "line": 18547,
+     "words": "entirely destitute of any claim to an apostolic origin"
+    },
+    {
+     "line": 18549,
+     "words": "Here the weight of authorities is clearly on this side"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Neale, quoted in the introduction, put its main fabric before 200. The American editor says no manuscript of these liturgies can claim to represent the period before Nicaea.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18533,
+     "words": "is of earlier date, as to its main fabric"
+    },
+    {
+     "line": 18495,
+     "words": "not one of which has any claim to represent the Ante-Nicene period"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Edinburgh introduction says additions after the Nicene Council are admitted even by the liturgy's admirers, and words such as \"consubstantial\" and \"mother of God\" show them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18523,
+     "words": "a certain amount of interpolation and addition"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "\"Liturgy\" here means the service used in celebrating the Eucharist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18501,
+     "words": "It denotes the service used in the celebration of the Eucharist"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is an order of service: prayers, litanies, hymns and directions, with parts for priest, deacon, people and singers, moving to the offering and communion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18960,
+     "words": "contemn me not, defiled with a multitude of sins"
+    },
+    {
+     "line": 19024,
+     "words": "Then the Deacon says the bidding prayer"
+    },
+    {
+     "line": 19454,
+     "words": "The Anaphora"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The introduction calls it the liturgy of the Jerusalem Church. In the text itself, the offering is made especially for glorious Zion, \"the mother of all the churches\".",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18547,
+     "words": "the Liturgy of the Church of Jerusalem"
+    },
+    {
+     "line": 19596,
+     "words": "especially for the glorious Zion"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The faithful's part of the service is for the baptised: catechumens, the unbaptised and those unable to join in prayer are told not to remain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19188,
+     "words": "Let none remain of the catechumens"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The prayers speak as a church professing one God in Trinity and the true faith, and ask that heresies and wars cease.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19610,
+     "words": "make the uprising of heresies to cease"
+    },
+    {
+     "line": 19766,
+     "words": "and adorable Trinity"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "It was a Greek liturgy; here it is read in an English translation by William Macdonald.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18555,
+     "words": "manuscripts of the Greek Liturgy of St. James"
+    },
+    {
+     "line": 18379,
+     "words": "translated by William Macdonald"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The introduction knows two Greek manuscripts, of the tenth and twelfth centuries, and fragments of a third; the first edition appeared at Rome in 1526.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18555,
+     "words": "There are only two manuscripts"
+    },
+    {
+     "line": 18557,
+     "words": "The first edition appeared at Rome in 1526"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The American editor judges that the so-called Clementine liturgy, in Apostolic Constitutions Book VIII, is typical of an original from which this one derives.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18521,
+     "words": "from which the Liturgy of St. James itself is derived"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The ANF volume reprints the Edinburgh translation with few helps, to which the American editor added notes and sometimes changed a word or two.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18381,
+     "words": "ventured to reduce a word or two"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Bracketed notes mark passages as later or interpolated, such as commemorations of Mary. Read them as the editor's judgments, not as evidence from manuscripts shown here.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19136,
+     "words": "Here is an evident interpolation"
+    },
+    {
+     "line": 19624,
+     "words": "The Angelical Salutation is here an evident interpolation"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The Edinburgh introduction says there can scarcely be a doubt that these liturgies were not written down until a comparatively late day, as even defenders of apostolic origin allow.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18527,
+     "words": "not committed to writing till a comparatively late day"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The American editor moved some words praising or commemorating Mary out of the text and into his footnotes, so the service printed on the page is not the whole received text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19626,
+     "words": "I place in a note what follows"
+    },
+    {
+     "line": 19350,
+     "words": "Here an interpolation as follows"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture read and the people's petitions",
+   "ref": "Readings and litany",
+   "lines": [
+    19060,
+    19126
+   ],
+   "anchor": {
+    "line": 19064,
+    "words": "Then there are read in order"
+   },
+   "speaker": "Deacon, people and singers, with directions",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Readings from the Old Testament and prophets are directed, with Christ's incarnation, sufferings, resurrection, ascension and return set forth, \"daily\". The deacon then leads petitions for peace, unity, deliverance and forgiveness.",
+   "limit": "A service book of disputed date. The direction summarises the readings; it does not show which passages were read."
+  },
+  {
+   "id": "p2",
+   "label": "Who must leave before the offering",
+   "ref": "End of the catechumens' part",
+   "lines": [
+    19188,
+    19198
+   ],
+   "anchor": {
+    "line": 19188,
+    "words": "Let none remain of the catechumens"
+   },
+   "speaker": "The deacon, with the editor's notes",
+   "questions": [
+    "C7.S2",
+    "C7.S7"
+   ],
+   "establishes": "Catechumens, the unbaptised and those unable to join in prayer are sent out before the faithful's part begins.",
+   "limit": "A rubric of this rite in its received form. It does not say when the custom began or ended."
+  },
+  {
+   "id": "p3",
+   "label": "Prayers for all kinds of need",
+   "ref": "The universal litany",
+   "lines": [
+    19292,
+    19348
+   ],
+   "anchor": {
+    "line": 19312,
+    "words": "those who remember the poor, the widows"
+   },
+   "speaker": "The deacon, leading the people",
+   "questions": [
+    "C7.S3",
+    "C10.S4"
+   ],
+   "establishes": "The church prays set petitions for helpers of the poor, the sick, virgins and married, travellers, captives, slaves, the weather and the dead.",
+   "limit": "Words of a set prayer in this rite. They show what was prayed for, not what was done for these people."
+  },
+  {
+   "id": "p4",
+   "label": "Thanksgiving, words over bread and cup, calling the Spirit",
+   "ref": "The Anaphora",
+   "lines": [
+    19474,
+    19592
+   ],
+   "anchor": {
+    "line": 19562,
+    "words": "and send forth on us, and on these offered gifts"
+   },
+   "speaker": "The priest, with the people's responses",
+   "questions": [
+    "C7.S2",
+    "C2.S4"
+   ],
+   "establishes": "It recalls creation and Christ's supper, offers a \"dread and bloodless sacrifice\", and asks the Spirit to make the bread and cup Christ's body and blood.",
+   "limit": "The American editor's note says the words about the bread were long understood mystically and spiritually; that is his reading. The wording includes later additions."
+  },
+  {
+   "id": "p5",
+   "label": "Praying for the departed and hailing Mary",
+   "ref": "Commemorations",
+   "lines": [
+    19622,
+    19650
+   ],
+   "anchor": {
+    "line": 19646,
+    "words": "unto them do Thou give rest there"
+   },
+   "speaker": "The priest and singers",
+   "questions": [
+    "C3.S5",
+    "C7.S7"
+   ],
+   "establishes": "The priest asks rest in God's kingdom for those of the true faith from Abel onward. A \"Hail, Mary\" comes before; further hymns praising her are printed in a footnote.",
+   "limit": "The American editor calls the Marian salutation an interpolation, so it is weak evidence for early practice. The service's date is disputed."
+  },
+  {
+   "id": "p6",
+   "label": "Receiving communion",
+   "ref": "Distribution",
+   "lines": [
+    19874,
+    19936
+   ],
+   "anchor": {
+    "line": 19876,
+    "words": "and am not worthy to partake"
+   },
+   "speaker": "The priest, deacon and people",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The priest confesses unworthiness, then clergy and people receive, and thanks are given for sharing Christ's body and blood for forgiveness and life.",
+   "limit": "Rite as received in these manuscripts. It shows the order and words of receiving, not how often people communicated."
+  }
+ ]
+}

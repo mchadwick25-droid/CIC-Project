@@ -1,0 +1,522 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-de-opere-monachorum-lat-zycha1900-csel41/of-the-work-of-monks-de-opere-monachorum-csel-41-latin-text",
+ "file": "augustine_de-opere-monachorum-lat_zycha1900-csel41-tei.txt",
+ "title": "On the Work of Monks (Augustine; Latin text, CSEL 41)",
+ "row_ids": [
+  "augustine_de-opere-monachorum-lat_zycha1900-csel41-tei--of-the-work-of-monks-de-opere-monachorum-csel-41-latin-text"
+ ],
+ "work_lines": [
+  107,
+  2929
+ ],
+ "in_brief": "Augustine's Latin treatise, written at Aurelius's order, against monks who would not work with their hands. He argues from Paul and the Gospels, speaks directly to the monks, and ends by opposing long hair. The monks' case is heard through his report.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine lists this single book among his own works in his Retractations and says why he wrote it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10544,
+     "words": "DE OPERE MONACHORVM LIBER VNVS",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 10546,
+     "words": "Vt de opere monachorum librum scriberem",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It answers an order from Aurelius, addressed as holy brother, whom the Retractations calls bishop of Carthage. At the end Augustine asks him, if he approves it, to make it known to the brothers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "Iussioni tuae, sancte frater Aureli"
+    },
+    {
+     "line": 10592,
+     "words": "uenerabilis senex Aurelius, ecclesiae",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 2926,
+     "words": "si adprobas, fac innotescere fratribus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Near the end Augustine asks Aurelius to let him speak to the monks, and then addresses them directly as servants of God and soldiers of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2481,
+     "words": "Quae cum ita sint, sine me paululum, sancte"
+    },
+    {
+     "line": 2485,
+     "words": "o serui dei, milites Christi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine later recalled that in new monasteries at Carthage some monks worked, while others lived on believers' offerings, citing the Lord's words about birds and lilies. Disputes among lay people troubled the church.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10547,
+     "words": "cum apud Carthaginem monasteria esse",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 10549,
+     "words": "alii uero ita ex oblationibus religiosorum uiuere",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 10585,
+     "words": "ubi dominus ait: respicite uolatilia",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 10586,
+     "words": "unde etiam iam inter laicos inferioris",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 10588,
+     "words": "tuosa certamina, quibus ecclesia turbaretur",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "A second quarrel fed the first: some of the monks who refused work wore their hair long, and the Retractations says this sharpened the disputes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10589,
+     "words": "huc accedebat, quod criniti erant quidam",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 10590,
+     "words": "eorum, qui operandum non esse dicebant",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The nineteenth-century English translator says the Retractations places it next after On the Good of Marriage, of 401. Knoll's Latin Retractations prints it just before that book.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 40695,
+     "words": "This work is placed in the",
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml"
+    },
+    {
+     "line": 40696,
+     "words": "next after that",
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml"
+    },
+    {
+     "line": 1295,
+     "words": "XLVII. De opere monachorum liber",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 1296,
+     "words": "XLVIIL De bono coniugali liber",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is one book of argument, built on close reading of Paul and the Gospels, with a direct appeal to the monks and a closing section on long hair.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10544,
+     "words": "DE OPERE MONACHORVM LIBER VNVS",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 391,
+     "words": "Enucleatius autem et diligentius adhuc ista uerba"
+    },
+    {
+     "line": 2390,
+     "words": "Et quod sequitur de uolatilibus caeli"
+    },
+    {
+     "line": 2534,
+     "words": "Non alligamus onera grauia"
+    },
+    {
+     "line": 2696,
+     "words": "Quid autem iniquius quam uelle sibi obtemperari"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is Augustine's side of a quarrel. The case of the monks who would not work reaches us here in his report of what they say, set out in order to be answered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "inuenerimus, ad eorum correctionem"
+    },
+    {
+     "line": 151,
+     "words": "non, inquiunt, de"
+    },
+    {
+     "line": 232,
+     "words": "sic, inquiunt,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Augustine says church duties, and for some of his circle bodily weakness, leave no time for such work. He would far rather work set hours, as in well-run monasteries, than handle other people's lawsuits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2536,
+     "words": "cognoscite labores occupationum nostrarum"
+    },
+    {
+     "line": 2537,
+     "words": "etiam corporum infirmitates et ecclesiarum"
+    },
+    {
+     "line": 2564,
+     "words": "multo mallem per singulos dies certis"
+    },
+    {
+     "line": 2568,
+     "words": "tumultuosissimas perplexitates causarum alienarum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "He attacks idleness, not the monastic life. He calls that life good and holy, praises monasteries that work, and honours certain long-haired brothers for almost everything else about them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1904,
+     "words": "aliorum monasteriorum in saluberrima disciplina"
+    },
+    {
+     "line": 2516,
+     "words": "propositum blasphematur, tam bonum, tam sanctum"
+    },
+    {
+     "line": 2708,
+     "words": "fratres, quorum praeter hoc multa et paene omnia ueneramur"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The argument rests on scripture, above all Paul's rule that whoever will not work should not eat, and his account of working with his own hands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "apostolus, ut diceret: si quis non uult operari, nec"
+    },
+    {
+     "line": 408,
+     "words": "epistularum eius multo manifestiora"
+    },
+    {
+     "line": 1111,
+     "words": "meis et eorum qui mecum fuerunt, hae manus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "Iussioni tuae, sancte frater Aureli"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This file is the University of Leipzig's machine-corrected transcription of Joseph Zycha's 1900 edition (CSEL 41), with printed footnotes kept in the file, under a CC BY-SA licence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International)"
+    },
+    {
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Zycha founded the text on a sixth-century manuscript from Corbie, now in Paris, and a seventh-century Palatine one. He found the manuscripts falling into two main classes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1837,
+     "words": "De codice olim Corbeiensi nunc Parisino 13367 s. VI",
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt"
+    },
+    {
+     "line": 1841,
+     "words": "De codice Palatino n. 210 s. VII",
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt"
+    },
+    {
+     "line": 1876,
+     "words": "Omnium codicum duae classes locis duobus",
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt"
+    },
+    {
+     "line": 1882,
+     "words": "codicibus fundatus est",
+     "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "An English translation by H. Browne is also held, in the NPNF volume of Augustine's moral treatises, with the Retractations chapter as its preface.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 40664,
+     "words": "Translated by Rev. H. Browne"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 40675,
+     "words": "To write the Book on the Work of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a place of writing: the Retractations chapter, lines 10542-10596; the English translator's preface in npnf103, lines 40656-40697; the treatise's opening, lines 107-130, and last sections, lines 2481-2929"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The monks' case for not working",
+   "ref": "Opening sections",
+   "lines": [
+    110,
+    296
+   ],
+   "anchor": {
+    "line": 198,
+    "words": "quapropter in eo, quod ait: qui non uult operari"
+   },
+   "speaker": "Augustine, reporting the monks' argument and then answering",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "The monks, as reported, take Paul's rule as spiritual work, such as reading with newcomers and comforting them, and cite Jesus on not being anxious. Augustine replies that Paul's other letters make his meaning plain.",
+   "limit": "The monks' view is given through their critic. Lines 151 to 240 are their argument, not Augustine's; he then sums it up and answers.",
+   "read_with": "p6, where he answers the saying about the birds"
+  },
+  {
+   "id": "p2",
+   "label": "Who may live from the gospel",
+   "ref": "On the right of apostles and ministers",
+   "lines": [
+    1756,
+    1804
+   ],
+   "anchor": {
+    "line": 1802,
+    "words": "euangelistae sunt, fateor, habent"
+   },
+   "speaker": "Augustine, answering an objection he puts in others' mouths",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The apostles who did not work did no wrong. Augustine allows the right to support to preachers, ministers of the altar and dispensers of the sacraments, but thinks these monks claim it rashly.",
+   "limit": "One bishop's judgement in one dispute, resting on his reading of Paul. The opening question and the claim to the same right are the objectors' words."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer, psalms, reading and work in one day",
+   "ref": "What those who will not work do with their time",
+   "lines": [
+    1555,
+    1679
+   ],
+   "anchor": {
+    "line": 1565,
+    "words": "cantare etiam manibus operantes facile possunt"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C12.S1",
+    "C7.S3"
+   ],
+   "establishes": "He says monks can sing while working and meditate on God's law, with set times for learning and reading, and argues that Paul too gave fixed hours to preaching and to manual work.",
+   "limit": "His advice for monks, not a record of any monastery's timetable. His account of Paul's hours is partly his own reasoning."
+  },
+  {
+   "id": "p4",
+   "label": "Who was joining the monasteries",
+   "ref": "On those converted from wealth and from labour",
+   "lines": [
+    1810,
+    1915
+   ],
+   "anchor": {
+    "line": 1828,
+    "words": "seruitutis dei et ex condicione seruili"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C10.S7",
+    "C8.S3"
+   ],
+   "establishes": "Some who gave away property may be too weak for heavy work. Many now come from slavery or manual trades, including freedmen and those freed for this; refusing them would be seriously wrong.",
+   "limit": "A general description by one observer, who also suspects that some come to escape a hard life. It gives no numbers."
+  },
+  {
+   "id": "p5",
+   "label": "Giving up property and sharing in common",
+   "ref": "Answer to the question what a monk gains by conversion",
+   "lines": [
+    2142,
+    2273
+   ],
+   "anchor": {
+    "line": 2188,
+    "words": "ita ut nemo dicat aliquid proprium"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C10.S3",
+    "C10.S7",
+    "C10.S1"
+   ],
+   "establishes": "For the rich, renouncing wealth heals pride. Common life leaves nothing private. None should force the once-rich to manual work, though they do well to; give them lighter duties. Those used to labour must.",
+   "limit": "An ideal argued for, not a report that monasteries lived up to it."
+  },
+  {
+   "id": "p6",
+   "label": "The birds of the air and not tempting God",
+   "ref": "On trusting God for food and clothing",
+   "lines": [
+    2390,
+    2474
+   ],
+   "anchor": {
+    "line": 2445,
+    "words": "non debemus temptare deum nostrum"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S8"
+   ],
+   "establishes": "Jesus' words about birds and lilies, he says, assure God's servants of care, whether they work or cannot. When able to work they should not test God, since the ability is his gift.",
+   "limit": "His reading of one gospel saying, given against a rival reading.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p7",
+   "label": "False monks on the roads",
+   "ref": "Appeal to the monks",
+   "lines": [
+    2481,
+    2528
+   ],
+   "anchor": {
+    "line": 2493,
+    "words": "si tamen martyrum, uenditant"
+   },
+   "speaker": "Augustine, speaking to the monks",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "He complains of many hypocrites in monks' dress wandering the provinces, some selling what they call martyrs' remains, asking for money and bringing the monks' good name into disrepute.",
+   "limit": "A polemical picture meant to stir the monks to work. It does not say how many there were or prove any case."
+  },
+  {
+   "id": "p8",
+   "label": "Long hair, the veil and the image of God",
+   "ref": "Closing section on hair",
+   "lines": [
+    2696,
+    2924
+   ],
+   "anchor": {
+    "line": 2869,
+    "words": "mulieres non habent hanc innouationem"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Against monks who keep long hair he applies Paul's rule. He says women too are renewed in mind in God's image, yet reads their veiling as a figure of the part that mind should rule.",
+   "limit": "His interpretation of Paul, carrying a ranking of the sexes as figures; it should not be quoted by halves. The monks' reasons for long hair are reported in order to be answered."
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "schema_version": 1,
+ "work_key": "borgia-sanctus-franciscus-borgia-v5-lat-1911/sanctus-franciscus-borgia-tomus-v-1569-1572",
+ "file": "borgia_sanctus-franciscus-borgia-v5-lat_1911.txt",
+ "title": "Francis Borgia, letters and documents, volume V (1569-1572)",
+ "row_ids": [
+  "borgia_sanctus-franciscus-borgia-v5-lat_1911--sanctus-franciscus-borgia-tomus-v-1569-1572"
+ ],
+ "work_lines": [
+  24,
+  57178
+ ],
+ "in_brief": "Letters by and to Francis Borgia from his last three years as head of the Society of Jesus, with his private prayer diary from 1564 to 1570, printed by Jesuit editors at Madrid in 1911. The editors selected the letters, shortened a number of them, and write as admirers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A volume of selected letters by and to Francis Borgia from his last three years, with other historical documents about him, including his private spiritual diary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78,
+     "words": "selectae  epistolae,  a  Borgia  tribus  ultimis"
+    },
+    {
+     "line": 187,
+     "words": "Diario,  nempe,  seu  Ephemeridibiis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editors count more than 340 letters: 219 written by Borgia or in his name, and 123 written to him. Polanco signed 36 of the originals on Borgia's commission.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "epistolae  tercentum  quadraginta  et"
+    },
+    {
+     "line": 104,
+     "words": "quarum  ducentum  decem  et  novem"
+    },
+    {
+     "line": 113,
+     "words": "sex  a  Polanco  ex  illius  commissione"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Of the 219 letters from Borgia's side, the editors count five autographs, 123 originals, 82 taken from registers and nine copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "autographae  quinque,  archetypae  centum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The selection is edited: register letters the editors thought of little weight are left out, and a number of letters are printed only in part, with matter judged useless removed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "parvi  momenti,  et  ad  historiam  prorsus"
+    },
+    {
+     "line": 100,
+     "words": "plures  epistolas  non  integras"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Many of Borgia's letters to Nadal, Salmeron and others are not here; the editors say nearly all were printed in other parts of their series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "rum  MoNUMENTORUM  sectionibus  editae"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The letters belong mainly to 1569-1572, with some after Borgia's death. The diary printed here runs from February 1564 to February 1570.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1509,
+     "words": "ROMA   7   JANUARII    I569"
+    },
+    {
+     "line": 37347,
+     "words": "de  su  pasada  a  la  eterna"
+    },
+    {
+     "line": 37487,
+     "words": "Primero  de  Hebrero  de  1564"
+    },
+    {
+     "line": 45851,
+     "words": "7  de  Hebrero  1570"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Borgia's letters here are mainly in Spanish or Italian, and his diary is in Spanish with Latin phrases. The preface and notes of the Jesuit editors are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4104,
+     "words": "confessar,  ensenar  la  dottrina  christiana"
+    },
+    {
+     "line": 4798,
+     "words": "V.  R.,  perche  il  papa  da  freta"
+    },
+    {
+     "line": 188,
+     "words": "spano  sermone  scriptis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "In these years Borgia headed the Society of Jesus and, on the pope's order, travelled with a papal legate to Spain, Portugal and France.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 439,
+     "words": "Hispaniam,  jussu  pontificis  suscepto"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The editors say the letters go to Jesuits and to many others, including family members, princes and benefactors of the Society.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "ciendi  spiritum  nostrae  vocationis.  Famihares"
+    },
+    {
+     "line": 378,
+     "words": "gratum  et  jucundum  se  Borgia"
+    },
+    {
+     "line": 403,
+     "words": "principes  et  benefactores"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The Jesuit editors write as admirers, presenting Borgia as a perfect general whose light grew brighter until a glorious death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "usque  ad  gloriosam  mortem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Printed at Madrid in 1911. The editors say the diary had never before been published whole in Spanish, and they print it with many notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "TYPIS  GABRIELIS  LOPEZ  DEL  HORNO"
+    },
+    {
+     "line": 202,
+     "words": "nondum  hactenus  integre  ac"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan keeps its own reading errors, so wording and figures should be checked against the page image before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Provenance note: Body unaltered, including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The diary is incomplete and hard to read. The editors say a separate notebook for 1569 is lost, and that they do not know what several of Borgia's daily signs mean.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37520,
+     "words": "ejusdem  interpretatio  difficilis"
+    },
+    {
+     "line": 37550,
+     "words": "Eorum  significationem  ignoramus"
+    },
+    {
+     "line": 45848,
+     "words": "El  ano  /569  esta  en  el  libro"
+    },
+    {
+     "line": 45869,
+     "words": "Hic  novus  liber  non  exstat"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Circular to the whole Society on keeping its spirit",
+   "ref": "Letter 717, April 1569",
+   "lines": [
+    4837,
+    5590
+   ],
+   "anchor": {
+    "line": 4949,
+    "words": "se  hallara  la  Compania  con  muchas  letras  sin  spiritu"
+   },
+   "speaker": "Borgia, to all Jesuits",
+   "questions": [],
+   "establishes": "Borgia warns against admitting men for learning, talent or wealth without the Society's spirit, and against hurrying novices; he asks each to measure conduct by his calling.",
+   "limit": "A general's ideal and warning from Rome; it does not show how far houses fell short. The editors print a copy corrected by Borgia and Polanco."
+  },
+  {
+   "id": "p2",
+   "label": "Instructions for Jesuits serving on the war galleys",
+   "ref": "Letter 707, to Cristobal Rodriguez, before 22 March 1569",
+   "lines": [
+    3989,
+    4229
+   ],
+   "anchor": {
+    "line": 4104,
+    "words": "confessar,  ensenar  la  dottrina  christiana"
+   },
+   "speaker": "Borgia, instructing Rodriguez, superior of the Jesuits sent with the galleys",
+   "questions": [],
+   "establishes": "The chief work aboard is confessing, teaching Christian doctrine, preaching when fitting and talking with charity; they should avoid both too much freedom and needless scruples.",
+   "limit": "Orders for one naval mission, not a report of what happened. The date is the editors' inference."
+  },
+  {
+   "id": "p3",
+   "label": "To the visitor in India: bishops, more workers and lost men",
+   "ref": "Letter 691, 7 January 1569",
+   "lines": [
+    1505,
+    1647
+   ],
+   "anchor": {
+    "line": 1605,
+    "words": "estorbar  que  uayan  otros  tra"
+   },
+   "speaker": "Borgia, to the Jesuit visitor of India",
+   "questions": [],
+   "establishes": "He would have the Portuguese king weigh sending a bishop and non-Jesuit workers to Japan, not wishing to keep others out, and he grieves two Jesuits feared lost at sea.",
+   "limit": "A register copy of one business letter; it reflects what Borgia had heard in Rome, before news of the visitor's arrival. The exact day is the editors' inference."
+  },
+  {
+   "id": "p4",
+   "label": "Jesuits sent with the pope's army against the Huguenots",
+   "ref": "Letter 716, to the rector at Forli, 13 April 1569",
+   "lines": [
+    4784,
+    4836
+   ],
+   "anchor": {
+    "line": 4798,
+    "words": "perche  il  papa  da  freta"
+   },
+   "speaker": "A letter from Rome to a college rector, entered in the Society's register",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "On the pope's order Jesuits are to join his army marching into France; the pope provides for their needs, and the writer expects a very good chance to serve God.",
+   "limit": "A letter about travel and supplies. The editors' note, not the letter, names the Huguenots as the enemy. It does not set out a teaching on war, or what the priests did there."
+  },
+  {
+   "id": "p5",
+   "label": "The king of Spain asks for Jesuits for New Spain",
+   "ref": "Letter 948, Philip II to Borgia, 4 May 1571",
+   "lines": [
+    29801,
+    29858
+   ],
+   "anchor": {
+    "line": 29824,
+    "words": "tambien  vayan  a  la  Nueua  Espaiia"
+   },
+   "speaker": "Philip II, king of Spain, to Borgia",
+   "questions": [],
+   "establishes": "The king asks Borgia to name a dozen religious to sail that year to teach and convert the native peoples of New Spain and to found the order there.",
+   "limit": "A royal request in the king's own terms; it shows the crown's part in sending missions, not the view of the peoples named."
+  },
+  {
+   "id": "p6",
+   "label": "Borgia's private diary of prayer",
+   "ref": "Diary, August 1568 to February 1570",
+   "lines": [
+    45724,
+    45875
+   ],
+   "anchor": {
+    "line": 45783,
+    "words": "Desseo  de  morir  por  X."
+   },
+   "speaker": "Borgia, in private notes",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Brief daily notes on prayer: petitions to God, to Christ and his mother, a desire to die for Christ, self-reproach for lukewarmness, and renewed hours of prayer.",
+   "limit": "One man's terse private shorthand, with many abbreviations; the editors call its interpretation difficult. The 1569 notes were in a separate notebook, now lost, so the entries jump from September 1568 to February 1570.",
+   "read_with": "The editors' note on the diary (file lines 37497-37520)"
+  },
+  {
+   "id": "p7",
+   "label": "News of Borgia's death",
+   "ref": "Letter 1032, Polanco to the Duke of Gandia, 22 November 1572",
+   "lines": [
+    37322,
+    37398
+   ],
+   "anchor": {
+    "line": 37347,
+    "words": "de  su  pasada  a  la  eterna"
+   },
+   "speaker": "Juan de Polanco, to Borgia's eldest son",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Polanco, ill since travelling with Borgia to Loreto, tells the son he learned of the death on the road, calls his father a powerful advocate, and asks for continued alms.",
+   "limit": "A letter of condolence that also seeks money for the Roman college; written by a close colleague."
+  }
+ ]
+}

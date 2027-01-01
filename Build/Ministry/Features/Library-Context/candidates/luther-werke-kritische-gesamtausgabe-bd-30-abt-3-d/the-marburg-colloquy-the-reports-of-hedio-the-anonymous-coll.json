@@ -1,0 +1,479 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-werke-kritische-gesamtausgabe-bd-30-abt-3-d/the-marburg-colloquy-the-reports-of-hedio-the-anonymous-coll",
+ "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+ "title": "The Marburg Colloquy of 1529: the participants' reports and the fifteen Marburg Articles",
+ "row_ids": [
+  "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910--the-marburg-colloquy-the-reports-of-hedio-the-anonymous-collin-osiander-and-brenz-and-the-marburg-articles-with-their-signatures-weimar-edition-30-3"
+ ],
+ "work_lines": [
+  6590,
+  12741
+ ],
+ "in_brief": "Reports of the 1529 meeting where Luther, Zwingli and others argued over the Lord's Supper, then fifteen articles they signed. No official record was kept. The reports differ, and the scan mixes parallel columns.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The section gives several reports of the debate, among them Hedio, an unnamed hearer, Collin, Osiander and Brenz, followed by the Marburg Articles and their signatures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6967,
+     "words": "Es kommen folgende Berichte in Betracht"
+    },
+    {
+     "line": 9889,
+     "words": "(nach Riederer, Nachrichten"
+    },
+    {
+     "line": 11161,
+     "words": "Die Marburger Artikel"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The editor says no official record exists: at Luther's wish no notaries were appointed and hearers were even forbidden to take notes, though several did.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6960,
+     "words": "Ein offizielles Protokoll freilich liegt nicht vor"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editor treats Hedio's notes as the chief source, the unnamed hearer as probably among Luther's friends, and Zwingli's friend Collin as largely an excerpt of Hedio with some notes of his own.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6969,
+     "words": "Die protokollartigen Aufzeichnungen Hedios"
+    },
+    {
+     "line": 6988,
+     "words": "unter Luthers Freunden zu ſuchen"
+    },
+    {
+     "line": 7019,
+     "words": "des Freundes Zwinglis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Osiander says he reported from memory, though the editor suspects he used notes made at the time. Brenz says no notary was present and nothing was passed on except what memory kept.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10519,
+     "words": "ſouil ich der In gedechtnus hab moͤgen behalten"
+    },
+    {
+     "line": 10545,
+     "words": "Nullus enim praesto aderat notarius"
+    },
+    {
+     "line": 7028,
+     "words": "Oſiander dieſen ſeinen offiziellen Bericht"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editor says Landgrave Philip of Hesse called the meeting, ostensibly to settle the difference on the Supper, with a political aim of uniting the Protestants.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6615,
+     "words": "Die Theologen der beiden Richtungen waren von Philipp"
+    },
+    {
+     "line": 6645,
+     "words": "Daß den Landgrafen bei"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The meeting ran from 1 to 3 October 1529. The articles are dated 3 October, but the editor concludes Luther wrote them, and all signed them, on 4 October.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6597,
+     "words": "1529 ſtattfand"
+    },
+    {
+     "line": 6818,
+     "words": "nach ſind die Artikel am 4. Oktober von Luther verfaßt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The editor, following von Schubert, concludes that Luther built the Marburg Articles on the earlier Schwabach Articles, reshaping the article on the Supper.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6853,
+     "words": "eine Vorlage benutzt, die wir noch beſitzen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Brenz says few were admitted, about fifty or sixty at most, including the prince, counsellors, nobles and learned men. Osiander wrote for Nuremberg's council, Brenz to a correspondent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10553,
+     "words": "numerasses 50 aut 60"
+    },
+    {
+     "line": 9893,
+     "words": "In dem beuelch, den Ime Euer E. W."
+    },
+    {
+     "line": 10534,
+     "words": "im Briefe an Schradinus"
+    },
+    {
+     "line": 7026,
+     "words": "er dem Rat von Nürnberg"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The parallel reports of Hedio, the unnamed hearer and Collin are mainly Latin with German phrases; Osiander and the articles are German; Utinger's short summary is Swiss German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7675,
+     "words": "E priusquam inciperet"
+    },
+    {
+     "line": 9894,
+     "words": "ſonderm wolgefallen"
+    },
+    {
+     "line": 11063,
+     "words": "(Handſchr. von H. Utinger"
+    },
+    {
+     "line": 11067,
+     "words": "Dife wort find abgeſchriben"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The reporters are not neutral outsiders: Brenz calls Luther \"our leader\", the editor calls Collin Zwingli's friend, and Utinger's summary is held at Zurich.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10560,
+     "words": "coryphaeus noster"
+    },
+    {
+     "line": 7019,
+     "words": "des Freundes Zwinglis"
+    },
+    {
+     "line": 11063,
+     "words": "(Handſchr. von H. Utinger"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The 1910 Weimar editors print Hedio, the unnamed hearer and Collin side by side, and the articles from two signed manuscripts and a print. Reports enter a collected edition here first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6938,
+     "words": "zum erſten Male in einer Geſamtausgabe"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The articles survive in two signed originals, at Kassel and Zurich; a third has not been found, and prints stand in for it. Luther's collected works omitted article 14, the editor thinks by oversight.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6876,
+     "words": "Die älteſte uns erhaltene Textgeſtalt"
+    },
+    {
+     "line": 7164,
+     "words": "Die dritte von Oſiander erwähnte Ausfertigung"
+    },
+    {
+     "line": 6943,
+     "words": "Eine eigene Bewandtnis hat es mit dem Fehlen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "What the signing meant was disputed. Wittenberg letters spoke of the others recanting; the editor says the Swiss spokesmen did not change their view, and Zwingli's notes read the articles his way.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6754,
+     "words": "der Wittenberger häufig wiederkehrender Gedanke"
+    },
+    {
+     "line": 6763,
+     "words": "machte auch nachher ſo wenig ein Hehl"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This is uncorrected scan text. Parallel columns, their labels, footnotes and variant readings run together, so follow one reporter at a time and check the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the German black letter is fair"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Hedio's original notes have long been lost. The editors print from a copy of an early seventeenth-century copy. The unnamed hearer's report was first printed in 1575.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6973,
+     "words": "Das Original iſt ſchon lange"
+    },
+    {
+     "line": 6975,
+     "words": "Abſchrift des Pfarrers Schadaeus"
+    },
+    {
+     "line": 6980,
+     "words": "1575 abgedruckt bei Wigand"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Additions against monastic vows, the Mass as a work and the ban on priests' marriage are missing from the Kassel original. Heppe judged them not genuine; the editor says they were made at Marburg.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6883,
+     "words": "In der Kaſſeler Handſchrift fehlen"
+    },
+    {
+     "line": 6913,
+     "words": "dieſe Zuſätze als unecht zu bezeichnen"
+    },
+    {
+     "line": 6905,
+     "words": "noch in Marburg bei den Verhandlungen"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Opening positions and the words 'This is my body'",
+   "ref": "Reports, 2 October, morning",
+   "lines": [
+    7664,
+    7811
+   ],
+   "anchor": {
+    "line": 7689,
+    "words": "Hoc est corpus meum"
+   },
+   "speaker": "Luther, then Oecolampadius and Zwingli, as three reporters give them",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Luther wants other doctrines aired first, then agrees to debate the Supper, resting on Christ's words and refusing arguments from reason or geometry.",
+   "limit": "Three hearers' accounts in parallel, not a transcript. The columns are interleaved in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "John 6: spiritual and bodily eating",
+   "ref": "Reports, 2 October",
+   "lines": [
+    7839,
+    8103
+   ],
+   "anchor": {
+    "line": 7872,
+    "words": "Christus de carnis suae"
+   },
+   "speaker": "Oecolampadius and Luther, as reported",
+   "questions": [
+    "C7.S2",
+    "C5.S2"
+   ],
+   "establishes": "Oecolampadius reads the words as figurative in light of John 6; Luther grants figures exist but demands proof of one here.",
+   "limit": "Summaries by hearers, whose wording differs. Neither side's full written case is given."
+  },
+  {
+   "id": "p3",
+   "label": "Can Christ's body be in many places?",
+   "ref": "Reports, 3 October, morning",
+   "lines": [
+    9424,
+    9600
+   ],
+   "anchor": {
+    "line": 9459,
+    "words": "Zwinglius urgere rursus"
+   },
+   "speaker": "Zwingli and Luther, as reported",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Zwingli argues a body must be in a place; Luther answers that God can do otherwise and that Christ's words settle it.",
+   "limit": "A compressed exchange through reporters; passages from Augustine and Fulgentius are argued both ways."
+  },
+  {
+   "id": "p4",
+   "label": "How to read the church fathers",
+   "ref": "Reports, 3 October",
+   "lines": [
+    9615,
+    9845
+   ],
+   "anchor": {
+    "line": 9696,
+    "words": "Regula Lutheri"
+   },
+   "speaker": "Zwingli, Luther and Oecolampadius, as reported",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Each side cites Augustine; Luther's stated rule is that fathers be read by the standard of Scripture, and reinterpreted or rejected where they contradict it.",
+   "limit": "A debater's rule given in a hearer's notes, in the middle of a dispute over particular quotations."
+  },
+  {
+   "id": "p5",
+   "label": "The refusal of brotherhood",
+   "ref": "Osiander's report",
+   "lines": [
+    10318,
+    10507
+   ],
+   "anchor": {
+    "line": 10390,
+    "words": "Aber (das ift wunderlich zu hören)"
+   },
+   "speaker": "Andreas Osiander, on Luther's side, reporting to Nuremberg",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Luther refuses to vouch for the Strasbourg preachers' teaching. His side offers brotherhood if the others confess Christ's body present in the Supper; they decline. Their later plea for brotherhood and shared sacraments is refused.",
+   "limit": "One partisan's memory. He arrived on Saturday afternoon, after the debate had begun."
+  },
+  {
+   "id": "p6",
+   "label": "Original sin and faith",
+   "ref": "Marburg Articles 4 to 7",
+   "lines": [
+    11407,
+    11745
+   ],
+   "anchor": {
+    "line": 11464,
+    "words": "Dan der Erbſunde"
+   },
+   "speaker": "The signers of the articles",
+   "questions": [
+    "C4.S2",
+    "C4.S1"
+   ],
+   "establishes": "They affirm inherited sin that condemns all people, rescue through Christ, and faith, not works or religious orders, as righteousness before God.",
+   "limit": "An agreed statement drafted by Luther. The editor finds a real difference with Zwingli on original sin behind the shared words."
+  },
+  {
+   "id": "p7",
+   "label": "Tradition and infant baptism",
+   "ref": "Marburg Articles 13 and 14",
+   "lines": [
+    12211,
+    12414
+   ],
+   "anchor": {
+    "line": 12223,
+    "words": "Zum vierzehenden, Das der kinder"
+   },
+   "speaker": "The signers of the articles",
+   "questions": [
+    "C7.S1",
+    "C6.S4",
+    "C6.S6"
+   ],
+   "establishes": "Church customs not against God's word may be kept or left; forbidding priests to marry is rejected; infant baptism is right and brings children into grace.",
+   "limit": "Brief assertions without argument. The words on priests' marriage are a later addition, missing from the Kassel original. The scan interleaves manuscript versions, print and footnotes."
+  },
+  {
+   "id": "p8",
+   "label": "The Supper: agreement and the point left open",
+   "ref": "Article 15 and signatures",
+   "lines": [
+    12363,
+    12741
+   ],
+   "anchor": {
+    "line": 12420,
+    "words": "Zum funfftzehenden Gleuben"
+   },
+   "speaker": "The signers: Lutheran, Swiss and Strasbourg theologians",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "They agree on bread and cup for all, a sacrament of Christ's true body and blood, and spiritual partaking; not on whether body and blood are bodily in bread and wine. Each side pledges love.",
+   "limit": "The pledge of love goes only as far as conscience allows. The editor says Zwingli read the words on the true body as meaning a sign. The Kassel column lacks the clause on the Mass."
+  }
+ ]
+}

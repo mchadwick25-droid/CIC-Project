@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "kidd-documents-illustrative-of-the-continental-ref/kidd-documents-of-the-continental-reformation-the-swiss-and",
+ "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+ "title": "Documents on the Swiss and French Reformation (from B. J. Kidd's source book, 1911)",
+ "row_ids": [
+  "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911--kidd-documents-of-the-continental-reformation-the-swiss-and-french-documents"
+ ],
+ "work_lines": [
+  20644,
+  37367
+ ],
+ "in_brief": "Kidd's 1911 source book gathers Swiss and French Reformed documents, from Zwingli and Zurich to Calvin's Geneva and the French churches. Many are extracts, in Latin, French or English, with his notes. Geneva's church ordinances appear as a draft, with official changes in footnotes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Kidd's source book prints documents under numbered English headings, with his introductions and footnotes. Part II, the Reformed side, holds the Swiss and French ones, beside Central European, Dutch and Scottish ones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20644,
+     "words": "PART IL REFORMED"
+    },
+    {
+     "line": 20697,
+     "words": "No. 150. The Diet of Baden, 11 Aug. 1512."
+    },
+    {
+     "line": 37262,
+     "words": "No. 330. The Report of the Venetian Ambassador"
+    },
+    {
+     "line": 36156,
+     "words": "The Heidelberg Catechism, 1563."
+    },
+    {
+     "line": 37368,
+     "words": "THE NETHERLANDS"
+    },
+    {
+     "line": 37780,
+     "words": "ANCIENT CHURCH IN SCOTLAND"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The volume is Kidd's Documents Illustrative of the Continental Reformation, printed at the Clarendon Press, Oxford. The title page is dated 1911 and his prefatory note Easter 1911.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "AT THE CLARENDON PRESS"
+    },
+    {
+     "line": 58,
+     "words": "M CM XI"
+    },
+    {
+     "line": 119,
+     "words": "Oxford: Easter 1911."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Kidd says no collection like Gee and Hardy's English one existed for studying the Continental Reformation, so in 1897 he asked Oxford's Theology Faculty to consider preparing one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "was no similar collection available for the study of the"
+    },
+    {
+     "line": 75,
+     "words": "In i<S97, I asked the Board"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Kidd says the book was first meant for a lecturer and his class, and he hopes a wider audience of English readers will also welcome it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "will be welcome to a wider audience than the lecturer"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Kidd, who is styled on the title page as a Reverend and an Oxford vicar, says he aims to trace developments that divide the churches, not only their common origins.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "REV. B. J. KIDD, D.D."
+    },
+    {
+     "line": 52,
+     "words": "VICAR OF ST. PAUL's, OXFORD"
+    },
+    {
+     "line": 97,
+     "words": "our differences, but to study them."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The documents come from many hands, among them Zwingli, the Zurich Council, Anabaptists, Calvin, Geneva's councils, the French Reformed churches and a Venetian ambassador.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23015,
+     "words": "Zwingli's sixty-seven Articles,"
+    },
+    {
+     "line": 25272,
+     "words": "The Council orders infant baptism, and"
+    },
+    {
+     "line": 32409,
+     "words": "The new ecclesiastical constitution in"
+    },
+    {
+     "line": 37262,
+     "words": "The Report of the Venetian Ambassador"
+    },
+    {
+     "line": 32395,
+     "words": "hie retentus sum, ut volebas"
+    },
+    {
+     "line": 36568,
+     "words": "The prefatory address to the King"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The Part opens with Switzerland in 1513, with some earlier items, one of 1503. Geneva's story runs to Calvin's death in 1564, France's to 1561; a Polish agreement is dated 1570.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20652,
+     "words": "SWITZERLAND IN 1513"
+    },
+    {
+     "line": 20924,
+     "words": "Prohibition of Pensions, 21 July 1503."
+    },
+    {
+     "line": 35728,
+     "words": "Calvin's farewell, and death 27 May 1564."
+    },
+    {
+     "line": 37263,
+     "words": "in France, 1561."
+    },
+    {
+     "line": 36203,
+     "words": "The Consensus Sendomiriensis,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Texts appear in Latin, French and English. For example, the Zurich Supper order gives Zwingli's preface in English and a later Latin form; Geneva's church ordinances are in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24753,
+     "words": "(i) Zzving/i's Preface."
+    },
+    {
+     "line": 24807,
+     "words": "Volo autem hie adiungere actionis formulam"
+    },
+    {
+     "line": 32447,
+     "words": "Projet d'Ordonnances Ecclésiastiques"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Many items are extracts, taken from earlier printed collections that Kidd cites, such as Egli and Calvin's Opera; dots mark passages left out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25214,
+     "words": "We believe . . . that all children"
+    },
+    {
+     "line": 25291,
+     "words": "To the preceding resolution (Egli, No. 621)"
+    },
+    {
+     "line": 32579,
+     "words": "the form of oath is given in Opera"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The Geneva ordinances printed are the draft of September to October 1541. Footnotes give the changes in the official text, which in places differ substantially, so read both together.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32447,
+     "words": "Projet d'Ordonnances Ecclésiastiques"
+    },
+    {
+     "line": 32572,
+     "words": "The officiai text substitutes"
+    },
+    {
+     "line": 32637,
+     "words": "The officia/ text, /or the rest of this paragraph, substitutes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The contents list French titles dated 1542 for Geneva's Catechism and Liturgy, but the pages print Latin forms, and the Catechism's heading there is dated 1545.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1212,
+     "words": "304. Le Catéchisme"
+    },
+    {
+     "line": 1214,
+     "words": "La forme des"
+    },
+    {
+     "line": 33265,
+     "words": "From the Catechismus Genevensis, 1545."
+    },
+    {
+     "line": 33953,
+     "words": "Precum Ecclesiasticarum Formula."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is uneven. Page headings and footnotes run into the documents, and words and accents are sometimes misread, so check any quotation against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32572,
+     "words": "The officiai text substitutes"
+    },
+    {
+     "line": 32637,
+     "words": "The officia/ text, /or the rest"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Zwingli's sixty-seven Articles",
+   "ref": "No. 186, 19 Jan. 1523",
+   "lines": [
+    23015,
+    23297
+   ],
+   "anchor": {
+    "line": 23025,
+    "words": "Christum esse unicam viam ad salutem"
+   },
+   "speaker": "Zwingli",
+   "questions": [
+    "C4.S1",
+    "C6.S4",
+    "C7.S2",
+    "C7.S7",
+    "C3.S5",
+    "C6.S6"
+   ],
+   "establishes": "Zwingli's theses on the gospel without church approval, Christ as the only way, the Mass as no sacrifice, saints' intercession, clergy marriage and purgatory.",
+   "limit": "One reformer's theses, put forward before the Zurich disputation; they are claims to be argued, not a decision of the city. Footnotes and page heads interrupt the text."
+  },
+  {
+   "id": "p2",
+   "label": "The Lord's Supper as held in Zurich",
+   "ref": "No. 206, 13 April 1525",
+   "lines": [
+    24750,
+    24995
+   ],
+   "anchor": {
+    "line": 24800,
+    "words": "four times in the year, at Easter, Whitsuntide, autumn,"
+   },
+   "speaker": "Zwingli (preface and order of service)",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Who gathered, where men and women gathered, wooden vessels, bread and cup passed seat to seat, four times a year, with a Latin form of the service.",
+   "limit": "A prescribed order, not an eyewitness account of what happened. The Latin form comes from an appendix of 1531, later than the 1525 preface."
+  },
+  {
+   "id": "p3",
+   "label": "Baptism and the Anabaptists in Zurich",
+   "ref": "Nos. 209-214, 1524-1526",
+   "lines": [
+    25182,
+    25470
+   ],
+   "anchor": {
+    "line": 25388,
+    "words": "will be drowned without mercy."
+   },
+   "speaker": "Several: Hubmaier, Grebel, the Zurich Council, prisoners and witnesses, Zwingli",
+   "questions": [
+    "C7.S1",
+    "C9.S5"
+   ],
+   "establishes": "Arguments against and for infant baptism, the Council's order to baptise infants, accounts of first adult baptisms, and the 1526 decree that rebaptisers be drowned.",
+   "limit": "The speakers oppose each other; note who speaks in each item. Some are court statements. The items are not printed in date order."
+  },
+  {
+   "id": "p4",
+   "label": "Geneva's four offices",
+   "ref": "No. 302, draft Ordinances, 1541",
+   "lines": [
+    32447,
+    32856
+   ],
+   "anchor": {
+    "line": 32448,
+    "words": "Il y a quatre ordres d'offices"
+   },
+   "speaker": "Draft church ordinances of Geneva",
+   "questions": [
+    "C6.S1",
+    "C10.S4"
+   ],
+   "establishes": "The four orders of pastors, teachers, elders and deacons, how pastors are examined and chosen, and the deacons' care for the poor and sick.",
+   "limit": "A draft as Kidd prints it, with the official text's differences in footnotes. It shows what Geneva set out to do, not how it worked in practice."
+  },
+  {
+   "id": "p5",
+   "label": "Correction and excommunication in Geneva",
+   "ref": "No. 302, sections xii-xiii",
+   "lines": [
+    33065,
+    33186
+   ],
+   "anchor": {
+    "line": 33068,
+    "words": "assemblent une fois la"
+   },
+   "speaker": "Draft church ordinances of Geneva",
+   "questions": [
+    "C6.S5",
+    "C14.S7",
+    "C7.S2"
+   ],
+   "establishes": "The elders' weekly meeting with ministers and the steps of admonition for wrong teaching, neglect of church and open faults, up to exclusion from the Supper and report to the magistrates.",
+   "limit": "A draft rule; footnotes show changes, including that ministers have no civil jurisdiction. It does not show how often the steps were used. From line 33164 a separate letter, Fabri to Farel, begins."
+  },
+  {
+   "id": "p6",
+   "label": "Calvin on the presence of Christ in the Supper",
+   "ref": "No. 303, 1542",
+   "lines": [
+    33206,
+    33264
+   ],
+   "anchor": {
+    "line": 33247,
+    "words": "Nous confessons doncq tous d'une bouche"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Calvin's account of Luther's and Zwingli's quarrel and his own statement that believers truly share in the substance of Christ's body and blood, by the Spirit.",
+   "limit": "Calvin's own view and his telling of the dispute, printed as extracts from the treatise."
+  },
+  {
+   "id": "p7",
+   "label": "The case of Servetus",
+   "ref": "No. 315, items to 1554",
+   "lines": [
+    35541,
+    35633
+   ],
+   "anchor": {
+    "line": 35621,
+    "words": "condamnèrent ledict Servet a estre mené en"
+   },
+   "speaker": "Several: Servetus, Calvin, the Geneva pastors' register, Melanchthon",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Servetus's questions; Calvin's remark to Farel that, if his authority counted, Servetus would not leave Geneva alive; the arrest; advice from four Swiss churches; the sentence to be burned alive; and Melanchthon's approval.",
+   "limit": "Kidd's extracts, mostly from Servetus's opponents, the pastors' register included. The scan damages the year of Calvin's letter to Farel: Kidd's notes point to 1547, Bonnet's edition of Calvin's letters has 13 February 1546."
+  },
+  {
+   "id": "p8",
+   "label": "The French Reformed plea to the King",
+   "ref": "No. 328, headed 26 May 1559",
+   "lines": [
+    36565,
+    36723
+   ],
+   "anchor": {
+    "line": 36610,
+    "words": "que pour maintenir nostre Seigneur"
+   },
+   "speaker": "The French Reformed churches, addressing the King",
+   "questions": [
+    "C9.S1",
+    "C5.S1"
+   ],
+   "establishes": "The churches say they suffer only for holding Christ their sole Saviour, and ask to be judged by God's word. Extracts follow on Scripture as the rule above councils and customs, and on the Trinity.",
+   "limit": "A petition by the persecuted group about itself. It states their case and does not independently show the scale of persecution. The confession is given only in Kidd's extracts."
+  }
+ ]
+}

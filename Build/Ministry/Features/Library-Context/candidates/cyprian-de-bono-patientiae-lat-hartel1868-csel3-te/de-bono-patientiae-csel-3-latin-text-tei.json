@@ -1,0 +1,520 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-de-bono-patientiae-lat-hartel1868-csel3-te/de-bono-patientiae-csel-3-latin-text-tei",
+ "file": "cyprian_de-bono-patientiae-lat_hartel1868-csel3-tei.txt",
+ "title": "On the Good of Patience, by Cyprian (Latin text, Hartel's edition)",
+ "row_ids": [
+  "cyprian_de-bono-patientiae-lat_hartel1868-csel3-tei--de-bono-patientiae-csel-3-latin-text-tei"
+ ],
+ "work_lines": [
+  103,
+  964
+ ],
+ "in_brief": "Cyprian's Latin exhortation on patience, from its source in God to waiting for God's judgment. His own letter says he wrote it during the dispute over baptising heretics. It contains harsh words about Jews and heretics.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "A letter printed as Cyprian's Epistle 73 says its writer has just composed a booklet On the Good of Patience. Hartel prints this treatise among Cyprian's works.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 15383,
+     "words": "propter hoc etiam libellum nunc de bono patientiae quantum"
+    },
+    {
+     "line": 1,
+     "words": "from S. Thasci Caecili Cypriani Opera omnia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "In that letter, on heretics' baptism, he says that, as far as he can, he does not contend with fellow bishops over heretics. To keep charity and concord patiently he wrote the booklet.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 15381,
+     "words": "seruatur a nobis patienter et leniter"
+    },
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 15408,
+     "words": "quem ad te pro mutua dilectione transmisimus"
+    },
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 15383,
+     "words": "propter hoc etiam libellum nunc de bono patientiae quantum"
+    },
+    {
+     "file": "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "line": 15377,
+     "words": "cum collegis et coepiscopis nostris non contendimus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Monceaux and Bardenhewer date the treatise to 256, during the dispute over baptism given by heretics, on the strength of that letter.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1414,
+     "words": "in  den  Tagen  des  Ketzertaufstreites  geschrieben"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 14259,
+     "words": "ie De bono patientiae, aucune hésitation n'est possible"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "They differ on the season. Monceaux puts it in spring 256. Bardenhewer says about summer 256, shortly before the council of 1 September.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1415,
+     "words": "Sommer  256,  kurz  vor  dem  am  1.  September  256"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 17590,
+     "words": "qui date du printemps de 256"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Benson, Bardenhewer and Schanz say the treatise avoids open reference to the baptism quarrel. Monceaux finds clear allusions to troubles in Carthage's community, citing its words on unity and on heretics (chapters 15 and 19).",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 25778,
+     "words": "determined  exclusion  of  the  least  provoking  allusion"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1420,
+     "words": "ohne  der  brennenden  Frage  selbst"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 32955,
+     "words": "in feiner Weise vermeidet er es"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 17750,
+     "words": "Voici des allusions évidentes aux"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The treatise speaks to \"dearest brothers\" and presents them as listening: they need patience even to hear and learn what is being said.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "De patientia locuturus, fratres dilectissimi"
+    },
+    {
+     "line": 111,
+     "words": "nunc quoque ad audientiam uestram patientiam uideo esse necessariam"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Scholars differ on the first audience. Bardenhewer says Cyprian turns especially to his clergy; Monceaux has him urging the Christians of Carthage; Benson sees marks of an address to hearers.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1417,
+     "words": "speziell  an  seinen  Klerus"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 17761,
+     "words": "chrétiens de Carthage à ne point"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 25969,
+     "words": "an  Address  to  some  audience"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a moral exhortation on patience: its source in God, Christ's example, the just of old, why it is needed, the harm of impatience, and waiting for God's judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "inde patientia incipit"
+    },
+    {
+     "line": 455,
+     "words": "Quam sit autem patientia utilis et necessaria"
+    },
+    {
+     "line": 731,
+     "words": "quid mali e contrario inpatientia inportet consideremus"
+    },
+    {
+     "line": 819,
+     "words": "nec ad uindictam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Bardenhewer, Schanz and Monceaux say Cyprian drew on Tertullian's treatise On Patience.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1421,
+     "words": "benutzt  Tertullians   Schrift  De   patientia"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 32956,
+     "words": "Die Gedanken zu der Schrift entnimmt"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 17716,
+     "words": "Cyprien, comme nous l'avons vu, y copie ordinairement"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Cyprian writes as a Christian against the philosophers: their patience is as false as their wisdom, because they do not know God's wisdom or patience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "Hanc se sectari philosophi quoque profitentur"
+    },
+    {
+     "line": 125,
+     "words": "qui nec sapientiam nec patientiam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "It speaks harshly of Jews, calling the Jewish people faithless and ungrateful and tracing the Lord's death to impatience. It says impatience also makes heretics rebels against Christ's peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 756,
+     "words": "quid Iudaicus populus circa beneficia diuina perfidus et"
+    },
+    {
+     "line": 763,
+     "words": "ad crucem quoque et ad sanguinem Domini prosiliret"
+    },
+    {
+     "line": 764,
+     "words": "inpatientia etiam in ecclesia haereticos facit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The treatise is written in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "<language ident=\"lat\">Latin</language>"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This file is a machine-corrected transcription of Hartel's 1868 Vienna edition. Its footnotes are kept unaligned, so variants should be checked against the printed page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "transcription of the printed edition (OCR corrected by the project"
+    },
+    {
+     "line": 9,
+     "words": "keeps the variant-reading footnotes only as unaligned <note> text"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Hartel's edition reports readings from manuscripts he labels S, W, G and V. S lacks the opening, taking up early in chapter 6, and breaks off in chapter 20.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 14301,
+     "words": "deest c. 1"
+    },
+    {
+     "line": 314,
+     "words": "ab his incipit"
+    },
+    {
+     "line": 834,
+     "words": "desinit S 13 fili"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In chapter 24 Hartel prints a bracketed passage on the Son to be adored. His notes report that manuscripts W and G omit it and V orders the words differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 920,
+     "words": "[pater Deus praecepit filium suam"
+    },
+    {
+     "line": 930,
+     "words": "WG; diuerso ordine uerba ita collocat V"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The Life of Cyprian ascribed to Pontius asks where Christians would have learned patience; Schanz's history reads this as pointing to this treatise.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 40687,
+     "words": "unde sic misericordiam"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 31939,
+     "words": "De bono patientiae = unde patientiam disceremus"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 14279,
+     "words": "Pontius est mentionné entre le De bono patientiae"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise, lines 105-962; Epistle 73, chapter 26; Monceaux, Bardenhewer and Schanz passages on the work"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The philosophers' patience and the Christian's",
+   "ref": "chapters 2-3",
+   "lines": [
+    123,
+    192
+   ],
+   "anchor": {
+    "line": 165,
+    "words": "Nos autem, fratres dilectissimi, qui philosophi non uerbis sed"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Cyprian rejects the patience the philosophers profess and grounds Christian patience in God: servants and sons should imitate their Lord and Father.",
+   "limit": "One Christian writer's polemic against philosophers; it is not evidence of what philosophers themselves held or how they lived."
+  },
+  {
+   "id": "p2",
+   "label": "God's patience with a world that offends him",
+   "ref": "chapters 4-5",
+   "lines": [
+    195,
+    286
+   ],
+   "anchor": {
+    "line": 195,
+    "words": "Qualis uero in Deo et quanta patientia"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C2.S2",
+    "C3.S1"
+   ],
+   "establishes": "God bears with temples and false worship, gives sun and rain to all, and delays a fixed day of judgment so people may turn; his children imitate him by loving enemies.",
+   "limit": "A preacher's account of God's character, supported by scripture quotations; the delay described ends in judgment, when repentance no longer helps."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's patience in his life and death",
+   "ref": "chapters 6-8",
+   "lines": [
+    288,
+    389
+   ],
+   "anchor": {
+    "line": 341,
+    "words": "Sub ipsa autem passione et cruce"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C1.S6",
+    "C11.S1"
+   ],
+   "establishes": "Cyprian walks through Jesus's birth, baptism, fasting, foot-washing, bearing with Judas and silence under abuse. He blames the Jews for the killing, yet says even the killers are received if they repent.",
+   "limit": "An exhortation drawing out one quality, patience. It is Cyprian's reading of the gospel story, hostile to Jews in places, not an independent report."
+  },
+  {
+   "id": "p4",
+   "label": "Why life is hard and why to hold on",
+   "ref": "chapters 11-13",
+   "lines": [
+    455,
+    578
+   ],
+   "anchor": {
+    "line": 529,
+    "words": "Domini et magistri nostri salutare praeceptum est"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C14.S1",
+    "C4.S4",
+    "C12.S6"
+   ],
+   "establishes": "Toil and tears follow from Adam's sentence; Christians face more from the devil and persecution, including loss of property and prison, and must persevere to the end to be saved.",
+   "limit": "Cyprian's explanation and urging to his hearers; the list of sufferings is rhetorical and does not record particular events.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p5",
+   "label": "Patience, unity and forgiveness",
+   "ref": "chapters 14-16",
+   "lines": [
+    583,
+    673
+   ],
+   "anchor": {
+    "line": 634,
+    "words": "Quid deinde, ut non iuras neque maledicas"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C14.S5",
+    "C9.S3"
+   ],
+   "establishes": "Patience guards against grave sins and holds love and unity together; without it one cannot forgive every wrong or pray for persecutors, as Stephen did for those stoning him.",
+   "limit": "Moral teaching on what Christians ought to do; it does not show how far his hearers did it."
+  },
+  {
+   "id": "p6",
+   "label": "Pain, fever and bereavement: Job and Tobias",
+   "ref": "chapters 17-18",
+   "lines": [
+    677,
+    727
+   ],
+   "anchor": {
+    "line": 688,
+    "words": "nec aliud magis iniustos discernit"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "Since the body became weak and mortal, patience is needed for losses, fevers, wounds and the death of loved ones; Job and Tobias are held up as models.",
+   "limit": "Counsel to endure, with scriptural examples. It frames suffering as testing; the sufferers it describes are figures from scripture, not cases reported from his own day."
+  },
+  {
+   "id": "p7",
+   "label": "Impatience as the devil's evil",
+   "ref": "chapter 19",
+   "lines": [
+    730,
+    770
+   ],
+   "anchor": {
+    "line": 764,
+    "words": "inpatientia etiam in ecclesia haereticos facit"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C2.S7",
+    "C11.S1"
+   ],
+   "establishes": "Cyprian traces the devil's fall and human ruin to impatience, then Cain, Esau, the Jewish people and the heretics who break the church's peace.",
+   "limit": "Sharp polemic against Jews and heretics in one writer's sermon-like argument; it is no evidence of what either group did or thought."
+  },
+  {
+   "id": "p8",
+   "label": "Wait for God's day; do not seek revenge",
+   "ref": "chapters 21-24",
+   "lines": [
+    814,
+    962
+   ],
+   "anchor": {
+    "line": 814,
+    "words": "Et quoniam plurimos scio, fratres dilectissimi"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Knowing many want quick revenge on persecutors, whom he names as Jews, pagans and heretics, Cyprian tells them to wait: the martyrs must wait, and Christ, once silent, will come to judge.",
+   "limit": "His urging shows that he knew of such wishes among Christians; the fiery judgment is drawn from scripture and preached as certain.",
+   "read_with": "p2"
+  }
+ ]
+}

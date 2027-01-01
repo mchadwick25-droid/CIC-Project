@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "rabaut-saint-etienne-old-cevenol-seddon1911/the-old-cevenol-seddon-s-translation-1911",
+ "file": "rabaut-saint-etienne_old-cevenol_seddon1911.txt",
+ "title": "The Old Cevenol, a story of a persecuted French Protestant (Seddon's 1911 translation)",
+ "row_ids": [
+  "rabaut-saint-etienne_old-cevenol_seddon1911--the-old-cevenol-seddon-s-translation-1911"
+ ],
+ "work_lines": [
+  135,
+  3791
+ ],
+ "in_brief": "A story about an invented French Protestant, Ambroise Borely, who suffers under the laws against his people. Its translator attributes it to the preacher Rabaut Saint-Etienne. It argues against those laws, often with irony. The English follows a later edition and mixes in remarks by its editor and translator.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Seddon says the story was written by Rabaut Saint-Etienne, a Protestant preacher and son of the preacher Paul Rabaut, who ministered to the Church of the Desert.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "It  was  written  by  Rabaut"
+    },
+    {
+     "line": 93,
+     "words": "the  son  of  a  preacher — Paul  Rabaut"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Seddon calls the book a story with a fictitious hero, and judges it a faithful description of what Christians in France endured under the Revocation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "Cevenol\"  is  a  story.  Ambroise  Borely  is  a  fictitious  hero"
+    },
+    {
+     "line": 102,
+     "words": "faithful  description  of  the  experiences"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The narrative presents itself as anecdotes gathered by Ambroise's friend Mr. Chesterman, which a narrator says were then translated into French with a translator's freedom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "to  gather  together  anecdotes  of  his  life"
+    },
+    {
+     "line": 156,
+     "words": "we  translated  it  into  French"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Seddon translated from Pastor Charles Dardier's edition, published at Toulouse and dated 1893, and not from an eighteenth-century printing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "edited  by  Pastor  Charles  Dardier"
+    },
+    {
+     "line": 118,
+     "words": "and  is  dated  1893"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The held 1784 French opens with the merchant himself speaking as \"I\"; Seddon's text speaks of him through a French translator. Check quotations against the French.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "rabaut-saint-etienne_vieux-cevenol-fra_1784.txt",
+     "line": 46,
+     "words": "inoi  ÎF ilLîams  Jeflerman"
+    },
+    {
+     "line": 154,
+     "words": "having  fallen  into  our  hands"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Seddon says the first edition appeared about ten years before the French Revolution. The repository's French copy is catalogued as 1784.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "about  ten  years  before  the  great  French  Revolution"
+    },
+    {
+     "file": "rabaut-saint-etienne_vieux-cevenol-fra_1784.txt",
+     "line": 4,
+     "words": "Publication Date: 1784"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "This is an English translation from French, by Alfred E. Seddon, published in Cincinnati in 1911.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "Translated  from  the  French"
+    },
+    {
+     "line": 65,
+     "words": "THE  STANDARD  PUBLISHING  COMPANY"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Seddon says the editor of the Christian Standard proposed to publish writing on French Christians' struggles against the Papacy, and Seddon translated this book himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "proposes  to  pubhsh  such  Hterature"
+    },
+    {
+     "line": 113,
+     "words": "and  profit  in  translating  it  myself"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Seddon writes for Christians in America. He quotes Dardier, whose 1893 edition had young French Protestants especially in view.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "I  am  glad  that  the  editor"
+    },
+    {
+     "line": 123,
+     "words": "to  the  young  Protestants  of  our  own  day"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The book pleads against the penal laws: Ambroise urges magistrates to tell the king how abominable the laws they administer in his name are.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3654,
+     "words": "is  to  inform  the  king,  who  has  been  deceived"
+    },
+    {
+     "line": 3664,
+     "words": "the  protesting  voices  of  the  magistrates"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Much praise of the persecution is ironic. The narrator says soldiers tortured heretics \"for the great good of the heretics\"; do not quote such lines as approval.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 221,
+     "words": "the  great  good  of  the  heretics,  tortured  them"
+    },
+    {
+     "line": 192,
+     "words": "in  France  they  may  continue  to  imagine"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Seddon puts extra material, including the French editor's remarks, into the body of the text instead of footnotes. Check whose voice a sentence is before quoting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 715,
+     "words": "readers  with  footnotes,  will"
+    },
+    {
+     "line": 917,
+     "words": "Here  the  translator  would  like  to  add  his  remark"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Chapter notes and appended extracts report decrees, shootings and abuses with dates. These are separate from the invented story, and this record has not checked them elsewhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2086,
+     "words": "Notes  to  Chapter  X"
+    },
+    {
+     "line": 2117,
+     "words": "These  royal  decrees  have  been  the  cause"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Seddon adds his own polemic against the Church of Rome, saying \"it is estimated\" that seventy thousand died for conscience under Henry VIII. The words are his, not Rabaut's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 917,
+     "words": "Here  the  translator  would  like  to  add  his  remark"
+    },
+    {
+     "line": 920,
+     "words": "It  is  estimated  that  seventy"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Seddon's preface and title pages, lines 40-135"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Soldiers sent to convert the town",
+   "ref": "Chapter I",
+   "lines": [
+    142,
+    323
+   ],
+   "anchor": {
+    "line": 200,
+    "words": "two  battalions  of  missionaries"
+   },
+   "speaker": "The narrator, telling a fictional family's story with irony",
+   "questions": [
+    "C9.S1",
+    "C9.S5"
+   ],
+   "establishes": "How the story pictures forced conversion by soldiers: billeting, torture, pillage and the death of Ambroise's father.",
+   "limit": "A fictionalised scene by a Protestant advocate, written to move readers. It is not an eyewitness record of one town."
+  },
+  {
+   "id": "p2",
+   "label": "Trades and careers closed to Protestants",
+   "ref": "Chapter III",
+   "lines": [
+    391,
+    670
+   ],
+   "anchor": {
+    "line": 413,
+    "words": "profession  of  the  law  was"
+   },
+   "speaker": "The narrator and characters, including a lawyer, a doctor and an apothecary",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "The story's account of professions forbidden to Protestants, and the advantage open to those who would comply with a Catholic rite against conscience.",
+   "limit": "Told through a fictional young man's visits. The doctor's and apothecary's praise of the bans is satire, not the book's own view."
+  },
+  {
+   "id": "p3",
+   "label": "A Huguenot's corpse dragged through the streets",
+   "ref": "Chapter IX",
+   "lines": [
+    1600,
+    1882
+   ],
+   "anchor": {
+    "line": 1607,
+    "words": "dragging  through  the  mud  a  naked  corpse"
+   },
+   "speaker": "The narrator; an overheard Jesuit and householder; then appended editorial cases",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The story's scene of punishing a refused last sacrament, and an argument that force makes hypocrites. Appended notes give named cases from the 1740s.",
+   "limit": "The dialogue is invented and the Jesuit is scripted as an opponent. The appended cases are the author's or editor's reports, not checked here."
+  },
+  {
+   "id": "p4",
+   "label": "Shot at a prayer meeting; laws at the deathbed",
+   "ref": "Chapter X with its notes",
+   "lines": [
+    1883,
+    2146
+   ],
+   "anchor": {
+    "line": 1930,
+    "words": "persons  had  gathered  for"
+   },
+   "speaker": "The narrator; Ambroise's mother; a surgeon and a friend; then chapter notes",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Secret prayer in the woods attacked by soldiers, laws that pursue the dying, and notes listing decrees and soldiers firing on meetings.",
+   "limit": "The mother's death is fiction. The notes make historical claims in an advocate's voice."
+  },
+  {
+   "id": "p5",
+   "label": "Psalm singing in the prison dungeons",
+   "ref": "Chapter XII",
+   "lines": [
+    2479,
+    2654
+   ],
+   "anchor": {
+    "line": 2541,
+    "words": "singing  of  psalms"
+   },
+   "speaker": "The narrator, then a note from the French editor giving a royal decree",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "The story shows prisoners for religion singing psalms, recalling Scripture, and praying for those who beat them. The note gives a 1685 decree on women who refuse to convert.",
+   "limit": "An idealised scene in an invented story: what the book holds up as faithful conduct. The editor warns that the decree will not be found in the parliamentary registers."
+  },
+  {
+   "id": "p6",
+   "label": "A worship assembly in the open country",
+   "ref": "Chapter XVI, the gathering",
+   "lines": [
+    2931,
+    3049
+   ],
+   "anchor": {
+    "line": 2940,
+    "words": "into  a  desert  place  of"
+   },
+   "speaker": "The narrator, then a young traveller and a Protestant of the company",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The story's picture of a large summer assembly with public prayers, praise and a discourse urging a virtuous life. A Protestant then defends Marot's psalms, Goudimel's music and worship in a language people understand.",
+   "limit": "A fictional scene; the figure of about four thousand belongs to it. The defence of the psalms is a character's speech.",
+   "read_with": "p7"
+  },
+  {
+   "id": "p7",
+   "label": "Why meet publicly; a time without ministers",
+   "ref": "Chapter XVI, the debate",
+   "lines": [
+    3193,
+    3415
+   ],
+   "anchor": {
+    "line": 3311,
+    "words": "performed  the  office  of  minister"
+   },
+   "speaker": "Two travellers and a Protestant company, including Ambroise",
+   "questions": [
+    "C7.S4",
+    "C2.S4"
+   ],
+   "establishes": "A Protestant says people deprived of ministers met in secret and prophets arose, which he calls fanaticism, until regular worship returned. Ambroise defends open assemblies as loyal.",
+   "limit": "One speaker's hostile account of the prophets, inside invented dialogue. It reflects the book's preference for ordered worship."
+  },
+  {
+   "id": "p8",
+   "label": "A marriage declared void by law",
+   "ref": "Chapter XVII",
+   "lines": [
+    3418,
+    3673
+   ],
+   "anchor": {
+    "line": 3483,
+    "words": "there  can  be  no  legal"
+   },
+   "speaker": "The narrator; a lawyer; Ambroise; his judges",
+   "questions": [
+    "C8.S4",
+    "C12.S6"
+   ],
+   "establishes": "The story's case that French law recognised only Catholic marriage, so a Protestant couple's child was declared illegitimate.",
+   "limit": "A fictional lawsuit used to argue against the law. The legal opinions are reported inside the story and are not checked here."
+  }
+ ]
+}

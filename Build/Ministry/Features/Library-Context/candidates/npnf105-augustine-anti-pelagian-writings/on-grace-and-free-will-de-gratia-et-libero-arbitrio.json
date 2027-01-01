@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-grace-and-free-will-de-gratia-et-libero-arbitrio",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On Grace and Free Will",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-grace-and-free-will-de-gratia-et-libero-arbitrio"
+ ],
+ "work_lines": [
+  18346,
+  19794
+ ],
+ "in_brief": "Augustine writes to Valentinus and the monks of Adrumetum, who were divided over grace and free will. He argues from Scripture that both are real: God's commands show the will is free, yet nothing good is done without grace, which no one earns. Two covering letters come first.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine says in his Retractations, quoted at the head, that he wrote the book On Grace and Free Will and addressed it to the monks of Adrumetum.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18366,
+     "words": "It is in consequence of their opinions that I wrote the book"
+    },
+    {
+     "line": 18366,
+     "words": "This work I addressed to the monks of Adrumetum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates the treatise to 426 or 427, because Augustine's Retractations, which it puts about 427, name it among the very last of his works.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18564,
+     "words": "written in a.d. 426 or a.d. 427"
+    },
+    {
+     "line": 644,
+     "words": "One Book. Written in 426 or 427."
+    },
+    {
+     "line": 18370,
+     "words": "they are in that work mentioned the very last"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Valentinus and the brothers with him, a community living in continence at Adrumetum.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18581,
+     "words": "my brother Valentinus, and the rest of you"
+    },
+    {
+     "line": 18767,
+     "words": "your society, in which you are leading lives of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Members of the community told Augustine of a quarrel: some preached grace so as to deny free will and judgment by works; many of them disagreed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18393,
+     "words": "have told us that your monastery was disturbed with no small commotion"
+    },
+    {
+     "line": 18397,
+     "words": "many of you do not entertain this opinion"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Benjamin Warfield relates that the quarrel began when Augustine's letter to Sixtus of Rome was read aloud in the monastery without the abbot's knowledge.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1606,
+     "words": "without the knowledge of the abbot, Valentinus, it was read aloud to the monks"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A treatise written to the community, arguing mainly from passage after passage of Scripture, and sent with covering letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18597,
+     "words": "He has revealed to us, through His Holy Scriptures"
+    },
+    {
+     "line": 18498,
+     "words": "I have written a book likewise for you"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is Augustine's side. He opposes both those who deny free will for grace's sake and Pelagians who, as he reports them, say grace follows our merits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18577,
+     "words": "But since there are some persons who so defend"
+    },
+    {
+     "line": 18420,
+     "words": "who say that the grace of God is bestowed according to our own merits"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "With the letters and book Augustine sent documents from African councils and Roman bishops against the Pelagians, and pointed the monks to Cyprian on the Lord's Prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18501,
+     "words": "They take with them other documents besides"
+    },
+    {
+     "line": 18508,
+     "words": "the work of the most blessed martyr Cyprian on the Lord"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Late in the book Augustine says God inclines human wills toward good in mercy, or toward evil as their deserts require, always justly. Read those chapters with that condition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19695,
+     "words": "God works in the hearts of men to incline their wills whithersoever"
+    },
+    {
+     "line": 19696,
+     "words": "never doubt that some ill deserts of their own have first occurred"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work has a Latin title, De gratia et libero arbitrio; this is an English translation of the Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18362,
+     "words": "de gratia et libero arbitrio."
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Peter Holmes's translation from the Edinburgh series, revised by Benjamin Warfield for the Nicene and Post-Nicene Fathers, with a preface dated 1887.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "translated by Dr. Wallis; the others by Dr. Holmes"
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    },
+    {
+     "line": 702,
+     "words": "New York, September, 1887."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Augustine argues that Scripture shows both a free choice of will, since God gives commands, and a grace without which no good can be done and which is not given for merits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18597,
+     "words": "precepts themselves would be of no use to a man unless"
+    },
+    {
+     "line": 18767,
+     "words": "without which we are not able to do any good thing"
+    },
+    {
+     "line": 18906,
+     "words": "grace is not given according to our merits"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "An editor's note says Augustine wrote two works for these monks: this one first, and then On Rebuke and Grace.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18369,
+     "words": "for whose instruction Augustin composed the two following treatises"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Benjamin Warfield relates that monks from Adrumetum travelled to Augustine at Hippo, and that when they were ready to leave he gave them this treatise, composed for their use.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1609,
+     "words": "permitted to journey to Hippo"
+    },
+    {
+     "line": 1617,
+     "words": "placed in their hands a treatise composed for their especial use"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Grace, free will and the fate of infants",
+   "ref": "Letter II (215), 1",
+   "lines": [
+    18487,
+    18496
+   ],
+   "anchor": {
+    "line": 18491,
+    "words": "only infants, who have not yet done any works of their own"
+   },
+   "speaker": "Augustine, in his second letter to Valentinus",
+   "questions": [
+    "C4.S2",
+    "C3.S7",
+    "C4.S1"
+   ],
+   "establishes": "Unbaptised infants are condemned for original sin alone; others also for their own acts; the good are rewarded for a good will they received by grace.",
+   "limit": "Augustine's statement to one community in the Pelagian quarrel; he states it without arguing it here."
+  },
+  {
+   "id": "p2",
+   "label": "God's commands show that the will is free",
+   "ref": "Ch. 2-4",
+   "lines": [
+    18595,
+    18710
+   ],
+   "anchor": {
+    "line": 18597,
+    "words": "precepts themselves would be of no use to a man unless"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Commands, rewards and the removal of excuses show a free choice of will; no one can blame God for sin.",
+   "limit": "This is one half of the argument; the chapters on grace that follow limit what the will can do alone."
+  },
+  {
+   "id": "p3",
+   "label": "Grace comes before merit and must keep accompanying",
+   "ref": "Ch. 13",
+   "lines": [
+    18904,
+    18928
+   ],
+   "anchor": {
+    "line": 18906,
+    "words": "grace is not given according to our merits"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Grace is given where there are only evil merits; good merits begin through it, and even the justified must lean on it or fall.",
+   "limit": "A theological argument from Scripture in a dispute, not a description of anyone's experience."
+  },
+  {
+   "id": "p4",
+   "label": "Faith, works and eternal life",
+   "ref": "Ch. 18-21",
+   "lines": [
+    19011,
+    19102
+   ],
+   "anchor": {
+    "line": 19016,
+    "words": "Impossible is it that such a character should be deemed"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Faith without good works is not enough; faith that works by love is rewarded with eternal life, which is still grace because the good works are God's gift.",
+   "limit": "Augustine's reading of Paul and James, set against two opposite errors: relying on faith without good works, and boasting of works as one's own."
+  },
+  {
+   "id": "p5",
+   "label": "Why God commands what people cannot yet do",
+   "ref": "Ch. 32",
+   "lines": [
+    19317,
+    19368
+   ],
+   "anchor": {
+    "line": 19319,
+    "words": "God commands some things which we cannot do"
+   },
+   "speaker": "Augustine, answering a Pelagian saying he quotes",
+   "questions": [
+    "C4.S3",
+    "C4.S1",
+    "C7.S3"
+   ],
+   "establishes": "Some commands exceed us so that we learn what to ask for; we truly will and act, but God makes us will and do good.",
+   "limit": "The quoted opening saying is the Pelagians'; the answer is Augustine's."
+  },
+  {
+   "id": "p6",
+   "label": "A weak will, a great love and Peter",
+   "ref": "Ch. 33",
+   "lines": [
+    19370,
+    19408
+   ],
+   "anchor": {
+    "line": 19397,
+    "words": "He operates, therefore, without us, in order that we may will"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "A will too weak to obey is already good but small; God starts it without us and works with us as it grows, as with Peter before and after his denial.",
+   "limit": "Augustine's account of grace beginning and cooperating, given to these monks."
+  },
+  {
+   "id": "p7",
+   "label": "God and the hardening of hearts",
+   "ref": "Ch. 43",
+   "lines": [
+    19693,
+    19707
+   ],
+   "anchor": {
+    "line": 19695,
+    "words": "sometimes manifest, sometimes secret, but always righteous"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "God turns wills toward good in mercy or toward evil in just judgment; wickedness was not made by God but came from Adam or was increased by people's own will.",
+   "limit": "Augustine's conclusion from the preceding Bible examples. He holds that those hardened had first deserved it, and says God's judgment is sometimes plain and sometimes secret, but always righteous."
+  },
+  {
+   "id": "p8",
+   "label": "Infants, baptism and God's hidden judgments",
+   "ref": "Ch. 44-45",
+   "lines": [
+    19709,
+    19772
+   ],
+   "anchor": {
+    "line": 19712,
+    "words": "But most certainly there is no prevenient merit"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S2",
+    "C4.S3",
+    "C3.S7",
+    "C4.S5"
+   ],
+   "establishes": "Infants receive grace without merit. Why one is baptised and another dies unbaptised he leaves to God's secret, just judgment. Pharaoh, he adds, was hardened both by God and by his own free will.",
+   "limit": "Augustine's use of infant baptism against the Pelagians. He offers no reason for the difference, only that God will reveal it, if not in this life then in the next."
+  }
+ ]
+}

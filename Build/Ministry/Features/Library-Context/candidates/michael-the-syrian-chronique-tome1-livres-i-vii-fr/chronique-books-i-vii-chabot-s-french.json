@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "michael-the-syrian-chronique-tome1-livres-i-vii-fr/chronique-books-i-vii-chabot-s-french",
+ "file": "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899.txt",
+ "title": "Michael the Syrian, Chronicle, Books I to VII (Chabot's French translation)",
+ "row_ids": [
+  "michael-the-syrian_chronique-tome1-livres-i-vii-fra_chabot1899--chronique-book-vii-syriac-renaissance-chronicle-french"
+ ],
+ "work_lines": [
+  229,
+  62295
+ ],
+ "in_brief": "A compiled world history by Michael the Syrian, Jacobite patriarch of Antioch from 1166 to 1199, in Chabot's French of 1899. Books I to VII run to the death of Theodosius. It retells older historians from inside its own church. Its opening comes from an Armenian abridgement.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Chabot's title page presents the work as the Chronicle of Michael the Syrian, Jacobite patriarch of Antioch from 1166 to 1199.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62709,
+     "words": "PATRIARCHE JACOBITE D'ANTIOCHE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The dates 1166-1199 on the title page are Michael's patriarchate, so this is a twelfth-century account of events many centuries older.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 62709,
+     "words": "PATRIARCHE JACOBITE D'ANTIOCHE"
+    },
+    {
+     "line": 55198,
+     "words": "Sur le commencement du règne de Constantin"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The author's preface calls the work a compilation from church and secular writers, choosing what was useful and passing over much that was already widely told.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "je me suis abstenu d'entrer"
+    },
+    {
+     "line": 234,
+     "words": "j'ai compilé, en recueillant, des écrivains ecclésiastiques"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface gives the aim: to rouse many from their laziness and to clear away the darkness of ignorance, leaving the work as a treasure to the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "de réveiller par là la paresse"
+    },
+    {
+     "line": 237,
+     "words": "Je laisserai ce trésor à l'Eglise"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface addresses devout and studious brothers, and leaves the work to the Church and the teachers of the children of the new Sion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "Frères dévots et studieux"
+    },
+    {
+     "line": 237,
+     "words": "Je laisserai ce trésor à l'Eglise"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The preface and opening lines are not from the Syriac manuscript: Chabot supplies them from an Armenian abridgement, translated into French by D. Parisot. The Syriac begins partway through Book I, chapter I.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "nous suppléons le début de la Chronique par"
+    },
+    {
+     "line": 249,
+     "words": "la traduction de l'abrégé arménien"
+    },
+    {
+     "line": 315,
+     "words": "rité 930 [1] ans"
+    },
+    {
+     "line": 339,
+     "words": "Ici commence le"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The preface lists earlier historians as the building material, among them Africanus, Eusebius, Socrates, Theodoret, John of Asia, Jacob of Edessa and the patriarch Denys.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "noms des historiens dont nous nous proposons"
+    },
+    {
+     "line": 277,
+     "words": "Saint Jacques d'Edesse fît d'eux tous un abrégé"
+    },
+    {
+     "line": 279,
+     "words": "Denys le patriarche écrivit depuis Maurice"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Chabot notes that for the council of Nicaea, Michael summarizes the church history of Socrates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55636,
+     "words": "Michel résume le texte de Sockate"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The work speaks from the writer's own church: it uses Theodoret but calls him a heretic and outside their religion. Chabot says many Jacobites regard Theodoret as Nestorian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "Théodoret, l'hérétique"
+    },
+    {
+     "line": 55282,
+     "words": "qui est en dehors de notre"
+    },
+    {
+     "line": 55294,
+     "words": "Théodoret est regardé comme nestorien"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Apart from the opening, the French is a translation from Syriac: the bold figures set in it point to the pages of the Syriac text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "Les chiffres en caractères gras insérés dans la traduction"
+    },
+    {
+     "line": 340,
+     "words": "texte syriaque de notre manuscrit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Chabot's first volume, Paris 1899, holding the French of Books I to VII; he postponed his full introduction, including the study of Michael's sources, to the last part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "Elle paraîtra donc avec le dernier fascicule"
+    },
+    {
+     "line": 62287,
+     "words": "Fin du septième Livre"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Chabot reports very many errors in the chronological tables. He says they stood already in the Orfa original and are repeated in the Arabic version, not made by his manuscript's copyist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16462,
+     "words": "La transcription de ces Canons a donné lieu"
+    },
+    {
+     "line": 16464,
+     "words": "trouvent déjà dans l'original d'Oifa"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Chabot warns that the author calls Constantine's father Constantine too, and several times confuses events belonging to the father with those of the son.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16439,
+     "words": "qui donne le nom de Constantin à Constance Chlore"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Many pages set two narratives in parallel columns, and in this scan columns and footnotes follow one another, so one story can break off and resume later.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12708,
+     "words": "Sache, lecteur, que maintenant et désormais"
+    },
+    {
+     "line": 12710,
+     "words": "chapitre concernant les Apôtres et les Pères"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Chabot speaks of the first five books as a simple translation, the part answering to Eusebius's Chronicle. From Book VI, he says, the work becomes a truly Syrian document, by its originality or its sources.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "la Chronique cesse d'être une simple"
+    },
+    {
+     "line": 192,
+     "words": "pour la partie qui répond à la Chronique d'Eusèbe"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "Book I starts with Adam. Book VII covers 84 years, from the start of Constantine's reign to the last year of the emperor Theodosius's life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "DEPUIS ADAM JUSQU'aU DELUGE"
+    },
+    {
+     "line": 62287,
+     "words": "Fin du septième Livre"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, Chabot's foreword (lines 90-227) and the author's preface (lines 229-302)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The author's preface and list of historians",
+   "ref": "Preface",
+   "lines": [
+    229,
+    302
+   ],
+   "anchor": {
+    "line": 231,
+    "words": "Frères dévots et studieux"
+   },
+   "speaker": "The chronicle's author, in French from an Armenian abridgement",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Why the work was compiled and which historians it says it draws on.",
+   "limit": "Supplied from an Armenian abridgement, not the Syriac manuscript; a list of names does not show how each was used."
+  },
+  {
+   "id": "p2",
+   "label": "Marcion's break and teaching",
+   "ref": "Book VI, ch. 5",
+   "lines": [
+    14162,
+    14275
+   ],
+   "anchor": {
+    "line": 14162,
+    "words": "Histoire de Marcion"
+   },
+   "speaker": "The chronicle's narrator, hostile to Marcion",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "How this chronicle remembers Marcion: refusal to bow to a younger man for ordination, then teaching of a Good, a Just and evil matter, with the Creator and Prophets despised.",
+   "limit": "A much later opponent's account, not Marcion's own words; the right-hand column on Polycarp is interleaved."
+  },
+  {
+   "id": "p3",
+   "label": "Polycarp's trial and death",
+   "ref": "Book VI, ch. 5",
+   "lines": [
+    14190,
+    14308
+   ],
+   "anchor": {
+    "line": 14192,
+    "words": "le bienheureux Polycarpe priait"
+   },
+   "speaker": "The chronicle's narrator, with Polycarp and the judge speaking",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "How this chronicle tells Polycarp's prayer, his refusal to despise Christ, the fire that did not burn him, his death by the sword, and the gathering of his bones.",
+   "limit": "A twelfth-century retelling, not an eyewitness record; lines on Marcion from the other column fall in the middle."
+  },
+  {
+   "id": "p4",
+   "label": "The council of Nicaea",
+   "ref": "Book VII, ch. 2",
+   "lines": [
+    55601,
+    55798
+   ],
+   "anchor": {
+    "line": 55601,
+    "words": "CHAPITRE II DU LIVRE VII"
+   },
+   "speaker": "The chronicle's narrator, drawing on Socrates",
+   "questions": [
+    "C6.S3",
+    "C2.S5",
+    "C6.S7",
+    "C6.S6"
+   ],
+   "establishes": "How the council is remembered: Constantine's summons and presence, the creed, exile for refusers, Easter, and Paphnutius against forbidding clergy marriage. Helena's finding of the Cross is told in between.",
+   "limit": "Retold eight centuries later, praising the emperor. Chabot doubts that Ephrem attended, and his footnotes break up the text."
+  },
+  {
+   "id": "p5",
+   "label": "The synod of Tyre and Arsenius's hand",
+   "ref": "Book VII, ch. 3",
+   "lines": [
+    57208,
+    57387
+   ],
+   "anchor": {
+    "line": 57275,
+    "words": "allèrent h Tyr. Ils coupèrent la main"
+   },
+   "speaker": "The chronicle's narrator, siding with Athanasius",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The charges against Athanasius, Arsenius shown with both hands, the emperor's sentence of exile, and a charge against Eustathius of Antioch.",
+   "limit": "Partisan and late; two parallel columns are interleaved with Chabot's notes, so order must be followed with care."
+  },
+  {
+   "id": "p6",
+   "label": "Ephrem's hymns against Harmonius's songs",
+   "ref": "Book VII, ch. 7",
+   "lines": [
+    60630,
+    60702
+   ],
+   "anchor": {
+    "line": 60630,
+    "words": "Le docteur Mar Ephrem était riche"
+   },
+   "speaker": "The chronicle's narrator",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "That Ephrem is remembered as borrowing the measure of Harmonius's attractive songs to make hymns full of piety.",
+   "limit": "A later memory of the fourth century, hostile to Bardaisan's son; other column text and footnotes fall between its two halves."
+  },
+  {
+   "id": "p7",
+   "label": "Theophilus, Theodosius and the Alexandrian temples",
+   "ref": "Book VII, ch. 8",
+   "lines": [
+    62137,
+    62177
+   ],
+   "anchor": {
+    "line": 62139,
+    "words": "détruire le temple des idoles"
+   },
+   "speaker": "The chronicle's narrator",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "That the chronicle tells of the Serapis temple's destruction, pagans killing many Christians, and the emperor's order to execute the killers and destroy Egypt's temples.",
+   "limit": "A late Christian retelling; Chabot says the passage translates Socrates and is mutilated, with missing words."
+  }
+ ]
+}

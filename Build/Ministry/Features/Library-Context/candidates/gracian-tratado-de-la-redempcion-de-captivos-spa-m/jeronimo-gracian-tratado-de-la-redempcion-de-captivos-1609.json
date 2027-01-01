@@ -1,0 +1,393 @@
+{
+ "schema_version": 1,
+ "work_key": "gracian-tratado-de-la-redempcion-de-captivos-spa-m/jeronimo-gracian-tratado-de-la-redempcion-de-captivos-1609",
+ "file": "gracian_tratado-de-la-redempcion-de-captivos-spa_momarte1609.txt",
+ "title": "Treatise on the ransoming of captives, by Jerónimo Gracián (1609)",
+ "row_ids": [
+  "gracian_tratado-de-la-redempcion-de-captivos-spa_momarte1609--jeronimo-gracian-tratado-de-la-redempcion-de-captivos-1609"
+ ],
+ "work_lines": [
+  13,
+  2463
+ ],
+ "in_brief": "A Spanish Carmelite who had been a captive in Tunis argues that Christians should ransom captives. He describes their sufferings and why many give up their faith, then tells of his own capture and release. It is an advocate's plea, hostile to the captors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives Fray Gerónimo Gracián de la Madre de Dios, a Carmelite born in Valladolid, who had been captive of Mami Corzo, pasha of Tunis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "Por F. Geronymo Gradan de la Madre de Dios"
+    },
+    {
+     "line": 32,
+     "words": "que fue captiuo de Mammi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This copy was printed at Brussels by Juan Momarte in 1609, with licence and privilege.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "En cafa de luán Momarte, detras"
+    },
+    {
+     "line": 40,
+     "words": "Con gracia y Preuikgio."
+    },
+    {
+     "line": 38,
+     "words": "la cafa de la Villa. Año 1609."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Gracián says Pope Clement VIII, moved by his spoken account of captives in Barbary, told him to put it in writing and referred him to Cardinal Baronio.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "I ¡mmta á V. Santidad , de algunos"
+    },
+    {
+     "line": 73,
+     "words": "dio Condoliofty y enterneciofe oyéndome"
+    },
+    {
+     "line": 75,
+     "words": "remitiéndome al Cardenal B aromo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He says he meant to print it and send it to Spain and elsewhere, so that faithful Christians would read it, feel compassion and give alms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "redempcion de Ca ptiuos¿ con intento"
+    },
+    {
+     "line": 84,
+     "words": "que leyéndole los fieles Cbnsíianos,fe mueuan"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "He says he gave the treatise to Clement VIII on leaving captivity. The captivity account was finished later: it mentions that pope's death and coming to Flanders to print. The title page has 1609.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1849,
+     "words": "pa Clemente VIII . luego que vine de"
+    },
+    {
+     "line": 2298,
+     "words": "ítro Señor paral! al Santo Papa Clemente VIII"
+    },
+    {
+     "line": 2301,
+     "words": "modidad, vine a ellos eílados de F1 andes"
+    },
+    {
+     "line": 38,
+     "words": "la cafa de la Villa. Año 1609."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The latest Trinitarian redemption it reports was in May 1595, so this part was probably written soon after, well before the printing.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1692,
+     "words": "tiuos. La poftrera fe hizo por el mes de Mayo"
+    },
+    {
+     "line": 1849,
+     "words": "pa Clemente VIII . luego que vine de"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A treatise in chapters on why captives should be ransomed, followed by the author's account of his own captivity and a papal commission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "Captivos, es la svma de"
+    },
+    {
+     "line": 1843,
+     "words": "DEL CAPTÍVERIO DEL"
+    },
+    {
+     "line": 2308,
+     "words": "Comifsm de fu Santidad paraque el Padre"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The treatise is in Spanish. The papal commission printed at the end is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "fií4 efcrito efié brote tratado, que fe intitula Déla"
+    },
+    {
+     "line": 2312,
+     "words": "DILECTO FILIO HIERONYMO"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He writes as a Catholic friar and former captive pleading for ransom. He says he saw, consoled and confessed many of the newly captured.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1316,
+     "words": "menciodelos Chriftianos que he vifto por mis ojos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Besides what he saw, he argues from Scripture, popes such as Innocent III, church fathers and canon law on ransoming captives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "nocencio III. en vna carta que eícriue"
+    },
+    {
+     "line": 1486,
+     "words": "exorta a hazer limofnapararefcatede captiúos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "After his release he served Cardinal Pedro de Deza as theologian; in 1600 the pope sent him and a Capuchin, Ambrosio Sonzino, to captives in infidel lands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2226,
+     "words": "y fueTe a Teruir en ofticio de Theologo al Cardenal"
+    },
+    {
+     "line": 2279,
+     "words": "Mando íu Santidad, que vn Padre Capuchino llamado"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The treatise speaks of Turks, Moors and renegades in harsh, hostile terms, and reports sexual abuse, forced circumcision and killings. These are an advocate's reports.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1351,
+     "words": "fonios masbaxos, y viles ladrones"
+    },
+    {
+     "line": 1148,
+     "words": "(e de las grandes cruel dades , que los Turcos"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Its figures are Gracián's own: over half, even three quarters, of those taken each year deny the faith. They are his claim, not a count.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 817,
+     "words": "«uc reniega?. tu ^°* cofa muy aucriguada"
+    },
+    {
+     "line": 819,
+     "words": "cada año van caprinos, mas de la mitad"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scanned text is badly garbled in places, with margin notes mixed in; one year reads 1395 where the sense calls for the 1590s. Check names and numbers against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1813,
+     "words": "*vir» a efta obra el año paífado de 1395"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the treatise was written: title page, dedication and note to the reader, lines 13-105 and 1843-1852"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "manuscripts or earlier printings: title page, dedication, chapter openings and the closing pages, lines 13-105 and 2290-2463"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The hardships of captives, in body and soul",
+   "ref": "Chapter I",
+   "lines": [
+    115,
+    380
+   ],
+   "anchor": {
+    "line": 246,
+    "words": "os las del alma q alia fe padecen"
+   },
+   "speaker": "Gracián",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Describes captives' food, chains, beatings and lack of burial, then spiritual dangers: false teaching among captives, pressure to sin and lack of priests.",
+   "limit": "His own picture, written to move donors. The pages are badly scanned in places."
+  },
+  {
+   "id": "p2",
+   "label": "Why many captives give up the faith",
+   "ref": "Chapter III",
+   "lines": [
+    799,
+    1000
+   ],
+   "anchor": {
+    "line": 817,
+    "words": "«uc reniega?. tu ^°* cofa muy aucriguada"
+   },
+   "speaker": "Gracián, quoting some captives",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He gives causes of apostasy: force and gifts used on boys, the misery of the oars, false witnesses, injuries, and despair of ransom.",
+   "limit": "His explanation of others' choices, with his own estimate of numbers. It includes sexual abuse of children."
+  },
+  {
+   "id": "p3",
+   "label": "Selling church vessels to ransom captives",
+   "ref": "Chapter V",
+   "lines": [
+    1427,
+    1637
+   ],
+   "anchor": {
+    "line": 1570,
+    "words": "La Yglefia no tiene"
+   },
+   "speaker": "Gracián, citing Cyprian, Ambrose, Gregory and others",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Argues from earlier saints and laws that alms, and even church plate, may rightly be spent to free captives.",
+   "limit": "His selection of authorities, as he reports them. Check each against its own source before quoting it."
+  },
+  {
+   "id": "p4",
+   "label": "Gracián's capture and life in the Tunis prison",
+   "ref": "On the captivity of Father Gracián",
+   "lines": [
+    1843,
+    2015
+   ],
+   "anchor": {
+    "line": 1941,
+    "words": "metieron me en el baño, o mazmorra"
+   },
+   "speaker": "Gracián",
+   "questions": [
+    "C9.S1",
+    "C12.S6"
+   ],
+   "establishes": "His capture in October 1593, chains, daily Mass in the prison with another priest, and a night expecting to be burned.",
+   "limit": "His own account, told after release. It gives one prisoner's experience, one the captors thought important."
+  },
+  {
+   "id": "p5",
+   "label": "A renegade returns to the faith",
+   "ref": "On the captivity of Father Gracián",
+   "lines": [
+    2049,
+    2105
+   ],
+   "anchor": {
+    "line": 2060,
+    "words": "ellas palabras. To fenores Joy (fhrifiiano"
+   },
+   "speaker": "Gracián, with words of Mami, later Alonso de la Cruz, other captives and the pasha",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "A Spanish renegade confesses, publicly declares himself Christian again and expects death; captives reproach Gracián, who is then heavily ironed.",
+   "limit": "One case as the confessor tells it. The account stops with the man in irons."
+  },
+  {
+   "id": "p6",
+   "label": "Ransoming others, then being ransomed",
+   "ref": "On the captivity of Father Gracián",
+   "lines": [
+    2107,
+    2223
+   ],
+   "anchor": {
+    "line": 2115,
+    "words": "fefperado de la mala vida ; refeatele"
+   },
+   "speaker": "Gracián, with words of a Jewish negotiator and a corsair captain",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "With money entrusted to him, and more given secretly by renegades, he ransoms others; a Jewish merchant, Simón Escanasi, then arranges his own release for 1,300 gold escudos.",
+   "limit": "His recollection of the dealings and of others' speeches."
+  }
+ ]
+}

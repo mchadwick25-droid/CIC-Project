@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "pakourianos-typikon-in-commentationes-philologae-i/gregory-pakourianos-typikon-of-the-petritzonitissa-monastery",
+ "file": "pakourianos_typikon-in-commentationes-philologae-ienenses-4-grc-lat_mousaios1890.txt",
+ "title": "Gregory Pakourianos's rule for the Petritzonitissa monastery (Musaeus's edition, 1890)",
+ "row_ids": [
+  "pakourianos_typikon-in-commentationes-philologae-ienenses-4-grc-lat_mousaios1890--gregory-pakourianos-typikon-of-the-petritzonitissa-monastery-mus"
+ ],
+ "work_lines": [
+  7895,
+  10783
+ ],
+ "in_brief": "Gregory Pakourianos, a general serving Byzantium who claims Iberian (Georgian) stock, founds a monastery for Georgian monks and sets its rule, property and prayers. The Greek printed here is a later simplified version, edited by Musaeus from a copy, with a scan that has slips.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The typikon presents itself as set out by Gregory Pakourianos, sebastos and grand domestic of the West, of Iberian (Georgian) stock.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7896,
+     "words": "τὸ ὁποῖον ἐξετέϑη παρὰ σεβαστοῦ καὶ"
+    },
+    {
+     "line": 7897,
+     "words": "μεγάλου δομεστίκου τῆς δύσεως κυρίου Γρηγορίου"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Its title dates it to December, seventh indiction, under Alexios Komnenos, the year the monastery was built. The scan garbles the year number; Musaeus, in 1890, gives the typikon's year as 1084.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7900,
+     "words": "τοῦ Κομνηνοῦ. ἐν ἔτει σωτηρίῳ"
+    },
+    {
+     "line": 7901,
+     "words": "μῆνα δεκέμβριον, κατὰ τὸ ὁποῖον ἔτος"
+    },
+    {
+     "line": 7316,
+     "words": "Τυπιπῷ τῷ 1084 πολλάκις ὁμολογεῖ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The title places the monastery in Thrace, in the province of Philippopolis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7902,
+     "words": "ἡ ῥηϑεῖσα μονὴ κειμένη ἐν"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "Its ending says it was written in Greek, Georgian and Armenian, and that the Greek is to have authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10722,
+     "words": "To ὃὲ παρὸν τυπικὸν τῆς ἱερᾶς μας μονῆς"
+    },
+    {
+     "line": 10738,
+     "words": "τὸ κῦρος διορίζομεν νὰ ἔχῃ τὸ ῥωμαϊκὸν"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The Greek printed here is a later, simpler version, which a copyist's note places near the end of the eighteenth century. Musaeus judges the modernizer not very learned; some footnotes are the translator's own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7903,
+     "words": "μετεφράσϑη δὲ τὸ"
+    },
+    {
+     "line": 7416,
+     "words": "κατὰ τὰ τέλη τῆς παρελθούσης"
+    },
+    {
+     "line": 7881,
+     "words": "δοκεῖ μοι οὐ πάνυ πολυμαϑὴς γεγονέναι"
+    },
+    {
+     "line": 8400,
+     "words": "Σχόλιον τοῦ μεταφραστοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Sources differ on Gregory's origin. The typikon says he came of the Iberians; Anna Komnene says he came from an illustrious Armenian family.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7945,
+     "words": "τὸ λαμπρὸν γένος τῶν ᾿Ιβήρων"
+    },
+    {
+     "file": "anna-komnene_alexias-grc_reifferscheid1884.txt",
+     "line": 3859,
+     "words": "λαμπρού  εξ  Αρμενίων"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Musaeus printed from a copy kept at the monastery, unable to collate the original, which had gone to Constantinople; a metropolitan told him they differed only in wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7410,
+     "words": "τὸ ἀντίγραφον τοῦ Τυπικοῦ τῆς μονῆς"
+    },
+    {
+     "line": 7457,
+     "words": "χειρόγραφα 7 διαφορὰ ἔγκειται"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The founder says that in old age, mindful of death and judgment, he built the church and monastery, with a tomb for his bones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8249,
+     "words": "κοιμητήριον εἰς ἐνταφιασμὸν τῶν"
+    },
+    {
+     "line": 8263,
+     "words": "τώρα δὲ εἰς τὸν καιρὸν"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "It addresses the abbot and brothers, described as all Iberians who know Georgian letters and speech; its ending says the monks do not know Greek letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7928,
+     "words": "οἱ ὁποῖοε ὅλοι εἶναι Ἴβηρες"
+    },
+    {
+     "line": 10736,
+     "words": "οἵ καλόγηροι"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "It is a founder's rule for a monastery: thirty-three chapters, then lists of icons and vessels and of imperial golden bulls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8014,
+     "words": "Πίναξ τῶν τριάκοντα τριῶν κεφαλαίων"
+    },
+    {
+     "line": 10391,
+     "words": "Κατάλογος διὰ τὰς ἁγίας εἰκόνας"
+    },
+    {
+     "line": 10541,
+     "words": "Κατάλογος τῶν χρυσοβούλλων"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Gregory says he took its order from the typikon of the Panagiou monastery in Constantinople and added points he judged fitting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8004,
+     "words": "ἐκεῖνα λοιπὸν ὁποῦ παρελάβομεν ἀπὸ τὸ τυπικὸν"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "It speaks as a soldier-founder in imperial service, who says nearly all his kin and men who died shed their blood in war.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8315,
+     "words": "μὲ φυσικὸν ϑάνατον ἐπάνω εἰς τὸ στρῶμα"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Gregory holds that the Iberians' tradition agrees in every doctrine of faith with the orthodox Romans and the great Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8242,
+     "words": "συμφωνοῦσιν εἰς ὅλα τὰ τῆς πίστεως"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The preface calls Gregory's father also founder of this monastery; Musaeus takes that to be an error of the copyist who modernized the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7946,
+     "words": "μου ἐστάϑη καὶ κτίτωρ τούτης"
+    },
+    {
+     "line": 7856,
+     "words": "σφάλμα τοῦ ἀντιγράφοντος"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Gregory says he signed in Armenian letters. Euthymios, patriarch of Jerusalem, signed too, having gone with him to Thessalonica to make peace with the Franks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10728,
+     "words": "μὲ γράμματα ἁρμενικά"
+    },
+    {
+     "line": 10729,
+     "words": "ὑπεγράφη καὶ ἀπὸ τὸν μακαριώτατον πατριάρχην"
+    },
+    {
+     "line": 10777,
+     "words": "Εὐϑύμιος ἐλέῳ Θεοῦ πατριάρχης"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "A chapter heading bars admitting any 'Roman' (Byzantine) monk or priest as a member. The heading trails off in dots and no chapter text is printed, so the rule may be incomplete.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8128,
+     "words": "Νὰ μὴ δέχωνται κοινοβιάτην εἰς τούτην τὴν μονὴν"
+    },
+    {
+     "line": 8130,
+     "words": "Ῥωμαῖον καλόγηρον ἢ πρεσβύτερον"
+    },
+    {
+     "line": 10053,
+     "words": "κανένα Ῥωμαῖον"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "for the Georgian and Armenian texts, or the older Greek wording: Musaeus's introduction, lines 7405-7460 and 7854-7886, and the typikon's ending, lines 10717-10781"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the founder built: death, judgment and helpers",
+   "ref": "Chapter 1",
+   "lines": [
+    8197,
+    8330
+   ],
+   "anchor": {
+    "line": 8249,
+    "words": "κοιμητήριον εἰς ἐνταφιασμὸν τῶν"
+   },
+   "speaker": "Gregory, the founder",
+   "questions": [
+    "C3.S1",
+    "C13.S5"
+   ],
+   "establishes": "He fears judgment and eternal fire, and takes the Theotokos, John the Baptist, George and the saints as guides and mediators before Christ.",
+   "limit": "A founder's own statement of motive in a charter; one lay soldier's piety as this later Greek version gives it."
+  },
+  {
+   "id": "p2",
+   "label": "One common table and nothing private",
+   "ref": "Chapter 4",
+   "lines": [
+    8605,
+    8725
+   ],
+   "anchor": {
+    "line": 8624,
+    "words": "δύο λογιῶν ψωμὶ ἢ κρασὶ"
+   },
+   "speaker": "Gregory, the founder",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "All, abbot included, share one bread, wine and food; no private animals, hidden food or cooking, with allowance for the sick, the old and the well-born, who may have servants.",
+   "limit": "A rule for this monastery's brothers; it states what is ordered, not what was done."
+  },
+  {
+   "id": "p3",
+   "label": "How a new abbot is chosen",
+   "ref": "Chapter 5",
+   "lines": [
+    8726,
+    8871
+   ],
+   "anchor": {
+    "line": 8734,
+    "words": "Μεγάλην ἔννοιαν καὶ φροντίδα ἔχω"
+   },
+   "speaker": "Gregory, the founder",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Each abbot names a successor before death, by worth and the brothers' witness, not favour or kinship; after sudden death the more discerning brothers choose.",
+   "limit": "Concerns the head of one monastery, not bishops or parish clergy."
+  },
+  {
+   "id": "p4",
+   "label": "The three fasts and food at the gate",
+   "ref": "Chapter 10",
+   "lines": [
+    9186,
+    9220
+   ],
+   "anchor": {
+    "line": 9197,
+    "words": "καὶ εἰς τὴν πόρταν τοῦ μοναστηρίου"
+   },
+   "speaker": "Gregory, the founder",
+   "questions": [
+    "C7.S5",
+    "C10.S4"
+   ],
+   "establishes": "Sets fasting rules for three seasons and orders food given daily to the poor at the gate, because, Gregory says, they are causes of our salvation.",
+   "limit": "A rule for the monks of one house; it states what is ordered, not what was done."
+  },
+  {
+   "id": "p5",
+   "label": "No women, and no families within the bounds",
+   "ref": "Chapter 23",
+   "lines": [
+    10023,
+    10048
+   ],
+   "anchor": {
+    "line": 10031,
+    "words": "Δὲν ϑέλω ὕπανδρος γυναῖκα"
+   },
+   "speaker": "Gregory, the founder",
+   "questions": [],
+   "establishes": "Women are kept out except at the monastery's feast; no couples or children may live within its bounds, and no nunnery may be built nearby.",
+   "limit": "Given to guard the monks from scandal; it is a rule of one men's house."
+  },
+  {
+   "id": "p6",
+   "label": "Praying always for the dead",
+   "ref": "Chapter 27",
+   "lines": [
+    10132,
+    10152
+   ],
+   "anchor": {
+    "line": 10141,
+    "words": "πάντοτε νὰ λειτουργᾶτε"
+   },
+   "speaker": "Gregory, the founder",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Liturgies are to be offered to make God merciful to dead brothers' souls. One priest serves for them and for the dead who gave offerings, with a Saturday vigil.",
+   "limit": "Shows practice ordered and presented as received custom, in one monastery; it is not a full teaching on the state of the dead."
+  },
+  {
+   "id": "p7",
+   "label": "Three hostels for travellers and the poor",
+   "ref": "Chapter 29",
+   "lines": [
+    10189,
+    10264
+   ],
+   "anchor": {
+    "line": 10198,
+    "words": "διορίζω λοιπὸν εἰς αὐτὸ τὸ ξενοδοχεῖον"
+   },
+   "speaker": "Gregory, the founder",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Three hostels get fixed daily grain and wine, and later abbots may not reduce the gifts. At Stenimachos there are to be beds and winter fire, and the sick may stay until recovered.",
+   "limit": "An endowment rule; it records what the founder ordered, not how many were served."
+  },
+  {
+   "id": "p8",
+   "label": "Teaching boys for the priesthood",
+   "ref": "Chapter 31",
+   "lines": [
+    10290,
+    10336
+   ],
+   "anchor": {
+    "line": 10305,
+    "words": "τὰ ἀνήλικα παιδία ὁμοῦ μὲ ἕνα γεροντότερον"
+   },
+   "speaker": "Gregory, the founder",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "At Saint Nicholas, apart from the main house, an elder priest teaches boys sacred letters and virtue; suitable ones are later ordained.",
+   "limit": "A small group, never fewer than six, trained as future priests of this community; not general schooling.",
+   "read_with": "Chapter 17, from line 9537, keeps children out of the monastery itself."
+  }
+ ]
+}

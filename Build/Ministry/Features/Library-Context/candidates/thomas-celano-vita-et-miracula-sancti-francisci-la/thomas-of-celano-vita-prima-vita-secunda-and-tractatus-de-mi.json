@@ -1,0 +1,446 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-celano-vita-et-miracula-sancti-francisci-la/thomas-of-celano-vita-prima-vita-secunda-and-tractatus-de-mi",
+ "file": "thomas-celano_vita-et-miracula-sancti-francisci-lat_d-alencon1906.txt",
+ "title": "Thomas of Celano's Lives and miracle treatise on St Francis (Latin, d'Alençon 1906)",
+ "row_ids": [
+  "thomas-celano_vita-et-miracula-sancti-francisci-lat_d-alencon1906--thomas-of-celano-vita-prima-vita-secunda-and-tractatus-de-miracu"
+ ],
+ "work_lines": [
+  188,
+  31032
+ ],
+ "in_brief": "The Latin edition by d'Alençon of Thomas of Celano's two Lives of St Francis, the treatise on his miracles, a short choir reading and two hymns. The First Life was written at Pope Gregory IX's bidding. Authorship of the miracle treatise has been questioned.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints the First Life, the Second Life, a treatise on the miracles, a short Life for choir reading and two sequences, after the editor's long introduction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6496,
+     "words": "LEGENDA PRIMA"
+    },
+    {
+     "line": 13745,
+     "words": "LEGENDA SECUNDA"
+    },
+    {
+     "line": 22071,
+     "words": "TRACTATUS DE MIRACULIS"
+    },
+    {
+     "line": 26444,
+     "words": "LEGENDA AD USUM CHORI"
+    },
+    {
+     "line": 27089,
+     "words": "SEQUENTIA ALTERA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "D'Alençon weighs Celano against Cellino as Thomas's home town and concludes that the friar's name points to Celano.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "De fratre Thoma a Celano."
+    },
+    {
+     "line": 245,
+     "words": "modo sequitur Thomam ex hoc loco fuisse oriundum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "D'Alençon says the First Life was finished by February 1229, when it was offered to Pope Gregory IX, citing a note added by a later hand in a Paris manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 592,
+     "words": "bruario 1229, quod tunc obtuUt Summo Pontihci"
+    },
+    {
+     "line": 1030,
+     "words": "Apud Perusium"
+    },
+    {
+     "line": 1034,
+     "words": "nota manu posteriori fuit in praedicto codice"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "D'Alençon dates the Second Life to the time of Crescentius as Minister-General, 1244 to August 1247, who ordered it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 624,
+     "words": "de mandato illius Ministri"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "D'Alençon holds that Thomas wrote the miracle treatise at John of Parma's command, and that no one can doubt it. The 1908 translator calls this uncertain and reports Goetz's case for Julian of Spires.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 626,
+     "words": "beatus loannes a Parma"
+    },
+    {
+     "line": 3117,
+     "words": "qui de authenticitate huius Tractatus ambigere"
+    },
+    {
+     "file": "thomas-celano_lives-of-st-francis_howell1908.txt",
+     "line": 167,
+     "words": "and Goetz (p. 236 n. 2) gives reasons for"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The First Life's prologue says Pope Gregory bade the author write, setting out what he heard from Francis himself or learned from faithful witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6563,
+     "words": "quae ex ipslus ore audivi"
+    },
+    {
+     "line": 6564,
+     "words": "iubente domino et glorioso"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The Second Life's prologue says the general chapter and the Minister-General charged writers who had long lived with Francis to record his deeds and words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14431,
+     "words": "Placuit sanctae universitati olim capituli"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The Second Life is addressed to the Order's Minister-General; the choir reading is written for a brother Benedict who asked for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14426,
+     "words": "Generali ministro ordinis"
+    },
+    {
+     "line": 26449,
+     "words": "Rogasti me, frater Benedicte"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "D'Alençon says only one manuscript of the miracle treatise is now known, the Marseilles codex.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3105,
+     "words": "Codex Massiliensis ad praesens solus est cognitus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "D'Alençon says other early legends, such as those of Julian of Spires and John of Ceprano, flowed from Thomas's work as from a source.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1058,
+     "words": "manarunt aliae Legendae"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "D'Alençon defends Thomas against Sabatier and newer critics and holds that Thomas portrays Francis as a thoroughly Catholic man.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 958,
+     "words": "Thomas Franciscum virum penitissime catholicum"
+    },
+    {
+     "line": 947,
+     "words": "Haec schola hoJie magistrum salutat Paulum Sabatier."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Defending the account of Francis blessing Elias, d'Alençon does not claim the words given there are strictly authentic, since Thomas elsewhere seems to enlarge Francis's sayings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1207,
+     "words": "absolute authentica non contendo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "D'Alençon thinks Brother Elias probably presented Thomas to the pope to write the Life and helped inform him.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1157,
+     "words": "Ille fuit probabiliter qui Thomam Pontifici praesentavit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 6559,
+     "words": "Actus et vitam beatisslmi patris"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is d'Alençon's 1906 Rome edition with its apparatus of variant readings; the held file is uncorrected scan text in which notes and text mix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1906"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "D'Alençon says Thomas's return to Italy does not show he was at Assisi when Francis died, and that \"we have seen\" in the miracle treatise does not mark him as an eyewitness of the wounds.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 567,
+     "words": "Ex eo quod ad patriam redierit non sequitur illum Assisii"
+    },
+    {
+     "line": 579,
+     "words": "quendi, qua pluries in Leg. II utitur, non indicat scriptorem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editor's introduction, lines 188-1200, and the openings of the four works, lines 6496-6600, 14420-14520, 22071-22150 and 26444-26480"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The First Life's prologue on its sources",
+   "ref": "First Life, Prologue",
+   "lines": [
+    6556,
+    6609
+   ],
+   "anchor": {
+    "line": 6563,
+    "words": "quae ex ipslus ore audivi"
+   },
+   "speaker": "Thomas of Celano",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The writer says he sets out what he heard from Francis or learned from approved witnesses, admits no one remembers everything, and describes a three-part plan.",
+   "limit": "The author's own claim about his sources, made in a commissioned work."
+  },
+  {
+   "id": "p2",
+   "label": "A curial bishop and Pope Innocent approve the brothers",
+   "ref": "First Life, Part I, ch. 13",
+   "lines": [
+    8002,
+    8119
+   ],
+   "anchor": {
+    "line": 8089,
+    "words": "Dei dominus Innocentius Papa tertius"
+   },
+   "speaker": "Thomas of Celano, with words of the pope",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The bishop of Sabina urges monastic or hermit life and Francis humbly declines. Innocent III grants the petition, sends the brothers to preach penance, and promises more if they grow in number.",
+   "limit": "A later, friendly account of the approval; the pope's words are as the writer gives them."
+  },
+  {
+   "id": "p3",
+   "label": "The first brothers' poverty, work and discipline",
+   "ref": "First Life, Part I, ch. 15",
+   "lines": [
+    8344,
+    8537
+   ],
+   "anchor": {
+    "line": 8442,
+    "words": "NuHum officlum exercere volebant"
+   },
+   "speaker": "Thomas of Celano",
+   "questions": [
+    "C10.S7",
+    "C8.S5"
+   ],
+   "establishes": "The Lesser Brethren own a single patched tunic, work with their hands, serve in lepers' houses, bear insults without seeking protection, and punish their bodies.",
+   "limit": "An admiring model held up to the Order; it shows ideals as much as daily practice."
+  },
+  {
+   "id": "p4",
+   "label": "Preaching to the birds",
+   "ref": "First Life, Part I, ch. 21",
+   "lines": [
+    9283,
+    9472
+   ],
+   "anchor": {
+    "line": 9376,
+    "words": "poterat, avibus locutus est dicens"
+   },
+   "speaker": "Thomas of Celano, with Francis's words",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Francis greets and blesses birds, reproaches himself for not preaching to them sooner, silences swallows, and is kind to a captured leveret and fish.",
+   "limit": "Wonder stories told to show holiness; the apparatus notes in the file interrupt the text."
+  },
+  {
+   "id": "p5",
+   "label": "The vision of the seraph and the marks of the nails",
+   "ref": "First Life, Part II, ch. 3",
+   "lines": [
+    11010,
+    11160
+   ],
+   "anchor": {
+    "line": 11017,
+    "words": "Dei virum unum, quasi seraphim sex alas"
+   },
+   "speaker": "Thomas of Celano",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Francis sees a man like a seraph fixed to a cross; nail-like marks appear in his hands and feet and a scar on his side; he hides them.",
+   "limit": "The writer reports what few saw while Francis lived; a devout account."
+  },
+  {
+   "id": "p6",
+   "label": "Francis's last hours and the brothers' grief and joy",
+   "ref": "First Life, Part II, ch. 8 and the opening of ch. 9",
+   "lines": [
+    11859,
+    12035
+   ],
+   "anchor": {
+    "line": 11926,
+    "words": "tari, et evangelium secundum loannem sibi legi"
+   },
+   "speaker": "Thomas of Celano, with Francis's words",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Francis asks two brothers to sing praises, forgives and blesses all, hears John's Gospel, is laid on haircloth with ashes, and dies. The brothers weep, then their mourning turns to song.",
+   "limit": "A saint's death told to edify; it shows how his followers framed a dying."
+  },
+  {
+   "id": "p7",
+   "label": "The Second Life's prologue on its sources",
+   "ref": "Second Life, Prologue",
+   "lines": [
+    14425,
+    14502
+   ],
+   "anchor": {
+    "line": 14431,
+    "words": "Placuit sanctae universitati olim capituli"
+   },
+   "speaker": "Thomas of Celano, speaking for the companions",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The writers say long companionship gave them better knowledge than others, admit memory dulled by time, and add events of the conversion earlier legends lacked.",
+   "limit": "The writers' own claim about their reliability, addressed to their superior."
+  },
+  {
+   "id": "p8",
+   "label": "A portrait of the Minister-General the Order needs",
+   "ref": "Second Life, ch. 139",
+   "lines": [
+    20612,
+    20712
+   ],
+   "anchor": {
+    "line": 20662,
+    "words": "Homo qui exsecretur pecuniam, nostrae professionis"
+   },
+   "speaker": "Francis, as Thomas reports him answering a brother",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Francis says he knows no one sufficient, then pictures a grave, fair, prayerful leader who hates money, comforts the afflicted and seeks lapsed brothers.",
+   "limit": "An ideal given in Francis's name, written years after his death."
+  }
+ ]
+}

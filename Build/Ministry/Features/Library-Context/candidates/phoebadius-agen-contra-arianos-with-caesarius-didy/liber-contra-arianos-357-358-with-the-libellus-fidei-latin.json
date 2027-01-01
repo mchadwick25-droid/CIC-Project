@@ -1,0 +1,500 @@
+{
+ "schema_version": 1,
+ "work_key": "phoebadius-agen-contra-arianos-with-caesarius-didy/liber-contra-arianos-357-358-with-the-libellus-fidei-latin",
+ "file": "phoebadius-agen_contra-arianos-with-caesarius-didymus-lat_caillau1836.txt",
+ "title": "Phoebadius of Agen, Against the Arians, with a short Statement of Faith",
+ "row_ids": [
+  "phoebadius-agen_contra-arianos-with-caesarius-didymus-lat_caillau1836--liber-contra-arianos-357-358-latin"
+ ],
+ "work_lines": [
+  15614,
+  17807
+ ],
+ "in_brief": "A Latin treatise against a creed that banned speaking of one substance of Father and Son, printed under the name of Phoebadius of Agen. It quotes the creed and answers it. A short confession of faith, less securely his, is printed later in the volume.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints the book under the name of Phoebadius, bishop of Agen. Jerome, writing while Phoebadius still lived, lists a book Against the Arians by him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15614,
+     "words": "S. PHOEBADII"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41442,
+     "words": "bishop of Agen, in Gaul"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41444,
+     "words": "He is still living, infirm"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1836 editor has Phoebadius a bishop by 357, rejecting the second Sirmium creed sent into Gaul and refuting it in this book. A note to the English Jerome gives 'Bishop 358'.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15502,
+     "words": "At certe an. 357 cpiscopali"
+    },
+    {
+     "line": 15505,
+     "words": "mulam Sirmiensem, unacum"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41442,
+     "words": "Bishop 358, died about 392"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The book quotes a statement of faith and answers it part by part. Several quoted clauses closely match the Sirmium confession that Hilary copies out and calls a blasphemy.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15690,
+     "words": "inquit, constat Deum omnipotentem Patrem"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 7939,
+     "words": "Sirmium by Osius and Polamius"
+    },
+    {
+     "file": "npnf209_hilary-poitiers-john-damascus.xml",
+     "line": 7945,
+     "words": "It is evident that there is one God, the Father"
+    },
+    {
+     "line": 15709,
+     "words": "IV. Duos, inquit, Deos nec posse"
+    },
+    {
+     "line": 15506,
+     "words": "respuitetdamnavit, quam praeterea conscripto"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says writings lately sent to 'us' made him speak, because their deception got heresy accepted as right faith and right faith condemned as heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15623,
+     "words": "super his, quae nuper ad nos scripta venerunt"
+    },
+    {
+     "line": 15621,
+     "words": "et haeresim persuadet ut"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He addresses 'dearest brothers'. At points he turns to speak straight to his opponents, whom he calls blind leaders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15624,
+     "words": "sermonem haberem, fratres charissimi"
+    },
+    {
+     "line": 15738,
+     "words": "duces caeci ! o sa?culi ambitione decepti"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "This is a controversial treatise. It announces that it will start at the head of the opposing statement and run through its whole body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15644,
+     "words": "II. Incipientes igitur ab ipso capite perfidiae"
+    },
+    {
+     "line": 15645,
+     "words": "ac deinceps per totum corpus decurrentes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It defends one substance of Father and Son against an edict forbidding the phrase, and praises the Nicene bishops. The opponents' views reach us here as he quotes and judges them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15806,
+     "words": "Nemo unam substantiam dicat"
+    },
+    {
+     "line": 15785,
+     "words": "Nemo in Ecclesia pra3dicet Patris et Filii unam"
+    },
+    {
+     "line": 15786,
+     "words": "Quid egistis, o beatae memoriae viri"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He names Ursacius, Valens and Potamius as people to watch behind the confession of one God, and attacks a letter of Potamius that he says passed through East and West.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15680,
+     "words": "quere. Sed respicicndum ad Ursacium , et Valentcm, et"
+    },
+    {
+     "line": 15746,
+     "words": "Epistola Potamii , quse ab oriente et occidente transmissa"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Sulpicius Severus says Phoebadius resisted at Ariminum for some days, then gave way; Valens had slipped in a deceptive sentence. The 1836 editor says he condemned the proceedings once the fraud was found.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 5546,
+     "words": "habebatur noster Foegadius et Seruatio"
+    },
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 5560,
+     "words": "is proposita conditione euincitur"
+    },
+    {
+     "file": "sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+     "line": 5601,
+     "words": "praeterillam, qnam Valens"
+    },
+    {
+     "line": 15545,
+     "words": "eo quod, fraude vix detecta"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15620,
+     "words": "I. Nisi illam zabollcse subtUitatis fraudem viderem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Latin text in Caillau and Guillon's Collectio selecta, volume 53, Paris, catalogued as 1836. Its editor says he followed Gallandi's text as the more correct.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "edited in the Collectio selecta"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1836"
+    },
+    {
+     "line": 15599,
+     "words": "novissima Gallandii, quam utpole correctiorem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text, with misread letters and page headings inside sentences. Check any wording against a page image before quoting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 15620,
+     "words": "I. Nisi illam zabollcse subtUitatis fraudem viderem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The 1836 editor says scholars agree that the short Libellus fidei is by the author of On the Orthodox Faith. He notes it is also printed with works of Gregory Nazianzen and Leo.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15582,
+     "words": "parvum, qui pariter"
+    },
+    {
+     "line": 15588,
+     "words": "Libellum ad eumdem ac libri de| fide orthodoxa"
+    },
+    {
+     "line": 15607,
+     "words": "Libellus autem de fide habetur tum apud S.Gregorii Nazianzeni"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Between the two the edition prints On the Orthodox Faith, not covered here. The editor follows critics who give it to Phoebadius; Denzinger's 1911 handbook reports that others give it to Gregory of Elvira.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15573,
+     "words": "pientissimorum criticorum judicio"
+    },
+    {
+     "line": 16633,
+     "words": "DE FIDE ORTHODOXA"
+    },
+    {
+     "file": "denzinger_enchiridion-symbolorum-lat_bannwart1911.txt",
+     "line": 2166,
+     "words": "adscribunt    Gregorio    Baetico"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The Libellus fidei shares much wording with the creed called the Faith of Damasus. Denzinger's 1911 handbook calls that creed's author and date uncertain, perhaps the late fourth century.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17743,
+     "words": "Non sic unum Deum , quasi solitarium"
+    },
+    {
+     "file": "denzinger_enchiridion-symbolorum-lat_bannwart1911.txt",
+     "line": 2831,
+     "words": "Formula «Fides Damasi» nuncupata"
+    },
+    {
+     "file": "denzinger_enchiridion-symbolorum-lat_bannwart1911.txt",
+     "line": 2833,
+     "words": "Auctoris et temporis incerti"
+    },
+    {
+     "file": "denzinger_enchiridion-symbolorum-lat_bannwart1911.txt",
+     "line": 2839,
+     "words": "non sic unum Deum, quasi"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editor's notice, lines 15493-15610, and chapters I-III and XXIII of the book"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for the Libellus fidei: the editor's notice, lines 15567-15610, and the Libellus, lines 17731-17807"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "'One God' and 'my God and your God'",
+   "ref": "Chapters III-IV",
+   "lines": [
+    15677,
+    15743
+   ],
+   "anchor": {
+    "line": 15709,
+    "words": "IV. Duos, inquit, Deos nec posse"
+   },
+   "speaker": "The writer, quoting and answering the confession",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "He argues that confessing one God the Father can be used to deny the Son's deity, and that sayings about Christ's humanity must not be applied to his deity.",
+   "limit": "One side's reading of its opponents' words. He charges them with meaning more than the quoted sentences say."
+  },
+  {
+   "id": "p2",
+   "label": "Two substances in Christ, not mixed",
+   "ref": "Chapter V",
+   "lines": [
+    15744,
+    15777
+   ],
+   "anchor": {
+    "line": 15756,
+    "words": "Nam et Spiritus in illo res suas regit"
+   },
+   "speaker": "The writer, against a letter of Potamius",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "Against the claim that God became able to suffer by mixture, he keeps Spirit and flesh distinct: in the flesh Christ hungered, thirsted, wept and was in anguish unto death.",
+   "limit": "Potamius's view is known here only through this opponent's summary. He uses 'Spirit' for what is divine in Christ."
+  },
+  {
+   "id": "p3",
+   "label": "The ban on 'one substance' and the memory of Nicaea",
+   "ref": "Chapters VI-VIII",
+   "lines": [
+    15778,
+    15889
+   ],
+   "anchor": {
+    "line": 15806,
+    "words": "Nemo unam substantiam dicat"
+   },
+   "speaker": "The writer, quoting a bishops' edict",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "He laments that Nicaea's word is forbidden, lists biblical uses of 'substance', and says the real quarrel is with what the word means.",
+   "limit": "A defender's argument. He also reports the opponents' reply, that 'substance' in scripture has a different sense, and answers it."
+  },
+  {
+   "id": "p4",
+   "label": "'The Father is greater than I'",
+   "ref": "Chapters XII-XIII",
+   "lines": [
+    16029,
+    16153
+   ],
+   "anchor": {
+    "line": 16103,
+    "words": "Merito major, quia solus hic auctor sine"
+   },
+   "speaker": "The writer, quoting opponents' use of John 14",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "He says the Father is greater as source without source, and as not himself descending into the Virgin. He denies a lesser majesty and rejects Sabellius and Arius.",
+   "limit": "One Latin bishop's explanation of the verse, made in controversy."
+  },
+  {
+   "id": "p5",
+   "label": "Who suffered: God or the man he bore",
+   "ref": "Chapters XVIII-XIX",
+   "lines": [
+    16367,
+    16470
+   ],
+   "anchor": {
+    "line": 16397,
+    "words": "Scimus enim nlhii Splritum Dei"
+   },
+   "speaker": "The writer, quoting opponents' phrase that the Son suffered with the man",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He teaches that Christ consists of two substances, divine and human. The suffering belongs to flesh and soul; the Son of God was present in the man, but God as God cannot suffer.",
+   "limit": "A theological account within a dispute, not a narrative of the passion."
+  },
+  {
+   "id": "p6",
+   "label": "A rule between two errors, received from others",
+   "ref": "Chapter XXII",
+   "lines": [
+    16559,
+    16588
+   ],
+   "anchor": {
+    "line": 16584,
+    "words": "hoc tenemus, quia accepimus a Prophetis"
+   },
+   "speaker": "The writer, speaking for his side",
+   "questions": [
+    "C2.S3",
+    "C6.S4"
+   ],
+   "establishes": "He rejects both one person, so that the Father suffered, and a divided number of gods. He names Father, Son and Spirit as one God, and says this came from prophets, gospels, apostles and martyrs.",
+   "limit": "His own claim of continuity, made in controversy. The two errors are described as he sees them."
+  },
+  {
+   "id": "p7",
+   "label": "When a revered old bishop changes sides",
+   "ref": "Chapter XXIII",
+   "lines": [
+    16590,
+    16616
+   ],
+   "anchor": {
+    "line": 16592,
+    "words": "cerdotis et promptae semperiidei Hosii nomen"
+   },
+   "speaker": "The writer, answering opponents who cite Hosius",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He says Hosius's name cannot settle the matter. Hosius had condemned the Arians at Sardica and in the Nicene discussion, so either he errs now or he always erred.",
+   "limit": "One side's argument about one man's authority. He treats the change as something opponents urge against him and argues from 'if'; it is not an account of what Hosius did."
+  },
+  {
+   "id": "p8",
+   "label": "The Libellus fidei, a compact confession",
+   "ref": "Libellus fidei",
+   "lines": [
+    17731,
+    17807
+   ],
+   "anchor": {
+    "line": 17735,
+    "words": "CREDTMts uniim Deum"
+   },
+   "speaker": "A first-person plural confession",
+   "questions": [
+    "C2.S3",
+    "C3.S6"
+   ],
+   "establishes": "It confesses one God in Father, Son and Spirit, a real incarnation, and a rising in this same flesh to eternal life or eternal punishment.",
+   "limit": "Its authorship is uncertain, so do not quote it as surely Phoebadius's. Much of its wording is shared with another creed, the Faith of Damasus."
+  }
+ ]
+}

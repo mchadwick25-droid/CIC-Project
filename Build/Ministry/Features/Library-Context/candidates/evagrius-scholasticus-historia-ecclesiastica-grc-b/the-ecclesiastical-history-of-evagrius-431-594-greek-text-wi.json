@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "evagrius-scholasticus-historia-ecclesiastica-grc-b/the-ecclesiastical-history-of-evagrius-431-594-greek-text-wi",
+ "file": "evagrius-scholasticus_historia-ecclesiastica-grc_bidez-parmentier1898.txt",
+ "title": "Evagrius's church history, 431 to 594, in Greek",
+ "row_ids": [
+  "evagrius-scholasticus_historia-ecclesiastica-grc_bidez-parmentier1898--evagrius-grc-justinianic"
+ ],
+ "work_lines": [
+  1032,
+  22362
+ ],
+ "in_brief": "The Greek text of a six-book church history by Evagrius scholasticus of Epiphaneia, ending in the twelfth year of Maurice. He opposes Nestorius, quotes long documents, and weaves in secular and personal events. This scan cannot show the editors' Latin-script introduction.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The closing title names the author Evagrius, scholasticus, of Epiphaneia, with the rank of ex-prefect, and gives the work as six books of church history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22153,
+     "words": "Εὐαγρίου σχολαστικοῦ ᾿Επιφανέως καὶ ἀπὸ ἐπάρχων"
+    },
+    {
+     "line": 22157,
+     "words": "στικὴς ἱστοριᾶας τομοι εξ."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "He says he also compiled a volume of reports, letters, decrees, speeches and discourses, the reports mostly in the name of Gregory of Theoupolis (Antioch). These writings, he says, brought him two ranks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22119,
+     "words": "ἕτερον τεῦχος, ἀναφοράς, ἐπιστολάς, ψηφίσματα, λόγους"
+    },
+    {
+     "line": 22123,
+     "words": "ἀναφορῶν ὡς ἐπίπαν ἐκ προσώπου"
+    },
+    {
+     "line": 22125,
+     "words": "Δι’ ὧν καὶ δύο τετυχήκαμεν"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "He says he was in his fifty-eighth year while writing about the plague, and he ends the history in the twelfth year of the emperor Maurice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16576,
+     "words": "ὄγδοον καὶ πεντηκοστὸν τῆς ἡλικίας ἄγων ἔτος"
+    },
+    {
+     "line": 22107,
+     "words": "Τιβερίου δωδέκατον ἔτος τὴν Ῥωμαίων βασιλείαν"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "His preface says Eusebius, Sozomen, Theodoret and Socrates covered events into Theodosius's reign, but what followed had no connected account, so he took on the task.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1257,
+     "words": "Σωξζομενῷ τε καὶ Θεοδωρήτῳ καὶ Σωκράτει"
+    },
+    {
+     "line": 1271,
+     "words": "τι τούτων ἀποδέοντα οὐδενός που καθ᾽ εἱρμὸν τετύχηκε"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes so that each reader may know what was done, when, where and by whom, and says at the close that he laboured for people's benefit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1285,
+     "words": "μνήμῃ, ὡς ἄν ἔχοιεν τῶν ἐντυγχανόντων ἕκαστος"
+    },
+    {
+     "line": 22116,
+     "words": "ἀνθρώπων ὠφέλειαν πραγματευσάμενοι"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a church history that also carries secular and personal matter. He promises to weave in side matters worth recording, and in the plague chapter weaves in his own affairs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16559,
+     "words": "συνεῖδον γὰρ καὶ τὰ κατ᾽ ἐμὲ παρυφᾶναι"
+    },
+    {
+     "line": 1363,
+     "words": "παρυφαίνων εἴ τε καὶ ἀλλο"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He is openly hostile to Nestorius, calling him a God-fighting tongue, a second council of Caiaphas and a workshop of blasphemy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1395,
+     "words": "Νεστόριος, ἡ θεομάχος γλῶσσα"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Evagrius argues that confessing Christ \"in two natures\" and \"from two natures\" each implies the other, though people suppose the two phrases shut each other out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5548,
+     "words": "Ὅ τε γὰρ ἐν δύο φύσεσι τὸν Χριστὸν ὁμολογῶν ἐκ δύο"
+    },
+    {
+     "line": 5571,
+     "words": "ὅμως οὕτως ἀλλήλων ἀπεσχοινίσθαι ταῦτα νομίζουσιν"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He judges the emperor Justinian harshly, as insatiable for money and selling his subjects to officials and tax collectors for gold, though he also credits him with building many splendid churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16676,
+     "words": "Ἰουστινιανὸς ἦν μὲν χρημάτων ἄπληστος"
+    },
+    {
+     "line": 16704,
+     "words": "ὥστε καὶ πολλοὺς ἁγίους καὶ ἑκα"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "As earlier recorders of church affairs he names Eusebius, Theodoret, Sozomen and Socrates; of secular events, writers including Eustathius of Epiphaneia, Procopius, Agathias and John, his fellow citizen and kinsman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20211,
+     "words": "ἐκείνου δὲ μέχρι Θεοδοσίου τοῦ νέου, Θεοδωρήτῳ,"
+    },
+    {
+     "line": 20321,
+     "words": "Εὐσταθίῳ τῷ Ἐππιφανεῖ ἐπιτέτμηται"
+    },
+    {
+     "line": 20331,
+     "words": "πολίτῃ καὶ συγγενεῖ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "He tests a source: he calls Zacharias the rhetorician partisan and rejects his report that Nestorius was recalled from exile, since the council of Chalcedon anathematised Nestorius throughout.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4351,
+     "words": "Καὶ Ζαχαρίας μὲν ἐμπαθῶς ὃ ῥήτωρ καὶ Νεστόριον"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The history is in Greek. The separately held English by Walford calls itself a new translation from the Greek; it is a different edition from this one.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 280,
+     "words": "A NEW TRANSLATION FROM THE GREEK",
+     "file": "evagrius-scholasticus_ecclesiastical-history_walford1846.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The archive's catalogue makes this an 1898 Methuen printing of Bidez and Parmentier's Greek text. The scan recovered no Latin script, so the editors' introduction and Latin notes are unreadable here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: London: Methuen"
+    },
+    {
+     "line": 6,
+     "words": "the OCR recovered NO Latin-script text at all"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The 1846 translator supposes that Evagrius usually lived and worked in Antioch, because the history knows that city closely and keeps returning to it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "evagrius-scholasticus_ecclesiastical-history_walford1846.txt",
+     "line": 336,
+     "words": "shows a minute familiarity with the"
+    },
+    {
+     "file": "evagrius-scholasticus_ecclesiastical-history_walford1846.txt",
+     "line": 339,
+     "words": "supposing that it was his ordinary"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "After the history come scholia, short notes cited from manuscripts. They are not the history itself: one comments on what \"the writer\" has and has not yet said.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22239,
+     "words": "καθαιρεθῆναί φασι τὸν Διόσκορον Α1.Β"
+    },
+    {
+     "line": 22305,
+     "words": "οὐδέπω τι τοιοῦτον εἶπεν ὁ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The work quotes long documents in other voices, such as the council of Chalcedon's definition and the emperor Zeno's Henoticon. Their words are not Evagrius's own opinion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5045,
+     "words": "ὅρος ἐξεφωνήθη λέγων αὐτοῖς ὀνόμασι ταῦτα"
+    },
+    {
+     "line": 10582,
+     "words": "Ἑνωτικὸν τοῦ Ζηνωνος"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "front matter, lines 13-1031, garbled in the scan; scholia, lines 22167-22362"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface and the start of the story",
+   "ref": "Book I, preface and ch. 1",
+   "lines": [
+    1246,
+    1369
+   ],
+   "anchor": {
+    "line": 1271,
+    "words": "τι τούτων ἀποδέοντα οὐδενός που καθ᾽ εἱρμὸν τετύχηκε"
+   },
+   "speaker": "Evagrius",
+   "questions": [],
+   "establishes": "Evagrius names his predecessors and purpose, then says that after Julian, Arius and others were overcome, a demon who hates good stirred a new war against the faith through questions and answers.",
+   "limit": "A historian's framing of his own work. Tracing doctrinal dispute to a demon is his interpretation, not an account of what the disputants intended."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christians differ: an answer to pagans",
+   "ref": "Book I, ch. 11",
+   "lines": [
+    2411,
+    2624
+   ],
+   "anchor": {
+    "line": 2429,
+    "words": "Καὶ τὰ μὲν συνεκτικὰ καὶ καίρια πᾶσι κοινῶς"
+   },
+   "speaker": "Evagrius",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Against pagan mockery of later councils undoing earlier ones, he says founders of heresies did not set out to blaspheme, essentials are agreed, and disputes sharpened true doctrine; he then attacks Greek myths.",
+   "limit": "One Christian historian's defence, made in polemic. His claim of shared essentials sits beside harsh words for Nestorius; the attack on myths is no fair report of pagan belief."
+  },
+  {
+   "id": "p3",
+   "label": "Euphemia's shrine at Chalcedon",
+   "ref": "Book II, ch. 3",
+   "lines": [
+    4379,
+    4584
+   ],
+   "anchor": {
+    "line": 4379,
+    "words": "ἱερὸν τέμενος Εὐφημίας"
+   },
+   "speaker": "Evagrius",
+   "questions": [
+    "C13.S5",
+    "C13.S3",
+    "C7.S4"
+   ],
+   "establishes": "He describes the martyr's church where the council met, her silver coffin, the drawing out of blood with a sponge for distribution, and a sweet fragrance.",
+   "limit": "A believer's description of a shrine and its cult. That the wonder comes more often under worthier bishops is given as what people say."
+  },
+  {
+   "id": "p4",
+   "label": "Chalcedon's definition of faith",
+   "ref": "Book II, ch. 4",
+   "lines": [
+    5045,
+    5304
+   ],
+   "anchor": {
+    "line": 5045,
+    "words": "ὅρος ἐξεφωνήθη λέγων αὐτοῖς ὀνόμασι ταῦτα"
+   },
+   "speaker": "The council of Chalcedon, quoted by Evagrius",
+   "questions": [
+    "C1.S2",
+    "C2.S5",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "The council upholds the creed of Nicaea, accepts letters of Cyril and Leo, confesses one Son in two natures without confusion or division, and forbids any other creed: clergy lose office, others are anathematised.",
+   "limit": "The council's words as Evagrius gives them, stating what one side defined. The damaged notes under the text record another reading, \"from two natures\", at the key phrase."
+  },
+  {
+   "id": "p5",
+   "label": "The emperor Zeno's Henoticon",
+   "ref": "Book III, chs. 13-14",
+   "lines": [
+    10531,
+    10890
+   ],
+   "anchor": {
+    "line": 10582,
+    "words": "Ἑνωτικὸν τοῦ Ζηνωνος"
+   },
+   "speaker": "Emperor Zeno, quoted by Evagrius",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "Writing to Egypt and Libya, Zeno makes Nicaea's creed the only standard, accepts Cyril's twelve chapters, anathematises Nestorius, Eutyches and contrary teaching at Chalcedon or elsewhere, and urges reunion; Peter at Alexandria accepted.",
+   "limit": "An imperial bid for unity, framed by the emperor's own reasons. Reunion reported at Alexandria does not show it was accepted elsewhere."
+  },
+  {
+   "id": "p6",
+   "label": "A divided church under Anastasius",
+   "ref": "Book III, ch. 30",
+   "lines": [
+    12004,
+    12159
+   ],
+   "anchor": {
+    "line": 12054,
+    "words": "χρόνους οὔτε ἀναφανδὸν ἐν ταῖς ἁγιωτάταις ἐκκλησίαις"
+   },
+   "speaker": "Evagrius",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Under Anastasius, Chalcedon was neither openly proclaimed nor wholly rejected; each bishop acted on his own view, communion broke within and between regions, and the emperor removed bishops who innovated.",
+   "limit": "Evagrius's later summary of a reign. It presents the emperor as wanting quiet; this is one historian's reading of his motives."
+  },
+  {
+   "id": "p7",
+   "label": "The great plague",
+   "ref": "Book IV, ch. 29",
+   "lines": [
+    16482,
+    16673
+   ],
+   "anchor": {
+    "line": 16482,
+    "words": "τὰ περὶ τῆς ἐπισκηψάσης"
+   },
+   "speaker": "Evagrius",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "He caught the plague as a schoolboy, later lost his wife, children, kin and servants to it, describes its symptoms and puzzling spread, and says God knows its causes.",
+   "limit": "One survivor's account joining personal loss to general observation. Its start in Ethiopia is reported, not witnessed."
+  },
+  {
+   "id": "p8",
+   "label": "Simeon the Younger and a father's grief",
+   "ref": "Book VI, ch. 23",
+   "lines": [
+    21956,
+    22082
+   ],
+   "anchor": {
+    "line": 22020,
+    "words": "ἐπὶ τέκνων ἀποβολῇ"
+   },
+   "speaker": "Evagrius",
+   "questions": [
+    "C14.S1",
+    "C13.S3"
+   ],
+   "establishes": "Evagrius wondered why he lost children when pagans with many did not; Simeon, though he had told no one, wrote urging him to drop such thoughts as displeasing to God. Healing marvels surround this.",
+   "limit": "One man's memory of a holy man he revered. The reply turns the question aside; it does not explain the suffering. The 1846 translator warns of the author's credulity about marvels, while defending his honesty."
+  }
+ ]
+}

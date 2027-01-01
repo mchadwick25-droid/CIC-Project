@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/epistle-to-the-philippians-polycarp",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "Polycarp's Letter to the Philippians",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--epistle-to-the-philippians-polycarp"
+ ],
+ "work_lines": [
+  3219,
+  3649
+ ],
+ "in_brief": "Polycarp and the presbyters with him write to the church at Philippi, which had asked for counsel. They urge right conduct for each group, warn against false teaching, grieve over a presbyter called Valens, and send Ignatius's letters. Part survives only in Latin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter opens in the name of Polycarp and the presbyters with him. The translators call him bishop of Smyrna.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3232,
+     "words": "and the presbyters"
+    },
+    {
+     "line": 3179,
+     "words": "renowned Bishop of Smyrna"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translators hold that its authenticity cannot fairly be questioned, citing Irenaeus and Eusebius, and say scholars of their day generally agreed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3163,
+     "words": "authenticity of the following Epistle can on no fair grounds be"
+    },
+    {
+     "line": 3177,
+     "words": "there is a general consent among scholars at the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Irenaeus mentions a very powerful letter of Polycarp to the Philippians, from which readers can learn the character of his faith and the preaching of the truth.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39893,
+     "words": "Epistle of Polycarp written to the Philippians"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The translators find considerable force in arguments that chapter 13 was inserted. A later editor of Eusebius says the letter's genuineness was sharply disputed, but finds no good reason to doubt it or chapter 13.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3193,
+     "words": "version. While there is no ground for supposing, as some have done"
+    },
+    {
+     "line": 3195,
+     "words": "prove chap. xiii. to be an"
+    },
+    {
+     "line": 23009,
+     "words": "genuineness of Polycarp",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 23015,
+     "words": "There is no good reason therefore to doubt its",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The translators say the date cannot be satisfactorily settled, and suggest about the middle of the second century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3198,
+     "words": "The date of the Epistle cannot be satisfactorily"
+    },
+    {
+     "line": 3202,
+     "words": "far wrong if we fix it about the middle of the second century"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Chapter 9 counts Ignatius among those now with the Lord, yet chapter 13 asks for news of him. A note reads this as not yet knowing the circumstances of his death.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3487,
+     "words": "not only in the case of the blessed Ignatius"
+    },
+    {
+     "line": 3624,
+     "words": "Polycarp was aware of the death of Ignatius"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It is addressed to the church of God at Philippi, where Paul had once taught and to which he had written.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3233,
+     "words": "to the Church"
+    },
+    {
+     "line": 3309,
+     "words": "of the blessed and glorified Paul. He, when among you"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Polycarp writes about righteousness because the Philippians invited him to. They had also asked for Ignatius's letters, which he sends with this one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3305,
+     "words": "These things, brethren, I write to you"
+    },
+    {
+     "line": 3615,
+     "words": "to us, and all the rest [of his Epistles] which we"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "A letter of exhortation: it gives duties for wives, widows, deacons, young men, virgins and presbyters, warns against error, and closes with greetings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3342,
+     "words": "your wives [to walk] in the faith given to them"
+    },
+    {
+     "line": 3403,
+     "words": "And let the presbyters be compassionate"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Polycarp presents himself as unable to equal Paul's wisdom, and draws freely on sayings of the Lord and apostolic writings as authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3307,
+     "words": "For neither I, nor any other such"
+    },
+    {
+     "line": 3286,
+     "words": "but being mindful of what the Lord said"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The letter is preserved in Greek only in part. Chapters 10 to 12, and everything from partway through chapter 13, survive in an ancient Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3502,
+     "words": "and the two following chapters are preserved only in a Latin version"
+    },
+    {
+     "line": 3620,
+     "words": "end, we have only the Latin version"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The translators say none of the Greek manuscripts has the letter complete, and that an ancient Latin version supplies the missing chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3190,
+     "words": "The Epistle before us is not perfect in any of the"
+    },
+    {
+     "line": 3192,
+     "words": "it. But the chapters wanting in Greek are contained in an ancient Latin"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 1, with the American editor's introduction and the original translators' notice. In the notes, brackets mark the American editor's additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3160,
+     "words": "The following is the original Introductory Notice"
+    },
+    {
+     "line": 178,
+     "words": "add, that he has bracketed all his own notes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The translators, citing Irenaeus, say Irenaeus was Polycarp's disciple, and that Polycarp was taught by apostles and knew many who had seen Christ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3182,
+     "words": "little is highly interesting. Irenæus was his disciple"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "A later editor of Eusebius dates the letter soon after Ignatius's death, itself undecided. If its attack on false teachers has Marcion in mind, he says, it was written as late as 135.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22999,
+     "words": "written after the death of Ignatius",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 23003,
+     "words": "The attack upon false teachers reminds us of Marcion",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 23006,
+     "words": "as late as 135",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "In chapter 13 the English speaks of those who \"were\" with Ignatius. The Latin, the only witness here, reads \"are\"; the translators changed it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3619,
+     "words": "Henceforth, to the"
+    },
+    {
+     "line": 3622,
+     "words": "The Latin version"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the letter was written from: introduction, lines 3109-3202, and the letter, lines 3219-3649"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Polycarp writes, and Paul's letter to Philippi",
+   "ref": "Greeting and chapters 1 to 3",
+   "lines": [
+    3232,
+    3326
+   ],
+   "anchor": {
+    "line": 3305,
+    "words": "These things, brethren, I write to you"
+   },
+   "speaker": "Polycarp and the presbyters with him",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Praises the Philippians' faith and care for prisoners, says salvation is by grace not works, urges obedience, and points them back to Paul's letter.",
+   "limit": "One letter to one church, sent by Polycarp and the presbyters with him, though he speaks as \"I\" here. Grace and keeping the commandments stand side by side here; read both."
+  },
+  {
+   "id": "p2",
+   "label": "Duties for households, deacons and presbyters",
+   "ref": "Chapters 4 to 6",
+   "lines": [
+    3332,
+    3424
+   ],
+   "anchor": {
+    "line": 3403,
+    "words": "And let the presbyters be compassionate"
+   },
+   "speaker": "Polycarp",
+   "questions": [
+    "C6.S1",
+    "C10.S4",
+    "C8.S7"
+   ],
+   "establishes": "Wives, widows, deacons, young men, virgins and presbyters each receive duties; wives are to bring up children to know and fear God; presbyters are to care for the sick, widows, orphans and the poor.",
+   "limit": "Instructions of what should be done, not a report of what was. The letter here names presbyters and deacons as those to obey."
+  },
+  {
+   "id": "p3",
+   "label": "Against denying Christ in the flesh; prayer and fasting",
+   "ref": "Chapters 7 and 8",
+   "lines": [
+    3430,
+    3476
+   ],
+   "anchor": {
+    "line": 3433,
+    "words": "For whosoever does not confess that Jesus"
+   },
+   "speaker": "Polycarp",
+   "questions": [
+    "C11.S7",
+    "C7.S5"
+   ],
+   "establishes": "Those who deny Christ came in the flesh, or deny resurrection and judgment, are condemned; readers are to keep the handed-down word, pray and fast.",
+   "limit": "The opponents are not named in the text; the chapter heading's label \"Docetae\" is the edition's."
+  },
+  {
+   "id": "p4",
+   "label": "Endurance like Ignatius, and doing good now",
+   "ref": "Chapters 9 and 10",
+   "lines": [
+    3482,
+    3522
+   ],
+   "anchor": {
+    "line": 3512,
+    "words": "you can do good, defer it not"
+   },
+   "speaker": "Polycarp",
+   "questions": [
+    "C9.S2",
+    "C10.S2"
+   ],
+   "establishes": "Holds up Ignatius, Zosimus, Rufus, Paul and the apostles as patient sufferers now with the Lord, and urges mutual love and almsgiving.",
+   "limit": "Chapter 10 survives only in Latin. It is exhortation to one church."
+  },
+  {
+   "id": "p5",
+   "label": "The fall of the presbyter Valens",
+   "ref": "Chapter 11",
+   "lines": [
+    3528,
+    3563
+   ],
+   "anchor": {
+    "line": 3531,
+    "words": "I am greatly grieved for Valens"
+   },
+   "speaker": "Polycarp",
+   "questions": [
+    "C6.S8",
+    "C14.S5"
+   ],
+   "establishes": "Polycarp grieves over a former presbyter and his wife, warns against covetousness, hopes they repent, and asks the church to call them back, not treat them as enemies.",
+   "limit": "One case. The fault is approached through warnings against covetousness; a note reports that some think of incontinence. Preserved only in Latin."
+  },
+  {
+   "id": "p6",
+   "label": "Pray for kings and persecutors",
+   "ref": "Chapter 12",
+   "lines": [
+    3570,
+    3599
+   ],
+   "anchor": {
+    "line": 3594,
+    "words": "Pray for all the saints. Pray"
+   },
+   "speaker": "Polycarp",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Urges restraint in anger and prayer for all the saints, for kings and rulers, and for those who persecute and hate them.",
+   "limit": "A short closing exhortation, preserved only in Latin. These lines concern prayer for rulers; they do not set out how Christians should deal with government."
+  },
+  {
+   "id": "p7",
+   "label": "Passing on letters, including Ignatius's",
+   "ref": "Chapters 13 and 14",
+   "lines": [
+    3605,
+    3646
+   ],
+   "anchor": {
+    "line": 3608,
+    "words": "Both you and Ignatius"
+   },
+   "speaker": "Polycarp",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "The Philippians and Ignatius asked for a letter to be carried to Syria; Polycarp sends them Ignatius's letters, asks for news, and commends Crescens, by whom he writes.",
+   "limit": "The translators find force in the case that chapter 13 was inserted; a later editor rejects it. The request for news, where the translators changed one word, and chapter 14 survive only in Latin."
+  }
+ ]
+}

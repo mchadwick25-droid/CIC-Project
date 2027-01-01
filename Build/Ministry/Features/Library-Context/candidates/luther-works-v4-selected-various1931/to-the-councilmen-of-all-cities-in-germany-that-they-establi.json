@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v4-selected-various1931/to-the-councilmen-of-all-cities-in-germany-that-they-establi",
+ "file": "luther_works-v4-selected_various1931.txt",
+ "title": "To the councilmen of all German cities: establish and keep Christian schools (1524)",
+ "row_ids": [
+  "luther_works-v4-selected_various1931--christian-schools"
+ ],
+ "work_lines": [
+  4734,
+  6200
+ ],
+ "in_brief": "Luther's 1524 appeal to German town councils to found and pay for schools for boys and girls, and to build good libraries. He argues from God's command, the need to know Hebrew and Greek, and good civil government. It is sharply hostile to monasteries, universities and the pope.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The appeal is addressed in Martin Luther's own name. He writes as one put under the ban and declared an outlaw some three years before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4849,
+     "words": "Germany. Martin Luther"
+    },
+    {
+     "line": 4854,
+     "words": "Having been put under the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title and the 1931 introduction date the appeal to 1524.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4844,
+     "words": "MAINTAIN CHRISTIAN SCHOOLS 1524"
+    },
+    {
+     "line": 4760,
+     "words": "But it was not until 1524"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to the burgomasters and councilmen of all cities in Germany.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4848,
+     "words": "To the Burgomasters and Councilmen of all cities"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Luther says schools are falling into ruin and people will no longer have children educated now that they need not become priests, monks or nuns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4903,
+     "words": "we are experiencing today throughout"
+    },
+    {
+     "line": 4916,
+     "words": "one is any longer willing to have children educated"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is an open appeal that sets out numbered considerations, answers objections in the reader's voice, and urges the councils to act.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5041,
+     "words": "Our second consideration is found"
+    },
+    {
+     "line": 5202,
+     "words": "all that is addressed to parents"
+    },
+    {
+     "line": 6165,
+     "words": "Therefore I beseech you"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues as one side in the Reformation quarrel, calling monasteries the devil's nests, the old universities and monasteries devil's schools, and the pope's realm antichristian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4948,
+     "words": "to see his nests, the monasteries"
+    },
+    {
+     "line": 5101,
+     "words": "those ass-stables and devil"
+    },
+    {
+     "line": 5649,
+     "words": "then have left undisturbed the pope and the sophists"
+    },
+    {
+     "line": 5650,
+     "words": "the whole antichristian realm"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "It draws on Scripture, on Augustine's On Christian Teaching for the need of languages, and on the schooling of ancient Greece and Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5130,
+     "words": "it is the command of God"
+    },
+    {
+     "line": 5517,
+     "words": "confess; as he does in his De doctrina Christiana"
+    },
+    {
+     "line": 5263,
+     "words": "Thus it was done in ancien"
+    },
+    {
+     "line": 5832,
+     "words": "In these branches the Greeks in former"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The introduction pairs it with Luther's 1530 sermon on keeping children in school as his classic statement on education.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4762,
+     "words": "This appeal, together with the later Predigt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The introduction says Obsopoeus translated the appeal into Latin and Melanchthon gave that version a preface full of praise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4813,
+     "words": "translated into Latin by Obsopoeus"
+    },
+    {
+     "line": 4814,
+     "words": "with a highly laudatory preface by Melanchthon"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "A translator's note quotes Luther's own German wording, and the introduction says the treatise was translated into Latin. What is held here is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5064,
+     "words": "eyn recht gulden iar"
+    },
+    {
+     "line": 4813,
+     "words": "translated into Latin by Obsopoeus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Albert T. W. Steinhaeuser's English translation, with introduction, in the Philadelphia Edition, volume IV (1931).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "TO THE COUNCILMEN OF ALL CITIES IN GERMANY"
+    },
+    {
+     "line": 4831,
+     "words": "ALBERT T. W. STEINHAEUSER"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The 1931 editor says the appeal roused many councilmen, and that at least 300 town schools existed by 1600. These are his claims about later effect.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4806,
+     "words": "The appeal had its effect and roused"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Luther's sweeping judgements, such as that Jews, Greeks and Rome each lost God's Word after having it, are polemic, not history to rely on.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5121,
+     "words": "came to the Jews, but it passed over"
+    },
+    {
+     "line": 5122,
+     "words": "Paul brought it to the Greeks"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "It asks councils to pay for schools for boys and girls, giving as reasons God's command, the languages of Scripture and good civil government. It also asks for good libraries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5010,
+     "words": "why should not at least as much be devoted to the poor"
+    },
+    {
+     "line": 5130,
+     "words": "it is the command of God"
+    },
+    {
+     "line": 5417,
+     "words": "we shall not long preserve the"
+    },
+    {
+     "line": 5752,
+     "words": "suffice to establish"
+    },
+    {
+     "line": 5984,
+     "words": "effort or expense should be spared to found good libraries"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The 1931 editor says Luther has chiefly the Latin or higher schools in view, though he does not ignore the need for common schools.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4771,
+     "words": "Though Luther has in view primarily"
+    },
+    {
+     "line": 4773,
+     "words": "common or public schools"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "An editor's note says the text misnumbers one of two psalms cited on Scripture study, through Luther or his printer, and calls the use made of both verses forced.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5654,
+     "words": "By mistake Luther or his printer prefixed"
+    },
+    {
+     "line": 5655,
+     "words": "mistake is the forced application of the two psalm verses"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where it was written: introduction and treatise, lines 4745-6200"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the neglect of schools alarms him",
+   "ref": "Opening and first consideration",
+   "lines": [
+    4848,
+    5039
+   ],
+   "anchor": {
+    "line": 4903,
+    "words": "we are experiencing today throughout"
+   },
+   "speaker": "Luther, to the city councils",
+   "questions": [
+    "C8.S7",
+    "C12.S3"
+   ],
+   "establishes": "Schools are decaying as monastic careers lose appeal; Luther calls this the devil's design and asks cities to spend on schooling as they spend on defence.",
+   "limit": "His own diagnosis, in polemical terms. It shows a complaint and an appeal, not a measured survey of German schools."
+  },
+  {
+   "id": "p2",
+   "label": "Why councils must act when parents do not",
+   "ref": "Third consideration",
+   "lines": [
+    5129,
+    5306
+   ],
+   "anchor": {
+    "line": 5247,
+    "words": "becomes the business of councilmen"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "God commands that children be taught; because many parents will not, cannot or lack time, magistrates must provide public teachers for the city's welfare.",
+   "limit": "An argument for what rulers ought to do. Its remarks on parents and on ancient Rome are Luther's generalisations."
+  },
+  {
+   "id": "p3",
+   "label": "Hebrew and Greek keep the Gospel",
+   "ref": "Second part on languages",
+   "lines": [
+    5368,
+    5544
+   ],
+   "anchor": {
+    "line": 5417,
+    "words": "we shall not long preserve the"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C5.S6",
+    "C5.S2"
+   ],
+   "establishes": "Luther calls the languages the sheath of the Spirit's sword; a simple preacher may work from translations, but the church also needs expounders who know Hebrew and Greek.",
+   "limit": "A reformer's case for language study. His account of the church's past and of the fathers' errors is argument, not neutral history."
+  },
+  {
+   "id": "p4",
+   "label": "Original languages above the fathers' commentaries",
+   "ref": "On reading Scripture",
+   "lines": [
+    5546,
+    5633
+   ],
+   "anchor": {
+    "line": 5579,
+    "words": "a stupid undertaking to attempt to learn"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C5.S2",
+    "C6.S4"
+   ],
+   "establishes": "He calls the fathers' comment half guesswork, half error; the languages give a far better reading, and those who judge a preacher's teaching must know them.",
+   "limit": "Luther's own polemical judgement in 1524, aimed at learning Scripture through the fathers' books and at the medieval theologians who called it obscure. He honours the fathers' diligence while faulting their lack of languages."
+  },
+  {
+   "id": "p5",
+   "label": "Schooling for boys and girls, a few hours daily",
+   "ref": "On civil government and objections",
+   "lines": [
+    5749,
+    5874
+   ],
+   "anchor": {
+    "line": 5848,
+    "words": "My idea is to let boys go to such a school"
+   },
+   "speaker": "Luther, answering objections",
+   "questions": [
+    "C8.S7",
+    "C12.S3"
+   ],
+   "establishes": "Even without heaven or hell, society needs schooled men and women; boys might attend one or two hours daily and girls one, alongside work at home.",
+   "limit": "A proposal, not a description of schools in being. The roles he assigns: men to rule, women to keep house and train children and servants."
+  },
+  {
+   "id": "p6",
+   "label": "Build good libraries, chosen with care",
+   "ref": "On libraries",
+   "lines": [
+    5954,
+    6146
+   ],
+   "anchor": {
+    "line": 6105,
+    "words": "my advice is not to huddle together"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Cities should fund libraries with Scripture in several languages, the best commentaries, poets and orators heathen or Christian, the arts, law, medicine and histories.",
+   "limit": "Advice to councils. His scorn for scholastic and monastic books is part of the same quarrel."
+  }
+ ]
+}

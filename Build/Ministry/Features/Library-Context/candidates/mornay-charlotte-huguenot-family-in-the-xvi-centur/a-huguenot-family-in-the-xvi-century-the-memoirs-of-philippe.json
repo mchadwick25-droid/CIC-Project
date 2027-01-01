@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "mornay-charlotte-huguenot-family-in-the-xvi-centur/a-huguenot-family-in-the-xvi-century-the-memoirs-of-philippe",
+ "file": "mornay-charlotte_huguenot-family-in-the-xvi-century_crump1926.txt",
+ "title": "A Huguenot Family in the XVI Century (the memoirs of Charlotte de Mornay)",
+ "row_ids": [
+  "mornay-charlotte_huguenot-family-in-the-xvi-century_crump1926--a-huguenot-family-in-the-xvi-century-the-memoirs"
+ ],
+ "work_lines": [
+  3611,
+  12650
+ ],
+ "in_brief": "Charlotte Arbaleste, Madame du Plessis, writes her husband's life and their family's story for their son, closing with his death in 1605. Crump's 1926 English also prints her separate account of a quarrel with Montauban ministers, and after 1590 translates only what concerns the family.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author signs as Charlotte Arbaleste, mother of the addressed son, and writes of Philippe de Mornay as her husband.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12597,
+     "words": "CHARLOTTE  ARBALESTE."
+    },
+    {
+     "line": 3746,
+     "words": "my  highly  honoured  lord  and  husband"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "She writes for her son, giving him his father's example as a guide to keep before his eyes, and also writes with their posterity in mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12546,
+     "words": "But  so  that  you  may  not  be  without  a  guide"
+    },
+    {
+     "line": 3747,
+     "words": "have  a  mind  to  write,  with  God's  help,  as  a  means  of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The dedication was written as her son was about to set out into the world, while she was ailing and did not expect long life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12489,
+     "words": "Now  when  I  behold  you  ready  to  set  out  to"
+    },
+    {
+     "line": 12556,
+     "words": "I  am  ailing  and  it  is  not  to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The dedicatory letter is dated Saumur, 25 April 1595; the held French edition gives the same date.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12593,
+     "words": "Written  at  Saumur,  this  25th  of  April  1595."
+    },
+    {
+     "line": 614,
+     "words": "ce  25  apvril  1595.",
+     "file": "mornay-charlotte_memoires-de-madame-de-mornay-t1-fra_de-witt1868.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The narrative runs past that date, to the son's death in the attack on Geldern in October 1605, where she says the book should end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12346,
+     "words": "On  the  22nd  October,  while  he  was  still  laid  up  with"
+    },
+    {
+     "line": 12389,
+     "words": "And  here  it  is  fitting  that  my  book  should  end."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A family memoir built around her husband's life, told by his wife, who speaks in the first person of her own experiences.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3746,
+     "words": "my  highly  honoured  lord  and  husband"
+    },
+    {
+     "line": 5313,
+     "words": "I  was  still  there  when  the  massacre"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer is committed to the Reformed faith: she speaks of the errors of the Papacy and thanks God her son was born free of Antichrist's tyranny.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3679,
+     "words": "eyes  opened  to  the  errors  of  the  Papacy"
+    },
+    {
+     "line": 12503,
+     "words": "from  the  tyranny  of  the  Antichrist"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Crump remarks that her husband always remains the idolized hero of the story; read praise of him with that in mind.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "the  author's  husband,  remains  the  idolized"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Crump says her English translation was made from Mme de Witt's revised French text of 1868.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "a  new  and  carefully-revised  text  of  the  memoir"
+    },
+    {
+     "line": 208,
+     "words": "my  translation  has  been  made  from  this"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Crump says nothing is omitted up to 1590; after that she translated only what concerns the de Mornay family.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "Up  to  the  year  1590  nothing  has  been"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The translation is not the whole French book everywhere: a footnote marks an abridged passage, and later summaries appear in square brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "The  student  must  still  go  to  the  original"
+    },
+    {
+     "line": 8922,
+     "words": "This  passage  is  abridged"
+    },
+    {
+     "line": 12215,
+     "words": "[M.  du  Plessis  remained  entirely  out  of  favour"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Crump's long introduction and her afterword are the 1926 editor's frame, not part of the memoir.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3565,
+     "words": "BIBLIOGRAPHY   TO   INTRODUCTION"
+    },
+    {
+     "line": 12433,
+     "words": "AN  AFTERWORD  287"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "For some events, such as her husband's forebodings before St Bartholomew, she says she often heard him tell of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4568,
+     "words": "I  have  often  heard  him  say"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The French edition's title page says the text was revised on the manuscripts. Its notes record differences between a Sorbonne manuscript and one in the Imperial Library.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "EDITION    REVUE  SUR   LES  MANUSCRITS",
+     "file": "mornay-charlotte_memoires-de-madame-de-mornay-t1-fra_de-witt1868.txt"
+    },
+    {
+     "file": "mornay-charlotte_memoires-de-madame-de-mornay-t1-fra_de-witt1868.txt",
+     "line": 1124,
+     "words": "La  date  est  ajoutée  dans  le  manuscrit  de  la  Sorbonne"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Crump notes that Chapter VIII, on the Montauban quarrel, is not part of the memoir. Its last declaration is printed as 9 April 1584, though the chapter opens in June 1584.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8658,
+     "words": "The  following  chapter  was  written  by  Mlle  du  Plessis  but  is  not  included"
+    },
+    {
+     "line": 8628,
+     "words": "set  out  on  the  2nd  of  June  1584"
+    },
+    {
+     "line": 9485,
+     "words": "Written  on  Wednesday  the  9th  April  1584."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A widow leaves the mass and professes the reformed faith",
+   "ref": "Chapter I",
+   "lines": [
+    3675,
+    3716
+   ],
+   "anchor": {
+    "line": 3679,
+    "words": "Now  for  the  past  six  or  seven  years"
+   },
+   "speaker": "Charlotte de Mornay, about her mother-in-law",
+   "questions": [
+    "C7.S1",
+    "C8.S1"
+   ],
+   "establishes": "Françoise de Bec, long dissembling from fear, left off the mass gradually and made public profession with her children in 1560.",
+   "limit": "A daughter-in-law's admiring account, written decades later, of one noble widow."
+  },
+  {
+   "id": "p2",
+   "label": "Her escape from the St Bartholomew massacre",
+   "ref": "Chapter III",
+   "lines": [
+    5310,
+    5727
+   ],
+   "anchor": {
+    "line": 5316,
+    "words": "For  the  sake  of  my  health  and  to  divert  my  mind"
+   },
+   "speaker": "Charlotte de Mornay",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C8.S1"
+   ],
+   "establishes": "A woman's own account of the Paris killings: hiding, hearing victims' cries, refusing the mass under family pressure, and reaching Sedan.",
+   "limit": "One noblewoman's experience, with Catholic kin and friends who sheltered her; what it reports is what reached and surrounded her."
+  },
+  {
+   "id": "p3",
+   "label": "Ministers of Montauban demand she give up false hair",
+   "ref": "Chapter VIII",
+   "lines": [
+    8672,
+    9073
+   ],
+   "anchor": {
+    "line": 8691,
+    "words": "Sacrament  Sunday  drawing  nigh"
+   },
+   "speaker": "Charlotte de Mornay, speaking of herself in the third person",
+   "questions": [
+    "C7.S2",
+    "C14.S5",
+    "C8.S1"
+   ],
+   "establishes": "Montauban ministers demanded she give up false hair. Tokens for the Supper were withheld, then granted after a wider meeting; later her household was turned away from catechism.",
+   "limit": "Told by one party to the quarrel, in a piece Crump says is not in the memoir; the ministers' case appears only as she reports it."
+  },
+  {
+   "id": "p4",
+   "label": "Her own confession of faith",
+   "ref": "Chapter VIII",
+   "lines": [
+    9074,
+    9236
+   ],
+   "anchor": {
+    "line": 9078,
+    "words": "\"  I  believe  in  one  God  and  one  Essence"
+   },
+   "speaker": "Charlotte de Mornay",
+   "questions": [
+    "C4.S1",
+    "C4.S3",
+    "C7.S2",
+    "C6.S4"
+   ],
+   "establishes": "A laywoman's written statement of belief: Trinity, election by mercy, righteousness through faith, the church, two sacraments, and real spiritual feeding in the Supper.",
+   "limit": "Written to a consistory to defend her standing, in a piece printed with the memoir but not part of it. It is her confession, not an official church formula."
+  },
+  {
+   "id": "p5",
+   "label": "She appeals: an indifferent thing must not cut members off",
+   "ref": "Chapter VIII",
+   "lines": [
+    9237,
+    9498
+   ],
+   "anchor": {
+    "line": 9388,
+    "words": "\"  It  is  a  very  mischievous  thing  for  human  counsel"
+   },
+   "speaker": "Charlotte de Mornay",
+   "questions": [
+    "C8.S2",
+    "C6.S3",
+    "C8.S1"
+   ],
+   "establishes": "She argues Scripture gives no clear rule, pleads a wife's obedience in her husband's absence, and appeals to the National Synod. Refused at Montauban, she is admitted to communion at Villemeux nearby.",
+   "limit": "Her side of a dispute, from a piece separate from the memoir. The chapter closes with the matter referred to a synod still to meet."
+  },
+  {
+   "id": "p6",
+   "label": "Her son's death ends the book",
+   "ref": "Final chapter",
+   "lines": [
+    12340,
+    12400
+   ],
+   "anchor": {
+    "line": 12389,
+    "words": "And  here  it  is  fitting  that  my  book  should  end."
+   },
+   "speaker": "Charlotte de Mornay",
+   "questions": [
+    "C14.S2"
+   ],
+   "establishes": "She calls the death a happy end for him, yet for the parents a sorrow ending only in death, consoled only by God.",
+   "limit": "One mother's grief in her own words; it closes the book she had written for him."
+  },
+  {
+   "id": "p7",
+   "label": "A mother's charge to her son",
+   "ref": "Dedicatory letter",
+   "lines": [
+    12478,
+    12596
+   ],
+   "anchor": {
+    "line": 12480,
+    "words": "God  is  my  witness  that  He  filled  me,  even  before  your"
+   },
+   "speaker": "Charlotte de Mornay",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Parents raised their son in God's fear and education, and she urges him to serve God, follow his father, and care for his sisters.",
+   "limit": "One Reformed noble family's ideals; it states hopes and duties, not how the upbringing went day to day."
+  },
+  {
+   "id": "p8",
+   "label": "Her husband's escape on St Bartholomew's Day",
+   "ref": "Chapter II, end",
+   "lines": [
+    4563,
+    4857
+   ],
+   "anchor": {
+    "line": 4566,
+    "words": "M.  du  Plessis  arrived  in  France  some  three  weeks"
+   },
+   "speaker": "Charlotte de Mornay, partly from what her husband told her",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Du Plessis stayed in Paris out of honour as danger grew, and came through the massacre to reach safety across the water.",
+   "limit": "Retold by his wife, partly from what she heard him say; it is not his own narrative."
+  }
+ ]
+}

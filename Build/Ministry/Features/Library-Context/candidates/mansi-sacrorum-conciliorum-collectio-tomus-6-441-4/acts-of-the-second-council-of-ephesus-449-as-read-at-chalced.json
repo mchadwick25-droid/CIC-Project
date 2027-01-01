@@ -1,0 +1,472 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-6-441-4/acts-of-the-second-council-of-ephesus-449-as-read-at-chalced",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-6-441-451-lat_welter-facsimile1901.txt",
+ "title": "The minutes of the Second Council of Ephesus (449), as read at Chalcedon",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-6-441-451-lat_welter-facsimile1901--ephesus-449-acts-in-chalcedon"
+ ],
+ "work_lines": [
+  56025,
+  89370
+ ],
+ "in_brief": "These are the minutes of the council Dioscorus led at Ephesus, read back at Chalcedon while he stood accused. Older proceedings against Eutyches sit inside them. Bishops at Chalcedon dispute what happened, including whether they signed freely and whether Leo's letter was read. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are council minutes read back at Chalcedon's first session. The bishops there interrupt, object and explain, so two meetings are interleaved on the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62087,
+     "words": "lio fub Diofcoro, releguntur Calebedone"
+    },
+    {
+     "line": 58168,
+     "words": "Et cum legerentur, orientales & qui cum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Inside the Ephesus minutes, the proceedings held at Constantinople under Flavian against Eutyches are read out. That gives three layers: Constantinople, Ephesus and Chalcedon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62085,
+     "words": "Ata Conflantinopoli fub Flaviano contra"
+    },
+    {
+     "line": 77921,
+     "words": "Hac ufque gea Conflantinopoli fab Fla-"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "No single author wrote them. Many bishops and officials speak, and notaries appear: John, chief of the notaries, speaks at Ephesus, and Dioscorus mentions his own two.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58566,
+     "words": "Joannes presbyter & primicerius"
+    },
+    {
+     "line": 58202,
+     "words": "Duos folum habeo notarios"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The emperors, facing a sudden doubt about the faith, summoned bishops to meet at Ephesus by 1 August. Their letter to Dioscorus tells him to bring chosen bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56117,
+     "words": "igitur in prafenti fubita emergente"
+    },
+    {
+     "line": 56158,
+     "words": "verzque fidei cunctos eminent , proximis Kalendis"
+    },
+    {
+     "line": 56147,
+     "words": "fecum decem reverendiffimis * metropolitis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Ephesus minutes date the sitting to 8 August, after the consulship of Zeno and Postumianus, in the church called Mary. An editor of Leo's letters gives 8 August 449.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58018,
+     "words": "nerabilium confulum, fub fexto Idus"
+    },
+    {
+     "line": 58070,
+     "words": "P. C. Zenonis Q' Poflumian? virorum"
+    },
+    {
+     "line": 58026,
+     "words": "ecclefia que vocatur Maria"
+    },
+    {
+     "file": "npnf212_leo-great-gregory-great.xml",
+     "line": 640,
+     "words": "the Synod opened on the 8th of August"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Chalcedon session that reads these minutes back is dated 8 October.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53717,
+     "words": "fub die o&a-"
+    },
+    {
+     "line": 53718,
+     "words": "vo Idus Odtobris"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The record looked to the emperors: at Ephesus, while moving the deposition of Flavian and Eusebius, Dioscorus says that the day's proceedings should be made known to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86468,
+     "words": "tem quz ada funt hodie, innotefcant"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is the record of the council Dioscorus led, reread while he stands accused. Chalcedon's judges note that he himself had asked for the reading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56026,
+     "words": "Ergo fuftine actorum fieri le&ionem , quod"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Consent is disputed. At Chalcedon some bishops say they signed blank sheets under threat from soldiers; Dioscorus says the whole council agreed and confessed in its own voice.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 57555,
+     "words": "in pura charta fubfcripfimus."
+    },
+    {
+     "line": 57559,
+     "words": "milites cum fuftibus & gladiis"
+    },
+    {
+     "line": 57537,
+     "words": "fenfit nobis & univerfa fynodus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The wording itself is challenged. Basil of Seleucia says fear of Dioscorus made him ask for his earlier statement to be amended; Dioscorus says his notary can show Basil asked secretly.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 77951,
+     "words": "epifcopum rogavi emendari interlocutionem i"
+    },
+    {
+     "line": 78112,
+     "words": "dixit: Et meus notarius Demetrianus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Whether Leo's letter was read is argued at Chalcedon. Several say it was never read; Dioscorus says the minutes show that he twice ruled it should be read.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 58813,
+     "words": "nobis le&a epiftola. € Si enim fuiffet leĝa"
+    },
+    {
+     "line": 58834,
+     "words": "do interlocutus fum , recitari epiflolam"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Perry's 1881 edition of Syriac acts records a later sitting, on 22 August, which he says is recorded in those acts alone.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "council-of-ephesus-449_second-synod-of-ephesus-syriac-acts_perry1881.txt",
+     "line": 1390,
+     "words": "mention is made, and that on Monday, August 22"
+    },
+    {
+     "file": "council-of-ephesus-449_second-synod-of-ephesus-syriac-acts_perry1881.txt",
+     "line": 1391,
+     "words": "ceedings of 'which are recorded, in these Acts alone"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "This printing sets Greek beside Latin. Some speakers needed interpreters: the Roman deacon Hilarus spoke at Ephesus through Florentius, a bishop from Lydia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58709,
+     "words": "nterpretante eum Florentio"
+    },
+    {
+     "line": 58711,
+     "words": "Lydorum dixit"
+    },
+    {
+     "line": 6,
+     "words": "the Greek of the conciliar acts printed in parallel"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "A note in this edition says Rusticus, a deacon of the Roman church, corrected the Latin of Chalcedon's acts against Latin and Greek copies, chiefly one from the Acoemete monastery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53625,
+     "words": "Rusticus ex Latinis € Graecis (ad) exem"
+    },
+    {
+     "line": 53626,
+     "words": "plum maxime Acemitarum monaflerii emendavi"
+    },
+    {
+     "line": 89567,
+     "words": "Rufticus per gratiam Dei"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is Mansi volume 6 in Welter's 1901 facsimile. The scan is rough, columns and footnotes run together, and the Greek is recovered only in part, so check wording against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "Editio iterata ad Editionis principis exemplum ab Huberto Welter"
+    },
+    {
+     "line": 6,
+     "words": "recovers the Greek column only in part"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The older record inside is disputed too. At Ephesus Eutyches says the Constantinople minutes were shown to be falsified; Flavian answers that they were examined and nothing of the kind was proved.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 78424,
+     "words": "oftendit, gefta priora effe falfata"
+    },
+    {
+     "line": 78607,
+     "words": "Secunda aĝa nihil habent falfum"
+    },
+    {
+     "line": 78625,
+     "words": "fada funt, & examinata funt, & nihil tale"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The emperors summon the council",
+   "ref": "Letter of Theodosius and Valentinian to Dioscorus, read in Actio I",
+   "lines": [
+    56085,
+    56360
+   ],
+   "anchor": {
+    "line": 56133,
+    "words": "ximus, in unum fanctifhmos"
+   },
+   "speaker": "The emperors Theodosius and Valentinian, by letter",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The emperors order a council at Ephesus to settle a doubt about the faith, say whom Dioscorus should bring, and keep Theodoret away unless the council chooses to admit him.",
+   "limit": "An imperial letter of convocation, in the emperors' own terms. It shows what they ordered, not how the meeting went. The Latin column is mixed with garbled Greek and notes."
+  },
+  {
+   "id": "p2",
+   "label": "Were the bishops forced to sign?",
+   "ref": "Actio I, exchange at Chalcedon before the reading resumes",
+   "lines": [
+    57530,
+    57979
+   ],
+   "anchor": {
+    "line": 57555,
+    "words": "in pura charta fubfcripfimus."
+   },
+   "speaker": "Dioscorus, bishops of the East as a group, Stephen of Ephesus, Theodore of Claudiopolis, the judges and others",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Dioscorus says authority was shared and all agreed. Others describe blank sheets, soldiers, monks and threats of exile or of being called heretics.",
+   "limit": "Testimony given afterwards, at a council judging Dioscorus, by bishops who had themselves signed. Both sides are speaking in self-defence; these lines do not settle it."
+  },
+  {
+   "id": "p3",
+   "label": "Leo's letter offered and not read",
+   "ref": "Actio I, Ephesus minutes with Chalcedon's questions",
+   "lines": [
+    58693,
+    59122
+   ],
+   "anchor": {
+    "line": 58816,
+    "words": "xit: Non eft le&a, fed"
+   },
+   "speaker": "Hilarus, Dioscorus, Juvenal and others at Ephesus; Aetius, Eusebius, Dioscorus, Juvenal and Thalassius at Chalcedon",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Rome's deacon asks that Leo's letter be received and read, and Dioscorus says it should be received. At Chalcedon the leading bishops are questioned on why it was not read.",
+   "limit": "The explanations are offered by people under question. The claim that an oath was sworn to have it read comes from opponents of Dioscorus. The Latin is in places interrupted by notes."
+  },
+  {
+   "id": "p4",
+   "label": "Shouting against \"two natures\"",
+   "ref": "Actio I, Constantinople proceedings as read at Ephesus",
+   "lines": [
+    69880,
+    70180
+   ],
+   "anchor": {
+    "line": 70000,
+    "words": "Tolle, incende Eu-"
+   },
+   "speaker": "The Ephesus council shouting, Dioscorus, Eutyches; Flavian and Eusebius in the older record; objectors at Chalcedon",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "When Eusebius's demand that Eutyches confess two natures is read, the council at Ephesus cries to burn him. At Chalcedon some deny shouting it; the Egyptians stand by it.",
+   "limit": "Three layers meet here, so check the marginal labels before assigning a line. The shouts are recorded as a group's, without names."
+  },
+  {
+   "id": "p5",
+   "label": "Eutyches examined on Christ's humanity",
+   "ref": "Actio I, Constantinople proceedings as read at Ephesus",
+   "lines": [
+    70190,
+    70508
+   ],
+   "anchor": {
+    "line": 70256,
+    "words": "confubftantialem autem"
+   },
+   "speaker": "Flavian, Eutyches, Basil of Seleucia, Florentius; then Dioscorus at Ephesus and objectors at Chalcedon",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Eutyches is pressed on whether Christ shares our nature as man, and confesses two natures before the union and one after it.",
+   "limit": "Eutyches's words come from his opponents' proceedings, read at a council friendly to him and reread at one hostile to him. The text is interrupted by heavy textual notes."
+  },
+  {
+   "id": "p6",
+   "label": "Bishops restore Eutyches",
+   "ref": "Actio I, votes at Ephesus",
+   "lines": [
+    78640,
+    79104
+   ],
+   "anchor": {
+    "line": 78756,
+    "words": "niam dudum ex tranímiffa mihi epiftola"
+   },
+   "speaker": "Juvenal, Domnus of Antioch, Stephen of Ephesus, Thalassius, Eusebius of Ancyra and others, in turn",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "Bishop after bishop votes that Eutyches is orthodox and should keep his rank and monastery. Domnus says he had earlier signed the condemnation and now accepts him.",
+   "limit": "These are recorded votes at a meeting whose freedom was later challenged. They show what was entered in the minutes, not what each bishop privately held.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p7",
+   "label": "A bishop takes back his earlier words",
+   "ref": "Actio I, Basil of Seleucia",
+   "lines": [
+    77925,
+    78398
+   ],
+   "anchor": {
+    "line": 77951,
+    "words": "epifcopum rogavi emendari interlocutionem i"
+   },
+   "speaker": "Basil of Seleucia, Dioscorus, Onesiphorus of Iconium and Marinianus of Synnada",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Basil's Ephesus statement rejecting two natures is read. At Chalcedon he says fear of Dioscorus drove it, and describes armed men and monks. Onesiphorus and Marinianus tell of begging Dioscorus to spare Flavian.",
+   "limit": "Bishops explaining their own votes before a council now judging Dioscorus, who calls the account of threats a lie. Read it as their testimony."
+  },
+  {
+   "id": "p8",
+   "label": "Deposing Flavian: Rome objects",
+   "ref": "Actio I, Hilarus on Rome's letter, Dioscorus's ruling and Flavian's appeal",
+   "lines": [
+    86270,
+    86500
+   ],
+   "anchor": {
+    "line": 86396,
+    "words": "Quoniam fanda & magna fynodus;"
+   },
+   "speaker": "Hilarus, bishops voting, Dioscorus, Flavian",
+   "questions": [
+    "C6.S2",
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "Hilarus says the Roman see teaches the faith of Nicaea and Ephesus, and offers its letter. Dioscorus cites the ban on any other faith and declares Flavian and Eusebius deposed. Flavian appeals, and Hilarus objects.",
+   "limit": "The minutes of one council's act, which Chalcedon later examines. The words of appeal and objection are very brief. A note by Rusticus says Flavian's words can also be put as \"I refuse you\"."
+  }
+ ]
+}

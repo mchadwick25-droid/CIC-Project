@@ -1,0 +1,298 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-4-410-4/the-synod-of-the-persian-bishops-under-the-catholicos-dadish",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+ "title": "The Persian synod that barred appeals against the catholicos",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901--markabta-424"
+ ],
+ "work_lines": [
+  55550,
+  55674
+ ],
+ "in_brief": "A later Latin account, not the synod's own acts, of how bishops persuaded the catholicos Dadisho to resume office and ruled that no one could judge him or carry his case to the West. The writer rejects the bar on Western appeal as invented. The acts held in another edition contain it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a learned account in Latin that summarises the synod, quotes its ruling and then argues against it. It is not the synod's acts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55618,
+     "words": "Aufa fynodi hujus hee a Mari & Barhe-"
+    },
+    {
+     "line": 55626,
+     "words": "Arabici accipe: Nos igitur definimus non licere"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The same account stands, nearly word for word, in the 1728 volume of Assemani's Bibliotheca Orientalis.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12647,
+     "words": "ab Epifcopis in Synodo congregatis",
+     "file": "assemani_bibliotheca-orientalis-tomus3-pars2-de-syris-nestorianis-lat_1728.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The ruling is quoted from an Arabic collection of synods and from the Nomocanon of Elias of Damascus, turned into Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55618,
+     "words": "rabico & in Nomocanone Eliz Damafceni"
+    },
+    {
+     "line": 55626,
+     "words": "Arabici accipe: Nos igitur definimus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The account says bishops Dadisho had removed accused him to the shah; after prison and release he wished to resign, until the bishops' synod begged him back.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55552,
+     "words": "dinatus fait , Epifcopi quidam ab ipfo"
+    },
+    {
+     "line": 55562,
+     "words": "Verum ab Epifcopis in fynodo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The heading dates it soon after 430; the account argues that Dadisho was not yet catholicos in Bahram's fourth year. Chabot's edition of the acts, and Labourt, give 424.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 55614,
+     "words": "Sub Beheramo rege & Dadijefu archiepifcopo"
+    },
+    {
+     "line": 55594,
+     "words": "quartus enim Beherami annus in"
+    },
+    {
+     "line": 18554,
+     "words": "[A. D. 424.",
+     "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt"
+    },
+    {
+     "line": 7162,
+     "words": "424 : il tient son synode",
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The heading places the synod in the monastery of the Ark. Chabot's acts place it at Markabta of the Tayyaye. Labourt has Dadisho retire to the Ark in 423 and meet at Markabta in 424.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 55607,
+     "words": "CONCILIUM IN COENOBIO"
+    },
+    {
+     "line": 18557,
+     "words": "MARKABTA DES",
+     "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt"
+    },
+    {
+     "line": 7161,
+     "words": "423 : Dadiso‘ se",
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer is hostile to the Church of the East: he calls its writers Nestorians, says the acts are corrupted and the ruling invented to justify their break from Antioch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55576,
+     "words": "Aéta hujus fynodi, que a"
+    },
+    {
+     "line": 55669,
+     "words": "ra Neftoriani fuppofuere, qui quum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Whether the ruling is genuine is disputed: this writer calls it invented; Labourt says the acts are generally accepted; Wigram follows them with some doubt.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 55651,
+     "words": "lane commentitium eft"
+    },
+    {
+     "line": 1922,
+     "words": "comme on l’admet généralement",
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt"
+    },
+    {
+     "line": 6166,
+     "words": "We  follow  the  acts",
+     "file": "wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The acts in Chabot's French translation contain the ruling: Easterners may not complain of their patriarch to Western patriarchs; unsettled cases are left to Christ's tribunal.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19311,
+     "words": "pourront se plaindre devant les patriarches occidentaux",
+     "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The account is in Latin and translates the ruling from Arabic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55626,
+     "words": "Arabici accipe: Nos igitur definimus non licere"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "authorship",
+   "statement": "The writer is probably Assemani: the account speaks in one scholar's first person of what he had noted above, and the same words stand in Assemani's own dissertation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 55585,
+     "words": "fupra ex Mari & Barhebrzo notavi"
+    },
+    {
+     "line": 12671,
+     "words": "pollquam idem Dadjefus , fafta Theodofium",
+     "file": "assemani_bibliotheca-orientalis-tomus3-pars2-de-syris-nestorianis-lat_1728.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "It is printed in Mansi's fourth volume. The scan is uncorrected, and the account's opening lines appear there before its heading.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 55550,
+     "words": "breo ( Abulpharajo {cilicet)"
+    },
+    {
+     "line": 55607,
+     "words": "CONCILIUM IN COENOBIO"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The writer rejects only part of the ruling. He accepts that the synod forbade Easterners to hold assemblies against their own catholicos or to attack him with accusations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55667,
+     "words": "tropolitam feu catholicum conventus facerent"
+    },
+    {
+     "line": 55668,
+     "words": "ipfum criminationibus impeterent"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the account, lines 55550-55674"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Accusation, prison and return",
+   "ref": "The synod's background",
+   "lines": [
+    55550,
+    55604
+   ],
+   "anchor": {
+    "line": 55562,
+    "words": "conftituit. Verum ab Epifcopis in fynodo"
+   },
+   "speaker": "the Latin writer, summarising Eastern historians",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Removed bishops accused Dadisho; he was jailed, freed and ready to abdicate; bishops begged him back, he pardoned opponents except some deposed bishops, and obedience to him was required.",
+   "limit": "A later summary drawing on Eastern writers, from a hostile standpoint, with the writer's argument about dates. The scan's columns start this passage before the heading and are mixed in places."
+  },
+  {
+   "id": "p2",
+   "label": "No court over the catholicos but Christ",
+   "ref": "The ruling and its rejection",
+   "lines": [
+    55607,
+    55674
+   ],
+   "anchor": {
+    "line": 55626,
+    "words": "Arabici accipe: Nos igitur definimus non licere"
+   },
+   "speaker": "the synod as quoted, then the Latin writer's rejection",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "The quoted ruling bars Eastern bishops from accusing their metropolitan to Western fathers, sends Eastern cases to the patriarch, and leaves his own judgment to Christ. The writer calls the bar on Western appeal invented.",
+   "limit": "The ruling is at third hand, in Latin from Arabic, and the scan garbles the word for accusing. The rejection is one scholar's church-political argument, not proof of forgery.",
+   "read_with": "Assemani 1728, lines 12679-12735, for a second scan of the same words; Chabot 1902, lines 19310-19327, for the acts"
+  }
+ ]
+}

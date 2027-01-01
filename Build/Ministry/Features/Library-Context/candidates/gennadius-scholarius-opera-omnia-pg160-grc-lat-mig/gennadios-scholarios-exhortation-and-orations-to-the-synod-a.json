@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "work_key": "gennadius-scholarius-opera-omnia-pg160-grc-lat-mig/gennadios-scholarios-exhortation-and-orations-to-the-synod-a",
+ "file": "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866.txt",
+ "title": "George Scholarius (Gennadios): exhortation, orations and other pieces from the Florence union",
+ "row_ids": [
+  "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866--gennadios-scholarios-exhortation-and-orations-to-the-synod"
+ ],
+ "work_lines": [
+  31627,
+  71623
+ ],
+ "in_brief": "Speeches to the Greek side at Florence under George Scholarius's name, urging a true doctrinal union with the Latins and help for Constantinople, then a prayer and treatises. The editor doubts the orations as printed, and the scan is badly shuffled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The exhortation on peace and aid for the homeland is headed with the name of George Scholarius, who addresses the Eastern synod at Florence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41711,
+     "words": "GEORGII SCHOLARII"
+    },
+    {
+     "line": 41714,
+     "words": "DE PACE, DEQUE FERENDO PATRIE AUXILIO ADHORTATIO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor Renaudot says George Scholarius later became Patriarch Gennadius, and that at the council he was still a layman and chief judge of the imperial court.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19530,
+     "words": "Gennadius, qui primus nove Romz patriarcha post"
+    },
+    {
+     "line": 19556,
+     "words": "Georgius Scbolarius inter laicos"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The exhortation is addressed to the Eastern synod gathered at Florence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41715,
+     "words": "AD SYNODUM ORIENTALEM FLORENTI"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Renaudot dates Scholarius's return to Constantinople to 1439, after the council ended.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19561,
+     "words": "laicis prater impcratorem"
+    },
+    {
+     "line": 19562,
+     "words": "stantinopolim Gennadius anno 1439"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The speaker reports that a barbarian force is preparing war on Constantinople by land and sea, while the emperor and his hearers are away from the city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31800,
+     "words": "Auditis enim. Barbazum"
+    },
+    {
+     "line": 31827,
+     "words": "abest imperator, qui, unus eum sit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He urges union: the Latins err in nothing of faith and should be received into communion, and the Creed should be recited as the Greeks are used to.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32291,
+     "words": "vero potissimum tueamur : et Latinos quidem aio"
+    },
+    {
+     "line": 32304,
+     "words": "Hos igitur dico esse suscipiendos, Symbolum vero"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The stretch holds an exhortation, three orations to the council and a prayer to Christ, followed by treatises and letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32545,
+     "words": "EJUSDEM ORATIO I"
+    },
+    {
+     "line": 36554,
+     "words": "EJUSDEM ORATIO II"
+    },
+    {
+     "line": 40477,
+     "words": "EJUSDEM ORATIO III"
+    },
+    {
+     "line": 46938,
+     "words": "GEORGII SCHOLARII PRECATIO"
+    },
+    {
+     "line": 50885,
+     "words": "DE DEO IN TRINITATE UNO"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Renaudot, following Caryophyllus, suspects the orations are false or much interpolated, partly because many copies mention the city's capture, which came twelve years later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20750,
+     "words": "tentiam aul falsas, aut. admodum interpolatas"
+    },
+    {
+     "line": 20753,
+     "words": "jus clades cum nonnisi post annos duodecim"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "In his list of works Renaudot says Scholarius could have written these orations, if they are his, since he surely backed union, but admits much has crept into them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22170,
+     "words": "simile est, imo certum, nisi quis Aeta falsitatis"
+    },
+    {
+     "line": 22176,
+     "words": "non pauca in has"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Renaudot quotes the Greek Acts of Florence: Scholarius says he offered the synod an appeal for union and aid, and two booklets; the Acts mention three orations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19802,
+     "words": "et huic nosire synodo oblatus"
+    },
+    {
+     "line": 19815,
+     "words": "obtulit nobis Scholarius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Renaudot holds there was one Scholarius, who after Florence joined Mark of Ephesus against the union. He reports that Caryophyllus and Allatius made two men, one a supporter and one an opponent.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19580,
+     "words": "duos Gennadios, duos Georgios"
+    },
+    {
+     "line": 19600,
+     "words": "doctissimus docuit certissimis argumentis unicum"
+    },
+    {
+     "line": 19855,
+     "words": "adjunxit se Marco Epliesie"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is volume 160 of Migne's Greek patrology, Paris 1866. Renaudot reports the orations also printed earlier at Rome with the Latin of Matthew Caryophyllus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Patrologiae cursus completus, Series graeca, tomus 160"
+    },
+    {
+     "line": 22179,
+     "words": "concilio Florentino in fol. Grece-Latine"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The speeches are in Greek, printed with a Latin version beside them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41718,
+     "words": "Τῇ θείᾳ xal ἱερᾷ συνόδῳ"
+    },
+    {
+     "line": 41756,
+     "words": "Patribus optimis ac swnme"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Pages are shuffled: the exhortation's title stands at line 41714, and a homily on the Eucharist and other matter break into its pages. Check each passage against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 31627,
+     "words": "ADHORTATIO AD StNOLUM"
+    },
+    {
+     "line": 41714,
+     "words": "DE PACE, DEQUE FERENDO PATRIE"
+    },
+    {
+     "line": 32119,
+     "words": "GENNADII HOMILIA"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Elsewhere the same dissertation calls it wholly obscure whether Scholarius urged the Greeks to union at Florence or did otherwise.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19852,
+     "words": "Gracos Florentie ad unionem"
+    },
+    {
+     "line": 19853,
+     "words": "id enim plane obscurum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Among these pieces are printed Mark of Ephesus's dying words to Scholarius and Scholarius's reply, promising to take Mark's place and defend his teaching to the death. Read the union speeches beside these.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47274,
+     "words": "AD GEORGIUM SCHOLARIUM"
+    },
+    {
+     "line": 47479,
+     "words": "RESPONSIO SCHOLARII"
+    },
+    {
+     "line": 47577,
+     "words": "me tuo loco"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when the treatises following the orations were written: the headings from line 50885 to 71623; they were not read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A layman speaks uninvited to the Eastern synod",
+   "ref": "Exhortation, opening",
+   "lines": [
+    41714,
+    41936
+   ],
+   "anchor": {
+    "line": 41762,
+    "words": "lium, antequam vocetur. Ego vero etiam"
+   },
+   "speaker": "George Scholarius to the Eastern synod",
+   "questions": [
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "Though not asked, he addresses the synod. He says the Church's teachers cannot be set against one another and offers to show in two hours that they agree.",
+   "limit": "One layman's offer and claim, in the orator's own terms. The printed Greek and Latin are damaged by the scan."
+  },
+  {
+   "id": "p2",
+   "label": "The city in danger and the case for help",
+   "ref": "Exhortation",
+   "lines": [
+    31748,
+    31916
+   ],
+   "anchor": {
+    "line": 31800,
+    "words": "Auditis enim. Barbazum"
+   },
+   "speaker": "George Scholarius",
+   "questions": [],
+   "establishes": "He describes a great force preparing against the city, too few defenders after years of plague, fled hired archers, and argues that union would bring help.",
+   "limit": "Advocacy to win a vote. Its picture of the danger and its details rest on the speaker alone, and the editor doubts the orations' soundness."
+  },
+  {
+   "id": "p3",
+   "label": "Receive the Latins and send ships",
+   "ref": "Exhortation, conclusion",
+   "lines": [
+    32233,
+    32340
+   ],
+   "anchor": {
+    "line": 32291,
+    "words": "vero potissimum tueamur : et Latinos quidem aio"
+   },
+   "speaker": "George Scholarius",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "He asks the bishops to stop debating, receive the Latins as not erring in faith, keep the Creed as recited, and prepare ships and aid for the city.",
+   "limit": "One voice for union. It gives a speaker's advice, not what the synod decided."
+  },
+  {
+   "id": "p4",
+   "label": "Why the union must be one of doctrine",
+   "ref": "Oration I, opening",
+   "lines": [
+    32545,
+    32800
+   ],
+   "anchor": {
+    "line": 32733,
+    "words": "ad. presens negotium. Milii autem si cui etiam"
+   },
+   "speaker": "George Scholarius",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Everyone came for peace, he says, but knowing the truth is what counts; hoped-for material goods should not move a wise person, though peace deserves great sacrifice.",
+   "limit": "The editor doubts these orations. The aim of a doctrinal union rather than a convenient one is stated in the heading."
+  },
+  {
+   "id": "p5",
+   "label": "No middle way on the Spirit's procession",
+   "ref": "Oration II, opening",
+   "lines": [
+    36554,
+    36900
+   ],
+   "anchor": {
+    "line": 36801,
+    "words": "quam tuebantur, et. credere Spiritum esse a Patre"
+   },
+   "speaker": "George Scholarius",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "A union leaving the dispute unsettled is useless. Either the Latins must deny their addition or the Greeks accept that the Spirit is also from the Son.",
+   "limit": "His framing of the choice. He reports that the Latins fear the shame of changing their view.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p6",
+   "label": "How to settle it: foundations, Scripture and the doctors",
+   "ref": "Oration III, opening",
+   "lines": [
+    40477,
+    40830
+   ],
+   "anchor": {
+    "line": 40708,
+    "words": "videntur hzec. esse; primo quidem recurrere ad"
+   },
+   "speaker": "George Scholarius",
+   "questions": [
+    "C6.S4",
+    "C6.S3"
+   ],
+   "establishes": "He asks them to drop insults and polemical writings and return to the principles of faith, then ask how the Church's teachers read Scripture and spoke on the question.",
+   "limit": "One speaker's proposed method, not what the synod adopted. The orations' soundness is disputed."
+  },
+  {
+   "id": "p7",
+   "label": "Teachers agreeing is enough; Scripture through them",
+   "ref": "Oration III, conclusion",
+   "lines": [
+    46668,
+    46916
+   ],
+   "anchor": {
+    "line": 46762,
+    "words": "minimum nos indigere Scripturz: axiomatis"
+   },
+   "speaker": "George Scholarius",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "He says Scripture texts are least needed, since the teachers' view, drawn from Scripture, suffices. Ideally the agreed faith is then voiced in the Creed, adding or removing.",
+   "limit": "His argument about method in this controversy, not a general statement of the church on Scripture and tradition."
+  },
+  {
+   "id": "p8",
+   "label": "A warning against standing apart",
+   "ref": "Oration to the synod, page printed after the prayer",
+   "lines": [
+    47084,
+    47223
+   ],
+   "anchor": {
+    "line": 47130,
+    "words": "ergo fratrum aversari communionem"
+   },
+   "speaker": "George Scholarius",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "If they think they alone hold the truth and are saved apart from the catholic Church, he warns, they are few and will often give way. Do not refuse your brothers' communion.",
+   "limit": "Which oration this page belongs to is not settled by the scan. It is polemical warning from a unionist side."
+  }
+ ]
+}

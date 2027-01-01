@@ -1,0 +1,498 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/the-epistle-of-barnabas",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "The Epistle of Barnabas",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--the-epistle-of-barnabas"
+ ],
+ "work_lines": [
+  11901,
+  13346
+ ],
+ "in_brief": "An early Christian letter arguing that Israel's sacrifices, food laws, Sabbath and temple point to Christ and a spiritual meaning, then setting out two ways of life. Its author is uncertain, its date disputed, and its treatment of Judaism hostile.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translators say the ancient writers who mention it all attribute it to Barnabas of Cyprus, but that internal evidence is now generally held to rule him out.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11837,
+     "words": "The ancient writers"
+    },
+    {
+     "line": 11847,
+     "words": "the internal evidence is now generally regarded as"
+    },
+    {
+     "line": 18035,
+     "words": "The author of the so-called Epistle of Barnabas is unknown",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Coxe reports the supposed writer as an Alexandrian Jew of Trajan's and Hadrian's time, a layman possibly also named Barnabas. He thinks it more probable that an anonymous letter was later credited to the apostle.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11739,
+     "words": "The writer of this Epistle is"
+    },
+    {
+     "line": 11743,
+     "words": "It is more probable that the Epistle, being"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Chapter 16 refers to the temple's destruction. The translators report a general view placing it in the few decades up to mid-second century; Hilgenfeld, late first century; Coxe, 100.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11867,
+     "words": "It was clearly written after the destruction of Jerusalem"
+    },
+    {
+     "line": 11872,
+     "words": "The general opinion is, that its date is"
+    },
+    {
+     "line": 11880,
+     "words": "holds that “it was written at the"
+    },
+    {
+     "line": 11739,
+     "words": "The writer of this Epistle is"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It greets \"sons and daughters\" whom the writer says he spoke among.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11918,
+     "words": "All hail, ye sons and daughters"
+    },
+    {
+     "line": 11939,
+     "words": "mind, that since I began to speak among you"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says he writes so that, along with their faith, his readers might have perfect knowledge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11949,
+     "words": "unto you, in order that, along with your faith"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A letter in two parts: scriptural interpretation in chapters 1-17, then a \"two ways\" list of conduct, of light and of darkness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13114,
+     "words": "Chapter XVII.—Conclusion of the first"
+    },
+    {
+     "line": 13142,
+     "words": "But let us now pass to"
+    },
+    {
+     "line": 13143,
+     "words": "There are two ways of doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer argues that Christians, not Jews, are heirs of the covenant, and that Israel's laws were meant spiritually and misunderstood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12859,
+     "words": "But let us see if this people"
+    },
+    {
+     "line": 12648,
+     "words": "three doctrines concerning meats with a spiritual significance"
+    },
+    {
+     "line": 12649,
+     "words": "but they received them according to fleshly desire"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The polemic against Judaism is severe: it says an evil angel deluded those who kept bodily circumcision, and calls Jews wretched over the temple (the word Jews is bracketed).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12527,
+     "words": "not of the flesh, but they transgressed because an evil angel"
+    },
+    {
+     "line": 13056,
+     "words": "Moreover, I will also tell you concerning the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The translators say a whole Greek text is now recovered from the Codex Sinaiticus, very corrupt in many places; before that the first four and a half chapters survived only in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11886,
+     "words": "Until the recent discovery of the Codex Sinaiticus by"
+    },
+    {
+     "line": 11888,
+     "words": "The whole Greek text is now happily recovered"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Ante-Nicene Fathers volume 1 gives an English translation that notes principal variants and often refers to Hilgenfeld's text; Coxe added the preface.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11889,
+     "words": "though it is in many places very corrupt. We have compared"
+    },
+    {
+     "line": 11891,
+     "words": "made frequent reference to the text adopted"
+    },
+    {
+     "line": 11821,
+     "words": "little has been left for me to do"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Clement of Alexandria quotes it as the apostle Barnabas, and Origen calls it a Catholic Epistle. Eusebius lists it once among the rejected writings and elsewhere among the disputed ones.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34327,
+     "words": "adducing as a witness the apostolic Barnabas",
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+    },
+    {
+     "line": 11841,
+     "words": "Origen describes it as"
+    },
+    {
+     "line": 18035,
+     "words": "epistle of Barnabas",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 18031,
+     "words": "Among the rejected writings",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 34129,
+     "words": "works of testimonies from the disputed Scriptures",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 34147,
+     "words": "and those of Barnabas,",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Its scriptural citations are not always exact: an editorial note says one quoted \"Scripture\" about Israel's fold and tower does not occur in Scripture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13075,
+     "words": "And it shall come to pass in the last days"
+    },
+    {
+     "line": 13079,
+     "words": "the words do not occur in Scripture"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Coxe says the writer sometimes speaks as a son of Abraham and sometimes as a Gentile.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11797,
+     "words": "It is to be observed that this writer sometimes speaks"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Coxe supposes a revived Judaizing among Jewish Christians prompted it. Hilgenfeld, as the translators quote him, sees a Gentile Christian guarding or winning back Christians of his own class from a Judaic form.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11766,
+     "words": "and accordingly the old"
+    },
+    {
+     "line": 11768,
+     "words": "If such was the occasion"
+    },
+    {
+     "line": 11881,
+     "words": "a Gentile Christian of the school of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "It quotes \"Many are called, but few are chosen\" with the words \"it is written\". A note calls this the first such citation of a New Testament book in the Fathers.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12161,
+     "words": "as it is written"
+    },
+    {
+     "line": 12164,
+     "words": "this is the first example"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The translators say nothing certain is known of where the author lived or where the first readers were. Eusebius's editor thinks it quite probable that the author lived in Alexandria.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11876,
+     "words": "We know nothing certain of the region in which the author"
+    },
+    {
+     "line": 18074,
+     "words": "That the author lived in",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Fasting, the lost covenant and not living apart",
+   "ref": "chs. 3-4",
+   "lines": [
+    12033,
+    12162
+   ],
+   "anchor": {
+    "line": 12144,
+    "words": "apart, live a solitary life, as if you were"
+   },
+   "speaker": "The writer, to his readers",
+   "questions": [
+    "C11.S1",
+    "C7.S5",
+    "C4.S4",
+    "C3.S8"
+   ],
+   "establishes": "Sets true fasting as justice and mercy, denies Jews a share in the covenant, urges meeting together, and warns that the end is near and the called may still be cast out.",
+   "limit": "One writer's polemic, not an agreed position. The line on a covenant \"both theirs and ours\" follows the Latin; the Greek reads differently."
+  },
+  {
+   "id": "p2",
+   "label": "Why the Son of God suffered in the flesh",
+   "ref": "ch. 5",
+   "lines": [
+    12172,
+    12240
+   ],
+   "anchor": {
+    "line": 12176,
+    "words": "For to this end the Lord endured"
+   },
+   "speaker": "The writer, citing prophets",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Says the Lord suffered for forgiveness of sins, to abolish death, show resurrection, fulfil promises and prepare a new people.",
+   "limit": "One letter's reasons, built on prophetic texts and including blame directed at Israel."
+  },
+  {
+   "id": "p3",
+   "label": "Circumcision and food laws read as moral teaching",
+   "ref": "chs. 9-10",
+   "lines": [
+    12495,
+    12686
+   ],
+   "anchor": {
+    "line": 12603,
+    "words": "He named the swine"
+   },
+   "speaker": "The writer, interpreting Moses",
+   "questions": [
+    "C5.S2b",
+    "C5.S2d",
+    "C11.S1"
+   ],
+   "establishes": "Reads circumcision as of ears and heart, and forbidden animals as kinds of bad people to avoid; says the Jews took them literally.",
+   "limit": "An allegorical method shown by one author, with claims about animals that are not sound natural history and hostile claims about Jews."
+  },
+  {
+   "id": "p4",
+   "label": "Water and the cross foreshadowed",
+   "ref": "ch. 11",
+   "lines": [
+    12692,
+    12751
+   ],
+   "anchor": {
+    "line": 12747,
+    "words": "into the water full of sins and defilement"
+   },
+   "speaker": "The writer, interpreting prophets",
+   "questions": [
+    "C4.S5",
+    "C5.S2c"
+   ],
+   "establishes": "Finds baptism and cross in prophetic texts; says believers go down into the water full of sins and come up bearing fruit.",
+   "limit": "One writer's figurative reading of Old Testament texts, not a description of a baptism service."
+  },
+  {
+   "id": "p5",
+   "label": "Who inherits the covenant",
+   "ref": "chs. 13-14",
+   "lines": [
+    12856,
+    12970
+   ],
+   "anchor": {
+    "line": 12936,
+    "words": "received it; but the Lord"
+   },
+   "speaker": "The writer, arguing from Scripture",
+   "questions": [
+    "C5.S2c",
+    "C5.S2d",
+    "C11.S1"
+   ],
+   "establishes": "Uses Rebecca's twins and Jacob's blessing to argue that the later people inherit the covenant, which the Lord gave to Christians.",
+   "limit": "A supersessionist argument in one letter. It should not be presented as neutral or as the only early Christian view."
+  },
+  {
+   "id": "p6",
+   "label": "The six days, the Sabbath and the eighth day",
+   "ref": "ch. 15",
+   "lines": [
+    12976,
+    13047
+   ],
+   "anchor": {
+    "line": 13039,
+    "words": "Wherefore, also, we keep the"
+   },
+   "speaker": "The writer, interpreting the Sabbath",
+   "questions": [
+    "C7.S6",
+    "C5.S4"
+   ],
+   "establishes": "Reads the six days as six thousand years, and says Christians keep the eighth day with joy as the day Jesus rose.",
+   "limit": "One author's end-time reckoning and Sunday explanation; it does not show how all churches kept the week."
+  },
+  {
+   "id": "p7",
+   "label": "The temple destroyed and a spiritual temple",
+   "ref": "ch. 16",
+   "lines": [
+    13053,
+    13108
+   ],
+   "anchor": {
+    "line": 13087,
+    "words": "Before we believed in God, the habitation"
+   },
+   "speaker": "The writer, on the temple",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Says hope in the building was vain, speaks of its destruction by enemies, and says God now dwells in forgiven believers.",
+   "limit": "Polemical about Jewish worship. Coxe thinks the words on rebuilding seem to point to Hadrian's plan to rebuild the city; a note says Codex Sinaiticus omits \"It has so happened\" just before them."
+  },
+  {
+   "id": "p8",
+   "label": "The two ways of light and darkness",
+   "ref": "chs. 18-20",
+   "lines": [
+    13139,
+    13284
+   ],
+   "anchor": {
+    "line": 13160,
+    "words": "The way of light, then, is as follows"
+   },
+   "speaker": "The writer, giving instruction",
+   "questions": [
+    "C8.S5",
+    "C8.S3",
+    "C10.S3",
+    "C4.S1"
+   ],
+   "establishes": "Lists duties and vices, including no abortion or killing of infants, teaching children, not commanding slaves bitterly, and sharing possessions.",
+   "limit": "A moral code set out as instruction. It shows what was urged, not what readers practised."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"file":"oliphant_life-of-edward-irving-v1_1862.txt","sha256":"6b77e794bb87e1bcccd4d248ee0956b9fbbfb24c660891f57f8a3c1e795515e7","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",1,1,1361]],"evidence":{"words":136029,"covered":0.928,"families":{"chapter":{"n":11,"missing":1,"resets":0,"quality":0.84,"clean":0.82,"median_words":8476,"ok":true}},"contents_lines":[[213,450],[314,385]]},"sections":[
+["preface",1,"PREFACE",89,1358,9735,1,"4ea1a2a1c99a"],
+["chapter2",1,"CHAPTEE II. / HIS COLLEGE-LIFE.",1361,1757,3094,0,"3b312b5fbb88"],
+["chapter3",1,"CHAPTEE ni. / HADDINGTOK",1760,2270,4012,0,"eb9af63b35ee"],
+["chapter4",1,"CHAPTEE IV. / KIRKCALDY.",2273,3294,8293,0,"f3c2a3e25cfd"],
+["chapter5",1,"CHAPTEE V. / AFLOAT OX THE WORLD.",3297,4119,6698,0,"ef4bb0ad4b33"],
+["chapter6",1,"CHAPTEE VI. / GLASGOW.",4122,6108,16245,0,"081bb2aa274c"],
+["chapter7",1,"CHAPTEE VIL / LONDOIS', 1822.",6111,6660,4449,0,"672a3c77c3fb"],
+["chapter8",1,"CHAPTEE VIII.",6663,7775,9088,0,"2508b3d4fa96"],
+["chapter9",1,"CHAPTEE IX.",7778,8863,8659,0,"42fa583474ed"],
+["chapter10",1,"CHAPTEE X.",8866,10049,9814,0,"a02698633fd0"],
+["chapter11",1,"CHAPTEK XI. / JOURT^AL.",10052,15135,41473,0,"b998937f3549"],
+["chapter12",1,"CHAPTEE XII.",15138,16926,14350,0,"2ac4d3c6776c"]
+]}

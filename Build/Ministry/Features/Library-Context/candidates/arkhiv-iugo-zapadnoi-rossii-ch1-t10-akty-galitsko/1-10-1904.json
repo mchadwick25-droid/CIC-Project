@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "arkhiv-iugo-zapadnoi-rossii-ch1-t10-akty-galitsko/1-10-1904",
+ "file": "arkhiv-iugo-zapadnoi-rossii_ch1-t10-akty-galitsko-russkoi-pravoslavnoi-tserkvi-1423-1714-rus_1904.txt",
+ "title": "Acts on the history of the Orthodox Church of Galicia, 1423-1714 (Archive of South-Western Russia, part 1, vol. 10)",
+ "row_ids": [
+  "arkhiv-iugo-zapadnoi-rossii_ch1-t10-akty-galitsko-russkoi-pravoslavnoi-tserkvi-1423-1714-rus_1904--acts-of-the-galician-orthodox-church-1423-1714"
+ ],
+ "work_lines": [
+  54,
+  39466
+ ],
+ "in_brief": "A 1904 Kyiv collection of documents on the Orthodox Church in Galicia, with a long introduction by A. Krylovsky. It shows bishops, brotherhoods and townspeople disputing authority, resisting outside pressure and ordering parish life. Polish, Latin and Greek passages scan badly.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints acts on the Galician Orthodox church, each under a Russian heading, after an introduction; a supplement and a list of documents follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "относящеся къ истори Галинко-русекой право"
+    },
+    {
+     "line": 1265,
+     "words": "Грамота Польскаго короля Ягайла"
+    },
+    {
+     "line": 18499,
+     "words": "ДОоПоЛнНЕНТЯ."
+    },
+    {
+     "line": 39483,
+     "words": "1423 г. 6 октября. Грамота Польскаго короля Ягайла"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "It was printed in Kyiv in 1904 by the printing house of St Vladimir University, on the order of the chairman of the commission for ancient acts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "Печатано по распоряженю Предсвдателя Коммисеи"
+    },
+    {
+     "line": 26,
+     "words": "Типограф:я ИмпЕРЛТОРСКАГО Университета"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The introduction is signed A. Krylovsky in the scan. The documents themselves come from many hands, among them kings, metropolitans, brotherhoods and townspeople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1259,
+     "words": "А. Крыловекий."
+    },
+    {
+     "line": 3753,
+     "words": "Волею Божиею Михайло, аръхиепископь митрополитъ"
+    },
+    {
+     "line": 5839,
+     "words": "Мы убогие и отъ всЪхь меньшие о"
+    },
+    {
+     "line": 1265,
+     "words": "Грамота Польскаго короля Ягайла"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The title gives 1423 to 1714. The main series runs from a royal charter of 1423 to a 1714 statement; the supplement starts again in 1443.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "славной церкви (1423-1714 г.г.)"
+    },
+    {
+     "line": 1265,
+     "words": "1423 года, 6 октября."
+    },
+    {
+     "line": 18081,
+     "words": "1714 года. Изложен!е основан!й"
+    },
+    {
+     "line": 18508,
+     "words": "1443 года, 22 марта."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The introduction writes from the Orthodox and Russian side: it calls the union with Rome notorious and the Lviv brotherhood's history glorious.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1252,
+     "words": "пресловутая ун!я."
+    },
+    {
+     "line": 1252,
+     "words": "начинается славная исторйя"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The introduction traces the church's troubles under Polish Catholic rule and names the history of the Lviv Stauropegial brotherhood as the main subject of its study.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "борьба между элементами"
+    },
+    {
+     "line": 1253,
+     "words": "Львовскаго Ставропиг!альнаго братства, составляющая главный"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The documents include Ruthenian, Polish, Latin and Greek texts, sometimes side by side; the headings and introduction are in Russian.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5839,
+     "words": "Мы убогие и отъ всЪхь меньшие о"
+    },
+    {
+     "line": 3838,
+     "words": "Эбапамзху и хае и о1сет"
+    },
+    {
+     "line": 19126,
+     "words": "Пауерюталое иттропомтаи"
+    },
+    {
+     "line": 18086,
+     "words": "погтао ш сайза"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The scan garbles many Polish, Latin and Greek passages, and misreads some figures: one 1594 decree is headed 1591. Check the page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3838,
+     "words": "Эбапамзху и хае и о1сет"
+    },
+    {
+     "line": 5148,
+     "words": "1591 года, 1-го поля. Приговоръ (декретъ 1-ый)"
+    },
+    {
+     "line": 39819,
+     "words": "1594 г. 1 поля. ИНриговоръ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Documents carry notes of their source: the Lviv Stauropegial archive, the Lviv Bernardine archive and the library of the Kyiv Theological Academy, among others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3827,
+     "words": "Львовский ставропииальный арживь"
+    },
+    {
+     "line": 4828,
+     "words": "Львоскй бернард. арх."
+    },
+    {
+     "line": 27072,
+     "words": "Библиотека Ёаевской Духовной Академ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editors shortened the 1661 Mostysky brotherhood statute, leaving out articles taken wholesale from the Lviv statute.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26925,
+     "words": "артикуль №1 выпускаемз, такз какз они ьликомь взяты изь"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The documents address particular readers, such as named Lviv townsmen under excommunication, or the Brest council addressed by the Lviv brotherhood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3754,
+     "words": "Вамъ мещаномъ Лвовскимъ,"
+    },
+    {
+     "line": 5818,
+     "words": "Послан!е Львовскаго братства чинамъ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The introduction presents Makary Tuchapsky's consecration in 1539 as the start of restored Orthodox church government and courts in Galicia after a long gap.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1160,
+     "words": "Макар!й первый посл"
+    },
+    {
+     "line": 1161,
+     "words": "въ Галици церковнаго управлен1я и суда положилъ начало тому"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The volume prints papers on both sides of the quarrel over Bishop Gedeon Balaban: council decrees against him, and a 1592 charter the editors head as Patriarch Jeremiah's, for Gedeon and against Metropolitan Michael.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5356,
+     "words": "1594 года, 28 сентября. Приговоръ"
+    },
+    {
+     "line": 4612,
+     "words": "1592 года, 4 декабря. Грамота Константинопольскато патрарха,"
+    },
+    {
+     "line": 4613,
+     "words": "въ пользу Гедеона Балабана"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "title page and introduction, lines 11-60 and 1248-1262, for the person who selected and headed the documents"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Bishop Makary was obtained and what he set up",
+   "ref": "Introduction",
+   "lines": [
+    915,
+    1208
+   ],
+   "anchor": {
+    "line": 1117,
+    "words": "Митрополить уважилъ просьбу галичанъ"
+   },
+   "speaker": "A. Krylovsky, the 1904 introduction",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He narrates how Galician Orthodox chose Makary Tuchapsky, paid gifts in oxen for royal privileges against the Latin archbishop, and obtained his consecration as the metropolitan's deputy bishop.",
+   "limit": "A 1904 historian's account with a clear Orthodox sympathy, not a sixteenth-century document. Read it as his reconstruction."
+  },
+  {
+   "id": "p2",
+   "label": "A metropolitan excommunicates opponents of the brotherhood",
+   "ref": "No. XXXVI (22 June 1590)",
+   "lines": [
+    3748,
+    3828
+   ],
+   "anchor": {
+    "line": 3772,
+    "words": "в клятву вкладаемъ"
+   },
+   "speaker": "Michael Rahoza, metropolitan of Kyiv",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He places named Lviv townsmen under a curse for opposing the brotherhood, bars them from church and from the clergy's ministry until they make peace, and extends the ban to anyone keeping company with them.",
+   "limit": "One side of a local quarrel, decided at a Brest council. The townsmen speak here only through the metropolitan's account."
+  },
+  {
+   "id": "p3",
+   "label": "The Brest council deposes the bishop of Lviv",
+   "ref": "Second decree against Gedeon (1594)",
+   "lines": [
+    5356,
+    5482
+   ],
+   "anchor": {
+    "line": 5470,
+    "words": "конечно низвергаемъ, и отъ всего"
+   },
+   "speaker": "Michael Rahoza, metropolitan, with bishops of the council",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "After the brotherhood's complaints of violence and withheld sacraments, and the bishop's failure to appear, the metropolitan says they depose Gedeon Balaban and strip him of bishop's office.",
+   "limit": "The council's own decree; the accusations are its findings against him. The editors' heading to a 1604 document still calls him bishop of Lviv.",
+   "read_with": "c13"
+  },
+  {
+   "id": "p4",
+   "label": "The Lviv brotherhood writes to the Brest council",
+   "ref": "No. LVII (26 September 1596)",
+   "lines": [
+    5818,
+    5898
+   ],
+   "anchor": {
+    "line": 5849,
+    "words": "власти вселенъского патриарха Константинополского"
+   },
+   "speaker": "The Lviv church brotherhood",
+   "questions": [
+    "C6.S4",
+    "C6.S2",
+    "C7.S2"
+   ],
+   "establishes": "Lay brothers tell the council their delegates must hold to the Eastern church and the patriarch of Constantinople, refuse Roman obedience, and say they truly eat Christ's body and drink his blood.",
+   "limit": "A lay brotherhood's declaration before the council, not the council's decision."
+  },
+  {
+   "id": "p5",
+   "label": "A metropolitan asks alms for the brotherhood's church, school and press",
+   "ref": "Rahoza's universal (1592-1593)",
+   "lines": [
+    4682,
+    4735
+   ],
+   "anchor": {
+    "line": 4717,
+    "words": "школу греческого и словенского"
+   },
+   "speaker": "Michael Rahoza, metropolitan of Kyiv",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "He says the brotherhood has founded a Greek and Slavonic school and a press and is building a church on common Christian alms, and asks all the Orthodox to give.",
+   "limit": "An appeal for money from one metropolitan. It does not show what was given."
+  },
+  {
+   "id": "p6",
+   "label": "Rules of a parish brotherhood",
+   "ref": "Mostysky brotherhood statute (1661)",
+   "lines": [
+    26713,
+    27066
+   ],
+   "anchor": {
+    "line": 26879,
+    "words": "Сестры бра(т)ства церковного"
+   },
+   "speaker": "Bishop Antony Vynnytsky and the brotherhood's articles",
+   "questions": [
+    "C7.S7",
+    "C12.S5",
+    "C8.S2"
+   ],
+   "establishes": "Members vow loyalty; a sick brother must tell the brotherhood, with James on priests' anointing quoted; brothers bury the dead; women members join no meetings or business, only burials.",
+   "limit": "One town's rules as approved by its bishop, shortened by the editors. Rules show what was asked of members, not what they did."
+  }
+ ]
+}

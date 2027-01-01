@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf203-theodoret-jerome-gennadius-rufinus/jerome-s-apology-for-himself-against-the-books-of-rufinus",
+ "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+ "title": "Jerome's Apology for Himself Against the Books of Rufinus",
+ "row_ids": [
+  "npnf203_theodoret-jerome-gennadius-rufinus--jerome-s-apology-for-himself-against-the-books-of-rufinus-2",
+  "npnf203_theodoret-jerome-gennadius-rufinus--jerome-s-apology-for-himself-against-the-books-of-rufinus"
+ ],
+ "work_lines": [
+  50868,
+  56447
+ ],
+ "in_brief": "In three books Jerome defends himself against his former friend Rufinus, chiefly over the translating of Origen. He also defends his Bible translation from the Hebrew and his use of secular books. It is one side of a bitter quarrel, often sharply worded.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition gives the work as Jerome's defence of himself against the books of Rufinus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50875,
+     "words": "Apology for Himself Against the Books of Rufinus."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition's heading dates the work from Bethlehem in 402; its Prolegomena give that date to the original two books.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 50877,
+     "words": "Addressed to Pammachius and"
+    },
+    {
+     "line": 44319,
+     "words": "in two books and was addressed to Pammachius and Marcella"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Prolegomena say Book III, which answers a private letter from Rufinus, was written in 403.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 44354,
+     "words": "would have been worse to Jerome than death. Jerome in his answer"
+    },
+    {
+     "line": 44355,
+     "words": "written a.d. 403, which forms B. iii of his"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The edition says the Apology, originally in two books, was addressed to Pammachius and Marcella.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50877,
+     "words": "Addressed to Pammachius and"
+    },
+    {
+     "line": 44319,
+     "words": "in two books and was addressed to Pammachius and Marcella"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "audience",
+   "statement": "In Book I Jerome speaks directly to Pammachius about the letters that urged him to translate Origen. Book III speaks to Rufinus himself, answering his letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51282,
+     "words": "Your letters, my brother Pammachius,"
+    },
+    {
+     "line": 54473,
+     "words": "I have read the letter"
+    },
+    {
+     "line": 54475,
+     "words": "me. You inveigh against me"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Jerome says friends' letters report attacks on him for translating Origen's On First Principles into Latin, in writings circulated but not openly published.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51020,
+     "words": "I have learned not only"
+    },
+    {
+     "line": 51037,
+     "words": "feelings not on the facts. Pamphlets are written against me;"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "When Jerome wrote the first two books, the editor says, he did not have the full text of Rufinus' Apology, only its chief points and what his brother had memorised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50894,
+     "words": "95. See also Apol. iii, 21). But he had not the full text of"
+    },
+    {
+     "line": 50902,
+     "words": "there heard and saw portions of Rufinus’ Apology, which he"
+    },
+    {
+     "line": 54325,
+     "words": "when Jerome should have received Rufinus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a polemical self-defence in three books: it answers charges one by one, quotes the opponent's words and turns accusations back on him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52425,
+     "words": "refuted the charge of heresy which had been urged against me by looking"
+    },
+    {
+     "line": 52769,
+     "words": "by which he strives to justify"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Jerome writes as a party to the quarrel. He says his aim is more to defend himself than to accuse, but the work attacks Rufinus' honesty, learning and faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52767,
+     "words": "was able, putting a check upon my complaints, for my object has been"
+    },
+    {
+     "line": 54494,
+     "words": "another of lying: cease to be a liar yourself."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Rufinus had been Jerome's old friend; Jerome complains that after their reconciliation Rufinus attacked him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50909,
+     "words": "It is hard that an old friend"
+    },
+    {
+     "line": 51078,
+     "words": "true friend who knew what he was about would, after our previous"
+    },
+    {
+     "line": 51054,
+     "words": "I am called in this Preface brother and colleague,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The editor lists papers Jerome had before him. They include Rufinus' translations of Origen and of Pamphilus' Apology, with their prefaces, his Apology to Anastasius, and Anastasius' letter to John of Jerusalem.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50884,
+     "words": "The documents which Jerome had"
+    },
+    {
+     "line": 50891,
+     "words": "Anastasius (see p. 430), and (4) Anastasius’ letter to John of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Jerome says the defence of Origen under Pamphilus' name is by Eusebius, since Pamphilus wrote only short letters. The edition's notes quote Lightfoot, who calls it the joint work of both men.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 51418,
+     "words": "states the fact that the martyr Pamphilus never wrote a single book."
+    },
+    {
+     "line": 53982,
+     "words": "Pamphilus wrote nothing except some short letters to his friends, and"
+    },
+    {
+     "line": 51375,
+     "words": "Defence of Origen was the joint work of Pamphilus and Eusebius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Jerome wrote in Latin: much of the quarrel turns on Latin translation, and he mocks Rufinus' Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 55627,
+     "words": "inexperience in Latin composition I have answered you above."
+    },
+    {
+     "line": 51326,
+     "words": "expressed in Latin just what I found in the Greek text of the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is W. H. Fremantle's English translation. In Book II, chapters 26 to 32, quoting Jerome's Old Testament prefaces, are replaced by an editorial note.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43996,
+     "words": "The Hon. and rev. William Henry"
+    },
+    {
+     "line": 54196,
+     "words": "[Chapters 26 to 32 are taken up"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Jerome also answers charges about his Bible translation from the Hebrew, which he says is no attack on the Seventy, and about reading secular books after promising in a dream not to.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54039,
+     "words": "of having translated the Holy Scriptures with a view to disparage the"
+    },
+    {
+     "line": 54181,
+     "words": "I do not condemn, I do not censure the Seventy"
+    },
+    {
+     "line": 52451,
+     "words": "that I would never again pay attention to secular literature"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "Book III answers a private letter from Rufinus which, the editor says, has not come down to us, though its details may be gathered from Jerome's reply.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54332,
+     "words": "He wrote a private letter, however, to Jerome, which has not"
+    },
+    {
+     "line": 54334,
+     "words": "Its details may be"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the headnotes, lines 50868-50905 and 54320-54346, and the Prolegomena, lines 44320-44364"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Jerome made his own version of Origen",
+   "ref": "Book I, chapters 6-7",
+   "lines": [
+    51263,
+    51357
+   ],
+   "anchor": {
+    "line": 51347,
+    "words": "My endeavour was to change nothing from what"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "He says friends compelled him, that Rufinus had softened some doctrines and kept others, and that his own literal version was meant to expose Origen.",
+   "limit": "Jerome's account of his motives and of Rufinus' method, given in his own defence."
+  },
+  {
+   "id": "p2",
+   "label": "What a commentary is for",
+   "ref": "Book I, chapters 16-17",
+   "lines": [
+    51708,
+    51750
+   ],
+   "anchor": {
+    "line": 51727,
+    "words": "of my faith: for what is the function of a Commentary? It is to"
+   },
+   "speaker": "Jerome",
+   "questions": [],
+   "establishes": "A commentary explains another's words and sets out many opinions, so the reader can judge; the writer is not answerable for each one.",
+   "limit": "Said to defend his Ephesians commentary against the charge of repeating heresy."
+  },
+  {
+   "id": "p3",
+   "label": "The dream and the reading of pagan books",
+   "ref": "Book I, chapters 30-31",
+   "lines": [
+    52447,
+    52605
+   ],
+   "anchor": {
+    "line": 52462,
+    "words": "answer as to the sacrilege and perjury of my dream. I said that I would"
+   },
+   "speaker": "Jerome, answering Rufinus' charge",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He says a promise made in a dream covered future reading, not forgetting what he learned as a boy, and that dreams should not be turned into crimes.",
+   "limit": "A personal defence under attack. It is not a general church rule about pagan literature."
+  },
+  {
+   "id": "p4",
+   "label": "Does baptism wash away every sin?",
+   "ref": "Book I, chapter 32",
+   "lines": [
+    52610,
+    52646
+   ],
+   "anchor": {
+    "line": 52627,
+    "words": "more in his ears: That the old Adam dies completely in the laver of"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "He holds that the old Adam dies completely in baptism and a new man rises with Christ. He had applied this to a twice-married man, whose first marriage, the editor explains, came before baptism.",
+   "limit": "Jerome says he gives his opinion when asked, not prescribing what others may believe."
+  },
+  {
+   "id": "p5",
+   "label": "The teachings Jerome calls heresy in Origen",
+   "ref": "Book II, chapter 12",
+   "lines": [
+    53373,
+    53400
+   ],
+   "anchor": {
+    "line": 53375,
+    "words": "inference, which comes after. Now I find among many bad things written"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C3.S3"
+   ],
+   "establishes": "He lists them, including a final restitution in which angels, the devil and all human souls share one condition, followed by a new world.",
+   "limit": "An opponent's summary of Origen in a polemic. Check it against Origen's own texts."
+  },
+  {
+   "id": "p6",
+   "label": "Daniel and the additions not in the Hebrew",
+   "ref": "Book II, chapter 33",
+   "lines": [
+    54210,
+    54243
+   ],
+   "anchor": {
+    "line": 54224,
+    "words": "what the Jews say against the Story of Susanna and the Hymn of the"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C5.S1a",
+    "C5.S3b"
+   ],
+   "establishes": "Jerome says he reported the Jews' objections to Susanna and other additions, not his own view, and that the churches read Daniel in Theodotion's version.",
+   "limit": "His explanation of an earlier preface under attack. It does not set out a full list of scripture."
+  },
+  {
+   "id": "p7",
+   "label": "Translating from the Hebrew rather than the Septuagint",
+   "ref": "Book II, chapters 34-35",
+   "lines": [
+    54248,
+    54312
+   ],
+   "anchor": {
+    "line": 54281,
+    "words": "translators; but I assert that the Apostles of Christ have an authority"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "He argues the Apostles quoted the Hebrew where the Seventy differ, while saying the older version served the churches and he does not attack it.",
+   "limit": "Jerome's defence of his own work; others in his day objected, as his need to answer shows.",
+   "read_with": "Lines 54135-54194 on whether the Seventy were inspired."
+  },
+  {
+   "id": "p8",
+   "label": "Jerome's terms for peace",
+   "ref": "Book III, chapters 43-44",
+   "lines": [
+    56333,
+    56446
+   ],
+   "anchor": {
+    "line": 56441,
+    "words": "answer in a few words: If you desire peace, lay down your arms. I can"
+   },
+   "speaker": "Jerome, with long quotations from scripture",
+   "questions": [],
+   "establishes": "He will not be silent about heretics or his own orthodoxy; let Rufinus stop accusing, and peace will follow once they are one in faith.",
+   "limit": "The last word in this work, from one side. The long quotations from Proverbs and the Psalms are aimed at Rufinus."
+  }
+ ]
+}

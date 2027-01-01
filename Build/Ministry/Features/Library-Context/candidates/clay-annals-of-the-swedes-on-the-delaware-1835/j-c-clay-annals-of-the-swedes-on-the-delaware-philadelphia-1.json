@@ -1,0 +1,357 @@
+{
+ "schema_version": 1,
+ "work_key": "clay-annals-of-the-swedes-on-the-delaware-1835/j-c-clay-annals-of-the-swedes-on-the-delaware-philadelphia-1",
+ "file": "clay_annals-of-the-swedes-on-the-delaware_1835.txt",
+ "title": "Documents appended to Clay's Annals of the Swedes on the Delaware (1835)",
+ "row_ids": [
+  "clay_annals-of-the-swedes-on-the-delaware_1835--annals-of-the-swedes-documents-1684-1765"
+ ],
+ "work_lines": [
+  4123,
+  5859
+ ],
+ "in_brief": "The appendix to a rector's 1835 history of the Swedes on the Delaware. It prints a 1684 wardens' notice, an appeal to Amsterdam for a minister, a 1693 list of families, the churches' charter, a 1787 confirming act and an 1830 voting rule, with a later list of ministers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The appendix prints a 1684 notice, a letter to the Lutheran consistory at Amsterdam and a 1693 family list, then a list of ministers, the charter, its confirming act and a by-law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4128,
+     "words": "We,  the  underwritten,  church  wardens"
+    },
+    {
+     "line": 4167,
+     "words": "very  learned,  very  honourable"
+    },
+    {
+     "line": 4213,
+     "words": "A  list  of  the  Swedish  families"
+    },
+    {
+     "line": 5832,
+     "words": "BY-LAW  PASSED  IN  1830"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Jehu Curtis Clay, rector of the Swedish churches in Philadelphia and its vicinity, compiled the book; the appended documents come from other hands.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "REV.  JEHU  CURTIS  CLAY"
+    },
+    {
+     "line": 63,
+     "words": "Rector  of  the  Swedish  Churches"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Clay signed his preface at Philadelphia on 28 November 1834, and the title page is dated 1835.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "Philadelphia,  Nov.  28,  1834"
+    },
+    {
+     "line": 76,
+     "words": "SOUTH  FOURTH  STREET.  1835."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Clay says he undertook the work at the request of some of his congregation, having wished to learn more of his Swedish ancestors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "Having  undertaken  it"
+    },
+    {
+     "line": 94,
+     "words": "descended  on  the  mother's  side"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Clay expects few readers beyond the Swedish part of the community and the many descendants of the people the book describes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "much  read  beyond  the  Swedish  portion"
+    },
+    {
+     "line": 205,
+     "words": "community,  or  the  many  descendants"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Clay writes as an interested descendant and pastor who offers a narrative presenting the Swedish ancestors as honest, industrious and religious people.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "be  pleased  to  find,  presents  their  ancestors"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Clay says a manuscript by the Reverend Andreas Rudman, held by Wicaco Church, supplied most of what he offers in the annals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "have  drawn  liberally  from  it.  It  has  furnished"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The book is in English; Clay says Campanius, Acrelius and Rudman, on whom he chiefly relies, wrote their works in Swedish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "These  works"
+    },
+    {
+     "line": 159,
+     "words": "were  all  written  in  the  Swedish  language"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The book was published at Philadelphia by J. C. Pechin, dated 1835; the printers' name, damaged in the scan, seems to be I. Ashmead and Company.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "PHILADELPHIA:"
+    },
+    {
+     "line": 76,
+     "words": "J.  C.  PECHIN"
+    },
+    {
+     "line": 86,
+     "words": "I.  Ashniead  &  Co.  Printei-s."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The main narrative quotes the Swedes' letter of 31 May 1693 asking Sweden for two ministers, and says a separate list of the people went with it; the appended family list belongs to that page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1403,
+     "words": "May  31, 1693,  and  was  as  follows"
+    },
+    {
+     "line": 1496,
+     "words": "With  this  letter  was  sent  a  separate  account"
+    },
+    {
+     "line": 4211,
+     "words": "Note  C.  P.  50."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The charter closes with 25 September 1765, and the vestry's thanks for it are dated October 1765. The printed 1787 act, however, says it was granted on 25 September 1764.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5582,
+     "words": "Lord,  one  thousand  seven  hundred"
+    },
+    {
+     "line": 5598,
+     "words": "on  Thursday,  the  17th  October,  1765."
+    },
+    {
+     "line": 5638,
+     "words": "twenty-fifth  day  of  September,  one  thousand"
+    },
+    {
+     "line": 5639,
+     "words": "seven  hundred  and  sixty  four"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The list of ministers is a later summary, not an early document: it runs on to 1834 and includes Clay himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4973,
+     "words": "MINISTERS  WHO  SUCCESSIVELY  PRESIDED"
+    },
+    {
+     "line": 5195,
+     "words": "The  Rev.  J.  C.  Clay  became  a  second  time"
+    },
+    {
+     "line": 5219,
+     "words": "churches  until  the  close  of  1834"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The letter to Amsterdam is printed without a date; Clay's narrative says it was written in 1691, after two letters to Sweden had apparently never arrived.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1167,
+     "words": "This  letter  was  written  in"
+    },
+    {
+     "line": 1148,
+     "words": "These  letters,  it  appears"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Clay says a Dr. Collin had translated part of Rudman's Swedish manuscript, and that this translation too was in manuscript.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "there  is  a  manuscript  translation,  in  part,  by"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "Appendix Notes A and B, lines 4123-4202, and the preface, lines 89-248, for who translated the two early documents"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Paying the pastor and asking for a successor",
+   "ref": "Appendix, Notes A and B",
+   "lines": [
+    4126,
+    4202
+   ],
+   "anchor": {
+    "line": 4175,
+    "words": "and  for  nine  years"
+   },
+   "speaker": "Wicaco church wardens; then 'we of the Swedish nation'",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "How one congregation gathered its minister's pay by voluntary pledges, and how the Swedes asked Amsterdam to find a successor when blindness and age were ending his work.",
+   "limit": "Two local appeals, printed in English by a much later compiler. The remark after Note A, that the salary was not well paid, is Rudman's."
+  },
+  {
+   "id": "p2",
+   "label": "The Swedish families in 1693",
+   "ref": "Appendix, Note C",
+   "lines": [
+    4211,
+    4950
+   ],
+   "anchor": {
+    "line": 4213,
+    "words": "A  list  of  the  Swedish  families"
+   },
+   "speaker": "A list from Rudman's document, with the compiler's note on names",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "The size of the Swedish population by household in 1693: 139 families and 939 individuals, with those born in Sweden marked.",
+   "limit": "Figures as printed from a scan; check single entries against page images."
+  },
+  {
+   "id": "p3",
+   "label": "How the united churches were governed",
+   "ref": "Charter of the United Swedish Lutheran Churches",
+   "lines": [
+    5271,
+    5622
+   ],
+   "anchor": {
+    "line": 5303,
+    "words": "for  want  of  being  a  body  corporate"
+   },
+   "speaker": "The Penn proprietaries, granting the petition of the churches' rector, wardens and vestrymen",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Why the three churches sought incorporation, what their income could fund, and how vestrymen were chosen yearly by, and from, descendants of early Swedish donors or purchasers of church land, or those married to them.",
+   "limit": "A legal grant from the provincial proprietors; it sets rules and does not show how they were kept.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "After the Swedish mission",
+   "ref": "Act of 1787 and by-law of 1830",
+   "lines": [
+    5628,
+    5859
+   ],
+   "anchor": {
+    "line": 5731,
+    "words": "the  Swedish  language  is  almost"
+   },
+   "speaker": "The Pennsylvania General Assembly; then a by-law of the united churches",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Rules for choosing Lutheran or Episcopal ministers if the mission from Sweden ended, for electing Swedish-born citizens as members, and for who could vote for vestrymen.",
+   "limit": "Legal texts of 1787 and 1830, after the colonial period; they show rules, not practice."
+  }
+ ]
+}

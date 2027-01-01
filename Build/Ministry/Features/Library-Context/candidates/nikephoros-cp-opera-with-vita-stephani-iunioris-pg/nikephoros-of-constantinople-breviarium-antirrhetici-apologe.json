@@ -1,0 +1,499 @@
+{
+ "schema_version": 1,
+ "work_key": "nikephoros-cp-opera-with-vita-stephani-iunioris-pg/nikephoros-of-constantinople-breviarium-antirrhetici-apologe",
+ "file": "nikephoros-cp_opera-with-vita-stephani-iunioris-pg100-grc-lat_migne1860.txt",
+ "title": "Nikephoros of Constantinople: Short History, Refutations and Defences of Images",
+ "row_ids": [
+  "nikephoros-cp_opera-with-vita-stephani-iunioris-pg100-grc-lat_migne1860--nikephoros-of-constantinople-breviarium-antirrhetici"
+ ],
+ "work_lines": [
+  14702,
+  82497
+ ],
+ "in_brief": "Writings of Patriarch Nikephoros in Greek with Latin: three refutations and two defences in favour of sacred images, and a short history running from the emperor Maurice's death to 769. The defences and refutations argue hotly against image-breakers. The scan is often damaged, especially in the Greek.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The headings name Nikephoros, archbishop or patriarch of Constantinople, as author of the refutations, the defences and the short history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14711,
+     "words": "ARCHIEPISCOPI CONSTANTINOPOLITANI"
+    },
+    {
+     "line": 45167,
+     "words": "ARCHIEPISCOPI CONSTANTINOPOLITANI"
+    },
+    {
+     "line": 72408,
+     "words": "PATRIARCHA CONSTANTINOPOLITANI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The volume holds three refutations (Antirrhetici), a longer and a shorter defence of images (Apologeticus), and a history of events after the emperor Maurice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14449,
+     "words": "Apologeticum pro sacris imaginibus"
+    },
+    {
+     "line": 14455,
+     "words": "ut primo tres Autirrheticos"
+    },
+    {
+     "line": 72412,
+     "words": "DE REBUS GESTIS POST IMPERIUM MAURICIH"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The short history opens with the killing of the emperor Maurice. Petau, citing Photius, notes that it ends at the wedding of Leo and Irene, in 769, and adds another fragment he credits to Nikephoros.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72421,
+     "words": "Mauricio imperatore"
+    },
+    {
+     "line": 82091,
+     "words": "ad Leonis et Irenes nuptias perduxit"
+    },
+    {
+     "line": 82094,
+     "words": "Nos tamen ejusdem Nicephori"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Angelo Mai, the editor, puts the shorter defence early in Leo V's renewed attack on images, the longer one in 817 during exile, and the refutations after it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14453,
+     "words": "Porro hunc minorem"
+    },
+    {
+     "line": 14473,
+     "words": "In exsilio igitur cetera conscripsit opera"
+    },
+    {
+     "line": 14474,
+     "words": "et deinde Antirrheticos"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editors report that Nikephoros became patriarch in 806, was deposed in 815 for defending images, and died in a monastery in 828.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "in locum Tarasii an. C. 806"
+    },
+    {
+     "line": 306,
+     "words": "ob propugnatum imaginum cultum depositus"
+    },
+    {
+     "line": 307,
+     "words": "ann. 828 decessit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The longer defence says a storm of impiety threatens the Church, so the author now writes to expose the heretics to later ages and protect the faithful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45244,
+     "words": "commune adversus Dei"
+    },
+    {
+     "line": 45250,
+     "words": "veluti infamis quædam columna"
+    },
+    {
+     "line": 45253,
+     "words": "ad fidelium piorumque tutelam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author writes as a defender of images. He calls his opponents heretics and gives the emperor Constantine V the insulting name Mamonas, as the editor explains.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14738,
+     "words": "Mamonam appellat Constantinum Copronymum,"
+    },
+    {
+     "line": 45251,
+     "words": "hereticorum scelus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Mai holds that attacks on the long-dead Constantine V were also aimed at the living emperor Leo V, who had revived the dispute.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14478,
+     "words": "prudenter Nicephorus"
+    },
+    {
+     "line": 14479,
+     "words": "de Leone Armenio vivente"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Mai says the refutations quote and answer pieces of a hitherto unknown image-breakers' book written in Constantine V's name and authority.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14482,
+     "words": "libri bactenus incogniti"
+    },
+    {
+     "line": 14483,
+     "words": "Copronymi regio nomine et auctoritate"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The longer defence says it addresses all people in general, especially those who have fallen away through thoughtlessness and love of their own advantage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45276,
+     "words": "generaliter enim euncios alloquimur"
+    },
+    {
+     "line": 45277,
+     "words": "vosque præcipue qui per inconsiderantiam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The works are Greek, printed with a Latin version beside them. The short history's Latin is by the Jesuit Denis Petau, its text revised by Bekker.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72415,
+     "words": "D. PETAVIO S. J. INTERPRETE"
+    },
+    {
+     "line": 71730,
+     "words": "RECOGNOVIT EMMANUEL BEKKERLS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Petau says the copy of the short history he received, made in Rome from an old manuscript, was faulty throughout, which made translating it hard.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71802,
+     "words": "accepimus a R. P. Jacobo Sirmondo"
+    },
+    {
+     "line": 71821,
+     "words": "apographum passim mendosum ac depravatum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's 1860 volume 100 of the Greek Fathers. Mai put the three refutations before the longer defence for readers, though the defence comes first in the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1860"
+    },
+    {
+     "line": 14746,
+     "words": "Dicit Apologeticum majorem"
+    },
+    {
+     "line": 14749,
+     "words": "tres adversus Copronymum Antirrheticos"
+    },
+    {
+     "line": 14455,
+     "words": "Editionis autem hunc ordinem tenui"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A reprinted library notice says a French royal manuscript gives the whole of the refutations under Theodore Graptus's name, while a Colbert manuscript of equal age, on Boivin's word, rightly gives them to Nikephoros.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 382,
+     "words": "Integrum opus, nec levi damno"
+    },
+    {
+     "line": 383,
+     "words": "sub nomine Theodori Grapti"
+    },
+    {
+     "line": 385,
+     "words": "recte id tribuit Nicephoro CPolitano"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text here is an uncorrected scan in two columns. The Latin can mostly be read, but the Greek is often garbled. Check quotations against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Latin is readable, the Greek often garbled"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The volume's contents list also gives, under Nikephoros's name, a letter to Pope Leo III, church canons, a brief chronicle and two letters to a monk Theodosius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "Epistola ad Leonem III papam"
+    },
+    {
+     "line": 223,
+     "words": "Canones, ex Conciliis"
+    },
+    {
+     "line": 226,
+     "words": "Chronographia brevis"
+    },
+    {
+     "line": 228,
+     "words": "Epistola ad Theodosiurm monachum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Mai's preface, lines 14437-14500; editor's life note, lines 299-310; opening of the longer defence, lines 45160-45300; short history preface, lines 71795-71830"
+  },
+  {
+   "field": "date",
+   "looked_in": "date of writing of the short history: its title, Petau's preface and its ending, lines 71724-71830 and 82050-82100"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "First refutation opens: the charge of idol worship",
+   "ref": "Antirrheticus I, opening",
+   "lines": [
+    14714,
+    15027
+   ],
+   "anchor": {
+    "line": 14803,
+    "words": "Christianos idolica scandala, tanquam deos"
+   },
+   "speaker": "Nikephoros, against Constantine V and his followers",
+   "questions": [
+    "C2.S8",
+    "C13.S5"
+   ],
+   "establishes": "Nikephoros says his opponents cannot show where Christians worshipped images as gods, and that their talk of an uncircumscribed Christ undermines the incarnation.",
+   "limit": "A patriarch's polemic against opponents he insults. It gives his account of their position, not their own full case."
+  },
+  {
+   "id": "p2",
+   "label": "Where did you get the veneration of images?",
+   "ref": "Antirrheticus III, opening",
+   "lines": [
+    30811,
+    30940
+   ],
+   "anchor": {
+    "line": 30835,
+    "words": "Undenam vobis"
+   },
+   "speaker": "Nikephoros, answering a question he reports from his opponents",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He turns the question back: where did they get the gospel books, the cross and the honour paid them? He says they must then appeal to tradition.",
+   "limit": "A debating reply. The opponents' answers are as Nikephoros reports or imagines them."
+  },
+  {
+   "id": "p3",
+   "label": "Unwritten tradition has the same force as writing",
+   "ref": "Antirrheticus III",
+   "lines": [
+    31749,
+    32109
+   ],
+   "anchor": {
+    "line": 31751,
+    "words": "traditione non scripta"
+   },
+   "speaker": "Nikephoros",
+   "questions": [
+    "C6.S4",
+    "C7.S8"
+   ],
+   "establishes": "He argues that custom and unwritten apostolic tradition bind: the gospel was first taught without writing, and much in the liturgy is unwritten. He cites Paul, Chrysostom, Basil and Epiphanius.",
+   "limit": "An argument from one ninth-century defender of images; it asserts apostolic origin and does not by itself show it."
+  },
+  {
+   "id": "p4",
+   "label": "A story of how image-breaking began",
+   "ref": "Antirrheticus III, closing tract on the heresy",
+   "lines": [
+    44607,
+    44957
+   ],
+   "anchor": {
+    "line": 44682,
+    "words": "Vir quidam in urbe Tiberiade"
+   },
+   "speaker": "Nikephoros, passing on what some earlier people relate",
+   "questions": [
+    "C11.S1",
+    "C11.S4"
+   ],
+   "establishes": "The story blames a Jew of Tiberias who persuaded Yazid, ruler of the Saracens, to destroy images, and says the practice later spread among Christians and their bishops.",
+   "limit": "A hostile tradition told to discredit opponents, blaming Jews and Muslims. It is not evidence of what happened.",
+   "read_with": "The editor's note says John of Damascus's list of heresies gives this chapter the same number and opening words, though the two soon differ (from line 44689)."
+  },
+  {
+   "id": "p5",
+   "label": "Leo III, Constantine V and the destroyed images",
+   "ref": "Shorter defence (Apologeticus minor), opening chapters",
+   "lines": [
+    69455,
+    69724
+   ],
+   "anchor": {
+    "line": 69478,
+    "words": "riens sacras imagines in honore haberi Leo"
+   },
+   "speaker": "Nikephoros",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "He says Leo III tried to overthrow images, and Constantine V gathered bishops, abolished them, stopped prayer to saints, burned relics and books, and punished those who refused.",
+   "limit": "An opponent's account of two emperors, written while the quarrel had revived."
+  },
+  {
+   "id": "p6",
+   "label": "Images on church vessels, cloths and walls",
+   "ref": "Longer defence (Apologeticus), chapter 26",
+   "lines": [
+    50607,
+    50767
+   ],
+   "anchor": {
+    "line": 50626,
+    "words": "Quibus imaginibus sancti mysterii vasa"
+   },
+   "speaker": "Nikephoros, about clergy who had gone over to the image-breakers",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He says images and scenes of Christ and the saints adorn the holy vessels, the altar cloth, curtains, hangings and the church building itself.",
+   "limit": "One patriarch's description of church furnishings, made to shame opponents; it does not show how widespread each item was."
+  },
+  {
+   "id": "p7",
+   "label": "The short history on Leo III's move against images",
+   "ref": "Breviarium, reign of Leo III",
+   "lines": [
+    79742,
+    79940
+   ],
+   "anchor": {
+    "line": 79785,
+    "words": "oppugnanda religione ac sacris imaginibus"
+   },
+   "speaker": "Nikephoros, as historian",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "He says Leo, it is said, read a sea eruption as God's anger at images; Patriarch Germanus refused to write against them without a general council and left office.",
+   "limit": "Written by a committed defender of images; the motive given for Leo is reported as hearsay."
+  },
+  {
+   "id": "p8",
+   "label": "The council of 754",
+   "ref": "Breviarium, reign of Constantine V",
+   "lines": [
+    80679,
+    80778
+   ],
+   "anchor": {
+    "line": 80770,
+    "words": "canonem condiderunt de sacris imaginibus evertendis"
+   },
+   "speaker": "Nikephoros, as historian",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "He says Constantine gathered 338 bishops, who ordered images destroyed; all signed, and Germanus, George of Cyprus and John of Damascus were condemned.",
+   "limit": "A hostile account of the council by a later opponent, not the council's own acts. The year 754 comes from the editor's note."
+  }
+ ]
+}

@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "work_key": "niceta-remesiana-life-and-works-lat-burn1905/niceta-of-remesiana-works-burn-1905-the-instructions-for-tho",
+ "file": "niceta-remesiana_life-and-works-lat_burn1905.txt",
+ "title": "Works of Niceta of Remesiana: baptismal instructions, treatises, two sermons and the Te Deum (Burn's edition)",
+ "row_ids": [
+  "niceta-remesiana_life-and-works-lat_burn1905--works-lat"
+ ],
+ "work_lines": [
+  8222,
+  15730
+ ],
+ "in_brief": "Latin teaching from Niceta, bishop of Remesiana: instruction for baptism, treatises on the Son and Spirit, sermons on night vigils and singing, and the Te Deum, which Burn gives to him. Some attributions were disputed, the baptismal books survive only in part, and the scan is damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "Burn's 1905 volume, which he calls the first edition of the collected works, uses many new manuscripts. The main treatises had been printed earlier under the names Nicetas of Aquileia and Nicetius of Treves.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "THIS editio princeps of the collected works of a"
+    },
+    {
+     "line": 240,
+     "words": "edition is based upon the evidence of many new MSS.,"
+    },
+    {
+     "line": 236,
+     "words": "important of Niceta*s treatises have indeed been edited"
+    },
+    {
+     "line": 238,
+     "words": "under the names of Nicetas"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "In the longer form of the psalm sermon the Magnificat is credited to Elizabeth. Burn takes this as Niceta's own wording; the later, shorter form leaves it out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12778,
+     "words": "Cum Elisabeth Dominum anima nostra"
+    },
+    {
+     "line": 4249,
+     "words": "and a reference to"
+    },
+    {
+     "line": 4250,
+     "words": "Elizabeth as author of the Magnificat. Neither of these"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Gennadius, in a notice Burn reprints, says Niceta, bishop of Remesiana, wrote six short books of instruction, in simple and clear language, for those seeking baptism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17794,
+     "words": "Niceta Remesianae^ ciuitatis episcopus composuit"
+    },
+    {
+     "line": 17795,
+     "words": "simplici et nitido sermone competentibus ad baptismum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Who wrote these works was disputed: Kattenbusch gave the doctrinal writings to a second, Gallican Nicetas, while Morin, whom Burn's edition follows, gave the series to Niceta of Dacia.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 702,
+     "words": "the whole problem, and suggested that this series of"
+    },
+    {
+     "line": 720,
+     "words": "Gallican forms, and therefore concludes that there were"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Burn follows Dom Morin in giving Niceta the Te Deum; some manuscripts of Irish origin name a Nicetius or Neceta. Other old traditions name Ambrose with Augustine, or Hilary of Poitiers.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4742,
+     "words": "Morin's famous article^ that Niceta should be regarded"
+    },
+    {
+     "line": 4787,
+     "words": "S. Ambrose and S. Augustine on the memorable night"
+    },
+    {
+     "line": 4831,
+     "words": "attributed the hymn to S. Hilary of Poitiers"
+    },
+    {
+     "line": 705,
+     "words": "of MSS. of Irish provenance ascribed the authorship to a"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Burn says the six books survive only in part. He prints fragments of two, both parts of the third, and the fifth, finds no trace of the fourth, and prints a possible sixth as doubtful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2682,
+     "words": "a doctor of the Church, are known to us only in part."
+    },
+    {
+     "line": 2689,
+     "words": "Spirit together make up Book III. Of Book iv. we"
+    },
+    {
+     "line": 2696,
+     "words": "treatise de ratione Paschae might be identified with it."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Burn's only fixed dates for Niceta's life are visits to Paulinus of Nola in 398 and 402, and mentions in Pope Innocent's letters of 409 and 414.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1542,
+     "words": "only fixed dates in his history are the visits to Paulinus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Calling the internal evidence indefinite, Burn still suggests dates from the heresies the works name or pass over: about 370-375 for the treatise on faith, about 375 for the Creed sermon.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3049,
+     "words": "The internal evidence of these books is indefinite."
+    },
+    {
+     "line": 3189,
+     "words": "reference to them disposes me to assign to the de fide"
+    },
+    {
+     "line": 3205,
+     "words": "written c. 375."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The treatise on faith was written because its recipients asked for it; the psalm sermon speaks to a gathering assembled for the mystery of hymns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9079,
+     "words": "Haec pauca ad uicem commentarioli, quia uobis scribi"
+    },
+    {
+     "line": 12014,
+     "words": "Et nunc huic conuentui ad hymnorum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The collection is mixed: a short piece on Christ's titles, baptismal fragments, doctrinal treatises, a Creed sermon, sermons on night vigils and psalm singing, and a hymn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8285,
+     "words": "Multa nomina multaeque appellationes in scripturis"
+    },
+    {
+     "line": 11277,
+     "words": "Dignum est, fratres, aptumque prorsus satisque"
+    },
+    {
+     "line": 12087,
+     "words": "Et nos, carissimi, qui tam propheticis quam"
+    },
+    {
+     "line": 13011,
+     "words": "TE DEVM LAVDAMVS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Niceta writes against Arius and for the Nicene creed, holding the Son to be truly born of the Father and of one substance with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8802,
+     "words": "quae ab Arrio auctore exorsa est"
+    },
+    {
+     "line": 8864,
+     "words": "autem sic unius substantiae credimus Filium"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Burn says the instructions are a Western companion to Cyril of Jerusalem's catechetical lectures, which Niceta quotes more than once.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3222,
+     "words": "They are a Western complement to the Catechetical"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The works here are in Latin. Gennadius calls the style of the baptismal books simple and clear.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17795,
+     "words": "simplici et nitido sermone"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The sermon on vigils survives in two forms. Burn says the later one has changes probably not Niceta's, and the original is preserved among Jerome's letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4060,
+     "words": "The original text of the de uigiliis has been preserved"
+    },
+    {
+     "line": 4073,
+     "words": "to that date, has alterations which were probably not"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In the psalm sermon, square brackets mark passages found in the manuscripts of the longer form, which Burn takes as original. They are part of the text he prints.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11986,
+     "words": "The additions in AV are denoted by brackets."
+    },
+    {
+     "line": 4145,
+     "words": "The original form of this treatise was discovered by"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan mixes manuscript variants and footnotes into the Latin, and the pages printing the Te Deum are badly garbled. Check any quotation against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9207,
+     "words": "I laquaei C || lauaque C 2 responsionem C"
+    },
+    {
+     "line": 15523,
+     "words": "1 = M"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the openings of the Latin works (lines 8285-8300, 8740-8760, 10179-10200, 11277-11300, 11988-12017) and the introduction, lines 1541-1550 and 2680-2700"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "for the Creed sermon's and the Christ-titles piece's particular day or setting: their openings, lines 8285-8300 and 10179-10210"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The titles of Christ and how to use them",
+   "ref": "De diuersis appellationibus",
+   "lines": [
+    8285,
+    8494
+   ],
+   "anchor": {
+    "line": 8285,
+    "words": "Multa nomina multaeque appellationes in scripturis"
+   },
+   "speaker": "Niceta",
+   "questions": [
+    "C1.S1"
+   ],
+   "establishes": "Explains scriptural names of Christ such as Word, Way, Physician and Door, then tells the believer to turn to him under the name that fits each need.",
+   "limit": "A devotional piece. Burn says neither manuscript bears Niceta's name; he accepts it on an old library catalogue."
+  },
+  {
+   "id": "p2",
+   "label": "The renunciation before the Creed",
+   "ref": "De symbolo, ch. 1",
+   "lines": [
+    10179,
+    10205
+   ],
+   "anchor": {
+    "line": 10195,
+    "words": "Christo, abrenuntiat inimico et angelis eius"
+   },
+   "speaker": "Niceta",
+   "questions": [
+    "C7.S1",
+    "C13.S6"
+   ],
+   "establishes": "The candidate renounces the enemy, his angels and works, including magic curiosity, idols, lots, auguries, shows, theft and drunkenness.",
+   "limit": "One bishop's account of what candidates renounce. A list of rejected practices does not show how common they were."
+  },
+  {
+   "id": "p3",
+   "label": "Against Arius: how the Son is one with the Father",
+   "ref": "De ratione fidei, chs. 3-7",
+   "lines": [
+    8799,
+    9068
+   ],
+   "anchor": {
+    "line": 8802,
+    "words": "quae ab Arrio auctore exorsa est"
+   },
+   "speaker": "Niceta",
+   "questions": [
+    "C2.S5",
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "Rejects Arius's teaching, cites the Nicene synod's wording, and answers the charge that 'one substance' divides the Father. Then explains 'the Father is greater than I' and Christ's hunger, sorrow and death.",
+   "limit": "A Nicene writer describing opponents. It is not Arians speaking for themselves, nor a record of the council's proceedings. The scan is rough in the last chapter."
+  },
+  {
+   "id": "p4",
+   "label": "The Holy Spirit is not a creature",
+   "ref": "De Spiritus sancti potentia, chs. 1-3",
+   "lines": [
+    9094,
+    9246
+   ],
+   "anchor": {
+    "line": 9202,
+    "words": "Christus neque natum neque factum dixit Spiritum"
+   },
+   "speaker": "Niceta",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Says many doubt about the Spirit, names the Macedonians, and argues that Christ called the Spirit neither born nor made, but said only that he proceeds from the Father.",
+   "limit": "Polemic from one side. The opponents' questions are quoted in order to be answered."
+  },
+  {
+   "id": "p5",
+   "label": "One catholic church and the communion of saints",
+   "ref": "De symbolo, ch. 10",
+   "lines": [
+    10854,
+    10923
+   ],
+   "anchor": {
+    "line": 10856,
+    "words": "quid est aliud, quam sanctorum omnium congregatio"
+   },
+   "speaker": "Niceta",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Defines the church as the gathering of all the saints, patriarchs, martyrs and all the just, past and to come, with the angels, and calls groups such as the Manichees false churches.",
+   "limit": "A sermon for candidates. It states Niceta's claim for his church, not how other groups saw themselves."
+  },
+  {
+   "id": "p6",
+   "label": "Forgiveness, resurrection and the soul after death",
+   "ref": "De symbolo, chs. 10-12",
+   "lines": [
+    10923,
+    11076
+   ],
+   "anchor": {
+    "line": 11022,
+    "words": "anima pro suo merito"
+   },
+   "speaker": "Niceta",
+   "questions": [
+    "C3.S6",
+    "C3.S5",
+    "C3.S7",
+    "C4.S5"
+   ],
+   "establishes": "Baptism brings forgiveness of all sins. After death the soul waits in light or darkness until bodies rise; pagans, unbelieving Jews and vice-bound Christians miss eternal life.",
+   "limit": "Niceta's teaching to candidates. Who misses eternal life is his claim, not the view of those he names."
+  },
+  {
+   "id": "p7",
+   "label": "Defending night vigils",
+   "ref": "De uigiliis, chs. 1-3",
+   "lines": [
+    11277,
+    11491
+   ],
+   "anchor": {
+    "line": 11442,
+    "words": "etiam delieatis corporibus in septimana duarum"
+   },
+   "speaker": "Niceta",
+   "questions": [
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "Answers people who call vigils useless or a nuisance, and asks for part of two nights a week, those of the Sabbath and the Lord's day, for God's service.",
+   "limit": "An exhortation: it shows what Niceta urged and that some objected, not how many kept vigil. The bracketed lines in ch. 1 come from the sermon's later form."
+  },
+  {
+   "id": "p8",
+   "label": "Should Christians sing aloud?",
+   "ref": "De psalmodiae bono, ch. 2",
+   "lines": [
+    12018,
+    12086
+   ],
+   "anchor": {
+    "line": 12022,
+    "words": "Sufficere enim putant quod corde"
+   },
+   "speaker": "Niceta",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Some, in his region and in the East, held that psalms should be said only in the heart. Niceta answers from Ephesians that singing aloud is right too.",
+   "limit": "Niceta's reply to objectors. Their view is known here only through him; bracketed text belongs to the longer form.",
+   "read_with": "Chs. 13-14 of the same sermon (lines 12787-12988), on singing with one voice, listening to the reading and praying together."
+  }
+ ]
+}

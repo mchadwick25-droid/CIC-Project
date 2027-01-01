@@ -1,0 +1,494 @@
+{
+ "schema_version": 1,
+ "work_key": "addai-doctrine-of-addai/the-doctrine-of-addai",
+ "file": "addai_doctrine-of-addai.txt",
+ "title": "The Doctrine of Addai (how the gospel came to Edessa)",
+ "row_ids": [
+  "addai_doctrine-of-addai--the-doctrine-of-addai"
+ ],
+ "work_lines": [
+  19,
+  93
+ ],
+ "in_brief": "A Syriac story, here in English, of how King Abgar sent to Jesus and the apostle Addai brought the faith to Edessa. It is that church's account of its own beginnings, with sermons, a farewell charge and a tale of the cross. An 1886 editor calls it a legend. It is sharply hostile to Jews.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book says that Labubna son of Sennac, the king's scribe, wrote these things about Addai, and that Hannan the archivist witnessed them and filed them among the royal records.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "so also Labubna, the son of Sennac"
+    },
+    {
+     "line": 91,
+     "words": "Hannan also, the Tabularius, the king's Sharrir, set the hand of witness"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The book gives its own reason: in Abgar's kingdom, as in all kingdoms, the king's commands and what is said before him are written down and placed in the records.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "everything which the king commands, and everything that is said before him is written down"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a narrative about Addai at Edessa that sets letters, sermons and a farewell charge inside the story, as its opening summary announces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "what he spake in the gospel of his preaching; and what he said and commanded"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "In 1889 Rubens Duval judged likely M. Tixeront's dating of the reworked Doctrine between 390 and 430. The scan of Duval's sentence is damaged at the figures.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "amda-syon_guerres-amda-syon-journal-asiatique-8e-serie-t14-fra-gez_perruchon1889.txt",
+     "line": 2514,
+     "words": "de la Doctrine d'Addai que M. Tixeront place avec"
+    },
+    {
+     "file": "amda-syon_guerres-amda-syon-journal-asiatique-8e-serie-t14-fra-gez_perruchon1889.txt",
+     "line": 2515,
+     "words": "vraisembiance entre 3 90 et 43ob"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "In an 1889 study of other Edessene acts, Rubens Duval takes it as established that the Doctrine of Addai reworks and enlarges an older document.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "amda-syon_guerres-amda-syon-journal-asiatique-8e-serie-t14-fra-gez_perruchon1889.txt",
+     "line": 2520,
+     "words": "la Doctrine d'Addai est un remaniement et une"
+    },
+    {
+     "file": "amda-syon_guerres-amda-syon-journal-asiatique-8e-serie-t14-fra-gez_perruchon1889.txt",
+     "line": 2521,
+     "words": "dun document plus ancien"
+    },
+    {
+     "file": "amda-syon_guerres-amda-syon-journal-asiatique-8e-serie-t14-fra-gez_perruchon1889.txt",
+     "line": 1840,
+     "words": "M. RUBENS DUVAL"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Eusebius quotes a version he says came from Edessa's archives, where Jesus answers Abgar by letter. Here Jesus speaks his answer, Hannan writes it down, and it adds a blessing on the city.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9521,
+     "words": "these things have been found preserved down to"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9575,
+     "words": "The answer of Jesus to the ruler Abgarus by the courier"
+    },
+    {
+     "line": 27,
+     "words": "Thy city shall be blessed, and no enemy shall again become master of it for ever"
+    },
+    {
+     "line": 29,
+     "words": "as His words were put by him in writing"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The letters' origin was argued over. McGiffert calls them forged, probably soon after a late second-century Christian Abgar; Lardner puts the story near Eusebius's time; Cureton, Wright reports, thought them genuine.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 9464,
+     "words": "correspondence was very likely forged, and foisted back upon the Abgar"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 60828,
+     "words": "fiction of some Christian at Edessa, in the time of Eusebius or not"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 60875,
+     "words": "He was himself firmly persuaded"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "In a pilgrim account by Etheria (Egeria), Edessa's bishop reads her the two letters and tells how Abgar, besieged by Persians, prayed on the Lord's promise that no enemy would enter the city.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+     "line": 3460,
+     "words": "Thou hadst promised us that none"
+    },
+    {
+     "file": "egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+     "line": 3533,
+     "words": "man himself the letters of Abgar to the Lord and of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Duchesne judged the story of Protonice finding the cross certainly Edessene in origin, probably once separate, and only loosely tied to the narrative around it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+     "line": 28601,
+     "words": "cet épisode paraît avoir eu"
+    },
+    {
+     "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+     "line": 28603,
+     "words": "lien assez faible avec la narration où il est enchâssé"
+    },
+    {
+     "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+     "line": 28664,
+     "words": "La légende de Protonicé"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Duchesne reports that Phillips first published the Syriac from a sixth-century manuscript. The footnotes add that one leaf, lost early, was replaced by a rough copy of the twelfth or thirteenth century.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+     "line": 28619,
+     "words": "Publiée pour la première fois dans le texte syriaque original"
+    },
+    {
+     "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+     "line": 28621,
+     "words": "d'après un ms. du vi° siècle, conservé à"
+    },
+    {
+     "line": 143,
+     "words": "its place is now supplied by a rudely written leaf"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This English translation from the Syriac, attributed by the file's added header to George Phillips (1876), was transcribed by Roger Pearse in 2003, with footnotes moved to the end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Translation from the Syriac published London: Trubner"
+    },
+    {
+     "line": 95,
+     "words": "Footnotes numbered and moved to end"
+    },
+    {
+     "line": 273,
+     "words": "This text was transcribed by Roger Pearse, Ipswich, UK, 2003"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The footnotes treat a Syriac original, compare it with an incomplete text published by Cureton and with an Armenian version, and note differences between them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "Cureton's text of this document begins here"
+    },
+    {
+     "line": 237,
+     "words": "A great difference is found here between the Syriac text and the Armenian version"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "It speaks from inside Edessa's church, presenting the city's faith as received from an apostle and handed on through Aggai, who sat as guide and successor in Addai's chair.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "who was himself the guide and ruler and the successor"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The book is sharply hostile to Jews: it blames them for the crucifixion, has Abgar wish to slay them, and has Addai warn his clergy not to befriend them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "to go to Palestine and slay the Jews"
+    },
+    {
+     "line": 75,
+     "words": "Take heed, therefore, of those that crucified, that ye be not friends to them"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The footnotes, following Cureton, call the paragraph on Palut's ordination at Antioch a later insertion, since Addai had already made Palut an elder.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "must have been introduced into the text at a later period"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Duchesne, writing in 1886, calls the work a legend of the origins of the church of Edessa.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+     "line": 28599,
+     "words": "légende des ori"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "The work's opening (line 23) and closing (lines 83-93), the footnotes (lines 97-271), and Duval's and Duchesne's remarks on it"
+  },
+  {
+   "field": "place",
+   "looked_in": "The work's opening and closing (lines 23-25, 91-93), the footnotes (lines 97-271), and Duval's and Duchesne's remarks on it"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Abgar's letter, Jesus' reply and the painted likeness",
+   "ref": "opening narrative",
+   "lines": [
+    25,
+    29
+   ],
+   "anchor": {
+    "line": 27,
+    "words": "Blessed art thou, who, although thou hast not seen Me"
+   },
+   "speaker": "The narrator, quoting Abgar's letter and Jesus' spoken reply",
+   "questions": [
+    "C16.S2",
+    "C2.S8",
+    "C6.S9"
+   ],
+   "establishes": "Abgar invites Jesus; Jesus promises a disciple and a blessing on the city; Hannan paints a likeness that the king receives with honour; Addai then arrives.",
+   "limit": "Edessa's own story of its beginnings, told in the story's voice. It is evidence for what the book's community told, not an outside record of Jesus."
+  },
+  {
+   "id": "p2",
+   "label": "Addai's first sermon: who Christ is and what to believe",
+   "ref": "public preaching at Edessa",
+   "lines": [
+    47,
+    47
+   ],
+   "anchor": {
+    "line": 47,
+    "words": "I am not a physician of medicines and roots"
+   },
+   "speaker": "Addai, addressing the whole city",
+   "questions": [
+    "C1.S2",
+    "C1.S3",
+    "C2.S3",
+    "C4.S1",
+    "C3.S1"
+   ],
+   "establishes": "Christ is the Son of God who took a body and was crucified for all; Father, Son and Spirit are worshipped; hearers are urged to turn and face a coming judgment.",
+   "limit": "A speech composed within the story and put in an apostle's mouth. It shows the teaching the book presents as apostolic."
+  },
+  {
+   "id": "p3",
+   "label": "Addai against the city's gods, and the call to baptism",
+   "ref": "public preaching at Edessa",
+   "lines": [
+    49,
+    53
+   ],
+   "anchor": {
+    "line": 49,
+    "words": "Who is this Nebo,45 an idol made which ye worship"
+   },
+   "speaker": "Addai, addressing the whole city",
+   "questions": [
+    "C11.S2",
+    "C4.S1"
+   ],
+   "establishes": "Addai names Nebo, Bel and other cults, rejects worship of anything created, says he preaches without violence, and calls hearers to believe and be baptized.",
+   "limit": "A Christian polemic against local cults, in a composed speech. It does not give the worshippers' own account of their religion."
+  },
+  {
+   "id": "p4",
+   "label": "Protonice finds the cross",
+   "ref": "told within Addai's preaching",
+   "lines": [
+    33,
+    41
+   ],
+   "anchor": {
+    "line": 33,
+    "words": "Protonice, the wife of the Emperor Claudius"
+   },
+   "speaker": "Addai, telling the story to Abgar and his court",
+   "questions": [
+    "C16.S2",
+    "C11.S1"
+   ],
+   "establishes": "An emperor's wife takes Golgotha from Jewish control, identifies the true cross when it revives her daughter, and orders a church built over the site.",
+   "limit": "A legend with a hostile picture of Jews. The footnotes find it the same in most details as the story told of Helena, and say a later leaf fills a gap in the manuscript here."
+  },
+  {
+   "id": "p5",
+   "label": "The new church: baptism, ministry, worship and care",
+   "ref": "after the preaching",
+   "lines": [
+    63,
+    65
+   ],
+   "anchor": {
+    "line": 63,
+    "words": "pressed any man by force to believe in Christ"
+   },
+   "speaker": "The narrator, with Addai's charge to his ministers",
+   "questions": [
+    "C7.S1",
+    "C9.S5",
+    "C10.S4",
+    "C10.S6",
+    "C5.S1a",
+    "C1.S7"
+   ],
+   "establishes": "Converts, Jews among them, are baptized without force; ministers read scripture daily and are told to live purely; king and nobles supply the church and the poor; the Diatessaron is read.",
+   "limit": "An idealised picture of beginnings. It shows what the book held a church should be, not a checked record of the first century."
+  },
+  {
+   "id": "p6",
+   "label": "Addai's deathbed: successors and charge to the clergy",
+   "ref": "farewell discourse",
+   "lines": [
+    75,
+    77
+   ],
+   "anchor": {
+    "line": 75,
+    "words": "made him governor and ruler in his place"
+   },
+   "speaker": "The narrator, then Addai to clergy and nobles",
+   "questions": [
+    "C6.S1",
+    "C11.S1"
+   ],
+   "establishes": "Addai appoints Aggai, Palut and Abshelama to offices and charges them to tend the flock, not wrong the poor, avoid Jews and pagans, and reprove believing rulers.",
+   "limit": "One composed farewell voicing this book's ideal of clergy. Its warnings against Jews and pagans are polemic."
+  },
+  {
+   "id": "p7",
+   "label": "Which books to read, and what happens to souls",
+   "ref": "end of the farewell discourse",
+   "lines": [
+    79,
+    79
+   ],
+   "anchor": {
+    "line": 79,
+    "words": "these Books read ye in the churches of Christ"
+   },
+   "speaker": "Addai",
+   "questions": [
+    "C5.S1a",
+    "C3.S5"
+   ],
+   "establishes": "Only the Law, Prophets, Gospel, Paul's letters and Acts are to be read in church; souls do not die, but recompense needs the body too.",
+   "limit": "One text's list and teaching, placed in an apostle's mouth. The footnotes think Paul's letters and Acts were probably not yet written in Addai's time. It does not show what every Syriac church read."
+  },
+  {
+   "id": "p8",
+   "label": "Addai's burial, the ministers' conduct, Aggai's death",
+   "ref": "closing narrative",
+   "lines": [
+    83,
+    89
+   ],
+   "anchor": {
+    "line": 83,
+    "words": "the commemoration of his death they made from year to year"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C6.S4",
+    "C12.S5"
+   ],
+   "establishes": "Addai is mourned and commemorated yearly; ministers live modestly; Aggai is killed after refusing to make headbands for Abgar's son; Palut goes to Antioch for ordination.",
+   "limit": "The book's account of its own succession. The footnotes judge the Palut ordination paragraph a later insertion."
+  }
+ ]
+}

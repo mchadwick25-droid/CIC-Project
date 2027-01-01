@@ -1,0 +1,17 @@
+{"file":"oconnell-daniel_correspondence-v1_fitzpatrick1888.txt","sha256":"8e75f94e99cc3f70f8ed6bab6704d2d4f19330ca9cc30fa6b47ecbe7965b652e","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":204101,"covered":0.97,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":0.87,"clean":1.0,"median_words":14290,"ok":true}},"contents_lines":[[340,571],[511,597],[28991,29144]]},"sections":[
+["preface",1,"PREFACE",129,331,1555,1,"f065dcefa84d"],
+["contents",1,"CONTENTS",334,618,1916,1,"a150705d6226"],
+["chapter1",1,"CHAPTER I.",621,2698,12962,0,"fa79f302d864"],
+["chapter2",1,"CHAPTEE II.",2701,5095,16392,0,"a7b1b5536219"],
+["chapter3",1,"CHAPTEE III.",5098,7015,14290,0,"5a7685298036"],
+["chapter4",1,"CHAPTEE IV.",7018,8985,14265,0,"eb27841fcd26"],
+["chapter5",1,"CHAPTEE V.",8988,11430,16816,0,"63295d4879ba"],
+["chapter6",1,"CHAPTEE VI.",11433,13566,14873,0,"63a358b1a87b"],
+["chapter7",1,"CHAPTEE VII.",13569,16855,21847,0,"284e36a76f17"],
+["chapter8",1,"CHAPTEE VIII.",16858,18864,13943,0,"05db2fea36c6"],
+["chapter9",1,"CHAPTEE IX.",18867,20870,13612,0,"a7cb40ae2b76"],
+["chapter10",1,"CHAPTEE X.",20873,22442,11282,0,"47b2b73f287d"],
+["chapter11",1,"CHAPTEE XI.",22445,24929,16192,0,"bcf7546748f1"],
+["chapter12",1,"CHAPTER XII.",24932,29305,31498,0,"6edb4bffbc51"],
+["appendix",1,"APPENDIX.",29308,29589,2223,1,"58fb29624f09"]
+]}

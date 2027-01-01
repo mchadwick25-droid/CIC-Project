@@ -1,0 +1,7 @@
+{"file":"tafel_magazin-fuer-die-neue-kirche-bd1-deu_tuebingen1824-1839.txt","sha256":"01b8dc279a819526e21856b3be5da74754c298a5f2429ff99cb7b43556a0272e","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":152809,"covered":0.73,"families":{"letter":{"n":5,"missing":0,"resets":0,"quality":0.81,"clean":1.0,"median_words":596,"ok":true}},"contents_lines":[[4642,4713],[22543,29695],[29661,29669],[32862,32876]]},"sections":[
+["letter1",1,"Erſter Brief.",9626,10165,2335,0,"a4de374014c6"],
+["letter2",1,"Zweiter Brief.",10166,10362,823,0,"5fec95e96528"],
+["letter3",1,"Dritter Brief.",10363,10455,369,0,"38ce8bc28801"],
+["letter4",1,"Vierter Brief",10458,10503,160,0,"50dfb9a3f636"],
+["letter5",1,"Fünfter Brief.",10504,33007,107900,4,"d93e52a750f8"]
+]}

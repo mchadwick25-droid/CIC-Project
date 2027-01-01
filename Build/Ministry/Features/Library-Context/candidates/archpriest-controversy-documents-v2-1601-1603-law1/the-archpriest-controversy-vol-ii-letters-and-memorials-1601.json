@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "archpriest-controversy-documents-v2-1601-1603-law1/the-archpriest-controversy-vol-ii-letters-and-memorials-1601",
+ "file": "archpriest-controversy_documents-v2-1601-1603_law1898.txt",
+ "title": "The Archpriest Controversy, volume II: letters and memorials, 1601-1603",
+ "row_ids": [
+  "archpriest-controversy_documents-v2-1601-1603_law1898--the-archpriest-controversy-vol-ii-letters-and-memorials-1601-1603-with"
+ ],
+ "work_lines": [
+  8032,
+  12195
+ ],
+ "in_brief": "Letters, memorials and petitions from the English Catholic clergy's quarrel over the Archpriest Blackwell, edited by Law in 1898. Much comes from the priests who appealed to Rome, with letters from Blackwell and the Jesuit Garnet. It ends with two forms of allegiance to Elizabeth.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "Thomas Graves Law edited these papers from the Petyt manuscripts of the Inner Temple; the Camden Society's second volume was published in 1898.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "FROM   THE   PETYT    MSS."
+    },
+    {
+     "line": 27,
+     "words": "THOMAS   GRAVES  LAW"
+    },
+    {
+     "line": 39,
+     "words": "BOMBAY  ft    U      /' 1898"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Law's third group holds the remaining miscellaneous papers on the dispute: an expostulation, letters, memorials, a passport, petitions and forms of allegiance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 317,
+     "words": "Ill,  The  third  group  contains  the  remainder  of  the  miscellaneous"
+    },
+    {
+     "line": 364,
+     "words": "two  specimens  of  a  protestation"
+    },
+    {
+     "line": 10932,
+     "words": "Passport  for  the  Appellants."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The papers come from many hands, among them Dr. William Gifford, the priests Cecil, Bagshaw and Bishop, the Archpriest Blackwell and the Jesuit Garnet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9093,
+     "words": "2.  Letter  from  Dr.  William  Gifford"
+    },
+    {
+     "line": 9170,
+     "words": "Copy  of  letter  from  Cecil  to  Mush"
+    },
+    {
+     "line": 10967,
+     "words": "From  Dr.  William  Bishop  to  the  Bishop"
+    },
+    {
+     "line": 9335,
+     "words": "5.  From  Dr.  Bagshaw  to  William  Watson"
+    },
+    {
+     "line": 11220,
+     "words": "24.  Letter  from  Blackwell  in  answer"
+    },
+    {
+     "line": 11284,
+     "words": "25.  From  Father  Henri/  Garnet"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Law heads the group 1601-1603 and dates the expostulation to Blackwell about July or August 1601. He thinks Sir Robert Cecil's letter to the Bishop of London is apparently earlier than the rest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "Expostulation  addressed  to  Blackwell  is  a  little  earlier"
+    },
+    {
+     "line": 8034,
+     "words": "LETTERS   AND  MEMORIALS,  1601-1603"
+    },
+    {
+     "line": 11644,
+     "words": "April,  1603"
+    },
+    {
+     "line": 12091,
+     "words": "This  letter  belongs  apparently  to  an  earlier  date  than  the  rest"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The quarrel was over Blackwell's rule as Archpriest and the Jesuits' influence on it. The appealing priests had gone to Rome; a papal brief of October 1602 was meant to end it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8040,
+     "words": "our  paynefull"
+    },
+    {
+     "line": 11289,
+     "words": "sweete  ende  of  all  the  controuersies"
+    },
+    {
+     "line": 11290,
+     "words": "5  of  October  1602"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The addressees differ from paper to paper. They include Blackwell, the Bishop of London, the Pope, Cardinals, the Privy Council and private friends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8036,
+     "words": "Copy  of  a  Letter  of  Expostulation  to  Blackwell"
+    },
+    {
+     "line": 10229,
+     "words": "12.  Letter  to  the  Pope"
+    },
+    {
+     "line": 10967,
+     "words": "Dr.  William  Bishop  to  the  Bishop  of  London"
+    },
+    {
+     "line": 11936,
+     "words": "31.  Petition  to  the  Privy  Council"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Much of the group is in English. Some pieces are in Latin, such as the papal definition on schism and the four priests' letter to the Pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9792,
+     "words": "Cum  a  sacerdotibus  anglicanis"
+    },
+    {
+     "line": 10233,
+     "words": "Maxima  et  unica  post  deum  consolatio"
+    },
+    {
+     "line": 8040,
+     "words": "Reuerend  Sr,  oure  greate  coete"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The priests who appealed to Rome are heavily represented, but Blackwell and Garnet speak in their own letters too.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8042,
+     "words": "sufficient  tesfcimonie  of  our  sincere"
+    },
+    {
+     "line": 11228,
+     "words": "am  blamelesse"
+    },
+    {
+     "line": 11289,
+     "words": "sweete  ende  of  all  the  controuersies"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Law, introducing the volume, says charges flew on both sides without regard to proof, yet argues that the appealing priests had reasonable grounds for their demands.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 413,
+     "words": "Charges  were  brought  by  the  one  side"
+    },
+    {
+     "line": 472,
+     "words": "There  was  surely  nothing  seditious,  unorthodox"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Law says the thirteen priests' Protestation of Allegiance was printed by Tierney from another manuscript. The two shorter forms printed here had not been printed before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12114,
+     "words": "two  other  forms  of  such  protestations"
+    },
+    {
+     "line": 12117,
+     "words": "by  Thirteen  Missioners  to  Queen  Elizabeth"
+    },
+    {
+     "line": 12137,
+     "words": "The  two  shortand  moderate"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The manuscripts are torn or unreadable in places; the editor marks gaps, and some passages make no connected sense. The scan adds its own letter errors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9971,
+     "words": "MS.  torn  away  here"
+    },
+    {
+     "line": 11779,
+     "words": "evell  scribled"
+    },
+    {
+     "line": 10167,
+     "words": "decipherable  words  make  no  connected"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Law argues that the Cardinal's instruction that Blackwell consult the Jesuit superior was the hinge of the quarrel. Father Gerard had objected that Law's summary caricatured that instruction.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 537,
+     "words": "Father  Gerard  remai-ks"
+    },
+    {
+     "line": 565,
+     "words": "that  such  an  injunction  is  altogether  caricatured  by  the  summary"
+    },
+    {
+     "line": 644,
+     "words": "that  the  clause  in  debate  was  the  main  hinge"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Law reports that the Pope cancelled the instruction to consult the Jesuits and strictly forbade the Archpriest to consult them on the affairs of his office.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 619,
+     "words": "gated this  part  of  Cajetan's  instructions  but  strictly  forbade  the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the headings and endorsements of the third group, lines 8032-12195; papers come from several places, not one"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The appealing priests answer the charge of resisting authority",
+   "ref": "III, no. 1, end",
+   "lines": [
+    8979,
+    9088
+   ],
+   "anchor": {
+    "line": 8999,
+    "words": "His  vntruthes  are,  that  we"
+   },
+   "speaker": "Unnamed priests of the appealing side, addressing the Archpriest Blackwell",
+   "questions": [
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "They say they yielded once they saw the Pope's letters, owe spiritual obedience to him alone, and warn Blackwell he may err as grossly as Aaron or Saul.",
+   "limit": "One side's polemic, answering a published letter by 'S. N.'; its account of Blackwell and the Jesuits is not neutral. William Clerke signs the copy as agreeing with the original."
+  },
+  {
+   "id": "p2",
+   "label": "Gifford warns his sister against priests who plot invasion",
+   "ref": "III, no. 2",
+   "lines": [
+    9093,
+    9168
+   ],
+   "anchor": {
+    "line": 9114,
+    "words": "these  violent  and  b[l]oody  spiritts"
+   },
+   "speaker": "Dr. William Gifford, a Catholic in exile, writing from Lille",
+   "questions": [
+    "C9.S6",
+    "C9.S3"
+   ],
+   "establishes": "Gifford says he is and will remain a Catholic, detests plotting against the prince and country, and urges his sister to avoid those who seek invasion.",
+   "limit": "One exile's private letter. The letter leaves her to guess whom he means; the endorsement says the Jesuits. It reports his opinion of others, not proof of their acts."
+  },
+  {
+   "id": "p3",
+   "label": "Ely offers loyalty and asks for toleration",
+   "ref": "III, no. 10",
+   "lines": [
+    9868,
+    10090
+   ],
+   "anchor": {
+    "line": 9903,
+    "words": "racks  and  death  itself  for  the  defence"
+   },
+   "speaker": "Dr. Humphrey Ely, writing from Lorraine, probably to Sir Robert Cecil",
+   "questions": [
+    "C9.S3",
+    "C9.S1"
+   ],
+   "establishes": "Ely says Catholics will suffer for faith and also defend the Queen against any invader, and asks for some liberty of conscience.",
+   "limit": "A petition to a minister, made to win relief; parts of the manuscript are torn. It speaks for Ely and those he claims to represent."
+  },
+  {
+   "id": "p4",
+   "label": "Dispute over money for priests held at Framlingham",
+   "ref": "III, nos. 23-24",
+   "lines": [
+    11123,
+    11282
+   ],
+   "anchor": {
+    "line": 11228,
+    "words": "am  blamelesse.     I  have  considered"
+   },
+   "speaker": "Anthony Heborne to Blackwell, then Blackwell's reply",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Heborne says appealing prisoners receive too little common alms. Blackwell denies fault, lists his own payments and blames those who give him nothing.",
+   "limit": "Two opposed accounts; the letters alone do not settle whether the alms were shared fairly."
+  },
+  {
+   "id": "p5",
+   "label": "Garnet tells the Jesuits how to receive the Pope's brief",
+   "ref": "III, no. 25",
+   "lines": [
+    11284,
+    11398
+   ],
+   "anchor": {
+    "line": 11289,
+    "words": "sweete  ende  of  all  the  controuersies"
+   },
+   "speaker": "Henry Garnet, Jesuit, in a circular to his brethren",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Garnet orders acceptance of the brief, destruction of books on the quarrel, silence about schism, and patience if the appealing priests boast.",
+   "limit": "One superior's instructions to his own men; it shows what was asked of them, not how they behaved."
+  },
+  {
+   "id": "p6",
+   "label": "Two forms of allegiance to Elizabeth",
+   "ref": "III, no. 33",
+   "lines": [
+    12099,
+    12195
+   ],
+   "anchor": {
+    "line": 12148,
+    "words": "I  A:B:  doe  acknowledge  in  my  conscience"
+   },
+   "speaker": "Catholic draft forms, with Law's note; drafters not named in the forms",
+   "questions": [
+    "C9.S3",
+    "C9.S4",
+    "C6.S2"
+   ],
+   "establishes": "The longer form promises to defend Elizabeth even against a papal sentence of deposition or an invasion under colour of restoring Catholicism.",
+   "limit": "These are forms of oath; the endorsement says one was thought upon by some Catholics. They are not the thirteen priests' Protestation of 1603."
+  },
+  {
+   "id": "p7",
+   "label": "Prisoners at Framlingham petition the Privy Council",
+   "ref": "III, no. 31",
+   "lines": [
+    11936,
+    12059
+   ],
+   "anchor": {
+    "line": 11956,
+    "words": "over  to  ye  keepers  diett"
+   },
+   "speaker": "Priests and laymen imprisoned in Framlingham Castle",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "The prisoners ask to keep servants to buy food and to receive friends' provisions and money freely, rather than pay for the keeper's table.",
+   "limit": "A petition by prisoners to their rulers, stressing their poverty. Law's note dates some signers' arrival to after James's accession in 1603."
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-cresconium-libri-quattuor",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "Against Cresconius, in four books",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-cresconium-libri-quattuor"
+ ],
+ "work_lines": [
+  41778,
+  56500
+ ],
+ "in_brief": "Augustine answers Cresconius, a Donatist grammarian who had defended Petilian against him. Three books take up his points; a fourth argues from the Donatists' own treatment of the Maximianists. It is Augustine's side of the quarrel, in an uncorrected Latin scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine's review of his works lists four books to Cresconius, a Donatist grammarian, and describes how he came to write them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56477,
+     "words": "Grammaticus etiam quidam Donatista Cresconius"
+    },
+    {
+     "line": 56481,
+     "words": "eins libris quattuor respondi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Cresconius came upon Augustine's reply to the first part of Petilian's letter, thought he should answer it, and wrote to Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56478,
+     "words": "inuenisset epistulam meam"
+    },
+    {
+     "line": 56479,
+     "words": "epistulae Petiliani redargui"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Three books answer everything Cresconius wrote. Augustine added a fourth showing that the Maximianist case alone could answer it all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56481,
+     "words": "ita sane, ut tribus"
+    },
+    {
+     "line": 56484,
+     "words": "de sola Maximianensium causa"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Augustine says Cresconius belonged to the Donatist communion but held no clerical office.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41824,
+     "words": "quia eius communionis es quamuis nulla functione clericatui"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Petschenig dates it about 406 to 407. The NPNF editor gives 406 and notes that some say as late as 409.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24606,
+     "words": "opus circiter annos 406"
+    },
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10338,
+     "words": "some say as late as 409"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Augustine says Honorius had already made laws against the Donatists when he wrote the four books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56491,
+     "words": "iam contra Donatistas dederat leges Honorius"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It is addressed to Cresconius. Augustine opens by saying he did not know when his writings could reach him, yet did not despair that they would.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41802,
+     "words": "Quando ad te, Cresconi, mea scripta peruenire"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is Augustine's side of a quarrel. Cresconius's points reach us here as Augustine quotes or reports them to answer them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 41832,
+     "words": "In cuius primis partibus laborasti"
+    },
+    {
+     "line": 24598,
+     "words": "libro tertio reliquas partes"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The fourth book turns on the Donatists' own handling of the Maximianists and on the sentence of their council of Bagai.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51358,
+     "words": "de sola causa"
+    },
+    {
+     "line": 51440,
+     "words": "concilii Bagaienais"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Petschenig's 1909 Latin text (CSEL 52). He judges that the manuscripts' common ancestor had gaps, some of which he filled himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24734,
+     "words": "nonnullas ipse expleui"
+    },
+    {
+     "line": 41778,
+     "words": "CONTRA CRESCONIVM"
+    },
+    {
+     "line": 24194,
+     "words": "SCRIPTORVM CONTRA DONATISTAS PARS II"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text, with variant readings mixed in, and some pages appear twice. Check wording against the printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    },
+    {
+     "line": 48889,
+     "words": "in qaa cam suis se Possidius"
+    },
+    {
+     "line": 49171,
+     "words": "in qua cum suis se Possidius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Petschenig says all the surviving manuscripts are French and descend from one copy, perhaps written in Merovingian times. He ranks a ninth-century Boulogne manuscript oldest and best.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24607,
+     "words": "quotquot exstant Gallici sunt"
+    },
+    {
+     "line": 24610,
+     "words": "uetustissimus et optimus est"
+    },
+    {
+     "line": 24612,
+     "words": "Bononiensis (Boulogne-sur-Mer) 60"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening, lines 41800-41900, Augustine's review, lines 56475-56495, and Petschenig's preface, lines 24560-24745"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Is skill in speaking a thing to fear?",
+   "ref": "Book I, chapters 1-3",
+   "lines": [
+    41800,
+    41969
+   ],
+   "anchor": {
+    "line": 41859,
+    "words": "eloquentia uero facultas dicendi"
+   },
+   "speaker": "Augustine to Cresconius",
+   "questions": [],
+   "establishes": "Cresconius warned readers against eloquence; Augustine replies that skill in speech is good or harmful according to what is said with it, and notes how Donatists praise the eloquence of Donatus and Parmenian.",
+   "limit": "Augustine's defence against a charge as he reports it. It is about rhetoric, not yet the church dispute itself."
+  },
+  {
+   "id": "p2",
+   "label": "Cyprian's letters are weighed against scripture",
+   "ref": "Book II, chapters 31-32",
+   "lines": [
+    45724,
+    45816
+   ],
+   "anchor": {
+    "line": 45769,
+    "words": "litteras Cypriani non ut canonicas habeo"
+   },
+   "speaker": "Augustine, answering Cresconius's use of Cyprian",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Augustine honours Cyprian yet will not hold his letters as canon; he accepts what agrees with scripture and declines Cyprian's view on baptising heretics.",
+   "limit": "One bishop's rule for reading an earlier bishop, used in a dispute where opponents claimed Cyprian. He also leaves some doubt whether the letters cited are Cyprian's."
+  },
+  {
+   "id": "p3",
+   "label": "Violence, new laws and bishops attacked",
+   "ref": "Book III, chapters 43-48",
+   "lines": [
+    48662,
+    49030
+   ],
+   "anchor": {
+    "line": 48889,
+    "words": "in qaa cam suis se Possidius"
+   },
+   "speaker": "Augustine, narrating events against the Donatists",
+   "questions": [
+    "C9.S5",
+    "C14.S6"
+   ],
+   "establishes": "He says circumcellion violence led to old laws being revived and new ones made, and tells of attacks on Catholic bishops, among them Possidius, and of a convert, Restitutus, seized and beaten.",
+   "limit": "Accusations by one side in a live quarrel. They show what Augustine charged, not an independent account.",
+   "read_with": "lines 49161-49317, a second scan of the end of chapter 46 to chapter 48; page 458 is badly garbled at 48883-48920 and clearer there"
+  },
+  {
+   "id": "p4",
+   "label": "The Maximianist case as an answer to every charge",
+   "ref": "Book IV, opening",
+   "lines": [
+    51352,
+    51520
+   ],
+   "anchor": {
+    "line": 51358,
+    "words": "de sola causa"
+   },
+   "speaker": "Augustine to Cresconius",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Augustine says Donatists used judges and imperial orders against the Maximianists and accepted baptisms given in that schism without repeating them, so their charges against Catholics fail.",
+   "limit": "Augustine's argument from Donatist conduct, in which he chooses and frames the facts."
+  },
+  {
+   "id": "p5",
+   "label": "Should religion be left to free choice?",
+   "ref": "Book III, chapters 50-51",
+   "lines": [
+    49077,
+    49138
+   ],
+   "anchor": {
+    "line": 49118,
+    "words": "libero arbitrio. cur enim non"
+   },
+   "speaker": "Augustine, answering Cresconius",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "Cresconius asks to be left to free choice. Augustine answers that kings serve God by forbidding wrongs against religion, but that good Catholics reject killing even heretics, and force must keep to humanity and love.",
+   "limit": "Augustine's defence of laws that favoured his own side. Cresconius's words are quoted only to be answered."
+  }
+ ]
+}

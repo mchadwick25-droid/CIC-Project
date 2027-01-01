@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "work_key": "mikhail-copts-and-moslems-under-british-control-19/kyriakos-mikhail-copts-and-moslems-under-british-control-191",
+ "file": "mikhail_copts-and-moslems-under-british-control_1911.txt",
+ "title": "Copts and Moslems under British Control (Kyriakos Mikhail, 1911)",
+ "row_ids": [
+  "mikhail_copts-and-moslems-under-british-control_1911--kyriakos-mikhail-copts-and-moslems-under-british-control"
+ ],
+ "work_lines": [
+  38,
+  5869
+ ],
+ "in_brief": "A 1911 advocacy book for Egypt's Coptic Christians, put together by a Coptic press correspondent in London. It sets out their grievances under British control and the Assiout Congress, and prints the British Agent's report with replies. It is one side of a live political quarrel.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Kyriakos Mikhail put the book together. Mrs. Butcher and John Ward wrote the first two chapters, Sayce a preface and A. J. Butler an introduction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "In  this  little  book  I  have  now  collected"
+    },
+    {
+     "line": 406,
+     "words": "I.     In  the  House  of  Bondage"
+    },
+    {
+     "line": 410,
+     "words": "II.     The  Native  Christians  of  Egypt"
+    },
+    {
+     "line": 133,
+     "words": "Professor  A.  H.  SAYCE"
+    },
+    {
+     "line": 263,
+     "words": "Dr.  A.  J.  BUTLER"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Mikhail's note is dated London 1911 and Butler's introduction July 1911. Mikhail says almost all the book was written before Sir Eldon Gorst's death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "London.     1911"
+    },
+    {
+     "line": 390,
+     "words": "Oxford,  July"
+    },
+    {
+     "line": 98,
+     "words": "almost  the  whole"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Mikhail says he was chosen in 1910 to go to London for the Coptic press and interest the public in the Coptic claims.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76,
+     "words": "In  June  1910  it  was  decided"
+    },
+    {
+     "line": 82,
+     "words": "Eventually  I  was  appointed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He writes for the British public, hoping it will recognise what he calls a grievous wrong done to Christians in Egypt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "without  prejudice,  the  British  public"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a collection of facts, documents and opinions: his own chapters, the British Agent's report with replies, parliamentary questions and press extracts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "In  this  little  book"
+    },
+    {
+     "line": 3450,
+     "words": "I  am  appending  the  details  of  all  questions"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues the Copts' case. Mikhail says they ask for justice and equality with other Egyptians, not for favour from the Government.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1058,
+     "words": "We  have  never  asked  for"
+    },
+    {
+     "line": 1060,
+     "words": "have  asked  for  justice"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The book is in English and written to be read in England; the Coptic documents it prints are given in English.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "same  time,  to  try  and  interest"
+    },
+    {
+     "line": 1313,
+     "words": "To  our  well-beloved  Sons"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The title page names Kyriakos Mikhail; the file's header records a London printing by Smith, Elder in 1911, taken from a scan that is uncorrected.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "SMITH,   ELDER   &   CO."
+    },
+    {
+     "line": 18,
+     "words": "KYRIAKOS   MIKHAIL"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Mikhail reprints the British Agent Sir Eldon Gorst's remarks in full so readers can judge both sides.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1657,
+     "words": "In  order  that  the  public  may  be  able  to  judge"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Gorst calls the Congress organisers a small clique whose doings the Patriarch and others disapproved. Mikhail and Sayce deny it, saying the Patriarch objected only to the place.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1671,
+     "words": "that  the  organisers"
+    },
+    {
+     "line": 2640,
+     "words": "As  a  matter  of  fact  the  Congress"
+    },
+    {
+     "line": 3149,
+     "words": "The  Congress  was  neither  unrepresentative"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Sayce's preface calls the Copts the genuine Egyptians, of pure blood, unmixed with \"semi-barbarous Arabs and savage Kurds\". This is racial language of its day, not evidence of descent.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "they  have  kept  their  blood  pure"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "It is a campaigning book on a live political quarrel. Butler's introduction calls it dispassionate, but its claims about Muslims and officials are one side's case, even where it quotes others.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "But  the  facts  herein  stated  are  true"
+    },
+    {
+     "line": 269,
+     "words": "clear  and  dispassionate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Mikhail says a Coptic Congress met at Assiout in March 1911, against Government opposition, to discuss grievances over Sunday work, government posts, council seats, schooling and grants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1158,
+     "words": "Finding  it  impossible  to  obtain  equality"
+    },
+    {
+     "line": 1381,
+     "words": "the  following  five  heads"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the bishop's address and encyclical with their introductions, lines 1187-1357, for who put them into English"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A sympathetic account of Chalcedon and the break",
+   "ref": "Ch. I, Butcher",
+   "lines": [
+    553,
+    615
+   ],
+   "anchor": {
+    "line": 558,
+    "words": "The  separation  which  took"
+   },
+   "speaker": "Mrs. Butcher",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "Butcher argues that the split at Chalcedon was political rather than religious, and that Egyptians confess Christ as God and Man, with the natures united.",
+   "limit": "A modern sympathiser's summary printed in 1911, not an ancient witness; her judgment of the council's motives is her own."
+  },
+  {
+   "id": "p2",
+   "label": "The Bishop of Assiout opens the Congress",
+   "ref": "Ch. III",
+   "lines": [
+    1187,
+    1215
+   ],
+   "anchor": {
+    "line": 1197,
+    "words": "Dear  and  Blessed  Children"
+   },
+   "speaker": "the Bishop of Assiout, as printed by Mikhail",
+   "questions": [],
+   "establishes": "The bishop blesses the assembly and asks it to keep good relations with fellow Egyptians and do nothing against the Khedive's wishes.",
+   "limit": "One bishop's opening address, given in English through Mikhail's book."
+  },
+  {
+   "id": "p3",
+   "label": "The Patriarch's encyclical on the Congress",
+   "ref": "Ch. III",
+   "lines": [
+    1240,
+    1357
+   ],
+   "anchor": {
+    "line": 1313,
+    "words": "To  our  well-beloved  Sons"
+   },
+   "speaker": "the Patriarch; also a Ministry statement, the Egyptian Gazette and Mikhail's own comments",
+   "questions": [],
+   "establishes": "The Patriarch blesses the delegates but, uneasy about a great gathering at Assiout, counsels some other way. The Ministry said he told clergy to keep people away; Mikhail reads an objection to the place only.",
+   "limit": "Each side reads the letter for its own case. Mikhail also says the Government tried to induce the Patriarch to speak against the Congress."
+  },
+  {
+   "id": "p4",
+   "label": "The five grievances put to the Congress",
+   "ref": "Ch. III",
+   "lines": [
+    1378,
+    1455
+   ],
+   "anchor": {
+    "line": 1381,
+    "words": "the  following  five  heads"
+   },
+   "speaker": "Mikhail reporting the Assiout Congress",
+   "questions": [
+    "C7.S6",
+    "C12.S3"
+   ],
+   "establishes": "Sunday work, closed government posts, no seat on Provincial Councils, unequal schooling and unequal grants: what the Congress of 1911 asked to have changed.",
+   "limit": "The Congress's own claims as Mikhail reports them; the British Agent disputed them."
+  },
+  {
+   "id": "p5",
+   "label": "Sunday as a day of rest",
+   "ref": "Ch. VI",
+   "lines": [
+    3083,
+    3127
+   ],
+   "anchor": {
+    "line": 3083,
+    "words": "In  regard  to  the  question  of  Sunday  rest"
+   },
+   "speaker": "Mikhail replying to Gorst",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Mikhail says work is forbidden to Christians on Sunday and asks for rest in offices and schools, proposing ways to make up the hours.",
+   "limit": "A modern Coptic advocate's case to a British public, not a church ruling."
+  },
+  {
+   "id": "p6",
+   "label": "Coptic history under Muslim rule, as a sympathiser tells it",
+   "ref": "Ch. I, Butcher",
+   "lines": [
+    652,
+    703
+   ],
+   "anchor": {
+    "line": 671,
+    "words": "pitiless  ferocity"
+   },
+   "speaker": "Mrs. Butcher",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Butcher tells of conquest in 641, a revolt of 830 crushed with slaughter and enslavement, Christians then left a minority, and recurring persecution until the nineteenth century.",
+   "limit": "A brief popular sketch printed in 1911 with strong sympathies. It is one modern writer's telling, not a record from those centuries."
+  },
+  {
+   "id": "p7",
+   "label": "What the British Agent said",
+   "ref": "Ch. V",
+   "lines": [
+    1655,
+    1692
+   ],
+   "anchor": {
+    "line": 1663,
+    "words": "The  complaints  of  certain  members"
+   },
+   "speaker": "Sir Eldon Gorst, quoted in order to be answered",
+   "questions": [],
+   "establishes": "Gorst says the organisers were a small clique of wealthy Upper Egyptian landowners, and that the grievances had always been judged not justified by the facts.",
+   "limit": "This is the opponent's case, reprinted so it can be answered; it is not Mikhail's view."
+  }
+ ]
+}

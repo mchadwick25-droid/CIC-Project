@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "synodicon-orientale-recueil-de-synodes-nestoriens/synodicon-orientale-the-synods-from-acacius-486-to-henanisho",
+ "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+ "title": "The synods of the Church of the East from Acacius (486) to Henanisho II (775), Syriac and French",
+ "row_ids": [
+  "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902--synods-of-acacius-486-to-henanisho-ii-775"
+ ],
+ "work_lines": [
+  19437,
+  34739
+ ],
+ "in_brief": "Acts, canons and some letters from synods of the Church of the East, 486 to 775, here in Chabot's French of 1902 with Syriac earlier in the file. They record what the bishops ruled and give the bishops' side. The scan needs care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are acts and canons of synods of the Church of the East, with some letters. They run from Acacius's synod to Henanisho II's, fourth to thirteenth in the collection's own list.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19437,
+     "words": "SYNODE DE MAR ACACILS"
+    },
+    {
+     "line": 34753,
+     "words": "ACHEVÉ D'ÉCRIRE LE LIVRE DES SYNODES"
+    },
+    {
+     "line": 34162,
+     "words": "SYNODE DE MAR HENANJÉSUS"
+    },
+    {
+     "line": 32697,
+     "words": "LETTRE DU MÊME GUIWARGUIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts speak for the catholicos and the bishops gathered with him, many of whom add their names and seals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19690,
+     "words": "Moi, Acacius, évêque, catholicos"
+    },
+    {
+     "line": 20010,
+     "words": "évèque, catholicos de l'Orient, j'adhere à tout ce qui est écrit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Chabot's headings and the acts' own dating place these synods from 486 to 775.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19440,
+     "words": "A. D. 486"
+    },
+    {
+     "line": 34165,
+     "words": "A. D. 775"
+    },
+    {
+     "line": 34174,
+     "words": "En l'année 1087 des Grecs"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Chabot infers that the collection was put together between 775 and 790, under the patriarch Timothy I. The collection, he says, gives no express date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1664,
+     "words": "Elle a dû être réunie à la fin du vu siècle"
+    },
+    {
+     "line": 1671,
+     "words": "C'est donc entre l'an 775"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The rulings bind bishops, clergy, monks and lay believers. Mar Aba's synod, for example, turns from reforming the church's leaders to reforming the lay faithful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22237,
+     "words": "que les rangs des fidèles séculiers soient"
+    },
+    {
+     "line": 19995,
+     "words": "moine qui enseigne le contraire de ces choses"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Occasions differ by synod. Babai's bishops met under an edict of King Zamasp to reform rules on marriage for the clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20468,
+     "words": "l'édit) qui lui avait"
+    },
+    {
+     "line": 20469,
+     "words": "pour que les évèques soumis à son autorité se réunissent"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Joseph's synod of 554 wrote because canons had fallen into neglect during the troubles that followed a split in the leadership and Mar Aba's imprisonments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23419,
+     "words": "En l'année 863 du comput des Grecs"
+    },
+    {
+     "line": 23494,
+     "words": "sont tombés en désuétude"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The acts give the bishops' side. Acacius's synod, for instance, describes wandering ascetics as deceivers and condemns them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19699,
+     "words": "On a dit en notre présence qu'il"
+    },
+    {
+     "line": 19752,
+     "words": "Au sujet de ces fourbes mentionnés plus haut"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Several acts praise rulers. Isho'yahb's synod calls King Hormizd good and peaceful, Babai's calls Zamasp peaceful and kind, and Henanisho's calls the Muslim ruler of its day a friend of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25990,
+     "words": "philanthrope seigneur des mondes Hormizd"
+    },
+    {
+     "line": 20468,
+     "words": "pacifique et bienveillant Zàamasp"
+    },
+    {
+     "line": 34259,
+     "words": "Ce roi, ami de Dieu"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The acts are in Syriac. This file holds the Syriac and then Chabot's French, which he calls as literal as possible. The French is a translation, not the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1836,
+     "words": "traduction aussi Hittérale que possible du texte"
+    },
+    {
+     "line": 6,
+     "words": "French translation with notes from file line 16074"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Chabot's 1902 Paris edition rests on a Borgia Museum manuscript and Paris Syriac 332, a copy finished in 1895 that covers only the Borgia book's second part, with some omissions and additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1575,
+     "words": "ne comprend que la seconde partie"
+    },
+    {
+     "line": 1590,
+     "words": "Les premières nous apprennent que ce manuscrit a été achevé"
+    },
+    {
+     "line": 1798,
+     "words": "Notre texte est établi d'après les deux manuscrits"
+    },
+    {
+     "line": 1582,
+     "words": "totalement omis. Primitivement"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Chabot says the Borgia book was copied from a manuscript at the Rabban Hormizd monastery. The Paris copyist says he worked from an old manuscript in bad condition, its date lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1564,
+     "words": "Sachant que le manuscrit original"
+    },
+    {
+     "line": 1616,
+     "words": "un ancien manuscrit en mauvais état et sans date"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Chabot says the later canonist Ebedjesus drew heavily on these acts but often changed or interpreted them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1770,
+     "words": "mais quil a souvent"
+    },
+    {
+     "line": 1771,
+     "words": "modifié ou interprété les textes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Babai's synod accepts, on marriage only, the earlier assembly at Beit Laphat. The collection leaves that synod out, explaining that Bar Sauma, bishop of Nisibe, had himself annulled it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20484,
+     "words": "Nous admettons aussi, mais seulement sur ce point"
+    },
+    {
+     "line": 20183,
+     "words": "La raison pour laquelle nous n'avons pas inséré"
+    },
+    {
+     "line": 20261,
+     "words": "comprit lui-même son aberration"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This file's text is uncorrected scan output. Syriac needs checking against page images, and some French headings are garbled, such as the date of Isho'yahb's synod.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "the Syriac has many misread letters"
+    },
+    {
+     "line": 25959,
+     "words": "A. D. 85"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Acacius's synod confesses two natures in Christ. Chabot reports that Assemani denied this passage was genuine, to defend Acacius as orthodox; Chabot thinks him quite wrong to present Acacius that way.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19739,
+     "words": "la confession des deux natures de la divinité"
+    },
+    {
+     "line": 19774,
+     "words": "de nier l'authenticité de ce passage"
+    },
+    {
+     "line": 19575,
+     "words": "bien à tort présenter comme orthodoxe"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place for the whole: Chabot's introduction, lines 776-1850, and the openings of the synods, lines 19437-34240"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Acacius's synod opens marriage to deacons and priests",
+   "ref": "Synod of Acacius (486), canon III",
+   "lines": [
+    19811,
+    20009
+   ],
+   "anchor": {
+    "line": 19811,
+    "words": "Quant à la manière de vivre qui convient"
+   },
+   "speaker": "Acacius and the bishops of his synod",
+   "questions": [
+    "C6.S6",
+    "C8.S5"
+   ],
+   "establishes": "Bishops may not block clergy marriage; deacons, unmarried or widowed priests may marry. Celibacy is for monasteries. Preventing the fruit of marriage is penalised.",
+   "limit": "One synod's law, argued partly from scandal and outsiders' mockery. It shows what was ruled, not how widely it was followed."
+  },
+  {
+   "id": "p2",
+   "label": "Mar Aba's synod rules on forbidden marriages",
+   "ref": "Synod of Mar Aba (544), reform of the lay faithful",
+   "lines": [
+    22273,
+    22501
+   ],
+   "anchor": {
+    "line": 22273,
+    "words": "Dieu a établi le mariage"
+   },
+   "speaker": "Mar Aba, writing with his metropolitans and bishops",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Forbids second wives, marrying unbelievers and listed kin unions, sets time limits to separate and excommunicates rebels. Laymen who married a brother's wife in ignorance may stay, with penance, if parting is hard.",
+   "limit": "Church leaders' norms after disorder. The faults listed are their complaint, not a measure of how common they were."
+  },
+  {
+   "id": "p3",
+   "label": "Against diviners and amulets, and against loud mourning",
+   "ref": "Synod of Ezekiel (576), canons III-IV",
+   "lines": [
+    25000,
+    25056
+   ],
+   "anchor": {
+    "line": 25000,
+    "words": "De ceux qui, fidèles de nom"
+   },
+   "speaker": "Ezekiel's synod",
+   "questions": [
+    "C13.S6",
+    "C12.S5"
+   ],
+   "establishes": "Condemns members who consult diviners and wear amulets, then take communion; orders quiet mourning in hope of the resurrection.",
+   "limit": "The bishops' view of popular practice. They report that some Christians did these things, not how many."
+  },
+  {
+   "id": "p4",
+   "label": "A defence of Theodore of Mopsuestia's books, with excommunication",
+   "ref": "Synod of Isho'yahb I (585), canon II",
+   "lines": [
+    26570,
+    26721
+   ],
+   "anchor": {
+    "line": 26570,
+    "words": "Apologie pour les livres et la doctrine"
+   },
+   "speaker": "Isho'yahb I and his synod",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Praises Theodore's commentaries, rejects another commentary on Job, and excommunicates anyone who slanders him or rejects his writings, until they repent.",
+   "limit": "A partisan defence in a live dispute. Claims about Theodore's life and miracles are the synod's praise, and opponents are not heard."
+  },
+  {
+   "id": "p5",
+   "label": "Charms, saints' bones, and lending at interest",
+   "ref": "Synod of Isho'yahb I (585), canons XIV-XVI",
+   "lines": [
+    27444,
+    27565
+   ],
+   "anchor": {
+    "line": 27444,
+    "words": "à l'erreur de la divination"
+   },
+   "speaker": "Isho'yahb I and his synod",
+   "questions": [
+    "C13.S6",
+    "C13.S5",
+    "C10.S5"
+   ],
+   "establishes": "Bans divination, amulets and carrying saints' bones about, which belong in assigned places; condemns usury among the faithful and forbids clergy any interest.",
+   "limit": "Synod rules. Canon XV admits leaders often left moderate lenders unreproached at poor borrowers' request; read it with the canon's strictness."
+  },
+  {
+   "id": "p6",
+   "label": "Against teaching that sin is placed in nature",
+   "ref": "Synod of Sabrisho (596)",
+   "lines": [
+    30470,
+    30730
+   ],
+   "anchor": {
+    "line": 30483,
+    "words": "On a dit en notre présence que certains hommes"
+   },
+   "speaker": "Sabrisho and his synod",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Condemns rejecting Theodore, and teaching that sin is in nature, that man sins involuntarily or that Adam was created immortal; confesses two natures in Christ.",
+   "limit": "The opponents' teaching is known here only through the synod's report, and the scanned French is rough; check the Syriac before quoting."
+  },
+  {
+   "id": "p7",
+   "label": "Women vowed to virginity, and a deaconess among them",
+   "ref": "Synod of George I (676), canon IX",
+   "lines": [
+    32386,
+    32409
+   ],
+   "anchor": {
+    "line": 32386,
+    "words": "appelées vierges"
+   },
+   "speaker": "George I and the bishops with him",
+   "questions": [
+    "C8.S1",
+    "C8.S2",
+    "C6.S6"
+   ],
+   "establishes": "Vowed women wear a distinct dress, sing at funerals and vigils, live in convents under an elder; one is ordained deaconess to anoint adult women at baptism.",
+   "limit": "Rules made by men for women, from a synod whose heading places it in the land of the Qatraye; the women do not speak."
+  },
+  {
+   "id": "p8",
+   "label": "Second wives, Jewish wine shops, and burial",
+   "ref": "Synod of George I (676), canons XVI-XVIII",
+   "lines": [
+    32589,
+    32646
+   ],
+   "anchor": {
+    "line": 32589,
+    "words": "De ceux qui se souillent et transgressent"
+   },
+   "speaker": "George I and the bishops with him",
+   "questions": [
+    "C8.S4",
+    "C11.S1",
+    "C12.S5"
+   ],
+   "establishes": "Bans second wives and concubines, forbids going from communion to Jewish wine shops, and orders plain burial without loud lamentation.",
+   "limit": "Church rulings, the wine-shop one for \"this land\". The hostile words about Jews are the synod's own. A closing note, after complaints, leaves burial clothes to the local bishop, though not costly ones.",
+   "read_with": "The note on burial clothes after canon XIX, lines 32672-32685"
+  }
+ ]
+}

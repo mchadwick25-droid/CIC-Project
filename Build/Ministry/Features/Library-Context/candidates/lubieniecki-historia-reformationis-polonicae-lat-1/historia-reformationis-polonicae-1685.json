@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "lubieniecki-historia-reformationis-polonicae-lat-1/historia-reformationis-polonicae-1685",
+ "file": "lubieniecki_historia-reformationis-polonicae-lat_1685.txt",
+ "title": "History of the Polish Reformation, by Stanislaw Lubieniecki (Latin, 1685)",
+ "row_ids": [
+  "lubieniecki_historia-reformationis-polonicae-lat_1685--historia-reformationis-polonicae"
+ ],
+ "work_lines": [
+  41,
+  15314
+ ],
+ "in_brief": "A Polish Unitarian's Latin history of the Reformation in Poland and of those who rejected the Trinity, written from their side. It was printed unfinished in 1685, after his death, with letters about their expulsion. The scan is badly damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A history in three books of how the Reformed and the Antitrinitarians arose and grew in Poland and nearby lands, with documents quoted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 636,
+     "words": "divine veritatis femina ex Italia in Poloniam"
+    },
+    {
+     "line": 663,
+     "words": "LIBRI. Ш. з” Quo defcribuntur"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The author is Stanislaw Lubieniecki, a Polish nobleman, son of a minister of Rakow. The life says he was born there in 1623, correcting another book's 1625.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "Authore $ТАМІЅГ 0 LvBIENIRCIO,"
+    },
+    {
+     "line": 76,
+     "words": "Eques Polonus , ex Patre. Chriitophora"
+    },
+    {
+     "line": 79,
+     "words": "natus eft Rakowix Anno 1623."
+    },
+    {
+     "line": 80,
+     "words": "uti in Bibliothecà Antit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The publisher's note says the author died early before finishing the history, and that it was thought worth printing as it stood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "ab Anélore ad umbilicum ndndum perdua"
+    },
+    {
+     "line": 50,
+     "words": "prematuro ereptus efè fato"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The publisher says two letters were added at the end, describing the Antitrinitarians' sufferings before their expulsion from Poland and their wretched exile.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "prorfus imperfetla. prodiret."
+    },
+    {
+     "line": 54,
+     "words": "addi ad finem binas literas , quibus calamitates"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "A life of the author, written by one of his sons, is placed before the history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "vite ejus brevem deftviptionem ab uno ex filiis. ejus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The file's catalogue note dates the printing to 1685 from the title page, for Joannes Aconius. The title page names Freistadt as the place; the note says this commonly means Amsterdam.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "FREISTADJI, AmijJ OH ANNEM"
+    },
+    {
+     "line": 3,
+     "words": "Freistadii (the title page; commonly Amsterdam)"
+    },
+    {
+     "line": 8,
+     "words": "a 1685 imprint, read off the scanned title page"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The added letter of the exiles, dated 1661, begs fellow Christians to help them in their poverty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15221,
+     "words": "ut infelicifimos exules пой"
+    },
+    {
+     "line": 15273,
+     "words": "Dar, Cruciburgi."
+    },
+    {
+     "line": 15274,
+     "words": "17. Junii An. 1661."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The author says he will set out the story from reliable documents, to satisfy his own conscience, others' expectation and the cause of salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 795,
+     "words": "cxplicibo, сепа fidei nixus documentis"
+    },
+    {
+     "line": 796,
+     "words": "aliena expectationi ac falutis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is an insider's account: it calls the Antitrinitarian teaching seeds of divine truth, brought from Italy to Poland by Laelius Socinus in 1551.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2466,
+     "words": "Quomodo divine veritatis femina ex Isalia in Poloniam per"
+    },
+    {
+     "line": 2467,
+     "words": "Lelium Socinum Anno 1551. allata fuerint."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The author writes of his own family's place in the story: his father married at Rakow, and he himself was born there and began his studies in its school.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12211,
+     "words": "oppido & avia mea Anna patre Erafmo"
+    },
+    {
+     "line": 12212,
+     "words": "pater nuptias cum matre mca Catharina"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He draws on Budzinius's manuscript notes and on a life of Laelius Socinus, and inserts whole documents such as George Schoman's testament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2485,
+     "words": "mos mifit, Ex commentariis M.SS. Budzinii & vitæ"
+    },
+    {
+     "line": 10642,
+     "words": "Tabulas ultime voluntatis Georgii Schomani , ita. integram."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 818,
+     "words": "folum femper fuerit & faturum fit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is a scan of the 1685 printing from the Jagiellonian Library copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Stanislaw Lubieniecki (Stanislaus Lubieniecius), Polish Brother, author"
+    },
+    {
+     "line": 7,
+     "words": "Source: Internet Archive item jbc.bj.uj.edu.pl.DIGSTDR000348"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is badly damaged: letters, dates and numbers are misread, and the author's death year appears impossibly as 1475. Check every passage against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 500,
+     "words": "May, Anno 1475 quo nondum 51, annum"
+    },
+    {
+     "line": 79,
+     "words": "natus eft Rakowix Anno 1623."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The life says the author died in May, not yet fifty-one as scanned. With his birth in 1623, that puts the writing before about 1675, some ten years before it was printed.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "natus eft Rakowix Anno 1623."
+    },
+    {
+     "line": 500,
+     "words": "May, Anno 1475 quo nondum 51, annum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The history does not run on evenly to the end. The contents list calls chapter 17 of Book III a fragment of matters bearing on later times, and chapter 18 the exiles' letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 732,
+     "words": "17- In qdo fragmento quzdam ad fequentium temporum"
+    },
+    {
+     "line": 735,
+     "words": "Unitariorum Exulum ad NN."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "an intended readership for the history itself: publisher's note, lines 41-60, and the opening prologue, lines 758-801"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A simple early confession, soon corrupted",
+   "ref": "Book I, chapter 1",
+   "lines": [
+    802,
+    968
+   ],
+   "anchor": {
+    "line": 818,
+    "words": "folum femper fuerit & faturum fit"
+   },
+   "speaker": "Lubieniecki",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He holds that the one needed confession, with a matching life, is that the risen Jesus is Christ, God's Son and King, and that corruption soon followed the apostles.",
+   "limit": "His reading of church history, quoting Hegesippus through Eusebius; it serves his case for a later reformation."
+  },
+  {
+   "id": "p2",
+   "label": "The Italian circle that doubted the Trinity",
+   "ref": "Book II, chapter 1",
+   "lines": [
+    2463,
+    2569
+   ],
+   "anchor": {
+    "line": 2490,
+    "words": "ræcipua fidei Chriftianæ capita, Unum feik effe"
+   },
+   "speaker": "Lubieniecki, drawing on Budzinius and a life of Laelius Socinus",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "He reports that about 1546, around Venice, a circle confessed one most high God and Jesus as true but not mere man, virgin-born, and rejected the received teaching on the Trinity.",
+   "limit": "Written well over a century later by a sympathiser, from others' notes. The scan is rough."
+  },
+  {
+   "id": "p3",
+   "label": "Gonesius speaks at a synod against the received doctrine",
+   "ref": "Book II, chapter 6",
+   "lines": [
+    6058,
+    6304
+   ],
+   "anchor": {
+    "line": 6110,
+    "words": "Ut im certum veritatis: nifi ex Scriptoris."
+   },
+   "speaker": "Peter Gonesius's speech, as Lubieniecki gives it",
+   "questions": [
+    "C5.S1d",
+    "C2.S3",
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "Gonesius says certain truth comes only from Scripture, calls the Father greater than the Son, rejects the Trinity of the schools, and holds the Apostles' Creed without needing the Nicene or Athanasian.",
+   "limit": "A speech as the movement's own history gives it. Lubieniecki himself rejects two of his ideas; Gonesius was sent to Melanchthon to be set right."
+  },
+  {
+   "id": "p4",
+   "label": "Infant baptism attacked at Brest",
+   "ref": "Book II, chapter 8",
+   "lines": [
+    7653,
+    7680
+   ],
+   "anchor": {
+    "line": 7672,
+    "words": "MER aperte profeffus, libellum etiam contra"
+   },
+   "speaker": "Lubieniecki",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Gonesius put forward a book against infant baptism at a Lithuanian synod at Brest, holding it agreed with neither Scripture, early antiquity nor reason; nearly all objected, and one man defended him.",
+   "limit": "A short report of one dispute, from the side that later rejected infant baptism. The year is damaged in the scan."
+  },
+  {
+   "id": "p5",
+   "label": "Persecution for belief is condemned; the 1566 edict",
+   "ref": "Book III, chapter 4",
+   "lines": [
+    9988,
+    10040
+   ],
+   "anchor": {
+    "line": 10004,
+    "words": "hærelis fub fole datur. Eft cnim tyrannis ifta (acra,"
+   },
+   "speaker": "Lubieniecki",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "He calls persecution over belief the foulest heresy, tyranny over conscience against Scripture and the first three centuries, then tells of a 1566 law giving Anabaptists and alleged tritheists a month to leave.",
+   "limit": "Argument from a persecuted group. His praise of old Poland's restraint has exceptions he himself notes."
+  },
+  {
+   "id": "p6",
+   "label": "Racow: a new town, a school and disputes",
+   "ref": "Book III, chapter 12",
+   "lines": [
+    12199,
+    12320
+   ],
+   "anchor": {
+    "line": 12250,
+    "words": "diflidia orta fuerint, captis"
+   },
+   "speaker": "Lubieniecki",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Settlers gathered at Racow. Some turned to despising bodily care, leaving public office, callings and even ministry, and wanting goods in common, until the church was set in order with adult baptism.",
+   "limit": "Insider's account of a quarrel, partly from Schoman's recollection. It does not show how far goods were in fact shared."
+  },
+  {
+   "id": "p7",
+   "label": "The diet expels them: convert or leave",
+   "ref": "Exiles' letter, printed as chapter 18",
+   "lines": [
+    14804,
+    15015
+   ],
+   "anchor": {
+    "line": 14844,
+    "words": "Comitiis anni proximé preteriti 1658."
+   },
+   "speaker": "Exiled Unitarians, writing in 1661",
+   "questions": [
+    "C9.S5",
+    "C14.S7"
+   ],
+   "establishes": "They quote decrees ordering them out by 10 July 1660 unless they joined the Roman church, describe forced sales, war damage and poverty, and lament that many gave way and so, they say, deserted Christ.",
+   "limit": "The exiles' own plea, written to win help. The decrees are given as they quote them, and those who conformed are judged by those who left.",
+   "read_with": "Lines 15200-15314, the appeal and signatures."
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-first-council-of-constantinople-381-creed-canons-synodic",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The First Council of Constantinople (381): creed, canons and letters",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-first-council-of-constantinople-381-creed-canons-2",
+  "npnf214_seven-ecumenical-councils--the-first-council-of-constantinople-381-creed-canons"
+ ],
+ "work_lines": [
+  13201,
+  15307
+ ],
+ "in_brief": "The creed and canons linked to the bishops whom Theodosius called to Constantinople in 381, their letter to him, and a letter of 382 to Western bishops. They condemn several teachings and order church boundaries and rank. The volume reports that scholars place some canons later and dispute the creed's origin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The canons are issued by bishops from different provinces assembled in Constantinople on the summons of the emperor Theodosius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13965,
+     "words": "The Bishops out of different provinces assembled by the grace of God"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The council met in 381; the old Greek caption of the canons dates them 9 July, and Hefele says it sat from May until July.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13206,
+     "words": "The First Council of Constantinople. a.d. 381."
+    },
+    {
+     "line": 13962,
+     "words": "July 9th. “From this (says Hefele) we may conclude that"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "One letter asks the emperor Theodosius to ratify the decrees; the letter of 382 goes to Damasus, Ambrose and other bishops gathered at Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13886,
+     "words": "Piety that the decree of the Synod may be ratified, to the end that, as"
+    },
+    {
+     "line": 15164,
+     "words": "brethren and colleagues, Damasus, Ambrosius, Britton, Valerianus,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The bishops tell Theodosius they met at his call, ratified the Nicene faith, anathematised heresies against it, and framed canons for ordering the churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13881,
+     "words": "other, and then we pronounced some concise definitions, ratifying the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The collection mixes a creed, disciplinary canons, a short report to the emperor and a longer synodical letter, not all from the same year.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13343,
+     "words": "The Holy Creed Which the 150 Holy Fathers Set Forth"
+    },
+    {
+     "line": 15159,
+     "words": "a.d. 382. The Synodical Letter."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Percival stresses that this was not meant as an ecumenical synod: it was a local gathering of 150 bishops, with no Western diocese present in person or by representative.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13244,
+     "words": "1. It was not intended to be an Ecumenical Synod"
+    },
+    {
+     "line": 13246,
+     "words": "2. It was a local gathering of only one hundred"
+    },
+    {
+     "line": 13250,
+     "words": "4. No diocese of the West was present either by"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Percival says Meletius of Antioch presided at first and died during the council, and that Gregory Nazianzen was its second president.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13269,
+     "words": "6. It was presided over at first by St. Meletius,"
+    },
+    {
+     "line": 13289,
+     "words": "7. Its second president was St. Gregory Nazianzen,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Hefele thinks canons five and six probably belong to the council of the next year, and that the seventh cannot come from this council.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13942,
+     "words": "decided at Constantinople. At the very least, the seventh canon"
+    },
+    {
+     "line": 13948,
+     "words": "the fifth and sixth canons probably belong to the Synod of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Percival reports dispute over the creed. Tillemont and Hefele think an existing creed was adopted; Hort denies the council set one forth, though it may have approved this one; Harnack denies it accepted it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13353,
+     "words": "broached the theory that the Creed adopted at Constantinople was"
+    },
+    {
+     "line": 13305,
+     "words": "proposition that the First Council of Constantinople never set forth"
+    },
+    {
+     "line": 13311,
+     "words": "we may well believe that they"
+    },
+    {
+     "line": 13331,
+     "words": "formula at a pinch; and just because of this it is certain that the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The creed is found in all the collections in the acts of Chalcedon. A doctrinal statement, the council's Tome, is lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13348,
+     "words": "Found in all the Collections in the Acts of the"
+    },
+    {
+     "line": 13862,
+     "words": "Tome was sent to the West but how it got lost is a matter"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Greek codices count seven canons; the old Latin translations recognise only the first four.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13911,
+     "words": "The old Greek codices and the Greek commentators of the"
+    },
+    {
+     "line": 13914,
+     "words": "and Isidore, as well as the Codex of Luna—only recognize the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The editor's account treats the Greek text of the canons as the original from which the old Latin versions were translated.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13934,
+     "words": "first four canons of the Greek text, seems to show that the oldest"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Percival's volume, its preface dated 1899, takes Fulton's Index Canonum as the basis of the canon translations for the first four councils.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 472,
+     "words": "translation of the canons of the first four synods and of the five"
+    },
+    {
+     "line": 583,
+     "words": "Henry R. Percival."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The creed printed here says the Spirit proceeds from the Father; Percival says no Western claim is made that 'and the Son' was in the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13393,
+     "words": "And [we believe] in the Holy Ghost, the Lord and"
+    },
+    {
+     "line": 13533,
+     "words": "1. That no pretence is made by the West that the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Percival prints a note from Gratian's Decretum saying that the see of Rome did not receive the third canon at first, nor for long afterwards.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14515,
+     "words": "See of Rome did not at first nor for long years afterwards"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The letter of 382 is found in Theodoret's church history. Percival warns readers against inaccurate translations of its doctrinal parts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15160,
+     "words": "Found in Theod.,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where in the city the bishops met: the introduction, both letters and the canons' headings, lines 13238-13340, 13867-13967 and 15155-15307"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The creed ascribed to the 150 fathers",
+   "ref": "The Holy Creed",
+   "lines": [
+    13380,
+    13399
+   ],
+   "anchor": {
+    "line": 13380,
+    "words": "We believe in one God, the Father Almighty, maker of"
+   },
+   "speaker": "The creed, spoken as 'we'",
+   "questions": [
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "Confession of the Son as of one substance with the Father, and of the Spirit as Lord, proceeding from the Father, worshipped together with Father and Son.",
+   "limit": "The text as preserved in the acts of Chalcedon; whether the 381 council composed it is disputed."
+  },
+  {
+   "id": "p2",
+   "label": "The heresies anathematised",
+   "ref": "Canon I",
+   "lines": [
+    13969,
+    13976
+   ],
+   "anchor": {
+    "line": 13971,
+    "words": "and Eighteen Fathers assembled at Nice in Bithynia shall not be set"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C6.S5",
+    "C2.S5"
+   ],
+   "establishes": "The Nicene faith stands, and Eunomians, Arians, Semi-Arians, Sabellians, Marcellians, Photinians and Apollinarians are anathematised.",
+   "limit": "Condemners' labels; the editor notes the list is read differently in different Greek texts."
+  },
+  {
+   "id": "p3",
+   "label": "Bishops to keep to their own regions",
+   "ref": "Canon II",
+   "lines": [
+    14306,
+    14321
+   ],
+   "anchor": {
+    "line": 14307,
+    "words": "The bishops are not to go beyond"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Bishops of Egypt, the East, Asia, Pontus and Thrace are not to ordain or act outside their bounds uninvited.",
+   "limit": "A rule showing intrusion was a concern; it does not show how far it was obeyed."
+  },
+  {
+   "id": "p4",
+   "label": "Constantinople ranked next after Rome",
+   "ref": "Canon III",
+   "lines": [
+    14396,
+    14400
+   ],
+   "anchor": {
+    "line": 14398,
+    "words": "The Bishop of Constantinople,"
+   },
+   "speaker": "The council",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The bishop of Constantinople was given the prerogative of honour after the bishop of Rome, because Constantinople is New Rome.",
+   "limit": "An Eastern council's ruling. Notes that Percival quotes say Rome long did not accept it."
+  },
+  {
+   "id": "p5",
+   "label": "The bishops report to Theodosius",
+   "ref": "Letter to the Emperor",
+   "lines": [
+    13872,
+    13903
+   ],
+   "anchor": {
+    "line": 13884,
+    "words": "certain Canons for the better ordering of the Churches, all which we"
+   },
+   "speaker": "The synod of bishops",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The bishops asked the emperor to ratify and seal their decrees, as he had honoured the church by calling the council.",
+   "limit": "A formal address to a ruler; it shows what was asked, not what he did."
+  },
+  {
+   "id": "p6",
+   "label": "How people coming from other groups were received",
+   "ref": "Canon VII",
+   "lines": [
+    14977,
+    14998
+   ],
+   "anchor": {
+    "line": 14978,
+    "words": "Those who from heresy turn to"
+   },
+   "speaker": "The canon, speaking as 'we'",
+   "questions": [
+    "C7.S1",
+    "C6.S5"
+   ],
+   "establishes": "Some were received by written renunciation and anointing; others, such as Eunomians and Montanists, were received as heathen, then exorcised, instructed and baptised.",
+   "limit": "Hefele and Beveridge judge it no decree of this council; Hefele thinks Beveridge probably right that it is an extract from a mid-fifth-century Constantinople letter."
+  },
+  {
+   "id": "p7",
+   "label": "Recent persecution and the faith held",
+   "ref": "Synodical letter of 382",
+   "lines": [
+    15169,
+    15261
+   ],
+   "anchor": {
+    "line": 15176,
+    "words": "escape notice from their insignificance. Our persecutions are but"
+   },
+   "speaker": "Bishops at Constantinople in 382",
+   "questions": [
+    "C9.S1",
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "The writers recall exile, violence and death under Arian power, then confess one Godhead and substance in three perfect persons.",
+   "limit": "The sufferers' own account of their opponents, sent to Western bishops with the reasons most of them could not travel to Rome."
+  },
+  {
+   "id": "p8",
+   "label": "Appointments at Constantinople, Antioch and Jerusalem",
+   "ref": "Synodical letter of 382",
+   "lines": [
+    15270,
+    15298
+   ],
+   "anchor": {
+    "line": 15272,
+    "words": "the enactment of the holy fathers of Nicæa, that in every"
+   },
+   "speaker": "Bishops at Constantinople in 382",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Nectarius was ordained before council and emperor, with clergy and city assenting; Flavian by provincial and eastern bishops, with the church's consent; Cyril of Jerusalem earlier, by his province's bishops.",
+   "limit": "The writers ask Western bishops to welcome these appointments as canonical. Percival says Rome condemned the council's part in continuing the schism at Antioch."
+  }
+ ]
+}

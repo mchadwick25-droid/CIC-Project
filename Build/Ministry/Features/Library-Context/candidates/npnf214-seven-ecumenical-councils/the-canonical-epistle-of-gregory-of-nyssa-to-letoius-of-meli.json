@@ -1,0 +1,320 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-canonical-epistle-of-gregory-of-nyssa-to-letoius-of-meli",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "Gregory of Nyssa's canonical letter to Letoius of Melitene",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-canonical-epistle-of-gregory-of-nyssa-to-letoius-of"
+ ],
+ "work_lines": [
+  43991,
+  44050
+ ],
+ "in_brief": "Eight condensed canons on penance from a letter of Gregory of Nyssa to Letoius, bishop of Melitene. They set times of exclusion for denying Christ, sexual sins and killing, and discuss theft and sacrilege. The English is a short epitome; a held Greek text gives the fuller letter.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names the work as the canonical letter of Gregory, bishop of Nyssa, to Letoius, bishop of Melitene.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43993,
+     "words": "The Canonical Epistle of St. Gregory,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The letter is addressed to Letoius, bishop of Melitene. A note in another volume of this series calls him the successor of Otreius there.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43994,
+     "words": "Bishop of Nyssa, to St. Leto"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 48012,
+     "words": "To Otreius, Bishop of Melitene"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Socrates shows Otreius as bishop of Melitene at the council of 381, so a letter to his successor Letoius should be later.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 15182,
+     "words": "Otreïus bishop of Melitina in Armenia."
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 48013,
+     "words": "to whose successor Letoius Gregory addressed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Greek letter opens by linking the right treatment of those who have sinned to the holy feast, and the first canon speaks of Easter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+     "line": 15432,
+     "words": "τῶν εἰς τὴν ἁγίαν ἑορτὴν συντελούν"
+    },
+    {
+     "line": 43997,
+     "words": "At Easter not only they who are transformed by the grace"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "At its close the Greek letter says it was put together from what was at hand and sent promptly, because the brethren's commands must be obeyed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+     "line": 16427,
+     "words": "δεῖν τοῖς τῶν ἀδελφῶν ἐπιτάγμασι πείθεσθαι"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "In this edition the letter appears as eight short canons on penance; the last reports Gregory's view in the third person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43996,
+     "words": "Canon I. At Easter not only they"
+    },
+    {
+     "line": 44046,
+     "words": "He observes that by the law of Moses, sacrilege was"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Gregory does not simply repeat earlier rules: the canons say the Fathers were too gentle about covetousness and about sacrilege.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44031,
+     "words": "That the Fathers have been too gentle toward the"
+    },
+    {
+     "line": 44048,
+     "words": "thinks the Fathers too gentle, in imposing a shorter penance on"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "A Greek text of the letter is printed in Migne's volume 45, beside a Latin translation whose scan is too damaged to read. The Pedalion of 1886 also prints the Greek.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+     "line": 15408,
+     "words": "ΠΡῸΣ ΤῸΝ ΕΝ ΑΓΙΟΙ͂Σ ΛΗΤΟΙΟΝ ΕΠΙΣΚΟΠΟΝ ΜΕΛΙΤΙΝΗ͂Σ."
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 55780,
+     "words": "πρὸς Λητόον Ἐπίσκοπον Μελιτίνης"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The English is a condensed epitome. The Greek letter also reasons at length, sorting sins by three powers of the soul: reason, desire and anger.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+     "line": 15561,
+     "words": "Τρία ἐστὶ τὰ περὶ τὴν ψυχὴν ἡμῶν θεωρούμενα"
+    },
+    {
+     "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+     "line": 15562,
+     "words": "χατὰ τὴν πρώτην διαίρεσιν τό τε λογιχὸν"
+    },
+    {
+     "line": 42342,
+     "words": "have reprinted Johnson’s epitome of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The volume's editor says he reprinted Johnson's epitome of these non-conciliar decrees, supplying some omissions and adding a few notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42342,
+     "words": "have reprinted Johnson’s epitome of the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The Council in Trullo names Gregory of Nyssa's canons among those it confirms; the editor says Beveridge's collection annotates them only from Balsamon.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26747,
+     "words": "of Gregory, Bishop of Nyssa; of Gregory Theologus"
+    },
+    {
+     "line": 43995,
+     "words": "are annotated only by Balsamon."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "In the Greek letter Gregory says the Fathers passed over greed, so he thinks it enough to treat it through public teaching. The Pedalion notes that Gregory Thaumaturgus had already penalised the greedy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+     "line": 16232,
+     "words": "ἀρκεῖν ἡγούμεθα τῷ δημοτίῳ τῆς διδασχαλίας λόγῳ"
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 49318,
+     "words": "Κανόνι ὅτι ἀφῆκαν ἀθεράπευτον"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "In the Greek ending Gregory asks Letoius for his prayers, as owed by a grateful son to the one who begot him in God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+     "line": 16430,
+     "words": "ὡς εὐγνώμων υἱὸς, τῷ κατὰ Θεόν σε γεννήσαντι"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Where Canon IV's English says \"unlawful lusts\", the Greek names intercourse with animals and frenzied lust for males, and doubles the penance for these as for adultery.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44021,
+     "words": "unlawful lusts"
+    },
+    {
+     "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
+     "line": 15913,
+     "words": "ζωοφθορίᾳ τε καὶ τῇ χατὰ τοὺς ἄῤῥενας λύσσῃ"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Easter, denial of Christ, and resorting to diviners",
+   "ref": "Canons I-III",
+   "lines": [
+    43996,
+    44014
+   ],
+   "anchor": {
+    "line": 44003,
+    "words": "They who lapse without any force, so as to deny Christ,"
+   },
+   "speaker": "Gregory of Nyssa, as condensed by the epitomist",
+   "questions": [
+    "C9.S2",
+    "C4.S4",
+    "C7.S5",
+    "C13.S6"
+   ],
+   "establishes": "Penitents are brought to communion at Easter; willing apostates wait until the hour of death; those forced by torture do fornication's penance; those consulting diviners are judged by motive.",
+   "limit": "One bishop's canons to another, in a short English summary; it shows rules proposed, not how they were applied."
+  },
+  {
+   "id": "p2",
+   "label": "Penance for sexual sins and for killing",
+   "ref": "Canons IV-V",
+   "lines": [
+    44015,
+    44029
+   ],
+   "anchor": {
+    "line": 44023,
+    "words": "Voluntary murderers shall be nine years ejected out of"
+   },
+   "speaker": "Gregory of Nyssa, as condensed by the epitomist",
+   "questions": [
+    "C7.S5",
+    "C8.S4"
+   ],
+   "establishes": "Fornication carries nine years in stages, doubled for adultery; wilful murder twenty-seven; earnest penitents may have the time shortened.",
+   "limit": "One bishop's scale in summary form; discretion is left to the one applying it."
+  },
+  {
+   "id": "p3",
+   "label": "Greed, theft, grave-robbing and sacrilege",
+   "ref": "Canons VI-VIII",
+   "lines": [
+    44030,
+    44049
+   ],
+   "anchor": {
+    "line": 44033,
+    "words": "digging of graves, and sacrilege, whereas usury and oppression"
+   },
+   "speaker": "Gregory of Nyssa, as condensed by the epitomist",
+   "questions": [
+    "C10.S5",
+    "C7.S5"
+   ],
+   "establishes": "Gregory says Scripture forbids usury and oppression, though the Fathers gave penance only for robbery, grave-digging and sacrilege; a confessing pilferer must amend and give to the poor; robbing corpses carries the penance for fornication.",
+   "limit": "Gregory's view, briefly reported; his Greek leaves greed to teaching. Other held texts disagree about the Fathers: Nicaea's canon 17 deposes clergy who take usury; Gregory Thaumaturgus calls the grasping excommunicate."
+  }
+ ]
+}

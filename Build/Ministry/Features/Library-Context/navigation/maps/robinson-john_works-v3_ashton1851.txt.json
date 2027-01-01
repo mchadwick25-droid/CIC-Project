@@ -1,0 +1,23 @@
+{"file":"robinson-john_works-v3_ashton1851.txt","sha256":"09917a4e2ca107370ab1422e3df88dff8794eb56892f1601d9dea4358d2dcea9","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":205128,"covered":0.614,"families":{"chapter":{"n":6,"missing":0,"resets":0,"quality":0.95,"clean":0.67,"median_words":12376,"ok":true},"section":{"n":12,"missing":0,"resets":0,"quality":0.92,"clean":0.92,"median_words":1523,"ok":true}},"contents_lines":[[229,306],[779,3221],[795,831],[1020,1234],[1574,1597],[1872,1969],[2449,2512],[3685,3736],[4149,4421],[5765,5843],[7124,7200],[9747,10157],[19398,19411],[20930,20944],[21720,21727],[21897,21906],[21970,21985],[22072,22100]]},"sections":[
+["contents",1,"TABLE OF CONTENTS",386,4831,36642,1,"ac23fc46bb64"],
+["chapter1",1,"CHAPTER I. / OF I'lllVATE COMMUNION.",4834,5875,8754,0,"829cd7ad6856"],
+["chapter2",1,"CHAPTER 11. / OF PUBLIC COMMUNION.",5878,7269,12376,2,"85413b1dc4db"],
+["chapter3",1,"CHAPTEE III. / OF FLIGHT IN PEESECDTTON.",7272,7715,4055,0,"6d856be49442"],
+["chapter4",1,"CHAPTER IV. / Tin-: OITVNAHK ll.\\ITIS.M IlECEIVKD IN ENGUVND IS I.AWl ILLY",7718,9283,13757,0,"d87ccf81d3c2"],
+["chapter5",1,"CHAPTEK V. / OF THE BAPTISM OF INFANTS,",9286,11169,16989,0,"1954beae3d4f"],
+["chapter6",1,"CHAPTER YI. / A SURVEY OF THE CONFESSION OF FAITH PUBLISHED IN CERTAIN / CONCLUSIONS BY THE RE]NL\\INDERS OF MR, SMYTH's COMPANY / AFTER HIS DEATH.-",11172,19482,70030,0,"70ed169bf020"],
+["chapter6/section1",2,"SECT. I. — ON KNOWLEDGE OF GOD.",11195,11230,327,0,"0578f1d98bb6"],
+["chapter6/section2",2,"SECT. II. ON god's decrees ABOUT SIN.",11232,11435,1878,0,"910cd21fb457"],
+["chapter6/section3",2,"SECTION III. ON AD.VM's FALL AND SIN.",11437,11612,1568,0,"766f174d40c8"],
+["chapter6/section4",2,"SECTION IV. ON ORIGINAL SIN.",11614,11945,3064,0,"8dbff4d44976"],
+["chapter6/section5",2,"SECPION V. OX god's LOVE AND MAn's RECOVERY.",11947,12189,2261,0,"5162f1c5198b"],
+["chapter6/section6",2,"SECTION VI. ON* UNIVERSAL REDEMPTION.",12191,12356,1523,0,"8ee360f22ed6"],
+["chapter6/section7",2,"SECTION VII. ON APOSTACY FROM GRACE.",12358,12454,894,0,"2cbe70b08174"],
+["chapter6/section8",2,"SECTION VIII. — ON Christ's sacrifice.",12456,12515,597,0,"41e68e9fee39"],
+["chapter6/section9",2,"SECTION IX. ON REGENERATION.",12517,12814,2723,0,"e173211f2686"],
+["chapter6/section10",2,"SECTION X. ON PERFECTION.",12816,12929,1017,0,"5a42ac2067f4"],
+["chapter6/section11",2,"SECTION XT. — ON THE VISIBLE CHURCH.",12931,13007,701,0,"2f3a221338fd"],
+["chapter6/section12",2,"SECTION XII. ON MAGISTRACY AND OATHS.",13009,19482,53293,4,"b2d5e39047df"],
+["appendix",1,"APPENDIX.",19485,23002,27369,1,"94396e55ef5e"],
+["index",1,"INDEX",23005,26193,13398,1,"015e385ff981"]
+]}

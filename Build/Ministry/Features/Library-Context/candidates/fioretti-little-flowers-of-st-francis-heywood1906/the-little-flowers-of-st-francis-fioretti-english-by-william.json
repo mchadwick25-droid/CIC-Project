@@ -1,0 +1,429 @@
+{
+ "schema_version": 1,
+ "work_key": "fioretti-little-flowers-of-st-francis-heywood1906/the-little-flowers-of-st-francis-fioretti-english-by-william",
+ "file": "fioretti_little-flowers-of-st-francis_heywood1906.txt",
+ "title": "The Little Flowers of St. Francis (Fioretti), with the Stigmata considerations and lives of Juniper and Giles",
+ "row_ids": [
+  "fioretti_little-flowers-of-st-francis_heywood1906--the-little-flowers-of-st-francis-fioretti-english-by"
+ ],
+ "work_lines": [
+  612,
+  13279
+ ],
+ "in_brief": "Stories of St. Francis and his friars, in an English version of an Italian text drawn from Latin records of the fourteenth century. The 1906 introduction says it mixes authentic tradition with legend and takes sides against Brother Elias. Use it for how friars remembered Francis.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book presents itself as a collection of little flowers, miracles and devout examples of St. Francis and some of his holy companions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1388,
+     "words": "certain  Little  Flowers,  Miracles  and  devout"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "It opens by presenting Francis as conformed to Christ in all his life, choosing twelve companions as Christ chose twelve apostles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1394,
+     "words": "St.  Francis  in  all  the  acts  of  his  life  was"
+    },
+    {
+     "line": 1400,
+     "words": "twelve  companions,  possessors  of  most  high  Poverty"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The 1906 introduction, signed A. G. Ferrers Howell, says the fifty-three Fioretti chapters are selected from a Latin compilation, the Actus of St. Francis and his companions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1233,
+     "words": "fifty-three  chapters  to  which  the  title  Fioretti"
+    },
+    {
+     "line": 1235,
+     "words": "Actus  B,  Francisci  et  sociorum  ejus."
+    },
+    {
+     "line": 1343,
+     "words": "A.  G.  Ferrers  Howell"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The introduction says that Latin compilation was probably the work of Ugolino of Monte Giorgio, a Franciscan friar of the March of Ancona.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1237,
+     "words": "probably  the  work  of  Ugolino,  of"
+    },
+    {
+     "line": 1239,
+     "words": "generally  described  as  Ugolino  of  Monte  Giorgio"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The Italian translator is unknown. The introduction sees some ground for thinking he was Friar John of San Lorenzo, bishop of Bisignano from 1354 to 1357.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1228,
+     "words": "The  translator  is  not  known,  but"
+    },
+    {
+     "line": 1230,
+     "words": "John  of  S.  Lorenzo,  a  Florentine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The introduction dates the Latin Actus to the first half of the fourteenth century, long after Francis's death in 1226, which it also records.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1236,
+     "words": "pilation  dates  from  the  first  half  of  the  fourteenth"
+    },
+    {
+     "line": 938,
+     "words": "on  3rd  October,  1226,  he"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Chapters 1 to 40 concern Francis and his first companions; chapters 41 to 53 concern the friars of the March of Ancona.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1253,
+     "words": "divide  themselves  into  two  parts,  the  first  comprising"
+    },
+    {
+     "line": 1257,
+     "words": "with  the  brethren  of  the  March  of  Ancona.  In  the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The introduction says the first part rests on oral and written tradition, especially Brother Leo's information passed on through James of Massa; the second on what the author saw, or rather admired.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1259,
+     "words": "tradition,  and  especially  on  information  given  to"
+    },
+    {
+     "line": 1262,
+     "words": "the  author  relates  what  he  saw,  or  rather  what  he"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The introduction says the work has more of legend than the other early writings on Francis: facts are embellished with fabulous additions, though largely based on authentic tradition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1188,
+     "words": "Little  Flowers  have  more  of  the  character  of"
+    },
+    {
+     "line": 1210,
+     "words": "on  authentic  tradition,  written"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The introduction warns that the book shows strong antipathy to Brother Elias, and judges one story about him manifestly fabulous.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1212,
+     "words": "strong  antipathy  displayed  towards  Brother  Elias"
+    },
+    {
+     "line": 1218,
+     "words": "is  manifestly  fabulous"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "This is an English translation of an Italian text that was itself a translation of older Latin records.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1226,
+     "words": "The  Italian  text,  of  which  a  translation  is  given  in"
+    },
+    {
+     "line": 1227,
+     "words": "is  itself  a  translation  of  more"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The translator's note says the English follows Sabatier's Italian text of 1901 where not otherwise indicated, with other versions consulted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1353,
+     "words": "translation  has  been  made  from  the  text  of  the"
+    },
+    {
+     "line": 1357,
+     "words": "Sabatier,  Assisi,  Tip  Metastasio,  1901."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held file is the London Methuen volume of 1906. Its translator, William Heywood, is named from the host library record, not from a legible title page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "English by William Heywood (host record)"
+    },
+    {
+     "line": 8,
+     "words": "because the title page is not legible in the OCR"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The Considerations on the Stigmata, the lives of Friars Juniper and Giles, and Giles's sayings are a sort of appendix. The introduction says their compiler is unknown.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1273,
+     "words": "The  Considerations  on"
+    },
+    {
+     "line": 1276,
+     "words": "Their  compiler  is  unknown."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The introduction corrects at least one date in the book: the gift of Mount La Verna belongs to 1213, not 1224 as the text states.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 837,
+     "words": "belongs  to  the  year  1213"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The introduction says the oldest surviving Italian manuscript is believed to be one at Florence written in 1396. It has the Stigmata considerations but not the lives of Juniper and Giles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1304,
+     "words": "The  most  ancient  extant  MS.  of  the  Fioretti  in"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "introduction, lines 612-1383, and the opening of chapter 1, lines 1384-1446"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "introduction, lines 612-1383, and the opening of chapter 1, lines 1384-1446"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bernard sells all and gives to the poor",
+   "ref": "Fioretti, ch. 2",
+   "lines": [
+    1447,
+    1620
+   ],
+   "anchor": {
+    "line": 1553,
+    "words": "If  thou  wilt  be  perfect"
+   },
+   "speaker": "The anonymous narrator, with Francis and Bernard speaking",
+   "questions": [
+    "C10.S1",
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "At Francis's request a priest opens the missal three times; Bernard then sells all he has and gives it to widows, orphans, prisoners, monasteries, hospitals and pilgrims.",
+   "limit": "A later devotional telling of one rich man's conversion, held up as a model; not a rule said to bind every Christian."
+  },
+  {
+   "id": "p2",
+   "label": "Perfect joy",
+   "ref": "Fioretti, ch. 8",
+   "lines": [
+    2275,
+    2396
+   ],
+   "anchor": {
+    "line": 2326,
+    "words": "wherein  is  perfect  joy"
+   },
+   "speaker": "Francis, in the narrator's telling, to Friar Leo",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Francis says perfect joy is not holiness, miracles, learning or converting unbelievers, but bearing insult, cold and blows patiently for love of Christ.",
+   "limit": "A saint's saying as a later collection tells it; it shows the friars' ideal, not how they usually felt."
+  },
+  {
+   "id": "p3",
+   "label": "Francis before the Sultan",
+   "ref": "Fioretti, ch. 24",
+   "lines": [
+    3975,
+    4094
+   ],
+   "anchor": {
+    "line": 3997,
+    "words": "preached  so  divinely  of  the  faith  of  Christ"
+   },
+   "speaker": "The anonymous narrator, with the Sultan and Francis speaking",
+   "questions": [
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "The book tells that Francis preached Christ to the Sultan, who heard him gladly and, after Francis's death, was baptised by two friars.",
+   "limit": "A legend with miracles; it shows how friars imagined the meeting, not evidence that the Sultan was converted."
+  },
+  {
+   "id": "p4",
+   "label": "Francis washes a leper",
+   "ref": "Fioretti, ch. 25",
+   "lines": [
+    4095,
+    4236
+   ],
+   "anchor": {
+    "line": 4124,
+    "words": "friars  served  the  lepers  and  the  sick"
+   },
+   "speaker": "The anonymous narrator, with Francis and a leper speaking",
+   "questions": [
+    "C10.S4",
+    "C14.S1"
+   ],
+   "establishes": "The book says Francis commanded his friars to serve lepers, washed an abusive leper who was healed, and told him patient suffering has great merit.",
+   "limit": "A miracle story; the teaching that God gives bodily sickness for the soul's salvation is the story's own, spoken to one sufferer."
+  },
+  {
+   "id": "p5",
+   "label": "James of Massa's vision of the order as a tree",
+   "ref": "Fioretti, ch. 48",
+   "lines": [
+    6669,
+    6833
+   ],
+   "anchor": {
+    "line": 6736,
+    "words": "and  he  saw  Friar  John  of  Parma"
+   },
+   "speaker": "The narrator, giving Friar Matthew's report of what Friar James of Massa saw",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The vision shows friars drinking or spilling Francis's cup of life, John of Parma shining above all, then attacked, and the tree falling before a new one grows.",
+   "limit": "A vision passed on at second hand, which honours John of Parma against an unnamed rival; it is not a neutral account of what happened in the order."
+  },
+  {
+   "id": "p6",
+   "label": "Souls freed from purgatory at Mass",
+   "ref": "Fioretti, ch. 50",
+   "lines": [
+    7076,
+    7113
+   ],
+   "anchor": {
+    "line": 7102,
+    "words": "liberate  from  the  pains"
+   },
+   "speaker": "The anonymous narrator, about Friar John of Alvernia",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "While saying Mass for the dead, Friar John sees a great multitude of souls rise from purgatory to heaven through Christ's passion.",
+   "limit": "One friar's vision in a devotional collection; it shows belief in the Mass helping the dead, not a full doctrine."
+  },
+  {
+   "id": "p7",
+   "label": "The seraph and the stigmata",
+   "ref": "Third Consideration on the Stigmata",
+   "lines": [
+    8262,
+    8679
+   ],
+   "anchor": {
+    "line": 8267,
+    "words": "seraphic  vision  and  the  imprinting"
+   },
+   "speaker": "The anonymous compiler, with Francis and Christ speaking",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "It tells of Francis praying to share Christ's pain and love, a six-winged seraph bearing a crucified figure, and the wounds that followed.",
+   "limit": "From an appendix by an unknown compiler; it gives the tradition's account, not an eyewitness record of the vision."
+  }
+ ]
+}

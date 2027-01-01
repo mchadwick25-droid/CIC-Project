@@ -1,0 +1,16 @@
+{"file":"london-missionary-society_report-of-the-proceedings-against-the-late-rev-j-smith-of-demerara_1824.txt","sha256":"f2a7bb2fb08fe1013189c83cdd58439491f612e9e2f94327a282dec815ff7191","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":120576,"covered":0.991,"families":{"bare-roman":{"n":13,"missing":0,"resets":0,"quality":0.87,"clean":0.77,"median_words":1362,"ok":true}},"contents_lines":[[219,295],[14927,15296]]},"sections":[
+["n1",1,"I",99,6571,50049,4,"c65c92b6d4ee"],
+["n2",1,"U",6573,8458,15165,6,"6b09539c1036"],
+["n3",1,"Ill",8462,13541,40720,4,"007f06e82a8e"],
+["n4",1,"IV. / Letter from Mr. Smith to Mr. Mercer.",13548,13654,1084,0,"3748addf8a49"],
+["n5",1,"V.",13658,13726,617,0,"e09c2c8f73fa"],
+["n6",1,"VI. / Letter of Mrs. Smith, addressed to the Secretary.",13730,13916,1991,0,"51c1c153e4d9"],
+["n7",1,"VII. / Letter of Rev. John Smith, addressed to the Secretary.",13920,14031,1147,0,"b0933b111333"],
+["n8",1,"VIII.",14035,14159,1284,0,"57eb8299a606"],
+["n9",1,"IX. / Extract of a Letter from Mrs. Elliot, dated Demerara, I4M Jan 1824.",14163,14189,238,0,"600a99508eb2"],
+["n10",1,"X.",14193,14436,2542,0,"52810e049f22"],
+["n11",1,"XL",14440,14469,334,2,"f821a52acd58"],
+["n12",1,"XII. / . Account of Mr. Smith's Death and Interment. „",14473,14610,1440,0,"70db53b97a32"],
+["n13",1,"XIII.",14614,14915,2925,0,"017726076abe"],
+["index",1,"INDEX.",14919,15309,888,1,"ae2b8179b947"]
+]}

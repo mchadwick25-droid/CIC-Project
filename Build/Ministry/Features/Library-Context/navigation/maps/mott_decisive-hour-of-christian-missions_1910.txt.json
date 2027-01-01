@@ -1,0 +1,13 @@
+{"file":"mott_decisive-hour-of-christian-missions_1910.txt","sha256":"4093e525aeadae56fe6db1ed2ae810f8da3f07633c1732f2de97818405ee90d5","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":62158,"covered":0.959,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":7273,"ok":true}},"contents_lines":[[221,317]]},"sections":[
+["preface",1,"PREFACE",155,221,496,1,"6ec8a33e5fd7"],
+["contents",1,"CONTENTS",224,327,271,1,"ae7bb47ec80c"],
+["chapter1",1,"CHAPTER I / THE NON-CHRISTIAN NATIONS PLASTIC AND / CHANGING",329,1540,9202,0,"042faf33d7e5"],
+["chapter2",1,"CHAPTER II / CRITICAL TENDENCIES AND INFLUENCES IN THE / NON-CHRISTIAN WORLD",1543,2537,7273,0,"560e35f28731"],
+["chapter3",1,"CHAPTER III / THE RISING SPIRITUAL TIDE IN THE NON-CHRISTIAN / WORLD",2540,3528,7365,0,"a7d1ad849958"],
+["chapter4",1,"CHAPTER IV / THE REQUIREMENTS OF THE PRESENT SITUATION! AN / ADEQUATE PLAN",3531,4475,7194,0,"3e908633e2f7"],
+["chapter5",1,"CHAPTER V / THE REQUIREMENTS OF THE PRESENT SITUATION: / AN ADEQUATE HOME BASE",4478,5770,9654,0,"2ab337a75d01"],
+["chapter6",1,"CHAPTER VI / THE REQUIREMENTS OF THE PRESENT SITUATION: AN / EFFICIENT CHURCH ON THE MISSION FIELD",5773,6688,6903,0,"ff2814d2941b"],
+["chapter7",1,"CHAPTER VII / THE REQUIREMENTS OF THE PRESENT SITUATION : THE / SUPERHUMAN FACTOR",6691,7583,6934,0,"f90bce28f948"],
+["chapter8",1,"CHAPTER VIII / POSSIBILITIES OF THE PRESENT SITUATION",7586,8269,5096,0,"3666fd9226be"],
+["index",1,"INDEX",8272,8982,1642,1,"e65ebfa3f6f3"]
+]}

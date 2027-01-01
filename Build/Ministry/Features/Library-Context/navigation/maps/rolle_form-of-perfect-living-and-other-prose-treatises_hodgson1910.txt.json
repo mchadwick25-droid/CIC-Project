@@ -1,0 +1,17 @@
+{"file":"rolle_form-of-perfect-living-and-other-prose-treatises_hodgson1910.txt","sha256":"4f9c68c1148f0df9e89c13ada34699a6ee2605ea6d90e5e5ddd82e71958abed6","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":33684,"covered":0.878,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":587,"ok":true}},"contents_lines":[[118,139]]},"sections":[
+["preface",1,"Preface.",71,104,303,1,"8c4c1c198095"],
+["contents",1,"Contents.",109,129,44,1,"0d1ba74af7af"],
+["introduction",1,"Introduction.",134,507,3629,1,"4eaf192bf6a5"],
+["chapter1",1,"CHAPTER I.",512,633,1578,0,"b7e9d80159dd"],
+["chapter2",1,"CHAPTER II.",638,748,1435,0,"1d847d78fbab"],
+["chapter3",1,"CHAPTER III.",753,789,450,0,"64ec3ea8056e"],
+["chapter4",1,"CHAPTER IV.",794,839,587,0,"a559ce40e4f2"],
+["chapter5",1,"CHAPTER V.",844,858,154,0,"1940077a49ea"],
+["chapter6",1,"CHAPTER VI.",863,1033,2189,0,"ea1a84c7e4b9"],
+["chapter7",1,"CHAPTER VII.",1038,1076,498,0,"1278bdef3684"],
+["chapter8",1,"CHAPTER VIII.",1081,1169,1107,0,"594aafde684f"],
+["chapter9",1,"CHAPTER IX.",1174,1192,213,0,"42f77b451565"],
+["chapter10",1,"CHAPTER X.",1197,1412,2788,0,"3c8804c27f3a"],
+["chapter11",1,"CHAPTER XI.",1417,1445,330,0,"f26850a9b19e"],
+["chapter12",1,"CHAPTER XII.",1450,2956,18248,4,"05fb80aaf846"]
+]}

@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "kirk-of-scotland-book-of-common-order-and-westmins/a-directory-for-the-public-worship-of-god-agreed-upon-by-the",
+ "file": "kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868.txt",
+ "title": "The Westminster Directory for Public Worship (1645), with the Scottish Act adopting it",
+ "row_ids": [
+  "kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868--westminster-directory-1645"
+ ],
+ "work_lines": [
+  17816,
+  19586
+ ],
+ "in_brief": "A guide for public worship prepared by the Westminster Assembly and approved by the Scottish General Assembly in 1645, to bring the three kingdoms closer together. It lays aside the English Prayer Book and gives ministers general heads for worship rather than a fixed liturgy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1868 editor says a small sub-committee of the Westminster Assembly, with the Scots Commissioners, prepared the rough draft. The sections on prayer, preaching and sacraments were left ultimately to Henderson and his friends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17070,
+     "words": "draft of a Directory was left to a small sub-committee"
+    },
+    {
+     "line": 17078,
+     "words": "the Administration of the Sacraments, were left ultimately"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Scottish General Assembly approved it at Edinburgh on 3 February 1645. The editor says the Westminster Assembly completed it at the end of December, and the English Parliament sanctioned it immediately after.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17816,
+     "words": "Assembly at Edinburgh, February 3, 1645"
+    },
+    {
+     "line": 17867,
+     "words": "Doth unanimously, and without a contrary voice"
+    },
+    {
+     "line": 17083,
+     "words": "was completed in the end of December"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The Scottish Act ties it to the Solemn League and Covenant, which bound the three kingdoms to seek the nearest uniformity in church government, worship, confession and catechising.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17830,
+     "words": "revived in the Solemn League and Covenant"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Act orders all ministers and others in Scotland whom it concerns to observe it carefully and uniformly, with a printed copy kept for every church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17869,
+     "words": "with the Preface set before it"
+    },
+    {
+     "line": 17876,
+     "words": "that a printed copy of it be provided and kept"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a guide, not a fixed liturgy: it gives general heads and the sense of prayers, and asks ministers not to grow slothful in using their own gifts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18047,
+     "words": "general heads, the sense and scope of the Prayers"
+    },
+    {
+     "line": 18054,
+     "words": "and yet so as they become not hereby slothful"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The Preface speaks for the reformers of 1645: it lays aside the English Book of Common Prayer, calling its ceremonies burdensome, while honouring the first Reformers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17942,
+     "words": "hath proved an offence"
+    },
+    {
+     "line": 18035,
+     "words": "resolved to lay aside the former Liturgy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The editor says this reprint follows the first Scottish edition, printed by Evan Tyler in 1645, with other readings and some differences of the original draft in footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17705,
+     "words": "In the following reprint the text is that of the first"
+    },
+    {
+     "line": 17708,
+     "words": "nal draft as do not call for notice in the Appendix"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "It is printed here in English with mostly modern spelling; the reproduced title page keeps older forms such as \"Publike\".",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17716,
+     "words": "The Publike W o r.s h i p"
+    },
+    {
+     "line": 18072,
+     "words": "Public Prayer, Reading the Holy Scriptures"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The editor argues that the Scottish service then in use, the Common Order, was the mould on which the Directory's order of worship was shaped.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16962,
+     "words": "Still the Scottish Liturgy as then"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Scotland accepted it with reservations: communicants were still to come to the table and pass the elements among themselves, and existing Kirk rules not otherwise changed were left standing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17881,
+     "words": "Provided always, That the clause in the"
+    },
+    {
+     "line": 17888,
+     "words": "this shall be no prejudice to the order and"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor reports that Parliament's 1645 recognition was annulled at the Restoration. The Church of Scotland, though not rigidly conforming to it, never treated it as an obsolete statute.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17247,
+     "words": "Since the Restoration, the Directory has never been"
+    },
+    {
+     "line": 17263,
+     "words": "Church, however, though not rigidly conforming"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor judges that official recognition outran real conformity from the start; it was attacked by defenders of the Prayer Book and by sectaries who rejected any directory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17320,
+     "words": "From the day of its publication, the Directory has had"
+    },
+    {
+     "line": 17330,
+     "words": "sectaries who held that"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor warns that the Directory sometimes handles disputed questions with ambiguous or compromise wording, so in places the divines meant things its letter would not suggest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17601,
+     "words": "of disputed questions by using ambiguous language"
+    },
+    {
+     "line": 17605,
+     "words": "letter of it would never have suggested"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Prayer Book is laid aside and what replaces it",
+   "ref": "Preface",
+   "lines": [
+    17923,
+    18058
+   ],
+   "anchor": {
+    "line": 17939,
+    "words": "Howbeit, long and sad experience hath made it"
+   },
+   "speaker": "The framers of the Directory, in their own name",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The framers say the set liturgy burdened consciences, bred idle ministry and strife; they offer general heads so that churches agree in substance while ministers still use their gift of prayer.",
+   "limit": "A party's case against the Prayer Book, not a neutral account of it or of those who valued it."
+  },
+  {
+   "id": "p2",
+   "label": "Reading the Scriptures in public and at home",
+   "ref": "Of Public Reading of the Holy Scriptures",
+   "lines": [
+    18130,
+    18175
+   ],
+   "anchor": {
+    "line": 18142,
+    "words": "All the Canonical Books of the Old and New Testament"
+   },
+   "speaker": "The Directory",
+   "questions": [
+    "C5.S1a",
+    "C5.S6b"
+   ],
+   "establishes": "All canonical books, not the Apocrypha, are to be read aloud in the common language, in order; all who can read are to read privately and have a Bible, and others to learn.",
+   "limit": "A rule of what ought to be done; it does not show how many could read or owned Bibles."
+  },
+  {
+   "id": "p3",
+   "label": "How a sermon is to be made and preached",
+   "ref": "Of the Preaching of the Word",
+   "lines": [
+    18411,
+    18610
+   ],
+   "anchor": {
+    "line": 18568,
+    "words": "Plainly, that the meanest may understand"
+   },
+   "speaker": "The Directory",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The preacher is to draw doctrine from a text, apply it to the hearers, and preach with diligence, plainly, faithfully, wisely, gravely and with love; the method is recommended, not imposed.",
+   "limit": "An ideal for ministers; not evidence of how sermons were in fact preached."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism: who, where, how and what it means",
+   "ref": "Of Baptism",
+   "lines": [
+    18673,
+    18830
+   ],
+   "anchor": {
+    "line": 18733,
+    "words": "that outward Baptism is not so necessary"
+   },
+   "speaker": "The Directory, with words for the minister",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C3.S7"
+   ],
+   "establishes": "Ministers baptise children of believers in public worship by pouring or sprinkling; baptism is a seal of the covenant, but an infant without it is not thereby in danger of damnation.",
+   "limit": "The teaching of this Reformed settlement on the children of church members; the statement about infants concerns those born within the Church."
+  },
+  {
+   "id": "p5",
+   "label": "The Lord's Supper",
+   "ref": "Of the Celebration of the Communion",
+   "lines": [
+    18834,
+    19000
+   ],
+   "anchor": {
+    "line": 18934,
+    "words": "that we may receive by faith"
+   },
+   "speaker": "The Directory, with words for the minister",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Communion is to be frequent; the ignorant and scandalous are barred; communicants sit about or at the table and receive by faith the body and blood of Christ.",
+   "limit": "How often is left to each congregation. Scotland added its own reading of the sitting and distribution in the Act.",
+   "read_with": "The Scottish Act's proviso (file lines 17881-17891)"
+  },
+  {
+   "id": "p6",
+   "label": "Visiting and praying with the sick",
+   "ref": "Concerning Visitation of the Sick",
+   "lines": [
+    19180,
+    19332
+   ],
+   "anchor": {
+    "line": 19203,
+    "words": "diseases come not by chance"
+   },
+   "speaker": "The Directory",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "The minister may teach that sickness comes by God's guiding hand, for correction or trial, examine and comfort the sufferer, guard against despair, and pray for recovery or a fearless death.",
+   "limit": "Pastoral counsel as prescribed; it gives one theological reading of illness and no record of how the sick received it."
+  },
+  {
+   "id": "p7",
+   "label": "Burial without ceremony",
+   "ref": "Concerning Burial of the Dead",
+   "lines": [
+    19335,
+    19366
+   ],
+   "anchor": {
+    "line": 19344,
+    "words": "are superstitious"
+   },
+   "speaker": "The Directory",
+   "questions": [
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "The body is to be buried without ceremony; praying, reading and singing at the grave are laid aside as not beneficial to the dead, though friends may meditate and confer suitably.",
+   "limit": "A prohibition aimed at older customs; its issue does not show that the customs stopped. Civil honours suited to the dead person's rank may continue."
+  },
+  {
+   "id": "p8",
+   "label": "Holy days and holy places",
+   "ref": "Appendix touching Days and Places for Public Worship",
+   "lines": [
+    19562,
+    19586
+   ],
+   "anchor": {
+    "line": 19569,
+    "words": "Festival days, vulgarly called Holy-days"
+   },
+   "speaker": "The Directory",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Only the Lord's Day is commanded to be kept holy; festival holy days are not to be continued; fasts and thanksgivings may be set for special occasions; no place is holy by consecration.",
+   "limit": "A short ruling of this settlement; it does not argue its case at length."
+  }
+ ]
+}

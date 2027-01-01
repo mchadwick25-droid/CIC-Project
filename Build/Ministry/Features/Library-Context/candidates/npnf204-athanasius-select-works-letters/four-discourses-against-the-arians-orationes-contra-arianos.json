@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/four-discourses-against-the-arians-orationes-contra-arianos",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Four Discourses against the Arians, under Athanasius's name",
+ "row_ids": [
+  "npnf204_athanasius--four-discourses-against-the-arians-orationes-contra-arianos",
+  "npnf204_athanasius--four-discourses-against-the-arians-orationes-contra-arianos-2"
+ ],
+ "work_lines": [
+  40856,
+  55951
+ ],
+ "in_brief": "A long Greek treatise under Athanasius's name, arguing from Scripture that the Son is eternal and truly God, against Arian teaching. It quotes Arius in order to attack him. The 1892 editor dates it about 356 to 360. Later held studies deny that the fourth part is his.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1892 edition gives all four Discourses to Athanasius. Bardy (1923) and Loofs (1924) say the fourth is not his.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 40876,
+     "words": "Athanasius upon the composition of a more comprehensive refutation"
+    },
+    {
+     "line": 40933,
+     "words": "writings of Athanasius from the"
+    },
+    {
+     "file": "paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt",
+     "line": 1329,
+     "words": "On peut regarder comme certain que"
+    },
+    {
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt",
+     "line": 7716,
+     "words": "merkung der gleichfalls mit Unrecht dem Athanasius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1892 editor dates them 356 to 360, with tolerable certainty but no conclusive proof. Bardy (1923) calls the date of the first three still debated, reporting proposals from soon after 337 to 356-360.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 40865,
+     "words": "Written Between 356"
+    },
+    {
+     "line": 40868,
+     "words": "There is no absolutely"
+    },
+    {
+     "line": 40905,
+     "words": "there is tolerable certainty as to the"
+    },
+    {
+     "file": "paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt",
+     "line": 22210,
+     "words": "La date des Discours contre les Ariens est encore discutée"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer says he writes at a request, to expose the Arian heresy so that those it has deceived may repent and others keep clear of it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41216,
+     "words": "on this account I have thought it necessary, at your request"
+    },
+    {
+     "line": 41219,
+     "words": "So while those who are far from it"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The editor judges that the treatise aimed to separate conservatives who really agreed with Athanasius from men whose convictions were Arian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 40907,
+     "words": "a decisive blow of the kind"
+    },
+    {
+     "line": 40908,
+     "words": "calculated to sever the abnormal alliance"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "This is a written doctrinal treatise in four parts, which the editor counts as one work. He says the traditional title Orations misleads, since they were never meant to be spoken.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40952,
+     "words": "apparently composed at different times"
+    },
+    {
+     "line": 40987,
+     "words": "The title ‘Orations’ is consecrated"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is polemic from one side. It calls the Arians Ario-maniacs, traces their teaching to the devil, and denies that they are Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41368,
+     "words": "Christians are Ario-maniacs"
+    },
+    {
+     "line": 41819,
+     "words": "from the devil came their mania"
+    },
+    {
+     "line": 41826,
+     "words": "as being Arians, they are not"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The original is Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41053,
+     "words": "The most convenient edition of the Greek text"
+    },
+    {
+     "line": 40990,
+     "words": "The original Greek term"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The English is Newman's 1844 translation, lightly revised by Robertson, who mainly changed substance to essence and separated two similar Greek words. The fourth Discourse was very carefully revised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41003,
+     "words": "The translation which follows is that of Cardinal"
+    },
+    {
+     "line": 41014,
+     "words": "These exceptions are (1) the substitution"
+    },
+    {
+     "line": 41016,
+     "words": "the most unfortunate, though not unconsidered"
+    },
+    {
+     "line": 920,
+     "words": "the translation of the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The footnotes are largely Newman's. The editor cut some minor theological notes and many quotations, and shortened those on Discourse IV. He left the other doctrinal notes unchanged, even where he thinks their views untenable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41026,
+     "words": "some theological"
+    },
+    {
+     "line": 41029,
+     "words": "reluctantly substituted for the extensive patristic quotations"
+    },
+    {
+     "line": 41031,
+     "words": "been very much curtailed"
+    },
+    {
+     "line": 41031,
+     "words": "all doctrinal notes"
+    },
+    {
+     "line": 41033,
+     "words": "maintain views which appear untenable"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Discourse I quotes and summarises Arius's Thalia in order to attack it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41457,
+     "words": "Now the commencement of Arius"
+    },
+    {
+     "line": 41481,
+     "words": "And the mockeries which he utters in it"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The 1892 editor counts the fourth Discourse in one work with the others, though its link is unclear and antiquity does not quote it with them. Loofs (1924) says it was wrongly attached.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 40956,
+     "words": "relation of the fourth Discourse to the others is by no means clear"
+    },
+    {
+     "line": 54498,
+     "words": "stands on a footing of its own"
+    },
+    {
+     "line": 54500,
+     "words": "part of the work of Ath. against the Arians"
+    },
+    {
+     "line": 40972,
+     "words": "fourth oration has always been associated with the others"
+    },
+    {
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt",
+     "line": 8923,
+     "words": "nicht, die handschriftlich als oratio IV"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Early citations, manuscripts and editions disagree on how many orations against the Arians there are, often because another letter against them was counted as the first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40975,
+     "words": "There is, however, some confusion in early"
+    },
+    {
+     "line": 40978,
+     "words": "confusion is due to the frequent practice"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor notes that these Discourses largely avoid the Nicene word homoousios, and accept like in essence as true so far as it goes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40891,
+     "words": "Athanasius pointedly avoids the famous"
+    },
+    {
+     "line": 40900,
+     "words": "not as fully adequate"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The quotations from Arius come inside Athanasius's attack, introduced as irreligious mockeries and mixed with his own reports and comments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41482,
+     "words": "repulsive and most irreligious"
+    },
+    {
+     "line": 41572,
+     "words": "These are portions of Arius"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Newman's note on Discourse III.43 says Athanasius there seems to impute ignorance to Christ as man, and that the church received a different view only after his day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52987,
+     "words": "However, this view of the sacred subject was received by the"
+    },
+    {
+     "line": 52989,
+     "words": "seem to impute ignorance to our"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The 1892 editor thinks the fourth Discourse is aimed at the system of Marcellus. Loofs (1924) reports that scholars of his day thought so too, though the text never names Marcellus.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 54519,
+     "words": "against Marcellus leaves little doubt"
+    },
+    {
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt",
+     "line": 8925,
+     "words": "Dem Verfasser war es, wie man jetzt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's introduction, lines 40860-41001, and Excursus C, lines 54478-54575"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Extracts from Arius's Thalia",
+   "ref": "Discourse I, §§5-6",
+   "lines": [
+    41457,
+    41573
+   ],
+   "anchor": {
+    "line": 41486,
+    "words": "The Son was not"
+   },
+   "speaker": "Athanasius, quoting and reporting Arius's Thalia",
+   "questions": [
+    "C2.S5",
+    "C1.S2"
+   ],
+   "establishes": "Arius is quoted and reported as teaching that God was not always Father, that the Son was made out of nothing, and that he is not very God.",
+   "limit": "Arius as presented by his opponent. Quoted words and Athanasius's summary and comment are mixed."
+  },
+  {
+   "id": "p2",
+   "label": "A new teaching, and one protected by power",
+   "ref": "Discourse I, §§8-10",
+   "lines": [
+    41633,
+    41827
+   ],
+   "anchor": {
+    "line": 41803,
+    "words": "and boast of patronage of friends and"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S2",
+    "C2.S5",
+    "C6.S5"
+   ],
+   "establishes": "He argues the Arian teaching is not from the fathers or Scripture, sets out his own confession of the Son, and charges that Arians rely on friends and on Constantius.",
+   "limit": "One side of the dispute. The Arian teaching, and the Arians' motives and backing, are given in an opponent's words."
+  },
+  {
+   "id": "p3",
+   "label": "Why the Son is named in baptism",
+   "ref": "Discourse II, §§41-42",
+   "lines": [
+    47979,
+    48095
+   ],
+   "anchor": {
+    "line": 48012,
+    "words": "mention holy Baptism"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C7.S1",
+    "C2.S3"
+   ],
+   "establishes": "He argues from baptism in the name of Father, Son and Spirit that the Son cannot be a creature. He calls Arian baptism empty, and says teaching and right faith come before baptism.",
+   "limit": "One bishop's argument in controversy. The passage also speaks harshly of Jews."
+  },
+  {
+   "id": "p4",
+   "label": "Why the one who saves must be truly God and truly human",
+   "ref": "Discourse II, §§68-70",
+   "lines": [
+    49616,
+    49772
+   ],
+   "anchor": {
+    "line": 49729,
+    "words": "For man had not"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S3",
+    "C1.S2"
+   ],
+   "establishes": "He argues that a creature could not have freed humanity from death and sin or joined it to God; the Son took flesh so that humanity might be deified.",
+   "limit": "His theological argument against the Arians. To the objection that God could simply have spoken, he answers with what was best for humanity, not what was possible for God."
+  },
+  {
+   "id": "p5",
+   "label": "The double account of the Saviour in Scripture",
+   "ref": "Discourse III, §§29-31",
+   "lines": [
+    52119,
+    52319
+   ],
+   "anchor": {
+    "line": 52119,
+    "words": "the scope and character of Holy"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C5.S2a",
+    "C5.S2c",
+    "C1.S2"
+   ],
+   "establishes": "He gives a rule for reading: Scripture tells of the Son as always God, and as made man from Mary; the Old Testament too testifies of him.",
+   "limit": "The rule he applies against Arian readings of particular texts. It is one reader's method, stated in controversy."
+  },
+  {
+   "id": "p6",
+   "label": "Did the Son not know the day?",
+   "ref": "Discourse III, §§42-43",
+   "lines": [
+    52888,
+    53027
+   ],
+   "anchor": {
+    "line": 52949,
+    "words": "that He made this as those other declarations as man"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Answering Arian use of Mark 13:32, he holds that the Son knows the day as Word and spoke of not knowing it as man.",
+   "limit": "One writer's answer to opponents, within that controversy. Newman's note says the later church held a different view of Christ's human knowledge."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"file":"rees-thomas_history-of-protestant-nonconformity-in-wales_2nd-ed1883.txt","sha256":"4a14f1e2f4bf9f4c45d1d4c8287a9bcb1d1c1c7737b30b0462e69f11cd2a36a4","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":210338,"covered":0.85,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":22391,"ok":true}},"contents_lines":[[305,347],[314,351],[499,521],[5472,5490],[6789,6898],[13680,13689],[14077,14133],[14361,14425],[16011,16031],[16035,16053],[17072,17121],[19167,19184],[23331,23345],[23347,23361],[23363,23371],[23373,23387],[23389,23435],[23439,23643],[23645,23759],[23809,23875]]},"sections":[
+["contents",1,"CONTENTS.",297,297,1,1,"4a756ca07e94"],
+["introduction",1,"INTRODUCTION.",300,1959,12963,1,"28b4a1289269"],
+["chapter1",1,"CHAPTER I. / FROM THE RISE OF NONCONFORMITY TO THE COMMENCEMENT / OF THE CIVIL WARS, A.D. 1633 1642.",1962,3393,11582,0,"1f63726f5645"],
+["chapter2",1,"CHAPTER II. / FROM THE COMMENCEMENT OF THE CIVIL WARS TO THE ACT",3396,6149,22391,0,"a811e4b9449f"],
+["chapter3",1,"CHAPTER III. / FROM THE ACT OF UNIFORMITY TO THE REVOLUTION,",6152,12734,45726,0,"d574b0435385"],
+["chapter4",1,"CHAPTER IV. / FROM THE REVOLUTION TO THE RISE OF CALVINISTIC / METHODISM, A.D. l688 — 1735-",12737,16675,24873,0,"466fd71dd233"],
+["chapter5",1,"CHAPTER V. / FROM THE RISE OF CALVINISTIC METHODISM TO THE CLOSE / OF THE EIGHTEENTH CENTURY, A.D. 1735-1800.",16678,21754,41544,0,"7b1604becfc7"],
+["chapter6",1,"CHAPTER VI. / FROM A.D. l8oi TO l86l.",21757,24021,13048,0,"2ba093d33902"],
+["chapter7",1,"CHAPTER VII. / FROM A.D. l86l TO A.D. 1882.",24024,26435,14002,0,"62978d746b5c"],
+["chapter8",1,"CHAPTER VIII. / HISTORICAL SKETCH OF THE COLLEGES OF THE WELSH NON- / CONFORMISTS, FROM A.D. 1662 TO THE PRESENT TIME.",26438,27173,5527,0,"9bd3aefe3201"],
+["appendix",1,"APPENDIX.",27176,27823,3439,1,"6f85faa5ea8a"],
+["index",1,"INDEX.",27826,31044,13713,1,"86add149fef5"]
+]}

@@ -1,0 +1,22 @@
+{"file":"international-missionary-council_jerusalem-meeting-1928-v1_1928.txt","sha256":"b4a89834bb9a8be67bb7ac1db2c649a9f87f7bc7c49129684f286b0de7eb7a4b","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":152993,"covered":0.962,"families":{"part":{"n":4,"missing":0,"resets":0,"quality":0.85,"clean":1.0,"median_words":26258,"ok":true},"chapter":{"n":13,"missing":0,"resets":0,"quality":0.97,"clean":1.0,"median_words":12399,"ok":true}},"contents_lines":[[580,889],[581,892],[687,778],[7423,7484],[9642,13516],[9825,10577],[11038,11366],[12508,12568],[13624,15392],[13821,13950],[14025,14047],[15815,16510],[16148,16176],[16295,16330],[17605,17618],[17674,17694],[17722,17823],[18512,18955]]},"sections":[
+["preface",1,"PREFACE",479,572,700,1,"c2699ed1ac3d"],
+["contents",1,"TABLE OF CONTENTS",575,903,1283,1,"5109d6c2774b"],
+["part1",1,"Part One / PRELIMINARY PAPERS",906,13574,97389,0,"54791a7fcf67"],
+["part1/chapter1",2,"CHAPTER I / CHRISTIANITY AND HINDUISM",947,2791,15180,0,"dd8d8c7f892d"],
+["part1/chapter2",2,"CHAPTER II / CHRISTIANITY AND CONFUCIANISM",2794,3814,8125,0,"450eeec299c0"],
+["part1/chapter3",2,"CHAPTER III / RELIGIOUS VALUES IN CONFUCIANISM?",3817,5233,9752,0,"9eec09db4951"],
+["part1/chapter4",2,"CHAPTER IV / CHRISTIANITY AND BUDDHISM",5236,7812,19471,0,"5b3abee32f61"],
+["part1/chapter5",2,"CHAPTER V / CHRISTIANITY AND NORTHERN / BUDDHISM",7815,9631,14620,0,"6a62b99d3c20"],
+["part1/chapter6",2,"CHAPTER VI / CHRISTIANITY AND ISLAM?",9634,11492,13798,0,"c407f9383fe2"],
+["part1/chapter7",2,"CHAPTER VII / SECULAR CIVILIZATION AND THE / CHRISTIAN TASK",11495,13574,16204,0,"54d37706d0b2"],
+["part2",1,"Part Two / THE COUNCIL'S DISCUSSION",13577,17262,26258,0,"a57466e7c27a"],
+["part2/chapter8",2,"CHAPTER VIII / THE COUNCIL’S DISCUSSION",13621,15551,15128,0,"9379ce77be6c"],
+["part2/chapter9",2,"CHAPTER IX / REPORTS OF THE SECTIONAL MEETINGS",15554,17262,10941,0,"48eefbf8b6f3"],
+["part3",1,"Part Three / SUPPLEMENTARY PAPERS",17265,19907,18585,0,"61afc13d0fdb"],
+["part3/chapter10",2,"CHAPTER X / WHAT IS THE VALUE OF THE RELIGIOUS / VALUES OF THE NON-CHRISTIAN / RELIGIONS?",17286,18498,8060,0,"e5d4af9fdb42"],
+["part3/chapter11",2,"CHAPTER XI / A STATEMENT OF THE CASE FOR / EVANGELIZATION",18501,19158,5328,0,"0fc5376b8720"],
+["part3/chapter12",2,"CHAPTER XII / WHE VB VANGELISTIC, DUTY. OF / CHRISTIANITY",19161,19907,5137,0,"5e40b96b1259"],
+["part4",1,"Part Four / THE COUNCIL'S STATEMENT",19910,20571,4955,0,"b84e563fb85a"],
+["part4/chapter13",2,"CHAPTER XIII / THE CHRISTIAN MESSAGE",19925,20571,4894,0,"de89c1493eda"],
+["index",1,"INDEX",20574,21925,3206,1,"dfad979be4f1"]
+]}

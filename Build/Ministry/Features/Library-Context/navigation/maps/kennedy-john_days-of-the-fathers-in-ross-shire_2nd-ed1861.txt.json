@@ -1,0 +1,11 @@
+{"file":"kennedy-john_days-of-the-fathers-in-ross-shire_2nd-ed1861.txt","sha256":"f2e4077a42fd8664cda44a51ceafc53d11fd0fc5f054ebcd7ceab446b3dcdf90","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":76802,"covered":0.951,"families":{"chapter":{"n":8,"missing":0,"resets":1,"quality":0.9,"clean":0.88,"median_words":9111,"ok":true}},"contents_lines":[[703,786],[705,732],[747,777]]},"sections":[
+["contents",1,"CONTENTS.",686,786,471,1,"abe62d41d2ca"],
+["chapter1",1,"CHAPTEE I.",790,1364,4289,0,"d8177bafe591"],
+["chapter2",1,"CHAPTER IL / THE MINISTERS OF BOSS-SHIRE.",1368,3571,17372,0,"bd821656b021"],
+["chapter3",1,"CHAPTEE III. / \" THE men\" of ROSS-SHIRE.",3575,4848,9951,0,"c4f7e5d1670a"],
+["chapter4",1,"CHAPTEE IV. / THE RELIGION OF BOSS-SHIRE.",4852,6362,11978,0,"8b208140581f"],
+["chapter1~2",1,"CHAPTEE I.",6366,6878,4042,0,"d24525fef6d3"],
+["chapter2~2",1,"CHAPTER II.",6882,7702,6512,0,"0648718e9860"],
+["chapter3~2",1,"CHAPTEK III.",7706,8855,9111,0,"79c39769f41f"],
+["chapter4~2",1,"CHAPTER IV.",8859,10188,9806,0,"5319a4c11c42"]
+]}

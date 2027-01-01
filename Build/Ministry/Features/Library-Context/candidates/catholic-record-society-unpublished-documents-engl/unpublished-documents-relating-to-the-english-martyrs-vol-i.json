@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "catholic-record-society-unpublished-documents-engl/unpublished-documents-relating-to-the-english-martyrs-vol-i",
+ "file": "catholic-record-society_unpublished-documents-english-martyrs-v1_pollen1908.txt",
+ "title": "Unpublished Documents on the English Martyrs, Vol. I: the pieces written by Catholics",
+ "row_ids": [
+  "catholic-record-society_unpublished-documents-english-martyrs-v1_pollen1908--catholic-writers-documents"
+ ],
+ "work_lines": [
+  190,
+  33530
+ ],
+ "in_brief": "Letters, petitions, death accounts and Welsh carols by English and Welsh Catholics under persecution, printed in 1908 by John Hungerford Pollen, a Jesuit. They stand among government papers in the same volume, so check each document's heading to see who is speaking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Pollen says Father John Morris, a Jesuit, began the collection while postulator for the English Martyrs' beatification. Pollen succeeded him in that office and added transcripts from many libraries and archives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "was  begun  by  the  late  Father  John  Morris"
+    },
+    {
+     "line": 197,
+     "words": "Having  succeeded  him  in  that  office"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Catholic pieces have many writers, among them a student writing home, a widowed mother petitioning, a priest awaiting trial, a Welsh carol-writer and unnamed narrators.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7625,
+     "words": "Robert   Debdall."
+    },
+    {
+     "line": 8969,
+     "words": "Suppliant  Agnes  Carter  widowe"
+    },
+    {
+     "line": 26262,
+     "words": "His  letter  to  the  prisoners"
+    },
+    {
+     "line": 12512,
+     "words": "Richard  White  sang  it."
+    },
+    {
+     "line": 10144,
+     "words": "was  present  at  his  martyrdome,  but  he  is  not  named."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title says 1584 to 1603, but Catholic pieces reach further: White's carols are headed 1577 to 1584, and Pollen dates Norton's letter to 1626, taking its written year, 1616, for a slip.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Vol. I, 1584-1603"
+    },
+    {
+     "line": 12283,
+     "words": "1577  to  1584"
+    },
+    {
+     "line": 33200,
+     "words": "The  letter  bears  the  written  date  1616"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is a volume privately printed for the Catholic Record Society in 1908. Pollen's introduction is dated Lent 1908.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "PRIVATELY  PRINTED  FOR  THE  SOCIETY"
+    },
+    {
+     "line": 357,
+     "words": "J.  H.  Pollen,  S.J."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Pollen says the research aimed to fill gaps between pieces already known, so the printed groups of documents can seem disconnected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "For  the  object  of  these  researches  being  to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "This is a documentary collection, not a history. Its Catholic pieces include family letters, a petition, an examination recalled by the prisoner, accounts of executions and carols.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7599,
+     "words": "ryght  welbeloved  parents,"
+    },
+    {
+     "line": 8968,
+     "words": "In  moste  lamentable  wise  beseecheth  your  Honour"
+    },
+    {
+     "line": 10146,
+     "words": "The  examination  of  Mr  G.  Haddock"
+    },
+    {
+     "line": 11305,
+     "words": "The  Conuersion  Apprehension  and  Martyrdom"
+    },
+    {
+     "line": 12368,
+     "words": "Carol   I.  [The  Church  of  God  is  One.]"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Readers differ from piece to piece: parents at home, the Queen's Secretary Walsingham, fellow prisoners, and in an open letter the Queen herself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7599,
+     "words": "ryght  welbeloved  parents,"
+    },
+    {
+     "line": 8947,
+     "words": "AGNES   CARTER  TO   SIR  FRANCIS  WALSINGHAM"
+    },
+    {
+     "line": 26262,
+     "words": "His  letter  to  the  prisoners"
+    },
+    {
+     "line": 32462,
+     "words": "AN   OPEN   LETTER   TO  THE    QUEEN"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The death accounts are written by sympathisers. The account of James Bell calls Protestants heretics, his judges persecutors and his death martyrdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11348,
+     "words": "abominable  deuises  of  Heretikes"
+    },
+    {
+     "line": 11443,
+     "words": "common  practisse  of  the  persecutors"
+    },
+    {
+     "line": 11305,
+     "words": "The  Conuersion  Apprehension  and  Martyrdom"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The Catholic pieces are in several languages: English in old spelling, Latin such as Haydock's 1581 letter, a Spanish account of Boste's death, and White's Welsh carols with J. Hobson Matthews's English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7791,
+     "words": "Jam  tandem  non"
+    },
+    {
+     "line": 26432,
+     "words": "Relacion  de  algunas  particularidades"
+    },
+    {
+     "line": 12356,
+     "words": "translation  has  been  intentionally  kept  as  literal  as  possible."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Several texts survive as copies. The account of Haydock's death comes through a copy in Father Grene's collection, taken from one sent to Southwell in Rome by a friend it does not name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10133,
+     "words": "Collectanea  M."
+    },
+    {
+     "line": 10140,
+     "words": "The  following  relation  is  copyed  verbatim"
+    },
+    {
+     "line": 10144,
+     "words": "was  present  at  his  martyrdome,  but  he  is  not  named."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Pollen does not know who wrote the account of William Freeman's death, but judges from the manuscript that it is the author's own copy, by someone who knew Freeman well.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30287,
+     "words": "therefore  the  author's  copy.  His  name  we  do  not  know"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The open letter to the Queen gives no writer's name. Pollen thinks it not improbable that Thurstan Hunt, on whom it was seized, wrote it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 32534,
+     "words": "The  corrections  appear  to  be  not  those  of  a  copyist"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Pollen warns that White's poem exulting over the Prince of Orange's assassination lacks forbearance and good feeling. These carols include fierce polemic as well as devotion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12340,
+     "words": "is  plainly  wanting  both  in  forbearance  and  in  good  feeling."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The volume also prints official and spy material. A passage from it is not Catholic testimony unless its own heading and text show a Catholic writer.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 336,
+     "words": "reckoned  worthy  of  a  place  by  the  side  of  the  first  hand"
+    },
+    {
+     "line": 323,
+     "words": "field  of  spy  information."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "White's Carols I to V are printed from a Welsh manuscript dated 1670, copied by William Pugh, a Catholic priest and monk. That is long after the 1577 to 1584 of the heading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12359,
+     "words": "Carols  I  to  V  are  from  the  Llanover  MSS.,  dated  1670"
+    },
+    {
+     "line": 12283,
+     "words": "1577  to  1584"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A student writes home with tokens for the family",
+   "ref": "No. I, Dibdale to his parents, 4 June 1580",
+   "lines": [
+    7562,
+    7628
+   ],
+   "anchor": {
+    "line": 7608,
+    "words": "vnto  you  sertaine  tokens"
+   },
+   "speaker": "Robert Dibdale, writing from Rheims to his parents",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "A student abroad asks his parents' blessing, commends his friend Cottam, and sends a crucifix, medal, beads and coins to named family members.",
+   "limit": "One young man's family letter. Pollen thinks it evident that the bearer's packet, this letter with it, fell into the government's hands."
+  },
+  {
+   "id": "p2",
+   "label": "A widowed mother petitions for her imprisoned son",
+   "ref": "No. XIII, Agnes Carter to Walsingham, undated",
+   "lines": [
+    8947,
+    8995
+   ],
+   "anchor": {
+    "line": 8969,
+    "words": "Suppliant  Agnes  Carter  widowe"
+   },
+   "speaker": "Agnes Carter, widow, petitioning Sir Francis Walsingham",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "A mother says her son's seized goods were withheld, his late wife fell sick and into debt, and close restraint bars him from earning a living.",
+   "limit": "One family's petition, worded to win favour from an official. The date, about midsummer 1583, is Pollen's conjecture."
+  },
+  {
+   "id": "p3",
+   "label": "A young priest's own account of his questioning",
+   "ref": "No. XXII, Haydock's examination",
+   "lines": [
+    10146,
+    10320
+   ],
+   "anchor": {
+    "line": 10153,
+    "words": "What  are  you  ?"
+   },
+   "speaker": "George Haydock, reporting the commissioners' questions and his answers in a letter",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Commissioners pressed Haydock about his travels, studies, priesthood, other priests, books and feared invasion. He also says money was taken from him.",
+   "limit": "Haydock's own report to a fellow prisoner, copied later with passages supplied from Latin. Not an official record."
+  },
+  {
+   "id": "p4",
+   "label": "Five priests executed at Tyburn, by a bystander",
+   "ref": "No. XXII, the martyrdom of Haydock and companions",
+   "lines": [
+    10322,
+    10482
+   ],
+   "anchor": {
+    "line": 10474,
+    "words": "What  I  have  putt  downe  I  hard  myself"
+   },
+   "speaker": "Unnamed friend of Haydock who says he stood under the gibbet",
+   "questions": [
+    "C9.S1",
+    "C9.S4"
+   ],
+   "establishes": "The writer reports the trial, scaffold exchanges and deaths. Priests deny treason and several affirm Elizabeth as queen; Hemerford would side with the Pope against her for restoring Catholicism.",
+   "limit": "A sympathiser's eyewitness account; speeches are as he recalled them, and he says Hemerford's is partly given only in substance. Not all officials appear alike: one sheriff protests at the cruelty."
+  },
+  {
+   "id": "p5",
+   "label": "An old priest returns, is tried and dies",
+   "ref": "No. XXVII, the martyrdom of James Bell, 1584",
+   "lines": [
+    11303,
+    11557
+   ],
+   "anchor": {
+    "line": 11364,
+    "words": "same  day  he  was  reconciled"
+   },
+   "speaker": "Unnamed Catholic narrator, quoting Bell and the judges",
+   "questions": [
+    "C4.S4",
+    "C7.S5",
+    "C6.S2",
+    "C9.S2"
+   ],
+   "establishes": "After some twenty years ministering in the English service, Bell is reconciled through a gentlewoman and a priest, does penance, teaches Catholics, affirms the Pope's authority, and dies.",
+   "limit": "A martyr narrative shaped to edify; courtroom words are as Catholics reported them. The text joins two manuscripts, and Pollen thinks all versions descend from an older Latin one."
+  },
+  {
+   "id": "p6",
+   "label": "A Welsh carol on the one Church",
+   "ref": "No. XXX, Carol I of Richard White",
+   "lines": [
+    12368,
+    12512
+   ],
+   "anchor": {
+    "line": 12401,
+    "words": "Who  placed  her  upon  Saint  Peter"
+   },
+   "speaker": "Richard White (Gwynne), Welsh Catholic layman, in carol form",
+   "questions": [
+    "C6.S4",
+    "C6.S2",
+    "C13.S5"
+   ],
+   "establishes": "White sings of one Church and one faith placed by Christ on Saint Peter, praises relics and miracles, and attacks Luther's new doctrine.",
+   "limit": "Read in Matthews's literal English beside the Welsh, in a damaged two-column scan. The Welsh comes from a copy dated 1670. Polemical verse by one layman."
+  },
+  {
+   "id": "p7",
+   "label": "A priest awaiting trial encourages Catholic prisoners",
+   "ref": "No. LXXXIX, Ingram to fellow prisoners, July 1594",
+   "lines": [
+    26249,
+    26420
+   ],
+   "anchor": {
+    "line": 26338,
+    "words": "the  blood  of  martyrs,  is  the  seed  of  the  Church"
+   },
+   "speaker": "John Ingram, priest, writing while awaiting trial",
+   "questions": [
+    "C9.S2",
+    "C4.S7"
+   ],
+   "establishes": "Ingram urges perseverance, says he named no one under torture, expects death, calls martyrs' blood the Church's seed, and sends indulgenced grains to fellow prisoners.",
+   "limit": "One prisoner's letter, printed as two letters; Pollen says the handwriting of the first is not Ingram's. His denial is his own claim."
+  },
+  {
+   "id": "p8",
+   "label": "A hidden priest's work, arrest and questioning",
+   "ref": "No. XCVIII, the martyrdom of William Freeman",
+   "lines": [
+    30394,
+    30610
+   ],
+   "anchor": {
+    "line": 30406,
+    "words": "travailinge  ordinarily  on  foote"
+   },
+   "speaker": "Unnamed acquaintance of Freeman, narrating",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Freeman travels on foot to comfort poorer people, takes service with a gentlewoman, is caught during a house search, admits being Catholic but denies being a priest.",
+   "limit": "A sympathiser's account, with providential readings and dreams. It also alleges that Combes, the justice, wanted the imprisoned widow's land, a charge made from one side."
+  }
+ ]
+}

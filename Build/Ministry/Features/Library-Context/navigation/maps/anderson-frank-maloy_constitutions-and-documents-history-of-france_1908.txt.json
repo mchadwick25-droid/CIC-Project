@@ -1,0 +1,17 @@
+{"file":"anderson-frank-maloy_constitutions-and-documents-history-of-france_1908.txt","sha256":"6bf55e2b6a5d04126e06d3a74517c20744418725178da2eec2ad48beaad7eab0","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["section",3,3,5929]],"evidence":{"words":254014,"covered":0.865,"families":{"section":{"n":12,"missing":1,"resets":2,"quality":0.73,"clean":1.0,"median_words":888,"ok":true}},"contents_lines":[[339,532],[364,375],[441,459],[524,578],[567,603],[640,707],[738,1224],[764,802],[891,909],[1727,1832],[1849,1886],[1909,1929],[1964,1999],[2013,2034],[2158,2317],[2406,2892],[2545,2562],[2617,2637],[2847,2871],[2918,2974]]},"sections":[
+["preface",1,"PREFACE",162,467,2130,1,"444786fcd369"],
+["contents",1,"CONTENTS",470,5106,28040,1,"a1fb8a1b4114"],
+["section1",1,"Section I. Number of the representatives.—Basis of rep-",5108,5141,196,0,"99cd70eb0b39"],
+["section2",1,"Section II. Primary assemblies.—Selection of the electors.",5144,5234,604,0,"3495f6af2bc8"],
+["section3",1,"Section III. Electoral assemblies.—Selection of represent-",5237,5292,328,0,"6a1170bb75bb"],
+["section4",1,"Section IV. Meeting and government of the primary elec-",5295,5351,382,0,"ae5012df9199"],
+["section5",1,"Section V. Meeting of the representatives in National",5354,5796,2893,0,"38f2a5349c33"],
+["section1~2",1,"Section I. Powers and functions of the National Legisla-",5799,5926,779,0,"45145cc96ad1"],
+["section2~2",1,"Section II. Holding of the meetings and the form of de-",5929,6082,888,0,"68bd66cf78bd"],
+["section4~2",1,"Section IV. Relations of the Legislative Body with the",6085,9466,22415,4,"05cc353cc3e1"],
+["section1~3",1,"Section 1. Concerning the expenses of the religious or-",9469,12601,18212,4,"70229c67207d"],
+["section2~3",1,"Section II. Execution of the laws.",12603,12787,1337,0,"f06746e7bc47"],
+["section3~2",1,"Section III. Competence of the constituted authorities.",12790,12972,1226,0,"18d8ec6be8a6"],
+["section4~3",1,"Section IV. Reorganization and purification of the con-",12975,40887,170447,4,"89c6cdef3032"],
+["index",1,"INDEX",40890,42394,3959,1,"c8a49b64c382"]
+]}

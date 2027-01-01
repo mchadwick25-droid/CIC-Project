@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/the-chaplet-de-corona",
+ "file": "anf03_tertullian.xml",
+ "title": "The Chaplet (De Corona)",
+ "row_ids": [
+  "anf03_tertullian--the-chaplet-de-corona"
+ ],
+ "work_lines": [
+  7674,
+  8628
+ ],
+ "in_brief": "A treatise printed as Tertullian's, prompted by a Christian soldier who refused to wear a laurel crown. It argues that Christians should not wear crowns, defends unwritten custom, lists Christian practices, and questions whether believers may serve as soldiers at all.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints The Chaplet among Tertullian's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7680,
+     "words": "The Chaplet, or De Corona."
+    },
+    {
+     "line": 412,
+     "words": "works of the great founder of Latin Christianity"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A bracketed note says Kaye, apparently following Neander, assigns the treatise to 204, and links the bounty to victories over the Parthians under Severus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7680,
+     "words": "[Kaye, apparently"
+    },
+    {
+     "line": 7683,
+     "words": "that dispensed in honour of the victories"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "A bounty from the emperors was being given out in camp when one Christian soldier came bareheaded, holding his crown, and was sent to the prefects and to prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7689,
+     "words": "thus: while the bounty of our most excellent emperors"
+    },
+    {
+     "line": 7704,
+     "words": "I am a Christian. O soldier!"
+    },
+    {
+     "line": 7718,
+     "words": "he awaits in prison"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Others murmured that the soldier was rash and had endangered a long peace. The writer takes up their question of where crowns are forbidden.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7735,
+     "words": "So they murmur that a peace"
+    },
+    {
+     "line": 7742,
+     "words": "where are we forbidden to be crowned"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is written to instruct inquirers who are ignorant but anxious, and to refute those who defend crowning, especially laurel-crowned Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7744,
+     "words": "So that, on the one hand, the inquirers"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a controversial treatise on one disputed practice, arguing from custom and tradition, nature, pagan writings, scripture and Christian discipline.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7806,
+     "words": "And how long shall we draw the saw"
+    },
+    {
+     "line": 7919,
+     "words": "when also nature, which is the first rule"
+    },
+    {
+     "line": 8014,
+     "words": "to turn to heathen literature"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer says those who fault the soldier have rejected the prophecies of the Holy Spirit and are also preparing to refuse martyrdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7727,
+     "words": "have rejected the prophecies of the Holy"
+    },
+    {
+     "line": 7734,
+     "words": "they are also purposing the refusal of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Editors read the appeal to prophecy as Montanist and set it against Gibbon's view that he was still orthodox; an elucidation says he had not yet left Catholic communion.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7728,
+     "words": "[Gibbon will have it"
+    },
+    {
+     "line": 7731,
+     "words": "seems to justify the decision of critics against"
+    },
+    {
+     "line": 8608,
+     "words": "Tertullian touched with Montanism, but not"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "What is held is English. A translator's note discusses the Latin words of chapter eleven, which shows the work translated from Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8297,
+     "words": "substituting ex militia for the"
+    },
+    {
+     "line": 8302,
+     "words": "are a genuine part of the text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers volume 3 text, with translator's notes and bracketed editorial notes, followed by two elucidations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 376,
+     "words": "ANTE-NICENE FATHERS"
+    },
+    {
+     "line": 8567,
+     "words": "Elucidations."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "For the pagan history of crowns the writer draws on others, and points readers to a book on crowns by Claudius Saturninus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8050,
+     "words": "Claudius Saturninus, a writer of"
+    },
+    {
+     "line": 8014,
+     "words": "to turn to heathen literature"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The writer says he has already dealt with the subject of the shows in a work in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7989,
+     "words": "all been changed by the devil"
+    },
+    {
+     "line": 7991,
+     "words": "in a work in Greek"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The first elucidation is announced as a slight metaphrase of the usages passage. It reshapes the wording, so quote chapter three, not the elucidation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8574,
+     "words": "A slight metaphrase will bring"
+    },
+    {
+     "line": 8582,
+     "words": "It was heretofore tolerated in some places"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "To defend unwritten custom, it lists Christian practices around baptism, the Eucharist, the dead, the Lord's day and the sign on the forehead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7816,
+     "words": "we maintain on the ground of tradition alone"
+    },
+    {
+     "line": 7848,
+     "words": "If, for these and other such rules"
+    },
+    {
+     "line": 7843,
+     "words": "daily life, we trace upon the forehead"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The volume's introduction shows both Neander and Kaye placing the treatise among Tertullian's Montanist writings, Kaye as certainly so.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1080,
+     "words": "25. De Cor. Mil."
+    },
+    {
+     "line": 1135,
+     "words": "20. De Corona Militis."
+    },
+    {
+     "line": 1108,
+     "words": "II. Montanist (certainly)."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The translator rejects Gibbon's claim that chapter eleven advises Christian soldiers to desert. He says the wording that suggests desertion comes from a proposed change to the Latin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8299,
+     "words": "the sentence acquires a meaning such that desertion"
+    },
+    {
+     "line": 8302,
+     "words": "There is no good"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work, its notes and elucidations, lines 7674-8628"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the work and its notes, lines 7674-8628, and the volume's preface and introductory note, lines 406-1433"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The soldier who would not wear the crown",
+   "ref": "Chapter I",
+   "lines": [
+    7687,
+    7751
+   ],
+   "anchor": {
+    "line": 7694,
+    "words": "One of them, more a soldier of God"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C9.S4"
+   ],
+   "establishes": "A soldier who declined the laurel crown said he was a Christian and was held in prison. Some blamed him for endangering the Christians' long peace.",
+   "limit": "The writer's account of one incident, told to praise the soldier. He says other soldier brethren wore the crown."
+  },
+  {
+   "id": "p2",
+   "label": "Practices kept by tradition without written command",
+   "ref": "Chapters III-IV",
+   "lines": [
+    7805,
+    7913
+   ],
+   "anchor": {
+    "line": 7820,
+    "words": "When we are going to enter the water"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C3.S5",
+    "C6.S4",
+    "C7.S6",
+    "C7.S8",
+    "C5.S1d"
+   ],
+   "establishes": "He lists triple immersion, the Eucharist before daybreak, offerings for the dead, no kneeling on the Lord's day and the sign of the cross, as kept without written command.",
+   "limit": "One African writer's report of practices known to him, listed to support custom. It does not show all churches did the same."
+  },
+  {
+   "id": "p3",
+   "label": "What may be shared with pagans",
+   "ref": "Chapter VIII",
+   "lines": [
+    8076,
+    8124
+   ],
+   "anchor": {
+    "line": 8114,
+    "words": "those things only are proper to be used"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He grants that Christians use many things pagans credit to their gods, and allows what meets human need and gives honest help and comfort.",
+   "limit": "His rule drawn up to exclude crowns. It is one writer's test, not a church ruling."
+  },
+  {
+   "id": "p4",
+   "label": "May a Christian be a soldier at all?",
+   "ref": "Chapter XI",
+   "lines": [
+    8250,
+    8343
+   ],
+   "anchor": {
+    "line": 8252,
+    "words": "whether warfare is proper at all"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S4",
+    "C10.S7",
+    "C9.S2"
+   ],
+   "establishes": "He argues against military life for believers, says converts already serving should leave, as many have, or else face evasions or martyrdom, then returns to the crown.",
+   "limit": "A strong argument by one writer. The passage itself shows Christians were serving as soldiers. The translator disputes Gibbon's reading of it as advice to desert."
+  },
+  {
+   "id": "p5",
+   "label": "Citizens of heaven among civic and family crowns",
+   "ref": "Chapter XIII",
+   "lines": [
+    8399,
+    8476
+   ],
+   "anchor": {
+    "line": 8424,
+    "words": "you are a foreigner in this world"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S4",
+    "C12.S6"
+   ],
+   "establishes": "He says Christians' offices and assembly are Christ's, rejects marriage with pagans because of its idolatrous rites, and calls Christians foreigners who do not share the world's joys.",
+   "limit": "Exhortation setting out what he thinks believers should do, not a record of what they did."
+  },
+  {
+   "id": "p6",
+   "label": "The soldier of Mithras and the crown",
+   "ref": "Chapter XV",
+   "lines": [
+    8527,
+    8563
+   ],
+   "anchor": {
+    "line": 8551,
+    "words": "some soldier of Mithras"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He shames Christians with a Mithraic initiate who refuses a crown, saying Mithras is his crown, and calls this the devil's imitation of God's things.",
+   "limit": "A hostile Christian's report of another religion's rite, used to rebuke Christians."
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/on-the-good-of-widowhood",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "On the Good of Widowhood",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--on-the-good-of-widowhood"
+ ],
+ "work_lines": [
+  35764,
+  36975
+ ],
+ "in_brief": "A letter from Augustine to the widow Juliana, written at her request but meant for others too. It holds widowed continence better than marriage, without condemning second or later marriages. It then urges her to persevere, pray and credit God's grace for her resolve.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter opens in the name of Augustine, bishop and servant of Christ, writing to Juliana, a religious woman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35801,
+     "words": "Augustin the Bishop, servant of Christ, and of the servants of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The introductory note says the Retractations omit it, probably as a letter, that Possidius counts it as one, and that its references to his other works mark it as Augustine's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35777,
+     "words": "probably because it is a letter, and as"
+    },
+    {
+     "line": 35778,
+     "words": "such it is reckoned by Possidius"
+    },
+    {
+     "line": 35779,
+     "words": "by its references to his other works"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The introductory note dates it by the recent consecration of Juliana's daughter Demetrias, which it places in 413.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 35781,
+     "words": "marked by the recent consecration of Demetrias"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine writes because Juliana pressed him in person to write on holy widowhood, then often demanded by letter that he keep his promise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35809,
+     "words": "forasmuch as, when I was present, you laded me with entreaty"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to Juliana, but Augustine says it was not written for her alone and asks her to lend it so that others may profit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35816,
+     "words": "this letter, although it be addressed to you, was not to"
+    },
+    {
+     "line": 35821,
+     "words": "grieve not either to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a letter that Augustine also calls a little work, with two announced parts: teaching on widowhood, then exhortation to persevere in it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36490,
+     "words": "necessary matters, and had undertaken to follow them out; one which"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "An editor's footnote identifies the virgin daughter as Demetrias, her mother as Juliana and her grandmother as Proba Faltonia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36427,
+     "words": "whose grandmother was Proba Faltonia"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Augustine ranks continence above marriage, and holy virginity above widowed continence, yet refuses to condemn any true marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36474,
+     "words": "continence before marriage, but holy virginity even before widowed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Augustine says he will teach nothing beyond expounding the words of the Apostle Paul, above all what Paul told the unmarried and widows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35838,
+     "words": "save to expound to you the words of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He refers to his books On the Good of Marriage and On Holy Virginity, and to one against Faustus the Manichee.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36478,
+     "words": "said in a Book concerning the Good of Marriage"
+    },
+    {
+     "line": 36480,
+     "words": "against Faustus the Manichee"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He tells Juliana to credit her love of continence to God's gift, and warns against talk, hostile to Christ's grace, that free will alone, without God's help, can keep God's commands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36496,
+     "words": "soever love of pious continence you feel to be in you, you ascribe"
+    },
+    {
+     "line": 36545,
+     "words": "hostile to the grace of Christ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The note, abridged from the Benedictine edition, reports an objection: a Carthage council of 398 excommunicated consecrated widows who remarried, while this work defends such marriages as valid. It finds the two not wholly irreconcilable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35786,
+     "words": "its disagreement with the fourth Council of Carthage"
+    },
+    {
+     "line": 35791,
+     "words": "are not wholly irreconcileable"
+    },
+    {
+     "line": 35795,
+     "words": "Abridged from the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work bears the Latin title De Bono Viduitatis and is given here in English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35770,
+     "words": "De Bono Viduitatis"
+    },
+    {
+     "line": 35772,
+     "words": "Translated by Rev. C. L. Cornish"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is C. L. Cornish's translation, printed in the third volume of the Nicene and Post-Nicene Fathers; the volume's 1887 preface says its moral treatises were first translated for the Oxford Library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35772,
+     "words": "Translated by Rev. C. L. Cornish"
+    },
+    {
+     "line": 513,
+     "words": "for the Oxford Library of the Fathers"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The introductory note suggests that the warning for which Juliana later thanked him, in his letter 188, may be his warning against Pelagianism.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 35783,
+     "words": "that against Pelagianism"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Augustine says he had written to Juliana's aged mother a letter on prayer, which a note identifies as Letter 150 to Proba, and points her daughter to his book on Holy Virginity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36956,
+     "words": "I should write unto your Mother now"
+    },
+    {
+     "line": 36957,
+     "words": "Ep. 150 , ad Probam"
+    },
+    {
+     "line": 36965,
+     "words": "she hath a large book on Holy Virginity"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory note and the whole work, lines 35764-36975"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Second marriage is good, widowhood better",
+   "ref": "paragraphs 5-6",
+   "lines": [
+    35907,
+    35964
+   ],
+   "anchor": {
+    "line": 35943,
+    "words": "second marriages are not condemned, but are set in lower honor"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Marriage is a gift of God and a second marriage lawful, but widowed continence is a better good. He faults Tertullian, the Cataphryges and the Novatians on second marriages.",
+   "limit": "One bishop's reading of Paul, addressed to a widow who had already vowed. His account of those he faults is an opponent's account."
+  },
+  {
+   "id": "p2",
+   "label": "Why holy women once married for children, and why not now",
+   "ref": "paragraphs 10-11",
+   "lines": [
+    36073,
+    36179
+   ],
+   "anchor": {
+    "line": 36171,
+    "words": "Therefore the good of marriage is indeed ever a good"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Holy women under the old order married to raise God's people. Now, he says, marriage is a remedy for weakness, and those who cannot contain should marry before vowing.",
+   "limit": "A theological argument about biblical women and his own age, not evidence of what married Christians did."
+  },
+  {
+   "id": "p3",
+   "label": "A vowed widow who marries is still married",
+   "ref": "paragraphs 13-14",
+   "lines": [
+    36222,
+    36288
+   ],
+   "anchor": {
+    "line": 36257,
+    "words": "no small evil, that wives be"
+   },
+   "speaker": "Augustine, answering people who call such marriages adulteries",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He rejects separating such wives from their husbands, though he judges breaking the vow worse than adultery.",
+   "limit": "The other view is given only as he reports it. The introductory note says a Carthage council treated such remarriage more severely.",
+   "read_with": "c12"
+  },
+  {
+   "id": "p4",
+   "label": "Third and fourth marriages",
+   "ref": "paragraph 15",
+   "lines": [
+    36293,
+    36336
+   ],
+   "anchor": {
+    "line": 36333,
+    "words": "authority of holy Scripture, condemn any number of marriages"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Asked about repeated marriages, he will not condemn any number of them where Scripture has not, and will not simply approve them either.",
+   "limit": "His stated hesitation, open to correction by a reader with better reasons; not a church rule."
+  },
+  {
+   "id": "p5",
+   "label": "Widows' prayer, free will and grace",
+   "ref": "paragraphs 21-22",
+   "lines": [
+    36541,
+    36649
+   ],
+   "anchor": {
+    "line": 36567,
+    "words": "will we by no means destroy, when the Grace of God"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C4.S1",
+    "C7.S3"
+   ],
+   "establishes": "Continence is God's gift and must be prayed for. The will is real but is healed and helped by grace; some dear brethren, he says, hold the error.",
+   "limit": "Augustine's side of a dispute. The people he answers are unnamed here and speak only through him."
+  },
+  {
+   "id": "p6",
+   "label": "A mother, a daughter and a grandmother",
+   "ref": "paragraph 24",
+   "lines": [
+    36702,
+    36754
+   ],
+   "anchor": {
+    "line": 36725,
+    "words": "whom to consult concerning"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "He urges Juliana and her virgin daughter to please Christ together without face paint, and to consult the aged grandmother in the house on perseverance.",
+   "limit": "Exhortation to one household of consecrated women; it shows what he urged, not what they did."
+  },
+  {
+   "id": "p7",
+   "label": "Prayer, reading, alms and fasting in place of pleasures",
+   "ref": "paragraph 26",
+   "lines": [
+    36798,
+    36847
+   ],
+   "anchor": {
+    "line": 36825,
+    "words": "But in you let the love of"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C10.S2",
+    "C7.S5"
+   ],
+   "establishes": "He commends reading, prayer, psalms, good works, alms to the needy, and fasting and watching that do not harm health, and warns that avarice can replace desire.",
+   "limit": "Counsel to a widow with property; the remark on avarice is his own report of experience with some people."
+  },
+  {
+   "id": "p8",
+   "label": "How will the human race go on?",
+   "ref": "paragraph 28",
+   "lines": [
+    36912,
+    36948
+   ],
+   "anchor": {
+    "line": 36917,
+    "words": "How shall the human race subsist, if all shall have been continent?"
+   },
+   "speaker": "Augustine, quoting an objection in order to answer it",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He urges widows to draw others to continence. Few will receive it, he says, and if all did, that too should be understood as predestined.",
+   "limit": "The objectors are unnamed and their words are given by him. A theological answer to a hypothetical."
+  }
+ ]
+}

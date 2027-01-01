@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "avvakum-zhitie-protopopa-avvakuma-orv-wikisource-t/zhitie-protopopa-avvakuma-im-samim-napisannoe-original-langu",
+ "file": "avvakum_zhitie-protopopa-avvakuma-orv_wikisource-transcription-nd.txt",
+ "title": "The Life of the Archpriest Avvakum, written by himself (Russian text, modernized reading edition)",
+ "row_ids": [
+  "avvakum_zhitie-protopopa-avvakuma-orv_wikisource-transcription-nd--zhitie-protopopa-avvakuma-im-samim-napisannoe-original-2",
+  "avvakum_zhitie-protopopa-avvakuma-orv_wikisource-transcription-nd--zhitie-protopopa-avvakuma-im-samim-napisannoe-original"
+ ],
+ "work_lines": [
+  11,
+  164
+ ],
+ "in_brief": "Avvakum tells his own life as a priest who refused the church reforms of Patriarch Nikon: beatings, Siberian exile, trial before patriarchs, and prison at Pustozersk. It reports visions, healings and exorcisms as fact. The held Russian is a modernized edition with modern glosses in brackets.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The text says Archpriest Avvakum wrote it with his own hand, with the blessing of his spiritual father, the elder Epifany.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "писано моею рукою грешною протопопа Аввакума"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The opening speaks to those who will read and hear it, and the closing turns to an elder and asks him to write his own story too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "чтущии и слышащии, не позазрите просторечию нашему"
+    },
+    {
+     "line": 164,
+     "words": "напиши и ты рабу тому Христову"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "Avvakum says he loves his native Russian tongue and does not adorn his speech with philosophical verses, since God wants deeds, not fine words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "люблю свой русской природной язык, виршами философскими не обык речи красить"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "D. S. Mirsky, in his preface to the 1924 English translation, dates the Life from internal evidence to 1672 or 1673.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1041,
+     "words": "is dated, from internal evidence, 1672 or",
+     "file": "avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The 1924 edition's table puts Avvakum in Pustozersk from December 1667 and the writing of the Life about 1673.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1201,
+     "words": "1667, December 12. Avvakum brought to",
+     "file": "avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt"
+    },
+    {
+     "line": 1204,
+     "words": "c. 1673. Avvakum writes his Life.",
+     "file": "avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says he had thought it needless to speak of his life, but the apostles in Acts and Paul's letters told what God did through them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "апостоли о себе возвещали же, егда что бог соделает в них"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "This is a first-person account of his own life, mixed with argument about the faith, visions, wonders and stories of people he knew.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "Рождение же мое в нижегороцких пределех"
+    },
+    {
+     "line": 146,
+     "words": "про житие то мне и не надобно говорить"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as an opponent of Patriarch Nikon's changes, calling Nikon a wolf and an apostate and his own side the orthodox.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 124,
+     "words": "Никон волк со дьяволом предали тремя персты креститца"
+    },
+    {
+     "line": 18,
+     "words": "Мы же, правовернии"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Mirsky's 1924 preface says the Life was written for edification and propaganda, and is a defence of his life, not a full account of the facts.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1046,
+     "words": "for purposes of edification and propaganda",
+     "file": "avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "His opening argument draws on writings under the name of Dionysius the Areopagite to defend keeping the word 'true' for the Holy Spirit in the Creed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "По Дионисию: коли уж истины испали"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is a modernized Russian reading edition from Wikisource; its bracketed glosses are modern additions, not Avvakum's words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "it carries 116 bracketed modern-Russian editorial glosses"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The path from manuscript through a critical edition and a web library to this transcription has not been checked step by step.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "has not been independently verified hop by hop"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Mirsky warns in 1924 that Avvakum's account of the Moscow synod and his debate with the Greek patriarchs will look very different from the official accounts.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1075,
+     "words": "account he gives, for instance, of the Synod",
+     "file": "avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "The story covers a beating by townspeople, exile in Siberia, a hearing before patriarchs in Moscow and imprisonment at Pustozersk, with healings and exorcisms told as fact.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "среди улицы били батожьем и топтали"
+    },
+    {
+     "line": 80,
+     "words": "с Нерчи реки паки назад"
+    },
+    {
+     "line": 124,
+     "words": "поставили перед вселенских патриархов"
+    },
+    {
+     "line": 132,
+     "words": "сослали в Пустозерье"
+    },
+    {
+     "line": 148,
+     "words": "изыди от создания сего"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The 1861 Russian edition and the 1924 English open differently from this text: Epifany, his spiritual father, bade him write so that God's work should not be forgotten.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "понужденъ бысть",
+     "file": "avvakum_zhitie-rus_tikhonravov-kozhanchikov1861.txt"
+    },
+    {
+     "line": 1215,
+     "words": "Epiphanius, in that he was my ghostly father,",
+     "file": "avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Mirsky says the 1924 translation follows a 1916 edition that reproduces Avvakum's own autograph. The translation's notes say some words in the manuscript are in Epifany's hand.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1057,
+     "words": "Imperial Archeographical Commission (Petrograd, 1916)",
+     "file": "avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt"
+    },
+    {
+     "line": 1243,
+     "words": "In the original manuscript this is in the writing of",
+     "file": "avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "how early manuscript copies circulated: file header, lines 1-9, and the 1924 preface around lines 1020-1070"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The break with Nikon begins",
+   "ref": "The order on bows and three fingers",
+   "lines": [
+    46,
+    48
+   ],
+   "anchor": {
+    "line": 46,
+    "words": "не подобает во церкви метания"
+   },
+   "speaker": "Avvakum",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Nikon becomes patriarch and orders bows from the waist and three fingers for the sign of the cross. Avvakum and Daniil of Kostroma petition the tsar, and arrests follow.",
+   "limit": "Told years later by one of the losing side. His picture of Nikon's motives is hostile."
+  },
+  {
+   "id": "p2",
+   "label": "On the ice: how long will this last?",
+   "ref": "The return from Dauria",
+   "lines": [
+    80,
+    80
+   ],
+   "anchor": {
+    "line": 80,
+    "words": "Марковна, до самыя смерти!"
+   },
+   "speaker": "Avvakum, with his wife's words",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "On the way back across the ice his exhausted wife asks how long the suffering will go on; he answers until death, and she says they will trudge on.",
+   "limit": "Her words are as her husband reports them, not her own writing. One family's exile."
+  },
+  {
+   "id": "p3",
+   "label": "His wife tells him to preach",
+   "ref": "The return to the Russian towns",
+   "lines": [
+    100,
+    100
+   ],
+   "anchor": {
+    "line": 100,
+    "words": "дерзай проповедати слово божие попрежнему"
+   },
+   "speaker": "Avvakum, with his wife's words",
+   "questions": [
+    "C12.S6",
+    "C9.S2"
+   ],
+   "establishes": "With wife and children on his mind he asks whether to speak or keep silent. She gives him her blessing, with the children, and bids him preach and expose the heresy.",
+   "limit": "His own report of the conversation, written afterwards."
+  },
+  {
+   "id": "p4",
+   "label": "Before the eastern patriarchs",
+   "ref": "The council hearing in Moscow",
+   "lines": [
+    124,
+    124
+   ],
+   "anchor": {
+    "line": 124,
+    "words": "вселенстии учитилие! Рим давно упал"
+   },
+   "speaker": "Avvakum, quoting the patriarchs",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Told that other churches cross with three fingers, he answers that Rome fell and the eastern churches are weakened, and that Russia's old usage was pure until Nikon.",
+   "limit": "His account of his own trial. The patriarchs' words are reported by the man they judged.",
+   "read_with": "The hearing continues at line 126."
+  },
+  {
+   "id": "p5",
+   "label": "The price at his home on the Mezen",
+   "ref": "Pustozersk and Mezen",
+   "lines": [
+    132,
+    132
+   ],
+   "anchor": {
+    "line": 132,
+    "words": "повесили на Мезени в дому моем двух человеков"
+   },
+   "speaker": "Avvakum",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Two of his spiritual children are hanged; his two sons, afraid of death, give in and are buried alive in the earth with their mother; he recalls Peter's denial and pardon.",
+   "limit": "News that reached a prisoner, told from the loyal side. 'Buried in the earth' is his phrase for their confinement."
+  },
+  {
+   "id": "p6",
+   "label": "Tongues cut out, speech restored",
+   "ref": "The punishments at Pustozersk",
+   "lines": [
+    136,
+    140
+   ],
+   "anchor": {
+    "line": 136,
+    "words": "Посем Лазаря священника взяли и язык весь вырезали"
+   },
+   "speaker": "Avvakum",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Lazarus, Epifany and the deacon Fyodor have tongues and fingers or hands cut off; Avvakum reports that they spoke clearly again and reads this as God's work.",
+   "limit": "A believer's testimony about fellow prisoners. He says he felt Lazarus's mouth himself; the text is not independent confirmation."
+  },
+  {
+   "id": "p7",
+   "label": "Can faith be forced by fire and gallows?",
+   "ref": "After the burnings",
+   "lines": [
+    144,
+    144
+   ],
+   "anchor": {
+    "line": 144,
+    "words": "огнем, да кнутом, да висилицею хотят веру утвердить"
+   },
+   "speaker": "Avvakum",
+   "questions": [
+    "C9.S5",
+    "C9.S2"
+   ],
+   "establishes": "He says Christ calls people freely and never told the apostles to burn or hang, then urges believers to suffer for the old sign of the cross.",
+   "limit": "Protest from the persecuted side, with curses on the reformers. It is not a general case for religious freedom."
+  },
+  {
+   "id": "p8",
+   "label": "A brother tormented by demons",
+   "ref": "The book traded for a horse",
+   "lines": [
+    148,
+    148
+   ],
+   "anchor": {
+    "line": 148,
+    "words": "изыди от создания сего"
+   },
+   "speaker": "Avvakum",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "He blames his brother's torment on his own trading away of a holy book and his brother's neglect of prayer. He uses Basil's prayers, holy water and oil, and recovers the book.",
+   "limit": "His own story, told with strong self-blame. It shows how he understood sickness and demons. By his account the struggle lasted about three weeks."
+  }
+ ]
+}

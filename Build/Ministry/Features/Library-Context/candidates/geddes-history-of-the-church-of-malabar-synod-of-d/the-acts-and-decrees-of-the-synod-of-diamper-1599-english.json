@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "work_key": "geddes-history-of-the-church-of-malabar-synod-of-d/the-acts-and-decrees-of-the-synod-of-diamper-1599-english",
+ "file": "geddes_history-of-the-church-of-malabar-synod-of-diamper_1694.txt",
+ "title": "The Acts and Decrees of the Synod of Diamper (1599), in Michael Geddes's English",
+ "row_ids": [
+  "geddes_history-of-the-church-of-malabar-synod-of-diamper_1694--the-acts-and-decrees-of-the-synod-of-diamper-1599-english-2",
+  "geddes_history-of-the-church-of-malabar-synod-of-diamper_1694--the-acts-and-decrees-of-the-synod-of-diamper-1599-english",
+  "geddes_history-of-the-church-of-malabar-synod-of-diamper_1694--the-acts-and-decrees-of-the-synod-of-diamper-1599-english-3"
+ ],
+ "work_lines": [
+  8346,
+  31071
+ ],
+ "in_brief": "The record of the 1599 synod that Archbishop Menezes of Goa called among the Christians of St. Thomas, in Geddes's 1694 English. It speaks for Rome. The community's earlier books and customs appear mostly in order to be condemned or corrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The formal record of a diocesan synod: the archbishop's summons, an oath of faith, and Actions divided into numbered decrees on doctrine, sacraments, church government and customs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8968,
+     "words": "do call and affemble a Diocefan"
+    },
+    {
+     "line": 27645,
+     "words": "of the Reformation of Manners"
+    },
+    {
+     "line": 9583,
+     "words": "The Profefion and Oath of the Faith"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The synod met in 1599 at Diamper in the kingdom of Malabar; its first Action is dated 20 June.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9148,
+     "words": "the Year of cur Lord 1599, on the 20th of Fune"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Aleixo de Menezes, Archbishop of Goa, summoned the synod and presided. The decrees speak in the synod's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9173,
+     "words": "leixo de Menezes, Arch-Bilhop Metropolitan of"
+    },
+    {
+     "line": 9384,
+     "words": "Synod by Virtue of Holy Obedience"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Geddes and Hough report that Menezes prepared the decrees beforehand. Eight priests, joined by four lay representatives for the decrees on conduct, went over them before the synod opened.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8055,
+     "words": "Synod, which were all writ with:his own Hand"
+    },
+    {
+     "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+     "line": 2685,
+     "words": "before  them  the  decrees  which  he  had  prepared,"
+    },
+    {
+     "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+     "line": 2698,
+     "words": "decrees  were  all  agreed  to,  and  were,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The summons says the Pope ordered Menezes, after Archbishop Mar Abraham's death, to take charge of the diocese and let in no bishop from Babylon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8826,
+     "words": "upon the death of the Archbifbop"
+    },
+    {
+     "line": 8829,
+     "words": "coming from Babylon, to exter thereiz"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The summons is addressed to the Archdeacon George, the priests and deacons, and all the Christian people of St. Thomas in the Serra of Malabar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8711,
+     "words": "George, ee the Chriftians of St. Thomas"
+    },
+    {
+     "line": 10500,
+     "words": "George, Archdeacon of the faid"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The decrees speak for Rome against the community's older allegiance, calling the Babylonian patriarch and its bishops Nestorian heretics. Its books and customs appear largely to be corrected or condemned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10482,
+     "words": "being a Ne/torien, Heretick and"
+    },
+    {
+     "line": 12516,
+     "words": "and Perfons of other Devilifh Sects"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Geddes, chancellor of the cathedral of Sarum, writes for Protestant readers. He argues from the synod that this church had rejected papal supremacy, transubstantiation and the adoration of images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 135,
+     "words": "By MICHAEL GEDDES, Chancellor"
+    },
+    {
+     "line": 8408,
+     "words": "will, by all Proteftants, and lovers of Truth"
+    },
+    {
+     "line": 8385,
+     "words": "rejected and condemned by her"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Geddes says the synod was printed at the end of Gouvea's history of Menezes's visitation, and he translates its Portuguese licences of 1605 and 1606.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8352,
+     "words": "HE following Synod is printed at"
+    },
+    {
+     "line": 8360,
+     "words": "compos'd by Antonio de Gouvea, an Au/tin"
+    },
+    {
+     "line": 8770,
+     "words": "may be Printed, Comimbra, 25th, of Feb"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This is an English translation from Portuguese. Hough calls it literal and faithful, and says it agrees with Raulin's Latin translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+     "line": 2759,
+     "words": "lated literally  from  the  original  Portuguese,"
+    },
+    {
+     "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+     "line": 2825,
+     "words": "found  faithful,  and  perfectly  to  agree"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The record says the original decrees, translated into the Malabar tongue, were signed at the close.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29764,
+     "words": "Decrees of the Synod, tranflated into"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Printed in London in 1694 for Sam. Smith and Benjamin Walford, after Geddes's own history of the Malabar church, with short remarks of his added to some passages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "Printed for Sam. Smith, and Benj. Walford"
+    },
+    {
+     "line": 8482,
+     "words": "I have here and there added fome fhort"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Geddes writes that before the synod Menezes ordained many new priests and gave rich presents to secure the vote. This is a hostile historian's account of the synod's consent.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8068,
+     "words": "to fecure the Major"
+    },
+    {
+     "line": 8091,
+     "words": "by making them great Prefents"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The decrees count 813 members, including 133 priests, besides deacons and other clergy, and 660 lay representatives; Geddes's history speaks of 153 priests. Check the printed page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29795,
+     "words": "The Synod confifted of 813, viz. 133 Priefts"
+    },
+    {
+     "line": 8081,
+     "words": "all were but -153"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan reads long s as f, breaks words, repeats some passages and runs Geddes's footnotes into the decrees. Check quotations and tell the synod's words from his.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8719,
+     "words": "We give you all, and every one of you in parti-"
+    },
+    {
+     "line": 8809,
+     "words": "We give you all, and every one of you in parti-"
+    },
+    {
+     "line": 14166,
+     "words": "Seven.} The DoSrine of"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Hough, in 1839, says defenders of Rome disputed La Croze's abridgment of the acts, but holds the acts themselves authentic because Gouvea, close to Menezes, published them.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+     "line": 2703,
+     "words": "has given a fair and lucid abridgment"
+    },
+    {
+     "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+     "line": 2711,
+     "words": "the authenticity of the acts of the synod"
+    },
+    {
+     "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+     "line": 2754,
+     "words": "published by M. Gouvea, at the end of his History"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Menezes called the synod",
+   "ref": "Publication and Calling of the Synod",
+   "lines": [
+    8809,
+    9135
+   ],
+   "anchor": {
+    "line": 8826,
+    "words": "upon the death of the Archbifbop"
+   },
+   "speaker": "Aleixo de Menezes, Archbishop of Goa, in Geddes's English",
+   "questions": [],
+   "establishes": "The archbishop's own account: papal briefs, the death of Mar Abraham, resistance he met in the diocese, and the aims of the synod he summoned.",
+   "limit": "One side's account of a disputed takeover. Those who resisted are described as in schism and stirred up by Satan."
+  },
+  {
+   "id": "p2",
+   "label": "The oath of faith and submission to Rome",
+   "ref": "Action II",
+   "lines": [
+    9629,
+    10724
+   ],
+   "anchor": {
+    "line": 9670,
+    "words": "Profeffion and Oath of the Faith following, which"
+   },
+   "speaker": "The Synod of Diamper, in Geddes's English",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Clergy and lay representatives swear the Roman faith, obedience to the Pope, rejection of Nestorius, Theodore and Diodore, and no further obedience to the Patriarch of Babylon.",
+   "limit": "It records what members were made to profess, on pain of excommunication for refusing. It does not show what they privately believed."
+  },
+  {
+   "id": "p3",
+   "label": "Books banned, to be burned or corrected",
+   "ref": "Action III, Decrees XIV to XVI",
+   "lines": [
+    12500,
+    13635
+   ],
+   "anchor": {
+    "line": 12514,
+    "words": "Bifhoprick is full of Books"
+   },
+   "speaker": "The Synod of Diamper, in Geddes's English",
+   "questions": [
+    "C5.S1",
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "A list of Syriac books forbidden, with the errors alleged in each, orders to burn or correct church books, and to hand in Syriac writings.",
+   "limit": "The books' teaching is reported by those condemning them, often in short extracts. It is not an independent description of the books. Geddes's footnotes are mixed in."
+  },
+  {
+   "id": "p4",
+   "label": "Married priests told to put away wives",
+   "ref": "Action VII, decrees on married priests",
+   "lines": [
+    22636,
+    23056
+   ],
+   "anchor": {
+    "line": 22671,
+    "words": "after they were in Orders, nay have taken"
+   },
+   "speaker": "The Synod of Diamper, in Geddes's English",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "The synod reports priests marrying after ordination, some more than once. It forbids this, suspends married priests until they put away their wives, and cuts church income from wives who stay.",
+   "limit": "It is evidence of a custom and of the synod's ban on it. It does not show how many priests obeyed. The scan repeats some pages."
+  },
+  {
+   "id": "p5",
+   "label": "Correcting the Syriac Mass",
+   "ref": "Action V",
+   "lines": [
+    17030,
+    17348
+   ],
+   "anchor": {
+    "line": 17048,
+    "words": "feveral things are foifted"
+   },
+   "speaker": "The Synod of Diamper, in Geddes's English",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The synod says bishops from Babylon altered the Syrian Mass at will. It orders the mass books purged, and takes an added phrase out of the words over the cup, to be said later, altered.",
+   "limit": "A ruling by the reforming side. Geddes's long footnotes here argue against Rome and are not part of the decree."
+  },
+  {
+   "id": "p6",
+   "label": "Caste, touching, purification and a heathen feast",
+   "ref": "Action IX, on the reformation of manners",
+   "lines": [
+    27644,
+    27916
+   ],
+   "anchor": {
+    "line": 27683,
+    "words": "Superftitious and abfyrd Cuftoms of"
+   },
+   "speaker": "The Synod of Diamper, in Geddes's English",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Rites called heathen are banned. Not touching lower castes is allowed only where Nairs or their betters might learn of it. Washing after contact, purifying cisterns and joining the Ona feast are forbidden.",
+   "limit": "Rules for Christians living under rulers the synod calls infidel. The customs and the reasons for them are given as the synod reports them."
+  },
+  {
+   "id": "p7",
+   "label": "Consulting witches and fortune-tellers",
+   "ref": "Action IX, Decree VI and following",
+   "lines": [
+    28019,
+    28222
+   ],
+   "anchor": {
+    "line": 28022,
+    "words": "greateft Sins in the fight of God"
+   },
+   "speaker": "The Synod of Diamper, in Geddes's English",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "Christians are said to consult diviners about marriage, sickness, childbirth and theft, and some to join sacrifices or wear written charms; the synod sets exclusion and excommunication as penalties.",
+   "limit": "Complaints in a reforming decree. They show what was forbidden and alleged, not how common it was."
+  },
+  {
+   "id": "p8",
+   "label": "Servants, children, courts, ordeals and daughters",
+   "ref": "Action IX",
+   "lines": [
+    28418,
+    28974
+   ],
+   "anchor": {
+    "line": 28420,
+    "words": "to all Mafters and Fathers of Families"
+   },
+   "speaker": "The Synod of Diamper, in Geddes's English",
+   "questions": [
+    "C8.S3",
+    "C8.S7"
+   ],
+   "establishes": "Masters must watch over slaves; selling children is forbidden; non-Christian rulers' courts need the prelate's leave; ordeals are banned; daughters are to share inheritance equally with sons. Dress, drink and weights are also ruled.",
+   "limit": "Law as the synod laid it down in 1599. It allows slavery to continue and does not show what was enforced."
+  }
+ ]
+}

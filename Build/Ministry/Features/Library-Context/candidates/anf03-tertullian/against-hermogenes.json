@@ -1,0 +1,497 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/against-hermogenes",
+ "file": "anf03_tertullian.xml",
+ "title": "Against Hermogenes (Tertullian on creation from nothing)",
+ "row_ids": [
+  "anf03_tertullian--against-hermogenes"
+ ],
+ "work_lines": [
+  40521,
+  42876
+ ],
+ "in_brief": "Tertullian argues against Hermogenes, a living opponent who taught that God made the world from eternal matter. Tertullian answers that God made everything from nothing, reasoning from God's oneness, the problem of evil and the Genesis account. Hermogenes is heard only through this opponent.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This edition prints the work as Tertullian's, translated by Holmes. An editor's note quotes Vincent of Lérins naming Hermogenes among the opponents Tertullian overthrew.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40529,
+     "words": "[Translated by Dr. Holmes.]"
+    },
+    {
+     "line": 823,
+     "words": "This know Marcion and Apelles, Praxeas and"
+    },
+    {
+     "line": 824,
+     "words": "Hermogenes, Jews, Gentiles, Gnostics, and divers others"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The American editor argues that a reference back to the Prescription Against Heretics rules out any date before 207.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 40538,
+     "words": "reference here to the De Præscript. forbids us to"
+    },
+    {
+     "line": 40539,
+     "words": "date this tract earlier than 207 a.d."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Editors' authorities disagree on whether it is Montanist: Neander lists it as written after Tertullian turned Montanist; Kaye puts it where nothing certain can be said.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1075,
+     "words": "II. Montanist."
+    },
+    {
+     "line": 1090,
+     "words": "35. Adv. Hermogenem."
+    },
+    {
+     "line": 1153,
+     "words": "IV. Works respecting which nothing certain can"
+    },
+    {
+     "line": 1184,
+     "words": "38. Adv. Hermogenem."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A polemical argument against Hermogenes' opinion that matter is eternal and that God made all things out of it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40527,
+     "words": "Containing an Argument Against His"
+    },
+    {
+     "line": 40593,
+     "words": "Lord, just as if it too had existed ever both unborn and unmade"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Hermogenes was alive when this was written. Tertullian says he denied that God made all things from nothing, and placed eternal matter alongside the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40553,
+     "words": "a man living in the world at the"
+    },
+    {
+     "line": 40589,
+     "words": "since he will not have it that He made all"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is an opponent's case. It opens by attacking Hermogenes' character, including his painting and his repeated marriages, before turning to his doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40558,
+     "words": "Moreover, he"
+    },
+    {
+     "line": 40578,
+     "words": "and carnally, since he is rank indeed"
+    },
+    {
+     "line": 40584,
+     "words": "when it is his doctrine which I question"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Hermogenes speaks here only through Tertullian, who reports his arguments and quotes him, sometimes to set one passage against another.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 40662,
+     "words": "always had Matter co-existent with Himself"
+    },
+    {
+     "line": 42664,
+     "words": "For when you"
+    },
+    {
+     "line": 42760,
+     "words": "In a former passage"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Tertullian sets out Hermogenes' argument at length for readers unacquainted with the subject, and in places turns to address Hermogenes directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40664,
+     "words": "I have been willing to set it out in"
+    },
+    {
+     "line": 40665,
+     "words": "for the information of those who are unacquainted"
+    },
+    {
+     "line": 40689,
+     "words": "Do I seem to you to be weaving"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Another work of Tertullian, on the soul, says he had already disputed with Hermogenes about the soul's origin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15202,
+     "words": "Having discussed with"
+    },
+    {
+     "line": 15203,
+     "words": "Hermogenes the single point of the origin of the soul"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "An editor of Eusebius reports Harnack's view that Tertullian, Hippolytus and Clement drew on Theophilus of Antioch's lost book against Hermogenes.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25231,
+     "words": "writing entitled Against the Heresy of Hermogenes"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25231,
+     "words": "Harnack (p. 294"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25231,
+     "words": "This work against Hermogenes is no longer extant"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The preface speaks of Tertullian's difficult Latin; what stands here is Holmes's English, with Latin words often given in the notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "The crabbed Latin of the great Tertullian"
+    },
+    {
+     "line": 40529,
+     "words": "[Translated by Dr. Holmes.]"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Holmes says he followed Oehler's Latin text and supplied the chapter headings himself. The American editor removed or replaced Holmes's many brackets; square brackets now mark the American editor's own notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53661,
+     "words": "whose text we have followed"
+    },
+    {
+     "line": 53674,
+     "words": "headings are supplied to the chapters"
+    },
+    {
+     "line": 19978,
+     "words": "with brackets , which are almost always superfluous"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Chapter III says there was a time when neither sin nor the Son was with God. Chapter XVIII says Wisdom was born as God began arranging creation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40682,
+     "words": "There was, however, a time when"
+    },
+    {
+     "line": 41474,
+     "words": "was then born and created, when in the thought of God"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Kaye, quoted in this edition, reports Bishop Bull admitting such language clashes with Christ's co-eternity, though Bull held that Tertullian believed the Word eternal. Kaye broadly accepts Bull's reading.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53756,
+     "words": "language of Tertullian to be explicit"
+    },
+    {
+     "line": 53758,
+     "words": "uses expressions at variance with the co-eternity of Christ"
+    },
+    {
+     "line": 53790,
+     "words": "expressions and reasonings, we are disposed to acquiesce"
+    },
+    {
+     "line": 53805,
+     "words": "that he really believed that the very"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Tertullian argues that eternal matter would be a second god, that it would not clear God of evil, and that he has nowhere found it written that all things were made from matter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40776,
+     "words": "introduces two gods"
+    },
+    {
+     "line": 41374,
+     "words": "it is by means of Matter that God shows Himself"
+    },
+    {
+     "line": 41719,
+     "words": "But whether all things were made out of any"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The American editor says all we know of Hermogenes is that he was probably a Carthaginian, a painter, and clever.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 40540,
+     "words": "we only know that he was probably a Carthaginian"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work, lines 40521-42876; American editor's introduction to Part Second, lines 19850-20022; translators' introductions, lines 610-1420"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Hermogenes and Tertullian's opening charge",
+   "ref": "Chapter I",
+   "lines": [
+    40531,
+    40596
+   ],
+   "anchor": {
+    "line": 40590,
+    "words": "from Christians to the"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C6.S5",
+    "C11.S3"
+   ],
+   "establishes": "Tertullian judges Hermogenes' teaching heretical for its lateness, attacks his character, and says he took eternal matter from the Stoics.",
+   "limit": "A hostile account; the charges about Hermogenes' art, marriages and philosophical source are Tertullian's own."
+  },
+  {
+   "id": "p2",
+   "label": "Why Hermogenes said God used matter",
+   "ref": "Chapter II",
+   "lines": [
+    40600,
+    40647
+   ],
+   "anchor": {
+    "line": 40635,
+    "words": "that He could not have made all things out of nothing"
+   },
+   "speaker": "Tertullian, reporting Hermogenes' argument",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "As reported, Hermogenes argued that God made things neither from himself nor from nothing, and that evil things show a faulty material, matter.",
+   "limit": "Hermogenes' position as his opponent summarises it; the answer comes in later chapters.",
+   "read_with": "Chapters X and XVI"
+  },
+  {
+   "id": "p3",
+   "label": "Does eternal matter clear God of evil?",
+   "ref": "Chapters X-XI",
+   "lines": [
+    41017,
+    41125
+   ],
+   "anchor": {
+    "line": 41051,
+    "words": "willing, but being a weak God, was not able"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Tertullian argues that a God who tolerated evil matter and worked with it is still implicated in evil, and that evil which will end had a beginning.",
+   "limit": "A debating argument built on Hermogenes' premises, not a full account of where evil comes from.",
+   "read_with": "Chapter XVI"
+  },
+  {
+   "id": "p4",
+   "label": "Created from nothing, even if evil follows",
+   "ref": "Chapter XVI",
+   "lines": [
+    41327,
+    41389
+   ],
+   "anchor": {
+    "line": 41386,
+    "words": "It is liberty,"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Tertullian concludes that God made all things from nothing, and holds freedom, not necessity, fitting to God, even if evil things were among them.",
+   "limit": "He leaves open here which things are truly evil and whether they were among God's works."
+  },
+  {
+   "id": "p5",
+   "label": "God's own Wisdom and Word, not matter",
+   "ref": "Chapter XVIII",
+   "lines": [
+    41421,
+    41501
+   ],
+   "anchor": {
+    "line": 41480,
+    "words": "But if this same Wisdom is the Word of God"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "Tertullian reads Wisdom in Proverbs as God's Spirit and Word, born for the work of creating, through whom God made all things.",
+   "limit": "One writer's argument against eternal matter; its wording about the Son's beginning needs care.",
+   "read_with": "Chapter III"
+  },
+  {
+   "id": "p6",
+   "label": "Arguing from what Scripture does not say",
+   "ref": "Chapters XXI-XXII",
+   "lines": [
+    41626,
+    41724
+   ],
+   "anchor": {
+    "line": 41692,
+    "words": "If therefore God,"
+   },
+   "speaker": "Tertullian, answering an expected objection",
+   "questions": [
+    "C5.S4",
+    "C5.S2"
+   ],
+   "establishes": "Tertullian argues that Genesis names a source whenever God makes something from something, so its silence about matter shows creation from nothing.",
+   "limit": "An argument from silence by one side; he himself raises the reply that it cuts both ways."
+  },
+  {
+   "id": "p7",
+   "label": "The unfinished earth and its ordering",
+   "ref": "Chapter XXIX",
+   "lines": [
+    41996,
+    42083
+   ],
+   "anchor": {
+    "line": 41999,
+    "words": "God, indeed, consummated all His works in a due"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "Tertullian reads the formless earth of Genesis as God's own earth, made first and then ordered, adorned and uncovered step by step.",
+   "limit": "His reading against Hermogenes' claim that this earth meant eternal matter."
+  },
+  {
+   "id": "p8",
+   "label": "All returns to nothing; figures rest on real things",
+   "ref": "Chapters XXXIII-XXXIV",
+   "lines": [
+    42287,
+    42369
+   ],
+   "anchor": {
+    "line": 42350,
+    "words": "spiritually interpreted, he will yet be unable"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S8",
+    "C5.S2b"
+   ],
+   "establishes": "Tertullian expects heaven and earth to come to nothing as written, and argues that figures of speech arise from real things.",
+   "limit": "Offered in support of creation from nothing. The chapter heading, which says Hermogenes called these texts merely figurative, is the translator's."
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf203-theodoret-jerome-gennadius-rufinus/rufinus-apology-in-defence-of-himself-apologia-ad-anastasium",
+ "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+ "title": "Rufinus's self-defence to Anastasius, bishop of Rome",
+ "row_ids": [
+  "npnf203_theodoret-jerome-gennadius-rufinus--rufinus-apology-in-defence-of-himself-apologia-ad-anastasium"
+ ],
+ "work_lines": [
+  45886,
+  46087
+ ],
+ "in_brief": "A short letter in which Rufinus answers accusations made against him at Rome. He states his faith, says he has not settled where souls come from, and defends translating Origen. It is his own defence, which Jerome attacked.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Rufinus writes in the first person in his own defence; the edition heads the piece \"Rufinus' Apology in Defence of Himself\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45889,
+     "words": "Apology in Defence of Himself"
+    },
+    {
+     "line": 46051,
+     "words": "at the request of some of my brethren, I translated"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The letter was sent to Anastasius, bishop of Rome; Rufinus addresses him as \"your Holiness\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45893,
+     "words": "Sent to Anastasius, Bishop of"
+    },
+    {
+     "line": 45941,
+     "words": "your Holiness’ jurisdiction on matters"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The nineteenth-century editor dates the letter to 400.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 45937,
+     "words": "year in which the Apology was written was 400"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The introduction here puts Anastasius at Rome from 498 to 503. That does not fit its own dates of 399 and 400, or the volume's 402 for his death; treat it as faulty.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45900,
+     "words": "held the Roman see from 498 to 503"
+    },
+    {
+     "line": 45912,
+     "words": "On the election of Anastasius"
+    },
+    {
+     "line": 45937,
+     "words": "year in which the Apology was written was 400"
+    },
+    {
+     "line": 44433,
+     "words": "Anastasius of Rome had"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Rufinus says people in a controversy at Rome had brought up his name and attacked his reputation, so he put his position in writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45947,
+     "words": "since I hear it reported that my"
+    },
+    {
+     "line": 45949,
+     "words": "position clear to your Holiness in writing"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The editor identifies the accusers as Jerome's friends at Rome, especially Marcella and Pammachius, who charged that Rufinus's translation of Origen had brought heresy into Rome.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 45907,
+     "words": "Those who accused Rufinus were the friends of Jerome"
+    },
+    {
+     "line": 45913,
+     "words": "Rufinus of having, by his translation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The editor reads it as a reply to statements likely to prejudice the bishop, with no sign of answering a summons or judgment.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 45934,
+     "words": "though called an Apology, bears no trace of being an answer"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is the accused man's own case: he declares that he never held any faith other than the one he sets out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46079,
+     "words": "As for me, I declare in"
+    },
+    {
+     "line": 45961,
+     "words": "the confession I"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "Rufinus says he has just returned to his family after nearly thirty years and is too weak to travel again. The editor places him at Aquileia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45950,
+     "words": "I have just returned to my family"
+    },
+    {
+     "line": 45957,
+     "words": "The labour also of my"
+    },
+    {
+     "line": 45903,
+     "words": "suppose him to have done, from Aquileia"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Jerome attacks this letter in his Apology against Rufinus, disputing its excuses for not coming to Rome and its answers on doctrine.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52769,
+     "words": "by which he strives to justify"
+    },
+    {
+     "line": 52808,
+     "words": "absurd is this plea which he puts forward"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Anastasius, writing to John of Jerusalem, leaves Rufinus to God's judgment, presses John to ask whether Rufinus approved the Origen he translated, and says he does not wish to know where Rufinus lives.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46150,
+     "words": "Rufinus, about whom you have done me the honour"
+    },
+    {
+     "line": 46219,
+     "words": "ask yourself whether he has not translated Origen"
+    },
+    {
+     "line": 46223,
+     "words": "is so completely separate from all part or lot with us"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The letter was written in Latin: the editor quotes Rufinus's word \"parentes\", and Jerome mocks the Latin phrase he used about the eternal fire.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45950,
+     "words": "Rufinus uses the word"
+    },
+    {
+     "line": 52972,
+     "words": "Hæreditate potientur"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The title page of the volume's Rufinus section names William Henry Fremantle as its translator and annotator.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43996,
+     "words": "The Hon. and rev. William Henry"
+    },
+    {
+     "line": 695,
+     "words": "the Life and Works of Rufinus by the Hon. and Rev."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Rufinus says he suffered imprisonment and exile at Alexandria when heretics persecuted him. Jerome calls this an open falsehood and asks for the records. The volume's editor relates it as fact, citing Rufinus's own history.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 45968,
+     "words": "sojourning in the church of Alexandria"
+    },
+    {
+     "line": 52843,
+     "words": "I blush for this open"
+    },
+    {
+     "line": 44079,
+     "words": "himself for a while suffered imprisonment and was then banished from"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the editor's introduction to the letter, lines 45898-45937, and the Rufinus title page and contents notes, lines 43981-44001"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rufinus states his faith",
+   "ref": "Apology to Anastasius, 1-5",
+   "lines": [
+    45939,
+    46015
+   ],
+   "anchor": {
+    "line": 45971,
+    "words": "I believe that the Trinity is of one nature"
+   },
+   "speaker": "Rufinus, writing to Anastasius",
+   "questions": [
+    "C2.S3",
+    "C3.S6",
+    "C3.S3"
+   ],
+   "establishes": "He confesses one Trinity, a real incarnation, the rising of this very flesh without loss of any part, judgment by deeds, and eternal fire for the devil and those who do his works.",
+   "limit": "A statement made under accusation, to clear himself of charges. Jerome argues that it leaves the real questions unanswered, and disputes the imprisonment Rufinus mentions."
+  },
+  {
+   "id": "p2",
+   "label": "Where do souls come from? He has not decided",
+   "ref": "Apology to Anastasius, 6",
+   "lines": [
+    46017,
+    46047
+   ],
+   "anchor": {
+    "line": 46039,
+    "words": "after reading each of these opinions"
+   },
+   "speaker": "Rufinus, writing to Anastasius",
+   "questions": [],
+   "establishes": "He reports three opinions on the origin of the soul, holds none as certain, and affirms only that God creates souls as well as bodies.",
+   "limit": "One writer's stated position, offered after he heard that the question had caused a stir. It reports other views briefly and argues for none. Jerome says this answer cannot be excused."
+  },
+  {
+   "id": "p3",
+   "label": "Defending the translation of Origen",
+   "ref": "Apology to Anastasius, 7-8",
+   "lines": [
+    46049,
+    46087
+   ],
+   "anchor": {
+    "line": 46060,
+    "words": "of my own into the work"
+   },
+   "speaker": "Rufinus, writing to Anastasius",
+   "questions": [],
+   "establishes": "He says translating is not endorsing, admits cutting passages he thought others had inserted, and says he is no champion of Origen.",
+   "limit": "His own account of his method, given in self-defence. It does not show what the Greek text contained. Jerome disputes the claim to be no champion of Origen, pointing to Rufinus's own book."
+  }
+ ]
+}

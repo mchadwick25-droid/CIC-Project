@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "trubar-catechismus-slv-morhart1555/primo-trubar-catechismus-ulrich-morhart-1555",
+ "file": "trubar_catechismus-slv_morhart1555.txt",
+ "title": "Slovene Protestant catechism of 1555 (Catechismus), associated with Primož Trubar",
+ "row_ids": [
+  "trubar_catechismus-slv_morhart1555--catechismus-1555"
+ ],
+ "work_lines": [
+  22,
+  646
+ ],
+ "in_brief": "A small Slovene question-and-answer catechism with prayers and duties for each estate, printed in Latin letters in 1555. Its preface is signed with initials; an 1897 editor lists it under Vergerius and Trubar. It teaches salvation through Christ alone. The scanned text is damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book is a catechism in question and answer, opening with a father asking his son what faith he holds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "CATECHISMVS. , Vslouenskim Iefiku"
+    },
+    {
+     "line": 42,
+     "words": "Mui Svn, Cafouc Vere fi Ti'"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "The book is in Slovene. The preface says Slovene is written more finely and easily in Latin letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "latinskimi puhftabi fe lepshe inu leshei pishe"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface says two earlier Slovene catechisms in German letters came out with misplaced letters and words: the printer did not understand Slovene, and their writer was not at the press.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "nemškimi puhftabi dr ukana"
+    },
+    {
+     "line": 27,
+     "words": "lakai drukar nei slo* uenski vmel"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writers say they had an ABC book and this short catechism printed in Latin letters, so people could learn to read and learn the needed parts of Christian faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "en Abecedarium inu le* ta kratki Catehismus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface urges schoolmasters, preachers and heads of households to teach these parts in schools, churches and homes, especially to the young and simple.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33,
+     "words": "de vi ,vua* shih Shulah, Cerquab inu Vhishah"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The preface is signed in the plural, by \"your servants and brothers\", with the initials N.V.T.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "Ty Vashi Slushabnfe kiinuBratie. N.V.T"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "Elze, editing Trubar's letters in 1897, lists this Catechismus among Trubar's writings, under \"N., Vergerius und Trüber\", as printed at Tübingen in 1555 in 16mo.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 3064,
+     "words": "N.,  Vergerius  und  Trüber,  Gatechismus  vslovenskim"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "Elze places the 1555 small catechism at Tübingen. The publisher named in this file's catalogue details is Ulrich Morhart, with no town given.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 944,
+     "words": "davon  erschienen  noch  im    selben  jähre  [1555]   zu  Tübingen"
+    },
+    {
+     "line": 3,
+     "words": "the host record gives the publisher as Ulrich Morhart"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The title page image, as this file's notes read it, shows 1555, and Elze gives 1555 for the Tübingen catechism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "the foot line of the title page in the page image"
+    },
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 3065,
+     "words": "jesiku  etc.,  (Tübingen)  1555"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Elze says the 1555 books were all in Latin letters, evidently at Vergerius's urging. Vergerius, who knew almost no Slovene, wanted credit for the work, and Trubar broke with him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 951,
+     "words": "und  zwar  offenbar  auf  betreiben  V^ergers"
+    },
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 957,
+     "words": "worüber  jedoch  Trüber  die  Verbindung  mit  ihm  löste"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Trubar's 1560 report describes a 16mo \"Catechismus Vslouenskim Jesiku\" as Luther's small catechism in questions, somewhat reordered and enlarged from Melanchthon, Rhegius and Brenz.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 2822,
+     "words": "Inhalt  des  klainsten  buechlin  in  decimo  sexto"
+    },
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 2825,
+     "words": "Ist  der  klain  catechismus  Lutheri  in  fragstuckh"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The same report says this small book also carries the prayers of an earlier catechism and apostolic teaching on the duties of rulers, subjects, ministers and households.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 2828,
+     "words": "Dabey  sind  auch  deß"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is a rough scan of a sixteenth-century print: many letters are misread, so any wording needs checking against page images before quotation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "kmzhenikom tigd Crdinskigd"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text is the scan text of the copy in the National and University Library, Ljubljana, taken from its digital library, dLib.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Source: dLib.si, the Digitalna"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The catechism teaches that people are saved through Christ's suffering alone, and rejects seeking forgiveness of sins from the saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 418,
+     "words": "de mi lefa volo farne Iefufeue Mar^ tre"
+    },
+    {
+     "line": 432,
+     "words": "odpuszhane tih gre* kou iszhe"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "This file's notes say the title page names no author; it is the library's catalogue record that names Trubar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "The title page image names no author"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why it was printed and for whom",
+   "ref": "Preface, \"To all the faithful\"",
+   "lines": [
+    25,
+    36
+   ],
+   "anchor": {
+    "line": 31,
+    "words": "en Abecedarium inu le* ta kratki Catehismus"
+   },
+   "speaker": "The writers of the preface, signing as N.V.T.",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Few in the Slovene land, they say, rightly know the faith. They print an ABC and catechism in Latin letters for children and adults, and urge teaching at school, church and home.",
+   "limit": "The publishers' own account of their aims. The scan is badly damaged, so details of the earlier printings need the page image."
+  },
+  {
+   "id": "p2",
+   "label": "What baptism is and gives",
+   "ref": "First part, on baptism",
+   "lines": [
+    49,
+    88
+   ],
+   "anchor": {
+    "line": 54,
+    "words": "ta kerft yic en Sacrament"
+   },
+   "speaker": "The catechism's answers, given by the child",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptism is water joined with God's word, a sacrament bringing forgiveness and new birth to those who believe; its meaning is daily drowning of the old Adam through repentance.",
+   "limit": "Teaching to be learned by heart, not a report of practice. The wording is damaged in places."
+  },
+  {
+   "id": "p3",
+   "label": "The one God, and faith as the Spirit's work",
+   "ref": "Second part, on the Creed",
+   "lines": [
+    110,
+    138
+   ],
+   "anchor": {
+    "line": 128,
+    "words": "tu ie figa fuetiga Duha"
+   },
+   "speaker": "The catechism's answers",
+   "questions": [
+    "C4.S1",
+    "C4.S3",
+    "C2.S2",
+    "C2.S3",
+    "C11.S5"
+   ],
+   "establishes": "The Spirit, not reason, brings one to Christ. The one God is three persons. The believer holds him a loving Father, no longer a strict judge. Turks, present-day Jews and pagans are called unbelievers.",
+   "limit": "A Protestant catechism's confessional claim about others, not evidence of how they believed or were treated."
+  },
+  {
+   "id": "p4",
+   "label": "Why keep the commandments if Christ alone saves",
+   "ref": "Fourth part, on the Law",
+   "lines": [
+    414,
+    449
+   ],
+   "anchor": {
+    "line": 418,
+    "words": "de mi lefa volo farne Iefufeue Mar^ tre"
+   },
+   "speaker": "The catechism's answer to the father's question",
+   "questions": [
+    "C4.S1",
+    "C13.S5"
+   ],
+   "establishes": "Salvation is by Christ's suffering alone, and no saint or angel shares that honour; yet the commandments bind, and those staying in grave sins are warned of hell.",
+   "limit": "Doctrine as taught to children and simple people. It does not show how widely it was accepted."
+  },
+  {
+   "id": "p5",
+   "label": "When faith is weak",
+   "ref": "End of the fourth part and opening of the fifth, on the Supper",
+   "lines": [
+    450,
+    458
+   ],
+   "anchor": {
+    "line": 456,
+    "words": "mene nerodi, negaoblube ne slishio"
+   },
+   "speaker": "The catechism's answer",
+   "questions": [
+    "C14.S4",
+    "C7.S3"
+   ],
+   "establishes": "A believer who feels that God is angry, does not care and has no promises for him reads the Gospels and Paul, hears sermons, prays the Lord's Prayer and psalms, and goes to the Supper.",
+   "limit": "Pastoral counsel in model form, and damaged; it does not show what any person actually did."
+  },
+  {
+   "id": "p6",
+   "label": "The Supper, and the cup for everyone",
+   "ref": "Fifth part, on the Supper",
+   "lines": [
+    484,
+    509
+   ],
+   "anchor": {
+    "line": 501,
+    "words": "daial tudi to Crv ftufeuo kry pyti"
+   },
+   "speaker": "The catechism's answers",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Jesus truly gives his body. He used no altar or priestly dress and gave no command to carry the sacrament about; all should drink the cup, as Christians did for over a thousand years.",
+   "limit": "A Protestant reading of the institution and of church history, stated as argument. The text is damaged."
+  },
+  {
+   "id": "p7",
+   "label": "Obeying rulers",
+   "ref": "Duties of each estate, on temporal government",
+   "lines": [
+    590,
+    601
+   ],
+   "anchor": {
+    "line": 596,
+    "words": "Daite timu Ceffariu, kar k"
+   },
+   "speaker": "Scripture quotations arranged by the catechism",
+   "questions": [
+    "C9.S4",
+    "C9.S3"
+   ],
+   "establishes": "Authority comes from God; Christians owe taxes, honour and obedience for conscience' sake and pray for kings; rulers must judge justly and help orphans and widows.",
+   "limit": "A string of Bible passages set out as duties. It shows what was taught, not how rulers or subjects acted."
+  },
+  {
+   "id": "p8",
+   "label": "Husbands and wives",
+   "ref": "Duties of each estate",
+   "lines": [
+    602,
+    609
+   ],
+   "anchor": {
+    "line": 603,
+    "words": "Vi Moshye,lubite vashe shene"
+   },
+   "speaker": "Scripture quotations arranged by the catechism",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Husbands are told to love their wives and honour them as the weaker vessel and fellow heirs; wives to submit, winning unbelieving husbands by conduct rather than adornment.",
+   "limit": "Biblical household rules repeated for this audience; not evidence of how marriages went."
+  }
+ ]
+}

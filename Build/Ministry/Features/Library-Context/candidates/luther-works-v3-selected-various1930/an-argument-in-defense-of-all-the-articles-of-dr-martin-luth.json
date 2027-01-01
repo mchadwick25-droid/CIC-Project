@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v3-selected-various1930/an-argument-in-defense-of-all-the-articles-of-dr-martin-luth",
+ "file": "luther_works-v3-selected_various1930.txt",
+ "title": "Luther's defence of every article condemned by the papal bull (Grund und Ursach, 1521)",
+ "row_ids": [
+  "luther_works-v3-selected_various1930--an-argument-in-defense-of-all-the-articles-of-dr-martin"
+ ],
+ "work_lines": [
+  148,
+  6278
+ ],
+ "in_brief": "Luther answers the papal bull Exsurge Domine article by article, arguing from Scripture for teachings it condemned, among them those on faith and the sacraments, sin after baptism, free will, purgatory and the papacy. It is his own polemical defence, in a German version he began while his Latin one was in press.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Luther names himself as author and says he has undertaken to prove by Scripture all the articles the bull condemned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "Wherefore I, Doctor Martin Luther by name, have"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor says the completed German work came from the press on 1 March 1521, and Luther forwarded it on 6 March.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 316,
+     "words": "On the 6th of March he forwarded the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preface greets all good Christians who may read the book or hear it read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 380,
+     "words": "To all good Christians"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The work answers the papal bull Exsurge Domine, which condemns forty-one points from Luther's writings and demands he recant within sixty days or face excommunication. The editor calls it an admonition, not strictly an excommunication.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 260,
+     "words": "This bul—E xsurge Domine—was not, properly speaking, a bull of"
+    },
+    {
+     "line": 176,
+     "words": "THE work here presented bears the German title"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a polemical defence. After a preface answering charges against Luther himself, it works through the condemned articles, on faith and sacraments, sin after baptism, papacy, free will, purgatory and more.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 452,
+     "words": "pretensions for proofs. But first I must defend myself"
+    },
+    {
+     "line": 701,
+     "words": "Therefore, the pope and his great following"
+    },
+    {
+     "line": 838,
+     "words": "faith in the sacraments"
+    },
+    {
+     "line": 1187,
+     "words": "THE SECOND ARTICLE"
+    },
+    {
+     "line": 4345,
+     "words": "ment vicar of Christ over all the churches"
+    },
+    {
+     "line": 5813,
+     "words": "THE THIRTY-SIXTH ARTICLE"
+    },
+    {
+     "line": 6004,
+     "words": "I have never yet denied that there is a purgatory"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is Luther's own side of the quarrel, sharply worded against the pope and the authors of the bull.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5522,
+     "words": "Woe to thee, Antichrist!"
+    },
+    {
+     "line": 6221,
+     "words": "In this article, nay, in the whole bull, John Eck was the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is Luther's German version of his Latin Assertio, begun while the Latin was in press; the editor quotes Luther's own letter calling it smoother and simpler than the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 311,
+     "words": "was still in press Luther began the preparation"
+    },
+    {
+     "line": 318,
+     "words": "smoother and simpler"
+    },
+    {
+     "line": 347,
+     "words": "Luther to Spalatin, Jan. 16th, 1521"
+    },
+    {
+     "line": 176,
+     "words": "THE work here presented bears the German title"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The English here is from the Philadelphia Edition, volume three, with an introduction signed by Charles M. Jacobs; the translators followed Clemen's German text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 363,
+     "words": "CHARLES M. JACOBS."
+    },
+    {
+     "line": 355,
+     "words": "lators have followed the text of O. CrEmeN"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor counts it among Luther's four replies to the bull; two earlier ones had defended only some of the condemned articles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 178,
+     "words": "rémische Bulle unrechtlich verdammt sind. It is"
+    },
+    {
+     "line": 300,
+     "words": "learned circles and contained a detailed defence of but six"
+    },
+    {
+     "line": 302,
+     "words": "work and discusses the first twelve articles"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The last section ends with a passage which, the editor notes, is found in Luther's manuscript but not in the printed texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6250,
+     "words": "This passage is found in Luther’s manuscript, but not in the printed texts"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Where Luther says he must retract an article, he restates it more sharply against the bull; this is not a withdrawal.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5511,
+     "words": "Therefore I must retract"
+    },
+    {
+     "line": 5514,
+     "words": "The very best good work is a venial sin according to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan damages the printed headings that state several articles, so read an article's wording in a sound copy before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5817,
+     "words": "sin, free will exists only in name soa"
+    },
+    {
+     "line": 721,
+     "words": "Bigs heresy. to hold that ithe"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The condemned points come from Luther's earlier writings. The editor traces thirteen of the forty-one to his 1518 explanation of the Ninety-five Theses, and notes give a source article by article.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "out of which 13 of the 41 articles condemned in the bull of 1520 are taken"
+    },
+    {
+     "line": 2102,
+     "words": "Sermon on Indulgence and Grace"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Not every article is defended with equal force. On three about souls in purgatory Luther says he spoke only in an academic way and offers opinions without definite proof.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6171,
+     "words": "These three articles I have discussed only in an academic"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's introduction, lines 173-365, and the preface, lines 368-715"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture as the measure of all other teachers",
+   "ref": "Preface",
+   "lines": [
+    597,
+    665
+   ],
+   "anchor": {
+    "line": 637,
+    "words": "This is my answer to those also who accuse me of"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Luther says he trusts church teachers only as far as they prove their views from Scripture, which he calls the master of all writings.",
+   "limit": "His own argument in self-defence; the quotation of Augustine is, the editor notes, very freely rendered."
+  },
+  {
+   "id": "p2",
+   "label": "Sacraments do not give grace without faith",
+   "ref": "The First Article",
+   "lines": [
+    718,
+    993
+   ],
+   "anchor": {
+    "line": 838,
+    "words": "not the sacraments, but faith in the sacraments, that gives"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1",
+    "C4.S5"
+   ],
+   "establishes": "Luther argues that sacraments need repentance and firm faith; faith in the sacrament, not the bare rite, gives life and righteousness.",
+   "limit": "His case against opponents' teaching; their view is given only as he reports it."
+  },
+  {
+   "id": "p3",
+   "label": "Sin remaining in the baptised",
+   "ref": "The Second Article",
+   "lines": [
+    1187,
+    1344
+   ],
+   "anchor": {
+    "line": 1196,
+    "words": "Thou shalt not have evil desire"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "Luther argues from Paul that inherited evil desire stays in baptised saints until death, at war with their own spirit.",
+   "limit": "Luther's reading of Romans and Galatians against the bull; one side of a disputed point."
+  },
+  {
+   "id": "p4",
+   "label": "Indulgences and the satisfaction for sin",
+   "ref": "The Fifth Article",
+   "lines": [
+    2066,
+    2208
+   ],
+   "anchor": {
+    "line": 2187,
+    "words": "This article, therefore, stands. Penance has not three"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S7",
+    "C7.S5"
+   ],
+   "establishes": "Luther denies that the satisfaction indulgences claim to remit rests on Scripture, while keeping penalty and chastisement for sin.",
+   "limit": "His argument of 1521; it states his own position and reports the papal one only to refute it."
+  },
+  {
+   "id": "p5",
+   "label": "Even the best good works are sin",
+   "ref": "The Thirty-first and Thirty-second Articles",
+   "lines": [
+    5289,
+    5522
+   ],
+   "anchor": {
+    "line": 5327,
+    "words": "Isaiah lxiv says, “We are all of us unclean"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Luther says a righteous person sins in every good work and should rely wholly on God's mercy.",
+   "limit": "His deliberately sharpened statement, answering condemnation. When he says he must retract the article, he restates it more strongly."
+  },
+  {
+   "id": "p6",
+   "label": "Whether heretics may be burned",
+   "ref": "The Thirty-third Article",
+   "lines": [
+    5533,
+    5658
+   ],
+   "anchor": {
+    "line": 5546,
+    "words": "which to prove that the burning of heretics is the will of"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Luther argues that burning heretics is against the will of the Spirit, and calls Hus and Jerome of Prague good Christians burned by papists.",
+   "limit": "A 1521 argument from one man; its historical claim that the Church never burned a heretic is his assertion, not checked here."
+  },
+  {
+   "id": "p7",
+   "label": "Free will after Adam's fall",
+   "ref": "The Thirty-sixth Article",
+   "lines": [
+    5813,
+    5996
+   ],
+   "anchor": {
+    "line": 5961,
+    "words": "Therefore I wish that the word “free will” had never"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Luther argues that without grace the will can only sin, and wishes the term free will had never been invented.",
+   "limit": "Luther's own position in controversy; he quotes Augustine and Scripture in his own support."
+  },
+  {
+   "id": "p8",
+   "label": "What Luther holds about purgatory",
+   "ref": "The Thirty-seventh Article",
+   "lines": [
+    5997,
+    6130
+   ],
+   "anchor": {
+    "line": 6004,
+    "words": "I have never yet denied that there is a purgatory"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C3.S5",
+    "C5.S1a"
+   ],
+   "establishes": "In 1521 Luther still holds that there is a purgatory but says Scripture cannot prove it, and denies that 2 Maccabees is Holy Scripture.",
+   "limit": "His position in this 1521 work. He says he cannot force others to agree, and that those who do not believe in purgatory are not heretics for that."
+  }
+ ]
+}

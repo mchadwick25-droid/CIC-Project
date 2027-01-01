@@ -1,0 +1,469 @@
+{
+ "schema_version": 1,
+ "work_key": "krey-first-crusade-accounts-of-eye-witnesses-and-p/krey-the-first-crusade-the-eyewitness-accounts-in-english-19",
+ "file": "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt",
+ "title": "The First Crusade: accounts by eyewitnesses and participants, in English (Krey, 1921)",
+ "row_ids": [
+  "krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921--krey-the-first-crusade-the-eyewitness-accounts-in-english"
+ ],
+ "work_lines": [
+  227,
+  14040
+ ],
+ "in_brief": "August Krey's 1921 book joins chronicles and letters about the First Crusade, in English and in order of events. Some writers marched, some were churchmen who stayed at home and rewrote an earlier account, and some gathered news later. They do not all see events the same way.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The accounts are by many hands, among them the unnamed author of the Gesta, Raymond, Fulcher of Chartres, Anna Comnena, Robert, Baldric, Guibert, Ekkehard, Raoul of Caen and Albert.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 516,
+     "words": "to us is commonly known as the Gcsta."
+    },
+    {
+     "line": 634,
+     "words": "The  third  account  of  the  Crusade  as  a  whole"
+    },
+    {
+     "line": 813,
+     "words": "together as literary histories. None of the writers accompanied the"
+    },
+    {
+     "line": 784,
+     "words": "The value of the account by Albert of Aix"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Princeton University Press published Krey's translation in 1921; former students helped, including Sister Frances Rita Ryan, who contributed the Fulcher passages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "Published 1921"
+    },
+    {
+     "line": 110,
+     "words": "Sj^ecial acknowledgment is due to Sister Frances Rita"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a source collection: excerpts from chronicles arranged by stages of the expedition, with fourteen letters set into the narrative.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "These letters,^ of which fourteen are here translated"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Krey says he compiled the book to ease the path of students hindered by their lack of Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "In these lack-o-Latin days students seeking"
+    },
+    {
+     "line": 94,
+     "words": "ameliorate these difficulties that the present volume"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Krey says the original writings were meant to inform the people of their own time, and calls them that age's newspapers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 375,
+     "words": "to the fact that these writings were intended"
+    },
+    {
+     "line": 376,
+     "words": "They were the newspapers of the time"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The book is in English. Krey says he tried to keep each writer's style, and that crusaders' letters were drawn up in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 840,
+     "words": "In the translation of these accounts a conscious effort"
+    },
+    {
+     "line": 452,
+     "words": "themselves willingly to the task of drawing up letters"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Krey holds the Gesta was written before the end of 1101, Fulcher's history first appeared in 1105, and Raymond wrote possibly no earlier than 1102.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 524,
+     "words": "His book was written"
+    },
+    {
+     "line": 661,
+     "words": "friends. It first appeared in 1105"
+    },
+    {
+     "line": 625,
+     "words": "of an eye-witness, written possibly no earlier than"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Krey puts Robert's history before 1107, Baldric's after 1107, and Guibert's between 1108 and 1112.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 823,
+     "words": "Marmoutier, sometime before 1107."
+    },
+    {
+     "line": 827,
+     "words": "to the Gesta account. His work was written after 1107"
+    },
+    {
+     "line": 830,
+     "words": "He composed his book between 1108"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Krey says the Gesta's author followed Bohemund as far as Antioch and thinks he was a lesser knight; he praises his fairness to rival leaders and Turkish foes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 519,
+     "words": "work. He accompanied the Italian Norman prince, Bohemund,"
+    },
+    {
+     "line": 539,
+     "words": "leaders would indicate that he was a lesser knight"
+    },
+    {
+     "line": 553,
+     "words": "unusual fairness and impartiality toward the rival"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Raymond, chaplain to Count Raymond of Toulouse, writes partly to defend the Holy Lance; Raoul of Caen takes the opposite view of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 607,
+     "words": "Partisan it undoubtedly is, for Raymond was writing"
+    },
+    {
+     "line": 599,
+     "words": "the chaplain of Count Raymond of Toulouse, who"
+    },
+    {
+     "line": 781,
+     "words": "an opposite view from Raymond, is here translated"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Robert, Baldric and Guibert, whom Krey takes to have heard Urban at Clermont, did not go on the expedition; each rewrote the Gesta in a more literary form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 812,
+     "words": "authors were present at the Council of Clermont"
+    },
+    {
+     "line": 813,
+     "words": "None of the writers accompanied the"
+    },
+    {
+     "line": 816,
+     "words": "All three were churchmen of high position"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The versions of Urban's speech at Clermont were written several years later, and Krey says each stresses what appealed to its writer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1323,
+     "words": "speech several years after it occurred"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Albert of Aix never visited the Holy Land and says he drew on participants' testimony; Krey says the value of his account has been much disputed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 784,
+     "words": "The value of the account by Albert of Aix"
+    },
+    {
+     "line": 787,
+     "words": "By his own confession he never visited the Holy"
+    },
+    {
+     "line": 792,
+     "words": "He obtained his information, he says, from the oral"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Krey warns that large numbers in these writers are unreliable and may be only figures of speech for a very great many.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 973,
+     "words": "actual numbers involved, it has become almost a rule"
+    },
+    {
+     "line": 975,
+     "words": "regard almost all numbers over one thousand"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "For the popular bands that set out first, Krey says knowledge comes wholly from later and unsympathetic chronicles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2277,
+     "words": "a result, our information about them comes wholly"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Anna Comnena, daughter of the emperor Alexius, gives a Byzantine view. Krey says she began writing some forty years later, with uncertain dates and often inaccurate facts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 697,
+     "words": "Forty years after the first Crusaders had passed"
+    },
+    {
+     "line": 713,
+     "words": "as a presentation of the Byzantine attitude toward the Latins"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Urban calls the Franks to help Eastern Christians",
+   "ref": "Ch. I, Urban's plea, Fulcher's version",
+   "lines": [
+    1566,
+    1618
+   ],
+   "anchor": {
+    "line": 1592,
+    "words": "who set out thither should lose their lives"
+   },
+   "speaker": "Pope Urban, as written by Fulcher of Chartres",
+   "questions": [
+    "C4.S7",
+    "C9.S4"
+   ],
+   "establishes": "Urban calls all ranks to hasten to 'exterminate this vile race' from Eastern Christian lands, and grants remission of sins to those who die on the way or fighting.",
+   "limit": "Fulcher's version, written years later; the other three versions differ. It is a call to war, in hostile language about the enemy."
+  },
+  {
+   "id": "p2",
+   "label": "God wills it: the Franks, Jerusalem and who should go",
+   "ref": "Ch. I, Urban's plea, Robert the Monk's version",
+   "lines": [
+    1620,
+    1756
+   ],
+   "anchor": {
+    "line": 1732,
+    "words": "we do not command or advise that the old"
+   },
+   "speaker": "Pope Urban, as written by Robert the Monk",
+   "questions": [
+    "C9.S4",
+    "C11.S4"
+   ],
+   "establishes": "Urban appeals to Frankish pride and the Holy Sepulchre, calls the invaders an accursed race, promises remission of sins, and discourages the old, the unfit, and women without husband, brother or guardian from going.",
+   "limit": "Robert's literary version, written after the event; Krey reads Robert as answering like a patriotic Frenchman."
+  },
+  {
+   "id": "p3",
+   "label": "Knighthood turned from killing Christians to Eastern war",
+   "ref": "Ch. I, Urban's plea, Baldric of Dol's version",
+   "lines": [
+    1758,
+    1924
+   ],
+   "anchor": {
+    "line": 1889,
+    "words": "should shudder, brethren, you should shudder at raising"
+   },
+   "speaker": "Pope Urban, as written by Baldric of Dol",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Urban rebukes knights for violence against fellow Christians and tells them to fight the Turks instead, calling that the only righteous warfare.",
+   "limit": "Baldric's version, written after 1107 by a churchman who did not go; its hostile words for Turks are part of the call."
+  },
+  {
+   "id": "p4",
+   "label": "The massacre of Jews in the Rhineland",
+   "ref": "Ch. II, Albert's account of the popular bands",
+   "lines": [
+    2800,
+    2887
+   ],
+   "anchor": {
+    "line": 2806,
+    "words": "they rose in a spirit of cruelty against"
+   },
+   "speaker": "Albert of Aix, writing as narrator",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Cologne citizens, then Count Emico's host at Mainz, kill Jews, even in the bishop's hall; some Jews kill themselves and their children. Albert condemns the greed and forced faith.",
+   "limit": "Albert was not on the crusade; he wrote in the twelfth century from others' reports. He also says the Jews opposed Christ. This is one Christian's judgment."
+  },
+  {
+   "id": "p5",
+   "label": "The capture of Jerusalem, as the Gesta tells it",
+   "ref": "Ch. VII, final assault, Gesta",
+   "lines": [
+    12783,
+    12856
+   ],
+   "anchor": {
+    "line": 12818,
+    "words": "the slaughter was so great that our men waded"
+   },
+   "speaker": "The unnamed author of the Gesta, a participant",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "The crusaders take the city, kill Saracens at the Temple, seize goods and weep for joy at the Sepulchre; next morning some kill those on the roof, angering Tancred.",
+   "limit": "A participant's account from the victors' side; Krey says it was probably composed as the march went on."
+  },
+  {
+   "id": "p6",
+   "label": "Raymond calls the slaughter a just judgment of God",
+   "ref": "Ch. VII, final assault, Raymond",
+   "lines": [
+    13021,
+    13075
+   ],
+   "anchor": {
+    "line": 13035,
+    "words": "in the Temple and porch of Solomon"
+   },
+   "speaker": "Raymond of Aguilers, a chaplain on the expedition",
+   "questions": [
+    "C9.S4",
+    "C9.S6"
+   ],
+   "establishes": "Raymond describes killing and torture, calls the bloodshed at the Temple God's just judgment, and celebrates the day as the justification of all Christianity.",
+   "limit": "One victor's theology of the event; it does not give the victims' view.",
+   "read_with": "The Gesta at lines 12783-12856 and the leaders' report at lines 13820-13835."
+  },
+  {
+   "id": "p7",
+   "label": "The trial by fire of the Holy Lance",
+   "ref": "Ch. VI, the trial of the Lance, Raymond",
+   "lines": [
+    11519,
+    11630
+   ],
+   "anchor": {
+    "line": 11568,
+    "words": "He stopped for a brief moment in the midst"
+   },
+   "speaker": "Raymond, reporting Peter Bartholomew and witnesses",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Peter Bartholomew walks through fire holding the Lance to prove it; the crowd presses on him and wounds him badly. Raymond reports only a slight burn and takes the trial as proof.",
+   "limit": "Raymond defended the Lance. Raoul says Peter fell burned and died next day, and Krey's note says Fulcher, who was absent, apparently treated the outcome as refuting it.",
+   "read_with": "Lines 11834-12077, his death and Raoul's account."
+  },
+  {
+   "id": "p8",
+   "label": "Twenty years on: Westerners settled in the East",
+   "ref": "Epilogue, Fulcher",
+   "lines": [
+    14000,
+    14040
+   ],
+   "anchor": {
+    "line": 14008,
+    "words": "dentals now have been made Orientals"
+   },
+   "speaker": "Fulcher of Chartres",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Fulcher says some settlers from the West have homes and servants by inheritance, some have Syrian, Armenian or baptized Saracen wives, both races share languages, and God makes the poor rich there.",
+   "limit": "A settler's hopeful picture, also inviting others to stay; it does not show how local people saw it."
+  }
+ ]
+}

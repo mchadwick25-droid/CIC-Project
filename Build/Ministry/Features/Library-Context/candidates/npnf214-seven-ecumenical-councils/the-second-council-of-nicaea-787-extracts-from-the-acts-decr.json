@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf214-seven-ecumenical-councils/the-second-council-of-nicaea-787-extracts-from-the-acts-decr",
+ "file": "npnf214_seven-ecumenical-councils.xml",
+ "title": "The Second Council of Nicaea (787): extracts from the Acts, decree and canons",
+ "row_ids": [
+  "npnf214_seven-ecumenical-councils--the-second-council-of-nicaea-787-extracts-from-the-acts"
+ ],
+ "work_lines": [
+  37853,
+  42287
+ ],
+ "in_brief": "Percival gives imperial letters, extracts from the sessions, a summary of the iconoclast definition of 754, the decree restoring images, the canons and the synod's letter. The iconoclast definition was read out in Session VI beside its refutation; only an epitome of the definition is printed here. Percival's introduction and essays argue for the council's standing.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The section gathers imperial letters, extracts from the sessions, the 754 iconoclast definition, the decree, the canons, a synodal letter and Percival's essays.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37865,
+     "words": "The Sacra to Hadrian."
+    },
+    {
+     "line": 37872,
+     "words": "Session VI. containing the Epitome of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The decree speaks for the synod, gathered by the grace of God and the will of the emperors Constantine and Irene, his mother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39642,
+     "words": "The holy, great, and Ecumenical"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Percival's heading dates the council to 787, under Constantine VI and Irene, with Hadrian as pope.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37859,
+     "words": "a.d. 787. Emperors .— Constantine VI. and"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The imperial letter says Patriarch Paul's dying distress over the synod against images, then his successor Tarasius's demand for a council, taken up by assembled clergy, princes and people, led to the council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38462,
+     "words": "a certain synod hath been held here in order"
+    },
+    {
+     "line": 38496,
+     "words": "by all:  and, moreover, I should demand that an Ecumenical Council"
+    },
+    {
+     "line": 38503,
+     "words": "earnestly entreated our peace-making and pious Sovereignty that an Ecumenical Council"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The imperial letter read at the first session is addressed to the bishops met at Nicaea; the synod's closing letter is addressed to the two rulers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38396,
+     "words": "have met together in the Council of Nice."
+    },
+    {
+     "line": 41206,
+     "words": "To our most religious and most serene princes,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The council speaks against the image-breakers. Its decree calls certain of them priests in name only, and the secretary Leo, speaking in Session VI, calls their definition blasphemy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39662,
+     "words": "because certain priests, priests in name"
+    },
+    {
+     "line": 39186,
+     "words": "the written blasphemy of those calumniators of the Christians"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The iconoclast definition of 754 was read out in Session VI, one speaker giving its words and another the council's answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39199,
+     "words": "John, the deacon, then read the orthodox refutation,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Percival prints only an epitome of the 754 definition, mostly following Hefele, and the decree's creed is cut short with an ellipsis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39208,
+     "words": "In this epitome of the"
+    },
+    {
+     "line": 39684,
+     "words": "We believe…life of the world to come."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Percival translates Greek acts and decree. He says he uniformly uses \"venerate\" for proskyneo and \"adore\" for latreuo, but the decree as printed has \"reverence\" and \"true worship\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38187,
+     "words": "therefore when it became necessary to translate the Greek acts"
+    },
+    {
+     "line": 38201,
+     "words": "In the following translations I have uniformly"
+    },
+    {
+     "line": 39743,
+     "words": "due salutation and honourable reverence"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Percival says he need not judge whether the decision is true, yet argues at length that the council is certainly ecumenical and its teaching not idolatrous.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37946,
+     "words": "As I have noted in the previous pages my task is not"
+    },
+    {
+     "line": 37953,
+     "words": "This Council was certainly"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The decree places itself in line with the six earlier ecumenical councils and repeats their condemnations, including those on two wills in Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39681,
+     "words": "following the Six Ecumenical Synods"
+    },
+    {
+     "line": 39716,
+     "words": "that in Christ there be two wills and two operations"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Canon III cites the Nicene canon of 325 on how a bishop is to be appointed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40239,
+     "words": "as was decreed by the holy fathers of Nice in the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The session extract says Pope Hadrian's letter was apparently not read entire, and a passage was omitted with the legates' consent, on Anastasius's report.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38750,
+     "words": "First was read that to Constantine and Irene, but not in"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The patristic proofs in the 754 definition are largely summarised by Hefele, who calls the Epiphanius passage spurious and another an insertion into Theodotus of Ancyra. Do not quote them as the iconoclasts' wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39351,
+     "words": "passage from Epiphanius and to one inserted into the writings of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Percival says Charlemagne's realm and the English Church did not accept the council. The Caroline Books opposed it; Hefele holds that Frankfort (794) did too, which Binius disputed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 41586,
+     "words": "except the realm of Charlemagne"
+    },
+    {
+     "line": 41619,
+     "words": "there were written what we call the"
+    },
+    {
+     "line": 42074,
+     "words": "against the Second Ecumenical Council of Nice"
+    },
+    {
+     "line": 42091,
+     "words": "But two things make me dissent from their"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Percival reports Neale's complaint that the acts lack critical knowledge and credit spurious passages to the Fathers. He finds that neither surprising nor disgraceful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37928,
+     "words": "that the acts display a painful lack of critical knowledge"
+    },
+    {
+     "line": 37929,
+     "words": "several spurious passages are attributed to the Fathers"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The decree restoring holy images",
+   "ref": "Decree of the Synod",
+   "lines": [
+    39638,
+    39801
+   ],
+   "anchor": {
+    "line": 39732,
+    "words": "that just as the figure of"
+   },
+   "speaker": "The council of 787",
+   "questions": [
+    "C2.S8",
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "Images are to be set up in churches, houses and by the road, and honoured with salutation, incense and lights, but not with the adoration due to God.",
+   "limit": "The council's definition and its anathemas. It states what was to be done; it does not show how widely people agreed."
+  },
+  {
+   "id": "p2",
+   "label": "The iconoclasts on images of Christ",
+   "ref": "Definition of 754, in Session VI",
+   "lines": [
+    39212,
+    39318
+   ],
+   "anchor": {
+    "line": 39305,
+    "words": "The only admissible figure of the humanity of Christ,"
+   },
+   "speaker": "The iconoclast council of 754, in the editor's epitome",
+   "questions": [
+    "C2.S8",
+    "C7.S2"
+   ],
+   "establishes": "They say painting Christ mixes or divides his natures. The only admissible figure of his humanity is the Supper's bread and wine; through the Spirit and the priest, the bread becomes his divine body.",
+   "limit": "The opponents of 787, in epitome, read out to be refuted. Their view, not the seventh council's."
+  },
+  {
+   "id": "p3",
+   "label": "The iconoclasts on saints' images and their ban",
+   "ref": "Definition of 754, anathemas",
+   "lines": [
+    39319,
+    39453
+   ],
+   "anchor": {
+    "line": 39358,
+    "words": "Supported by the Holy Scriptures and the Fathers, we"
+   },
+   "speaker": "The iconoclast council of 754, in the editor's epitome",
+   "questions": [
+    "C2.S8",
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "They ban painted likenesses in church and home, yet affirm Mary as Mother of God and the value of the saints' intercession.",
+   "limit": "An epitome with cut passages, preserved by opponents. It shows the 754 position, not practice after it."
+  },
+  {
+   "id": "p4",
+   "label": "A bishop renounces iconoclasm",
+   "ref": "Session I, Basil of Ancyra",
+   "lines": [
+    38543,
+    38646
+   ],
+   "anchor": {
+    "line": 38597,
+    "words": "And receiving their holy and honourable reliques with"
+   },
+   "speaker": "Basil, bishop of Ancyra",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Basil asks to be received back, confesses that he venerates relics and images, asks the saints' intercession and anathematizes those who call images idols.",
+   "limit": "A recantation made before the council that received him. It shows what Basil offered and the council accepted, not necessarily his private mind."
+  },
+  {
+   "id": "p5",
+   "label": "The emperors open the council",
+   "ref": "Imperial Sacra, Session I",
+   "lines": [
+    38389,
+    38532
+   ],
+   "anchor": {
+    "line": 38447,
+    "words": "To every one is given the"
+   },
+   "speaker": "Constantine and Irene, sovereigns",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The rulers say they convened the bishops, tell how Tarasius became patriarch and asked for a council, promise free speech and urge that innovations be cut away.",
+   "limit": "The court's own account of its motives. The promise of free speech is its claim."
+  },
+  {
+   "id": "p6",
+   "label": "Canon III: princes may not choose bishops",
+   "ref": "Canon III",
+   "lines": [
+    40229,
+    40247
+   ],
+   "anchor": {
+    "line": 40233,
+    "words": "Let every election of a bishop,"
+   },
+   "speaker": "The council's canon",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "Elections of bishops, presbyters or deacons made by princes are void; bishops choose a bishop, with the metropolitan confirming.",
+   "limit": "A rule of what should be. It does not report how appointments were actually made. Van Espen, in the notes, applies it to forced intrusion, not to nomination by Catholic princes."
+  },
+  {
+   "id": "p7",
+   "label": "Canon IV: bishops must not extort gifts",
+   "ref": "Canon IV",
+   "lines": [
+    40273,
+    40309
+   ],
+   "anchor": {
+    "line": 40283,
+    "words": "Therefore we being taught by him do decree, that under no"
+   },
+   "speaker": "The council's canon",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "No bishop may invent pretexts to exact gold or gifts from those under him, or suspend clergy or close churches for gain or out of personal feeling.",
+   "limit": "A prohibition, which implies a concern but does not show how common the abuse was."
+  },
+  {
+   "id": "p8",
+   "label": "Percival on veneration and adoration",
+   "ref": "Introduction, what the council decreed",
+   "lines": [
+    38159,
+    38209
+   ],
+   "anchor": {
+    "line": 38171,
+    "words": "The Greek language has in this respect a great advantage"
+   },
+   "speaker": "Henry Percival, the editor",
+   "questions": [
+    "C2.S8",
+    "C13.S5"
+   ],
+   "establishes": "Percival explains that the council allowed veneration to images and reserved adoration to God, and sets out his English for the Greek terms.",
+   "limit": "The editor's explanation and defence, not a text of the council."
+  }
+ ]
+}

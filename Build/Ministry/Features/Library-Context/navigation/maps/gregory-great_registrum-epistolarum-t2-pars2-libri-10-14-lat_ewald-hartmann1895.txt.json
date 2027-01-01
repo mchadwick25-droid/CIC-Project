@@ -1,0 +1,9 @@
+{"file":"gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt","sha256":"ada5e8fde901f2a01e9f5a6a0cb6df873d8ab291a4a636140a3153bcadeba9ae","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":321380,"covered":0.989,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":358,"ok":true},"appendix":{"n":5,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":7790,"ok":true}},"contents_lines":[[1760,1801],[1946,2208],[5773,5867],[6583,9705],[6630,6720],[7155,7216],[7686,7723],[7974,8055],[8103,8263],[8550,8628],[8661,8715],[8822,8841],[9232,9267],[9303,9356],[56068,56074]]},"sections":[
+["part1",1,"PRIMA PARS REGISTRI HADRIANI = r.",510,552,358,0,"579d10e8d2d8"],
+["part2",1,"SECUNDA PARS REGISTRI HADRIANI = g.",555,56103,317341,0,"42b811f665e8"],
+["part2/appendix1",2,"Appendia; I —",5839,19741,122086,4,"a01f7918fbca"],
+["part2/appendix2",2,"APPENDIX II.",19744,19832,819,0,"d4ee892e7fc4"],
+["part2/appendix3",2,"APPENDIX III. / EPISTOLAE PELAGII lUNIORIS PAPAE AD EPIS(.'OPOS HI8TRIAE.",19835,21416,14762,0,"41dc2797ebaf"],
+["part2/appendix4",2,"APPENDIX IV.",21419,21486,523,0,"2b9510e61499"],
+["part2/appendix5",2,"APPENDIX V. / EPITAPHroM SANCTI GREGORII PAPAE.",21489,56103,161425,4,"28766a76bb29"]
+]}

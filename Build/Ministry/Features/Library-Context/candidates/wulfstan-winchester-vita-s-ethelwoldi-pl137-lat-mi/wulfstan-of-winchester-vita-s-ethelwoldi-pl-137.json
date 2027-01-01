@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "wulfstan-winchester-vita-s-ethelwoldi-pl137-lat-mi/wulfstan-of-winchester-vita-s-ethelwoldi-pl-137",
+ "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt",
+ "title": "Life of Saint Æthelwold, attributed to Wulfstan of Winchester (Patrologia Latina 137)",
+ "row_ids": [
+  "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853--wulfstan-of-winchester-vita-s-ethelwoldi-pl-137"
+ ],
+ "work_lines": [
+  6023,
+  8137
+ ],
+ "in_brief": "A Latin saint's life of Bishop Æthelwold of Winchester, attributed, not certainly, to his disciple Wulfstan. The writer draws on what he saw and what older people told him. He sides with Æthelwold against the clergy he removed, and closes with healings at the tomb.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives the Life to Wulfstan, monk and disciple of Æthelwold, only with 'as it seems'; Mabillon argues for him from William of Malmesbury, the period and the verses in it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5782,
+     "words": "Auctore, ut videtur, WoLsTano monacho"
+    },
+    {
+     "line": 5817,
+     "words": "presilit scriptor alter anonymus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Mabillon says the Life stands without an author's name in a manuscript of Saint-Évroul written in that age.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5821,
+     "words": "absque auctoris nomine habetur in codice Uticensi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Mabillon places Ælfric's short life earlier; its preface puts it twenty years after the bishop's death. This one, he says, relates the same things, often in the same words, and adds others.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5813,
+     "words": "mus videtur Alfricus Abandoniensis"
+    },
+    {
+     "line": 5858,
+     "words": "transactis videlicet viginti"
+    },
+    {
+     "line": 5843,
+     "words": "jdcirco pretulimus, quod hic eadem omnino"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The writer says he records what he and others saw themselves and what they learned from the faithful report of older people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6061,
+     "words": "prasentes ipsi vidimus, et quz fideli"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The text reports Æthelwold's translation in the twelfth year after his death in 984, so it was written after that translation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7629,
+     "words": "reddidit in Kalendis Augusti, anno Dominic"
+    },
+    {
+     "line": 7680,
+     "words": "Anno duodecimo post obitum"
+    },
+    {
+     "line": 7782,
+     "words": "usque in præsentem diem, ubi etiam nobis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface hopes the short account will profit its writers and those who will read or hear it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6064,
+     "words": "qui scripsimus, et eis qui leeturi vel audituri sunt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The writer says he set it down so that the memory of so great a father would not be wholly lost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6059,
+     "words": "aliqua narrare dignum duximus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a saint's life: birth signs, monastic reform, virtues, miracles, death and healings at the tomb, followed in the volume by hymns and mass prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6058,
+     "words": "De eujus ortu, gestis et obitu"
+    },
+    {
+     "line": 7829,
+     "words": "Incipit hymnus in honore S. Adelwoldi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer is Æthelwold's partisan against the Winchester clergy he removed, describing them as sunk in pride, excess, unlawful marriages and drunkenness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6712,
+     "words": "canonici neſandis scelerum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The Latin prose includes verse by the author; the editor, echoing William of Malmesbury, calls its style middling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5956,
+     "words": "Vita S. Ethelwoldi, quz mediocri sty/o"
+    },
+    {
+     "line": 7504,
+     "words": "hoc carmen cecinimus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Migne's 1853 Patrologia Latina volume 137, reprinting Mabillon's edition; the scan has two interleaved columns and many misread words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5785,
+     "words": "Apud Mabill., Acta SS. Bened. Sec. V"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair: two columns"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The footnotes quote Ælfric's parallel wording; they are the editor's apparatus, not part of this Life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7225,
+     "words": "Quidam monachus sub eo degens"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The Life itself names a monk Wulfstan the Cantor, in the third person, who takes a blind man to Æthelwold's tomb.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7711,
+     "words": "cognomento Cantorem. Hie cum ex"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The poem on the dedication of the church speaks of King Æthelred as still on the throne 'today', so those verses at least were written in his reign.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7540,
+     "words": "Regis Edelredi facie"
+    },
+    {
+     "line": 7541,
+     "words": "In regni solio qui superest hodie"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Mabillon notes that his copy of Ælfric puts Æthelwold's death on 30 July, while this Life puts it on 1 August.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5995,
+     "words": "Alfricus assignat tertio Kalendas Augusti"
+    },
+    {
+     "line": 7629,
+     "words": "in Kalendis Augusti"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Ælfric's life is also held, in Stevenson's 1858 edition. Stevenson accepts Wulfstan as author of this one and says each life has details the other lacks.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "aelfric_vita-s-aethelwoldi-in-chronicon-monasterii-de-abingdon-v2-lat_stevenson1858.txt",
+     "line": 19801,
+     "words": "satisfactory  grounds,  is  ascribed  to  Wolstan"
+    },
+    {
+     "file": "aelfric_vita-s-aethelwoldi-in-chronicon-monasterii-de-abingdon-v2-lat_stevenson1858.txt",
+     "line": 19840,
+     "words": "Although  the  biography  by  Wolstan"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, lines 6023-6066, and the editor's observations, lines 5791-6022"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: purpose and witnesses",
+   "ref": "Preface",
+   "lines": [
+    6023,
+    6066
+   ],
+   "anchor": {
+    "line": 6061,
+    "words": "prasentes ipsi vidimus, et quz fideli"
+   },
+   "speaker": "The author (attributed to Wulfstan)",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The author's purpose and sources: eyewitness memory and elders' reports, offered so Æthelwold is not forgotten.",
+   "limit": "A short conventional preface by a writer who says he was a witness; it does not say which later stories rest on which source."
+  },
+  {
+   "id": "p2",
+   "label": "Clergy expelled from Winchester",
+   "ref": "chs. 16-18",
+   "lines": [
+    6664,
+    6810
+   ],
+   "anchor": {
+    "line": 6712,
+    "words": "canonici neſandis scelerum"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Æthelwold becomes bishop, and with King Edgar's leave removes the married, disorderly clergy of the Old Minster and settles monks from Abingdon; three clergy later turn monk.",
+   "limit": "A monastic partisan's charges; the expelled clergy are heard only through him. The scan interleaves lines from the next chapters."
+  },
+  {
+   "id": "p3",
+   "label": "The poisoned cup",
+   "ref": "ch. 19",
+   "lines": [
+    6746,
+    6850
+   ],
+   "anchor": {
+    "line": 6819,
+    "words": "Invidia elericorum datum est episcopo venenum"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Clergy are said to poison the bishop's drink; he rebukes his own faith, recalls Christ's promise about deadly drink, recovers and forgives the offender.",
+   "limit": "A miracle story naming opponents as culprits, told by the bishop's admirer; the two scanned columns are out of reading order.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "Severity, gentleness and famine relief",
+   "ref": "chs. 28-29",
+   "lines": [
+    7014,
+    7063
+   ],
+   "anchor": {
+    "line": 7032,
+    "words": "acerba ſames universam Britannize"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "He was stern to the unruly and gentle to the humble; in a famine he spent his money, then broke up church silver to feed the starving.",
+   "limit": "An admirer's portrait, likening him to Saint Lawrence; it shows the ideal of a bishop as this writer held it."
+  },
+  {
+   "id": "p5",
+   "label": "Sickness, diet and teaching",
+   "ref": "chs. 30-31",
+   "lines": [
+    7065,
+    7106
+   ],
+   "anchor": {
+    "line": 7099,
+    "words": "Dulce namque erat ei adolescentes"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Often ill, he ate no meat except during two grave illnesses; he loved teaching the young, explaining Latin books in English and passing on grammar and metre.",
+   "limit": "One bishop's habits as a disciple remembered them; it does not show what ordinary people were taught."
+  },
+  {
+   "id": "p6",
+   "label": "The thief bound and released",
+   "ref": "ch. 33",
+   "lines": [
+    7135,
+    7210
+   ],
+   "anchor": {
+    "line": 7187,
+    "words": "seque latrocinii perpetrasse reatum"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A monk's theft, the bishop's public curse, the monk's arms bound, his private confession and the bishop's mild pardon, likened to Peter's binding and loosing.",
+   "limit": "A miracle story inside one monastery, told to show the bishop's holiness; not a general rule of penance."
+  },
+  {
+   "id": "p7",
+   "label": "Rebuilding and dedication of the Old Minster",
+   "ref": "ch. 40",
+   "lines": [
+    7493,
+    7612
+   ],
+   "anchor": {
+    "line": 7504,
+    "words": "hoc carmen cecinimus"
+   },
+   "speaker": "The author, with a poem of his own",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "In 980 nine bishops, with King Æthelred and the nobles, dedicated the rebuilt church; the author's poem describes its porches and altars and the feast.",
+   "limit": "Celebratory verse about one great occasion, not ordinary worship."
+  },
+  {
+   "id": "p8",
+   "label": "Death, translation and healings",
+   "ref": "chs. 41-46",
+   "lines": [
+    7615,
+    7826
+   ],
+   "anchor": {
+    "line": 7680,
+    "words": "Anno duodecimo post obitum"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C12.S5",
+    "C13.S5",
+    "C13.S7"
+   ],
+   "establishes": "His death in 984, funeral crowds and burial in the crypt; the body moved into the choir in the twelfth year after; visions, healings and a thief freed.",
+   "limit": "Cult narrative meant to show sanctity. The writer says some healings happened while he and others looked on; the visions are reported at second hand."
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "mirk-festial-enm-erbe1905/mirk-s-festial-part-i-ed-theodor-erbe-eets-es-96",
+ "file": "mirk_festial-enm_erbe1905.txt",
+ "title": "Mirk's Festial, Part I: Middle English sermons for the Church's year",
+ "row_ids": [
+  "mirk_festial-enm_erbe1905--mirk-s-festial-part-i-ed-theodor-erbe-eets-es-96"
+ ],
+ "work_lines": [
+  679,
+  15675
+ ],
+ "in_brief": "John Mirk's Middle English sermons for the Church's feasts and seasons, addressed to congregations, with a section to arm priests. The preacher upholds church teaching, defends images and often makes a point with a tale. This is an uncorrected scan, so check wording against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1905 title page names the author of this collection of sermons as Johannes Mirkus, that is John Mirk.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "JOHANNES MIRKUS (JOHN MIRK)."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A Latin colophon in Mirk's verse handbook calls him a canon regular of Lilleshall. Its editor, Peacock, says nothing else is known of him and also ascribes these sermons to him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8740,
+     "words": "regularem Monasterij de Lylleshul",
+     "file": "mirk_instructions-for-parish-priests-enm_peacock1868.txt"
+    },
+    {
+     "line": 2415,
+     "words": "he was a canon of Lilleshall",
+     "file": "mirk_instructions-for-parish-priests-enm_peacock1868.txt"
+    },
+    {
+     "line": 2437,
+     "words": "Mirk was the author of another book",
+     "file": "mirk_instructions-for-parish-priests-enm_peacock1868.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Peacock dates the copy of Mirk's verse handbook in British Museum Claudius A. II to 1450 at the latest, and says the same volume holds a copy of these sermons.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2400,
+     "words": "written out, in the editor's opinion, not later than the year",
+     "file": "mirk_instructions-for-parish-priests-enm_peacock1868.txt"
+    },
+    {
+     "line": 2439,
+     "words": "A copy is preserved in the",
+     "file": "mirk_instructions-for-parish-priests-enm_peacock1868.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Corpus Christi sermon defends images \"whatever these Lollards say\". So that sermon, at least, was written when Lollard objections were current.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9096,
+     "words": "whateuer ]7es Lollardes sayn"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are sermons for the Church's feasts and seasons. Some leave the day as \"N.\", to be filled in by the preacher announcing it to his people.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14380,
+     "words": "such a day N. je schull haue your"
+    },
+    {
+     "line": 13820,
+     "words": "such a clay N. 5c scliull liauc"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The sermons speak to a congregation, commonly as \"Good men and women\", about what they are to do, believe and keep.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 691,
+     "words": "Good me?i and woymen, Ipya day, as je knowen well"
+    },
+    {
+     "line": 4896,
+     "words": "Good men and woyinen, J?e9 wordes pai I haue sayde"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "One section, not meant to be preached on Good Friday, arms priests to answer laymen who question them about church services and try to shame them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6791,
+     "words": "Iste Sequens Non Dicendus Est"
+    },
+    {
+     "line": 6795,
+     "words": "For hyt ys of[t] ysene pat lewde men"
+    },
+    {
+     "line": 6799,
+     "words": "forto put horn to ascbame"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preacher speaks as an upholder of church teaching and practice. He defends crucifixes and images against the Lollards and teaches that priests make Christ's body at the altar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9095,
+     "words": "ymages ben necessary in holy"
+    },
+    {
+     "line": 8994,
+     "words": "power forto make ]?is sacramewt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The preacher draws openly on earlier writers and story collections, among them Augustine, Bede, John Beleth and the Golden Legend, and often drives a point home with a tale.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 709,
+     "words": "Seynt Austyne"
+    },
+    {
+     "line": 898,
+     "words": "Seynt Bede tellej^e"
+    },
+    {
+     "line": 13975,
+     "words": "I fynde wrytten yn ' Legenda Aurea.'"
+    },
+    {
+     "line": 9102,
+     "words": "For, as Ion Bellet"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The sermons are in Middle English, with Latin titles and Latin texts that the preacher turns into English for his hearers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4897,
+     "words": "byn J?us to say yn Englysch"
+    },
+    {
+     "line": 4892,
+     "words": "De Dominica Prima Quadragesime"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Erbe's 1905 Part I for the Early English Text Society, edited from Bodleian MS Gough Eccl. Top. 4 with variants. It has text and glossary; introduction and notes were promised for Part II.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "EDITED FROM BODL. MS. GO UGH"
+    },
+    {
+     "line": 322,
+     "words": "This first part contains only the text and a glossary."
+    },
+    {
+     "line": 323,
+     "words": "In the second part, with Introduction, Notes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The main sequence follows the Gough manuscript. The closing appendix, with sermons for weddings and burials and pieces on Mary, comes from British Museum Claudius A. II, except the last miracle, from Harley 2403.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "(From MS. Claudius A. II.)"
+    },
+    {
+     "line": 373,
+     "words": "from which the appendix is"
+    },
+    {
+     "line": 653,
+     "words": "Sermo de Nu2)cijs"
+    },
+    {
+     "line": 15586,
+     "words": "[MS. Harl. 2403.]"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The note heading this file says the text was edited from Claudius A. II and carries Erbe's introduction and notes. The title page and preface show otherwise.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "edited from British Museum MS. Cotton Claudius A. II"
+    },
+    {
+     "line": 292,
+     "words": "EDITED FROM BODL. MS. GO UGH"
+    },
+    {
+     "line": 322,
+     "words": "This first part contains only the text and a glossary."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This is an uncorrected scan. Old letters come out as other signs, and page footnotes of manuscript variants run into the sermons. Check wording against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "readable with the thorn read as j or p"
+    },
+    {
+     "line": 6714,
+     "words": "not in d. D."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year of composition: title pages and provisional preface, lines 260-400; opening, lines 679-700; end of the main text, lines 14900-14945; Peacock preface to the Instructions, lines 2393-2660"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the collection was written: provisional preface, lines 318-400, and Peacock preface to the Instructions, lines 2393-2470"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "a prologue saying why the whole collection was made: opening, lines 679-700; end of the main text, lines 14900-14945; end of the appendix, lines 15620-15675"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The two comings and the fifteen signs before doom",
+   "ref": "Sermon 1, Advent Sunday",
+   "lines": [
+    689,
+    928
+   ],
+   "anchor": {
+    "line": 759,
+    "words": "The fyrst daj', as Saynt Jerom sayth"
+   },
+   "speaker": "The preacher to his congregation",
+   "questions": [
+    "C3.S1",
+    "C3.S8"
+   ],
+   "establishes": "The preacher sets out fifteen days of signs, then Christ as judge showing his wounds, mercy rewarded, the unmerciful rich sent to hell, and the poor sitting in judgment with Christ.",
+   "limit": "A preacher's picture built to move hearers to confession and amends. It shows what was preached, not what hearers believed."
+  },
+  {
+   "id": "p2",
+   "label": "Why the sacrament of the altar was given",
+   "ref": "Sermon 41, Corpus Christi (first cause)",
+   "lines": [
+    8946,
+    9088
+   ],
+   "anchor": {
+    "line": 8993,
+    "words": "forto make his body of bred and wyne yu ]?e auter"
+   },
+   "speaker": "The preacher to the parish",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Every priest, good or bad, has power to make Christ's body. Hearing mass brings benefits, the dying receive it as armour, and a bleeding-host tale answers doubt.",
+   "limit": "One sermon collection's teaching, with promised pardons and wonder tales. The benefits listed are the preacher's claims, attributed partly to Augustine."
+  },
+  {
+   "id": "p3",
+   "label": "Roods and images defended against the Lollards",
+   "ref": "Sermon 41, Corpus Christi (second cause)",
+   "lines": [
+    9089,
+    9128
+   ],
+   "anchor": {
+    "line": 9096,
+    "words": "whateuer ]7es Lollardes sayn"
+   },
+   "speaker": "The preacher to the parish",
+   "questions": [
+    "C7.S4",
+    "C2.S8",
+    "C13.S5"
+   ],
+   "establishes": "Crucifixes and images keep the Passion in mind; honouring them is like honouring a king's seal for the king's sake; they and paintings are the books of the unlearned.",
+   "limit": "The defender's side only. The Lollards' case is not set out here beyond the preacher's dismissal of it."
+  },
+  {
+   "id": "p4",
+   "label": "Confession, penance and what remains for purgatory",
+   "ref": "Sermon 20, first Sunday in Lent",
+   "lines": [
+    5056,
+    5110
+   ],
+   "anchor": {
+    "line": 5069,
+    "words": "yf a curatour 3eue pe more penaunce"
+   },
+   "speaker": "The preacher to the parish",
+   "questions": [
+    "C7.S5",
+    "C3.S5"
+   ],
+   "establishes": "God gives the parish priest power to judge those who confess. Penance too light is made up in purgatory; sin humbly confessed will not damn; hidden sin will be exposed at doomsday.",
+   "limit": "Preaching that urges Lenten confession. The sermon goes on with tales; this is the doctrine it gives before them."
+  },
+  {
+   "id": "p5",
+   "label": "Say the Our Father in English and understand it",
+   "ref": "Sermon 69, on the Lord's Prayer",
+   "lines": [
+    14590,
+    14700
+   ],
+   "anchor": {
+    "line": 14606,
+    "words": "to say your ' Pater 'Noster ' yn Englysche"
+   },
+   "speaker": "The preacher to the parish",
+   "questions": [
+    "C7.S3",
+    "C12.S2"
+   ],
+   "establishes": "Every parish priest must expound the Our Father once or twice a year. Saying it in English is far better than in Latin, since people then understand and say it with devotion.",
+   "limit": "A rule and a recommendation as this preacher states them. It concerns this prayer, not Bible translation or the whole liturgy."
+  },
+  {
+   "id": "p6",
+   "label": "What helps the souls in purgatory",
+   "ref": "Sermon 65, All Souls",
+   "lines": [
+    13952,
+    14097
+   ],
+   "anchor": {
+    "line": 13967,
+    "words": "devot prayng, almes-5euyng, and masse-syngyng"
+   },
+   "speaker": "The preacher to the parish",
+   "questions": [
+    "C3.S5",
+    "C4.S7"
+   ],
+   "establishes": "Prayer, almsgiving and masses help souls in purgatory most. The preacher says few now keep the old custom of giving bread for souls, and supports each point with tales.",
+   "limit": "Parish preaching with wonder stories as proof. It shows the teaching offered, not how many people practised it."
+  },
+  {
+   "id": "p7",
+   "label": "Who may be buried in church or churchyard",
+   "ref": "Appendix, sermon 72",
+   "lines": [
+    15386,
+    15488
+   ],
+   "anchor": {
+    "line": 15392,
+    "words": "sehullon ben byriod in chyrch and in chyrch-jarde"
+   },
+   "speaker": "Instruction addressed to the priest",
+   "questions": [
+    "C12.S5",
+    "C3.S7"
+   ],
+   "establishes": "The priest learns who is refused hallowed ground: the excommunicated, several kinds of unrepentant sinner, and those who kill themselves in despair. Accidental death does not exclude; good people are saved however they die.",
+   "limit": "Burial rules as this text gives them, from the appendix manuscript. Refusal of burial and prayers is stated; individual cases are not shown."
+  },
+  {
+   "id": "p8",
+   "label": "Good Friday prayers, and those not prayed for",
+   "ref": "Sermon 28, Good Friday",
+   "lines": [
+    6715,
+    6745
+   ],
+   "anchor": {
+    "line": 6730,
+    "words": "for cursed meji holy chyrch pvay)?e not"
+   },
+   "speaker": "The preacher to the parish",
+   "questions": [
+    "C3.S7",
+    "C11.S1"
+   ],
+   "establishes": "The church prays for all, including Jews, Saracens, heretics and schismatics, but not the excommunicated. It does not kneel at the prayer for Jews, whom the preacher blames for mocking Christ.",
+   "limit": "Hostile explanation of a liturgical custom by this preacher. It is not evidence about Jews, only about what parishioners were told."
+  }
+ ]
+}

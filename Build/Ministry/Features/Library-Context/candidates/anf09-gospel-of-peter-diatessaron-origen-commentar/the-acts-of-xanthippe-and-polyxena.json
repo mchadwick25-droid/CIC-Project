@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-acts-of-xanthippe-and-polyxena",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The Acts of Xanthippe and Polyxena",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-acts-of-xanthippe-and-polyxena"
+ ],
+ "work_lines": [
+  14212,
+  15185
+ ],
+ "in_brief": "This is a religious novel about two sisters in Spain. Xanthippe is converted when Paul arrives. Polyxena is carried off, and other apostles come into her adventures before she is brought back to Spain. Its Greek editor tentatively placed it in the middle third century.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The introduction calls it a religious novel, similar in form and partly in matter to Greek romances.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14178,
+     "words": "In substance the Acts are a religious novel, similar in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Two parts: Xanthippe's conversion, full of speeches and prayers, then the adventures of her sister Polyxena, who is carried off. Peter, Philip and Andrew are among those who appear.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14189,
+     "words": "The first and longest part of the story (from c. i. to"
+    },
+    {
+     "line": 14195,
+     "words": "title, containing the adventures of Polyxena, the sister of Xanthippe,"
+    },
+    {
+     "line": 14199,
+     "words": "Peter, Philip, and Andrew, an ass-driver"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor of the Greek text, M. R. James, is inclined to place its writing about the middle of the third century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14182,
+     "words": "The editor of the Greek text is"
+    },
+    {
+     "line": 14183,
+     "words": "inclined to assign its composition to about the middle of the third"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "From its contents, the introduction reports, the author apparently knew and used the Acts of Paul and Thecla, of Peter and of Andrew.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14184,
+     "words": "century, reasoning from its relations to the Acts of Paul, and those of"
+    },
+    {
+     "line": 14186,
+     "words": "Thus a knowledge of the Acts of Paul and Thecla may be inferred from c."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The story itself names Thecla: a prefect's son tells of a maid who believed Paul's preaching, followed him and was condemned to the wild beasts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15092,
+     "words": "this God, and a certain maid, whose name was Thecla, believing him"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The introduction says the story is based on the belief that Paul did visit Spain, as he said he intended in Romans. It calls the work a novel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14178,
+     "words": "In substance the Acts are a religious novel, similar in"
+    },
+    {
+     "line": 14180,
+     "words": "Tatius, Heliodorus, and others, and based upon the belief that St. Paul"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Near the end the narrator speaks in the first person as Onesimus, told in a revelation to take the two maids to Paul in Spain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15126,
+     "words": "And as I, Onesimus, was sailing into"
+    },
+    {
+     "line": 15130,
+     "words": "one youth. Assist them and take them to Paul. When we"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "In the story Paul upholds lawful marriage for those who burn, yet says people mindful of judgment cast out fleshly desire.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14706,
+     "words": "The great Paul was teaching thus, Let those"
+    },
+    {
+     "line": 14714,
+     "words": "inexorableness of death, cast out all desire that cleaves to the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The Greek editor knew only one manuscript, an eleventh-century copy in Paris. The introduction says few writers seem to have known the work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14174,
+     "words": "by Montague Rhodes James, M.A., from the only"
+    },
+    {
+     "line": 14176,
+     "words": "with the saints of the early church, and few writers seem to have known"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The original text is Greek, first edited in 1893 in Texts and Studies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14172,
+     "words": "The original Greek text of this"
+    },
+    {
+     "line": 14173,
+     "words": "work is edited for the first time in Text and Studies, Vol. II., No. 3"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English translation in this volume is by W. A. Craigie.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13075,
+     "words": "The Acts of Xanthippe and"
+    },
+    {
+     "line": 13078,
+     "words": "Translated by"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The introduction says the first part is harder to translate, some words are doubtful, and Gennadius called the Greek full of errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14204,
+     "words": "earlier section is more diffuse and more difficult of exact translation"
+    },
+    {
+     "line": 14209,
+     "words": "characterises the language of the text as full of errors."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "introduction, lines 14172-14209; opening, lines 14213-14240; ending, lines 15126-15185"
+  },
+  {
+   "field": "audience",
+   "looked_in": "introduction, lines 14172-14209; opening, lines 14213-14240; ending, lines 15157-15185"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "introduction, lines 14172-14209; opening, lines 14213-14240; ending, lines 15157-15185"
+  },
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 14172-14209"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Word of a new healing reaches Xanthippe",
+   "ref": "ch. I-III",
+   "lines": [
+    14217,
+    14286
+   ],
+   "anchor": {
+    "line": 14245,
+    "words": "to her, The calling upon a new name, and anointing with oil and washing"
+   },
+   "speaker": "Narrator; a servant and Xanthippe speak",
+   "questions": [],
+   "establishes": "A servant describes a cure by a new name, anointing and washing; Xanthippe longs to hear the preacher.",
+   "limit": "A scene in a novel; it shows how the author pictured a conversion beginning, not an actual event."
+  },
+  {
+   "id": "p2",
+   "label": "Xanthippe's night escape, baptism and eucharist",
+   "ref": "ch. XIII-XIV",
+   "lines": [
+    14486,
+    14532
+   ],
+   "anchor": {
+    "line": 14522,
+    "words": "her hand, went into the house of Philotheus, and baptised her in the"
+   },
+   "speaker": "Narrator; Paul and Xanthippe speak",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Paul baptizes her in the threefold name, then gives her the eucharist for forgiveness of sins and renewal of her soul.",
+   "limit": "Story narrative; it shows one author's picture of initiation, not a church's order of service."
+  },
+  {
+   "id": "p3",
+   "label": "Paul on marriage and desire; Probus is baptized",
+   "ref": "ch. XX-XXI",
+   "lines": [
+    14706,
+    14742
+   ],
+   "anchor": {
+    "line": 14707,
+    "words": "that burn in the flesh observe lawful marriage, avoiding fornication,"
+   },
+   "speaker": "Narrator; Paul, a character, and Probus speak",
+   "questions": [
+    "C8.S5",
+    "C7.S1"
+   ],
+   "establishes": "Paul as a character allows lawful marriage and praises casting out desire. Probus, troubled at his wife's withdrawal, later leaps into the water, is baptized in the threefold name and receives the eucharist.",
+   "limit": "Words put in Paul's mouth by a later story; they are not evidence for Paul's own teaching."
+  },
+  {
+   "id": "p4",
+   "label": "Andrew baptizes Polyxena and Rebecca",
+   "ref": "ch. XXVIII-XXX",
+   "lines": [
+    14919,
+    14979
+   ],
+   "anchor": {
+    "line": 14969,
+    "words": "having completed the prayer he baptised the maidens in the name of the"
+   },
+   "speaker": "Narrator; Andrew, Polyxena and Rebecca speak",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Polyxena asks for baptism; Andrew baptizes her and Rebecca, a captive Israelite, at a well, and a speaking lioness asks him to instruct them.",
+   "limit": "Marvellous narrative in a novel; it shows the author's ideas of baptism and of God's mercy."
+  },
+  {
+   "id": "p5",
+   "label": "Polyxena's prayer and the prefect's son",
+   "ref": "ch. XXXV-XXXVI",
+   "lines": [
+    15072,
+    15107
+   ],
+   "anchor": {
+    "line": 15089,
+    "words": "destruction, for I know from thy prayer that thou art the bride of the"
+   },
+   "speaker": "Narrator; Polyxena and the prefect's son speak",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Polyxena prays that her virginity be kept; the prefect's son helps her and tells how he heard Paul and of Thecla.",
+   "limit": "A story that prizes virginity and protects its heroine; it does not show how women in general lived."
+  }
+ ]
+}

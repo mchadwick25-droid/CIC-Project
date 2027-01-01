@@ -1,0 +1,8 @@
+{"file":"carey-william_enquiry-into-the-obligations-of-christians_1792.txt","sha256":"43473a27a243e36036190499008197a5fec07cdcfc855ed83903df799340519a","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":15066,"covered":0.933,"families":{"section":{"n":5,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":2571,"ok":true}},"contents_lines":[]},"sections":[
+["introduction",1,"INTRODUCTION",80,153,704,1,"85e55686d6f7"],
+["section1",1,"SECT. I.",158,299,1478,0,"00218529c739"],
+["section2",1,"SECT. II.",304,806,5135,0,"58b2b3ace71e"],
+["section3",1,"SECT. III. / _Containing a Survey of the present State of the World._",811,1287,3001,0,"490d4f61651c"],
+["section4",1,"SECT. IV.",1292,1496,2142,0,"66878b250838"],
+["section5",1,"SECT. V.",1501,1726,2301,0,"1508970f7514"]
+]}

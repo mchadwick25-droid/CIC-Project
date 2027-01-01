@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "rolle-yorkshire-writers-enm-horstman1895/yorkshire-writers-richard-rolle-of-hampole-and-his-followers",
+ "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+ "title": "Yorkshire Writers: Richard Rolle and his Followers, volume II, edited by C. Horstman",
+ "row_ids": [
+  "rolle_yorkshire-writers-enm_horstman1895--yorkshire-writers-richard-rolle-of-hampole-and-his-followers-ed-c-horstman-middle-english"
+ ],
+ "work_lines": [
+  115,
+  49898
+ ],
+ "in_brief": "This is volume II of Horstman's Rolle edition: a long introduction, then Middle English and some Latin religious texts. Not all are by Rolle, and Horstman puts a large closing group under works wrongly attributed to him. Check authorship piece by piece, and check wording against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "The held file's title page reads Volume II, edited by C. Horstman, published in London by Swan Sonnenschein; the year is unreadable in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "C. HORSTMAN VOL. Il."
+    },
+    {
+     "line": 94,
+     "words": "VOL. IL. LONDON SWAN SONNENSCHEIN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Horstman cites Rolle's prose epistles and love songs as extant in manuscript Dd v. 64 and printed in volume I, pages 1 to 82.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2690,
+     "words": "all these works extant in Ms. Dd v. 64 and"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The volume is not all Rolle's. Of one Midland poem printed here, the Speculum mundi, Horstman says it can have nothing to do with Rolle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6882,
+     "words": "can, therefore, have nothing to do with R. Rolle"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "A large closing section is headed works wrongly attributed to Rolle. Horstman says many religious tracts were assigned to him without enough authority, or in error.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41506,
+     "words": "Works wrongly attributed to R. Rolle"
+    },
+    {
+     "line": 41509,
+     "words": "Many religious tracts have, both early and recently"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Horstman estimates Rolle's birth at about or shortly before 1300; a 1914 introduction says probably about 1290. Both give his death as 1349, Horstman as 29 September.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "was born about, or shortly before, 1300"
+    },
+    {
+     "line": 134,
+     "words": "He died on the 29th of September 1349"
+    },
+    {
+     "file": "rolle_fire-of-love-and-mending-of-life_comper1914.txt",
+     "line": 156,
+     "words": "Richard Rolle was probably born about 1290"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "For Rolle's life Horstman relies on Rolle's own writings and on the Office of Saint Richard, which includes a Life in its lessons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "viz. his writings, and the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Horstman reads Rolle's turn to English prose as written for women: his epistles are all addressed to ladies, who could not be expected to read Latin.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2029,
+     "words": "he had perforce to write in English if he wished to be understood"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Horstman holds that Rolle wrote only in the northern dialect of English. Some texts printed here survive in manuscripts by scribes of other regions.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2637,
+     "words": "principal test is the dialect"
+    },
+    {
+     "line": 3157,
+     "words": "The dialect is mixed and impure"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The contents are mixed: instructions and prayers for Mass, poems, tracts, psalms in verse and a ghost dialogue. Horstman lists the verse Psalter among doubtful works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2832,
+     "words": "a poem in 627 vy., containing directions and prayers"
+    },
+    {
+     "line": 2859,
+     "words": "Doubtful works:"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Horstman writes as a fervent admirer. He calls Rolle a forerunner of Wyclif and Luther, while noting that Rolle never left, or meant to leave, the unity of the Church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2238,
+     "words": "was the predecessor of Wicliffe and Luther"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Horstman gives the poem The Prick of Conscience to Rolle. A 1914 editor of Rolle says it had lately been proved that he did not write it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2152,
+     "words": "I ascribe to this period his well-known"
+    },
+    {
+     "file": "rolle_fire-of-love-and-mending-of-life_comper1914.txt",
+     "line": 887,
+     "words": "author of a long Northern poem called the Prick of Conscience"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Horstman, citing a prologue to the English Psalter, reports that the nuns of Hampole chained Rolle's works to stop Lollards, who had begun to alter his writings and pass them off as his.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2172,
+     "words": "kept by the nuns in iron chains"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is noisy, most in the Middle English texts and manuscript variants. Parallel texts and marginal numbers can run into the lines, so check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the Middle English texts and the manuscript variant lines"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Horstman dates the manuscript behind the volume's first group of texts to about 1370, and the Vernon manuscript to 1380-90.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3076,
+     "words": "Poems & Treatises of Ms. Reg. 17 B"
+    },
+    {
+     "line": 39953,
+     "words": "Among the contents of Ms. Vernon, written 1380"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "Horstman says the Lay-Folks Mass-Book, printed first here, was intended for use in the chapels of the great.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2833,
+     "words": "intended for use in the chapels of the great"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "language",
+   "statement": "The texts printed are mostly Middle English, with some Latin; the introduction is in modern English with long Latin quotations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2848,
+     "words": "Miscellanies in Latin and English"
+    },
+    {
+     "line": 1314,
+     "words": "Vae presbiteris qui tanto zelo et clamore decimas"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Introduction, lines 115-3000, for where the volume's individual texts were composed; only some manuscripts and dialects are placed."
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Introduction, lines 115-3000, and the headnotes to the texts cited here; no single occasion for the collection's texts found beyond the editor's plan of following northern manuscripts, line 2671."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rolle leaves Oxford, turns hermit and preaches",
+   "ref": "Introduction, pp. VI-VII",
+   "lines": [
+    200,
+    245
+   ],
+   "anchor": {
+    "line": 219,
+    "words": "in the semblance of an hermit, ran away from"
+   },
+   "speaker": "Horstman, retelling the Life in the Office",
+   "questions": [],
+   "establishes": "The story of Rolle leaving Oxford, making a hermit's habit from his sister's kirtles and father's hood, preaching at a church near John of Dalton's estate, and receiving a cell from Dalton.",
+   "limit": "Horstman's retelling of a Life which he says was compiled in view of hoped-for canonisation; not Rolle's own words."
+  },
+  {
+   "id": "p2",
+   "label": "Heat, song and sweetness in contemplation",
+   "ref": "Introduction, p. VII",
+   "lines": [
+    285,
+    346
+   ],
+   "anchor": {
+    "line": 291,
+    "words": "he suddenly felt in him a strange and pleasant heat"
+   },
+   "speaker": "Horstman, quoting Rolle's Latin",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Rolle's reported experience of God in contemplation: felt warmth, then heavenly melody, both with sweetness. The melody he calls a free gift of Christ, not earned.",
+   "limit": "One solitary's account of his own experience, partly in untranslated Latin inside an editor's summary."
+  },
+  {
+   "id": "p3",
+   "label": "Rolle's attack on priests, monks and prelates",
+   "ref": "Introduction, pp. XXI-XXII",
+   "lines": [
+    1306,
+    1389
+   ],
+   "anchor": {
+    "line": 1314,
+    "words": "Vae presbiteris qui tanto zelo et clamore decimas"
+   },
+   "speaker": "Horstman, quoting Rolle's Latin",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Rolle condemns priests who demand tithes but neglect their parishioners, prelates bent on money and worldly business, and clergy who keep hermits from preaching.",
+   "limit": "A hermit's polemic, quoted by an admiring editor and mostly in untranslated Latin; it shows his complaint, not how most clergy behaved."
+  },
+  {
+   "id": "p4",
+   "label": "What a lay person does at the elevation",
+   "ref": "Lay-Folks Mass-Book, in Poems of Ms. Reg. 17 B xvii",
+   "lines": [
+    3940,
+    4080
+   ],
+   "anchor": {
+    "line": 4010,
+    "words": "A litel belle men oyse to ryng"
+   },
+   "speaker": "The poem's instructor addressing a lay hearer",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "A bell is rung, the hearer kneels, raises both hands and looks on the sacrament as Christ himself; short prayers, the Our Father and the creed are advised.",
+   "limit": "Instruction on what should be done, not a record of what was done. Horstman thinks it likely Rolle's; the poem says it translates one Dan Jeremy."
+  },
+  {
+   "id": "p5",
+   "label": "Why God sends trouble",
+   "ref": "Twelve Profits of Tribulation, opening",
+   "lines": [
+    10305,
+    10440
+   ],
+   "anchor": {
+    "line": 10344,
+    "words": "perauenture pai aske"
+   },
+   "speaker": "The treatise, addressing a troubled soul",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "It teaches that God sends trouble for the sufferer's good, that one should ask for help and not yet for removal, and that God is with the troubled.",
+   "limit": "A translation of a Latin work by Peter of Blois, the editor says, assigning the English to Rolle. Counsel, not evidence of how sufferers felt."
+  },
+  {
+   "id": "p6",
+   "label": "A spirit explains how Masses help the dead",
+   "ref": "Spiritus Guydonis, pp. 312-314",
+   "lines": [
+    36440,
+    36640
+   ],
+   "anchor": {
+    "line": 36532,
+    "words": "messes may moste help pam pen"
+   },
+   "speaker": "The voice of the dead Guy answering a Dominican prior, verse with a prose version below",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The voice says Masses and prayers said for it shortened its penance by four years, that a Mass offered for many does not give each less, and that Masses most help souls.",
+   "limit": "A didactic ghost story translated from Latin, not Rolle's own; the two-column page mixes verse and prose in the scan."
+  },
+  {
+   "id": "p7",
+   "label": "A model confession by the seven deadly sins",
+   "ref": "Forma confitendi, Pieces of Ms. Vernon",
+   "lines": [
+    39965,
+    40070
+   ],
+   "anchor": {
+    "line": 39984,
+    "words": "Furst and foreward, I knowleche me gulti"
+   },
+   "speaker": "A penitent's model confession to a spiritual father",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A set form in which the penitent admits fault under pride, envy, wrath, sloth, avarice, gluttony and lechery, with concrete examples of each.",
+   "limit": "A written model, from a southern transcription; Horstman says only that it is perhaps by Rolle."
+  }
+ ]
+}

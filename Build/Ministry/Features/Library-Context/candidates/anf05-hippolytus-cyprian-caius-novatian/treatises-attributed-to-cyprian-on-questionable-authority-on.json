@@ -1,0 +1,523 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/treatises-attributed-to-cyprian-on-questionable-authority-on",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Four doubtful treatises under Cyprian's name: public shows, martyrdom, chastity, repentance",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--treatises-attributed-to-cyprian-on-questionable-authority-on"
+ ],
+ "work_lines": [
+  57670,
+  59615
+ ],
+ "in_brief": "Four Latin pieces printed with Cyprian's works but of doubtful authorship: against the heathen shows, in praise of martyrdom, on chastity, and on repentance. By 1914 scholars were giving the first and third to Novatian, though not all agreed. The text is less reliable than that of the genuine works.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator says these are usually classed as doubtful works of Cyprian, though the scholar Baluzius kept the first two among the genuine ones.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 57682,
+     "words": "are usually classed under the doubtful works"
+    },
+    {
+     "line": 57683,
+     "words": "Baluzius, however, gives the two first"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "On the chastity treatise, the translator names Bellarmin and Pamelius for Cyprian, Erasmus and Tillemont against. He says Trombelli, who first published the Exhortation to Repentance in 1751, thought it genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 57706,
+     "words": "Its Cyprianic authorship was maintained by"
+    },
+    {
+     "line": 57708,
+     "words": "have rejected it as spurious"
+    },
+    {
+     "line": 57709,
+     "words": "published by Joannes Chrysostomus Trombellius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The translator's own impression is that the style is wordier and more laboured than in Cyprian's undoubted works. He leaves the judgment to abler hands.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 57694,
+     "words": "style of the following writings throughout is more pretentious"
+    },
+    {
+     "line": 57692,
+     "words": "translator leaves the discussion of it"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "On the Public Shows is a letter of admonition, the Glory of Martyrdom a speech in praise, the chastity piece an address sent by letter, and the Exhortation to Repentance mainly a chain of quotations.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 57770,
+     "words": "it seemed good in a few words not"
+    },
+    {
+     "line": 58712,
+     "words": "weigh this in your minds, and from my address"
+    },
+    {
+     "line": 59278,
+     "words": "propose to write a volume, but to send you an address"
+    },
+    {
+     "line": 59295,
+     "words": "In the eighty-eighth Psalm"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The first three pieces address believers as brethren or a congregation. The chastity writer sends letters to his people while he is away from them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58114,
+     "words": "beloved brethren, it is unfitting"
+    },
+    {
+     "line": 58900,
+     "words": "notwithstanding my absence"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "On the Public Shows answers Christians who used scripture to defend going to the heathen exhibitions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57782,
+     "words": "heavenly Scriptures for the vain superstitions associated with the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "On the Public Shows greets its readers in Cyprian's name. The chastity writer speaks as a bishop with pastoral charge, teaching the Gospels daily and writing to his flock in his absence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57748,
+     "words": "Cyprian to the congregation who stand"
+    },
+    {
+     "line": 58896,
+     "words": "office of a bishop, than that, by the teaching"
+    },
+    {
+     "line": 58892,
+     "words": "daily discussions of the Gospels"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "On the Glory of Martyrdom speaks of persecutors and a new plague. Harnack, taking Novatian as author, dated it to December 249 or January 250; Monceaux dated it to 252 or 253.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 58300,
+     "words": "miserable results of some plague hitherto"
+    },
+    {
+     "line": 58459,
+     "words": "cruel hands of the persecutors"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22923,
+     "words": "also im Dezember 249 oder Januar 250"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 5925,
+     "words": "a dû être composé en 252 ou"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Notes in this edition say On the Public Shows obviously imitates Tertullian's treatise on the shows, and that the chastity piece constantly copies and quotes him.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 57731,
+     "words": "Obviously imitating Tertullian’s treatise"
+    },
+    {
+     "line": 59231,
+     "words": "Tertullian is constantly copied and quoted"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The pieces were evidently composed in Latin: the translator's notes quote the Latin wording and weigh Latin readings.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 59185,
+     "words": "This passage is allowed by all to be corrupt"
+    },
+    {
+     "line": 58013,
+     "words": "original runs, according to Baluzius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The translator warns that the text is far less dependable than that of Cyprian's genuine works, and notes corrupt and confused passages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57700,
+     "words": "The text, however, is undoubtedly far"
+    },
+    {
+     "line": 58012,
+     "words": "There is much confusion in the reading"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the English of the Ante-Nicene Fathers, volume 5, whose Cyprian section is translated by Ernest Wallis. The four pieces follow a translator's introduction under a heading of questionable authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57675,
+     "words": "Translator’s Introduction"
+    },
+    {
+     "line": 57671,
+     "words": "Treatises Attributed to Cyprian on Questionable Authority"
+    },
+    {
+     "line": 27378,
+     "words": "Translated by the Rev. Ernest Wallis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Harnack in 1904 assigned the Public Shows and the chastity treatise to Novatian, and Bardenhewer in 1914 thought this well supported. Monceaux, Harnack reports, preferred an African cleric of Cyprian's circle.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22702,
+     "words": "Wir dürfen De spect. und De bono pudic. als novatianische Schriften"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22698,
+     "words": "denkt an einen afrikanischen Kleriker aus der Umgebung Cyprians"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2832,
+     "words": "die Ansprüche Novatians zu einem hohen"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2876,
+     "words": "zu Gunsten Novatians"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "On the Glory of Martyrdom, Harnack argued for Novatian. Bardenhewer rejected both him and Cyprian as its author, judging the piece far too poorly written for either.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22767,
+     "words": "Schrift De laude martyrii, mit der zusammen unsere Predigt in"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2656,
+     "words": "Von der Autorschaft Cyprians"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2668,
+     "words": "Harnacks Versuch, Novatian"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The Exhortation to Repentance has no firm date. Wunderer placed it in the late fourth or early fifth century; Monceaux thought it very probably by a contemporary of Cyprian. Harnack and Bardenhewer found no certainty.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 5050,
+     "words": "elle est très probablement d'un contemporain"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3312,
+     "words": "und mit Rücksicht hierauf setzte Wunderer den"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 3314,
+     "words": "Aber irgend welche Sicherheit kommt dieser Schlußfolgerung nicht zu"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 21861,
+     "words": "Indessen läßt sich Bestimmteres nicht sagen"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "place",
+   "statement": "Harnack placed the Glory of Martyrdom in Rome and pointed to Italy, at Rome, for the Public Shows. Monceaux gave all four pieces to third-century Africa.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22878,
+     "words": "in Rom von einem Manne"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22682,
+     "words": "Für Italien (Rom) als Ort der Abfassung"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 13942,
+     "words": "d'attribuer à l'Afrique du"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 13948,
+     "words": "le De bono pudicitiae"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 13955,
+     "words": "Un dernier ouvrage de ce groupe, le De laude martyrii"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Against going to the heathen shows",
+   "ref": "On the Public Shows, 1-5",
+   "lines": [
+    57748,
+    57925
+   ],
+   "anchor": {
+    "line": 57850,
+    "words": "abrogated idolatry—the mother of all public amusements"
+   },
+   "speaker": "The writer, in Cyprian's name",
+   "questions": [
+    "C12.S1",
+    "C11.S2",
+    "C7.S2"
+   ],
+   "establishes": "The writer holds that every show is bound up with idols. He says some Christians defend attending from scripture, and that one may go straight from the Lord's table still carrying the Eucharist.",
+   "limit": "A preacher's rebuke of some believers; it shows that some went, not how many."
+  },
+  {
+   "id": "p2",
+   "label": "The better sights a Christian has",
+   "ref": "On the Public Shows, 9-10",
+   "lines": [
+    58018,
+    58087
+   ],
+   "anchor": {
+    "line": 58039,
+    "words": "divine works, be the exhibitions for faithful Christians"
+   },
+   "speaker": "The writer, in Cyprian's name",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Christians are offered the beauty of creation and the stories of scripture as their spectacles instead of theatre and games.",
+   "limit": "An ideal urged by one writer; it does not show what believers actually did for rest."
+  },
+  {
+   "id": "p3",
+   "label": "Onlookers moved by a martyr's endurance",
+   "ref": "On the Glory of Martyrdom, 15",
+   "lines": [
+    58441,
+    58476
+   ],
+   "anchor": {
+    "line": 58461,
+    "words": "I have known"
+   },
+   "speaker": "The unknown writer of the Glory of Martyrdom",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "The writer says he knows from bystanders that a tortured Christian's steadfastness puzzled them. One said he believed the man had a wife and children, yet did not give way.",
+   "limit": "Bystanders' words as the writer reports them, in highly rhetorical prose. He claims to know the scene himself, but his name and date are uncertain."
+  },
+  {
+   "id": "p4",
+   "label": "Gehenna for those who reject the Lord, a garden for the faithful",
+   "ref": "On the Glory of Martyrdom, 20-21",
+   "lines": [
+    58611,
+    58656
+   ],
+   "anchor": {
+    "line": 58611,
+    "words": "A horrible place, of which the name is"
+   },
+   "speaker": "The unknown writer of the Glory of Martyrdom",
+   "questions": [
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "Gehenna is pictured with fire, darkness and graded torments, against a blessed place of unbroken summer where martyrs have high praise.",
+   "limit": "Vivid exhortation by one writer to face death. The imagery is rhetorical, and shows how he pictured the two ends, not what all Christians taught."
+  },
+  {
+   "id": "p5",
+   "label": "Martyrdom praised, but not the only salvation",
+   "ref": "On the Glory of Martyrdom, 27",
+   "lines": [
+    58757,
+    58780
+   ],
+   "anchor": {
+    "line": 58758,
+    "words": "that I have placed all salvation in no other condition"
+   },
+   "speaker": "The unknown writer of the Glory of Martyrdom",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The writer guards against being thought to place all salvation in martyrdom alone. From the Lord's word about many dwellings he goes on to say that nothing is greater than the martyrs' glory.",
+   "limit": "He still calls martyrdom the greatest glory; elsewhere in the piece it expiates sins."
+  },
+  {
+   "id": "p6",
+   "label": "Virginity, continence and marriage ranked",
+   "ref": "On Chastity, 4-7",
+   "lines": [
+    58984,
+    59070
+   ],
+   "anchor": {
+    "line": 58984,
+    "words": "chastity maintains the first rank in"
+   },
+   "speaker": "The writer of the chastity treatise",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Chastity ranks first in virgins, then the continent, then the married; a wife may not be put away except for adultery.",
+   "limit": "The teaching of one writer who speaks as a bishop but whose name is disputed. The praise of virginity is rhetorical and speaks to the ideal."
+  },
+  {
+   "id": "p7",
+   "label": "Modest dress, no dyes or gold",
+   "ref": "On Chastity, 12",
+   "lines": [
+    59195,
+    59237
+   ],
+   "anchor": {
+    "line": 59213,
+    "words": "colour of hair changed"
+   },
+   "speaker": "The writer of the chastity treatise",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Modesty excludes dyed hair, painted eyes, mixed colours and heavy gold and stones on women.",
+   "limit": "A moralist's complaint, much indebted to Tertullian in the editor's view; it shows what was criticised, not general custom."
+  },
+  {
+   "id": "p8",
+   "label": "All sins forgivable to the one who turns",
+   "ref": "Exhortation to Repentance, heading and opening",
+   "lines": [
+    59293,
+    59332
+   ],
+   "anchor": {
+    "line": 59293,
+    "words": "That all sins may be forgiven him who has turned"
+   },
+   "speaker": "The compiler of the scripture chain",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "A heading states that every sin may be forgiven one who turns to God wholeheartedly; quotations from a psalm, Isaiah and Jeremiah are then set out to support it.",
+   "limit": "Almost wholly quotation, often marked as from the Greek Old Testament. The view is seen in the heading and the choice of texts; compiler and date are uncertain.",
+   "read_with": "Cyprian, Testimonies III.28, whose heading in this edition says the Church cannot grant remission to one who has sinned against God (i.e., the Holy Ghost)"
+  }
+ ]
+}

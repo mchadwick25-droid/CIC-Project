@@ -1,0 +1,492 @@
+{
+ "schema_version": 1,
+ "work_key": "vieira-cartas-tomo2-por-1735/vieira-cartas-tomo-2-1735",
+ "file": "vieira_cartas-tomo2-por_1735.txt",
+ "title": "Letters of António Vieira, second volume (Lisbon, 1735)",
+ "row_ids": [
+  "vieira_cartas-tomo2-por_1735--vieira-cartas-tomo-2"
+ ],
+ "work_lines": [
+  35,
+  16231
+ ],
+ "in_brief": "Portuguese letters by the Jesuit António Vieira to the king, nobles and fellow religious, printed in Lisbon in 1735. They include a report on the Maranhão missions, proposals on Indian labour and slavery, his own defence, and a letter at eighty-eight. They are his side of things, in uncorrected scan text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are letters of António Vieira of the Society of Jesus. The title page names him, and letters close with his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "P.    ANTÓNIO    VIEYRA"
+    },
+    {
+     "line": 16132,
+     "words": "António  Vieyra"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Letters to the king, ministers, nobles, prelates and fellow religious, with some longer pieces, such as a written answer to a council consultation on Maranhão.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 764,
+     "words": "A  EIRey. Senhor."
+    },
+    {
+     "line": 5938,
+     "words": "Ao  'Duque  do  Cadaval."
+    },
+    {
+     "line": 5990,
+     "words": "Repofia  a  huma  Conjulta."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Clearly readable datelines run from 1660 to 1694. The first letter's year is damaged in the scan, and the last letter's writer gives his age as eighty-eight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1845,
+     "words": "de  Fevereiro  de  1660."
+    },
+    {
+     "line": 15710,
+     "words": "Bahia  14.  de  julho,  de"
+    },
+    {
+     "line": 757,
+     "words": "em  4.  de de  i<544."
+    },
+    {
+     "line": 16188,
+     "words": "como  a  de  oitenta  eoito"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The letters come from several places over his life, among them Maranhão, Coimbra, Vila Franca, Rome and Bahia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1844,
+     "words": "de  V.  Mageftade  havemos  mifter.Maranhaõ"
+    },
+    {
+     "line": 2080,
+     "words": "Coimbra  i.de  Janeyro  de  1664."
+    },
+    {
+     "line": 2369,
+     "words": "franca  ip.de  Julho  de  1664."
+    },
+    {
+     "line": 7378,
+     "words": "havemos  mifter.  Roma"
+    },
+    {
+     "line": 15710,
+     "words": "Bahia  14.  de  julho,  de"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Named recipients include the king, the Duke of Cadaval, the Marquis of Gouveia, the Count of Ericeira, Rodrigo de Menezes and Jesuit colleagues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 764,
+     "words": "A  EIRey. Senhor."
+    },
+    {
+     "line": 1960,
+     "words": "Ao  Marquês  de  Gouvea."
+    },
+    {
+     "line": 1865,
+     "words": "A  T*.  Rodrigo  de  Menezes"
+    },
+    {
+     "line": 12615,
+     "words": "Ao  Conde  da  Ericeira."
+    },
+    {
+     "line": 12509,
+     "words": "Ao  Padre  António  Maria  da"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Occasions differ letter by letter. One is an ordered report to the king on the Maranhão missions; another sends a requested opinion to the Duke of Cadaval.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 768,
+     "words": "Bedecendo  à ordem  geral"
+    },
+    {
+     "line": 5941,
+     "words": "metto  a  V.Exc.o  meo  voto"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Vieira writes as a party: a Jesuit missionary arguing for his missions and against injustice to Indians, and defending his own conduct against accusers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5972,
+     "words": "liberdade  daquelles  pobres  convertidos."
+    },
+    {
+     "line": 10643,
+     "words": "Vieyra  ,  porque  defcompoz  omeo"
+    },
+    {
+     "line": 1812,
+     "words": "fejaÕ  fua  rodela,  como  elles  dizem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The letters are in Portuguese.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: por"
+    },
+    {
+     "line": 391,
+     "words": "Ao  Secretario  de  Eflado*"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The second volume was printed in Lisbon in 1735 by the Oratorians' press, after church and crown licences. Its dedication and prologue are those of the first volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "Congregação  do  Oratório."
+    },
+    {
+     "line": 64,
+     "words": "Oratório. M.DCC.XXXV."
+    },
+    {
+     "line": 77,
+     "words": "íaõ  as  mefmas  do"
+    },
+    {
+     "line": 217,
+     "words": "Occidental  io.  de  Outubro  de  1734,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The first volume's prologue says the letters were faithfully copied from their originals, in a collection the Count of Ericeira began.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "vieira_cartas-tomo1-por_1735.txt",
+     "line": 157,
+     "words": "Cartas  do  Grande  Padre"
+    },
+    {
+     "file": "vieira_cartas-tomo1-por_1735.txt",
+     "line": 158,
+     "words": "António  Vieyra,  quefielrríente"
+    },
+    {
+     "file": "vieira_cartas-tomo1-por_1735.txt",
+     "line": 176,
+     "words": "Conde  da  Ericeira ,  que  principiou"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "This is raw scan text: long s reads as f, and some dates and headings are damaged, including the date of a late Bahia letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: clean Portuguese with the long s read as f"
+    },
+    {
+     "line": 16129,
+     "words": "de  Julho  de  169  f."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "After the Cadaval answer come rules for expeditions that take permission for them as given, though the answer asks that they be banned. Check which paper you quote.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6006,
+     "words": "Primeiro  :  que  totalmente  fe  prohibaõ"
+    },
+    {
+     "line": 6533,
+     "words": "UPPOSTO  jà  ,  que  em  todo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "One letter in the volume speaks of his Latin book on the Fifth Empire, or Clavis Prophetarum, as far advanced.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8512,
+     "words": "Tenho  enxgrande  altura  hum  livro"
+    },
+    {
+     "line": 8515,
+     "words": "Clàvis  Prophetarum-y"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Vieira attacks unjust enslavement, not all slavery. He reports captives examined and approved as slaves under royal law, and asks the crown to buy two hundred slaves from Angola for Maranhão settlers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 890,
+     "words": "tem trazido mais de feiscentos"
+    },
+    {
+     "line": 6094,
+     "words": "ao Maranhão duzentos efcravos"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The title page says 1735, but the last of the licences printed at the front are later. In June 1738 officials state that the print matches its original and allow it to circulate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "Oratório. M.DCC.XXXV."
+    },
+    {
+     "line": 371,
+     "words": "Oratório em 10. de Junho de 173 8."
+    },
+    {
+     "line": 384,
+     "words": "Ue poífa correr, e tayxaõ em féis centos"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "sources the letters draw on: the paratext, lines 60-380, and the passages listed"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for the Cadaval answer and its attached rules, lines 5936-6831"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ransomed captives and war on the upper rivers, 1658-59",
+   "ref": "Carta II, to the King",
+   "lines": [
+    856,
+    1087
+   ],
+   "anchor": {
+    "line": 890,
+    "words": "tem  trazido  mais  de  feiscentos"
+   },
+   "speaker": "Vieira, reporting to the King",
+   "questions": [
+    "C8.S3",
+    "C9.S5"
+   ],
+   "establishes": "Missionaries examined each of over six hundred slaves brought downriver; Vieira says this new rule stopped great injustices. After a war, 240 prisoners were judged slaves for hindering preaching.",
+   "limit": "A missionary's own report to the king whose help he asks. It defends the Jesuit role and gives no captive's voice."
+  },
+  {
+   "id": "p2",
+   "label": "Peace and oath with the Nheengaíbas",
+   "ref": "Carta II, to the King",
+   "lines": [
+    1088,
+    1698
+   ],
+   "anchor": {
+    "line": 1549,
+    "words": "lhes  fazia,  que  as  fizeífe  aos  Portuguezes"
+   },
+   "speaker": "Vieira narrating; he reports speeches by Indian leaders",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "A promise that unjust enslavement had ended opens talks; leaders swear faith and vassalage, and one chief, Piyé, answers that the Portuguese are the ones who broke faith.",
+   "limit": "The speeches reach us only through Vieira's report, and interpreters are mentioned. War was being prepared while peace was offered. It shows one peace as its broker told it."
+  },
+  {
+   "id": "p3",
+   "label": "Proposal to end slaving expeditions in Maranhão",
+   "ref": "Carta LVII and the answer after it, to the Duke of Cadaval",
+   "lines": [
+    5936,
+    6343
+   ],
+   "anchor": {
+    "line": 6006,
+    "words": "totalmente  fe  prohibaõ"
+   },
+   "speaker": "Vieira, giving his vote to a council",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He asks a total ban on expeditions that ransom or capture Indians, calling them tyranny, and proposes two hundred enslaved Africans at royal expense, and free Indians brought down by missionaries.",
+   "limit": "A policy proposal, not a law or a record of practice. It defends Indian liberty while recommending African slavery."
+  },
+  {
+   "id": "p4",
+   "label": "Rules for Indians shared out among settlers",
+   "ref": "Following Carta LVII, 'Modo como se hao de repartir'",
+   "lines": [
+    6684,
+    6831
+   ],
+   "anchor": {
+    "line": 6706,
+    "words": "naò  faõ  efcravos ,  mas  livres."
+   },
+   "speaker": "Apparently Vieira's enclosed paper; these rules name no speaker at their head",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Indians are to live in subjection, divided among those who fetched them, registered as free, not sold or inherited, with families kept together and instruction provided.",
+   "limit": "Proposed rules, not evidence that they were obeyed. His covering letter mentions an older paper of his on governing these Indians; matching it to these pages is our inference."
+  },
+  {
+   "id": "p5",
+   "label": "A governor calls him a Jew",
+   "ref": "Carta XCIV",
+   "lines": [
+    10606,
+    10995
+   ],
+   "anchor": {
+    "line": 10655,
+    "words": "chamandome  claramente  Judeo"
+   },
+   "speaker": "Vieira, complaining to someone he addresses as Excellency",
+   "questions": [],
+   "establishes": "He says the governor, told of a petition, shouted that he believed in God better than Vieira and plainly called him a Jew. The king, hearing the governor's side, was displeased with Vieira.",
+   "limit": "Vieira's side of a personal quarrel; the governor's account is not given. The recipient's heading is damaged in the scan."
+  },
+  {
+   "id": "p6",
+   "label": "Against the Paulistas' claim to administer Indians",
+   "ref": "Letter to P. Manoel Luís, Lente dos Casos at Santo Antão",
+   "lines": [
+    15890,
+    16133
+   ],
+   "anchor": {
+    "line": 15984,
+    "words": "violentamente  cativos,"
+   },
+   "speaker": "Vieira, answering a written Apology",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He rejects comparing Indians violently seized by the São Paulo settlers with mission villagers who freely accepted faith and king, and says Indians are free.",
+   "limit": "One side of a live dispute. He says he has not been able to see the Apology he answers and relies on what he is told of it."
+  },
+  {
+   "id": "p7",
+   "label": "The old Vieira takes leave",
+   "ref": "Last letter, after Carta CXXXXII",
+   "lines": [
+    16139,
+    16231
+   ],
+   "anchor": {
+    "line": 16188,
+    "words": "como  a  de  oitenta  eoito"
+   },
+   "speaker": "Vieira, to a fellow religious",
+   "questions": [],
+   "establishes": "After a dangerous fall he says he is eighty-eight, with few days left, and bound by royal and religious obedience to finish his prophetic book.",
+   "limit": "His own account of his health and plans, meant also to excuse him to correspondents. The heading is badly damaged."
+  },
+  {
+   "id": "p8",
+   "label": "Indians born free, lords of their own lands",
+   "ref": "Carta XCIV, on the sermon of St Roch",
+   "lines": [
+    10894,
+    10962
+   ],
+   "anchor": {
+    "line": 10941,
+    "words": "que nafeeraõ mais livres que nòs , fenhores"
+   },
+   "speaker": "Vieira, writing from Bahia in August 1684",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "He says he was driven from Maranhão for opposing the unjust captivity of Indians, calls them born freer than the Portuguese and absolute lords of their lands, and asks for the laws to be enforced.",
+   "limit": "His own account of his cause. He accepts Portuguese rule where Indians have freely agreed to it on promised terms."
+  }
+ ]
+}

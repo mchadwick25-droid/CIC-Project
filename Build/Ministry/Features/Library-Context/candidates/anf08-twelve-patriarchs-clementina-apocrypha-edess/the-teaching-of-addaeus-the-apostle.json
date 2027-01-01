@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-teaching-of-addaeus-the-apostle",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Teaching of Addaeus the Apostle (how Christianity came to Edessa)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-teaching-of-addaeus-the-apostle"
+ ],
+ "work_lines": [
+  61564,
+  62528
+ ],
+ "in_brief": "A Syriac story of the apostle Addaeus at Edessa: his healing and preaching, King Abgar's faith, the first church, his charge to its ministers and his death. It claims to come from the royal records, but its editors see later additions and doubt parts of it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A narrative with long speeches: Addaeus heals Abgar, preaches to the city, organises a church, charges his successors and dies, followed by Aggaeus's death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61592,
+     "words": "And at the very moment that he laid"
+    },
+    {
+     "line": 61937,
+     "words": "And when Addæus the apostle had spoken these"
+    },
+    {
+     "line": 62261,
+     "words": "After all these things he fell ill of the sickness"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The text says Labubna, the king's scribe, wrote these things, with Hanan the king's officer as witness, and laid them up among the royal records.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62506,
+     "words": "writing and deposited among the records, so also did Labubna"
+    },
+    {
+     "line": 62521,
+     "words": "set-to his hand in witness, and"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The American editor judges these Syriac documents neither wholly genuine nor in detail authentic, and says they have been interpolated and corrupted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60784,
+     "words": "Documents here subjoined are to be regarded as interesting relics"
+    },
+    {
+     "line": 60786,
+     "words": "They have been interpolated and corrupted so as to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "McGiffert, annotating Eusebius, says the Doctrine of Addai belongs to the third century. Notes to this text mark some passages as later insertions.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26443,
+     "words": "In the Doctrine of Addai"
+    },
+    {
+     "line": 62112,
+     "words": "If this be so, we have here a later"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The English joins two Syriac manuscripts: one leaf from a volume no later than the early fifth century, and a sixth-century copy; leaves and lines are missing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61573,
+     "words": "It consists of one leaf"
+    },
+    {
+     "line": 61679,
+     "words": "It appears to"
+    },
+    {
+     "line": 62354,
+     "words": "apparently is lost from the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "A separate held English version, The Doctrine of Addai, tells this story with an opening that includes Abgar's letter and a painted likeness of Jesus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "addai_doctrine-of-addai.txt",
+     "line": 29,
+     "words": "he took and painted a likeness of Jesus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Other documents in this volume differ on his death: here Addaeus dies of sickness, while an extract says Abgar's son Severus had him killed.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62261,
+     "words": "After all these things he fell ill of the sickness"
+    },
+    {
+     "line": 61427,
+     "words": "Severus the son of Abgar sent"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The American editor thinks the mission of Thaddaeus seems historical. The translator finds the visit not improbable, allows it may be apocryphal, and rejects the letters between Abgar and Jesus.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60800,
+     "words": "of Thaddæus seems a historical fact"
+    },
+    {
+     "line": 60888,
+     "words": "sufficient, without referring to the internal evidence"
+    },
+    {
+     "line": 60914,
+     "words": "details of it presented to us here."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The story tells the founding of Edessa's church: conversion by signs and preaching without force, ministers named by Addaeus, and a charge to keep his teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62048,
+     "words": "But neither did King Abgar nor yet the Apostle"
+    },
+    {
+     "line": 62069,
+     "words": "received them, and associated them with him in the ministry"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "It is repeatedly hostile to Jews: it calls them crucifiers, and Abgar is glad when Tiberius punishes some of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62238,
+     "words": "greatly that the Jews had received punishment"
+    },
+    {
+     "line": 62358,
+     "words": "the crucifiers, we will have no fellowship"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A closing paragraph tracing Palut's ordination to Serapion of Antioch is called a barefaced later interpolation in a note, since Serapion was not bishop until much later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62482,
+     "words": "This paragraph"
+    },
+    {
+     "line": 62494,
+     "words": "and received ordination to the priesthood from Serapion bishop of"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The translation is made from Syriac manuscripts, with Cureton's version in view but considered independent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60941,
+     "words": "The translation of the Syriac portions, although"
+    },
+    {
+     "line": 60943,
+     "words": "be considered as independent."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Pratten's translation in the Ante-Nicene Fathers follows manuscripts chosen by Cureton from the Nitrian Monastery collection, with notes from both.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60853,
+     "words": "selected by the late Dr. Cureton, from manuscripts acquired by the"
+    },
+    {
+     "line": 60963,
+     "words": "The notes marked"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The American editor quotes Lardner's view that the whole Abgar history was a fiction made at Edessa in Eusebius's time or not long before, but himself allows some early basis.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60827,
+     "words": "The whole history is the"
+    },
+    {
+     "line": 60828,
+     "words": "fiction of some Christian at Edessa"
+    },
+    {
+     "line": 60839,
+     "words": "favouring the idea that some knowledge of Christ"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Cureton, who selected these documents, said he had found in the British Museum’s Syriac manuscripts a considerable portion of the original Aramaic document that Eusebius cites from the archives of Edessa.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60864,
+     "words": "a considerable portion of the"
+    },
+    {
+     "line": 60865,
+     "words": "original Aramaic document which Eusebius cites"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the two introductions, lines 60777-60974 and 67766-67883, and the whole work, lines 61564-62528"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the same introductions and the work"
+  },
+  {
+   "field": "place",
+   "looked_in": "the same introductions and the work; the story is set in Edessa, which is not the same as where it was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Abgar healed and the promise to preach",
+   "ref": "opening",
+   "lines": [
+    61589,
+    61666
+   ],
+   "anchor": {
+    "line": 61611,
+    "words": "Addæus said:  I will not hold my peace"
+   },
+   "speaker": "The narrator, with Abgar and Addaeus",
+   "questions": [
+    "C1.S3",
+    "C13.S3"
+   ],
+   "establishes": "Addaeus heals Abgar and others, refuses silver and gold, and summarises Christ's coming, death, descent and ascension.",
+   "limit": "The start of the text is lost, and this is a founding story, not an eyewitness account."
+  },
+  {
+   "id": "p2",
+   "label": "Addaeus's sermon at Edessa",
+   "ref": "to the city",
+   "lines": [
+    61712,
+    61906
+   ],
+   "anchor": {
+    "line": 61757,
+    "words": "Flee, then, from things made and created"
+   },
+   "speaker": "Addaeus",
+   "questions": [
+    "C1.S2",
+    "C11.S2",
+    "C7.S1",
+    "C4.S1"
+   ],
+   "establishes": "Christ is confessed as God who put on a body; hearers are to leave idols and be baptised in the name of Father, Son and Spirit.",
+   "limit": "A speech composed within the story, not a record of first preaching; it calls the Jews crucifiers."
+  },
+  {
+   "id": "p3",
+   "label": "Conversions without force and the first church",
+   "ref": "after the sermon",
+   "lines": [
+    61947,
+    62053
+   ],
+   "anchor": {
+    "line": 62048,
+    "words": "But neither did King Abgar nor yet the Apostle"
+   },
+   "speaker": "The narrator, with Abgar",
+   "questions": [
+    "C11.S6",
+    "C6.S9"
+   ],
+   "establishes": "Abgar builds a church, idol priests throw down altars, some Jews believe, and neither king nor apostle forces anyone.",
+   "limit": "An idealised picture of a conversion; it does not show how Edessa actually became Christian."
+  },
+  {
+   "id": "p4",
+   "label": "Ministers, worship and daily church life",
+   "ref": "the ordering of the church",
+   "lines": [
+    62054,
+    62136
+   ],
+   "anchor": {
+    "line": 62080,
+    "words": "them to let their bodies be pure and their persons holy"
+   },
+   "speaker": "The narrator, with Addaeus's instructions",
+   "questions": [
+    "C6.S1",
+    "C13.S6",
+    "C10.S4",
+    "C7.S4",
+    "C12.S5"
+   ],
+   "establishes": "Ministers read Scripture daily and shun magic and astrology; the church gathers for prayer, supplies the poor, keeps festivals and buries in hope.",
+   "limit": "Some details, such as the Diatessaron reading, are doubtful or called later in the notes."
+  },
+  {
+   "id": "p5",
+   "label": "Letters between Abgar and Tiberius",
+   "ref": "the exchange of letters",
+   "lines": [
+    62148,
+    62239
+   ],
+   "anchor": {
+    "line": 62156,
+    "words": "Although I know that nothing is hidden from thy Majesty"
+   },
+   "speaker": "Abgar and Tiberius, in letters quoted by the narrator",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The story has Abgar blame the Jews for the crucifixion, and Tiberius promise and later carry out punishment.",
+   "limit": "Letters inside a story whose editors doubt its details; they are evidence of the story's hostility, not of anything an emperor wrote."
+  },
+  {
+   "id": "p6",
+   "label": "Addaeus's last charge to his ministers",
+   "ref": "before his death",
+   "lines": [
+    62261,
+    62353
+   ],
+   "anchor": {
+    "line": 62296,
+    "words": "according to all that I have preached to you"
+   },
+   "speaker": "Addaeus",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Addaeus names Aggaeus his successor and tells the ministers to keep the Jerusalem ordinances, seek the lost and not seek honour.",
+   "limit": "A farewell speech written into the story; an editor's note says 'Guide and Ruler' means the same as bishop."
+  },
+  {
+   "id": "p7",
+   "label": "Death, burial and the ministers' conduct",
+   "ref": "end of Addaeus",
+   "lines": [
+    62364,
+    62455
+   ],
+   "anchor": {
+    "line": 62375,
+    "words": "And three days more after these things had been"
+   },
+   "speaker": "The narrator, with Addaeus",
+   "questions": [
+    "C12.S5",
+    "C10.S6"
+   ],
+   "establishes": "Addaeus refuses the king's gift, is mourned by Christians, Jews and pagans, and is remembered yearly; his successor Aggaeus takes no silver or gold.",
+   "limit": "An idealised portrait of the first ministry. The translator notes that only here do these documents link women with the ministry."
+  },
+  {
+   "id": "p8",
+   "label": "Aggaeus killed and Palut's ordination",
+   "ref": "the ending",
+   "lines": [
+    62456,
+    62500
+   ],
+   "anchor": {
+    "line": 62465,
+    "words": "I will not give up the ministry of Christ"
+   },
+   "speaker": "The narrator, with Aggaeus",
+   "questions": [
+    "C9.S2",
+    "C6.S4"
+   ],
+   "establishes": "One of Abgar's sons has Aggaeus killed for refusing to make him a headband; an added paragraph sends Palut to Antioch for ordination.",
+   "limit": "The note calls the Antioch succession an interpolation; do not treat it as the story's original or as fact."
+  }
+ ]
+}

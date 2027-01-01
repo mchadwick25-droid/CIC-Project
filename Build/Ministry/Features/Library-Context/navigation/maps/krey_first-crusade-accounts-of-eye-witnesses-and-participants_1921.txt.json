@@ -1,0 +1,12 @@
+{"file":"krey_first-crusade-accounts-of-eye-witnesses-and-participants_1921.txt","sha256":"bb5d83fde394a6a219d36c8c1a30afb406cb140695eae4b8c960b7dcf0b58ad6","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":145781,"covered":0.923,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":0.99,"clean":1.0,"median_words":18008,"ok":true}},"contents_lines":[[128,224],[139,213],[932,1124],[13973,14000],[14104,14159]]},"sections":[
+["preface",1,"PREFACE",69,128,439,1,"1e4366f88dc0"],
+["contents",1,"TABLE OF CONTENTS",131,224,374,1,"290c6cc769f4"],
+["introduction",1,"INTRODUCTION",227,1304,10290,1,"bceeb549326b"],
+["chapter1",1,"CHAPTER I / The Summons",1307,2263,9635,0,"2e5a1ed5e0a6"],
+["chapter2",1,"CHAPTER II / The March to Constantixople",2266,3498,11823,0,"4dcb7b0434b2"],
+["chapter3",1,"CHAPTER III",3501,5609,20622,0,"f726eaa05329"],
+["chapter4",1,"CHAPTER IV",5612,8086,24713,0,"9fa7accd08f6"],
+["chapter5",1,"CHAPTER V. : / Kerbogha and the Finding of the Lance.",8089,9671,15395,0,"05a1dd274e1a"],
+["chapter6",1,"CHAPTER VI / Dissension Among the Leaders",9674,12076,24165,0,"7ed1ec1ebd5d"],
+["chapter7",1,"CHAPTER VII / The Capture of Jerusalem",12079,15257,28256,0,"a85f1e993740"]
+]}

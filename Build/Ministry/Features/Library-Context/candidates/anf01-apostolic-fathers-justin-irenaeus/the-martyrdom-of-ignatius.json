@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "work_key": "anf01-apostolic-fathers-justin-irenaeus/the-martyrdom-of-ignatius",
+ "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+ "title": "The Martyrdom of Ignatius",
+ "row_ids": [
+  "anf01_apostolic-fathers-justin-irenaeus--the-martyrdom-of-ignatius"
+ ],
+ "work_lines": [
+  11423,
+  11711
+ ],
+ "in_brief": "A narrative of Ignatius of Antioch's hearing before Trajan, his voyage to Rome, his death among the beasts, and visions seen afterwards. It claims to come from companions who saw these things. Its date and authorship are disputed, and the held editors judge it very differently.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The narrative's closing chapter presents its writers as eyewitnesses of the events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11689,
+     "words": "Having ourselves been eye-witnesses of these"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The translators say that, if the narrative and Ignatius's letters are genuine, the writers were very probably Philo and Agathopus, perhaps with Crocus.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11360,
+     "words": "there can be little doubt that the"
+    },
+    {
+     "line": 11361,
+     "words": "persons in question were Philo and Agathopus, with Crocus perhaps"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The translators report doubts, chiefly that no reference to it appears for six centuries. A bracketed editor's note disputes this. The translators still find reasons to think it early and probably genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11367,
+     "words": "weightiest objection is found"
+    },
+    {
+     "line": 11368,
+     "words": "A most remarkable statement"
+    },
+    {
+     "line": 11400,
+     "words": "is certainly a strong argument in favour of the early date"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1890 editor of Eusebius says the various extant Acts of Ignatius date from the fourth century or later, contradict each other, and are utterly unreliable.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19761,
+     "words": "There are extant various Acts of the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 19763,
+     "words": "but these belong to the fourth and subsequent centuries"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The narrative dates the death to 20 December in the consulship of Sura and Senecio, and the condemnation to Trajan's ninth year.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11685,
+     "words": "that is, on the"
+    },
+    {
+     "line": 11688,
+     "words": "Sura and Senecio being then the consuls"
+    },
+    {
+     "line": 11466,
+     "words": "For Trajan, in the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "An editor's note calls the regnal year uncertain, the choice lying between the ninth and nineteenth, that is A.D. 107 or 116.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11467,
+     "words": "The numeral is"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "date",
+   "statement": "Jerome says Ignatius was put to death in the eleventh year of Trajan.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 39830,
+     "words": "put to death the eleventh year of Trajan"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a narrative of hearing, voyage, death and visions, with a dialogue between Ignatius and Trajan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11484,
+     "words": "Who art thou, wicked wretch"
+    },
+    {
+     "line": 11695,
+     "words": "some of us saw the blessed"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "It addresses readers as \"you\" and speaks of writers and readers assembling together at the time of the martyrdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11703,
+     "words": "now we have made known to you"
+    },
+    {
+     "line": 11705,
+     "words": "according to the time of his martyrdom"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The writers say they make known the day and time so that, by assembling at the time of the martyrdom, they may have fellowship with the martyr.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11704,
+     "words": "assembling ourselves together"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The voice admires Ignatius as a soldier and martyr of Christ. Later chapters speak as \"we\", companions on the voyage and at Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11479,
+     "words": "noble soldier of Christ"
+    },
+    {
+     "line": 11615,
+     "words": "we were reluctantly hurried on"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The notes treat the original as Greek, quoting its words, and cite an old Latin version that differs in places. The text here is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11663,
+     "words": "the original"
+    },
+    {
+     "line": 11468,
+     "words": "In the old Latin version we find"
+    },
+    {
+     "line": 11503,
+     "words": "The Latin version reads"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the text of the Ante-Nicene Fathers, volume 1 (preface dated 1885), with a translators' notice and notes that flag doubtful words and readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "January</span>, 6, 1885."
+    },
+    {
+     "line": 11443,
+     "words": "The text here is somewhat doubtful"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The narrative includes Ignatius's letter to the Romans, printed earlier in the volume, and ties the fate of his body to a wish expressed there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11582,
+     "words": "he wrote to the Church of the Romans the Epistle which is here subjoined"
+    },
+    {
+     "line": 11671,
+     "words": "even as he had in his Epistle expressed a wish"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The translators note that Usher and Grabe judged the latter part spurious; they themselves think it must be accepted or rejected as a whole.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11401,
+     "words": "Some critics, such as Usher and Grabe"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Delehaye, in 1921, lists unnamed people said to have attended Ignatius's execution among false eyewitnesses, a literary device of martyr stories. He does not say there which Acts of Ignatius he means.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 10464,
+     "words": "liste de ces faux"
+    },
+    {
+     "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+     "line": 10517,
+     "words": "ainsi ceux qui avaient assisté au supplice de S. Ignace"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "translators' and editor's introductory note, lines 11325-11407, and the narrative, lines 11423-11711: no place of composition found"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ignatius before Trajan at Antioch",
+   "ref": "ch. 2",
+   "lines": [
+    11461,
+    11532
+   ],
+   "anchor": {
+    "line": 11479,
+    "words": "noble soldier of Christ"
+   },
+   "speaker": "The narrator, with speeches given to Trajan and Ignatius",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C11.S2"
+   ],
+   "establishes": "The narrative shows Christians told to sacrifice or die, Ignatius coming willingly, calling the pagan gods demons, and welcoming sentence to the beasts.",
+   "limit": "An admiring narrative of disputed date. The dialogue is as the writer gives it, not a court record. On its own it cannot settle what Trajan's policy was."
+  },
+  {
+   "id": "p2",
+   "label": "The voyage, the churches' welcome and his letters",
+   "ref": "chs. 3-5",
+   "lines": [
+    11534,
+    11624
+   ],
+   "anchor": {
+    "line": 11544,
+    "words": "disciples of St. John the Apostle"
+   },
+   "speaker": "The narrator; from chapter 5 also speaking as \"we\"",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Ignatius is shown eager to suffer, met by church leaders of Asia, writing to Rome so that no one would hinder his martyrdom. The narrator calls him and Polycarp former fellow-disciples of the apostle John.",
+   "limit": "The account praises his eagerness. It also says some brethren at Rome were unwilling and his companions mourned, but only as this admiring writer tells it."
+  },
+  {
+   "id": "p3",
+   "label": "Death, remains and visions",
+   "ref": "chs. 6-7",
+   "lines": [
+    11626,
+    11711
+   ],
+   "anchor": {
+    "line": 11672,
+    "words": "only the harder portions of his holy remains"
+   },
+   "speaker": "The narrator, speaking as \"we\"",
+   "questions": [
+    "C13.S5",
+    "C13.S7",
+    "C9.S2"
+   ],
+   "establishes": "It tells of his death in the amphitheatre, remains taken to Antioch as a treasure, dream visions of him praying for them, and a gathering at the time of his martyrdom.",
+   "limit": "Shows the honour this narrative's circle gave a martyr. The editors held on this work disagree on how early the narrative is."
+  }
+ ]
+}

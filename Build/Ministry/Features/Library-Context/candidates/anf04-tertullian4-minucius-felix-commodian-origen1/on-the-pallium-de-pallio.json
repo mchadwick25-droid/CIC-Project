@@ -1,0 +1,380 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/on-the-pallium-de-pallio",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "On the Pallium (Tertullian on changing the toga for the mantle)",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--on-the-pallium-de-pallio"
+ ],
+ "work_lines": [
+  631,
+  1461
+ ],
+ "in_brief": "Tertullian answers men of Carthage who criticise dress. In a showy, witty speech he defends the pallium, or mantle, against the Roman toga. The mantle itself is made to speak, and the piece ends by calling it a Christian's garment. Its date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1885 American edition prints this as Tertullian's work, within its section headed Tertullian, Part Fourth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 622,
+     "words": "Tertullian: Part Fourth"
+    },
+    {
+     "line": 637,
+     "words": "Translated by the Rev. S. Thelwall"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "An editorial note in the 1885 edition dates the work to about 208, giving Neander as its authority.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "Written, according to Neander, about"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The introduction in the volume before this says the date turns on who the three joint emperors are; rival identifications put it some twelve years or so apart.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 920,
+     "words": "commentators cannot agree as to who the three Augusti are"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 921,
+     "words": "Some say Severus, Caracalla, and Albinus"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 922,
+     "words": "Hence we have a difference of some twelve years"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "In that introduction the translator Thelwall inclines to the later date, and names Salmasius and Neander as holding it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 931,
+     "words": "I should incline to agree, like Salmasius, with those who assign the later date"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 934,
+     "words": "supported in it by the authority of Neander"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Monceaux, writing in 1901, dates the work to 209, taking the three emperors as Severus and his two sons and Geta as made Augustus only that year.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 16718,
+     "words": "en 209, paraît l'opuscule sur le Manteau"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The text itself speaks of the triple power of the existing empire and of God favouring so many Augusti, or emperors, united.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 868,
+     "words": "how many cities has the triple power of our existing empire"
+    },
+    {
+     "line": 870,
+     "words": "While God favours so many Augusti unitedly"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to the men of Carthage, whom the author teases for having leisure to criticise dress.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 643,
+     "words": "Men of Carthage, ever"
+    },
+    {
+     "line": 645,
+     "words": "I rejoice that times are so prosperous with you"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The speech answers scorn at a man for changing his dress, and the question why anyone should move from the Roman gown to the mantle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 880,
+     "words": "why do you point the finger of scorn at a man"
+    },
+    {
+     "line": 1215,
+     "words": "thus change from gown"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an ornate speech of defence, full of examples from nature and legend, in which the mantle is made to speak for itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1281,
+     "words": "challenges you on the score of its function"
+    },
+    {
+     "line": 887,
+     "words": "Beasts, too, instead of a"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The translator says he kept all the author's extravagances, believing them intentional here. The work's playful exaggeration therefore needs care when it is used as evidence.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1245,
+     "words": "I have scrupulously retained all his extravagances"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "At the end the author joins the mantle to Christianity: a better philosophy honours it now that it has become a Christian's clothing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1384,
+     "words": "Joy, Mantle, and exult"
+    },
+    {
+     "line": 1385,
+     "words": "ever since thou hast begun to be a Christian"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The translator's notes discuss Latin readings behind the English, showing that the text translated here is Latin.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1261,
+     "words": "Oehler attempts to defend the common reading"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The American editor reports that his Edinburgh translator took the garment for the ascetics' mantle. He allows it may be so, though his note calls the point questionable.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1421,
+     "words": "Edinburgh translator has assumed that it was"
+    },
+    {
+     "line": 1422,
+     "words": "it was assuming a questionable point"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The English is by S. Thelwall, in volume 4 of the Ante-Nicene Fathers, arranged with brief notes and prefaces by A. Cleveland Coxe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 507,
+     "words": "Chronologically arranged, with brief notes and prefaces"
+    },
+    {
+     "line": 637,
+     "words": "Translated by the Rev. S. Thelwall"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "A note by Salmasius in Oehler's 1853 edition, badly garbled in the held scan, argues that the mantle was then the dress of presbyters only, not of all who professed Christianity.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 80731,
+     "words": "proflterentur  babitam  Tuisse  piUnsi ted  solorum  preftbyterorna"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 80743,
+     "words": "(Cl  .S«lm.i&ius.)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Oehler's 1853 preface lists the work in several manuscripts of the fifteenth century, among them ones at Leiden and Florence. Thelwall calls one passage of chapter 2 hopelessly corrupt.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 331,
+     "words": "Leidensis,  membr.  saec  XV"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 339,
+     "words": "13.  De  Pallio"
+    },
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 349,
+     "words": "Laurentianae,  pluL  26"
+    },
+    {
+     "line": 847,
+     "words": "intelligible sense to this hopelessly corrupt passage"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a settled date: the work and its notes, lines 631-1461; the introduction in anf03_tertullian.xml, lines 880-940; and Monceaux, monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt, lines 16718-16722"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Carthage, its old dress, and the coming of the toga",
+   "ref": "ch. 1",
+   "lines": [
+    641,
+    714
+   ],
+   "anchor": {
+    "line": 643,
+    "words": "Men of Carthage, ever"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "A learned and teasing account of what Carthaginians once wore, how they took the Roman gown, and how they now deride the mantle.",
+   "limit": "One writer's rhetoric about dress in his own city. Its history lesson is made to serve his argument."
+  },
+  {
+   "id": "p2",
+   "label": "How dress no longer marks who people are",
+   "ref": "ch. 4",
+   "lines": [
+    1150,
+    1209
+   ],
+   "anchor": {
+    "line": 1156,
+    "words": "For, now that the contracted brow"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "His complaint that freedmen, slaves, performers and matrons dress against their station, and his claim that the mantle is a fitting garb for those who give up superstition.",
+   "limit": "A moralist's satire with sharp exaggeration. It shows what he objected to, not how common it was."
+  },
+  {
+   "id": "p3",
+   "label": "The mantle's ease, then the mantle speaks: a life withdrawn from public business",
+   "ref": "ch. 5",
+   "lines": [
+    1212,
+    1354
+   ],
+   "anchor": {
+    "line": 1282,
+    "words": "owe no duty to the forum"
+   },
+   "speaker": "Tertullian, answering an objector (to line 1281); then the mantle, personified by him (from line 1282)",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "The ease of wearing the mantle compared with the gown, then the mantle's claim to keep out of public life and to attack Roman luxury and cruelty.",
+   "limit": "The first half is the author's own plea and the second a speech put in the mouth of a garment. Neither is a plain rule for how Christians must live."
+  },
+  {
+   "id": "p4",
+   "label": "The mantle, learning, and a Christian's clothing",
+   "ref": "ch. 6",
+   "lines": [
+    1358,
+    1386
+   ],
+   "anchor": {
+    "line": 1384,
+    "words": "A better philosophy has now deigned to honour thee"
+   },
+   "speaker": "Tertullian, with the mantle and an objector",
+   "questions": [
+    "C11.S3",
+    "C12.S2"
+   ],
+   "establishes": "The mantle claims teachers and scholars as its wearers, and the author ends by calling it now the dress of a better, Christian philosophy.",
+   "limit": "A brief closing flourish. It does not set out how far he accepted pagan learning."
+  }
+ ]
+}

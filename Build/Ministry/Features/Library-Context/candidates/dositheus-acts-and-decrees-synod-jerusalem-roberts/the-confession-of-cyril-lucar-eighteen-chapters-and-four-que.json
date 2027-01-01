@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "dositheus-acts-and-decrees-synod-jerusalem-roberts/the-confession-of-cyril-lucar-eighteen-chapters-and-four-que",
+ "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+ "title": "The Confession published under Cyril Lucar's name (eighteen chapters and four questions)",
+ "row_ids": [
+  "dositheus_acts-and-decrees-synod-jerusalem_robertson1899--the-confession-of-cyril-lucar-eighteen-chapters-and-four-3",
+  "dositheus_acts-and-decrees-synod-jerusalem_robertson1899--the-confession-of-cyril-lucar-eighteen-chapters-and-four",
+  "dositheus_acts-and-decrees-synod-jerusalem_robertson1899--the-confession-of-cyril-lucar-eighteen-chapters-and-four-2"
+ ],
+ "work_lines": [
+  6845,
+  8135
+ ],
+ "in_brief": "A short statement of faith in the name of Cyril Lucar, patriarch of Constantinople, with four added questions. It teaches election without regard to works, justification by faith and two sacraments. Orthodox synods condemned it, and witnesses disagree on whether Cyril wrote it. This 1899 English version is an appendix to the 1672 Jerusalem synod's answer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The text presents itself as the confession of Cyril, patriarch of Constantinople, published in the name of all Christians of the Greek or Eastern Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6857,
+     "words": "Cyril, Patriarch of Const anitnoplcy to those that"
+    },
+    {
+     "line": 8109,
+     "words": "Cyril, Patriarch of Constantinople"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The 1672 Jerusalem synod argues that the Eastern Church never admitted the chapters to be Cyril's, and reports that he denied on oath being their author.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 810,
+     "words": "regarded Cyril as being such an one as our"
+    },
+    {
+     "line": 2890,
+     "words": "Cyril had survived the publication of the"
+    },
+    {
+     "line": 2892,
+     "words": "that he was not the author of the chapters"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "A 1638 Constantinople synod's decree, ratified by Patriarch Cyril of Berrhoea, anathematises the chapters, Cyril Lucar as their writer, and any who believe them Orthodox.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3443,
+     "words": "I, Cyril, of Berrhoea, by the mercy of God"
+    },
+    {
+     "line": 3447,
+     "words": "Lucar, and subject to anathema as well the"
+    },
+    {
+     "line": 3448,
+     "words": "chapters written by him, as Cyril [himself]"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The answers to the four questions, which close the work, are dated at Constantinople in January 1631.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8105,
+     "words": "Given at Constantinople in the Month"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It addresses those who ask about the faith and worship of the Church of the Greeks, that is, the Eastern Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6857,
+     "words": "Cyril, Patriarch of Const anitnoplcy to those that"
+    },
+    {
+     "line": 6859,
+     "words": "worship of the Church of the Greeks, that"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The four questions were added, the writer says, because some Orthodox had asked for his opinion on particular articles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7873,
+     "words": "dox have asked us how we think concerning"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a concise confession of faith in eighteen chapters, followed by four questions with answers, each chapter and answer with lists of Scripture references.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6863,
+     "words": "publisheth this concise Confession, for a"
+    },
+    {
+     "line": 7876,
+     "words": "to the above what foUoweth, as ye see"
+    },
+    {
+     "line": 7751,
+     "words": "Chapter XVHI."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work says it was first written in Latin and then translated word for word into the writer's own tongue. The text here is English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7856,
+     "words": "Having first written the above Confession"
+    },
+    {
+     "line": 7857,
+     "words": "in Latin, we have now translated it into our"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "J. N. W. B. Robertson's 1899 translation prints it as an appendix, from Kimmel's text compared with the Geneva edition of 1633.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 311,
+     "words": "In an Appendix is given the Confession"
+    },
+    {
+     "line": 316,
+     "words": "the text of Kimmel, but compared with the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "A letter of Patriarch Parthenius's synod at Constantinople, confirmed by a synod at Jassy in 1642, judged every chapter except the seventh to follow the heresy of Calvin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3597,
+     "words": "they have found them all, with the"
+    },
+    {
+     "line": 3598,
+     "words": "exception of the seventh, adhering to the"
+    },
+    {
+     "line": 3599,
+     "words": "heresy of Calvin"
+    },
+    {
+     "line": 4141,
+     "words": "pleased that Synod to simply sign the said"
+    },
+    {
+     "line": 3894,
+     "words": "In the year of salvation 1642"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The Jerusalem synod of 1672 wrote its own chapters and questions, matching these in number and order and opposing them, so readers could compare.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4252,
+     "words": "certain Questions and Chapters corresponding"
+    },
+    {
+     "line": 4254,
+     "words": "diametrically opposing the same"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Jerusalem's account of why Cyril was anathematised is a defence of the Eastern Church. It says he was condemned for not writing against the chapters, though perhaps no Calvinist.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4192,
+     "words": "against them (I mean the Chapters), although"
+    },
+    {
+     "line": 2895,
+     "words": "what was contrary to the chapters"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This is an English scan with uncorrected errors, and the Greek words in the translator's footnotes are badly garbled. Check any exact wording against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "OCR artifacts are left as found"
+    },
+    {
+     "line": 6884,
+     "words": "Είί TO 6νομΜ, f Τρισνιτόστατον"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The writer speaks as an Eastern Christian but teaches election without regard to works, justification by faith, not works, and only two sacraments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6985,
+     "words": "without having in any wise regard to their"
+    },
+    {
+     "line": 7430,
+     "words": "We believe that a man is justified by faith"
+    },
+    {
+     "line": 7578,
+     "words": "delivered in the Gospel, and that these are"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Thomas Smith, an English divine writing in 1680, says the opposite of the Jerusalem synod: Cyril openly owned the Confession and never denied it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "smith-thomas_account-of-the-greek-church_1680.txt",
+     "line": 14153,
+     "words": "himſelf own it 1n all companies"
+    },
+    {
+     "file": "smith-thomas_account-of-the-greek-church_1680.txt",
+     "line": 14157,
+     "words": "brought to deny or diſlemble the thing"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Smith says the Latin was first printed at Geneva about the end of 1630, and that the Greek, with the four questions, was made in January 1631 and printed in 1633.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "smith-thomas_account-of-the-greek-church_1680.txt",
+     "line": 14091,
+     "words": "was firſt printed at Geneva"
+    },
+    {
+     "file": "smith-thomas_account-of-the-greek-church_1680.txt",
+     "line": 14127,
+     "words": "Anſwers z which was done in Jar. 1631"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a place of composition for the eighteen chapters themselves: the appendix, lines 6845-8135 (only the answers are dated from Constantinople)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture's authorship and its authority over the Church",
+   "ref": "Chapter II",
+   "lines": [
+    6918,
+    6974
+   ],
+   "anchor": {
+    "line": 6928,
+    "words": "higher authority than that of the Church"
+   },
+   "speaker": "The Confession in Cyril's name",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Scripture has the Holy Spirit as sole author, is infallible, and its witness has higher authority than the Church's, since humans can err.",
+   "limit": "A disputed confession that Orthodox synods condemned; it is not the Eastern Church's agreed teaching."
+  },
+  {
+   "id": "p2",
+   "label": "Predestination without regard to works",
+   "ref": "Chapter III",
+   "lines": [
+    6975,
+    7030
+   ],
+   "anchor": {
+    "line": 6985,
+    "words": "without having in any wise regard to their"
+   },
+   "speaker": "The Confession in Cyril's name",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God chose some to glory before the world, without regard to works, and rejected others, by his will and righteousness.",
+   "limit": "One side of a fierce dispute; the Orthodox synods printed with it reject the chapters."
+  },
+  {
+   "id": "p3",
+   "label": "The Church, its one head, and its liability to err",
+   "ref": "Chapters X-XII",
+   "lines": [
+    7229,
+    7428
+   ],
+   "anchor": {
+    "line": 7250,
+    "words": "Christ is Himself sole head"
+   },
+   "speaker": "The Confession in Cyril's name",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "No mortal can head the universal Church; its members are the elect; on earth the Church can err and only the Spirit delivers it.",
+   "limit": "It allows each particular church a presiding leader. The rule is stated about any mortal head; applying it to the Pope is the reader's step."
+  },
+  {
+   "id": "p4",
+   "label": "Justification by faith, works, and free will",
+   "ref": "Chapters XIII-XIV",
+   "lines": [
+    7429,
+    7572
+   ],
+   "anchor": {
+    "line": 7430,
+    "words": "We believe that a man is justified by faith"
+   },
+   "speaker": "The Confession in Cyril's name",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Faith, not works, justifies; works witness to faith. Free will is dead in the unregenerate and, once revived, needs grace.",
+   "limit": "Condemned by later Orthodox synods; not evidence of what Orthodox believers generally held."
+  },
+  {
+   "id": "p5",
+   "label": "Two sacraments: baptism and the Eucharist",
+   "ref": "Chapters XV-XVII",
+   "lines": [
+    7573,
+    7750
+   ],
+   "anchor": {
+    "line": 7676,
+    "words": "acknowledge and believe is the true and real"
+   },
+   "speaker": "The Confession in Cyril's name",
+   "questions": [
+    "C4.S5",
+    "C7.S2"
+   ],
+   "establishes": "Only two sacraments; baptism forgives and regenerates and is not repeated; Christ is truly present to faith, without transubstantiation.",
+   "limit": "Orthodox synods in the same volume reject this teaching; one says it leaves the Eucharist a bare type. The confession itself claims a real presence."
+  },
+  {
+   "id": "p6",
+   "label": "No purgatory and no repentance after death",
+   "ref": "Chapter XVIII",
+   "lines": [
+    7751,
+    7855
+   ],
+   "anchor": {
+    "line": 7788,
+    "words": "admit the fable of Purgatory"
+   },
+   "speaker": "The Confession in Cyril's name",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Souls go at once to blessedness or condemnation; there is no repentance after death, and purgatory is rejected as a fable.",
+   "limit": "Its target is purgatory. The Constantinople synod's letter in this volume objects that it does away with memorials of the departed, which that synod upheld."
+  },
+  {
+   "id": "p7",
+   "label": "Every Christian may read Scripture",
+   "ref": "Questions I-II",
+   "lines": [
+    7878,
+    7980
+   ],
+   "anchor": {
+    "line": 7904,
+    "words": "manifestly wronged if he be deprived"
+   },
+   "speaker": "The Confession in Cyril's name, answering questions",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "No Christian should be kept from hearing or reading Scripture; hard passages exist, but doctrines are plain to the regenerate.",
+   "limit": "A position in an argument: the Jerusalem synod answers that Scripture should not be read by all. It does not show how many people could read."
+  },
+  {
+   "id": "p8",
+   "label": "Which books are Scripture, and what of images",
+   "ref": "Questions III-IV",
+   "lines": [
+    7981,
+    8135
+   ],
+   "anchor": {
+    "line": 8077,
+    "words": "From which it is evident that we do not"
+   },
+   "speaker": "The Confession in Cyril's name, answering questions",
+   "questions": [
+    "C5.S1a",
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "The canon follows the Synod of Laodicea, with the Apocalypse added and Apocrypha set apart; images are permitted but their worship rejected.",
+   "limit": "Orthodox decrees printed in the same volume defend the veneration of icons and more books."
+  }
+ ]
+}

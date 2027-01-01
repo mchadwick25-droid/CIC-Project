@@ -1,0 +1,482 @@
+{
+ "schema_version": 1,
+ "work_key": "barhebraeus-chronicon-ecclesiasticum-vol3-lat-abbe/chronicon-ecclesiasticum-volume-iii-the-eastern-church-nesto",
+ "file": "barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt",
+ "title": "Barhebraeus, Ecclesiastical Chronicle, volume III: the church of the East",
+ "row_ids": [
+  "barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877--chronicon-ecclesiasticum-volume-iii-the-eastern-church"
+ ],
+ "work_lines": [
+  255,
+  29023
+ ],
+ "in_brief": "A thirteenth-century Syriac chronicle of church leaders in the East, by the Jacobite maphrian Barhebraeus, later continued by others. It starts with the apostle Thomas and follows Nestorian catholicoi and Jacobite maphrians. Held here with a Latin translation of 1877. Its first entries stand many centuries after their events, and its author writes from one side of a divided church.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The section's opening names its composer as Mar Gregory, maphrian, called Abu'l Pharagius son of Aaron and surnamed Barhebraeus, a skilled physician from Melitene.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "a Mar Gregono, mclyto maphriano"
+    },
+    {
+     "line": 275,
+     "words": "medico peri to ex urbe Melitina"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Not all of it is Barhebraeus's. The editors say his brother and successor added matter on his death and writings, and an unnamed writer carried the history to 1496.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1003,
+     "words": "adjecit ipsius frater et in dignitate successor"
+    },
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1004,
+     "words": "cetera vero usque ad annum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The account of Barhebraeus's death dates it to 30 July 1286, so his own writing is no later than that.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24591,
+     "words": "migravitque ad Dominum nocte feriae"
+    },
+    {
+     "line": 24592,
+     "words": "trigesima Tamuz (Julii) anni"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "This is the second part of an ecclesiastical chronicle, on the church leaders of the East, starting from the apostles. The first part dealt with the patriarchs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "Qui nunc prodit, Barhebrcei Chronici ecclesiastics tomus tertius"
+    },
+    {
+     "line": 166,
+     "words": "sectio prior, in qua de patriarchis agitur"
+    },
+    {
+     "line": 289,
+     "words": "exordio apostolico incipimus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The editors describe one line of eastern leaders, from the apostle Thomas until Nestorian teaching took hold late in the fifth century, then two series: Nestorian catholicoi and Jacobite maphrians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 981,
+     "words": "Sectio posterior seriem exhibet pontificum Orientis"
+    },
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 986,
+     "words": "duas series : catholicorum sive primatum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author writes as a Jacobite and calls Nestorian teaching heresy. The editors, who call his own church heretical, say he defended its teaching by voice and pen all his life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 397,
+     "words": "Barhebraeus haeresim Jacobiticam, in qua a parentibus"
+    },
+    {
+     "line": 3756,
+     "words": "Tres illi Nestorii"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The text cites earlier matter, such as a book of the Teaching of the Apostles and a Nestorian church history, and often reports things as what people say.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 345,
+     "words": "Nimirum liber. * doctrines* sanctorum"
+    },
+    {
+     "line": 5232,
+     "words": "tum invenimus hunc Abam, postquam"
+    },
+    {
+     "line": 425,
+     "words": "autem Thomam, cum illi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The chronicle is in Syriac. This volume prints it with the editors' Latin; in the held file only the Latin can be read, and the Syriac is scanning noise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "OCR QUALITY, DISCLOSED PLAINLY"
+    },
+    {
+     "line": 50,
+     "words": "unusable strings of Latin-alphabet noise"
+    },
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 925,
+     "words": "Jam ad Chronicon syriacum speciatim"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Abbeloos and Lamy edited and translated this third volume; their preface is dated 7 June 1877. Variant readings from Cambridge, Oxford and Vatican manuscripts stand at the page foot.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "JOANNES BAPTISTA ABBELOOS"
+    },
+    {
+     "line": 174,
+     "words": "istse vero non tantum e Cantabrigiensi"
+    },
+    {
+     "line": 215,
+     "words": "Die 7 Junii 1877"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors say Abbeloos copied the text from one British Museum manuscript, Rich 7198, perhaps of the sixteenth century, and that an edition from one manuscript is not critically exact.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1073,
+     "words": "Codex Musci Britannici, ex quo apographum"
+    },
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1076,
+     "words": "Scriptus est in charta bombycina"
+    },
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1126,
+     "words": "solummodo unum adhibitum sit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editors aimed at a faithful Latin rather than an elegant one, and say that translating Jacobite writers does not mean they approve their errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1176,
+     "words": "nis elegantiam parum, multum vero fidam"
+    },
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1233,
+     "words": "bitas scriptores interim laudantes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Dates need checking. For example, the editors say the text wrongly gives 350 for the council of Constantinople, which they date to 381.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2987,
+     "words": "non 350 at erronee hie habet Barhebraeus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The year of Simeon bar Sabbae's martyrdom is disputed. The editors reckon Barhebraeus's figures give 348; a manuscript note they quote gives Greek year 655 (344 by their rule); S. E. Assemani judged it 341.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2204,
+     "words": "marlyrium Simeonis tredecim post annis"
+    },
+    {
+     "line": 2161,
+     "words": "fuere feria 6 passionis"
+    },
+    {
+     "line": 2303,
+     "words": "made, luna 14 Nisan, anno regni"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The lists under 'Additamentum' at the back are not the chronicle. They carry the successions further from manuscript notes and later printed books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29132,
+     "words": "ADDITAMENTUM"
+    },
+    {
+     "line": 29026,
+     "words": "Hucusque maphriauorum historia. Desunt nobis"
+    },
+    {
+     "line": 29095,
+     "words": "(Ex Assemano, Bibl. Orient."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "In the proem to the whole church history, Barhebraeus says he has told secular affairs down to his own day, from various writings and old traditions, and now turns to church affairs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1801,
+     "words": "res, ex variis scriptis traditionibusque"
+    },
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1804,
+     "words": "negotia ecclesiastica"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Barhebraeus almost always dates by the Greek (Seleucid) era. The editors add the Christian year in brackets, usually by subtracting 311. Their italics mark words they supplied, but also Scripture quotations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1204,
+     "words": "monendum hic est"
+    },
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1226,
+     "words": "ab hoc subtrahit annos 311"
+    },
+    {
+     "file": "barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt",
+     "line": 1181,
+     "words": "Nonnulla aliquando vocabula"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "section heading and proem, lines 255-300; editors' preface to this volume, lines 160-215; editors' preface to volume I, lines 195-1240; the author's proem in volume I, lines 1685-1910"
+  },
+  {
+   "field": "place",
+   "looked_in": "proem, lines 255-300; the account of the author's last months, lines 24255-24470; editors' preface to volume I, lines 230-400"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the church of the East began: Thomas, Addai, Aghaeus, Mari",
+   "ref": "Entries 1-4",
+   "lines": [
+    342,
+    1246
+   ],
+   "anchor": {
+    "line": 345,
+    "words": "Nimirum liber. * doctrines* sanctorum"
+   },
+   "speaker": "Barhebraeus, passing on church tradition",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "A thirteenth-century telling of the East's apostolic beginnings: Thomas preaching on his way to India, Addai coming from Edessa, his disciple Aghaeus, then Mari at Seleucia.",
+   "limit": "Written some twelve centuries later, with wonders and reported sayings; it shows what was told, not what happened. Editors' footnotes are mixed into the lines."
+  },
+  {
+   "id": "p2",
+   "label": "Papa of Seleucia accused by his bishops",
+   "ref": "Entry 10",
+   "lines": [
+    1668,
+    2010
+   ],
+   "anchor": {
+    "line": 1858,
+    "words": "Asserunt nonnulli eum in synodo ilia"
+   },
+   "speaker": "Barhebraeus, reporting differing accounts",
+   "questions": [
+    "C6.S8",
+    "C6.S1"
+   ],
+   "establishes": "Bishops complain of disorder and charge Papa with shameful crimes; he strikes the Gospel book and his hand stiffens. Accounts differ on whether they deposed him, and on letters said to console him.",
+   "limit": "A late account that itself records disagreement. The editors' note says the dates cannot yet be settled."
+  },
+  {
+   "id": "p3",
+   "label": "Simeon bar Sabbae and his successors under Shapur",
+   "ref": "Entries 11-13",
+   "lines": [
+    2059,
+    2489
+   ],
+   "anchor": {
+    "line": 2079,
+    "words": "mota est in Christianos."
+   },
+   "speaker": "Barhebraeus",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C7.S4"
+   ],
+   "establishes": "Simeon orders two-choir prayer and has clergy recite psalms from memory. Shapur kills him, many clergy and faithful, and two secretly chosen successors; the second had urged clergy to wear white lay clothes.",
+   "limit": "Written about nine centuries later. Numbers and dates are the chronicle's own, and the martyrdom year is disputed."
+  },
+  {
+   "id": "p4",
+   "label": "Peace under Yazdegerd: Maruthas, Cajumas and Isaac",
+   "ref": "Entries 15-16",
+   "lines": [
+    2692,
+    3033
+   ],
+   "anchor": {
+    "line": 2821,
+    "words": "Marutha praesente congregavit, eisque"
+   },
+   "speaker": "Barhebraeus",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Maruthas of Maiphercat comes as envoy and peace follows; Cajumas persuades reluctant bishops to let him step down; Isaac follows and later gathers forty bishops, who accept Macedonius's deposition and receive canons.",
+   "limit": "A late summary. The editors correct its date for the council of Constantinople, say Macedonius was deposed earlier, in 360, and date Isaac's synod to 410."
+  },
+  {
+   "id": "p5",
+   "label": "Barsauma of Nisibis and the spread of Nestorian teaching",
+   "ref": "Entry 22, on into Acacius",
+   "lines": [
+    3520,
+    4422
+   ],
+   "anchor": {
+    "line": 3852,
+    "words": "Tunc aif fiarsumfs Nislbenus ad"
+   },
+   "speaker": "Barhebraeus, a Jacobite writing against the Nestorians",
+   "questions": [
+    "C6.S6",
+    "C9.S5"
+   ],
+   "establishes": "Tells that Barsauma turned the Persian king against the catholicos, forced his teaching on Christians with royal troops, killed many, and allowed bishops to marry.",
+   "limit": "A hostile account by the opposing church, eight centuries on. The death toll is given as what people say. The editors note that older writers differ on dates and circumstances."
+  },
+  {
+   "id": "p6",
+   "label": "Catholicos Aba before Khusrau",
+   "ref": "Entry of Mar Aba",
+   "lines": [
+    5227,
+    5525
+   ],
+   "anchor": {
+    "line": 5315,
+    "words": "Ferunt pariter Nestoriani Abam"
+   },
+   "speaker": "Barhebraeus, relating what he says the Nestorians tell",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Khusrau presses Aba on refusing 'Mother of God' for Mary and on married church leaders. Aba, himself unmarried, defends both, citing Paul on marriage. He is driven out, returns, and dies in prison.",
+   "limit": "A debate retold by a Jacobite, in which the king sides against Aba. It is not a record of what either man said."
+  },
+  {
+   "id": "p7",
+   "label": "The death of Barhebraeus, told by his brother",
+   "ref": "Close of Barhebraeus's own entry",
+   "lines": [
+    24252,
+    24678
+   ],
+   "anchor": {
+    "line": 24587,
+    "words": "Exstinctus est velut lucema, imo non"
+   },
+   "speaker": "His brother Barsauma (from line 24329); before that, the chronicle reporting Barhebraeus's own forebodings",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Barhebraeus foresees his death, refuses medicine and dies at Maragha; the Nestorian catholicos halts the market, and Armenians, Greeks and Nestorians join the mourning.",
+   "limit": "A grieving brother's praise. It shows one funeral in 1286 and does not show how those churches usually related."
+  }
+ ]
+}

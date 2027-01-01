@@ -1,0 +1,13 @@
+{"file":"cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt","sha256":"438d534364276608c4e73c6463ef015bc68b8f949d470bbae1325a1dd5498cca","extractor":"1.0","language":["ita"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":496664,"covered":0.817,"families":{"book":{"n":10,"missing":0,"resets":1,"quality":0.97,"clean":0.8,"median_words":48851,"ok":true}},"contents_lines":[[254,290],[1206,1239],[1245,4728]]},"sections":[
+["book1",1,"LIBRO PRIMO.",5978,11435,48851,0,"b35118306104"],
+["book2",1,"LIBRO SECONDO. / ARGOMENTO.",11438,18915,65997,0,"b707e71f5203"],
+["book3",1,"LIBRO terzo;",18918,23468,39962,0,"1604440ca030"],
+["book1~2",1,"LIBRO T",23471,23834,3445,2,"b3083f4d804a"],
+["book2~2",1,"LIBRO T E RZ O.",23837,24259,3583,2,"a08985a3d603"],
+["book3~2",1,"LIBRO TERZO.",24262,24797,4308,0,"edb4355ba43b"],
+["book4",1,"LIBRO QVARTO / ARGOMENTO.",24800,31634,57001,0,"f0019ba95d28"],
+["book5",1,"LIBRO QVINTO. *35",31637,38038,52017,0,"05db5237564a"],
+["book6",1,"LIBRO SESTO.",38041,44851,55751,0,"97543b7cc7d5"],
+["book7",1,"LIBRO SETTIMO / ARGOMENTO.",44854,53756,74674,0,"8745022742ac"],
+["contents",1,"INDICE",53759,61993,46992,1,"35526202f043"]
+]}

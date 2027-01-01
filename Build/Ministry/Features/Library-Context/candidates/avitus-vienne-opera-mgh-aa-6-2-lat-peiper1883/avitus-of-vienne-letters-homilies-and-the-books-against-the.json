@@ -1,0 +1,477 @@
+{
+ "schema_version": 1,
+ "work_key": "avitus-vienne-opera-mgh-aa-6-2-lat-peiper1883/avitus-of-vienne-letters-homilies-and-the-books-against-the",
+ "file": "avitus-vienne_opera-mgh-aa-6-2-lat_peiper1883.txt",
+ "title": "Avitus of Vienne: letters, sermons, writings against heresy and poems",
+ "row_ids": [
+  "avitus-vienne_opera-mgh-aa-6-2-lat_peiper1883--avitus-opera"
+ ],
+ "work_lines": [
+  5373,
+  26400
+ ],
+ "in_brief": "Latin letters, sermon remains, writings against heresy and poems of Avitus, bishop of Vienne, in Peiper's 1883 edition. He writes to kings, among them Gundobad and Clovis, to bishops, to his congregation and to his family. Much is fragmentary, and this scanned copy is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds fragments of dialogues against the Arians, two books against Eutyches, letters (a few by other writers), remains of sermons and six books of poems, with an appendix of other documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5379,
+     "words": "Dialogi cum Guiidobado rege vel libroruui contra Arriaiios relliquiae"
+    },
+    {
+     "line": 5421,
+     "words": "Poematum libri sex."
+    },
+    {
+     "line": 43487,
+     "words": "Heraclius Avito"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A Life of Avitus printed in the appendix says he became bishop of Vienne after his father Isicius, in the time of the emperor Zeno.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18084,
+     "words": "Tempore Zeucniis iiuperat(UMs heatus Avitus episeopus"
+    },
+    {
+     "line": 18085,
+     "words": "ecelesiani ])0st ]iatreiii Isiciiiiii"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Peiper's table dates many of the letters, from after 494 to about 518, and leaves others undated. It puts the letter to Clovis at 496/497.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43294,
+     "words": "Eustorgio 8 10 post a. 494"
+    },
+    {
+     "line": 43375,
+     "words": "/46 a. 496/497"
+    },
+    {
+     "line": 43421,
+     "words": "c. a. 518"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "He wrote his poem in praise of chastity to his sister Fuscina, and his brother, the bishop Apollinaris, asked to have it too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24912,
+     "words": "Post consummationem libellorum"
+    },
+    {
+     "line": 24915,
+     "words": "sororem nostram de consolatoria castitatis laude conseripsi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Peiper dates the homilies surviving on papyrus between 513 and 516/517. He puts the publication of the first five books of poems in 507 or not long after.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3563,
+     "words": "inter Maximi episcopi Genevensis vocationem a. 513 et primum"
+    },
+    {
+     "line": 3631,
+     "words": "sunt autem priores quinque carminum libri"
+    },
+    {
+     "line": 3632,
+     "words": "autem factum est aut ipso anno 50"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "In the papyrus homilies Peiper filled gaps with his own wording. He warns readers not to take these supplements for the words of Avitus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3604,
+     "words": "videbatur suppletum, denique lacunarum magnitudine"
+    },
+    {
+     "line": 3605,
+     "words": "supplementa ne putaveris pro Avitianis me velle venditare"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "His addressees include the kings Gundobad and Clovis, bishops, Roman senators, his congregation and his own brother and sister.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7333,
+     "words": "Avitus episcopus domno Gundobado regi."
+    },
+    {
+     "line": 10305,
+     "words": "Avitus episcopus Clodeveclio regi."
+    },
+    {
+     "line": 9542,
+     "words": "Fausto et Symniaeho senatoribus urbis"
+    },
+    {
+     "line": 12730,
+     "words": "multos uostrum recolere scio"
+    },
+    {
+     "line": 24914,
+     "words": "quos ad venerabilem Fusciuam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Avitus says friends urged him to publish a few homilies, and that his brother then asked him to dedicate to him whatever he had written in verse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19450,
+     "words": "Nu])er quideui ])aucis lioiniliarum"
+    },
+    {
+     "line": 19453,
+     "words": "quibuscuinque causis metri lege conscriiitum est"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He writes as a Catholic about those he calls heretics. The appended Life says he fought the Arian teaching with great effort.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7748,
+     "words": "litteris indicarem , utrum baereticorum oratoria"
+    },
+    {
+     "line": 18092,
+     "words": "Hic adversus haeresini Arrianain"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Rudolf Peiper's Latin edition (Berlin, 1883). He judges that the text printed by Sirmond, the 1643 editor, suffered from hasty correction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "cura et studio lacobi .Sirmondi"
+    },
+    {
+     "line": 1123,
+     "words": "quod Sirmondi praeproperum simul"
+    },
+    {
+     "line": 3,
+     "words": "(edited by Rudolf Peiper)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Peiper says the dialogue against the Arians is lost apart from a few reports and excerpts. He argues that the letter to Gundobad now numbered first was once its last part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1809,
+     "words": "Hic autem liber deperditus est"
+    },
+    {
+     "line": 1811,
+     "words": "nuuc adest epistula ad Gundobadum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Peiper says there were certainly more homilies than those handed down through the excerpts of Florus of Lyons and the papyri.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3555,
+     "words": "Maior sine dubio erat numerus liomiliarum Aviti"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Peiper prints the account of a conference with the Arians from Vignier's papers, through D'Achery, and notes that no manuscript of it was known to Thiel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16812,
+     "words": "Hieronymiis Vignier in schedis manusrriptis ordine"
+    },
+    {
+     "line": 16815,
+     "words": "quas ex eisdem Vignerii srhedis DArhery rollationi praemisit"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This copy is rough, uncorrected scan text, mixed with page heads and critical notes. Check any wording against the printed page before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Raw, uncorrected djvu OCR (rough)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Avitus says Eutyches, pressed to call Mary God-bearer, offered 'Christotokos'. Vincent of Lérins gives that title to Nestorius instead.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6456,
+     "words": "ingeuii nequitiam fraude conversus christotocon"
+    },
+    {
+     "line": 12998,
+     "words": "Nestorius, whose disease is of an opposite",
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml"
+    },
+    {
+     "line": 13003,
+     "words": "he maintains that Saint Mary ought to be called",
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the appended Life, lines 18082-18100, and the letters read; where individual letters were written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Letter to Clovis on his baptism",
+   "ref": "Letter to King Clovis (Peiper's no. 46)",
+   "lines": [
+    10305,
+    10396
+   ],
+   "anchor": {
+    "line": 10327,
+    "words": "ut consequenter eo die ad salutem regeneratrix unda vos"
+   },
+   "speaker": "Avitus to King Clovis",
+   "questions": [
+    "C7.S1",
+    "C11.S6"
+   ],
+   "establishes": "Avitus hails Clovis's baptism on the day of Christ's birth, pictures the rite, and urges him to send the faith to further pagan peoples by embassies.",
+   "limit": "He says he was not there in person, so the scene of the rite is his picture, not a report. Peiper thinks the next paragraph (46a) strayed from another letter."
+  },
+  {
+   "id": "p2",
+   "label": "Should heretics' churches be taken over?",
+   "ref": "Letter to Bishop Victorius, on not receiving heretics' churches",
+   "lines": [
+    7741,
+    8036
+   ],
+   "anchor": {
+    "line": 7747,
+    "words": "Petisti, imnio potius ])raecepisti"
+   },
+   "speaker": "Avitus to Bishop Victorius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Avitus advises against reusing heretics' churches: Catholic gentleness should bear slander rather than cause persecution, and a later heretic ruler might retaliate. He also dislikes captured church vessels.",
+   "limit": "One bishop's advice on request; he leaves others free to decide differently on proof from reason or canons. His view of heretics' rites is sharply hostile."
+  },
+  {
+   "id": "p3",
+   "label": "Deathbed penance, and faith with works",
+   "ref": "Letter to King Gundobad on sudden penance",
+   "lines": [
+    7331,
+    7532
+   ],
+   "anchor": {
+    "line": 7335,
+    "words": "Hciscitatio vestra plena religionis at^pie pietatis est"
+   },
+   "speaker": "Avitus to King Gundobad",
+   "questions": [
+    "C4.S5",
+    "C4.S1",
+    "C7.S5"
+   ],
+   "establishes": "He calls it harsh to deny value to penance at death, yet fears granting it. Faith alone, he says, can save the newly baptised who die; good works should still be joined to it.",
+   "limit": "Answers the king's questions about a letter of a Bishop Faustus. It is one bishop's judgement, written to a king."
+  },
+  {
+   "id": "p4",
+   "label": "How the Rogation days began",
+   "ref": "Homily on the Rogations",
+   "lines": [
+    12664,
+    12977
+   ],
+   "anchor": {
+    "line": 12820,
+    "words": "Praedecessor uamque meus et si^iritalis uiihi a baptismo"
+   },
+   "speaker": "Avitus preaching",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "Avitus tells how fires, earthquakes and wild animals frightened Vienne, how Bishop Mamertus set three days of prayer and fasting, and how some other churches of Gaul followed.",
+   "limit": "A sermon looking back on Mamertus, whom he calls his predecessor and spiritual father from baptism, told to commend the observance. The closing part exhorts and reads the storm on the lake."
+  },
+  {
+   "id": "p5",
+   "label": "May lesser bishops judge the bishop of Rome?",
+   "ref": "Letter to the senators Faustus and Symmachus",
+   "lines": [
+    9542,
+    9621
+   ],
+   "anchor": {
+    "line": 9561,
+    "words": "Quia sicut subditos uos esse terrenis potestatibus iubet"
+   },
+   "speaker": "Avitus, writing for the bishops of Gaul",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Alarmed by an Italian council's decree on the accused Pope Symmachus, he finds it hard to see how a superior is judged by inferiors; doubt over Rome's bishop shakes the whole episcopate.",
+   "limit": "A protest and plea from Gaul during one dispute. It shows how Avitus argued then, not a settled rule of the whole church."
+  },
+  {
+   "id": "p6",
+   "label": "Does victory in battle show God's judgement?",
+   "ref": "Dialogue with Gundobad, quoted by Agobard against trial by combat",
+   "lines": [
+    5540,
+    5576
+   ],
+   "anchor": {
+    "line": 5561,
+    "words": "Si divinum, inquam, iudicium regna vel gentes expeterent"
+   },
+   "speaker": "King Gundobad and Avitus, as quoted by Agobard",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Gundobad asks why the just side wins when war decides a quarrel. Avitus answers that God judges without weapons, and the unjust side often prevails by force or stealth.",
+   "limit": "A fragment preserved by Agobard of Lyons, a later bishop with his own case to make; the surrounding dialogue is lost."
+  },
+  {
+   "id": "p7",
+   "label": "Against Eutyches: God truly born in flesh",
+   "ref": "Against the Eutychian heresy, Book I, opening",
+   "lines": [
+    6379,
+    6501
+   ],
+   "anchor": {
+    "line": 6448,
+    "words": "Hinc uunc haereseos, contra quam loquimur, audite propositum"
+   },
+   "speaker": "Avitus to King Gundobad",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Writing at the king's order, Avitus defends the eternal Son's taking of flesh: two substances in the Redeemer may be told apart but not divided.",
+   "limit": "A Gaul's account of an eastern quarrel from a distance. His report of what Eutyches said should not be relied on alone."
+  },
+  {
+   "id": "p8",
+   "label": "A sister vowed to virginity from birth",
+   "ref": "Poems, Book VI, on chastity, to Fuscina",
+   "lines": [
+    25041,
+    25195
+   ],
+   "anchor": {
+    "line": 25130,
+    "words": "Ortu quarta quidem , sacro sed muuere jn-ima"
+   },
+   "speaker": "Avitus, the poet, with a speech he gives their mother",
+   "questions": [
+    "C8.S5",
+    "C8.S7",
+    "C8.S1"
+   ],
+   "establishes": "The poem tells how the parents vowed chastity after their fourth child, gave Fuscina to Christ as a baby, and how her mother urged her to keep the vow.",
+   "limit": "Verse praise written by her brother. The mother's speech is poetic composition; it shows the ideal of one aristocratic Christian family."
+  }
+ ]
+}

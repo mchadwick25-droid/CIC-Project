@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/on-the-veiling-of-virgins-de-virginibus-velandis",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "On the Veiling of Virgins (Tertullian)",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--on-the-veiling-of-virgins-de-virginibus-velandis"
+ ],
+ "work_lines": [
+  2667,
+  3790
+ ],
+ "in_brief": "Tertullian argues that unmarried women past childhood should be veiled. He answers Christians who held that Paul's rule covered married women only. He appeals to Scripture, nature and discipline, and to the Paraclete, the Holy Spirit, as leading the church further. It is one side of a live quarrel.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The closing blessing names Septimius Tertullianus as the man whose tractate this is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3720,
+     "words": "as likewise to Septimius Tertullianus, whose this tractate"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The date is disputed: this edition's note says possibly as early as A.D. 204, Harnack puts it before 207/8, and Monceaux between 208 and 211.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2674,
+     "words": "possibly, as early as a.d. 204."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14785,
+     "words": "Also  sind  diese  Traktate  vor  d.  J.  207/8  verfaßt"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 27725,
+     "words": "entre 208 et 211"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Lists from the scholars Neander and Kaye, printed in volume 3 of the same series, both place this work among Tertullian's Montanist writings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1081,
+     "words": "26. De Virg. Vel."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1136,
+     "words": "21. De Virginibus Velandis."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1075,
+     "words": "II. Montanist."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Tertullian holds that the Paraclete now brings righteousness to maturity, and that those who have heard him prophesying tell virgins to be wholly covered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2741,
+     "words": "now, through the Paraclete, it is settling into maturity"
+    },
+    {
+     "line": 2746,
+     "words": "They who have heard Him prophesying"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says that until very recently, among his own people, veiling or not veiling was left to each virgin, and either custom was admitted to communion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2804,
+     "words": "until very recently, among us , either custom was"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "His opponents argue that the apostle names only women when he prescribes the veil, so virgins are not bound by the rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2867,
+     "words": "no mention of virgins is made by the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an argued defence of one position, which he sums up as resting on Scripture, on nature and on church discipline.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3621,
+     "words": "Herein consists the defence of our opinion"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Near the end he speaks directly to the virgins themselves, and then warns married women who wear only token coverings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3639,
+     "words": "It remains likewise that we turn to (the"
+    },
+    {
+     "line": 3663,
+     "words": "But we admonish you, too, women of the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Tertullian says he will show his case \"in Latin also\"; the introduction in volume 3 of this series, citing this chapter, says he also wrote a book on it in Greek.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2682,
+     "words": "Having already undergone the trouble peculiar to my opinion, I will show in Latin also"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1318,
+     "words": "There were, moreover, three treatises at least"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1324,
+     "words": "3. A Book on the Veiling of Virgins."
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 27737,
+     "words": "car il y consacra deux traités : l'un en grec,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "place",
+   "statement": "He speaks of places \"beneath this\" sky where virgins are veiled; the translator adds the word \"African\" in parentheses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2760,
+     "words": "There are places, too, beneath this (African) sky"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the English of the Rev. S. Thelwall in volume 4 of the Ante-Nicene Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2675,
+     "words": "[Translated by the Rev. S. Thelwall.]"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The \"Elucidations\" after the text are the American editor's comments, including remarks on his own country, not Tertullian's words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3725,
+     "words": "Elucidations."
+    },
+    {
+     "line": 3772,
+     "words": "The iniquity here pointed at has become of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "He says that some women were offended at veiled virgins, and cries out against hands that dragged off a covering a virgin had chosen to wear.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2823,
+     "words": "We are scandalized"
+    },
+    {
+     "line": 2847,
+     "words": "sacrilegious hands, which have had the hardihood to drag off a dress"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "volume introduction, lines 532-605; the work, its notes and elucidations, lines 2667-3790"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Truth against custom, and the Paraclete's work",
+   "ref": "ch. 1",
+   "lines": [
+    2682,
+    2748
+   ],
+   "anchor": {
+    "line": 2691,
+    "words": "But our Lord Christ has surnamed Himself"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S4",
+    "C6.S4"
+   ],
+   "establishes": "Tertullian holds the rule of faith fixed, while discipline may be corrected as the Paraclete leads the church toward maturity.",
+   "limit": "His own theory of development, used to support a disputed practice. Others in the dispute are answered, not heard in full here."
+  },
+  {
+   "id": "p2",
+   "label": "Churches differ on veiling virgins",
+   "ref": "chs. 2-3",
+   "lines": [
+    2755,
+    2858
+   ],
+   "anchor": {
+    "line": 2758,
+    "words": "Throughout Greece, and certain of its barbaric"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C6.S4",
+    "C12.S2"
+   ],
+   "establishes": "He says most churches in Greece, and some elsewhere, veil their virgins. He calls both sides one Church, but says the earlier freedom to choose is under attack and veiled virgins are being uncovered.",
+   "limit": "One partisan's report of the practice. The reasons he gives for those who refuse the veil are his account of them."
+  },
+  {
+   "id": "p3",
+   "label": "Angels, nature and hair as reasons for the veil",
+   "ref": "ch. 7",
+   "lines": [
+    3114,
+    3171
+   ],
+   "anchor": {
+    "line": 3131,
+    "words": "For if (it is) on account of the angels"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Tertullian reads Paul's \"on account of the angels\" through the Genesis story of angels who took human wives, and applies it to virgins.",
+   "limit": "One writer's reading of 1 Corinthians 11 and Genesis, argued to win a dispute; it does not show what others held."
+  },
+  {
+   "id": "p4",
+   "label": "What a woman, even a virgin, may not do in church",
+   "ref": "ch. 9",
+   "lines": [
+    3245,
+    3289
+   ],
+   "anchor": {
+    "line": 3250,
+    "words": "It is not permitted to a woman to speak in"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Tertullian says no woman may speak, teach, baptize, offer or claim priestly office, and objects to a virgin under twenty placed among the widows.",
+   "limit": "His statement of discipline, plus one case he reports from an unnamed place. It does not show practice everywhere."
+  },
+  {
+   "id": "p5",
+   "label": "Dangers he sees for unveiled virgins supported by the church",
+   "ref": "ch. 14",
+   "lines": [
+    3510,
+    3583
+   ],
+   "anchor": {
+    "line": 3526,
+    "words": "because the brotherhood"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He alleges that publicly honoured virgins, supported by the church, may hide a fall and pregnancy, and speaks of mothers fighting against their unborn children.",
+   "limit": "A polemical charge in a heated argument, with no named cases. It is not evidence of how many virgins did this."
+  },
+  {
+   "id": "p6",
+   "label": "Virgins as brides of Christ",
+   "ref": "ch. 16",
+   "lines": [
+    3639,
+    3657
+   ],
+   "anchor": {
+    "line": 3653,
+    "words": "wedded you are to Christ"
+   },
+   "speaker": "Tertullian, addressing virgins",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He urges virgins to dress as married women because they are wedded to Christ, and to put on modesty as armour.",
+   "limit": "An appeal to persuade; it does not show how the virgins answered."
+  },
+  {
+   "id": "p7",
+   "label": "Married women, Arabian veils and a sister's revelation",
+   "ref": "ch. 17",
+   "lines": [
+    3663,
+    3721
+   ],
+   "anchor": {
+    "line": 3693,
+    "words": "For a certain sister of ours was thus addressed by an"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S4",
+    "C12.S2"
+   ],
+   "establishes": "He rebukes token head-coverings, holds up non-Christian Arabian women who veil the face, and cites a revelation to a sister about how far the veil should reach.",
+   "limit": "His report of one revelation and his own judgement of dress; the fashions are described to be criticised."
+  }
+ ]
+}

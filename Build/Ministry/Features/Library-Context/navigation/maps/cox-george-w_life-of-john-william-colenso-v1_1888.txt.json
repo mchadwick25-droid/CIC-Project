@@ -1,0 +1,17 @@
+{"file":"cox-george-w_life-of-john-william-colenso-v1_1888.txt","sha256":"de387fcf924b020236286107956db524b4aece42d3cf56cf0ab2307395f17bf8","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":257342,"covered":0.985,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":1.0,"clean":0.92,"median_words":19711,"ok":true}},"contents_lines":[[631,712],[650,705],[20534,20547]]},"sections":[
+["preface",1,"PREFACE.",300,644,2831,1,"eb2cd5a8b303"],
+["contents",1,"CONTENTS.",647,725,171,1,"4c93c87d4f72"],
+["chapter1",1,"CHAPTER I. / EARLY YEARS, AND LIFE AT CAMBRIDGE AND FORNCETT.",727,2929,18820,0,"7f36920a57ef"],
+["chapter2",1,"CHAPTER II / TEN WEEKS IN NATAL.",2932,3929,8577,0,"1ee365d35428"],
+["chapter3",1,"CHAPTER III. / EARLY WORK IN NATAL.",3932,6213,19711,0,"8089271338c6"],
+["chapter4",1,"CHAPTER IV. / \"THE COMMENTARY ON THE EPISTLE TO THE ROMANS.\"",6216,8032,16402,0,"4e350064803f"],
+["chapter5",1,"CHAPTER V. / PREPARATIONS FOR THE GREAT WARFARE.",8035,9841,14972,0,"43af544c5189"],
+["chapter6",1,"CHAPTER VI. / WORK IN ENGLAND, 1S63-65. THE BATTLE.",9844,12475,21109,0,"f64a7c052141"],
+["chapter7",1,"CHAPTER VII. / THE SO-CALLED TRIAL AT CAPETOWN.",12478,14912,19881,0,"6a641c3f20cc"],
+["chapter8",1,"CHAPTER VIII. / CONSEQUENCES OF THE SO-CALLED TRIAL AT CAPETOWN.",14915,18340,29128,0,"08d3ae40410a"],
+["chapter9",1,"CHAPTER IX. / BISHOP HAROLD BROWNE AND THE ANTAGONISTS OF THE / BISHOP OF NATAL.",18343,21321,25096,0,"d3e1122c706b"],
+["chapter10",1,"CHAPTER X. / THE PENTATEUCH : ITS MATTER.",21324,23295,17441,0,"6289475d54b9"],
+["chapter11",1,"CHAPTER XL / THE PENTATEUCH: ITS COMPOSITION.",23298,25948,22688,2,"ac9173148796"],
+["chapter12",1,"CHAPTER XII. / THE PENTATEUCH : ITS GROWTH.",25951,30797,39530,0,"3e7e949435ce"],
+["appendix",1,"APPENDIX.",30800,31293,812,1,"827c30b5832d"]
+]}

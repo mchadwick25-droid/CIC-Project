@@ -1,0 +1,23 @@
+{"file":"love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt","sha256":"b85ce5b32c0eb386571e232fa6bbe65ba1dd905298b05a6e4dfa83ec201dfd79","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":147652,"covered":0.861,"families":{"chapter":{"n":17,"missing":0,"resets":0,"quality":1.0,"clean":0.88,"median_words":6843,"ok":true}},"contents_lines":[[179,225],[236,431],[238,395],[1993,2007],[7955,8114]]},"sections":[
+["preface",1,"PREFACE",103,173,597,1,"fedf8450349a"],
+["contents",1,"CONTENTS",176,434,1191,1,"4ae0e0cba16f"],
+["chapter1",1,"CHAPTER I / THE NEW ENGLAND FATHERS AND INDIAN CIVILIZATION",437,1228,6925,0,"df85d351c5da"],
+["chapter2",1,"CHAPTER II / A MOHEGAN YOUTH",1231,2125,7823,0,"c8f54b9398a6"],
+["chapter3",1,"« CHAPTER III / THE INDIAN TEACHER AT MONTAUK",2128,2677,4815,0,"ea77ef29b8ce"],
+["chapter4",1,"CHAPTER IV / WHEELOCK's INDIAN CHARITY SCHOOL",2680,3714,9270,0,"089924cf5b27"],
+["chapter5",1,"CHAPTER V",3717,4753,9475,0,"53e6217992e3"],
+["chapter6",1,"CHAPTER VI / SAMUEL KIRKLAND AND HIS INDIAN FRIENDS",4756,5392,5684,0,"0c51038b7b3f"],
+["chapter7",1,"CHAPTER VII- / THE MOHEGAN LAND CASE AND SAMSON OCCOM",5395,5822,3897,0,"e06217b0dc55"],
+["chapter8",1,"CHAPTER VIII / THE INDIAN PREACHER IN ENGLAND",5825,6700,8007,0,"cb9915b64761"],
+["chapter9",1,"CHAPTER IX / DARK DAYS AT MOHEGAX",6703,7387,6198,0,"39abd3ca58ef"],
+["chapter10",1,"CHAPTER X",7390,8554,7386,2,"66bad7ba3625"],
+["chapter11",1,"CHAPTER XI / SEVEN SETTLEMENTS OF CHRISTIAN INDIANS",8557,9315,6761,0,"f1c74fa533d5"],
+["chapter12",1,"CHAPTER xrr / THE PLAN OF EMIGRATION TO ONEIDA",9318,10373,10285,0,"9b02b916c01d"],
+["chapter13",1,"CHAPTER XIII / INDIAN FRIENDS AT STOCKBRIDGE",10376,10990,5423,0,"38d88e81ceba"],
+["chapter14",1,"CHAPTER XIV / THE MISSIONARY OF THE WILDERNESS",10993,12758,17493,0,"3c2019318e2d"],
+["chapter15",1,"CHAPTER XV / THE TRIALS OF OCCOM's LAST DAYS",12761,13428,5829,0,"f728f78e8687"],
+["chapter16",1,"CHAPTER XVI / INDIAN TOWN GOVERNMENT",13431,14116,6125,0,"c4f1cdfb8221"],
+["chapter17",1,"CHAPTER XVII / THE LAST REMOVE",14119,14782,5684,0,"3e77f2b513d4"],
+["appendix",1,"APPENDIX",14785,16563,15593,1,"95b32ec9ddb8"],
+["index",1,"INDEX",16566,17285,3090,1,"75c3f8798a73"]
+]}

@@ -1,0 +1,502 @@
+{
+ "schema_version": 1,
+ "work_key": "hilary-arles-sermo-de-vita-sancti-honorati-migne-p/sermo-de-vita-sancti-honorati-episcopi-arelatensis-sermon-on",
+ "file": "hilary-arles_sermo-de-vita-sancti-honorati_migne-pl50.txt",
+ "title": "Hilary of Arles's sermon on the life of Saint Honoratus",
+ "row_ids": [
+  "hilary-arles_sermo-de-vita-sancti-honorati_migne-pl50--sermo-de-vita-sancti-honorati-episcopi-arelatensis-sermon-on"
+ ],
+ "work_lines": [
+  30,
+  1955
+ ],
+ "in_brief": "Hilary of Arles praises Honoratus, founder of an island monastery and then bishop of Arles, before the church of Arles after his death. It is a disciple's admiring portrait, covering conversion, community life, office and death. The held Latin scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermon is Hilary of Arles's. Migne prints it among his genuine works, one manuscript's closing note names him, and Gennadius lists a Life of Saint Honoratus among his writings.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "OPUSCULA GENUINA"
+    },
+    {
+     "line": 120,
+     "words": "sermo de Vita S. Honorati episcopi editus a"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43400,
+     "words": "great practical value to many"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Hilary spoke after Honoratus's funeral, which he recalls as past, and after he himself had been chosen to succeed him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1769,
+     "words": "Pr:elata tunc"
+    },
+    {
+     "line": 1783,
+     "words": "electionem párvitatis mez"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "One manuscript's closing note places it on the day of Honoratus's deposition. Salinas, cited in Migne, puts it a year after the death; the scan's year, 450, falls after Hilary's own death.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "depositionis ejus in die"
+    },
+    {
+     "line": 126,
+     "words": "et merito, inquit D. Joannes Salinas"
+    },
+    {
+     "line": 127,
+     "words": "monem habuit Hilarius elapso anno ab Honorati"
+    },
+    {
+     "line": 128,
+     "words": "morte, nempe anno 450"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43389,
+     "words": "Born about 401, bishop 429, died 449"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It honours Honoratus on a day marking his death. Hilary says Honoratus last preached at Epiphany and died on the eighth or ninth day afterwards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "Hodie enim ille sanctze recordationis"
+    },
+    {
+     "line": 1465,
+     "words": "ociavo eum vel nono die"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Hilary addresses the congregation of the church of Arles, which Honoratus had governed. He calls them beloved and often appeals to what they saw and heard themselves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "Agnoscitis, dilectissimi"
+    },
+    {
+     "line": 1340,
+     "words": "tensis regimen accepit"
+    },
+    {
+     "line": 1228,
+     "words": "Vidistis enim, dilectissimi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A sermon of praise for a dead bishop. Hilary defends praising the dead as building up the faithful, and sets aside the orators' custom of starting with a man's homeland and family.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "laus in sancta fidelium congregatione prolata plena"
+    },
+    {
+     "line": 189,
+     "words": "notum omnibus oratoriz disciplinz"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Hilary speaks as a follower whom Honoratus drew into monastic life and as his successor as bishop. An editor's chapter heading calls him a blood relative, and Hilary's own words hint at it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1084,
+     "words": "obluctanti mihi"
+    },
+    {
+     "line": 1812,
+     "words": "sicut sanguinis sui venam"
+    },
+    {
+     "line": 1778,
+     "words": "Hilarius successor. Honorati, ejus. consanguineus"
+    },
+    {
+     "line": 1808,
+     "words": "Vobis enim me"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The sermon is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Language: lat"
+    },
+    {
+     "line": 40,
+     "words": "Agnoscitis, dilectissimi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held text is from Migne's Patrologia Latina, volume 50 (1846). Its notes report variant readings from Quesnel, Salinas, the Bollandists and several manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Patrologia Latina, vol. 50"
+    },
+    {
+     "line": 130,
+     "words": "Bollandianam capitum ac numerorum"
+    },
+    {
+     "line": 785,
+     "words": "codd. et editi, excepto Quesn."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Manuscripts give the sermon differing titles and readings. The division into chapters and numbers is the Bollandists', which Quesnel says he kept, though a more exact one could be made.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "Incipit Vita 8. Honorati Arelatensis episcopi"
+    },
+    {
+     "line": 122,
+     "words": "Vat. Reginze 1025"
+    },
+    {
+     "line": 130,
+     "words": "Bollandianam capitum ac numerorum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Within the sermon Hilary quotes Eucherius on a letter from Honoratus written on wax, and quotes the presbyter Salvian on how the community's mood followed its leader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1096,
+     "words": "virtutis sux beatus"
+    },
+    {
+     "line": 1099,
+     "words": "suum ceris reddidisti"
+    },
+    {
+     "line": 881,
+     "words": "Salvianus presbyter"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Eucherius's In Praise of the Desert, addressed to Hilary, also praises the island community as founded by Honoratus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "eucherius-lyon_de-laude-eremi_migne-pl50.txt",
+     "line": 728,
+     "words": "auctore fundata sit"
+    },
+    {
+     "file": "eucherius-lyon_de-laude-eremi_migne-pl50.txt",
+     "line": 1,
+     "words": "De Laude Eremi ad Hilarium Lirinensem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Hilary says he will not fear seeming partial, since no words could match Honoratus's virtues. He reports wonders: serpents giving way on the island, and visions seen by many at his death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "Nec verebor ne nimis for"
+    },
+    {
+     "line": 695,
+     "words": "cedit turba serpentium"
+    },
+    {
+     "line": 1676,
+     "words": "Multorum interea variis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan is rough: two columns and the footnotes run into one another, and many words are garbled. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "OCR text (DjVuTXT)"
+    },
+    {
+     "line": 9,
+     "words": "OCR quality is the same rougher two-column-interleaved quality"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The file also holds a short letter from Hilary to Eucherius of Lyon about Eucherius's books. It is a separate work and not part of this sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1960,
+     "words": "AD S. EUCHERIUM EPISCOPUM LUGDUNENSEM"
+    },
+    {
+     "line": 1968,
+     "words": "Cum me libellos tuos mecum relaturum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "A Migne note puts Honoratus's election as bishop at the end of 426 or the start of 427. The scan misprints the first year as 436.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1499,
+     "words": "cerium sit Honorati electum fuisse episcopum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the calendar year of delivery: title notes, lines 115-130, the sermon's opening, lines 40-60, and its closing sections, lines 1760-1830"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A young noble turns from family and wealth",
+   "ref": "Chapter 1",
+   "lines": [
+    185,
+    411
+   ],
+   "anchor": {
+    "line": 272,
+    "words": "Delectat hec vita, sed decipit"
+   },
+   "speaker": "Hilary, quoting what the young Honoratus used to tell himself",
+   "questions": [
+    "C12.S6",
+    "C10.S1"
+   ],
+   "establishes": "Honoratus seeks baptism against his father's wishes, calls owning estates and slaves a captivity of the soul, cuts his hair, wears rough clothing and fasts. His father grieves as if he had lost a son.",
+   "limit": "A disciple's account of one aristocrat's youth, told to praise him. It does not show how converts in general lived."
+  },
+  {
+   "id": "p2",
+   "label": "Leaving home, giving goods away, a brother's funeral",
+   "ref": "Chapter 2",
+   "lines": [
+    414,
+    601
+   ],
+   "anchor": {
+    "line": 563,
+    "words": "Methona aut extulisse"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C12.S5",
+    "C10.S4"
+   ],
+   "establishes": "Honoratus and his brother Venantius give their property to the poor and travel with the older Caprasius. Venantius dies; at Methone many sing psalms; Hilary speaks of Hebrews, Greeks and Latins rejoicing.",
+   "limit": "Hilary's praising account of one family's journey. The funeral scene is heightened and concerns one man's burial."
+  },
+  {
+   "id": "p3",
+   "label": "The island settlement and its founder's priesthood",
+   "ref": "Chapter 3",
+   "lines": [
+    610,
+    860
+   ],
+   "anchor": {
+    "line": 677,
+    "words": "propinquam Christus invitat"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C6.S1",
+    "C6.S9",
+    "C13.S3"
+   ],
+   "establishes": "Honoratus settles an empty island near Bishop Leontius, is made a presbyter though he had avoided office, builds a church and dwellings, finds fresh water, and draws people of many nations.",
+   "limit": "Founding story told in admiration, with wonders such as serpents giving way. The name Lerins comes from the chapter heading, which is an editor's."
+  },
+  {
+   "id": "p4",
+   "label": "How he ran the community and handled gifts",
+   "ref": "Chapter 4",
+   "lines": [
+    866,
+    1100
+   ],
+   "anchor": {
+    "line": 896,
+    "words": "nimius labor gravaret"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C10.S4",
+    "C10.S7"
+   ],
+   "establishes": "Honoratus guards members from both overwork and idleness, attends to their troubles, welcomes visitors, and passes on money others entrust to him, once giving away his last gold coin.",
+   "limit": "An ideal portrait of one superior by a follower, not a written rule. It shows gifts passing through one monastery's leader, not how monasteries in general were funded."
+  },
+  {
+   "id": "p5",
+   "label": "Hilary's own reluctant conversion",
+   "ref": "Chapter 5",
+   "lines": [
+    1043,
+    1260
+   ],
+   "anchor": {
+    "line": 1084,
+    "words": "obluctanti mihi"
+   },
+   "speaker": "Hilary, speaking of himself",
+   "questions": [],
+   "establishes": "Honoratus returns to the homeland he had left, to win Hilary. Hilary resists, at times with an oath; Honoratus prays, and within days Hilary yields and goes with him into monastic life.",
+   "limit": "One man's memory of his own turning, told after Honoratus's death to honour the man who brought it about."
+  },
+  {
+   "id": "p6",
+   "label": "As bishop: ending discord and using stored wealth",
+   "ref": "Chapter 6",
+   "lines": [
+    1268,
+    1402
+   ],
+   "anchor": {
+    "line": 1397,
+    "words": "tlie-auros suos misit"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C6.S1",
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Made bishop of Arles, Honoratus first works to reconcile a church divided over choosing a bishop, prefers love to fear, and puts long-hoarded offerings to fit use, keeping only what his ministry needed.",
+   "limit": "A successor's praise of a predecessor to their own church. That the hoarded money was the earlier bishop Patroclus's, from selling church offices, is an editor's note citing Prosper Tiro, not Hilary's statement."
+  },
+  {
+   "id": "p7",
+   "label": "His last illness, exhortation and death",
+   "ref": "Chapter 7",
+   "lines": [
+    1412,
+    1688
+   ],
+   "anchor": {
+    "line": 1559,
+    "words": "fragile hbbitemus hospitium"
+   },
+   "speaker": "Hilary, narrating and reporting Honoratus's last words",
+   "questions": [
+    "C3.S6",
+    "C3.S1",
+    "C10.S1",
+    "C14.S1"
+   ],
+   "establishes": "Dying, Honoratus says great men suffer much, as examples teaching others to endure. He tells officials death takes powerful and humble alike, and urges them to hope in resurrection, fear hell and not serve money.",
+   "limit": "Deathbed words as a devoted hearer reports and shapes them. The pattern is that of a holy death held up as an example."
+  },
+  {
+   "id": "p8",
+   "label": "Funeral, grave and asking his prayers",
+   "ref": "Chapters 7 and 8",
+   "lines": [
+    1689,
+    1947
+   ],
+   "anchor": {
+    "line": 1934,
+    "words": "tu nobis patronus"
+   },
+   "speaker": "Hilary, first to the congregation and then to the dead Honoratus",
+   "questions": [
+    "C13.S5",
+    "C12.S5",
+    "C7.S7"
+   ],
+   "establishes": "Crowds kiss the body and nearly strip it of its coverings out of devotion. Hilary says the tomb brings confidence of his help in heaven, and asks Honoratus to carry the church's prayers.",
+   "limit": "Evidence of how one church and its new bishop honoured one dead bishop, not of how widespread this was. The scan is badly damaged at lines 1718-1761; do not quote from there."
+  }
+ ]
+}

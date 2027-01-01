@@ -1,0 +1,341 @@
+{
+ "schema_version": 1,
+ "work_key": "manassa-yuhanna-tarikh-al-kanisa-al-qibtiyya-ara-1/manassa-tarikh-al-kanisa-al-qibtiyya-history-of-the-coptic-c",
+ "file": "manassa-yuhanna_tarikh-al-kanisa-al-qibtiyya-ara_1924.txt",
+ "title": "Manassa, History of the Coptic Church (Arabic, printed 1924)",
+ "row_ids": [
+  "manassa-yuhanna_tarikh-al-kanisa-al-qibtiyya-ara_1924--manassa-tarikh-al-kanisa-al-qibtiyya-history-of-the-coptic"
+ ],
+ "work_lines": [
+  140,
+  24420
+ ],
+ "in_brief": "An Arabic history of the Coptic Church, printed in 1924, from Christ's coming to Egypt to the time of Patriarch Cyril V, arranged by centuries. Its preface asks Coptic readers to measure themselves against their forebears. It writes from the Coptic side. The scan is poor, so wording needs checking against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The file header, following the host record, names the author al-Qummus Manassa, and says the scan text of the title page does not carry the name.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: القمص منسى"
+    },
+    {
+     "line": 2,
+     "words": "the OCR of the title page does not carry it"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The file header, from the title-page image, dates this first edition 1924; the scan text misreads the year. A passage on calendars treats 1923 as the current year.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "1924 (title page, read on the page image"
+    },
+    {
+     "line": 8001,
+     "words": "فسنة ۱۹۲۳ الالية هى سنة"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preface is addressed to the Coptic reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "الى القارىء القبى"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface asks the reader to compare the zeal of heroic forebears with present coolness, and hopes this will move him to regain the lost glory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "قف على تارتن"
+    },
+    {
+     "line": 305,
+     "words": "فلعلك تنخذ من ذلك درا"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a narrative church history divided by centuries and parts, opening with Christ's coming to Egypt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 320,
+     "words": "فج ر أسيحية ف مصر"
+    },
+    {
+     "line": 13955,
+     "words": "القرن الثامن"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It writes from the Coptic side against Chalcedon: a footnote says the council's supporters are called Melkites because they held the emperor's opinion in religion, and calls the other side orthodox.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10842,
+     "words": "سي افصار مع خلکیدون باللکیین"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is written in Arabic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "قف على تارتن"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held copy is uncorrected scan text with heavy damage; it can locate a passage, but no quotation from it should be trusted without the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "سنه ۱۹۲١.‏ م :"
+    },
+    {
+     "line": 300,
+     "words": "قف على تارتن"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "It draws on earlier writers it names, among them Eusebius on monks and the historian Severus, bishop of al-Ashmunayn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3101,
+     "words": "تال اوسابيوس المۇرخ"
+    },
+    {
+     "line": 568,
+     "words": "ساويرس المؤرخ اسقف الاش"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Its account of the quarrel over the lay council under Patriarch Cyril V says it is summarised from a book by the late Yusuf Bey Manqariyus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22799,
+     "words": "ملخصة عن كتاب"
+    },
+    {
+     "line": 22800,
+     "words": "يوسف بك منقريوس"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "It tells devotional traditions as history, such as Mark and his father saved from a lion and lioness by Mark's prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 543,
+     "words": "اذ قابلهما اسد ولوءة"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "It rejects what it calls the Western claim that Peter ordained Mark at Rome and that Mark first wrote his Gospel there, and holds that he wrote it in Egypt.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 611,
+     "words": "فيدعون بان مرقس ذهب الى رومية"
+    },
+    {
+     "line": 618,
+     "words": "ظاهر فى هذا الكلام"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "It prints letters said to have passed between Islam's prophet and al-Muqawqis, governor of Egypt, but itself says both letters are doubted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13689,
+     "words": "والكتابان مرتاب فيها"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and preface, lines 90-320; the title page imprint is garbled"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "title page, preface and closing pages, lines 90-320 and 24280-24420"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The preface to the Coptic reader",
+   "ref": "Preface",
+   "lines": [
+    296,
+    314
+   ],
+   "anchor": {
+    "line": 300,
+    "words": "قف على تارتن"
+   },
+   "speaker": "The unsigned preface, to the reader",
+   "questions": [],
+   "establishes": "It states the book's purpose: to stir Coptic readers by the zeal of their forebears to recover the church's former standing.",
+   "limit": "An exhortation, telling how the author wants the history used; several words are damaged in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Mark comes to Alexandria: first converts, school and death",
+   "ref": "Part one, on Saint Mark",
+   "lines": [
+    647,
+    726
+   ],
+   "anchor": {
+    "line": 677,
+    "words": "دجم مار مرقس"
+   },
+   "speaker": "Manassa",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "It tells how Mark came to Alexandria, healed and converted the cobbler Anianus and made him bishop, founded a theological school, and died at pagan hands.",
+   "limit": "A twentieth-century Coptic retelling of tradition, not first-century evidence; dates and names need checking against page images."
+  },
+  {
+   "id": "p3",
+   "label": "Egypt as the first home of monasticism",
+   "ref": "Section on monasticism",
+   "lines": [
+    3098,
+    3131
+   ],
+   "anchor": {
+    "line": 3099,
+    "words": "ان اولى الام المسيحية"
+   },
+   "speaker": "Manassa, citing Eusebius, Philo and Cassian",
+   "questions": [],
+   "establishes": "He claims Egypt first had monasticism, links it to Mark and to Jewish contemplatives, and outlines its growth under later monks.",
+   "limit": "An Egyptian Christian's claim for his own church; the quotations from older writers are as this book gives them, unverified here."
+  },
+  {
+   "id": "p4",
+   "label": "Peter Mongus, the Henotikon and Rome",
+   "ref": "The twenty-seventh patriarch",
+   "lines": [
+    10870,
+    11000
+   ],
+   "anchor": {
+    "line": 10870,
+    "words": "البطريركالسابع والعشرون"
+   },
+   "speaker": "Manassa, including Acacius's words as the deacon Julian reports them",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C6.S2"
+   ],
+   "establishes": "It narrates the Alexandrian patriarch's condemnation of Chalcedon, his reconciliation with Acacius, the Henotikon approved by the emperor, dissent among some Egyptian bishops, and Rome's opposition.",
+   "limit": "A partisan Coptic account, sharply hostile to the bishop of Rome; reported speeches and letters come through this book, not from originals."
+  },
+  {
+   "id": "p5",
+   "label": "The Arab conquest of Egypt",
+   "ref": "Seventh century, Arab conquest",
+   "lines": [
+    13690,
+    13775
+   ],
+   "anchor": {
+    "line": 13691,
+    "words": "وكان جيش العرب"
+   },
+   "speaker": "Manassa, citing earlier historians",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "It tells of the army under Amr, atrocities in the Delta, the tribute terms, Amr's favour to monks and Copts, and the burning of Alexandria's books.",
+   "limit": "A modern retelling mixing praise and blame; the library story is given on later writers' word and should not be taken as settled."
+  },
+  {
+   "id": "p6",
+   "label": "The quarrel over the lay council",
+   "ref": "Under Patriarch Cyril V",
+   "lines": [
+    22795,
+    23126
+   ],
+   "anchor": {
+    "line": 22798,
+    "words": "الي وقعت بین"
+   },
+   "speaker": "Manassa, summarising Yusuf Bey Manqariyus",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "It recounts the struggle between Cyril V and the lay council, his removal to a monastery, and his return in 1893.",
+   "limit": "A summary of another writer's account that favours the patriarch; lay members' own case appears only as reported."
+  }
+ ]
+}

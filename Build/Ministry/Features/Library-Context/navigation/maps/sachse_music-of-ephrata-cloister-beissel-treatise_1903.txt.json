@@ -1,0 +1,14 @@
+{"file":"sachse_music-of-ephrata-cloister-beissel-treatise_1903.txt","sha256":"63c2a2a5d7d7854dfd7837be84dd9684766614545d5ad691123fc641ae895215","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":21466,"covered":0.845,"families":{"chapter":{"n":9,"missing":0,"resets":0,"quality":0.98,"clean":1.0,"median_words":1786,"ok":true}},"contents_lines":[[239,295],[321,398],[441,546],[1307,1391],[3236,3341],[3848,3902],[3877,3918],[3904,3963],[4220,4248],[4225,4290],[4360,4540],[4362,4577],[4543,4733],[4609,4666]]},"sections":[
+["preface",1,"PREFACE.",161,221,367,1,"feb73396e50b"],
+["contents",1,"TABLE OF CONTENTS.",224,549,946,1,"9b83e5e65231"],
+["chapter1",1,"CHAPTER I. / The Music of the Cloister.",552,1106,2576,0,"686f806bf6b9"],
+["chapter2",1,"CHAPTER II.",1109,1209,481,0,"121bd725f974"],
+["chapter3",1,"CHAPTER III. / The Music of the Kloster.",1212,1499,780,0,"397ebc223f70"],
+["chapter4",1,"CHAPTER IV. / The Hymn-Books of the Community.",1502,2275,2361,0,"a0c1a64ddbfa"],
+["chapter5",1,"CHAPTER V. / The Turtel Taube of 1747.' Foreword.",2278,2511,1769,0,"80b2ebeadb39"],
+["chapter6",1,"CHAPTER VI.",2514,2768,1804,0,"44685365e45c"],
+["chapter7",1,"CHAPTER VII.",2771,2900,896,0,"61a295be907b"],
+["chapter8",1,"CHAPTER VIII. / Beissel's Dissertation on Harmony.",2903,3621,2811,0,"dfa7dfb09907"],
+["chapter9",1,"CHAPTER IX.",3624,5259,4664,0,"dfdbd2beb12b"],
+["index",1,"INDEX.",5262,5636,1688,1,"bc8c0b32a866"]
+]}

@@ -1,0 +1,483 @@
+{
+ "schema_version": 1,
+ "work_key": "pelagius-epistula-ad-demetriadem-lat-migne/epistola-i-ad-demetriadem",
+ "file": "pelagius_epistula-ad-demetriadem-lat_migne.txt",
+ "title": "Pelagius's letter to Demetrias, a young woman vowed to virginity",
+ "row_ids": [
+  "pelagius_epistula-ad-demetriadem-lat_migne--epistola-i-ad-demetriadem"
+ ],
+ "work_lines": [
+  105,
+  1794
+ ],
+ "in_brief": "Pelagius writes to Demetrias, a noble young virgin, at her mother's request, on how to live her vow. He insists that human nature can do good and that God commands nothing impossible, while also speaking of grace. Augustine warned her mother against it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is Pelagius's. He later cited what he had written to the virgin Demetrias, in words Augustine quotes, and the Migne edition's preface attributes it to him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 11255,
+     "words": "when I was in the East, to Christ’s holy virgin Demetrias"
+    },
+    {
+     "line": 73,
+     "words": "Verum , quod dicebamus, ex"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The preface says the letter long circulated as Jerome's; others gave it to Julian, as Bede thought, or to Coelestius. Migne prints it, under Pelagius's name, in a supplement to Jerome's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "causa aliis atque aliis ex illa haereticorum factione"
+    },
+    {
+     "line": 54,
+     "words": "S. HIERONYMI OPERUM MANTISSA"
+    },
+    {
+     "line": 103,
+     "words": "PELAGII AD DEMETRIADEM."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The preface reports that Orosius names Pelagius as author but says another man supplied the words; the preface's editor thinks this was probably Anianus.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "Orosius quoque ejus auctorem Pelagium facit"
+    },
+    {
+     "line": 87,
+     "words": "e ero alius facile fuerit Anianus pseudodiaconus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The preface gives 413, when Demetrias took the veil, or else 414, after her return to Rome. The introduction in the English Augustine volume gives 413.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "413 , quo Demetriadi virginitatis velamen suscipienti"
+    },
+    {
+     "line": 95,
+     "words": "aut certe ann. 414, posteaquam illa se"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 720,
+     "words": "Epistle to Demetrias</i>, 413"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Pelagius himself later said he wrote to Demetrias while he was in the East.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 11255,
+     "words": "when I was in the East, to Christ’s holy virgin Demetrias"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is written to Demetrias, a virgin of Christ, noble and rich, who had given up marriage while still very young. Later he speaks of the glory of her Anician blood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "tamen est ad Demetriadem virginem Christi"
+    },
+    {
+     "line": 120,
+     "words": "adhuc ipsum ineuntis aetatis"
+    },
+    {
+     "line": 1315,
+     "words": "praclari generis dignitas, et illustre Anicii sanguinis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Pelagius says her mother asked, even ordered, him to write, pressing him by letters sent from across the sea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "sibus tradamus invidi». Scribimus enim petente"
+    },
+    {
+     "line": 159,
+     "words": "transmarinis litieris, miro cum desiderio animi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a long letter of instruction on how a virgin should live. Pelagius says he means to train her, not to write her praise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "nere pergendum est, quibus propositum est,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Pelagius says that when he teaches conduct he first shows what human nature can do, so that hearers do not despair of virtue. He holds that God has commanded nothing impossible.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "Cap. 11. — Quoties mihi de institutione morum,"
+    },
+    {
+     "line": 175,
+     "words": "virtutum viam valemus"
+    },
+    {
+     "line": 1037,
+     "words": "Itaquo Apostolus, sciens a Domino"
+    },
+    {
+     "line": 1060,
+     "words": "posse donavit. Nec impossibile"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The letter also speaks of help from grace: Christians' nature and life are built up for the better through Christ, and divine grace aids them. Augustine disputes what Pelagius meant by it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "quid Christiani facere possunt, quorum in melius"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 11255,
+     "words": "it had almost persuaded me that he did acknowledge"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Augustine and Alypius warned Juliana, Demetrias's mother, against this book, not yet sure who wrote it, for saying (in chapter 11) that her spiritual riches could come only from herself.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 1274,
+     "words": "to Juliana a long letter warning her against its evil counsels"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 1281,
+     "words": "spiritual riches are to spring from no other source than herself"
+    },
+    {
+     "file": "augustine_epistulae-maurist-order-lat_migne-pl33.txt",
+     "line": 62406,
+     "words": "quem ad sanciam Demetriadem quisnam scripserit"
+    },
+    {
+     "line": 814,
+     "words": "tua. Spirituales vero divitias nullus tibi, praeter te"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Jerome also wrote to Demetrias on how to live as a virgin. The English volume's introduction to that letter says it should be compared with Pelagius's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 26637,
+     "words": "Jerome writes to Demetrias, a highborn lady of Rome"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 26647,
+     "words": "This letter should also be compared with the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The letter is in Latin; at one point Pelagius gives a Greek term for passing thoughts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "Cap. I. — Si summo ingenio parique fretus"
+    },
+    {
+     "line": 1608,
+     "words": "slrare : quas Graeci"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held file is a raw scan of Migne's volume 30. In many places two columns share each line, and variant readings and footnotes are mixed into the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "NOTE ON THIS TRANSCRIPTION: the source is a raw OCR"
+    },
+    {
+     "line": 297,
+     "words": "c Reponit Beda hxc : Contradicit Scriptura"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The held file breaks off mid-sentence near the end. The Augustine volume in Migne also prints the letter, and its ending runs on further.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1790,
+     "words": "In bis nocturnus [AC noctis] somnus reponatur. In"
+    },
+    {
+     "file": "augustine_epistulae-maurist-order-lat_migne-pl33.txt",
+     "line": 82571,
+     "words": "boc anima rursus evigilet. Etenim nullus labor durus,"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Pelagius argues from Scripture and its holy people throughout. He also quotes a saying of a secular author and points to his own other writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 375,
+     "words": "exempli causa, aliqui proponendi sunt"
+    },
+    {
+     "line": 836,
+     "words": "(ut saecularis auctoris utar sententia )"
+    },
+    {
+     "line": 178,
+     "words": "Quem ego exhortationis ordinem, cum in aliis"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Human nature, made good, can choose good or evil",
+   "ref": "chs. 2-3",
+   "lines": [
+    168,
+    295
+   ],
+   "anchor": {
+    "line": 230,
+    "words": "dicio liberam. Licet quippe nobis eligere, refutare,"
+   },
+   "speaker": "Pelagius",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God made humans able to do good or evil, commanded only the good, and left the will free. The power to choose is itself a good.",
+   "limit": "Pelagius's own argument to one virgin. From line 200 two columns share each line: read the left to its end, then the right from line 200."
+  },
+  {
+   "id": "p2",
+   "label": "Virtue among pagans and before the law",
+   "ref": "chs. 3-4",
+   "lines": [
+    258,
+    377
+   ],
+   "anchor": {
+    "line": 285,
+    "words": "Quod si etiam sine Deo"
+   },
+   "speaker": "Pelagius",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "He cites chaste and just philosophers, and an inner law of conscience, as proof of nature's good; Christians, helped by grace, can do more.",
+   "limit": "He argues from this to what Christians can do; it is not a ruling on whether such pagans are saved. Printed footnotes, including Bede's objections, are not his."
+  },
+  {
+   "id": "p3",
+   "label": "Long habit of sin, not nature, makes good hard",
+   "ref": "ch. 8",
+   "lines": [
+    561,
+    636
+   ],
+   "anchor": {
+    "line": 608,
+    "words": "quam longa consuetudo vitiorum, quae nos infecit a"
+   },
+   "speaker": "Pelagius",
+   "questions": [
+    "C4.S2",
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Nature does not force anyone to sin. Vice learned from childhood comes to seem like nature. God gave the law, then Christ's grace and example.",
+   "limit": "Pelagius's side of a disputed question. These lines argue why doing good is hard; they do not argue about infants. Augustine reads a passage here as placing grace's help in forgiveness and Christ's example.",
+   "read_with": "Augustine, On the Grace of Christ, ch. 42"
+  },
+  {
+   "id": "p4",
+   "label": "Commands for all, counsel of virginity for some",
+   "ref": "chs. 9-10",
+   "lines": [
+    639,
+    809
+   ],
+   "anchor": {
+    "line": 765,
+    "words": "stitatis bonum non cum justitia, sed pro justitia offerre"
+   },
+   "speaker": "Pelagius",
+   "questions": [
+    "C8.S5",
+    "C4.S1"
+   ],
+   "establishes": "Scripture forbids, commands, permits and advises. Virginity is advised and earns more, but cannot replace obeying the commands that bind everyone.",
+   "limit": "Advice to a woman already vowed; he ranks virginity above permitted marriage. It is one teacher's view. From line 704 to 732 two columns share each line."
+  },
+  {
+   "id": "p5",
+   "label": "God commands nothing impossible",
+   "ref": "ch. 16",
+   "lines": [
+    944,
+    1066
+   ],
+   "anchor": {
+    "line": 1024,
+    "words": "Durum est , arduum est , non possumus,"
+   },
+   "speaker": "Pelagius, voicing and rebuking those who complain",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "He rebukes those who call God's commands too hard: the just God who gave our powers has ordered nothing impossible.",
+   "limit": "The complaint 'it is hard, we cannot' is an objector's voice. Neighbouring chapters are mixed into these lines from the other column."
+  },
+  {
+   "id": "p6",
+   "label": "Set hours for prayer and Scripture, with moderation",
+   "ref": "ch. 23",
+   "lines": [
+    1341,
+    1420
+   ],
+   "anchor": {
+    "line": 1366,
+    "words": "diei partem , ct usque ad horam tertiam animam"
+   },
+   "speaker": "Pelagius",
+   "questions": [
+    "C7.S3",
+    "C5.S2a"
+   ],
+   "establishes": "He advises prayer and study in private until the third hour, reading Scripture as God's command and a mirror, broken by prayer, without excess.",
+   "limit": "A rule proposed to one young noblewoman, not evidence of what others did. Read the left-hand column; the closing words run onto the top right."
+  },
+  {
+   "id": "p7",
+   "label": "Evil thoughts, the devil and consent",
+   "ref": "chs. 26-27",
+   "lines": [
+    1480,
+    1648
+   ],
+   "anchor": {
+    "line": 1503,
+    "words": "his, quibus invidet callidissimus iuimicus horrorem"
+   },
+   "speaker": "Pelagius",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "The devil puts foul thoughts into beginners to discourage them; Scripture drives him off. A thought is sin only when the mind consents to it.",
+   "limit": "Pelagius's teaching on inner struggle. The columns are interleaved, so follow one side at a time."
+  },
+  {
+   "id": "p8",
+   "label": "The Gothic attack on Rome and the last day",
+   "ref": "ch. 30",
+   "lines": [
+    1722,
+    1794
+   ],
+   "anchor": {
+    "line": 1746,
+    "words": "rumque clamorem, lugubri oppressa metu domina"
+   },
+   "speaker": "Pelagius",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "He recalls Rome's recent terror before the Goths, when noble and slave feared alike, and asks what fear Christ's coming will bring the unprepared. Demetrias, he says, should meet that day with joy.",
+   "limit": "He uses the event to urge readiness; this is not a narrative of it. The held text breaks off before the letter ends."
+  }
+ ]
+}

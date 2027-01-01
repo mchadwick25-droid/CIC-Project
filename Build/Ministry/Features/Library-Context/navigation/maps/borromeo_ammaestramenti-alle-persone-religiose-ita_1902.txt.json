@@ -1,0 +1,23 @@
+{"file":"borromeo_ammaestramenti-alle-persone-religiose-ita_1902.txt","sha256":"ea491abbebba052be47dfc0055ff7fcaf9493f0d266b3086e3081a46c5bb38e7","extractor":"1.0","language":["ita"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":78345,"covered":0.948,"families":{"oration":{"n":20,"missing":0,"resets":1,"quality":0.96,"clean":0.5,"median_words":2805,"ok":true}},"contents_lines":[]},"sections":[
+["preface",1,"PREFAZIONE",260,727,2709,1,"abe171bf02ef"],
+["oration1",1,"DISCORSO I",731,1020,2007,0,"e2081b1e6893"],
+["oration2",1,"DISCORSO II",1024,1312,1791,0,"6d38b40006d3"],
+["oration3",1,"DISCORSO III",1316,1643,2135,0,"9a9959d71484"],
+["oration4",1,"DISCORSO lY",1647,2058,2740,0,"3d806b2e0a78"],
+["oration5",1,"DISCORSO Y",2062,2444,2547,2,"990164a7db12"],
+["oration6",1,"DISCORSO YI",2448,2929,3232,0,"b95d98cce692"],
+["oration7",1,"DISCORSO VII",2933,3322,2439,0,"4d698a307226"],
+["oration8",1,"DISCORSO YIII",3326,3702,2383,0,"924687789442"],
+["oration9",1,"DISCORSO IX",3706,4197,3294,0,"21568149a40c"],
+["oration10",1,"DISCORSO X ^'^",4201,4848,4165,0,"723fbc7ca8a2"],
+["oration11",1,"DISCORSO XI",4852,5216,2401,0,"5c543de9b0f1"],
+["oration12",1,"DISCORSO XII",5220,5662,2744,0,"8c5ea37214b6"],
+["oration13",1,"DISCORSO xin",5666,6094,2805,0,"7aa36f931d02"],
+["oration14",1,"DISCORSO XIY",6098,6544,3054,0,"526b6e03311e"],
+["oration15",1,"DISCORSO XY",6548,7042,3411,0,"4a38394277d0"],
+["oration16",1,"DISCORSO XYI",7046,7686,4338,0,"3a486dd40e9f"],
+["oration17",1,"DISCORSO xvn",7690,8393,4710,0,"eac40a8df1b6"],
+["oration1~2",1,"DISCORSO I",8397,9022,4296,0,"0b319752dad7"],
+["oration2~2",1,"DISCOBSO II",9026,9687,4601,0,"24f92ea7037a"],
+["oration3~2",1,"DISCORSO ni",9691,12362,15206,0,"f5e6af89fcac"]
+]}

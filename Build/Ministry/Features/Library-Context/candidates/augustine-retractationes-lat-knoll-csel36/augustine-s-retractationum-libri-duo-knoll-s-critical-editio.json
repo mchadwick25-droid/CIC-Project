@@ -1,0 +1,481 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-retractationes-lat-knoll-csel36/augustine-s-retractationum-libri-duo-knoll-s-critical-editio",
+ "file": "augustine_retractationes-lat_knoll-csel36.txt",
+ "title": "Augustine's Retractations, a review of his own works (Knöll's Latin edition)",
+ "row_ids": [
+  "augustine_retractationes-lat_knoll-csel36--augustine-s-retractationum-libri-duo-knoll-s-critical"
+ ],
+ "work_lines": [
+  1115,
+  13793
+ ],
+ "in_brief": "Late in life Augustine went back through his books, as far as he could in the order he wrote them, explaining and correcting what he had said. Pius Knöll's Latin edition of 1902 prints the text with manuscript notes. Augustine says he could not call back copies already in others' hands.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine reviews his own writings in this work. Pius Knöll edited this Latin text of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "S. Aurelius Augustinus cum sub finem uitae laboris et"
+    },
+    {
+     "line": 99,
+     "words": "quas ipse Retractationes nuncupasse uidetur. quarum editionem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Knöll dates the start of the review to 427, when Augustine was in about his seventy-fourth year.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "annum aetatis fere septuagesimum quartum"
+    },
+    {
+     "line": 91,
+     "words": "agens a. 427 libros"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "In a letter to Quodvultdeus, Augustine says he has finished two volumes reviewing all his books. His letters and popular sermons remain to be reviewed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 16781,
+     "words": "QUODVULTDEO AUGUSTINUS."
+    },
+    {
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 16845,
+     "words": "mina absolaeram retractatis omnibus libris meis"
+    },
+    {
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 16847,
+     "words": "restabant epistulae, deinde tractatus populares"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Possidius, in his Life of Augustine, says Augustine revised his books shortly before death, correcting what disagreed with church rule, and wrote two volumes doing so.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 3924,
+     "words": "Shortly before the time of his death he revised the books"
+    },
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 3931,
+     "words": "agreeing with the ecclesiastical rule, this he himself censured"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "An author's critical review of his own works. The prologue plans to go through books, letters and sermons with a judge's severity, marking what displeases him; the two volumes reach only the books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1511,
+     "words": "opuscula mea sine in libris siue in epistulis siue in"
+    },
+    {
+     "line": 1512,
+     "words": "tractatibus cum quadam iudiciaria seueritate recenseam"
+    },
+    {
+     "line": 13731,
+     "words": "antequam epistulas et sermones in populum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Augustine says the task should not be put off. He cites the apostle on judging ourselves, and the scripture saying that much speaking does not escape sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1510,
+     "words": "quia differendum esse non"
+    },
+    {
+     "line": 1561,
+     "words": "si nos ipsos indicaremus, a domino non"
+    },
+    {
+     "line": 1563,
+     "words": "loquio non effugies peccatum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He writes for people who already hold works he has published and that he can no longer call back to mend. He says brothers pressed him to issue it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1633,
+     "words": "hominum, a quibus ea, quae iam edidi, reuocare et emendare"
+    },
+    {
+     "line": 13730,
+     "words": "retractationem in libris duobus edidi urgentibus fratribus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This copy is Knöll's edition in the Vienna series of Latin church writers, volume 36, prepared for the Vienna Academy, with a preface dated January 1902.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "VINDOBONENSIS VOL. XXXVI"
+    },
+    {
+     "line": 29,
+     "words": "RETMCTATIONVM LIBRI DVO"
+    },
+    {
+     "line": 100,
+     "words": "cum mihi Academia litterarum Vindobonensis iniunxisset"
+    },
+    {
+     "line": 1050,
+     "words": "Vindobonae mense lanuario 1902."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Knöll says Augustine also explained or corrected opinions that heretics, above all Pelagians, might misuse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "sententias, quibus haeretici, imprimis Pelagiani, ad defendendam"
+    },
+    {
+     "line": 96,
+     "words": "uel explicando uel corrigendo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is written in Latin, and this copy gives it in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1511,
+     "words": "opuscula mea sine in libris siue in epistulis"
+    },
+    {
+     "line": 1685,
+     "words": "quis opuscula mea ordine, quo scripta sunt, legerit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "He means to show, as far as he can, the order in which his works were written, so that a reader may perhaps see how he progressed by writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1684,
+     "words": "inueniet enim fortasse, quomodo scribendo profecerim"
+    },
+    {
+     "line": 1686,
+     "words": "possit, hoc opere, quantum potero"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "At the close he counts ninety-three works in 232 books. He says he issued this review before starting on his letters and his sermons to the people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13727,
+     "words": "Haec opera nonaginta et tria in libris ducentis triginta et"
+    },
+    {
+     "line": 13731,
+     "words": "antequam epistulas et sermones in populum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "He corrects facts too: words Pelagius quoted as Bishop Xystus of Rome's, and Augustine had accepted as his, he later read to be by Sextus, a philosopher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12148,
+     "words": "Romani episcopi et martyris Pelagius posuit"
+    },
+    {
+     "line": 12150,
+     "words": "sed postea legi Sexti philosophi esse, non Xysti Christiani."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Knöll sorts the manuscripts into two families. In one he ranks a Corbie book, by then in St Petersburg, first in age and quality. In the other a Vercelli book is easily the oldest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "duas familias discedunt, alterius familiae et aetate et uirtute"
+    },
+    {
+     "line": 107,
+     "words": "principem locum obtinet codex Petropolitanus"
+    },
+    {
+     "line": 666,
+     "words": "Alterius familiae aetate facile princeps est liber"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This copy is an uncorrected machine scan. Manuscript variants run into the pages among Augustine's words, and some words are garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1510,
+     "words": "adiuuante donaino adgredior"
+    },
+    {
+     "line": 8,
+     "words": "nothing else altered, no OCR error corrected"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Knöll numbers the chapters straight through both books. In Book II the earlier printed editions start again at 1, so his chapter 44, on baptism, is their Book II, chapter 18.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9028,
+     "words": "XXVII om. BFHNPQ, 1 v"
+    },
+    {
+     "line": 10365,
+     "words": "om. BFPQ, XVIII v"
+    },
+    {
+     "line": 1112,
+     "words": "consensus editionum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Knöll's preface, lines 66-1050, the Prologue, lines 1507-1688, and the close of Book II, lines 13700-13793"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Augustine reviews his own works",
+   "ref": "Prologue",
+   "lines": [
+    1507,
+    1688
+   ],
+   "anchor": {
+    "line": 1561,
+    "words": "si nos ipsos indicaremus"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Augustine explains the review: to judge himself, to fear much speaking, to admit he lacks perfection even in old age, still less when young, and to ask readers not to copy his errors.",
+   "limit": "His own account of his motives, written near the end of his life. Variant readings are mixed into the pages."
+  },
+  {
+   "id": "p2",
+   "label": "Free will, grace and the origin of evil",
+   "ref": "Book I, ch. 8, on De libero arbitrio",
+   "lines": [
+    3247,
+    3885
+   ],
+   "anchor": {
+    "line": 3543,
+    "words": "sed frustra hoc putant"
+   },
+   "speaker": "Augustine, quoting his own earlier book",
+   "questions": [
+    "C2.S7",
+    "C4.S1",
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "Augustine recalls concluding that evil arose only from free choice. Against Pelagians, he says no one lives rightly unless God's grace frees the will, and calls inborn ignorance and difficulty a just punishment.",
+   "limit": "His later defence of an earlier work written against Manichees. It gives his reading of himself, not the Pelagians' case in their own words."
+  },
+  {
+   "id": "p3",
+   "label": "The true religion before Christ",
+   "ref": "Book I, ch. 12, on De vera religione",
+   "lines": [
+    4549,
+    4598
+   ],
+   "anchor": {
+    "line": 4552,
+    "words": "nam res ipsa, quae nunc Christiana"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Augustine says what is now called the Christian religion existed among the ancients from the start of the human race, and took the name Christian after Christ came.",
+   "limit": "A brief correction of one phrase. It does not say who among the ancients was saved, or how."
+  },
+  {
+   "id": "p4",
+   "label": "Peter and the rock",
+   "ref": "Book I, ch. 20, on Contra epistulam Donati",
+   "lines": [
+    6893,
+    7085
+   ],
+   "anchor": {
+    "line": 6963,
+    "words": "sed scio me postea saepissime sic exposuisse"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Augustine reports that here he took the rock as Peter, as Ambrose's verses do. Later he very often took it as Christ, whom Peter confessed. He leaves the reader to choose the likelier.",
+   "limit": "One bishop's two readings of Matthew 16. He does not rule between them here.",
+   "read_with": "The same chapter also corrects what he had said about Donatus."
+  },
+  {
+   "id": "p5",
+   "label": "A song against the Donatists for ordinary people",
+   "ref": "Book I, ch. 19, on the Psalm against the Donatists",
+   "lines": [
+    6830,
+    6889
+   ],
+   "anchor": {
+    "line": 6834,
+    "words": "uulgi et omnino inperitorum atque idiotarum notitiam peruenire"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Augustine says he made an alphabetic psalm to be sung, so that even the least educated might learn and remember the Donatist dispute.",
+   "limit": "He states his aim only. These lines do not show who sang it or how widely."
+  },
+  {
+   "id": "p6",
+   "label": "How grace prevailed over free choice",
+   "ref": "Book II, ch. 27, on the books to Simplician",
+   "lines": [
+    9001,
+    9069
+   ],
+   "anchor": {
+    "line": 9061,
+    "words": "humanae, sed uicit dei gratia"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Answering on Romans 9, Augustine says, he worked hard for the will's free choice, but God's grace won. He cites Paul: 'What do you have that you did not receive?'",
+   "limit": "His later summary of his first work as a bishop. The full argument is in the books to Simplician."
+  },
+  {
+   "id": "p7",
+   "label": "Changing his mind on forcing schismatics",
+   "ref": "Book II, ch. 31, on Contra partem Donati",
+   "lines": [
+    9383,
+    9396
+   ],
+   "anchor": {
+    "line": 9388,
+    "words": "Quorum in libro primo dixi non mihi placere ullius saecularis"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Augustine says he once disliked forcing schismatics into communion by secular power, because he had not yet seen what impunity dared or what discipline could improve.",
+   "limit": "This is the later Augustine explaining why he changed his mind. These lines are not a full case for coercion.",
+   "read_with": "The entry on the Correction of the Donatists, from line 12540."
+  },
+  {
+   "id": "p8",
+   "label": "Church without spot; baptism and the thief",
+   "ref": "Book II, ch. 44, on De baptismo",
+   "lines": [
+    10334,
+    10449
+   ],
+   "anchor": {
+    "line": 10386,
+    "words": "est, quasi iam sit, sed quae praeparatur, ut sit"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Augustine says 'without spot or wrinkle' means the church being prepared, not as already so. The thief is a weak example of suffering replacing baptism, since his baptism is uncertain.",
+   "limit": "His corrections to seven books on baptism against the Donatists. It does not restate their whole argument."
+  }
+ ]
+}

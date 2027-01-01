@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "bohemian-estates-apologie-druha-1618-ces-subert186/apologie-druh-stav-v-kr-lovstv-esk-ho-1618-ubert-s-edition-o",
+ "file": "bohemian-estates_apologie-druha-1618-ces_subert1862.txt",
+ "title": "The Second Apology of the Protestant estates of Bohemia (1618), in Šubert's Czech edition of 1862",
+ "row_ids": [
+  "bohemian-estates_apologie-druha-1618-ces_subert1862--apologie-druh-stav-v-kr-lovstv-esk-ho-1618-ubert-s-edition-of-1862"
+ ],
+ "work_lines": [
+  13,
+  21567
+ ],
+ "in_brief": "The Bohemian Protestant estates' defence of themselves in 1618: how their religious rights were granted and, they say, broken, and why they acted against royal officials. Šubert's 1862 edition adds many documents. It is one side's case, and the scan is noisy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Second Apology speaks for the three estates of the Bohemian kingdom who receive communion in both kinds and adhere to the Bohemian Confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 640,
+     "words": "Jakož jsou všickni tří stavové království českého"
+    },
+    {
+     "line": 642,
+     "words": "české se přiznávající, v předešlé Apologii své"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "It follows an earlier Apology of 1618, which closed by promising a further defence if needed. That first Apology is also printed in this volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 642,
+     "words": "české se přiznávající, v předešlé Apologii své"
+    },
+    {
+     "line": 643,
+     "words": "o lom se ohlásili, že jsou na tom"
+    },
+    {
+     "line": 20093,
+     "words": "osvědčení všech tří stavův"
+    },
+    {
+     "line": 20643,
+     "words": "další naši Apologii a omluvu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The estates say enemies were turning the emperor and Christian nations against them, as if they sought novelties under cover of religion and insulted the king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 660,
+     "words": "v to dompiění, jako by pod zástěrou náboženství"
+    },
+    {
+     "line": 661,
+     "words": "proměn a novot vyhledávati"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to the whole world, to defend the estates' good name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3248,
+     "words": "tes stavové pro ěbhájerií své"
+    },
+    {
+     "line": 3249,
+     "words": "dobré pověsti"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Šubert says the estates published it, in Czech and German, in 1618, after Slavata and Martinic were thrown from a window of Prague Castle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "obojí v Českém i německém jazyku léta 1618"
+    },
+    {
+     "line": 182,
+     "words": "katastrofě, když pověstní nástrojové"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A defence that narrates the religious situation in Bohemia up to 1618, followed by a large body of numbered documents, which Šubert counts as more than 140.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "a ouklady jezovitův dáli, přes 140 příloh původních"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It gives the Protestant estates' own case. It blames their troubles on certain Catholics, officials and Jesuits, not on the kings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 901,
+     "words": "ženstvl, kteří json se po všecky časy"
+    },
+    {
+     "line": 903,
+     "words": "zlých rad a rušitelův pokoje a obecného dobrého"
+    },
+    {
+     "line": 914,
+     "words": "někteří se strany pod jednou nástrojové"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The Apology repeats opponents' charges in order to answer them, including a tract by a writer posing as an evangelical. Those passages are not the estates' view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2378,
+     "words": "autor spisu, pod titulem"
+    },
+    {
+     "line": 2933,
+     "words": "Ale zavrhuje se týž domnělý evangelíky"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Václav Šubert's Czech edition, printed by Karel Seyfried in Prague in 1862, with his preface dated at Krabšice, 4 May 1862.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "Tiak a sklad Karla Seyfrieda."
+    },
+    {
+     "line": 214,
+     "words": "V Krábšicích pod Řípem dne 4. Května 1862."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Šubert presents the book as a national inheritance and frames the story as a struggle against the Jesuits and Rome. That framing is his, from 1862.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "zejména v dějinách vlasti naší. Kdož nezná řád"
+    },
+    {
+     "line": 209,
+     "words": "Podávaje knihu tuto co drahé dědictví otcův"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Šubert says the Jesuit index of forbidden Bohemian books marked it for burning, so very few copies survived.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "tato v jezovitském sežnáinti kněh zapovězených"
+    },
+    {
+     "line": 178,
+     "words": "štní hvězdičkou na upálení vyzfcaěena"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text held is in Czech; Šubert says the estates had issued it in Czech and German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "obojí v Českém i německém jazyku léta 1618"
+    },
+    {
+     "line": 6,
+     "words": "Language: ces"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is noisy, with damaged letters and many garbled lines, so each wording must be checked against the page image before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Quotable once each wording is checked"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The narrative cites its documents by number and quotes at length from the Letter of Majesty granted to the estates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 907,
+     "words": "na sněme obecném, Ieta 1606 (N. 14.)"
+    },
+    {
+     "line": 1136,
+     "words": "o obhajování země, řádu a práva vyměřuje. (Potud"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A note to the reader says only some documents are printed as proofs, and most of those not in full, to save space.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3306,
+     "words": "však vidělo se tuto toliko některé"
+    },
+    {
+     "line": 3308,
+     "words": "nezúplna, proto aby krátkosti šetříno"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Apology's opening and close, lines 636-700 and 3230-3264, and the editor's preface, lines 73-214, for where the 1618 text was written or printed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the estates wrote again",
+   "ref": "Apology, opening",
+   "lines": [
+    636,
+    707
+   ],
+   "anchor": {
+    "line": 644,
+    "words": "a omluvu dle uznané potřeby"
+   },
+   "speaker": "The Protestant estates",
+   "questions": [],
+   "establishes": "The estates say enemies accuse them of seeking changes and insulting the king, so they must give a fuller account and answer the slanders.",
+   "limit": "The estates' own statement of motive, written to justify themselves after the events. The scan is damaged towards the end."
+  },
+  {
+   "id": "p2",
+   "label": "From protected rights to a forced oath for priests",
+   "ref": "Apology, history",
+   "lines": [
+    740,
+    856
+   ],
+   "anchor": {
+    "line": 833,
+    "words": "kněžstvu pod Obojí, kteréž arcibiskup"
+   },
+   "speaker": "The Protestant estates",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They recount Jesuit arrival, the Basel Compacts' repeal, the 1575 Confession, and an archbishop's oath on priests in both kinds, with expulsion for refusers.",
+   "limit": "A party history told to justify the estates. Names, numbers and dates are damaged in places and need checking."
+  },
+  {
+   "id": "p3",
+   "label": "The Letter of Majesty's guarantee of free worship",
+   "ref": "Apology, quoting the Letter of Majesty",
+   "lines": [
+    1010,
+    1137
+   ],
+   "anchor": {
+    "line": 1094,
+    "words": "odtiskován a k náboženství strany druhé mocí"
+   },
+   "speaker": "The king's grant, quoted by the estates",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "The quoted grant lets both sides worship and bury, and forbids lords or anyone to force any person, down to peasants, into the other religion.",
+   "limit": "Quoted within the estates' argument; compare a separate copy before relying on wording. The scan is badly garbled here."
+  },
+  {
+   "id": "p4",
+   "label": "Complaints of pressure on evangelicals after the grant",
+   "ref": "Apology, grievances",
+   "lines": [
+    1395,
+    1465
+   ],
+   "anchor": {
+    "line": 1407,
+    "words": "K náboženství pod jednou přinucovali"
+   },
+   "speaker": "The Protestant estates, accusing their opponents",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They allege forced conversion, arrest of converts, children taken to Jesuit schools, refusal of baptisms, weddings and burials, and bodies dug out of graves.",
+   "limit": "Accusations from one side in a conflict, not findings. The passage gives no answer from those accused."
+  },
+  {
+   "id": "p5",
+   "label": "The churches at Broumov and Hrob",
+   "ref": "Apology, the two churches",
+   "lines": [
+    1533,
+    1641
+   ],
+   "anchor": {
+    "line": 1606,
+    "words": "náboženství větií nad jiné svobodu"
+   },
+   "speaker": "The Protestant estates",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They tell how an abbot and an archbishop blocked Protestant churches in two towns, with summonses, prison, soldiers quartered and threats.",
+   "limit": "The estates' account; the other side's legal view appears only as they report it. The scan is unreadable just before this passage and in places within it.",
+   "read_with": "First Apology, lines 20415-20430, on the archbishop having the Hrob church pulled down"
+  },
+  {
+   "id": "p6",
+   "label": "Defending the punishment of the two officials",
+   "ref": "Apology, legal defence",
+   "lines": [
+    2376,
+    2465
+   ],
+   "anchor": {
+    "line": 2405,
+    "words": "nadepsané dva ručitele obecného dobrého"
+   },
+   "speaker": "The Protestant estates",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Answering a hostile tract, they say punishing two disturbers of the common good and their accomplice was allowed by the land ordinance, with no other legal process provided.",
+   "limit": "A justification by those responsible. It states their reading of the law, not a ruling by any court.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p7",
+   "label": "Arming for defence while professing loyalty",
+   "ref": "Apology, on the troops",
+   "lines": [
+    2967,
+    3135
+   ],
+   "anchor": {
+    "line": 2968,
+    "words": "podlé práva přirozeného, vlasti i samýoh sebe"
+   },
+   "speaker": "The Protestant estates",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "They claim natural right to defend homeland and selves, say they oppose the officials and not the emperor, accuse invading troops of atrocities, and say their own stayed on defence.",
+   "limit": "Their own claim of loyalty and restraint, written during the conflict. It cannot show how their troops behaved."
+  },
+  {
+   "id": "p8",
+   "label": "Why they threw the officials from the window",
+   "ref": "First Apology, close",
+   "lines": [
+    20540,
+    20650
+   ],
+   "anchor": {
+    "line": 20586,
+    "words": "podlé starobylého obyčeje, z okna vyhodili"
+   },
+   "speaker": "The Protestant estates, in their first Apology",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "They say they threw Slavata, Martinic and a secretary from the window, by old custom, as breakers of law and peace. The men survived. They profess loyalty to the king.",
+   "limit": "The doers' own justification, written soon after the event. The charges against the officials are theirs."
+  }
+ ]
+}

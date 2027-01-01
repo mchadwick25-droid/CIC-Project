@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf201-eusebius-church-history-life-of-constantin/the-oration-of-eusebius-in-praise-of-constantine-de-laudibus",
+ "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+ "title": "Eusebius, Oration in Praise of Constantine",
+ "row_ids": [
+  "npnf201_eusebius-church-history-life-of-constantine--the-oration-of-eusebius-in-praise-of-constantine-de-laudibus"
+ ],
+ "work_lines": [
+  70423,
+  73418
+ ],
+ "in_brief": "Eusebius's speech for Constantine's thirtieth year as emperor. It joins praise of the ruler to theology about God and the Word. It may combine two speeches. It is celebration, not sober history.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The oration is headed as Eusebius Pamphilus's speech in praise of the Emperor Constantine, and Eusebius says elsewhere he delivered it before him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70428,
+     "words": "Eusebius Pamphilus,"
+    },
+    {
+     "line": 67403,
+     "words": "that oration on his Tricennalia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It was pronounced for the thirtieth anniversary of Constantine's reign. Richardson dates it to 336, or possibly 335; McGiffert, in the same volume, says 335.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 70435,
+     "words": "Pronounced on the thirtieth"
+    },
+    {
+     "line": 60221,
+     "words": "It was delivered in the year 336"
+    },
+    {
+     "line": 4400,
+     "words": "was delivered in Constantinople in 335"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Eusebius says he gave his tricennial oration in the palace at Constantinople. Heikel (1902) and Harnack (1904) limit that to chapters I-X and place XI-XVIII in Jerusalem.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 67404,
+     "words": "having traveled to the city which bears his name"
+    },
+    {
+     "line": 67405,
+     "words": "delivered in the emperor"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5709,
+     "words": "anderswo als in Jerusalem schreiben"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7001,
+     "words": "in  Jerusalem  gehalten"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses Constantine directly, and Eusebius hopes to lead the unlearned to light, noting that some mock the emperor's church building.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71909,
+     "words": "victorious and mighty Constantine, in this discourse"
+    },
+    {
+     "line": 71916,
+     "words": "hope of leading the unlearned to the light"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The speech was made for the festival of the emperor's thirtieth year, which it treats as a thanksgiving to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70518,
+     "words": "is the festival of our great emperor"
+    },
+    {
+     "line": 70702,
+     "words": "thanksgiving to him by whom he has thus been honored"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is praise of a ruler joined to theology. Eusebius says he will leave the emperor's secular merits to others and dwell on his pious deeds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70480,
+     "words": "and his pious actions, to his merely human"
+    },
+    {
+     "line": 70466,
+     "words": "celebrate our emperor"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Richardson reports a hypothesis that this is two orations, chapters 1-10 panegyric and 11-18 theological. Heikel (1902) and Harnack (1904) hold that chapters 11-18 are a separate piece joined on.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60227,
+     "words": "According to this hypothesis the work consists of two separate"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5697,
+     "words": "eigentlich eine neue Schrift anhebt"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6997,
+     "words": "ein  anderes  Stück"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Eusebius presents the emperor's rule as a copy of God's: the emperor imitates the heavenly Word and governs on earth after the divine pattern.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70692,
+     "words": "Our emperor, emulous of"
+    },
+    {
+     "line": 70785,
+     "words": "invested as he is"
+    },
+    {
+     "line": 70787,
+     "words": "and frames his earthly government according to the pattern"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He argues that monarchy far surpasses every other government, calling democratic equality disorder, and ties this to there being one God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70794,
+     "words": "monarchy far"
+    },
+    {
+     "line": 70797,
+     "words": "Hence there is one God, and not two"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Eusebius writes as one assured of the emperor's approval, and says the emperor was greatly pleased when the oration was given.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71994,
+     "words": "In full persuasion, then, of"
+    },
+    {
+     "line": 67407,
+     "words": "and on this occasion my pious hearer evinced the greatest joy"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Chapter VIII matches Life of Constantine III.54-55 almost word for word. The Bagster note calls it a transcript of the Life; McGiffert says parts of the oration were later worked into the Life.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 71518,
+     "words": "as soon as he understood that the ignorant multitudes"
+    },
+    {
+     "line": 65605,
+     "words": "For as soon as he understood that the ignorant multitudes"
+    },
+    {
+     "line": 4405,
+     "words": "Large portions of it"
+    },
+    {
+     "line": 71507,
+     "words": "See the next chapter, which is mostly a transcript"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The oration is in Greek; the library also holds Heikel's 1902 edition of the Greek text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 18322,
+     "words": "Πανήγυρις μὲν αὕτη βασιλέως μεγάλου"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the Bagster translation as revised by Ernest Cushing Richardson for this 1890 series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54312,
+     "words": "In accordance with the instruction of the editor-in-chief"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The speech is celebration: it says peace extended throughout the world and wars were no more once the gods were gone. Read such lines as praise.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 71604,
+     "words": "was every enemy, whether visible or unseen"
+    },
+    {
+     "line": 71606,
+     "words": "Wars were no more, for the gods were not"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "McGiffert says the oration stands at the end of the manuscripts of the Life. Heikel (1902) finds that some manuscripts have only chapters I-X, lacking the prologue and XI-XVIII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4396,
+     "words": "Eusebius promised to"
+    },
+    {
+     "line": 4398,
+     "words": "is still found at"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5651,
+     "words": "Die Überlieferung derselben ist zwiefach"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Richardson says the Bagster translation shares Eusebius's florid style, even more than in the Life and Constantine's own oration, but is on the whole very accurate.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 70446,
+     "words": "The translation of this oration shows"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "One God, one emperor",
+   "ref": "II-III",
+   "lines": [
+    70641,
+    70831
+   ],
+   "anchor": {
+    "line": 70794,
+    "words": "6. And surely monarchy far"
+   },
+   "speaker": "Eusebius",
+   "questions": [
+    "C6.S7",
+    "C9.S3"
+   ],
+   "establishes": "The Word reigns for the Father and the emperor, his friend, rules on earth in imitation; monarchy is praised above democratic equality, which is called anarchy, and tied to there being one God.",
+   "limit": "A court speech's political theology. It is one bishop's praise, not the church's settled teaching."
+  },
+  {
+   "id": "p2",
+   "label": "Temples stripped, churches built, the Lord's day",
+   "ref": "VIII-IX",
+   "lines": [
+    71514,
+    71825
+   ],
+   "anchor": {
+    "line": 71709,
+    "words": "He commanded too, that"
+   },
+   "speaker": "Eusebius",
+   "questions": [
+    "C9.S5",
+    "C7.S6",
+    "C9.S3"
+   ],
+   "establishes": "Agents strip cult statues and a shrine on Lebanon is destroyed by soldiers; the emperor teaches his army to pray, sets apart the Lord's day, and builds churches in several places.",
+   "limit": "A celebrating account of selected acts. The claim that people rejoiced at being freed from error is Eusebius's, before the emperor himself."
+  },
+  {
+   "id": "p3",
+   "label": "Why honour a tomb? The objection and Eusebius's reply",
+   "ref": "XI",
+   "lines": [
+    71905,
+    72010
+   ],
+   "anchor": {
+    "line": 71943,
+    "words": "better,” such a one might say"
+   },
+   "speaker": "Eusebius, voicing an imagined objector",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "An objector prefers the old rites and says the gods deserve equal honour with a Christ who suffered. Eusebius answers that Christ invites all kinds of people, and promises to explain the emperor's works.",
+   "limit": "The objector is Eusebius's construction. These lines open the answer; they do not complete it."
+  },
+  {
+   "id": "p4",
+   "label": "Why Christ died and rose",
+   "ref": "XV",
+   "lines": [
+    72818,
+    72983
+   ],
+   "anchor": {
+    "line": 72944,
+    "words": "11. I may allege yet a third"
+   },
+   "speaker": "Eusebius",
+   "questions": [
+    "C1.S3",
+    "C1.S4"
+   ],
+   "establishes": "Christ died openly and rose to show his disciples victory over death, to show his divine power, and as a sacrifice and ransom for all nations.",
+   "limit": "One writer's theology addressed to an emperor. The reasons are his argument, not a creed."
+  },
+  {
+   "id": "p5",
+   "label": "What Christ is doing in Eusebius's own age",
+   "ref": "XVII",
+   "lines": [
+    73169,
+    73376
+   ],
+   "anchor": {
+    "line": 73354,
+    "words": "14. Who else has commanded the"
+   },
+   "speaker": "Eusebius",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "He points to the persecutors' fall, rebuilt churches, communities of virgins, endurance under torture and weekly Lord's day worship, and reads the Jews' loss of the temple as punishment.",
+   "limit": "An argument for Christ's divinity from recent events. Its charge against the Jewish people is hostile polemic."
+  }
+ ]
+}

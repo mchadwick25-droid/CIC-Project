@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "ausbund-etliche-schoene-christliche-lieder-deu-bae/ausbund-das-ist-etliche-sch-ne-christliche-lieder-lancaster",
+ "file": "ausbund_etliche-schoene-christliche-lieder-deu_baer1856.txt",
+ "title": "Ausbund: the Swiss Brethren hymnbook (Lancaster printing)",
+ "row_ids": [
+  "ausbund_etliche-schoene-christliche-lieder-deu_baer1856--ausbund-das-ist-etliche-schoene-christliche-lieder-1856"
+ ],
+ "work_lines": [
+  54,
+  43827
+ ],
+ "in_brief": "A German Anabaptist hymnbook, reprinted in Pennsylvania, with songs linked to Swiss Brethren imprisoned at Passau and to martyrs. A preface denies rulers any power to force belief. A confession on baptism, a report on Zurich persecution and six more songs are added.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A hymnbook of Christian songs. Its title page says they were composed here and there by Swiss Brethren and other right-believing Christians, with an appendix of six songs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "von den Schweizer-Brüdern und von andern"
+    },
+    {
+     "line": 64,
+     "words": "rechtglaubigen Ehriften hin und ber"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "The title page connects the songs with prison in the castle at Passau, and a later heading introduces songs composed and sung there by the Swiss Brethren.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "Wie sie in dem Gefängniß zu Bassau"
+    },
+    {
+     "line": 20381,
+     "words": "Gefänge, wie diefelbigen zu Baffau von"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The preface says the writers do not share one religion, and that each one's poem has been left unreproached in the collection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99,
+     "words": "einerley Religion, if doch bierinnen einem Jeden fein"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Some headings name a hymn's maker or subject and his death, for instance a hymn made by Jörg Blaurock, one of the first brothers, burned in 1527.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1895,
+     "words": "Das Lied hat gemacht Jörg Blaurod"
+    },
+    {
+     "line": 1896,
+     "words": "eriten Brüder einer"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The hymns are of different dates. Many headings name sixteenth-century deaths, such as 1527 and 1557, but one names 1614; the appended report covers 1635 to 1645.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2382,
+     "words": "verbrannt, Anno 27, Den 21ften May."
+    },
+    {
+     "line": 6756,
+     "words": "Coͤlln am Rhein bezeugt, Anno 1557."
+    },
+    {
+     "line": 36456,
+     "words": "in dem Jahr 1614"
+    },
+    {
+     "line": 39757,
+     "words": "Bon dem 1635ften bis in das 1645ste Jahr."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The title page offers the songs to all Christians of whatever religion; the preface addresses the well-disposed reader and singer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "Allen und jeden Chriften,"
+    },
+    {
+     "line": 96,
+     "words": "kn diesem Büchlein findest dur, günstiger Leser"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The preface writes against a setting where subjects were made to confess their ruler's belief under threat of sword, prison and fines, among Papists and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "die Sach leyder fürgenommen wird, wag"
+    },
+    {
+     "line": 123,
+     "words": "Sefänanii und Gelds"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preface holds that magistrates are set to punish evident evil deeds, not belief, which God alone judges, and that in this matter Christ's church has another judgment, the ban.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "eit ist gesetzt, die augenscheinlich bösen Werke"
+    },
+    {
+     "line": 229,
+     "words": "Darum erfennt die Kirche Chrifti ein an"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The hymns and the appended pieces are in German.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "Etliche schöne"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This printing is called the seventh in Pennsylvania, by Johann Bär and Sons at Lancaster. The library catalogue dates it 1856; the scanned title page reads 1956, evidently a misreading.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "1856 (year per the host catalogue"
+    },
+    {
+     "line": 77,
+     "words": "Zum firbentenmal aufgelegt in Pennsylvanien."
+    },
+    {
+     "line": 81,
+     "words": "Gedruck bey Johann Bär und Söhnen"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Bound after the hymns are a confession by Thomas von Imbroich, a report on the brothers in Zurich territory from 1635 to 1645, and six spiritual songs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39732,
+     "words": "Thomas von Smbroid,"
+    },
+    {
+     "line": 39746,
+     "words": "Brüdern im Schtweißerland,"
+    },
+    {
+     "line": 41903,
+     "words": "Sechs schöne"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The martyr songs are commemoration in verse: one tells of an angel visiting the condemned man. They show how deaths were remembered, not a court record.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38065,
+     "words": "in Engel Gottes Fam mit Macht"
+    },
+    {
+     "line": 38131,
+     "words": "Yer Haßlibacher wacht darob"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: faith is God's gift, not the magistrate's to force",
+   "ref": "Vorrede",
+   "lines": [
+    93,
+    248
+   ],
+   "anchor": {
+    "line": 219,
+    "words": "sintemal der Unglaube"
+   },
+   "speaker": "The unnamed writer of the preface",
+   "questions": [
+    "C9.S5",
+    "C9.S4"
+   ],
+   "establishes": "Rulers have an office to punish civil wrongs but may not force belief or trouble the innocent; obeying a lord's order will not excuse those who do; Christians are persecuted, not persecutors.",
+   "limit": "The persecuted party's argument, printed at the head of its hymnal; it does not give the authorities' case. A few lines in the middle are damaged in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "The first hymn: how to sing and pray truthfully",
+   "ref": "Das 1 Lied",
+   "lines": [
+    250,
+    449
+   ],
+   "anchor": {
+    "line": 257,
+    "words": "Gicht einen Bericht, wie die Chriften im Geift"
+   },
+   "speaker": "The hymn's unnamed singer",
+   "questions": [
+    "C7.S4",
+    "C7.S3"
+   ],
+   "establishes": "Singing and prayer please God only from a repentant, obedient heart that does right and loves the neighbour; mouthing psalms without this is empty noise.",
+   "limit": "Verse exhortation from one hymn; it shows an ideal of worship, not the order of any meeting."
+  },
+  {
+   "id": "p3",
+   "label": "Song on Michael Sattler, executed at Rottenburg in 1527",
+   "ref": "Das 7 Lied",
+   "lines": [
+    2376,
+    2485
+   ],
+   "anchor": {
+    "line": 2382,
+    "words": "verbrannt, Anno 27, Den 21ften May."
+   },
+   "speaker": "A hymn under Sattler's name, with its editor's heading",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The heading records Sattler's tongue cut and burning; the verses give Christ's words calling disciples to take up the cross daily and not to fear those who only kill the body.",
+   "limit": "The scan does not make plain whether the heading means Sattler wrote the song or is remembered by it."
+  },
+  {
+   "id": "p4",
+   "label": "Elisabeth of Leeuwarden questioned, tortured and drowned",
+   "ref": "Das 13 Lied",
+   "lines": [
+    3438,
+    3758
+   ],
+   "anchor": {
+    "line": 3455,
+    "words": "Zu Lewarden wohl in der Stadt"
+   },
+   "speaker": "A hymn narrating the examination, with Elisabeth's answers as sung",
+   "questions": [
+    "C7.S2",
+    "C7.S1",
+    "C7.S5",
+    "C9.S2"
+   ],
+   "establishes": "Her sung answers refuse an oath, call the Supper a testament, defend her one baptism on confessed faith, and deny that a priest forgives sins. Tortured, she keeps praying and is drowned.",
+   "limit": "A commemorative ballad set in 1549; the speeches are the singer's telling, not a transcript of her words."
+  },
+  {
+   "id": "p5",
+   "label": "Thomas Drucker on trial at Cologne: infant baptism disputed",
+   "ref": "Das 23 Lied",
+   "lines": [
+    6752,
+    7121
+   ],
+   "anchor": {
+    "line": 6981,
+    "words": "Die Schrift fagt nichts vom Kindertauf"
+   },
+   "speaker": "A hymn speaking for the prisoner, imprisoned in 1557",
+   "questions": [
+    "C7.S1",
+    "C3.S7",
+    "C9.S2"
+   ],
+   "establishes": "The prisoner says two learned men disagreed whether unbaptised children are saved, faults the church for unrepentant members, and holds that scripture baptises believers.",
+   "limit": "The prisoner's side as sung by the movement; the learned men's answers are reported only through it."
+  },
+  {
+   "id": "p6",
+   "label": "A lament for scattered, hunted believers",
+   "ref": "Das 31 Lied, by Leonhard Schöner",
+   "lines": [
+    9135,
+    9296
+   ],
+   "anchor": {
+    "line": 9192,
+    "words": "zerftreut, gleich wie die Schaaf"
+   },
+   "speaker": "Leonhard Schöner's hymn, as headed in the book",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C14.S3"
+   ],
+   "establishes": "It prays as a small flock driven from homes, hunted in woods and killed, asks how long God will be silent, and says it has no comfort but in him.",
+   "limit": "A hymn's lament; its general picture of hunting and killing is not a count of cases."
+  },
+  {
+   "id": "p7",
+   "label": "Thomas von Imbroich's confession of believers' baptism",
+   "ref": "Appended Confessio",
+   "lines": [
+    38814,
+    39735
+   ],
+   "anchor": {
+    "line": 38819,
+    "words": "Christliche Taufe, die innerlich und äu"
+   },
+   "speaker": "Thomas von Imbroich, addressing his lords",
+   "questions": [
+    "C7.S1",
+    "C3.S7",
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "He confesses a baptism inward by the Spirit and outward by water, for the repentant who confess faith. Children, he says, are saved by Christ's promise and grace without being baptised.",
+   "limit": "A separate work bound with the hymnal: one man's defence before authorities, from the Anabaptist side."
+  },
+  {
+   "id": "p8",
+   "label": "Zurich pressure on the Brethren from 1635",
+   "ref": "Appended report",
+   "lines": [
+    39739,
+    39941
+   ],
+   "anchor": {
+    "line": 39815,
+    "words": "Nun tft ihnen aber allermeift"
+   },
+   "speaker": "Swiss Brethren writing to brothers in the Netherlands",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Brothers are jailed and pressed above all to attend the official church. They offer taxes, honour and obedience where conscience allows, refuse two of seven articles, and debate baptism, Supper and ban.",
+   "limit": "The sufferers' own report about their government, later than most of the hymns. The scan repeats these pages afterwards, so the same events appear more than once."
+  }
+ ]
+}

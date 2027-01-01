@@ -1,0 +1,398 @@
+{
+ "schema_version": 1,
+ "work_key": "apologists-fragmentary-reliquiae-sacrae-vol1-lat-g/fragments-of-aristo-of-pella",
+ "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+ "title": "Fragments of Aristo of Pella and the Dialogue of Jason and Papiscus",
+ "row_ids": [
+  "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846--fragments-of-aristo-of-pella"
+ ],
+ "work_lines": [
+  5879,
+  6605
+ ],
+ "in_brief": "Scraps about a lost Greek debate between a Christian, Jason, and a Jew, Papiscus, with a report on Hadrian's ban on Jews near Jerusalem. Routh gathers them from later writers. The link between the dialogue and Aristo rests on Maximus.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Maximus says the dialogue of Papiscus and Jason was written by Aristo of Pella, and also reports that Clement of Alexandria said Saint Luke wrote it down.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6008,
+     "words": "kal ἐν τῇ συγγραμμένῃ"
+    },
+    {
+     "line": 6019,
+     "words": "Legi etiam septem coelos in"
+    },
+    {
+     "line": 6016,
+     "words": "sanctum Lucam descripsisse"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "McGiffert, Eusebius's translator, says many Fathers mention the dialogue and none but Maximus connects it with Aristo; he sees no good reason to doubt Maximus.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21374,
+     "words": "Maximus informs us that Aristo was the author"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21376,
+     "words": "connected by none of them with Aristo"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21384,
+     "words": "reason for doubting the accuracy of Maximus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Older editors date within the second century: Routh places Aristo about its middle, Grabius from late Hadrian into Antoninus, the ANF editor its first half; Gallandius dates the dialogue about 136.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5918,
+     "words": "QUI CIRCITER MEDIUM"
+    },
+    {
+     "line": 5895,
+     "words": "Pellaus exeunte Hadriani et ineunte Antonini"
+    },
+    {
+     "line": 6511,
+     "words": "rationibus cirea Christi annum 136"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 69963,
+     "words": "He flourished in the first half"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Origen quotes the critic Celsus saying he knew a dispute of one Papiscus and Jason, so the work was already circulating when Celsus wrote.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5908,
+     "words": "Παπίσκου τινὸς"
+    },
+    {
+     "line": 5909,
+     "words": "Papisci cujusdam et"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Origen describes a book in which a Christian debates a Jew from the Jewish scriptures and argues that the prophecies about the Christ apply to Jesus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6044,
+     "words": "enim Christianus cum"
+    },
+    {
+     "line": 6046,
+     "words": "Judaicis Scripturis vaticinia de"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The work argues the Christian side. Origen says the Jewish opponent still answers ably and in character; the Latin preface says he ends by believing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6037,
+     "words": "ibi quam strenue adversarius contra"
+    },
+    {
+     "line": 6065,
+     "words": "in Jesum Christum Filium Dei credidit"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "A translator named Celsus, in the preface to a lost Latin version, calls Jason a Hebrew Christian and Papiscus a Jew of Alexandria.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6056,
+     "words": "Celsus quidam in Praefatione"
+    },
+    {
+     "line": 6060,
+     "words": "Hebraei Christiani et Papisci Alexandrini Judei"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Two writers called Celsus appear: the critic Origen answers, and the later Latin translator. The notes cannot identify the translator, and place him anywhere from the third century to the late fifth.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5899,
+     "words": "quod Celsus, qui Hadriani"
+    },
+    {
+     "line": 6576,
+     "words": "Quis qualisve Celsus ille fuerit non constat"
+    },
+    {
+     "line": 6582,
+     "words": "certum autem, quod cirea eadem tempora vixerit"
+    },
+    {
+     "line": 6594,
+     "words": "finem szculo quinto"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The notes disagree whether Jason and Papiscus are invented speakers: Grabius once thought so, others identified Jason with the Jason of Acts, Keil thought them real.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6492,
+     "words": "tantes, fictas fuisse personas"
+    },
+    {
+     "line": 6496,
+     "words": "opinati sunt, Jasonem istum eundem"
+    },
+    {
+     "line": 6512,
+     "words": "Neque fictas has personas"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The Greek dialogue and its Latin translation are lost; Grabius, quoted in the notes, says only the translator's preface survives, among Cyprian's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6568,
+     "words": "Periit eheu laudata hactenus"
+    },
+    {
+     "line": 6575,
+     "words": "sed sola ejus prsefatio inter Cypriani opera"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Eusebius cites Aristo on Hadrian's ban, but how much of his war account comes from Aristo is disputed; McGiffert says it is not known.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21366,
+     "words": "Whether the whole of the previous account"
+    },
+    {
+     "line": 6219,
+     "words": "Ceterum Sealiger Aristonis"
+    },
+    {
+     "line": 6374,
+     "words": "tantum quse hie posui"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "McGiffert calls the further notices of Aristo in Moses of Chorene and the Paschal Chronicle entirely unreliable; Routh's notes suspect Moses simply drew on Eusebius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 21372,
+     "words": "Moses Chorenensis and in the Chron. Paschale"
+    },
+    {
+     "line": 6325,
+     "words": "sed nata mihi est suspicio"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Jerome says the dispute of Jason and Papiscus was composed in Greek.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5930,
+     "words": "Graeco sermone"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is volume one of the second edition of Routh's Reliquiae sacrae, Oxford 1846. Routh says the first appeared over thirty years earlier, and that the notes are now much changed and enlarged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "EDITIO ALTERA."
+    },
+    {
+     "line": 285,
+     "words": "ANNI plus triginta sunt"
+    },
+    {
+     "line": 291,
+     "words": "sunt tamen multa in"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The ANF editor passes on a supposition that Aristo was a Jew writing to help the failing Judaism of his country, though he also reports that the Jew in the dialogue asks for baptism.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 70054,
+     "words": "been a Jew, whose work was designed to help the failing Judaism"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 70063,
+     "words": "concludes by a request to be baptized"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Routh's Aristo section and notes, lines 5879-6605; ANF08 introduction, lines 70047-70092, which offers only a supposition"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Routh's Aristo section and notes, lines 5879-6605; Eusebius 4.6 and its note"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Origen defends the dialogue against Celsus",
+   "ref": "Origen, Against Celsus 4.52",
+   "lines": [
+    6027,
+    6047
+   ],
+   "anchor": {
+    "line": 6046,
+    "words": "Judaicis Scripturis vaticinia de"
+   },
+   "speaker": "Origen, quoted in Routh's edition",
+   "questions": [
+    "C5.S2c",
+    "C11.S1"
+   ],
+   "establishes": "Describes a Christian arguing from Jewish scripture that messianic prophecies fit Jesus, against a Jewish opponent who holds his part well.",
+   "limit": "One reader's defence of the book, not its text. Origen's lines here name no author."
+  },
+  {
+   "id": "p2",
+   "label": "The Latin preface: how the debate ends",
+   "ref": "Preface of the translator Celsus, printed with Cyprian",
+   "lines": [
+    6056,
+    6073
+   ],
+   "anchor": {
+    "line": 6059,
+    "words": "Illud praeclarum atque memorabile gloriosumque"
+   },
+   "speaker": "Celsus, translator of the lost Latin version",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Says gentle rebuke softened a hard Jewish heart; Papiscus believed in Jesus as Son of God and asked Jason for the seal.",
+   "limit": "A Christian translator's summary of a Christian work, speaking of Jewish obstinacy. It is not evidence of an actual conversion."
+  },
+  {
+   "id": "p3",
+   "label": "Aristo on Hadrian's ban",
+   "ref": "Eusebius, History 4.6",
+   "lines": [
+    5964,
+    5999
+   ],
+   "anchor": {
+    "line": 5979,
+    "words": "πατρῷον ἔδαφος"
+   },
+   "speaker": "Eusebius, citing Aristo of Pella",
+   "questions": [],
+   "establishes": "After Bar Cochba's defeat, Hadrian's decree barred the whole Jewish nation from the region around Jerusalem, even from seeing it from afar.",
+   "limit": "Reaches us through Eusebius, who gives no title; Routh marks it only perhaps from the dialogue. How much surrounding account is Aristo's is disputed."
+  },
+  {
+   "id": "p4",
+   "label": "Two sayings Jerome found in the dialogue",
+   "ref": "Jerome, on Galatians 3 and Hebrew Questions on Genesis",
+   "lines": [
+    5925,
+    5960
+   ],
+   "anchor": {
+    "line": 5948,
+    "words": "sicut in altercatione quoque Jasonis et"
+   },
+   "speaker": "Jerome, quoted in Routh's edition",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "Jerome reports the wording that one hanged is God's curse, and a reading of Genesis 1:1 as 'In the Son', which he rejects.",
+   "limit": "Jerome names the dialogue, not Aristo, and gives no setting. In the notes Grabius infers that Papiscus spoke the first saying, and thinks Jerome misremembered the second."
+  }
+ ]
+}

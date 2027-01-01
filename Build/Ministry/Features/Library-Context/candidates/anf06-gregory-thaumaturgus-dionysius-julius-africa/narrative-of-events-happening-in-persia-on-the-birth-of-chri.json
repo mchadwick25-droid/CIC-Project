@@ -1,0 +1,327 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/narrative-of-events-happening-in-persia-on-the-birth-of-chri",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Narrative of events in Persia at the birth of Christ (printed under Julius Africanus)",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--narrative-of-events-happening-in-persia-on-the-birth-of"
+ ],
+ "work_lines": [
+  13249,
+  13556
+ ],
+ "in_brief": "A legend in which Persian temple statues announce Christ's birth and the Magi tell of their visit to Mary and the child. The volume prints it under Julius Africanus, but a preface it reprints denies that the chronographer wrote it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints it under Africanus. A preface reprinted from Migne denies that the chronographer wrote it and ascribes it to the author of the Cesti, whom it takes for another man.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13261,
+     "words": "Many men of learning thus far have been of opinion that"
+    },
+    {
+     "line": 13277,
+     "words": "does not contain anything"
+    },
+    {
+     "line": 13284,
+     "words": "that he is a different person"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "An editor of this volume calls it an apocryphal fragment. It is a story of signs in a Persian temple and of the Magi's visit to the child.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13254,
+     "words": "I place this apocryphal fragment here as a mere"
+    },
+    {
+     "line": 13312,
+     "words": "temple, with the view of getting an interpretation of certain dreams"
+    },
+    {
+     "line": 13442,
+     "words": "The king then, without delay, sent some of the Magi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The editor sets it here as an appendix to Africanus's argument on the genealogies of Christ. A bracketed note says it might better have stood with the other \"Protevangelia\" in volume 8.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13255,
+     "words": "appendix to the Genealogical Argument. An absurd appendix,"
+    },
+    {
+     "line": 13538,
+     "words": "its place with other Protevangelia in vol. viii."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "It tells the story from the Persian side: statues and pagan gods admit the coming of a greater power, and the Magi then tell their journey in the first person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13416,
+     "words": "No longer give we oracular responses"
+    },
+    {
+     "line": 13447,
+     "words": "When we came to Jerusalem, the sign, together with"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The narrator says he will record facts written on gold plates kept in Persian royal temples, since from those temples and priests the name of Christ was heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13299,
+     "words": "are inscribed upon the golden plates"
+    },
+    {
+     "line": 13304,
+     "words": "record; for it is from the temples there, and the priests connected"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The story makes the Magi rebuke the Jewish leaders for unbelief, call Christ the overthrower of their law and synagogues, and report an offered bribe to keep silent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13460,
+     "words": "labour under unbelief; and neither without an oath"
+    },
+    {
+     "line": 13463,
+     "words": "your law and synagogues"
+    },
+    {
+     "line": 13476,
+     "words": "ye bid us take your bribes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "It is printed from two Munich manuscripts as edited by J. C. von Aretin in 1804; a note mentions a further manuscript in Vienna.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13253,
+     "words": "from two Munich codices by J. Chr. von Aretin"
+    },
+    {
+     "line": 13265,
+     "words": "Electoral Library of Munich, and in one belonging to the Imperial"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The text is Greek: the notes quote the original words, including one term that the annotator says is foreign to Greek and seems Arabic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13301,
+     "words": "is one altogether foreign to Greek, and seems to be of Arabic"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The wording is uncertain in places: the English sometimes follows readings Migne proposes against what the manuscripts give.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13422,
+     "words": "which Migne proposes"
+    },
+    {
+     "line": 13534,
+     "words": "manuscripts give"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The story pictures Christ as a single fish taken with the hook of Divinity; a note explains the Greek initials that spell the word for fish.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13340,
+     "words": "initial letters of the Greek"
+    },
+    {
+     "line": 13347,
+     "words": "taken with the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Ante-Nicene Fathers volume 6. The American editor could not make out who translated the Africanus section and inferred that Roberts and Donaldson should be credited.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14640,
+     "words": "to make out very clearly who is the translator"
+    },
+    {
+     "line": 14641,
+     "words": "Roberts and Donaldson should be credited with this"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The preface's case for another author assumes that the chronographer did not write the Cesti. Harnack in 1904 holds that the doubts about Africanus's authorship of the Cesti are refuted.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13280,
+     "words": "consummate learning and sharpest judgment, while the author of the"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5561,
+     "words": "Ebenso  sind  die  Bedenken  gegen  die"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5563,
+     "words": "eines  Christen  unwürdig  —  widerlegt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Harnack sets aside some writings, which he does not name, credited to Africanus through confusion with \"Aphroditianus\". He does not say whether he means this narrative.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5577,
+     "words": "Aufschriften,  die"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5579,
+     "words": "gehe  ich  nicht  ein"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date for the narrative: lines 13249-13556 and 12833-12945 of this volume, the Elucidations on Africanus, Harnack's Africanus section"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the intended readers of the narrative: lines 13249-13556 of this volume"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the narrative was composed, as distinct from its Persian setting: lines 13249-13556, Harnack's Africanus section"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A preface doubts that Africanus wrote this",
+   "ref": "Preface given in Migne",
+   "lines": [
+    13259,
+    13291
+   ],
+   "anchor": {
+    "line": 13276,
+    "words": "This narrative, so far from its being to be ascribed"
+   },
+   "speaker": "The writer of a preface reprinted from Migne",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "The preface rejects the chronographer's authorship, finds nothing worthy of him in the story, and suggests the author of the Cesti, held to be another Africanus.",
+   "limit": "One writer's sharp judgment, resting on the story's quality. Harnack in 1904 rejects the premise that the Cesti belong to another man."
+  },
+  {
+   "id": "p2",
+   "label": "Signs in the Persian temple",
+   "ref": "Narrative, opening",
+   "lines": [
+    13292,
+    13446
+   ],
+   "anchor": {
+    "line": 13318,
+    "words": "For during the whole night"
+   },
+   "speaker": "The narrator, with the voices of a priest, statues and gods",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "In the story, the gods' statues announce a birth, a star descends, the images fall, and Dionysus admits that the gods' oracles and honour are ended.",
+   "limit": "A legend showing how one Christian writing imagined pagan gods yielding to Christ. It is not evidence of events in Persia."
+  },
+  {
+   "id": "p3",
+   "label": "The Magi with the Jewish leaders and with Mary",
+   "ref": "Narrative, the journey",
+   "lines": [
+    13447,
+    13556
+   ],
+   "anchor": {
+    "line": 13492,
+    "words": "I was only betrothed with a"
+   },
+   "speaker": "The Magi as narrators; Mary's and others' speech within the story",
+   "questions": [
+    "C1.S2",
+    "C11.S1"
+   ],
+   "establishes": "In the story, the Magi confront the Jewish leaders and Herod, hear Mary say she conceived without a husband, have mother and child painted, and worship him.",
+   "limit": "Legendary detail, including a description of Mary and a portrait, with a hostile picture of Jews. It shows later storytelling, not history."
+  }
+ ]
+}

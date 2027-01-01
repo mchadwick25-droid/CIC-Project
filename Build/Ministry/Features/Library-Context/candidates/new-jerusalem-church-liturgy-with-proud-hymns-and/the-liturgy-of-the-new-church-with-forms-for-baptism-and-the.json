@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "new-jerusalem-church-liturgy-with-proud-hymns-and/the-liturgy-of-the-new-church-with-forms-for-baptism-and-the",
+ "file": "new-jerusalem-church_liturgy-with-proud-hymns-and-spiritual-songs_baltimore1793.txt",
+ "title": "Liturgy of the New Church, with forms for Baptism and the Holy Supper and a Catechism (Baltimore)",
+ "row_ids": [
+  "new-jerusalem-church_liturgy-with-proud-hymns-and-spiritual-songs_baltimore1793--the-liturgy-of-the-new-church-with-forms-for-baptism-and-the"
+ ],
+ "work_lines": [
+  243,
+  5749
+ ],
+ "in_brief": "The New Church's order of worship, sacraments and catechism, in an American fourth edition with a preface dated 1792. It draws its doctrine from Swedenborg, rejects the older churches' Trinity of persons, and shows how this church meant to pray and teach.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is an order of worship for the New Church with forms for baptism and the holy supper and a catechism, printed with hymns by Joseph Proud.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "TOGETHER      WITH"
+    },
+    {
+     "line": 268,
+     "words": "BAPTISM  and  the  HOLY  SUPPER;"
+    },
+    {
+     "line": 272,
+     "words": "A  CATECHISM  for  the  USE  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The closing part of the preface speaks as the promoters of this American edition. Proud's name on the title page belongs to the hymns.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 735,
+     "words": "The  Promoters  of  this  Edition  were?"
+    },
+    {
+     "line": 281,
+     "words": "SPIRITUAL  SONGS,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface is dated April 10, 1792. The imprint as scanned reads 1793, though the Library's file header says the title page prints 1792; the printing year needs checking against the page image.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 746,
+     "words": "April  10,  J792."
+    },
+    {
+     "line": 299,
+     "words": "Adams,  in  Market-Street.    1793."
+    },
+    {
+     "line": 7,
+     "words": "the title page prints 1792; the OCR at file line 299 reads 1793"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The title page calls this the fourth edition. The preface says the third, printed in London in 1790 by Robert Hindmarsh, was for Great Britain only; this one is slightly altered for the United States.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "The  fourth  Edition"
+    },
+    {
+     "line": 662,
+     "words": "+§+  The  third  Edition  of  the"
+    },
+    {
+     "line": 671,
+     "words": "the  Kingdom  of  Great-JBritain  only"
+    },
+    {
+     "line": 672,
+     "words": "Promoters  of  this  Copy  thereof"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Part of the preface speaks of New Church members meeting in Great East Cheap, London, and in other parts of the kingdom, so it seems to carry over an English preface.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 391,
+     "words": "who  meet   together  in  Great  Eaft  Cheap,  London,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The preface says the doctrines in the prayers are taken from Swedenborg's theological writings, and the promoters believe he was divinely inspired for this church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "Form  of  Prayer  are  the  Doctrines  of  the  New"
+    },
+    {
+     "line": 743,
+     "words": "that  he  was  divinely  infpired  to  write  for  the  Ufe"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The preface sets this church against what it calls the Old Church, Catholic and Protestant alike, whose Trinity of persons it says amounts to three Gods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 409,
+     "words": "By  the  Old  Church  is  meant  the  prefent"
+    },
+    {
+     "line": 423,
+     "words": "them,  and  yet  retain  the  Doftrine  of  a  Trinity"
+    },
+    {
+     "line": 381,
+     "words": "that  there  are  Three  Gods"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The preface says members in London and elsewhere in the kingdom cannot in conscience join the older churches' forms of worship, because those worship a Trinity of persons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 391,
+     "words": "who  meet   together  in  Great  Eaft  Cheap,  London,"
+    },
+    {
+     "line": 393,
+     "words": "Confcience  join  in  any  of  the  Forms  of  Worihip"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The promoters hope it now suits public and social worship throughout the United States, and expect its use to plant true ideas of God in children and young people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "is  now  fitted  both  for  r-ubiic  and  iocial  Worfhip"
+    },
+    {
+     "line": 684,
+     "words": "implant   in   the    Minds  of  Children    anu   young"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It is in English; the preface says the Lord's Prayer and Ten Commandments are rendered strictly from the original Greek and Hebrew.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 574,
+     "words": "Lord's  Prayer  and  Ten  Commandments  are"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The preface does not claim the form is complete or the only proper one; it expects various forms of worship within the New Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "Prayer  mould  be  confidered  as  perfecT:"
+    },
+    {
+     "line": 347,
+     "words": "Doubt,  be  a  Variety  of  Forms  of  Worfhip   ia"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is uncorrected, with long s read as f and many broken words; check wording against the page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "literal  Conftruction  ;  but  by  the  New  Heaven"
+    },
+    {
+     "line": 671,
+     "words": "the  Kingdom  of  Great-JBritain  only"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The preface says earlier editions had the congregation respond after each commandment. A General Conference of the New Church dropped this, keeping only one response after the tenth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 580,
+     "words": "the  former  Editions,"
+    },
+    {
+     "line": 589,
+     "words": "ed proper,  by  a  General  Conference  of  the  New"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The preface says the only conditions for baptism are the church's two essentials, which replace the creed in the baptism forms: one God in one person, Jesus Christ, and a life by the Ten Commandments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "the  only  Conditions  of  Ad"
+    },
+    {
+     "line": 354,
+     "words": "That  God  is  One  both"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "For who compiled the services and catechism: title page and preface, lines 243-750, and the close of the catechism, lines 5700-5749."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two essentials, and why not the old forms",
+   "ref": "Preface, opening",
+   "lines": [
+    302,
+    561
+   ],
+   "anchor": {
+    "line": 352,
+    "words": "But  then  in  all  thefe  Differences  the  two"
+   },
+   "speaker": "The preface, in a part that speaks for New Church members in London",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Two essentials: one God in one person, Jesus Christ, and life by the Ten Commandments. It rejects three persons, justification by faith alone, and the Son's blood appeasing the Father's wrath.",
+   "limit": "The New Church's own polemic. Its account of what other Christians believe is an opponent's view, not their own."
+  },
+  {
+   "id": "p2",
+   "label": "Which books are the Word, and how to baptise",
+   "ref": "Preface, middle",
+   "lines": [
+    592,
+    661
+   ],
+   "anchor": {
+    "line": 596,
+    "words": "be  genuine  Books  of  the  Word,  which  contain"
+   },
+   "speaker": "The preface",
+   "questions": [
+    "C5.S1a",
+    "C7.S1"
+   ],
+   "establishes": "Names as the Word only the books held to have an internal sense throughout, and calls the others useful. Baptism is by sprinkling or pouring, though immersion is not condemned; godparents are thought unnecessary.",
+   "limit": "This church's own ruling on canon and practice; it does not speak for other churches."
+  },
+  {
+   "id": "p3",
+   "label": "A defence of set forms of prayer",
+   "ref": "Preface, closing",
+   "lines": [
+    662,
+    746
+   ],
+   "anchor": {
+    "line": 727,
+    "words": "Hence  it  may  be  prefumed  that  extemporary"
+   },
+   "speaker": "The promoters of the American edition; they quote John Calvin",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Argues for a fixed form of public prayer from Calvin's letter and from the Bible, against the view that the Spirit's gift makes forms unnecessary.",
+   "limit": "An argument by the book's promoters. Its history of early prayer is their claim, and they give it as a presumption."
+  },
+  {
+   "id": "p4",
+   "label": "Morning service: opening, confession and prayers",
+   "ref": "Liturgy, morning service",
+   "lines": [
+    3390,
+    3999
+   ],
+   "anchor": {
+    "line": 3505,
+    "words": "confefs  our  manifold  Evils,  both  actual"
+   },
+   "speaker": "The service text: minister and people",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The service opens with Bible verses on the Second Advent. A confession to the Lord Jesus, the Lord's Prayer, Commandments, lessons, psalms, prayers (one for the President), this church's creed and a blessing follow.",
+   "limit": "A printed order. It does not show how any congregation actually worshipped."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism of infants",
+   "ref": "Form of baptism to infants",
+   "lines": [
+    4481,
+    4784
+   ],
+   "anchor": {
+    "line": 4604,
+    "words": "is  of  no  Avail;  ior  Baptifm  itfelf  neither"
+   },
+   "speaker": "The form read by the minister",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C13.S4"
+   ],
+   "establishes": "Infants may be baptised; guardian angels then watch over them. Baptism signifies entry and regeneration but itself gives neither faith nor salvation. Parents or friends affirm two beliefs.",
+   "limit": "A prescribed form of this church. Its teaching about guardian angels and spiritual association is its own doctrine."
+  },
+  {
+   "id": "p6",
+   "label": "The holy supper",
+   "ref": "Form of the holy supper",
+   "lines": [
+    5071,
+    5413
+   ],
+   "anchor": {
+    "line": 5078,
+    "words": "viour Jefus  Chrifi,  as  to  his  DIVINE"
+   },
+   "speaker": "The form read by the minister",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Communicants first acknowledge Jesus Christ as God and resolve to shun evils. Bread and wine stand for divine good and truth, and the Lord is said to be present in the sacrament.",
+   "limit": "This church's doctrine in liturgical form; it does not record who attended or how often."
+  },
+  {
+   "id": "p7",
+   "label": "The catechism",
+   "ref": "Catechism",
+   "lines": [
+    5428,
+    5749
+   ],
+   "anchor": {
+    "line": 5447,
+    "words": "Repeat  the  Articles  of  thy  Belief"
+   },
+   "speaker": "The catechism's questions and the learner's set answers",
+   "questions": [
+    "C2.S3",
+    "C3.S5",
+    "C3.S2",
+    "C3.S8",
+    "C5.S1a"
+   ],
+   "establishes": "A short statement of belief: one God as Jesus Christ; rising at once after death in a spiritual body; endless happiness or misery; the Second Advent as not in person; the books of the Word.",
+   "limit": "Answers set for learners to repeat. They state what was taught, not what each person believed."
+  }
+ ]
+}

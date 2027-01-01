@@ -1,0 +1,499 @@
+{
+ "schema_version": 1,
+ "work_key": "antiphonary-of-bangor-pt2-lat-warren1895/the-antiphonary-of-bangor-c-680-691-latin",
+ "file": "antiphonary-of-bangor-pt2-lat_warren1895.txt",
+ "title": "The Antiphonary of Bangor: a Latin service book from an Irish monastery",
+ "row_ids": [
+  "antiphonary-of-bangor-pt2-lat_warren1895--antiphonary-of-bangor"
+ ],
+ "work_lines": [
+  3256,
+  8016
+ ],
+ "in_brief": "A Latin book of canticles, hymns, set prayers and anthems tied to the Irish monastery of Bangor, though much of its content was shared more widely. Warren's 1895 edition dates the manuscript to 680-691; a 1905 note says eighth century. How the book was used is his reasoned proposal. The held scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Warren calls it partly a hymn book, partly a book of collects, partly an anthem book. He divides it into canticles and hymns, then mostly collects, then mainly anthems with mixed matter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "is partly a Hymnarium, partly a Collectarium, partly an Antiphonarium"
+    },
+    {
+     "line": 620,
+     "words": "This division contains Canticles and Hymns."
+    },
+    {
+     "line": 624,
+     "words": "consists almost exclusively of Collects"
+    },
+    {
+     "line": 627,
+     "words": "This division consists mainly of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Its contents are not all Bangor's own. Warren says nine-tenths of them, like the Te Deum and the Gloria, were not peculiar to one monastery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "in excelsis were not peculiar to a particular monastery"
+    },
+    {
+     "line": 664,
+     "words": "nine-tenths of the contents of the Bangor Antiphonary"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "A closing hymn praises the abbots of the founders' church of Bangor, and verses praise the rule of Bangor. Muratori, an earlier editor, places this Bangor in Ireland, in Ulster.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7940,
+     "words": "Benchorensi in optima"
+    },
+    {
+     "line": 7145,
+     "words": "Benchuir bona regula,"
+    },
+    {
+     "line": 43340,
+     "words": "Celebre autem olim fuit in Ultonia",
+     "file": "john-biclaro-leander-pl72-lat_migne1878.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The hymn on the abbots lists Cronan as fifteenth and asks the Lord to keep him, so it was evidently written while he was abbot.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 7997,
+     "words": "Ymnos canens. Quindecimus"
+    },
+    {
+     "line": 7999,
+     "words": "Conservet eum Dominus."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Warren's 1895 edition dates the manuscript to 680-691 and says the abbots' hymn decides it, arguing the case in Part I. A 1905 note to Adomnan calls it eighth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10232,
+     "words": "I Antiphonarium Benchorense [B] 680-91 Ambrosian Library, Milan."
+    },
+    {
+     "line": 15892,
+     "words": "which decides the date of the MS. as a. whole"
+    },
+    {
+     "line": 10017,
+     "words": "but its ancient Antiphonary of",
+     "file": "adomnan_life-of-saint-columba_huyshe1905.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The manuscript's title gives the hymn 'Hymnum dicat' to Hilary. Muratori doubted this; Warren says early witnesses to Hilary's hymn writing do not prove it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3523,
+     "words": "HYMNUS S. HILARII DE CHRISTO."
+    },
+    {
+     "line": 8205,
+     "words": "earliest authority for attributing its composition to St."
+    },
+    {
+     "line": 8213,
+     "words": "186.) Muratori is disinclined to believe that the Hymn"
+    },
+    {
+     "line": 8254,
+     "words": "These quotations in no wise prove that the Bangor"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Warren concludes it went with the psalter and lectionary in the divine office on Saturdays, Sundays and martyrs' feasts, more likely all year than only in Eastertide, after rejecting other explanations.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 702,
+     "words": "We believe that it is a companion volume to the Psalterium and Lectionarium"
+    },
+    {
+     "line": 750,
+     "words": "have come to the conclusion that the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Its contents address a monastic community: there are prayers for the abbot and the brothers, and verses praising the Bangor household.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6271,
+     "words": "[42.] PRO ABBATE."
+    },
+    {
+     "line": 6181,
+     "words": "ORATIO COMMUNIS FRATRUM."
+    },
+    {
+     "line": 7142,
+     "words": "[95.] VrRsicULI FAMILUE BENCHUIR."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The book speaks from inside the house: it calls Comgill our patron and abbot and calls on the merits of Bangor's abbots to wipe away sins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5309,
+     "words": "Nostri patroni fulgida"
+    },
+    {
+     "line": 5744,
+     "words": "Per merita et orationes sancti Comgilli"
+    },
+    {
+     "line": 8009,
+     "words": "Invocamus altissima,"
+    },
+    {
+     "line": 8011,
+     "words": "Nostra delere crimina,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The book is in Latin, with some Greek words; the hymn on Comgill, for one, opens with a Greek phrase inside its Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5343,
+     "words": "i. Audite pantes ta erga"
+    },
+    {
+     "line": 4530,
+     "words": "i. Sancti venite,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Warren finds its Bible text mixed, partly Vulgate and partly Old Latin, with some readings apparently found nowhere else.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2048,
+     "words": "These scriptural extracts exhibit a mixed text, partly Vulgate, partly Old-Latin, with the"
+    },
+    {
+     "line": 2049,
+     "words": "intermixture of readings apparently not found elsewhere."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Warren sees Gallican and Spanish influence in several features, and says the eucharistic anthems are themselves Hispano-Gallican.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1763,
+     "words": "(d) The Eucharistic anthems [109]-[115] show more than strong Hispano-Gallican"
+    },
+    {
+     "line": 1764,
+     "words": "influence and affinities. In fact they are Hispano-Gallican anthems. See notes."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Part II prints an emended text, with square brackets round words the manuscript now lacks, supplied from other sources. The held Migne volume 72 reprints Muratori's older text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3304,
+     "words": "facsimile, has been printed in Part I."
+    },
+    {
+     "line": 3312,
+     "words": "Words, or parts of words, within square brackets are"
+    },
+    {
+     "line": 43330,
+     "words": "MONASTERII BENCHORENSIS.",
+     "file": "john-biclaro-leander-pl72-lat_migne1878.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan is uncorrected. Hymns printed in two columns run together, as where stanzas about Patrick and about Comgill alternate line by line.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5302,
+     "words": "Agri evangelici, : [14.] Hvuuus Sawcri CowciLLI AsBarIS"
+    },
+    {
+     "line": 5324,
+     "words": "xxi. Xps [Ze. Christus] illum sibi elegit Trinitatis celsissimze,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Muratori thought the last abbot named was apparently still living, but had doubts. He warned that the surviving manuscript could be a copy made later from an older one.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43398,
+     "words": "Cronanum tunc etiam temporis in vivis fuisse",
+     "file": "john-biclaro-leander-pl72-lat_migne1878.txt"
+    },
+    {
+     "line": 43400,
+     "words": "vebemens oborta mihi dubitatio est",
+     "file": "john-biclaro-leander-pl72-lat_migne1878.txt"
+    },
+    {
+     "line": 43415,
+     "words": "cum exemplar in Ambrosiana asservatum",
+     "file": "john-biclaro-leander-pl72-lat_migne1878.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Muratori says the manuscript passed from the monastery library at Bobbio to the Ambrosian Library in Milan through Cardinal Borromeo. That Columbanus's disciples or nearest successors had brought it to Italy is his opinion.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 43364,
+     "words": "E Bobiensis autem coenobii Bibliotbeca",
+     "file": "john-biclaro-leander-pl72-lat_migne1878.txt"
+    },
+    {
+     "line": 43373,
+     "words": "discipulis, proximisve successoribus id",
+     "file": "john-biclaro-leander-pl72-lat_migne1878.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "Introduction, lines 600-700, and the text's titles and closing hymn, lines 3264-8016, for the name of the scribe or compiler."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Hymn sung while the priests take communion",
+   "ref": "Item [8]",
+   "lines": [
+    4526,
+    4602
+   ],
+   "anchor": {
+    "line": 4530,
+    "words": "i. Sancti venite,"
+   },
+   "speaker": "the hymn, calling worshippers to receive",
+   "questions": [
+    "C7.S2",
+    "C1.S3"
+   ],
+   "establishes": "The hymn calls worshippers to take Christ's body and drink the redeeming blood, and names the Lord sacrificed for all as both priest and victim.",
+   "limit": "A sung text of one community's book; it does not set out a theory of how Christ is present. In the scan its last stanzas fall under another hymn's page heading."
+  },
+  {
+   "id": "p2",
+   "label": "The Creed and the Lord's Prayer",
+   "ref": "Items [35]-[36]",
+   "lines": [
+    6088,
+    6133
+   ],
+   "anchor": {
+    "line": 6091,
+    "words": "Credo in Deum Patrem omnipotentem,"
+   },
+   "speaker": "the community reciting its creed",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "This creed confesses Father, Son and Spirit, the Spirit of one substance with them, and the resurrection of the flesh and eternal life.",
+   "limit": "One community's wording, which Warren finds largely unique; it shows what was recited, not how members understood it."
+  },
+  {
+   "id": "p3",
+   "label": "Collects reading the Red Sea and the furnace",
+   "ref": "Items [88]-[89]",
+   "lines": [
+    6999,
+    7016
+   ],
+   "anchor": {
+    "line": 7002,
+    "words": "Plebs Israel in figuram nostri liberatur in"
+   },
+   "speaker": "the community praying",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "The prayers take Israel's crossing as a figure and ask for freedom through baptism's grace; the three young men's rescue becomes a plea for deliverance from hell's fire.",
+   "limit": "Two short set prayers; they show how these canticles were prayed here, not a full teaching on scripture or baptism."
+  },
+  {
+   "id": "p4",
+   "label": "The common prayer of the brothers",
+   "ref": "Items [40]-[53]",
+   "lines": [
+    6181,
+    6478
+   ],
+   "anchor": {
+    "line": 6181,
+    "words": "ORATIO COMMUNIS FRATRUM."
+   },
+   "speaker": "the brothers praying together",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Set intercessions cover sins, the church, priests, the abbot, the brothers, peace of peoples and kings, blasphemers, the ungodly, travellers, almsgivers, the sick and captives.",
+   "limit": "Headings and short set prayers, some headings supplied by the editor; the scan is damaged. They show what was prayed, not what resulted."
+  },
+  {
+   "id": "p5",
+   "label": "Verses in praise of Bangor's way of life",
+   "ref": "Item [95]",
+   "lines": [
+    7142,
+    7212
+   ],
+   "anchor": {
+    "line": 7145,
+    "words": "Benchuir bona regula,"
+   },
+   "speaker": "a voice of the Bangor household",
+   "questions": [],
+   "establishes": "Bangor praises its rule as strict and holy, and pictures the house as a ship, a bride, a vine brought from Egypt and a city on a hill.",
+   "limit": "A community's praise of itself in poetry; it is not a description of daily routine or of how strictly the rule was kept."
+  },
+  {
+   "id": "p6",
+   "label": "Exorcism over a person held by the devil",
+   "ref": "Item [96]",
+   "lines": [
+    7214,
+    7239
+   ],
+   "anchor": {
+    "line": 7218,
+    "words": "Domine, sancte Pater, omnipotens sterne"
+   },
+   "speaker": "the person praying over the afflicted",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "The prayer asks God to expel the devil and paganism from a person, naming parts of the body one by one, with thoughts, words and deeds.",
+   "limit": "A single set formula. Warren finds similar forms in other books, one of them in a baptism service, and is unsure why it stands here. It does not show how often it was used."
+  },
+  {
+   "id": "p7",
+   "label": "Hymn of praise for Patrick",
+   "ref": "Item [13]",
+   "lines": [
+    5014,
+    5295
+   ],
+   "anchor": {
+    "line": 5020,
+    "words": "i. Audite omnes amantes"
+   },
+   "speaker": "the hymn, praising Patrick",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The hymn praises Patrick as sent by God like Paul, a foundation for the church like Peter, who teaches the nations and baptizes them.",
+   "limit": "A praise hymn, not a biography: Warren says it adds no facts about Patrick's life. He credits it to Sechnall. Its last stanzas lie beyond these lines, tangled with another hymn in the scan."
+  },
+  {
+   "id": "p8",
+   "label": "Hymn in memory of the abbots",
+   "ref": "Item [129]",
+   "lines": [
+    7935,
+    8016
+   ],
+   "anchor": {
+    "line": 7938,
+    "words": "i. Sancta sanctorum opera"
+   },
+   "speaker": "the hymn's singer, addressing brothers",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The hymn names fifteen abbots, from Comgill to Cronan, and calls on their merits, with Comgill, to blot out the singers' sins.",
+   "limit": "A liturgical memorial: it gives names in order with brief praise, not years of office or events."
+  }
+ ]
+}

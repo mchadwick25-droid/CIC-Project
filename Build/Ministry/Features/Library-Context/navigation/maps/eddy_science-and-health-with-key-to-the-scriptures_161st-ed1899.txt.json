@@ -1,0 +1,23 @@
+{"file":"eddy_science-and-health-with-key-to-the-scriptures_161st-ed1899.txt","sha256":"816a5cbe8f40b026a178f22b1ec36db900d3cb088132e99401ebca3fb7e2b7d7","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":215875,"covered":0.755,"families":{"chapter":{"n":17,"missing":0,"resets":0,"quality":1.0,"clean":0.76,"median_words":8811,"ok":true}},"contents_lines":[[84,160],[124,158],[21138,21159],[25831,25844],[26282,26291],[26305,26325],[26335,26358],[27403,27414],[27642,27676],[28701,28722],[28736,28762],[28801,28814],[29943,29948],[30076,30084],[30457,30464],[31293,31304],[31603,31608],[31772,31797],[32072,32087],[32260,32283]]},"sections":[
+["contents",1,"C O N T E N T S.",119,160,87,1,"e498261aca8d"],
+["preface",1,"PREFACE.",163,385,1573,1,"dc5664d5b556"],
+["chapter1",1,"CHAPTER I. / SCIENCE, THEOLOGY, MEDICINE.",388,2779,16174,0,"57b89d3ff002"],
+["chapter2",1,"CHAPTER II. / PHYSIOLOGY.",2782,4441,11112,0,"b1c60015f461"],
+["chapter3",1,"CHAPTER III. / FOOTSTEPS OF TRUTH.",4444,6676,15220,0,"b2faf6002ef3"],
+["chapter4",1,"CHAPTER IV. / CREATION.",6679,7191,3447,0,"5a86336084a3"],
+["chapter5",1,"CHAPTER y. / SCIENCE OF BEING.",7194,10246,21065,2,"72aa86d6402e"],
+["chapter6",1,"CHAPTER VI. / CHRISTIAN SCIENCE AND SPIRITUALISM.",10249,11549,8239,0,"e01a8b130d25"],
+["chapter7",1,"CHAPTER Yll. / MAKRIAGE.",11552,12144,3562,0,"add40d0a3cb7"],
+["chapter8",1,"CHAPTER VITI. / ANIMAL MAGNETISM.",12147,12436,1793,0,"ddcd7df909f6"],
+["chapter9",1,"CHAPTER IX. / SOME OBJECTIONS AXSWEKED.",12439,13312,5757,0,"0e0c8233c58e"],
+["chapter10",1,"CHAPTER X. / PRAYER.",13315,13978,4648,0,"1f410ffa3506"],
+["chapter11",1,"CHAPTER XI. / ATONEMENT AND EUCHARIST.",13981,15578,10966,0,"324f8d33cb77"],
+["chapter12",1,"CHAPTER XII. / CHRISTIAISr SCIENCE PRACTICE.",15581,18958,23577,0,"eeb404c19d6a"],
+["chapter13",1,"CHAPTER Xm. / TEACHING CHRISTIAN SCIENCE,",18961,19819,5993,0,"3e9e445e7e5f"],
+["chapter14",1,"CHAPTER XIV. / RECAPITULATION.",19822,21174,9383,0,"567ea58878df"],
+["chapter15",1,"CHAPTER XV. / GENESIS.",21177,23582,16168,0,"bd3941d684c7"],
+["chapter16",1,"CHAPTER XVI, / THE APOCALYPSE.",23585,24403,5987,0,"7b2a5d5e2c1c"],
+["chapter17",1,"CHAPTER XVII.",24406,24406,2,0,"14625953bff8"],
+["glossary",1,"GLOSSARY.",24408,25185,4556,1,"003bad1bdea0"],
+["index",1,"INDEX.",25188,35625,46356,5,"bf28da334d4c"]
+]}

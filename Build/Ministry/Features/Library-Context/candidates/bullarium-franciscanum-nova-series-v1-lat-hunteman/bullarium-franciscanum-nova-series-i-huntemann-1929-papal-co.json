@@ -1,0 +1,349 @@
+{
+ "schema_version": 1,
+ "work_key": "bullarium-franciscanum-nova-series-v1-lat-hunteman/bullarium-franciscanum-nova-series-i-huntemann-1929-papal-co",
+ "file": "bullarium-franciscanum_nova-series-v1-lat_huntemann1929.txt",
+ "title": "Bullarium Franciscanum, new series, volume I: papal letters to the Franciscan orders, 1431-1455 (Huntemann, 1929)",
+ "row_ids": [
+  "bullarium-franciscanum_nova-series-v1-lat_huntemann1929--bullarium-franciscanum-nova-series-i-huntemann-1929-papal",
+  "bullarium-franciscanum_nova-series-v1-lat_huntemann1929--bullarium-franciscanum-nova-series-i-huntemann-1929-papal-2"
+ ],
+ "work_lines": [
+  42,
+  151505
+ ],
+ "in_brief": "Latin letters of Popes Eugenius IV and Nicholas V about the Franciscan orders, 1431 to 1455, edited in 1929. They record grants, appointments, inquisitions and laws. They speak for the papacy, and some minor items are only summarised.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A collection of papal constitutions, letters and diplomas concerning the three orders of Saint Francis, arranged as numbered entries, some printed in full and some only summarised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "CONSTITUTIONES EPISTOLAS DIPLOMATA"
+    },
+    {
+     "line": 227,
+     "words": "nonnisi brevem epitomen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Collected and edited by Ulricus Huntemann, a Friar Minor, and printed at Quaracchi near Florence in 1929 as the first volume of a new series.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "COLLEGIT ET EDIDIT"
+    },
+    {
+     "line": 3,
+     "words": "Ad Claras Aquas (Quaracchi) prope Florentiam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume holds only letters of Popes Eugenius IV and Nicholas V, covering the years 1431 to 1455.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "Duorum tantum Romanorum Pontificum, Eugenii IV et Nicolai V"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The letters are issued in the popes' names; some entries also quote in full letters of others, such as a minister general appointing a vicar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34628,
+     "words": "385. Confirmat litteras Guillelmi de Casali, ministri"
+    },
+    {
+     "line": 56695,
+     "words": "705. Confirmat litteras ministri generalis O. F. M.,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Huntemann says most texts come from the Vatican archive, where he also rechecked Wadding's copies, and that the set cannot be complete because some registers are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "Bullae et Brevia hoc volumine contenta maxima ex parte e Tabulariis"
+    },
+    {
+     "line": 174,
+     "words": "Cum vero non omnia, quae olim adfuerunt, registrorum volumina"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "It continues the Bullarium Franciscanum, whose seventh volume Conrad Eubel edited in 1904. It also draws on Wadding's earlier collections and on documents already printed elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "septimum, volumen Bullarii"
+    },
+    {
+     "line": 160,
+     "words": "Waddingus collegerat, denuo cum registris Vaticanis contuli"
+    },
+    {
+     "line": 177,
+     "words": "alia quoque, quae ex ipsis documentis originalibus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Where a minor letter is only summarised, the editor omits the address and names the recipient first, in the dative. Fuller entries can print the address: a friar, a bishop, all the faithful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "Ibi enim destinatarii"
+    },
+    {
+     "line": 14795,
+     "words": "Dilecto filio Iohanni de Capistrano"
+    },
+    {
+     "line": 15604,
+     "words": "Universis christifidelibus praesentes litteras"
+    },
+    {
+     "line": 20500,
+     "words": "Venerabili fratri episcopo Libarien."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Some letters answer a petition, which they recite before granting, confirming or ordering an inquiry. Others say the pope acts on his own initiative.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15552,
+     "words": "ciae et Agnetis Nobis fuit humiliter"
+    },
+    {
+     "line": 11293,
+     "words": "nobis fuit humiliter supplicatum efc. Nos igitur"
+    },
+    {
+     "line": 34765,
+     "words": "motu proprio, non ad ipsius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is the voice of the papal chancery on Franciscan affairs; the editor's preface presents Eugenius as turning to separate Observants from Conventuals after unity failed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "ventuales et Observantes inducere decrevit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The documents and the editor's apparatus are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "Anno 1905 cl. mem. Reverendissimus P. Dionysius Schuler"
+    },
+    {
+     "line": 34628,
+     "words": "385. Confirmat litteras Guillelmi de Casali"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor cut repeated set phrases, marked by three dots or etc., and summarised minor documents, so a shortened entry is not the full letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "Formulae stabiles, in rebus eiusdem argumenti semper"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Huntemann warns that the Vatican registers were renumbered while the book was in press; his references follow the older numbering.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "volumina Registrorum Archivi Vaticani novam numerationem acceperunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, lines 123-240; each letter carries its own place of issue, so no single place was sought"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "An indulgence for visitors who help keep a church",
+   "ref": "No. 73 (1432)",
+   "lines": [
+    15597,
+    15648
+   ],
+   "anchor": {
+    "line": 15607,
+    "words": "Dum praecelsa efc. Cupientes igitur"
+   },
+   "speaker": "Eugenius IV",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Penitent and confessed visitors to a Franciscan church on set feasts, who help maintain it, receive stated years or days off the penances laid on them; the grant lasts twenty years.",
+   "limit": "One routine grant to one church; it shows the form of an indulgence, not teaching about it."
+  },
+  {
+   "id": "p2",
+   "label": "Capistrano given powers against the Fraticelli",
+   "ref": "No. 63 (1432)",
+   "lines": [
+    14787,
+    14903
+   ],
+   "anchor": {
+    "line": 14803,
+    "words": "corum nefanda, quae fraticelli"
+   },
+   "speaker": "Eugenius IV, to John of Capistrano",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "The pope empowers Capistrano to seek out, imprison and punish a group called Fraticelli 'de la opinione', calling in lay power if needed, and to receive those who abjure.",
+   "limit": "The pope's account of opponents, whom he calls deceivers of simple souls; they do not speak here. It grants powers and does not show their use."
+  },
+  {
+   "id": "p3",
+   "label": "An inquisitor over Christians and Jews in Provence, Dauphiné and nearby dioceses",
+   "ref": "No. 155 (1435)",
+   "lines": [
+    20520,
+    20682
+   ],
+   "anchor": {
+    "line": 20567,
+    "words": "fidi iudaei, infra eosdem terminos constituti"
+   },
+   "speaker": "Eugenius IV, reciting Alexander V and Martin V",
+   "questions": [
+    "C11.S1",
+    "C13.S6",
+    "C9.S5",
+    "C10.S5"
+   ],
+   "establishes": "A Franciscan's commission as inquisitor is renewed. The charges recited include sorcery, invoking demons, drawing converts back to Judaism, errors from the Talmud, and saying usury is no sin.",
+   "limit": "Accusations recited by the authority prosecuting them; they are not evidence of what the accused did."
+  },
+  {
+   "id": "p4",
+   "label": "Bernardino of Siena confirmed as vicar of the Observants",
+   "ref": "No. 385 (1438)",
+   "lines": [
+    34628,
+    34780
+   ],
+   "anchor": {
+    "line": 34628,
+    "words": "385. Confirmat litteras Guillelmi de Casali"
+   },
+   "speaker": "Eugenius IV, quoting minister general Guillelmus de Casali",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The pope confirms the minister general's appointment of Bernardino over the Observant houses of Italy, with power to visit, correct, remove and replace superiors.",
+   "limit": "One appointment inside one order; the long quoted letter is the minister general's, not the pope's."
+  },
+  {
+   "id": "p5",
+   "label": "Separate vicars general for the Observants",
+   "ref": "No. 705 (1443)",
+   "lines": [
+    56695,
+    57031
+   ],
+   "anchor": {
+    "line": 56695,
+    "words": "705. Confirmat litteras ministri generalis"
+   },
+   "speaker": "Eugenius IV, quoting minister general Antonius de Rusconibus",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The minister general appointed two Observant vicars general: Capistrano on the Italian side of the mountains, John de Mauberto beyond. The pope here confirms Capistrano, until the next general chapter; a note reports Mauberto's bull.",
+   "limit": "Official record of a structural split; it does not show how friars on either side received it."
+  },
+  {
+   "id": "p6",
+   "label": "Laws restricting Jews and Saracens in Italy",
+   "ref": "No. 1072 (1447)",
+   "lines": [
+    85929,
+    86205
+   ],
+   "anchor": {
+    "line": 85963,
+    "words": "praedecessoribus Nostris de iudaeis et Saracenis"
+   },
+   "speaker": "Nicholas V",
+   "questions": [
+    "C11.S1",
+    "C11.S4",
+    "C9.S5"
+   ],
+   "establishes": "Nicholas forbids Christians to eat, live or bathe with Jews and Saracens or take medicine from them, bars them from public office, requires marked dress, and names Capistrano to enforce it.",
+   "limit": "Hostile law in the pope's own words about Italy; it shows what was ordered, not how far it was obeyed."
+  }
+ ]
+}

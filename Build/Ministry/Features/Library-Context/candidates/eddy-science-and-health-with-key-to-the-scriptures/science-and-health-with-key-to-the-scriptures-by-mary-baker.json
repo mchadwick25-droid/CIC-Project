@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "eddy-science-and-health-with-key-to-the-scriptures/science-and-health-with-key-to-the-scriptures-by-mary-baker",
+ "file": "eddy_science-and-health-with-key-to-the-scriptures_161st-ed1899.txt",
+ "title": "Science and Health with Key to the Scriptures, by Mary Baker Eddy (161st edition, 1899)",
+ "row_ids": [
+  "eddy_science-and-health-with-key-to-the-scriptures_161st-ed1899--science-and-health-with-key-to-the-scriptures-by-mary-baker"
+ ],
+ "work_lines": [
+  163,
+  25186
+ ],
+ "in_brief": "Mary Baker Eddy's statement of Christian Science, in its 161st edition of 1899. It teaches that God is Mind and All, that matter, sickness and death are unreal, and that this understanding heals. It includes her spiritual readings of Genesis, Revelation and Bible words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is by Mary Baker G. Eddy, named on the title page as President of the Massachusetts Metaphysical College; the preface is signed with her name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55,
+     "words": "MARY  BAKER  G.   EDDY,"
+    },
+    {
+     "line": 378,
+     "words": "MARY  BAKER   G.   EDDY."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This copy is the one hundred and sixty-first edition, published in Boston by Joseph Armstrong in 1899.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "ONE  HUNDRED  AND  SIXTY-FIRST  EDITION."
+    },
+    {
+     "line": 64,
+     "words": "PUBLISHED   BY  JOSEPH  ARMSTRONG"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface says the first edition appeared in 1875 and tells of a revision in 1891. This copy is dated 1899.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "The  first  edition  of  Science  and  Health  was  published"
+    },
+    {
+     "line": 370,
+     "words": "of  the  revision  in  1891  of  Science  and  Health."
+    },
+    {
+     "line": 64,
+     "words": "PUBLISHED   BY  JOSEPH  ARMSTRONG"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Eddy says she discovered what she named Christian Science in 1866, and that the Bible was her sole teacher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "I  discovered  the  Science  of  "
+    },
+    {
+     "line": 230,
+     "words": "Bible  was  her  sole  teacher"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The Recapitulation chapter, Eddy says, comes from the first edition of her class-book, copyrighted in 1870, and condenses that treatise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19829,
+     "words": "chapter  is  from  the  first  edition  of  the  author's"
+    },
+    {
+     "line": 19830,
+     "words": "class-book,  copyrighted  in  1870."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface commends the book to honest seekers for Truth; the Recapitulation is called important to learners.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 375,
+     "words": "these  pages  to  honest  seekers  for  Truth"
+    },
+    {
+     "line": 19831,
+     "words": "and  important  to  learners."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a teaching book in chapters, with a question-and-answer Recapitulation and a Key to the Scriptures covering Genesis, the Apocalypse and a glossary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "KEY   TO   THE   SCRIPTURES."
+    },
+    {
+     "line": 158,
+     "words": "XVII.     Glossary"
+    },
+    {
+     "line": 19837,
+     "words": "Questions  and  Answers."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Eddy presents her system as divine revelation proved by healing, and calls most other books on mental healing incorrect and filled with plagiarisms from hers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 282,
+     "words": "and  filled  with  plagiarisms  from  Science  and  Health."
+    },
+    {
+     "line": 407,
+     "words": "reception  of  affinal  revelation"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Its core claim is that Spirit is real and matter unreal: there is no life, truth, intelligence or substance in matter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19945,
+     "words": "There  is  no  life,  truth,  intelligence,  or"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The preface sends readers to her Retrospection and Introspection for a biographical sketch of the experiences that led to the discovery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "In  the  author's  work,  \"  Retrospection  and"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is in English. Its glossary gives what Eddy calls the spiritual sense of Bible words, which she holds is also their original meaning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24420,
+     "words": "giving  their  spiritual  sense,  which  is  also  their  original"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Claims that the system heals, including thousands of authenticated cases, are the author's own testimony; this book's assertion of them is not independent evidence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "By  thousands  of  well-authenticated"
+    },
+    {
+     "line": 17290,
+     "words": "already  in  her  possession  well-authenticated  records"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Eddy calls the Bible her only textbook and reads it spiritually; for the Lord's Prayer she prints her own spiritual interpretation beside its lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 528,
+     "words": "the  Bible  was  my  only  textbook."
+    },
+    {
+     "line": 13944,
+     "words": "interpretation  of  the  Lord's  Prayer"
+    },
+    {
+     "line": 13948,
+     "words": "Our  Father  and  Mother  God,  all-harmonious,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan has misread letters and margin headings run into the text; check wording against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "Bible  was  her  sole  teacher  ;  but  these  comnositions  were"
+    },
+    {
+     "line": 530,
+     "words": "foundations.  ^jj^^j .  ^,j^  afterwards  the  Truth"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The preface says her first pamphlet, copyrighted in 1870, was not printed until 1876, though copies circulated among friends from 1867 to 1875.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 258,
+     "words": "Her  first  pamphlet  on  Christian  Science  was"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Eddy holds that council votes on what counts as Holy Writ, mistakes in ancient versions and many variant readings show a material sense darkening the Bible to some extent, without wholly hiding its Science.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1757,
+     "words": "the  manifest  mistakes  in  the  ancient  versions"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "preface (lines 163-378): searched for a date of the preface itself."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Eddy's account of her discovery",
+   "ref": "Chapter I, opening",
+   "lines": [
+    398,
+    520
+   ],
+   "anchor": {
+    "line": 404,
+    "words": "I  discovered  the  Science  of  "
+   },
+   "speaker": "Mary Baker Eddy",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Eddy says she discovered Christian Science in 1866, that she learned its truths when apparently near death, and that she then searched the Scriptures for three years to find its rule.",
+   "limit": "Her own retrospective account, written as the founder's claim. It is not independent evidence of the events."
+  },
+  {
+   "id": "p2",
+   "label": "What is God, and the scientific statement of being",
+   "ref": "Recapitulation, pages 461-465",
+   "lines": [
+    19835,
+    19985
+   ],
+   "anchor": {
+    "line": 19839,
+    "words": "Question.  —  What  is  God  ?"
+   },
+   "speaker": "Mary Baker Eddy, in question and answer",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "God is divine Principle, Mind, Spirit, Soul, Life, Truth and Love, one and not many; all is infinite Mind, and matter is mortal error.",
+   "limit": "A compact statement for learners of her teaching; the questions are her own teaching device."
+  },
+  {
+   "id": "p3",
+   "label": "What prayer is for",
+   "ref": "Chapter X, Prayer, opening",
+   "lines": [
+    13315,
+    13450
+   ],
+   "anchor": {
+    "line": 13330,
+    "words": "Desire  is  prayer"
+   },
+   "speaker": "Mary Baker Eddy",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Eddy calls desire prayer, says praise does not move God to do more than he has done, and says pleading with God as with a human being hinders spiritual growth.",
+   "limit": "Her teaching on petition. The same passage says what people most need is the prayer of fervent desire for growth in grace, shown in patience, meekness and good deeds.",
+   "read_with": "The Lord's Prayer with her interpretation, lines 13912-13975."
+  },
+  {
+   "id": "p4",
+   "label": "Atonement reconciles man to God",
+   "ref": "Chapter XI, opening",
+   "lines": [
+    13983,
+    14070
+   ],
+   "anchor": {
+    "line": 14006,
+    "words": "The  atonement  of  Christ  reconciles  man  to  God"
+   },
+   "speaker": "Mary Baker Eddy",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Atonement is man's unity with God; Jesus showed the way but did not relieve people of their responsibility, and it was not to propitiate God.",
+   "limit": "Eddy's doctrine, set against other accounts of atonement. It is not a general Christian view."
+  },
+  {
+   "id": "p5",
+   "label": "The bread and cup read spiritually",
+   "ref": "Chapter XI, on the Eucharist",
+   "lines": [
+    14596,
+    14692
+   ],
+   "anchor": {
+    "line": 14617,
+    "words": "The  true  sense  is  spiritually"
+   },
+   "speaker": "Mary Baker Eddy",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Eddy says the sacrament's true sense is lost if confined to bread and wine, that the last supper closed Jesus' concessions to ritual, and that where Truth has come no commemoration is needed.",
+   "limit": "Her interpretation of the Gospel accounts, not a record of what Christian Science services did."
+  },
+  {
+   "id": "p6",
+   "label": "The tenets of Christian Science",
+   "ref": "Recapitulation, pages 492-493",
+   "lines": [
+    21125,
+    21170
+   ],
+   "anchor": {
+    "line": 21138,
+    "words": "we  take  the  Scriptures"
+   },
+   "speaker": "Mary Baker Eddy",
+   "questions": [
+    "C5.S1e",
+    "C3.S2"
+   ],
+   "establishes": "Six points: Scripture as guide; one God, His Son and the Holy Ghost; forgiveness in destroying sin; atonement showing man's unity with God; salvation as Truth's power over error; a promise to watch and pray.",
+   "limit": "Eddy says adherents have no creed of doctrinal beliefs, and calls these a brief exposition of important points."
+  },
+  {
+   "id": "p7",
+   "label": "Medicine, surgery and mental healing",
+   "ref": "Chapter XII, Christian Science Practice, pages 400-401",
+   "lines": [
+    17258,
+    17305
+   ],
+   "anchor": {
+    "line": 17278,
+    "words": "Until  the  advancing  age  admits  the  efficacy"
+   },
+   "speaker": "Mary Baker Eddy",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "Eddy says medicine works only through the mind, yet for now advises leaving broken bones and dislocations to a surgeon.",
+   "limit": "Teaching to practitioners in 1899. Her claims of cures are her own; never present them as medical guidance."
+  },
+  {
+   "id": "p8",
+   "label": "Glossary: Death, Devil, Heaven, Hell",
+   "ref": "Glossary",
+   "lines": [
+    24600,
+    24760
+   ],
+   "anchor": {
+    "line": 24752,
+    "words": "Hell.  Mortal  belief"
+   },
+   "speaker": "Mary Baker Eddy",
+   "questions": [
+    "C3.S1",
+    "C3.S6",
+    "C13.S1"
+   ],
+   "establishes": "Death is defined as an illusion, the devil as evil, a lie and error, heaven as harmony and Spirit's reign, and hell as mortal belief and self-imposed agony.",
+   "limit": "Short definitions giving her spiritual sense; they are not argued in the glossary itself."
+  }
+ ]
+}

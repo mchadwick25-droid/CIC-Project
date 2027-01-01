@@ -1,0 +1,387 @@
+{
+ "schema_version": 1,
+ "work_key": "mccarter-dutch-reformed-church-in-south-africa-186/mccarter-the-dutch-reformed-church-in-south-africa-1869",
+ "file": "mccarter_dutch-reformed-church-in-south-africa_1869.txt",
+ "title": "The Dutch Reformed Church in South Africa: an historical sketch",
+ "row_ids": [
+  "mccarter_dutch-reformed-church-in-south-africa_1869--mccarter-dutch-reformed-church-in-south-africa"
+ ],
+ "work_lines": [
+  46,
+  5007
+ ],
+ "in_brief": "A minister in Natal writes a short history of the Dutch Reformed Church in South Africa for British readers. It covers Dutch rule, British rule, court quarrels, daughter churches and present life. He defends the Boers and uses contemptuous language about some Africans.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Rev. John M'Carter of Ladysmith, Natal. His preface draws on several years of pastoral work among the South African Dutch colonists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "REV.  JOHN  M'CARTER"
+    },
+    {
+     "line": 87,
+     "words": "personal  knowledge  acquired  during  several"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book was published in 1869 and reports government school figures for 1867, so its account of the present reaches the late 1860s.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1869 (title page)"
+    },
+    {
+     "line": 1653,
+     "words": "The  Government  Blue  Book  for  1867"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The title page places the author at Ladysmith, and near the end he calls Natal the district he knows best.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "LADI  SMITH,"
+    },
+    {
+     "line": 4964,
+     "words": "personally  best  acquainted,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He writes for readers in Britain, where he says these Presbyterian congregations are little known and largely ignored.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "little  is  known  in  Britain."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says reports of the Boers come mostly from travellers and missionaries, often unfavourably, and that the favourable side of their case should also be heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "The  knowledge  possessed  by  the  English"
+    },
+    {
+     "line": 80,
+     "words": "redeeming  and  favourable  features  of  their"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a short historical sketch in seven chapters, from Dutch rule and British conquest through church growth, court disputes and daughter churches to present conditions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "writer  of  the  following  sketch  finds"
+    },
+    {
+     "line": 122,
+     "words": "The  Period  of  the  Dutch  Rule."
+    },
+    {
+     "line": 4381,
+     "words": "PRESENT  CONDITION  PROSPECTS."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a sympathiser and believer: he reads events as God's providence, prefers Protestant to Catholic colonisation, and defends the church against civil judges.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 311,
+     "words": "It  has  proved  a  merciful  providence"
+    },
+    {
+     "line": 2627,
+     "words": "Surely  every  right-thinking  man  must  feel"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "His descriptions of African peoples use contemptuous language, such as calling a group of Hottentots the lowest and laziest of their race. These are his judgements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 292,
+     "words": "lowest  and  laziest  of  their"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He names books he used, among them Cloete's lectures on the farmers' emigration, Hall's geography, Faure's address and Borcherds's memoirs, besides his own knowledge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "Five  Lectures  on  the  Emigration"
+    },
+    {
+     "line": 113,
+     "words": "Borcherd's  Memoirs"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For the two court cases he acknowledges much debt to a printed statement of the dispute between Rev. T. F. Burgers and the Synodical Commission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1715,
+     "words": "indebtedness  to"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is in English. It reports that the church's recognised language is Dutch, though English services were by then being added in some congregations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1602,
+     "words": "The  recognised  language  of  the  church"
+    },
+    {
+     "line": 1616,
+     "words": "Since  1862  a"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The 1869 edition was published at Edinburgh, London and Cape Town. An appendix prints the Church Ordinance, a legal document and not McCarter's own writing.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Edinburgh: W. & C. Inglis; London: J. Nisbet and Co.; Capetown: N. H. Marais"
+    },
+    {
+     "line": 9,
+     "words": "which is not the author's voice"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scanned text has some wrong figures and words: it gives 1295 for the English fleet's arrival, where the author elsewhere says 1795. Check dates.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1007,
+     "words": "On  the  11th  of  June  1295"
+    },
+    {
+     "line": 574,
+     "words": "English  first  came,  in  1795."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The author himself regrets his limited knowledge of the subject and says he used the books he had at hand, besides what he learned in his pastoral work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "cause  to  regret  his  limited  knowledge"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The court disputes were unfinished when he wrote. The civil courts had found for both ministers; he says the Darling matter still stood unresolved in January 1869.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2073,
+     "words": "Court, reinstating him in all his functions as"
+    },
+    {
+     "line": 2095,
+     "words": "still remains, Jan. 1869."
+    },
+    {
+     "line": 2509,
+     "words": "below ought to be affirmed, and the appeal"
+    },
+    {
+     "line": 2562,
+     "words": "illegally deprived of his seat"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Slaves, baptism and family worship under Dutch rule",
+   "ref": "Chapter I",
+   "lines": [
+    641,
+    680
+   ],
+   "anchor": {
+    "line": 665,
+    "words": "he  was  ipso  facto  free."
+   },
+   "speaker": "McCarter, partly citing church books and a government rule",
+   "questions": [
+    "C8.S3",
+    "C7.S1"
+   ],
+   "establishes": "He reports baptisms of slave children, a church for state-owned slaves, a 1683 rule freeing slaves received into the church, and some owners' family worship.",
+   "limit": "His judgement that slavery here was peculiarly mild comes with no voice from the enslaved. A rule passed does not show how far it was obeyed."
+  },
+  {
+   "id": "p2",
+   "label": "George Schmidt's mission and Magdalena's New Testament",
+   "ref": "Chapter I",
+   "lines": [
+    696,
+    801
+   ],
+   "anchor": {
+    "line": 760,
+    "words": "Magdalena  read  to  them  out  of  a  New"
+   },
+   "speaker": "McCarter, quoting Schmidt's letters",
+   "questions": [
+    "C5.S6a"
+   ],
+   "establishes": "Schmidt, a Moravian, baptised converts among those McCarter calls Hottentots until the governor stopped him; one, Magdalena, afterwards read her New Testament to others.",
+   "limit": "Told from the missionary side, long after the events. Magdalena's few words reach us through others. It concerns a Moravian mission, not the Dutch Reformed Church."
+  },
+  {
+   "id": "p3",
+   "label": "A church held under government control",
+   "ref": "Chapter I",
+   "lines": [
+    803,
+    898
+   ],
+   "anchor": {
+    "line": 830,
+    "words": "All  letters  addressed  by  the  Governor"
+   },
+   "speaker": "McCarter, quoting government instructions of 1811",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Government chose half the session and sent a commissioner to church meetings, a practice continued under British rule. A church body begun in 1746 was suppressed at Amsterdam's urging; ministers were too few.",
+   "limit": "His verdict that ministers were more company chaplains than a church's ministers is a later churchman's, though he also praises some of them."
+  },
+  {
+   "id": "p4",
+   "label": "A minister deposed for disputing the Catechism",
+   "ref": "Chapter IV, case of Darling",
+   "lines": [
+    1701,
+    1858
+   ],
+   "anchor": {
+    "line": 1778,
+    "words": "that  he  had  no  intention  to  retract"
+   },
+   "speaker": "McCarter, quoting the synod record and court pleadings",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "After Kotze denied that ministers were bound by the Catechism and refused to retract, the synod suspended him; he went to the Supreme Court and was then deposed.",
+   "limit": "McCarter sides with the church against Kotze and the judges. The passage gives the start of the case; later pages report that the civil court found for Kotze."
+  },
+  {
+   "id": "p5",
+   "label": "Quarterly communion on the open veld",
+   "ref": "Chapter VII",
+   "lines": [
+    4419,
+    4486
+   ],
+   "anchor": {
+    "line": 4424,
+    "words": "Only  at  the  quarterly  communions"
+   },
+   "speaker": "McCarter, describing ministry in country districts",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Families came by ox-wagon, some by Friday and most by early Saturday, and camped until Monday for prayer, preaching, catechising of children and communion, since many lived far apart.",
+   "limit": "A minister's picture of scattered country parishes in his own day. It does not describe every district, and he counts few people on ordinary Sundays."
+  },
+  {
+   "id": "p6",
+   "label": "Answering the charge of ill-treating African peoples",
+   "ref": "Chapter VII",
+   "lines": [
+    4773,
+    4851
+   ],
+   "anchor": {
+    "line": 4778,
+    "words": "that  the  charge  is  true"
+   },
+   "speaker": "McCarter, defending the Dutch colonists",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He admits the charge is painfully true in part, traces it to slavery and to lawless frontier areas, and says missionaries have sometimes overstated it.",
+   "limit": "An advocate's defence by a friend of the accused. No African speaks here, and his limits on who is guilty are asserted, not demonstrated."
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-founders-of-the-new-devotion-arthur1905/the-founders-of-the-new-devotion-being-the-lives-of-gerard-g",
+ "file": "kempis_founders-of-the-new-devotion_arthur1905.txt",
+ "title": "The Founders of the New Devotion: lives of Gerard Groote, Florentius and their followers",
+ "row_ids": [
+  "kempis_founders-of-the-new-devotion_arthur1905--the-founders-of-the-new-devotion-being-the-lives-of-gerard"
+ ],
+ "work_lines": [
+  26,
+  13225
+ ],
+ "in_brief": "Thomas a Kempis's lives of Gerard Groote, Florentius and their followers, in J. P. Arthur's 1905 English. The author knew Florentius's house from his youth but never saw Gerard. He writes to edify, from inside the movement. The held scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Short lives of Gerard Groote, of Florentius and of Florentius's followers, told as examples of holy living and including visions and wonders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2081,
+     "words": "certain  examples  of  holy  couversation,  drawn  from"
+    },
+    {
+     "line": 311,
+     "words": "by  a  Vision  of  Angels"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Thomas a Kempis wrote the Lives; J. P. Arthur translated them. Arthur says there is no doubt that they are rightly attributed to Thomas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "THOMAS  A  KEMPIS"
+    },
+    {
+     "line": 46,
+     "words": "TRANSLATED  INTO  ENGLISH  BY  J.  P.  ARTHUR"
+    },
+    {
+     "line": 1518,
+     "words": "there  is  no  doubt  as  to  the  authenticity  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The author says he did not see Gerard himself, but often heard of his deeds from men who had been Gerard's disciples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2086,
+     "words": "Though  I  did  not  see  Gerard  in  the  flesh"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The author studied at Deventer as a youth; Florentius took him in, placed him in the school and gave him books. He served at Florentius's table.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8990,
+     "words": "When  I  had  come  to  study  in  Deventer"
+    },
+    {
+     "line": 9011,
+     "words": "gave  me  the  books  which  he  thought  I  needed"
+    },
+    {
+     "line": 6506,
+     "words": "I  myself,  unworthy  as  I  am"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Arthur concludes the Lives were written after 1440, when the author was over sixty. Hirsche gave 1430 as the latest date in them; Arthur's text gives 1439.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1645,
+     "words": "later  than  1440  and  that  the  author  was  upwards"
+    },
+    {
+     "line": 1636,
+     "words": "states  that  1430  is  the  last  date  that  occurs"
+    },
+    {
+     "line": 1639,
+     "words": "adopted  gives  1439  as  the  last  year  of  Henry"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The author says a much loved brother pressed him to write, and that he hoped to stir that brother and others to devotion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2057,
+     "words": "will  try,  my  most  beloved  brother"
+    },
+    {
+     "line": 2083,
+     "words": "hoping  thereby  to  stir  up  thy  devotion"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Lives are set out as talk between an elder Brother and a novice; Arthur judges they were meant to instruct newcomers to the Brotherhood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1541,
+     "words": "are  written  in  the  form  of  a"
+    },
+    {
+     "line": 1544,
+     "words": "those  who  should  join  the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author speaks as one trained in this circle, and says he sets out its members' holy lives to stir up devotion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2083,
+     "words": "hoping  thereby  to  stir  up  thy  devotion"
+    },
+    {
+     "line": 9011,
+     "words": "gave  me  the  books  which  he  thought  I  needed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The 1905 translation is framed from a Catholic standpoint: a bishop commends it, and Arthur argues the Brothers never departed from loyalty to Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "The  translation  has  been  very  carefully  revised  by"
+    },
+    {
+     "line": 1359,
+     "words": "submitto,\"  and  his  followers  never  departed  from"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Arthur's 1905 English follows Sommalius's Latin text of 1600, and leaves out the life of the virgin Lydewig that is appended there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1415,
+     "words": "translation  is  that  of  Somalius"
+    },
+    {
+     "line": 1609,
+     "words": "is  not  included  in  the  present  translation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The Lives were written in Latin and are read here in Arthur's English, which he says does not claim to be savagely literal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "savagely  literal"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Arthur says Thomas's own manuscripts of the eleven Brethren's lives have disappeared. Sommalius omitted some lives as too badly preserved; Arthur is unsure those were by Thomas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1615,
+     "words": "the  chronicles  of  Mount  St.  Agnes  have"
+    },
+    {
+     "line": 1421,
+     "words": "certain  lives,  because  the  manuscripts"
+    },
+    {
+     "line": 1424,
+     "words": "these  omitted  lives  were  really  by  Thomas  a"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The final chapter of Gerard's Life is taken from Gerard's own unfinished notes, Arthur says, so it is not all the author's narrative.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1575,
+     "words": "himself,  which  notes  were  left  in  a  fragmentary"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held scan is uncorrected, and several introduction pages appear in it more than once.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Body text unaltered including its own OCR errors"
+    },
+    {
+     "line": 1635,
+     "words": "cannot  be  determined  with  certainty.  Hirsche"
+    },
+    {
+     "line": 1711,
+     "words": "cannot  be  determined  with  certainty.  Hirsche"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Arthur gives the earliest printed edition as one from Nuremberg, 1492 to 1494. He says it holds no lives beyond those Sommalius gives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1425,
+     "words": "The earliest printed edition is that pub"
+    },
+    {
+     "line": 1428,
+     "words": "this edition con"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Arthur notes that Bible passages in the Lives are taken out of their context and given a meaning other than their first one, a mystical reading then thought legitimate.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1561,
+     "words": "use of quotations from the Bible is somewhat"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Lives were written: title pages and Arthur's preface and introduction, lines 20-2040"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the author knew what he tells",
+   "ref": "Life of Gerard, preface",
+   "lines": [
+    2046,
+    2094
+   ],
+   "anchor": {
+    "line": 2086,
+    "words": "Though  I  did  not  see  Gerard"
+   },
+   "speaker": "The author, to a brother",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He did not see Gerard, and says he did not invent these things but had them from trusted men and women.",
+   "limit": "His own claim about his sources, made in a work written to edify."
+  },
+  {
+   "id": "p2",
+   "label": "Communities that lived by their own work",
+   "ref": "Life of Gerard, ch. 15",
+   "lines": [
+    3726,
+    3878
+   ],
+   "anchor": {
+    "line": 3822,
+    "words": "live  in  common  under  the  discipline"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C6.S9",
+    "C10.S7"
+   ],
+   "establishes": "Preaching drew many; Gerard had those who lived together earn by their hands, live in common as far as possible under Church discipline, and not beg without clear need.",
+   "limit": "A later, admiring account of the founder by a member of the movement."
+  },
+  {
+   "id": "p3",
+   "label": "Copyists, common purse and daily prayer at Deventer",
+   "ref": "Lives of the Followers, John Gronde, ch. 1",
+   "lines": [
+    8956,
+    9098
+   ],
+   "anchor": {
+    "line": 9053,
+    "words": "in  God  brought  every  man  what  was  his  own"
+   },
+   "speaker": "The author, partly from his own memory",
+   "questions": [
+    "C10.S3",
+    "C12.S1"
+   ],
+   "establishes": "Clerks under Florentius pooled what they had, copied books at home, went to Matins and Mass, and obeyed their Rector.",
+   "limit": "The author's memory of his youth, written in praise and, by Arthur's dating, when he was over sixty. It shows one house."
+  },
+  {
+   "id": "p4",
+   "label": "Kitchen turns and copying books",
+   "ref": "Life of Florentius, chs. 13-14",
+   "lines": [
+    6421,
+    6628
+   ],
+   "anchor": {
+    "line": 6463,
+    "words": "the  Brothers  should  do  service  for  a  week"
+   },
+   "speaker": "The author, quoting Florentius at one point",
+   "questions": [
+    "C10.S7",
+    "C12.S1"
+   ],
+   "establishes": "Brothers took weekly turns cooking; all were to work with their hands, and copying books was chosen as fitting for clerks and good for alms.",
+   "limit": "An idealised picture of one superior and his house."
+  },
+  {
+   "id": "p5",
+   "label": "Alms, the sick and lepers",
+   "ref": "Life of Florentius, chs. 15-16",
+   "lines": [
+    6629,
+    6873
+   ],
+   "anchor": {
+    "line": 6708,
+    "words": "did  not  shrink  from  lepers  or  others"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Florentius kept a list of the poor, set Brothers to provide for them, sent food to the sick and sat with a leper.",
+   "limit": "Praise of one man's charity, with the author as partial witness."
+  },
+  {
+   "id": "p6",
+   "label": "Gerard's profession of faith",
+   "ref": "Life of Gerard, ch. 18, section 1",
+   "lines": [
+    4147,
+    4221
+   ],
+   "anchor": {
+    "line": 4167,
+    "words": "following  the  Divinely  inspired"
+   },
+   "speaker": "Gerard Groote, speaking in the first person",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Gerard says he preached Scripture as the Saints and Fathers interpret it, holds their writings as inspired, and submits to the Roman Church.",
+   "limit": "A public self-defence, answering anyone who might accuse him, preserved by the author. It states one man's position."
+  },
+  {
+   "id": "p7",
+   "label": "Against holding more benefices",
+   "ref": "Life of Gerard, ch. 18, Resolutions",
+   "lines": [
+    4223,
+    4287
+   ],
+   "anchor": {
+    "line": 4237,
+    "words": "My  first  resolution  is  to  desire  no  further"
+   },
+   "speaker": "Gerard Groote, in private resolutions",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Gerard resolves to seek no further preferment or gain, because possessions bind the soul, and to reduce what he has.",
+   "limit": "One man's resolutions for his own life, not confirmed by vows, not a rule for all Christians."
+  },
+  {
+   "id": "p8",
+   "label": "A daily examination of oneself",
+   "ref": "A letter and sayings of Florentius",
+   "lines": [
+    8243,
+    8398
+   ],
+   "anchor": {
+    "line": 8356,
+    "words": "Before  the  morning  meal  meditate  upon  our"
+   },
+   "speaker": "Florentius: a letter to a canon regular, then collected sayings",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He advises daily self-judgement, listing one's vices, brief prayer before actions, and set meditations on the Passion, death and hell. A saying urges telling sins plainly before God and a confessor.",
+   "limit": "The letter is one superior's advice to one canon regular; the sayings are short counsels preserved after it."
+  }
+ ]
+}

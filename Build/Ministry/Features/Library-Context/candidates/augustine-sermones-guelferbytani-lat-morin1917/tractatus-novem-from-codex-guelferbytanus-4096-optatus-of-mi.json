@@ -1,0 +1,498 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-sermones-guelferbytani-lat-morin1917/tractatus-novem-from-codex-guelferbytanus-4096-optatus-of-mi",
+ "file": "augustine_sermones-guelferbytani-lat_morin1917.txt",
+ "title": "Nine further sermons from the same manuscript (Morin's appendix)",
+ "row_ids": [
+  "augustine_sermones-guelferbytani-lat_morin1917--tractatus-novem-from-codex-guelferbytanus-4096-optatus-of"
+ ],
+ "work_lines": [
+  10293,
+  12967
+ ],
+ "in_brief": "Nine Latin sermons printed after the Augustine set, by more than one hand. Morin's 1917 views on authorship changed: by 1930 he gave the second to Optatus of Milevis, the seventh to Augustine and the ninth to Quodvultdeus of Carthage. Topics include Christmas, the Lord's Prayer, Easter, martyrs and barbarian conquest.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Nine sermons: on the Nativity, the slain infants, the Lord's Prayer twice, Easter Tuesday twice, Easter Wednesday, Perpetua and Felicitas, and a time of barbarians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10303,
+     "words": "TRACTATVS NOVEM"
+    },
+    {
+     "line": 10313,
+     "words": "DE NATALE DOMINI"
+    },
+    {
+     "line": 12028,
+     "words": "DE TEMPORE BARBARICO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The appendix heading names bishops Optatus of Milevis and Quodvultdeus of Carthage, and others of Augustine's school, without there assigning each sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10297,
+     "words": "SS. OPTATI MILEVITANI"
+    },
+    {
+     "line": 10301,
+     "words": "ALIORVMQVE EX AVQVSTINI SCHOLA"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Morin first called the sermon on the slain infants anonymous, then in 1917 thought a Fleury manuscript perhaps right to name Optatus. In 1930 he accepted Optatus, citing Wilmart and Capelle.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "Incerti auctoris, at certe antiqui"
+    },
+    {
+     "line": 281,
+     "words": "sancto Optato Mileuitano episcopo"
+    },
+    {
+     "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+     "line": 56033,
+     "words": "Optati revera eum esse paullo post demonstravit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Morin gives the last sermon to Quodvultdeus, and in 1930 cites Franses in agreement. He suggests the eighth, and in 1917 the fourth, may also be his.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1642,
+     "words": "ipsi tuto adscribi posse ostendi"
+    },
+    {
+     "line": 1643,
+     "words": "tasse addicendi sunt Tractatus Appendicis"
+    },
+    {
+     "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+     "line": 57879,
+     "words": "Quodvultdei ep. Carthaginien. opus esse et ipse affirmavi"
+    },
+    {
+     "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+     "line": 57936,
+     "words": "Fortasse Quodvultdeum ep. auctorem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Morin finds the first sermon wholly unworthy of Augustine, and judges the fifth the work of an imitator rather than of Augustine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "Augustino omnino indignus"
+    },
+    {
+     "line": 761,
+     "words": "imitatorem magis quam ipsum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Morin judges the first eight sermons of the appendix certainly no later than the sixth century, though in his view less worthy of Augustine.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1697,
+     "words": "hactenus pariter ineditos"
+    },
+    {
+     "line": 1700,
+     "words": "3. 6. 18. 19. 38. 39. 43. 80"
+    },
+    {
+     "line": 1698,
+     "words": "neque sexto saeculo inferiores"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The last sermon laments slaughter, ruin and captivity as brought on by \"our sins\". Bardenhewer (1924) says Carthage's bishop spoke it there soon after the city's capture; Morin too ties it to that event.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 12034,
+     "words": "Inter tantas strages, ruinas"
+    },
+    {
+     "line": 1641,
+     "words": "de capta Carthagine lamentation"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 5002,
+     "words": "nach  Ausweis   des   Textes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The sermon on the infants speaks of persecution by royal power. Morin takes its hearers to be Catholics facing exile, in a monastic gathering.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10527,
+     "words": "potestas regahs insequitur"
+    },
+    {
+     "line": 266,
+     "words": "regiae potestatis uexationibus"
+    },
+    {
+     "line": 269,
+     "words": "in monasteriali conuentu"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The two sermons on the Lord's Prayer address people about to receive it; the first ends by asking those who are still catechumens to withdraw.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11037,
+     "words": "Qui autem estis catichumini"
+    },
+    {
+     "line": 11064,
+     "words": "uestram sanctam deuotionem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The preachers argue against opponents: Manichees on Christ's flesh, Arians who rebaptise and call the Son lesser and, by Morin's marginal note, Donatists on where the church is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11637,
+     "words": "putas et tu, Manichaee"
+    },
+    {
+     "line": 11781,
+     "words": "Per pmnes gentes incipienti"
+    },
+    {
+     "line": 12704,
+     "words": "rianum prosternet rebaptizantem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The nine are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 10303,
+     "words": "TRACTATVS NOVEM"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Morin's 1917 edition prints them as an appendix. The last had been printed earlier by Angelo Mai from a poor copy lacking its ending.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "nine further tractatus from the same codex"
+    },
+    {
+     "line": 1624,
+     "words": "qui primum ab Angelo Mai"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "All nine come from the Guelferbytanus manuscript. For the infants sermon Morin also reports a Fleury copy of the seventh or eighth century, now at Orleans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10307,
+     "words": "IN EODEM COD. GVELFERBYT"
+    },
+    {
+     "line": 10848,
+     "words": "In codicfe Aurelianensi 154"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Morin says Caesarius of Arles borrowed passages of the barbarian-times sermon for one of his own, preached when Arles was besieged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1628,
+     "words": "Caesarius nonnulla expilauit"
+    },
+    {
+     "line": 1630,
+     "words": "obsessa an. 508"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with footnotes breaking into the sermons. The infants sermon also has a gap, which Morin marks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10870,
+     "words": "nonnulla profecto hie desiderantur"
+    },
+    {
+     "line": 8,
+     "words": "nothing stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "In 1917 Morin set the seventh sermon apart as perhaps an able imitator's. By 1930 he had changed his mind and printed it among Augustine's genuine sermons.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 827,
+     "words": "sed hie quidem ineditus, qui etsi mea sententia"
+    },
+    {
+     "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+     "line": 45015,
+     "words": "antea ineditum cum primum anno MCMXVII"
+    },
+    {
+     "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+     "line": 33085,
+     "words": "hic demum a me inter"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the first eight sermons were preached: Morin's preface, lines 220-285, 755-790 and 1410-1440, and the appendix openings, lines 10313-11830"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The slain infants and Christians under persecution",
+   "ref": "Appendix II, sections 1-3",
+   "lines": [
+    10481,
+    10680
+   ],
+   "anchor": {
+    "line": 10527,
+    "words": "potestas regahs insequitur"
+   },
+   "speaker": "A preacher on the feast of the slain infants",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Herod's victims are called martyrs before believers. Hearers under threats from those in power are urged to hold to the church, mock apostates and see persecutors as doomed.",
+   "limit": "A voice from the persecuted side, speaking of royal power in general terms. The monastic setting is Morin's conjecture, and the tie to Optatus rests on one manuscript's heading and later study."
+  },
+  {
+   "id": "p2",
+   "label": "Sowing the word: paths, stones and thorns",
+   "ref": "Appendix III",
+   "lines": [
+    10929,
+    11061
+   ],
+   "anchor": {
+    "line": 11037,
+    "words": "Qui autem estis catichumini"
+   },
+   "speaker": "A preacher before handing over the Lord's Prayer",
+   "questions": [
+    "C12.S1",
+    "C7.S1"
+   ],
+   "establishes": "Hearers who have already renounced the devil are to guard against bad talk and worries, and not add the shows to them. Catechumens are then asked to leave.",
+   "limit": "One preacher's warning against spectacles; Morin judges that the sermon is not Augustine's."
+  },
+  {
+   "id": "p3",
+   "label": "The Lord's Prayer explained, with daily bread and alms",
+   "ref": "Appendix IV",
+   "lines": [
+    11062,
+    11327
+   ],
+   "anchor": {
+    "line": 11192,
+    "words": "Et quae sunt sustentacula"
+   },
+   "speaker": "A preacher to those receiving the Lord's Prayer",
+   "questions": [
+    "C7.S3",
+    "C10.S2"
+   ],
+   "establishes": "The prayer is explained petition by petition; daily bread means both food and the living bread. Alms and forgiving injuries are two kinds of almsgiving.",
+   "limit": "One preacher's catechesis. Morin allows that Quodvultdeus may be its author."
+  },
+  {
+   "id": "p4",
+   "label": "Against the claim that Christ had no real flesh",
+   "ref": "Appendix VII",
+   "lines": [
+    11576,
+    11819
+   ],
+   "anchor": {
+    "line": 11637,
+    "words": "putas et tu, Manichaee"
+   },
+   "speaker": "A preacher on Easter Wednesday, against Manichees",
+   "questions": [
+    "C1.S4",
+    "C11.S7"
+   ],
+   "establishes": "The risen Christ was seen, touched and ate, to prove real flesh. The same Gospel passage is turned to the church spread through all nations.",
+   "limit": "Polemic: the Manichees' view is given as their opponent reports it. Morin's margin marks part as aimed at Donatists. He held the author an imitator in 1917, Augustine himself by 1930."
+  },
+  {
+   "id": "p5",
+   "label": "Perpetua and Felicitas held up on their feast",
+   "ref": "Appendix VIII",
+   "lines": [
+    11820,
+    12027
+   ],
+   "anchor": {
+    "line": 11836,
+    "words": "hominibus considerare permittitur"
+   },
+   "speaker": "A preacher on the feast of Perpetua and Felicitas",
+   "questions": [
+    "C9.S2",
+    "C8.S2"
+   ],
+   "establishes": "The women's victory is praised as the more wonderful for what the preacher calls feminine weakness; Perpetua's father's pleading and Felicitas's childbirth are retold.",
+   "limit": "A later preacher's retelling with his own view of women; it is not the martyrs' own account."
+  },
+  {
+   "id": "p6",
+   "label": "Calls to restore the old sacrifices answered",
+   "ref": "Appendix IX, sections 3-4",
+   "lines": [
+    12116,
+    12197
+   ],
+   "anchor": {
+    "line": 12121,
+    "words": "O si sacrificaretur"
+   },
+   "speaker": "A preacher answering people who wanted pagan sacrifice back",
+   "questions": [
+    "C11.S2",
+    "C14.S1"
+   ],
+   "establishes": "Some said sacrifice to the gods would have prevented or ended the troubles. The preacher replies that the gods did not save their worshippers from Rome's earlier wars, and that God's anger is just.",
+   "limit": "The pagan voices are quoted only to be refuted; the history he cites serves his argument."
+  },
+  {
+   "id": "p7",
+   "label": "Captivity, the unbaptised dead and lost churches",
+   "ref": "Appendix IX, sections 5-8",
+   "lines": [
+    12198,
+    12420
+   ],
+   "anchor": {
+    "line": 12269,
+    "words": "sine sacramento baptismi"
+   },
+   "speaker": "A preacher among people who have suffered conquest",
+   "questions": [
+    "C14.S1",
+    "C3.S7",
+    "C10.S2"
+   ],
+   "establishes": "He describes captives and unburied dead, grieves that many died without baptism, reads the loss of churches as judgment, and says alms taken from plunder are hateful to God.",
+   "limit": "A preacher's interpretation of the disaster as punishment; rhetoric of lament, not a measured report."
+  },
+  {
+   "id": "p8",
+   "label": "Asking why God is silent while the flock dies",
+   "ref": "Appendix IX, sections 13-14",
+   "lines": [
+    12600,
+    12704
+   ],
+   "anchor": {
+    "line": 12667,
+    "words": "quare tantum | taces"
+   },
+   "speaker": "A preacher praying aloud to Christ as shepherd",
+   "questions": [
+    "C14.S3",
+    "C14.S2"
+   ],
+   "establishes": "The preacher calls a straying hearer to cry out, then himself asks Christ why he is silent while sheep perish, and looks for victory over an Arian enemy.",
+   "limit": "A sermon's dramatic prayer within its own argument; it moves quickly from complaint to confidence."
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "calderwood-history-of-the-kirk-v3-1570-1583-thomso/the-second-book-of-discipline-or-heads-and-conclusions-of-th",
+ "file": "calderwood_history-of-the-kirk-v3-1570-1583_thomson1843.txt",
+ "title": "The Second Book of Discipline (1578, registered 1581)",
+ "row_ids": [
+  "calderwood_history-of-the-kirk-v3-1570-1583_thomson1843--the-second-book-of-discipline-or-heads-and-conclusions-of-the-policy-o"
+ ],
+ "work_lines": [
+  24671,
+  25895
+ ],
+ "in_brief": "The Scottish kirk's thirteen-chapter programme for church government, in Scots, as Calderwood transcribed it. It argues for pastors, doctors, elders and deacons, assemblies, an independent church jurisdiction and no lordly bishops.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A set of numbered heads on the government of the kirk, in thirteen chapters, running from its nature and offices to abuses, reforms and their benefits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24671,
+     "words": "THE SECOND BUIK OF DISCIPLINE, OR HEIDIS"
+    },
+    {
+     "line": 25826,
+     "words": "CHAr. XIII. The Utilitie that sail flow"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Calderwood copies it into his history under 1581, where the Assembly resolved to register the Book of Policy and have each presbytery take copies.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24552,
+     "words": "the Assemblie hath concluded, that the Booke of Policie"
+    },
+    {
+     "line": 24555,
+     "words": "and the copeis therof to be takin by everie presby terie"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Calderwood says it was agreed at the first Assembly of 1578; the 1638 Assembly names April and October 1578. The Assembly under 1581 ordered it registered, after suits for the magistrate's approval had not succeeded.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 24560,
+     "words": "Seing the Booke of Policie was agreed unto in the first"
+    },
+    {
+     "line": 24548,
+     "words": "diverse sutes have beene made to the"
+    },
+    {
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt",
+     "line": 5148,
+     "words": "Assembly which was holden at Edinburgh, the twentie-foure of April"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "It is a work of the kirk's assemblies, not of one named author: Calderwood shows appointed brethren collecting the heads and Assembly debate over disputed ones.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17846,
+     "words": "brethrein appointed to collect the"
+    },
+    {
+     "line": 17866,
+     "words": "becaus the matter of the policie of the kirk, collected by the bn"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It was meant for the king and council as well as the kirk: the Assembly ordered copies presented to them with a supplication.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18804,
+     "words": "travells takin by them upon the policic be presented to the king's"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The book seeks to remove abuses it says remain in the Reformed Kirk, such as popish benefice titles and one man holding many churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25467,
+     "words": "Of the present Abuses remaining in the Kirk"
+    },
+    {
+     "line": 25508,
+     "words": "Meikle less is it lawfull, that ony person"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for a presbyterian view: ministers and bishops are the same office, and it cannot allow the manner of the newly chosen bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25536,
+     "words": "As to bischops, if the name"
+    },
+    {
+     "line": 25541,
+     "words": "we cannot allow"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "It claims the Scriptures as the only ground of church government, and also cites ancient canons for dividing church property.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24736,
+     "words": "Therefore this power and policie of the kirk sould leane upon"
+    },
+    {
+     "line": 25377,
+     "words": "The same canons mak mention of ane fourfald distribution"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "It is written in Scots.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24680,
+     "words": "The kirk of God is sumtymes largelie takin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Thomas Thomson edited Calderwood's history for the Wodrow Society, 1843, from the original manuscript preserved in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "EDITED FROM THE ORIGINAL MANUSCRIPT PRESERVED IN"
+    },
+    {
+     "line": 70,
+     "words": "M.DCCC.XLIII."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Calderwood says Lord Glamis consulted Beza while the policy was being drafted, and Beza answered with a book on three kinds of bishop.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18525,
+     "words": "and craved his judgement in some questions of policie"
+    },
+    {
+     "line": 18527,
+     "words": "herupon Beza wrote the booke De Triplici Episcopatu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "On an Edinburgh conference about the book, Calderwood says it agreed all but four heads; the bishops of St Andrews and Aberdeen denied anything was concluded.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19353,
+     "words": "who agreed in all things, except in foure heeds"
+    },
+    {
+     "line": 19374,
+     "words": "for they denyed that there was anie"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "It names four lasting offices (pastor, doctor, elder, deacon) and holds that church power is distinct from civil power and has no earthly head, only Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24854,
+     "words": "There  are  foure  ordinarie  functiones"
+    },
+    {
+     "line": 24728,
+     "words": "bot  onlie  Christ,  the  onlie  spirituall  King"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Accounts of agreement over deacons differ. Calderwood's April 1578 minute says no one offered an objection when invited; James Melville's diary says that Assembly left a little of that head for further advice.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18788,
+     "words": "found  some  difficultie  in  the  heed,  De  Diaconatu"
+    },
+    {
+     "line": 18795,
+     "words": "none  offered  to  propone  anie  argument"
+    },
+    {
+     "file": "melville-james_autobiography-and-diary_pitcairn1842.txt",
+     "line": 5402,
+     "words": "a litle of the Diaconat to be farther advysit"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Calderwood, whose history preserves this copy, writes as an opponent of bishops. Explaining the Second Confession of Faith under 1581, he says that in it 'we professe we detest and abhorre' government by bishops.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23505,
+     "words": "we  professe  we  detest  and  abhorre"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Two other copies are held: Peterkin's 1839 edition of the Assembly's acts, its opening badly garbled in the scan, and James Melville's diary, numbered and worded somewhat differently.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28237,
+     "words": "HEADIS AND CONCLUSIONIS",
+     "file": "kirk-of-scotland_booke-of-the-universall-kirk-1560-1602_peterkin1839.txt"
+    },
+    {
+     "line": 28201,
+     "words": "The kirk of God",
+     "file": "kirk-of-scotland_booke-of-the-universall-kirk-1560-1602_peterkin1839.txt"
+    },
+    {
+     "file": "melville-james_autobiography-and-diary_pitcairn1842.txt",
+     "line": 6436,
+     "words": "THE HEADS AND CONCLUSIONS OF THE POLECIE"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two powers: kirk and civil magistrate",
+   "ref": "ch. I",
+   "lines": [
+    24671,
+    24806
+   ],
+   "anchor": {
+    "line": 24731,
+    "words": "falslie usurpit by Antichrist to call himselfe Heid"
+   },
+   "speaker": "The General Assembly's book",
+   "questions": [
+    "C6.S7",
+    "C6.S2"
+   ],
+   "establishes": "Church power comes straight from God through Christ, its only head, and differs from civil power; magistrates command and punish but must not preach or administer sacraments, and are themselves under church discipline.",
+   "limit": "A programme stating how things ought to be; it does not show the Crown accepted it."
+  },
+  {
+   "id": "p2",
+   "label": "The offices, and how a person is admitted",
+   "ref": "chs. II-III",
+   "lines": [
+    24807,
+    24940
+   ],
+   "anchor": {
+    "line": 24900,
+    "words": "be the judgement of the"
+   },
+   "speaker": "The General Assembly's book",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Church rulers share equal power, each according to his function. The lasting offices are pastor, doctor, elder and deacon. Admission needs election by the eldership, the congregation's consent, and ordination with laying on of hands.",
+   "limit": "The ideal order as the authors held it; practice under patronage and bishops differed, which the book itself protests."
+  },
+  {
+   "id": "p3",
+   "label": "Elderships, assemblies and discipline",
+   "ref": "ch. VII",
+   "lines": [
+    25116,
+    25309
+   ],
+   "anchor": {
+    "line": 25120,
+    "words": "Elderschips and assemblies are commonlie constitute of"
+   },
+   "speaker": "The General Assembly's book",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Four levels of assembly, from congregations to a council of all nations; their powers include making and abolishing rules, excommunicating the obstinate and deposing ministers for false doctrine or scandalous life.",
+   "limit": "A design on paper; the list of faults deserving deposition reflects its authors' moral concerns, including dancing and usury."
+  },
+  {
+   "id": "p4",
+   "label": "Deacons and the church's property",
+   "ref": "chs. VIII-IX",
+   "lines": [
+    25310,
+    25392
+   ],
+   "anchor": {
+    "line": 25377,
+    "words": "The same canons mak mention of ane fourfald distribution"
+   },
+   "speaker": "The General Assembly's book",
+   "questions": [
+    "C10.S2",
+    "C10.S6"
+   ],
+   "establishes": "Deacons collect and distribute church goods as the elderships direct. Taking them unlawfully for private use is sacrilege. The old fourfold division supports the pastor, other clergy, the poor and strangers, and upkeep.",
+   "limit": "Appeals to canons and apostolic practice as the authors understood them; not a record of how money was actually spent."
+  },
+  {
+   "id": "p5",
+   "label": "The Christian magistrate's duties to the kirk",
+   "ref": "ch. X",
+   "lines": [
+    25393,
+    25464
+   ],
+   "anchor": {
+    "line": 25432,
+    "words": "Not to suffer the patrimony of the kirk to be applyit"
+   },
+   "speaker": "The General Assembly's book",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Magistrates must support and protect the kirk, punish civilly those who scorn church censure, and provide for ministry, schools and poor, without taking over church offices; in a corrupted church kings may act.",
+   "limit": "Addressed to a civil power the authors hoped to win; it states duties, not what magistrates did."
+  },
+  {
+   "id": "p6",
+   "label": "Abuses to remove, and the bishops",
+   "ref": "ch. XI",
+   "lines": [
+    25465,
+    25651
+   ],
+   "anchor": {
+    "line": 25536,
+    "words": "As to bischops, if the name"
+   },
+   "speaker": "The General Assembly's book",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "It denounces benefice titles for non-serving men, pluralities, and bishops as lords over ministers; bishops must submit to the order of God's word or be deposed from all function.",
+   "limit": "Polemic from one side of a live dispute over bishops; the bishops' case is not given here."
+  },
+  {
+   "id": "p7",
+   "label": "Election without patronage, and church rents",
+   "ref": "ch. XII",
+   "lines": [
+    25652,
+    25825
+   ],
+   "anchor": {
+    "line": 25728,
+    "words": "The libertie of the election of persons"
+   },
+   "speaker": "The General Assembly's book",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "No pastor should hold more than one charge, though parishes may be joined. None should be forced on a congregation, so patronage over parish posts should go. Rents are divided in four, with yearly accounts.",
+   "limit": "Reforms requested, not yet won; the text names what the authors wanted changed."
+  },
+  {
+   "id": "p8",
+   "label": "What reform would bring the poor and people",
+   "ref": "ch. XIII",
+   "lines": [
+    25826,
+    25895
+   ],
+   "anchor": {
+    "line": 25852,
+    "words": "gif we have any pity or respect to the puir me"
+   },
+   "speaker": "The General Assembly's book",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "The authors argue that the order would give the poor their share of church property, ease burdens on working people and labourers, and help the common good.",
+   "limit": "A closing appeal for the programme; these are hoped-for benefits, not results."
+  }
+ ]
+}

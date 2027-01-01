@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-35-1414/mansi-vol-35-the-supplements-to-constance-florence-and-later",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-35-1414-1724-lat_welter-facsimile1902.txt",
+ "title": "Mansi volume 35: supplements on Constance, Florence, Pisa, the Fifth Lateran and later councils",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-35-1414-1724-lat_welter-facsimile1902--mansi-vol-35-the-supplements-to-constance-florence-and"
+ ],
+ "work_lines": [
+  13,
+  148139
+ ],
+ "in_brief": "A supplement of mostly Latin church documents from 1414 to 1724, added to Mansi's collection. It includes eastern Christians' letters about reunion, papers of the 1511 Pisa council, Lateran V additions and the 1720 synod of Zamość. The collector doubts some pieces.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers documents from 1414 to 1724 that belonged in earlier volumes but could not be fitted in: speeches, letters, bulls, decrees and synod acts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "IN PRASSENTI VOLUMINE CONTINENTUR TEXTUS"
+    },
+    {
+     "line": 29,
+     "words": "TERTIO ET QUARTO INSERERE DEBUISSEMUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The texts are taken from the supplement Mansi added to Coleti's collection of councils; a collector's notes introduce many of them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "EX TOMO V A COL. 193 AD COL.1352"
+    },
+    {
+     "line": 35,
+     "words": "SUPPLEMENTI QUOD MANSI AD COLLECTIONEM CONCILIORUM"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is the facsimile reprint issued for H. Welter, dated 1902. The held text is an uncorrected scan of two-column pages, often reading long s as f.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "H. WELTER, Eprreur"
+    },
+    {
+     "line": 8,
+     "words": "Provenance note: Header prepended by the Library thread"
+    },
+    {
+     "line": 9,
+     "words": "Content note: Supplementary conciliar texts from 1414"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The main language is Latin; some pieces have Greek or Italian, such as the eastern patriarchs' decree against Florence, printed in Greek and Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 6043,
+     "words": "DECRETUM TRIUM PATRIARCH ARUM"
+    },
+    {
+     "line": 6118,
+     "words": "cupPiAm vmoypabacav, nab madaoay"
+    },
+    {
+     "line": 147780,
+     "words": "ricorrere a Dio et a foi fan"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The span runs well past 1517: it takes in Council of Trent papers, later provincial synods, the 1599 synod of Diamper and the 1720 Ruthenian synod of Zamość.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "IN PRASSENTI VOLUMINE CONTINENTUR TEXTUS"
+    },
+    {
+     "line": 588,
+     "words": "Ad Tridentinum concilium oecumenicum"
+    },
+    {
+     "line": 880,
+     "words": "Diamperitana fynodus in Malabaria"
+    },
+    {
+     "line": 965,
+     "words": "civitate Zamofcize anno 1720"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The Florence additions concern two things, as the collector puts it: bringing eastern Christians back to the Catholic church and restraining the Basel assembly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1016,
+     "words": "Ctorum Flerentint oecumentcé concilit partes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The collector says some eastern speeches appear to have been taken down from an interpreter's spoken Latin, and so differ from other printed versions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1044,
+     "words": "ex ipfo ore tnterpretisy"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The list of Constance sermons was added at the end from a manuscript in the imperial library at Vienna; the collector says it differs much from other lists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147815,
+     "words": "mineris forme Cod. Theol. MSS. num. 527"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Single pieces have their own addressees, such as Eugenius IV for eastern embassies and Margaret, archduchess of Austria, for the Pisa cardinals' letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2441,
+     "words": "COPLA LITTERARUM"
+    },
+    {
+     "line": 16610,
+     "words": "Ad Margaritam Austria Archiduct"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The collector writes as a Catholic for Rome: he calls the Basel gathering bold and the Pisa assembly a phantom gathering.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1019,
+     "words": "yetundendam Bafileenfis conciliabuli audaciam"
+    },
+    {
+     "line": 15116,
+     "words": "martii fpeétrum illud fan@e coitionis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Not everything stands in date order: Lateran V additions and the Constance sermon list come after the 1720 synod. Check each piece's own date.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145537,
+     "words": "AD CONCILIUM LATERANENSE V.,"
+    },
+    {
+     "line": 147814,
+     "words": "in Conflantienfs Concsiio"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The collector inclines to think the eastern patriarchs' 1443 synod against Florence, or its record, is a fiction made by a Greek partisan.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6079,
+     "words": "In cam fententiam propendo"
+    },
+    {
+     "line": 6080,
+     "words": "ptum boc effe plane commentitium"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Pisa summons is dated Monday 19 May 1511 here, but Friday 16 May in volume 32, and the cardinals' own letter to Margaret says 16 May. Check the date before citing it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15174,
+     "words": "die vero lune, decima nona"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-32-1438-1549-lat_welter-facsimile1901.txt",
+     "line": 54336,
+     "words": "ne 14. die vero Veneris 16. menfis"
+    },
+    {
+     "line": 16660,
+     "words": "cilii generalis univerfalis ecclefie XVI. maji"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Volume 32 points here for Pisa. This dossier adds letters, including ones to a university and to Margaret, and Julius II's declaration that the dissidents had incurred penalties.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 589,
+     "words": "Pifanum conciliabulum, dein Lugdunum",
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-32-1438-1549-lat_welter-facsimile1901.txt"
+    },
+    {
+     "line": 15132,
+     "words": "geminas alias literas"
+    },
+    {
+     "line": 458,
+     "words": "rectori &c. a. univerfitatis Heydelbergenfis."
+    },
+    {
+     "line": 462,
+     "words": "Bulla monitorii, & declarationis incurfus priva"
+    },
+    {
+     "line": 16610,
+     "words": "Ad Margaritam Austria Archiduct"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "title page and Florence, Pisa and Mantua prefaces, lines 13-60, 1000-1090, 10530-10600 and 15090-15165; no general account of sources for all pieces"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page, lines 13-60, and the Pisa and Florence prefaces"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ethiopian envoys greet Pope Eugenius IV",
+   "ref": "Florence additions, Ethiopian embassy",
+   "lines": [
+    2488,
+    2662
+   ],
+   "anchor": {
+    "line": 2581,
+    "words": "nes ecclefias receffas a Romana fede"
+   },
+   "speaker": "Envoys sent by Abbot Nicodemus in Jerusalem, through an interpreter",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "They say their churches, far from Rome, remain strong, that they believe no pope has sent them greetings for over eight hundred years, and that their emperor desires union.",
+   "limit": "A diplomatic speech through an interpreter; it shows what was said to the pope, not what Ethiopian Christians generally held. The scan prints the middle of the speech (2488-2543) before its heading."
+  },
+  {
+   "id": "p2",
+   "label": "Eastern patriarchs condemn the union of Florence",
+   "ref": "Decree of three patriarchs, 1443",
+   "lines": [
+    6043,
+    6400
+   ],
+   "anchor": {
+    "line": 6153,
+    "words": "Spiritum procedere, conceffitque azyma apud"
+   },
+   "speaker": "Patriarchs of Alexandria, Antioch and Jerusalem, as this record gives them",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "The record objects to adding 'from the Son' to the creed, to unleavened bread and to naming the pope, and attacks the patriarch Metrophanes.",
+   "limit": "The collector suspects this record is a fiction; do not treat it as the patriarchs' certain act. Latin and Greek columns are badly mixed."
+  },
+  {
+   "id": "p3",
+   "label": "A proposal for binding a future pope by oaths",
+   "ref": "'On the ways' to bind a pope",
+   "lines": [
+    11888,
+    12209
+   ],
+   "anchor": {
+    "line": 11891,
+    "words": "Quibus futurus pontifex ad obfervantiam promifforum poffit"
+   },
+   "speaker": "An unnamed author writing for cardinals",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "It argues that cardinals can bind whoever is elected by vows, oaths and contracts, even to accept a council if he breaks them.",
+   "limit": "One unnamed writer's legal proposal. The collector found it in a manuscript and only conjectures that it belongs to the Mantua gathering of 1459."
+  },
+  {
+   "id": "p4",
+   "label": "Pisa cardinals ask an archduchess to publish their summons",
+   "ref": "Letter to Margaret of Austria",
+   "lines": [
+    16605,
+    16735
+   ],
+   "anchor": {
+    "line": 16610,
+    "words": "Ad Margaritam Austria Archiduct"
+   },
+   "speaker": "Cardinals meeting in Lombardy",
+   "questions": [
+    "C6.S3",
+    "C6.S2"
+   ],
+   "establishes": "They say Constance's ten-year rule and the pope's oath were neglected, so, asked by imperial and French agents, they called a council at Pisa; they ask her to publish it.",
+   "limit": "The dissident side's own justification, dated at Milan, 24 May 1511. Julius II's bull against them stands just before it. The closing names are roughly scanned."
+  },
+  {
+   "id": "p5",
+   "label": "A hermit argues only the pope may call a council",
+   "ref": "Angelo of Vallombrosa against Pisa",
+   "lines": [
+    145537,
+    146086
+   ],
+   "anchor": {
+    "line": 145625,
+    "words": "Mox nuntiandum folius effe"
+   },
+   "speaker": "Angelo, hermit of Vallombrosa, to Julius II",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "He argues that only the pope may call a general council as things stand, allowing cardinals to in a disputed or heretical papacy, and calls those behind Pisa schismatics.",
+   "limit": "A partisan reply written in 1511 for the pope; its sharp names for opponents are polemic."
+  },
+  {
+   "id": "p6",
+   "label": "Proposals to correct the calendar and date of Easter",
+   "ref": "Lateran V calendar propositions",
+   "lines": [
+    146514,
+    147046
+   ],
+   "anchor": {
+    "line": 146524,
+    "words": "De correctione Romani Kalendarii pro"
+   },
+   "speaker": "Propositions gathered for the Lateran council's faith deputation",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "They show how the calendar had drifted from the Nicene date of the equinox, so Easter was misplaced, and weigh ways to repair it; keeping the old reckoning is held no sin.",
+   "limit": "Proposals under discussion, not a decree of the council. A letter of Leo X consulting scholars on the calendar follows them."
+  }
+ ]
+}

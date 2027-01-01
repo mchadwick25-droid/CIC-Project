@@ -1,0 +1,8 @@
+{"file":"dutch-reformed-synods_acta-1568-1586-nld_rutgers1889.txt","sha256":"12dcfa8da5e5bb86ae4ca6750d79a456d6af952549639d2dff06fbb35ca9fcd2","extractor":"1.0","language":["nld"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":202695,"covered":0.862,"families":{"chapter":{"n":5,"missing":0,"resets":0,"quality":0.8,"clean":0.8,"median_words":1828,"ok":true}},"contents_lines":[[329,610],[2113,2270],[2922,4276],[3333,3587],[3665,3713],[4330,5031],[4348,4959],[5037,9816],[5083,5220],[5230,6551],[5554,5564],[6200,6206],[6259,6279],[6414,6452],[6652,7261],[6968,6989],[9007,9475],[9258,9280],[9608,11421],[9989,10055]]},"sections":[
+["contents",1,"INHOUD.",334,4326,25947,1,"fb87c3cc05e8"],
+["chapter1",1,"Cap. I. Byzondere Vragen %",4328,11461,43627,4,"e05307ae2fe3"],
+["chapter2",1,"[Cap. IL] Van den Kercken-raei ende andere Kerckelicke",11463,11753,1824,0,"5ac0cd3a5de3"],
+["chapter3",1,"[Cap. III.] Van de Scholen.",11755,11791,216,0,"2798d9e05d3f"],
+["chapter4",1,"[Cap. IV.] Van de Leere Sacramenten ende Ceremoniën.",11793,12063,1832,0,"258eebcc3b82"],
+["chapter5",1,"[Cap. V.] Van Het Houwelick.",12065,32750,127163,4,"014658d3b9e3"]
+]}

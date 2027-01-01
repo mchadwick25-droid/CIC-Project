@@ -1,0 +1,290 @@
+{
+ "schema_version": 1,
+ "work_key": "international-missionary-council-jerusalem-meeting/cheng-ching-yi-days-of-vision-address-at-jerusalem-march-25",
+ "file": "international-missionary-council_jerusalem-meeting-1928-v8_1928.txt",
+ "title": "Days of Vision: Cheng Ching-yi's address at Jerusalem (1928)",
+ "row_ids": [
+  "international-missionary-council_jerusalem-meeting-1928-v8_1928--cheng-ching-yi-days-of-vision-address-at-jerusalem-march-25"
+ ],
+ "work_lines": [
+  1693,
+  2219
+ ],
+ "in_brief": "A Sunday address by a Chinese church leader to the International Missionary Council's Jerusalem meeting in 1928. Cheng asks for a fresh vision of God and of his Kingdom. He admits that organized Christianity has made mistakes and sinned, speaks of the attacks on it in China, and calls for warmer, lived faith.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints the address under the name of the Reverend Cheng Ching-yi, D.D.; the scan spells the name \"Ching-Y1\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1700,
+     "words": "The Reverend Cheng Ching-Y1, D.D."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The volume's list of members attending gives the Rev. C. Y. Cheng, D.D., as General Secretary of the National Christian Council of China and Moderator of the Church of Christ in China.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7334,
+     "words": "LIST OF MEMBERS ATTENDING THE"
+    },
+    {
+     "line": 7403,
+     "words": "The Rev. C. Y. Cheng, D.D.: General Secretary of the National"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It was delivered on Sunday, 25 March, and printed in a volume copyrighted 1928.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1697,
+     "words": "DELIVERED ON SUNDAY, MARCH 25"
+    },
+    {
+     "line": 97,
+     "words": "Copyright, 1928, by"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It was given near the start of the International Missionary Council's meeting on the Mount of Olives, held from March 24 to April 8, 1928.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7162,
+     "words": "Mount of Olives from March 24 to April 8, 1928"
+    },
+    {
+     "line": 1803,
+     "words": "earth to-day to discuss the tasks which confront"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He speaks to fellow members of the gathering, whom he describes as a group of 200 kindred spirits from many lands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1813,
+     "words": "visions. Well may we, a group of 200 kindred spirits,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a sermon-like address on Acts 26:19, moving from Paul's vision to the conditions, content and effect of a vision for the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1703,
+     "words": "Wherefore, O king Agrippa, I was not disobedient"
+    },
+    {
+     "line": 1923,
+     "words": "What is the vision that we most need?"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Cheng speaks as a member of the church and of China, quoting a Chinese saying and measuring attacks on Christianity there over five years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1729,
+     "words": "But, as we say in Chinese, since"
+    },
+    {
+     "line": 2078,
+     "words": "five years than during all the preceding 115 years since the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He draws his examples from the Bible and from Chinese life, including Peking's Altar of Heaven and Sun Yat-sen's political vision.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1750,
+     "words": "city of Peking there stands the famous Altar of Heaven"
+    },
+    {
+     "line": 1766,
+     "words": "fulfilment of this vision Dr. Sun Yat-Sen devoted his whole"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held volume is volume VIII, addresses on general subjects, which includes the meeting's Sunday sermons and addresses as printed by the Council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "on General Subjects"
+    },
+    {
+     "line": 693,
+     "words": "and these addresses! appear in the present volume, together"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The held text of the address is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1707,
+     "words": "HE story of St. Paul’s conversion is always fascinating"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The volume says its addresses are printed from a verbatim report whenever possible. It names three others, by Datta, Black and Linton, as based on the recording secretaries' notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 716,
+     "words": "Whenever possible, a verbatim report of these addresses is given"
+    },
+    {
+     "line": 718,
+     "words": "Dr. Datta, Dr. Black, and Bishop Linton are based on the notes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He says the vision most needed is twofold: a fresh vision of God and a new vision of his Kingdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1923,
+     "words": "What is the vision that we most need?"
+    },
+    {
+     "line": 1929,
+     "words": "twofold: a fresh vision of God; and a new vision of His"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He admits that organized Christianity has made mistakes and committed sins, yet names Christians' failure to live out their ideals, and their coldness of heart, as the most serious problem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2072,
+     "words": "We need make no secret of the fact that"
+    },
+    {
+     "line": 2120,
+     "words": "Our coldness of heart is retarding the progress of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "address, lines 1693-2219, and the volume's history chapter, lines 336-700, for the language it was spoken in"
+  },
+  {
+   "field": "edition",
+   "looked_in": "title pages and history chapter with its footnote on reports, lines 1-720, for who took down or prepared this address for print"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ blurred by the church",
+   "ref": "On the vision of God",
+   "lines": [
+    1959,
+    1998
+   ],
+   "anchor": {
+    "line": 1990,
+    "words": "blurred or even distorted or defaced. We firmly believe"
+   },
+   "speaker": "Cheng Ching-yi",
+   "questions": [],
+   "establishes": "God is best seen through Christ, he says, whom the East can accept. But the church has lifted up rituals, dogmas and organizations, often blurring him, and people do not always find him there.",
+   "limit": "One leader's judgement spoken to a missionary council; his claim about people of the East is assertion, not a survey."
+  },
+  {
+   "id": "p2",
+   "label": "The faults of organized Christianity and the attacks in China",
+   "ref": "On the church's shortcomings",
+   "lines": [
+    2065,
+    2099
+   ],
+   "anchor": {
+    "line": 2072,
+    "words": "We need make no secret of the fact that"
+   },
+   "speaker": "Cheng Ching-yi",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "He admits weaknesses, mistakes and sins. He says many attacks in China rest on prejudice or misunderstanding, but some should make the church think. No organization is perfect, and he still believes in the church.",
+   "limit": "A Chinese church leader's view in 1928. These lines speak of mistakes and sins in general terms."
+  },
+  {
+   "id": "p3",
+   "label": "Warmth for the Kingdom without fanaticism",
+   "ref": "On the effect of vision",
+   "lines": [
+    2100,
+    2219
+   ],
+   "anchor": {
+    "line": 2164,
+    "words": "Do not misunderstand me. Ido not for a moment mean"
+   },
+   "speaker": "Cheng Ching-yi",
+   "questions": [],
+   "establishes": "He calls Christian coldness in daily living the most serious problem, rejects fanatics and fighters over creeds, and asks for people as ardent as Jesus and Paul.",
+   "limit": "Exhortation on the meeting's first Sunday; it urges a spirit and sets out no programme."
+  }
+ ]
+}

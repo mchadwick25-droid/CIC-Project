@@ -1,0 +1,11 @@
+{"file":"liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt","sha256":"e1971da93bfaded964a59bbab28fd0b12d84bdc0c8602e588065dd48b4fc2095","extractor":"1.0","language":["lat","fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":683668,"covered":0.997,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":29616,"ok":true}},"contents_lines":[[864,1493],[1091,4339],[1608,1631],[1642,1720],[1748,9618],[1828,1838],[1840,1850],[1852,1886],[1888,1904],[2481,2553],[2565,2601],[2613,2649],[2661,2757],[3055,3165],[3755,3888],[3798,3852],[5681,5693],[5699,5720],[5736,5786],[5798,5837]]},"sections":[
+["preface",1,"PRÉFACE",494,779,1806,1,"f886d0f766d1"],
+["introduction",1,"INTRODUCTION",783,783,1,1,"26aca7941a99"],
+["chapter1",1,"CHAPITRE PREMIER / L'HISTOIRE ET LA CHRONOLOGIE DES PAPES AVANT LE LIBER PONTII'ICALIS",787,9740,25517,0,"b2a24916f5f5"],
+["chapter2",1,"CHAPITRE DEUXIÈME",9744,12385,12803,0,"9eebf6513352"],
+["chapter3",1,"CHAPITRE TROISIÈME",12389,17054,16416,0,"6386039b5001"],
+["chapter4",1,"CHAPITRE QUATRIÈME",17058,41619,80745,0,"38de84b6ffe2"],
+["chapter5",1,"CHAPITRE CINQUIÈME.",41623,53514,37584,0,"75bf2e73851d"],
+["chapter6",1,"CHAPITRE SIXIÈME",53521,61865,33715,0,"e89aa933a1eb"],
+["chapter7",1,"CHAPITRE SEPTIÈME",61869,212138,474763,4,"4c7e3a5608fa"]
+]}

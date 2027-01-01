@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "ethiopian-synaxarium-book-of-saints-ethiopian-chur/the-ethiopic-synaxarium-volume-i-maskaram-tekemt-khedar-engl",
+ "file": "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt",
+ "title": "The Ethiopian Church's Book of the Saints, volume one (Maskaram to Khedar), translated by Budge",
+ "row_ids": [
+  "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928--ethiopic-synaxarium-maskaram-tekemt-khedar-english-2",
+  "ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928--ethiopic-synaxarium-maskaram-tekemt-khedar-english"
+ ],
+ "work_lines": [
+  39,
+  20262
+ ],
+ "in_brief": "Daily readings on saints, martyrs and feasts for September to early December, in Budge's 1928 English translation from Ethiopic. Budge says it grew from an Egyptian book to which Ethiopian saints were added. He warns that it contains historical mistakes, distorted facts and exaggerated numbers of martyrs.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A book of saints read day by day: accounts of angels, prophets, apostles, righteous people, martyrs, archbishops and desert monks, arranged under the days of the year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6483,
+     "words": "who compiled this book from all the"
+    },
+    {
+     "line": 6488,
+     "words": "from the dawn of the first day of Maskaram"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The book's opening credits its compiling to Michael, bishop of Athribis and Malig, John, bishop of Burles, and other fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6480,
+     "words": "honourable father Abba MICHAEL, Bishop of the city of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Budge, the translator, says nothing is known of Michael's life and his period is uncertain, though a bishop Michael of Athribis seems to have compiled the Egyptian Jacobite book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 434,
+     "words": "Of the life of Michael, Bishop of Athribis nothing is known"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The date of compiling is disputed. Budge's manuscript gives a year he reckons as 1247; he reports others giving 1187 and 1267, and authors who place Michael about 1425. He prefers the earlier dating.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6489,
+     "words": "The compilation of this Book took place in the nine"
+    },
+    {
+     "line": 513,
+     "words": "The Paris Codex says that it was made in the 903rd"
+    },
+    {
+     "line": 525,
+     "words": "In the Oxford Codex the date given is the 983rd year"
+    },
+    {
+     "line": 531,
+     "words": "lived about the 1141st year of the Era of the Martyrs"
+    },
+    {
+     "line": 532,
+     "words": "Thus according to one MS. the compilation was made"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Budge says these accounts were translated into Ethiopic from Arabic, the Arabic from Coptic lives of saints, and those from Greek and sometimes Syriac originals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 401,
+     "words": "These histories and narratives were"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Budge says the oldest form simply translated the Egyptian Jacobite Synaxarium from Arabic; scribes then added saints venerated in Ethiopia, and later verse Salutations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 693,
+     "words": "In its oldest form the MASHAFA SENKESAR was simply a"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Budge says some great monasteries' churches held copies, and a section was ordered read daily to the monastic clergy or to lay congregations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 551,
+     "words": "in some of the great monasteries possessed copies"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Budge says the compilers arranged the contents to be read piece by piece, knowing few believers had time or patience to read the whole work through.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 539,
+     "words": "The compilers of the ETHIOPIC SYNAXARIUM readily"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Budge says the compilers aimed chiefly to teach Orthodox faith as the Jacobite Church held it: Christ of one Nature, with the teachings of Nestorius and Arius condemned.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "The principal object of the compilers"
+    },
+    {
+     "line": 633,
+     "words": "the doctrine of the Two Natures"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Budge warns that some historical statements are wrong, facts distorted, religious opponents misrepresented, martyrs' sufferings and numbers exaggerated, and miracles made to outdo those in the Bible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 336,
+     "words": "Some of the historical statements made in it are incorrect"
+    },
+    {
+     "line": 641,
+     "words": "mistakes in their historical facts, and the anachronisms in"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Budge translated British Museum manuscripts Orient. 660 and 661, a copy begun in 1654-55, as literally as possible, marking faulty or defective readings with dots.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "The translation printed in the following pages has been made"
+    },
+    {
+     "line": 320,
+     "words": "defective readings are indicated by dots"
+    },
+    {
+     "line": 308,
+     "words": "It was begun in the 21st year of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "This is an English translation from Ethiopic (Ge'ez). Budge says many Greek and Roman names, taken over from Arabic, appear in corrupt forms, and he could not identify many saints.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 324,
+     "words": "The Ethiopian scribe made his translations"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This first volume holds the months Maskaram, Tekemt and Khedar, September 8 to December 6 on the title page's reckoning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "(September 8—December 6)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The Theophilus entry names the condemned books as those of 'AWGARYOS, printed with the gloss ABGARUS. Check this name before linking the entry to any particular author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13854,
+     "words": "AWGARYOs (ABGARUS), and they anathema"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "When the book was put into Ethiopic is a separate question. Budge reports Littmann: first mentioned in 1495, translated in the fifteenth century. Budge thinks earlier Ethiopic copies possible, though none survive.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1091,
+     "words": "first mentioned in the year 1495"
+    },
+    {
+     "line": 1087,
+     "words": "that copies in Ethiopic may have been in use in Ethiopia in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "Budge left most of the verse Salutations untranslated, because he found little in them that the lives do not already give. His manuscript belongs to the Second Recension of the book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 738,
+     "words": "I decided that it was unnecessary to add translations of them"
+    },
+    {
+     "line": 318,
+     "words": "examples of the Second Recension"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface and introduction, lines 299-800, and the opening of the text, lines 6475-6500"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Nagran's Christians killed, and King Kaleb's war",
+   "ref": "Khedar, Nagran martyrs",
+   "lines": [
+    19416,
+    19577
+   ],
+   "anchor": {
+    "line": 19416,
+    "words": "men of NAGRAN and"
+   },
+   "speaker": "The Synaxarium's narrator",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Tells how a Jewish king of Saba killed the Christians of Nagran who would not deny Christ, and how King Kaleb of Ethiopia then destroyed his city.",
+   "limit": "A later liturgical telling, translated by Budge, with miracles, exact-sounding death counts and hostile language about Jews. It shows how the book remembers the event, not what can be verified about it."
+  },
+  {
+   "id": "p2",
+   "label": "A promise to those who honour a martyr",
+   "ref": "Maskaram, Fasiladas (Basilides)",
+   "lines": [
+    8147,
+    8287
+   ],
+   "anchor": {
+    "line": 8258,
+    "words": "He made him a promise"
+   },
+   "speaker": "The narrator; the promise is put in the mouth of Christ",
+   "questions": [
+    "C4.S7",
+    "C13.S5"
+   ],
+   "establishes": "In this martyr's story Christ promises forgiveness of sins to everyone who celebrates his commemoration, or in his name gives alms, clothing to the naked or incense to the church.",
+   "limit": "One saint's story within a devotional book. The promise is narrative speech and does not set out a general doctrine of forgiveness."
+  },
+  {
+   "id": "p3",
+   "label": "Eustathius, a teacher from Ethiopia, and the keeping of Sabbaths",
+   "ref": "Maskaram, Eustathius",
+   "lines": [
+    9267,
+    9363
+   ],
+   "anchor": {
+    "line": 9308,
+    "words": "in his days the honouring"
+   },
+   "speaker": "The Synaxarium's narrator",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Says that in Eustathius's days the honouring of Sabbaths and festival days was established, and that he kept the Sabbath on his way to Jerusalem.",
+   "limit": "A saint's commemoration with miracle stories, including a sea crossing on his head-band. Its claim that his doctrine filled the whole earth is praise, not a measure of how widely the practice was accepted."
+  },
+  {
+   "id": "p4",
+   "label": "The Council of Ephesus against Nestorius",
+   "ref": "Maskaram, Council of Ephesus",
+   "lines": [
+    8419,
+    8480
+   ],
+   "anchor": {
+    "line": 8419,
+    "words": "took place the General Council"
+   },
+   "speaker": "The narrator, who reports Nestorius and Cyril",
+   "questions": [
+    "C6.S3",
+    "C6.S5",
+    "C1.S2"
+   ],
+   "establishes": "Remembers two hundred bishops debating Nestorius, deposing him and declaring that Mary bore the Word of God made flesh; Cyril is quoted insisting on one Nature.",
+   "limit": "Told from the side that condemned him; his teaching appears as his opponents report it. It is memory of the council, not its record."
+  },
+  {
+   "id": "p5",
+   "label": "Theophilus, condemned books and pulled-down temples",
+   "ref": "Tekemt, Theophilus",
+   "lines": [
+    13717,
+    13863
+   ],
+   "anchor": {
+    "line": 13717,
+    "words": "On this day died the holy father, THEOPHILUS"
+   },
+   "speaker": "The Synaxarium's narrator",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Praises Theophilus; tells that the emperor gave him Egypt's houses of idols, which he pulled down, building churches and lodgings for strangers; and that he had certain books anathematised, which John then stopped reading.",
+   "limit": "Admiring memory with legendary detail; Budge warns that the book has many anachronisms. The inscribed letters on the stone coffer are damaged in this scan."
+  },
+  {
+   "id": "p6",
+   "label": "The return of John Chrysostom's body",
+   "ref": "Khedar, translation of John's body",
+   "lines": [
+    17885,
+    17942
+   ],
+   "anchor": {
+    "line": 17885,
+    "words": "is commemorated the translation of the body"
+   },
+   "speaker": "The narrator, who also weighs differing dates",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Tells of John excommunicating the empress over a widow's property, his exile and death, and the honoured return of his body, through which signs and wonders were shown.",
+   "limit": "Liturgical memory. The entry itself reports that Coptic, Greek and other books give different days for his death and the body's arrival."
+  }
+ ]
+}

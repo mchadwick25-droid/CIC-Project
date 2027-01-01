@@ -1,0 +1,9 @@
+{"file":"allen-richard_life-experience-and-gospel-labors_1880.txt","sha256":"4e34a83dd51291f8771acc03462c31cec1d1b922c6e96378a6af4f0e25eb2f5f","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":23180,"covered":0.666,"families":{"article":{"n":6,"missing":0,"resets":0,"quality":0.73,"clean":1.0,"median_words":179,"ok":true}},"contents_lines":[]},"sections":[
+["preface",1,"PREFACE.",119,1033,7603,5,"bf1a0dedf076"],
+["article1",1,"Art. 1. It is hereby provided and declared : That",1035,1046,112,0,"1f59de464596"],
+["article2",1,"Art. 2. Whereas, some persons, members of Bethel",1048,1072,182,0,"1ab707ee1749"],
+["article3",1,"Art. 3. It is hereby further provided and declared,",1074,1093,179,0,"839a75263fb5"],
+["article4",1,"Art. 4. It is hereby provided and declared, that",1095,1105,98,0,"39cb715e9fde"],
+["article5",1,"Art. 5. It is hereby further ordered and declared,",1107,1148,361,0,"9dacd0789e1a"],
+["article6",1,"Art. 6. It is hereby further agreed and declared,",1150,3050,14504,4,"c036ccb7b331"]
+]}

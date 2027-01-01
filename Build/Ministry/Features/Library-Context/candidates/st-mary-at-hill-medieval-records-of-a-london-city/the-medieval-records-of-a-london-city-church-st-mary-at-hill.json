@@ -1,0 +1,383 @@
+{
+ "schema_version": 1,
+ "work_key": "st-mary-at-hill-medieval-records-of-a-london-city/the-medieval-records-of-a-london-city-church-st-mary-at-hill",
+ "file": "st-mary-at-hill_medieval-records-of-a-london-city-church-enm_littlehales1904.txt",
+ "title": "The Medieval Records of a London City Church, St Mary at Hill, Part I",
+ "row_ids": [
+  "st-mary-at-hill_medieval-records-of-a-london-city-church-enm_littlehales1904--the-medieval-records-of-a-london-city-church-st-mary-at-hill-1420-1559-part-i-ed-henry-littlehales-eets-os-125"
+ ],
+ "work_lines": [
+  1,
+  28744
+ ],
+ "in_brief": "Wills, inventories, accounts and notes from the London parish church of St Mary at Hill, edited by Henry Littlehales in 1904. The main book runs from 1420 to 1559, and this Part I prints only part of it; the copied wills reach back to 1323. They show how a city parish paid for worship, prayers for the dead, burials and property. The scan is noisy, so check quotations.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The editor lists wills, a house lease, inventories, royal commissioners' inquiries of 1552-3, and churchwardens' accounts and memoranda, held in two manuscript books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 383,
+     "words": "medieval Records of St. Mary at Hill consist of two"
+    },
+    {
+     "line": 394,
+     "words": "The Royal Commissioners' Inquiries respecting"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1904 editor says entries were made under the churchwardens' authority, possibly sometimes by them, with the main text probably by a succession of professional scribes.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 597,
+     "words": "The entries have been inserted under the authority and possibly"
+    },
+    {
+     "line": 602,
+     "words": "professional scribes, see the yearly sum expended"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor says the main book's earliest surviving entries are from 1420 and its last dated page is 1559. This Part I does not print all of that span.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 612,
+     "words": "The earliest entries now remaining commence"
+    },
+    {
+     "line": 401,
+     "words": "The present volume contains the text of the first four sections"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Henry Littlehales's Part I prints the first four sections and part of the accounts. After 1495 the main manuscript is not printed in full; asterisks mark most omissions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 402,
+     "words": "a proportion of the fifth"
+    },
+    {
+     "line": 323,
+     "words": "After the year 1495 the text of MS. A is not printed"
+    },
+    {
+     "line": 320,
+     "words": "indicate where matter present"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The edition expands the manuscripts' contractions in italics and puts added words in square brackets. The held plain-text scan does not show italics.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 316,
+     "words": "contractions in the MSS. have been expanded"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The editor observes that entries were written up later from notes made elsewhere, not at the time of each receipt or payment.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 599,
+     "words": "the entries were clearly not inserted at the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Most of the wills are printed from the smaller book, MS. B, a collection of copies begun in 1486. The oldest will, Rose Wrytell's, is dated 1323 but survives here in a 1486 English copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1614,
+     "words": "is a book containing a series of copies and abstracts"
+    },
+    {
+     "line": 1617,
+     "words": "1323, but from 1486 copy"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The editor reports that the main book's first leaves are lost and that the chronological order of leaves is much disturbed after 1537.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 584,
+     "words": "leaves are missing, and how many are wanting"
+    },
+    {
+     "line": 587,
+     "words": "After this date, the proper sequence of the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The editor explains that the wills show how the parish church and its chantries came to own their property, and which services the chantries were founded to provide.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1112,
+     "words": "adjuncts to help us to understand whence the properties"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "These are a parish's working records; a 1477-9 account is headed as the reckoning of two named wardens for two whole years.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7037,
+     "words": "This is thaccompt of Iohn Palmer and Iohn Clerke"
+    },
+    {
+     "line": 398,
+     "words": "The Accounts and Memoranda of the Churchwardens"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text is late medieval English with many variable spellings; the editor says spelling is very uncertain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 621,
+     "words": "was common in the middle ages"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan with much noise in numerals. Check sums, dates and abbreviated words against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the accounts, in early English with abbreviation marks"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "An inscription in the smaller book says it was made, and mostly written, by John Halhed, a grocer and parishioner. The editor dates its last document to 1577.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "This Booke was made, And the moste parte therin wryten"
+    },
+    {
+     "line": 571,
+     "words": "The last document in this book is of the year 1577"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "John Bedham's will: chantry priest, lamp and weekly alms",
+   "ref": "Will of John Bedham, 1472",
+   "lines": [
+    2385,
+    2496
+   ],
+   "anchor": {
+    "line": 2385,
+    "words": "The testament of John Bedham"
+   },
+   "speaker": "John Bedham, London fishmonger, in a 1486 copy of his will",
+   "questions": [
+    "C3.S5",
+    "C10.S4"
+   ],
+   "establishes": "Bedham endows a priest to sing daily, a lamp before the Sacrament, weekly pence to poor parishioners, and a yearly anniversary.",
+   "limit": "One wealthy parishioner's own provisions, copied later into a parish book. It shows what he ordered, not what every parishioner believed or did."
+  },
+  {
+   "id": "p2",
+   "label": "John Weston pays for prayers for souls and help to the poor",
+   "ref": "Will of John Weston, 1407",
+   "lines": [
+    2072,
+    2215
+   ],
+   "anchor": {
+    "line": 2117,
+    "words": "syng dyuyne seruice in"
+   },
+   "speaker": "John Weston, London merchant, in a 1486 copy of his 1407 will",
+   "questions": [
+    "C3.S5",
+    "C4.S7",
+    "C10.S4",
+    "C6.S1"
+   ],
+   "establishes": "Weston funds a priest, chosen and removable by wardens and parishioners, and prayers for souls. The surplus goes to poor parishioners to pray for him.",
+   "limit": "One testator's legal instructions. It links alms, masses and prayer for the dead in his case; it states no general doctrine."
+  },
+  {
+   "id": "p3",
+   "label": "Candlelit procession to Mr Cambridge's tomb at Christmas",
+   "ref": "Churchwardens' note after the will of W. Cambridge",
+   "lines": [
+    2370,
+    2384
+   ],
+   "anchor": {
+    "line": 2373,
+    "words": "Also it hathe bene acustomyd that vppon Cristmas day"
+   },
+   "speaker": "An unnamed writer in the parish book, in a different hand",
+   "questions": [
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "At Christmas evensong, priests, clerks and children in surplices carried small candles, singing, to Cambridge's tomb, then returned with an antiphon of Our Lady.",
+   "limit": "A short note of one parish's custom. It does not give the date the note was written or how long the custom lasted."
+  },
+  {
+   "id": "p4",
+   "label": "Parish articles on sweeping, holy water and holy candles",
+   "ref": "Articles for the church, entered after the accounts of 1518-19",
+   "lines": [
+    24397,
+    24450
+   ],
+   "anchor": {
+    "line": 24397,
+    "words": "Articles foloyng for the Chirc"
+   },
+   "speaker": "Unnamed; articles entered in the wardens' account book",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Clerk and sexton are to sweep, and one of them to set holy water by the choir door before matins; the clerk himself distributes the holy candle.",
+   "limit": "Practical orders for one church. Several items are marked as scratched out, among them the rule that priests sing in their founders' vestments."
+  },
+  {
+   "id": "p5",
+   "label": "Vestry sets burial fees by place in the church",
+   "ref": "Vestry memorandum, 23 January, dated 1523 and the 15th year of Henry VIII",
+   "lines": [
+    25700,
+    25812
+   ],
+   "anchor": {
+    "line": 25706,
+    "words": "hit was aGreed, and be a Vestry Ordeyned by thes"
+   },
+   "speaker": "The parson and named parishioners meeting as a vestry",
+   "questions": [
+    "C12.S5",
+    "C10.S6"
+   ],
+   "establishes": "Burial inside the chapels cost more than burial further west; the clerk had separate fees for breaking the ground.",
+   "limit": "One parish's price list at one date. The scan is rough in places, so check each sum against the page before quoting it."
+  },
+  {
+   "id": "p6",
+   "label": "A bell reserved for poor people's funerals",
+   "ref": "Memorandum before the 1502-3 accounts",
+   "lines": [
+    20140,
+    20162
+   ],
+   "anchor": {
+    "line": 20144,
+    "words": "Sir Ion plommers beH schal serve flor aH"
+   },
+   "speaker": "Agreement before the parson, an alderman and the parishioners",
+   "questions": [
+    "C12.S5",
+    "C10.S4"
+   ],
+   "establishes": "Sir John Plommer's bell was to serve all the parish's poor, and no one else, at a penny a ringing. Plommer, and after him the parish seniors, would judge who counted as poor.",
+   "limit": "A local rule about one bell. The note speaks only of ringing; the editor's introduction treats it as a funeral knell. It does not show how often it was used."
+  },
+  {
+   "id": "p7",
+   "label": "Churchwardens answer the Crown's inquiry into church goods",
+   "ref": "Royal Commissioners' Inquiries, July 1552",
+   "lines": [
+    5340,
+    5532
+   ],
+   "anchor": {
+    "line": 5348,
+    "words": "We Charge yow, on the King owr Soverangne"
+   },
+   "speaker": "Commissioners in the King's name, then wardens Edmund Candishe and Robert Young",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The wardens were required to account for plate and ornaments; their answer reports earlier sales, some with consent they say they do not know.",
+   "limit": "An official answer under a royal demand. It reports goods and sales, not what parishioners thought about the religious changes."
+  },
+  {
+   "id": "p8",
+   "label": "The rector and others owe the church money",
+   "ref": "Memoranda dated February 1530 and after",
+   "lines": [
+    28462,
+    28495
+   ],
+   "anchor": {
+    "line": 28469,
+    "words": "aw to the churche aforesaide"
+   },
+   "speaker": "Alan Percy, parson, and unnamed memoranda of the wardens",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The parson records his own debt to the church; further notes concern a tenant's arrears, a missing will and pledges lying in the church.",
+   "limit": "Brief business notes. They do not explain why the debts arose, and a few words in one note are marked as scratched out."
+  }
+ ]
+}

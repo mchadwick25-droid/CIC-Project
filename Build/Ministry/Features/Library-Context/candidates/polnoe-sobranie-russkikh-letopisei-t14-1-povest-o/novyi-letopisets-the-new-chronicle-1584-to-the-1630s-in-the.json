@@ -1,0 +1,388 @@
+{
+ "schema_version": 1,
+ "work_key": "polnoe-sobranie-russkikh-letopisei-t14-1-povest-o/novyi-letopisets-the-new-chronicle-1584-to-the-1630s-in-the",
+ "file": "polnoe-sobranie-russkikh-letopisei_t14-1-povest-o-tsare-feodore-i-novyi-letopisets-rus_1910.txt",
+ "title": "The New Chronicle, 1584 to 1630 (1910 edition)",
+ "row_ids": [
+  "polnoe-sobranie-russkikh-letopisei_t14-1-povest-o-tsare-feodore-i-novyi-letopisets-rus_1910--novyi-letopisets-the-new-chronicle-1584-to-the-1630s-in-the-2",
+  "polnoe-sobranie-russkikh-letopisei_t14-1-povest-o-tsare-feodore-i-novyi-letopisets-rus_1910--novyi-letopisets-the-new-chronicle-1584-to-the-1630s-in-the"
+ ],
+ "work_lines": [
+  1325,
+  9679
+ ],
+ "in_brief": "A Russian chronicle in numbered chapters from about 1584 to 1630: the new patriarchate, Tsarevich Dmitry's death, the siege of the Trinity monastery, Patriarch Hermogen and Michael Romanov's election. It favours the new dynasty. The editors printed it in 1910 from three copies.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a Russian chronicle in numbered chapters with titles, calling itself the New Chronicler.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2696,
+     "words": "Книга ГлАГОЛЕМАЯ Новой"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Its heading says it writes from the year 92, that is 7092 in the Russian reckoning (about 1584), up to the present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2699,
+     "words": "НАЧА ПИСАТИ СЪ 92 году"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text breaks off at the birth of Princess Anna in the year 7138 (1630). The editors say it breaks off there in all the copies they used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9674,
+     "words": "О РОЖЕНТИ ЦАРЕВНЫ Анны"
+    },
+    {
+     "line": 9679,
+     "words": "Здьеь обрывается тексть Новаго"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editors say this chronicle and the Tale printed before it are independent works, composed much later than the Nikon Chronicle whose manuscripts they close.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "сводомъ и были составлены значительно"
+    },
+    {
+     "line": 88,
+     "words": "самостоятельныя произведен"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Members of the Imperial Archaeographic Commission, Platonov and Vasenko, edited it in 1910 from three copies of the Nikon Chronicle, the first serving as the base.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "При издан!и «ПовЪфсти»"
+    },
+    {
+     "line": 118,
+     "words": "РАТОРСКОЙ Археографической"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editors say most of the many other copies are late, abridged or interpolated, so they were not used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "рукописи относятся къ позднфйшему"
+    },
+    {
+     "line": 100,
+     "words": "въ однихь былъ значительно сокращенъ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It presents Michael Romanov's election as God's gift of a righteous tsar, so it writes from the side of the new dynasty.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8234,
+     "words": "Михаила Федоровича, всеа Руси"
+    },
+    {
+     "line": 8244,
+     "words": "помаза его Богъ елеемъ святымъ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "It tells that Boris Godunov arranged Tsarevich Dmitry's murder and that the official inquiry reported falsely. This is the chronicle's own account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3118,
+     "words": "Борисъ посла на Углияъ"
+    },
+    {
+     "line": 3230,
+     "words": "себя заклалъ. Царь же"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It writes from the Orthodox Russian side: the enemy are \"godless Latins\", and Patriarch Hermogen is a confessor against the Lithuanians and Russian traitors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7569,
+     "words": "противъ такихъ безбожныхъ Латын"
+    },
+    {
+     "line": 7572,
+     "words": "Онъ же новой велиый государь"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The narrative includes miracles, such as Saint Sergius appearing to a sacristan during the siege of the Trinity monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6324,
+     "words": "Чюдотворець же Сергей явися"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "It is in seventeenth-century Russian printed in the old orthography.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2702,
+     "words": "1. Отъ царствующаго града Москвы на восточную"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan misreads old letters and mixes variant notes into the pages. Check page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "РАТОРСКОЙ Археографической"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "It reports that the visiting patriarch Jeremiah, saying the pope had fallen into heresy, proposed a fifth patriarch at Moscow and installed Job as the first there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3000,
+     "words": "отъ православныя в%ры отпалъ"
+    },
+    {
+     "line": 3002,
+     "words": "пятому патр1ярху. Царю же"
+    },
+    {
+     "line": 3004,
+     "words": "перваго патр1ярха Иева митрополита"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "editors' preface, lines 77-125, and the chronicle's heading and opening, lines 2690-2720"
+  },
+  {
+   "field": "audience",
+   "looked_in": "editors' preface, lines 77-125, and the chronicle's heading and opening, lines 2690-2720"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "editors' preface, lines 77-125, and the chronicle's heading and opening, lines 2690-2720"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A patriarch for Moscow",
+   "ref": "Ch. 19-22",
+   "lines": [
+    2987,
+    3030
+   ],
+   "anchor": {
+    "line": 2996,
+    "words": "О ПЕРВОПРЕСТОЛНИК"
+   },
+   "speaker": "The chronicle",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "The chronicle's account of how the visiting patriarch, saying the pope had fallen away, proposed a fifth patriarch in Moscow, and Job was installed.",
+   "limit": "A later Moscow chronicle's telling, not a document of the event. The words about the pope are given as Jeremiah's. The passage styles him patriarch both of Tsargrad and of Jerusalem."
+  },
+  {
+   "id": "p2",
+   "label": "The death of Tsarevich Dmitry",
+   "ref": "Ch. 25",
+   "lines": [
+    3101,
+    3240
+   ],
+   "anchor": {
+    "line": 3118,
+    "words": "Борисъ посла на Углияъ"
+   },
+   "speaker": "The chronicle",
+   "questions": [],
+   "establishes": "It tells the killing at Uglich as plotted by Boris Godunov and describes the inquiry and punishment of the townspeople.",
+   "limit": "The chronicle takes a side on a charge it does not prove; read it as its account."
+  },
+  {
+   "id": "p3",
+   "label": "Saint Sergius and the siege of the Trinity monastery",
+   "ref": "Ch. 222 (the scan garbles the number)",
+   "lines": [
+    6317,
+    6349
+   ],
+   "anchor": {
+    "line": 6324,
+    "words": "Чюдотворець же Сергей явися"
+   },
+   "speaker": "The chronicle",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Saint Sergius is said to warn the defenders of a mine and of assaults, and the monastery is delivered by God's mercy and the saints' prayers.",
+   "limit": "A miracle narrative in a chronicle, told as fact by its writer."
+  },
+  {
+   "id": "p4",
+   "label": "Patriarch Hermogen refuses",
+   "ref": "Ch. 262",
+   "lines": [
+    7153,
+    7162
+   ],
+   "anchor": {
+    "line": 7158,
+    "words": "единого де я Бога боюся"
+   },
+   "speaker": "Patriarch Hermogen, as the chronicle reports him",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Threatened with death unless he orders the army away, he says he will bless it to withdraw if the Lithuanians leave the country, and to fight and die for Orthodoxy if they stay.",
+   "limit": "Speech reported by the chronicler, who admires him; it is not a document from Hermogen himself."
+  },
+  {
+   "id": "p5",
+   "label": "The death of Hermogen",
+   "ref": "Ch. 286",
+   "lines": [
+    7570,
+    7577
+   ],
+   "anchor": {
+    "line": 7572,
+    "words": "Онъ же новой велиый государь"
+   },
+   "speaker": "The chronicle, with words given to Hermogen",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He blesses those marching to free Moscow, curses the Russian traitors, is starved, and dies on 17 February 7120 (1612).",
+   "limit": "A short memorial account that presents him as a confessor."
+  },
+  {
+   "id": "p6",
+   "label": "Choosing Michael Romanov",
+   "ref": "Ch. 328-330",
+   "lines": [
+    8195,
+    8245
+   ],
+   "anchor": {
+    "line": 8196,
+    "words": "бы имъ изобрати государя"
+   },
+   "speaker": "The chronicle",
+   "questions": [],
+   "establishes": "An assembly from all towns meets, is disturbed by rival wishes, and settles on the young Michael Romanov, whom the writer calls chosen by God.",
+   "limit": "Told from the winning side, which reads the choice as God's. It says others used bribes to seek the throne."
+  },
+  {
+   "id": "p7",
+   "label": "Filaret becomes patriarch",
+   "ref": "Ch. 395-396",
+   "lines": [
+    9372,
+    9410
+   ],
+   "anchor": {
+    "line": 9379,
+    "words": "въ православную христ!янскую вру и быль бы ва престолв"
+   },
+   "speaker": "The chronicle",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The tsar and the people ask his father Filaret to take the patriarchal see; the Patriarch of Jerusalem consecrates him, and he also governs state affairs.",
+   "limit": "The chronicle's praise of the tsar's own father."
+  },
+  {
+   "id": "p8",
+   "label": "Fire read as God's warning",
+   "ref": "Ch. 421",
+   "lines": [
+    9662,
+    9672
+   ],
+   "anchor": {
+    "line": 9662,
+    "words": "421. О пожаАРЬХхЪ"
+   },
+   "speaker": "The chronicle",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Great fires and a storm in Moscow are explained as God's merciful punishment meant to turn people from sin.",
+   "limit": "One writer's reading of one disaster."
+  }
+ ]
+}

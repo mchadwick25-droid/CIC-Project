@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "ursinus-commentary-on-the-heidelberg-catechism-wil/ursinus-commentary-on-the-heidelberg-catechism-english",
+ "file": "ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt",
+ "title": "Ursinus's Commentary on the Heidelberg Catechism (Williard's English)",
+ "row_ids": [
+  "ursinus_commentary-on-the-heidelberg-catechism_williard1852--ursinus-commentary-on-the-heidelberg-catechism-english"
+ ],
+ "work_lines": [
+  62,
+  41916
+ ],
+ "in_brief": "Zacharias Ursinus's lectures explaining the Heidelberg Catechism question by question, in an 1852 English translation from a later Latin edition prepared after his death. It gives a Reformed teacher's case on salvation, sacraments and worship, often against named opponents.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book explains the Heidelberg Catechism question by question: the answer, then an exposition that often states objections and replies to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3699,
+     "words": "What is thy only comfort in life and death"
+    },
+    {
+     "line": 22590,
+     "words": "To this it is objected"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Nevin's introduction says students took notes of Ursinus's lectures. Defective printings followed his death, so his friend David Pareus revised the whole, published at Heidelberg in 1591.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 891,
+     "words": "Notes of his lectures"
+    },
+    {
+     "line": 895,
+     "words": "David Parens, who possessed besides all necessary"
+    },
+    {
+     "line": 900,
+     "words": "it appeared first in the year 1591"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Ursinus lectured through the Catechism yearly, a custom Nevin says he is said to have kept up to 1577. Nevin dates his death to 6 March 1583.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 890,
+     "words": "This custom he"
+    },
+    {
+     "line": 891,
+     "words": "is said to have kept up regularly, on to the year 1577"
+    },
+    {
+     "line": 992,
+     "words": "6th of March, 1583"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Nevin judges that the Catechism itself owes something to other hands, but that its plan and spirit are Ursinus's. The translator calls Ursinus its chief compiler.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 302,
+     "words": "authorship of this symbol must"
+    },
+    {
+     "line": 304,
+     "words": "genial product, plainly, of a single mind"
+    },
+    {
+     "line": 239,
+     "words": "the chief compiler of this symbol"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Nevin says Elector Frederick the Third, seeking to settle the Palatinate's quarrel over the Lord's Supper, appointed Ursinus in 1562, with Caspar Olevianus, to form the Catechism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 505,
+     "words": "rule of faith for his dominions"
+    },
+    {
+     "line": 575,
+     "words": "appointed in 1562, by the Elector Frederick"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Its prolegomena say the Catechism was taught in the schools and churches of the Palatinate. Nevin says these lectures were given at the University.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2756,
+     "words": "WHICH WAS PREPARED FOR, AND TAUGHT IN THE SCHOOLS"
+    },
+    {
+     "line": 889,
+     "words": "made it a point to go over the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The exposition speaks as a Reformed teacher. It argues sharply against Catholics (whom it calls Papists), against Anabaptists, and against those Lutherans who teach that Christ's body is everywhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22583,
+     "words": "slander which the Papists bring"
+    },
+    {
+     "line": 24430,
+     "words": "The Anabaptists, therefore, in denying baptism"
+    },
+    {
+     "line": 27005,
+     "words": "seize the shield of ubiquity"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work was translated into this English from Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "TRANSLATED FROM THE ORIGINAL LATIN"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is G. W. Williard's second American edition (Columbus, 1852). He worked from a Geneva Latin printing of 1616 and constantly consulted Parry's older English in a 1645 printing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "SECOND AMERICAN EDITION."
+    },
+    {
+     "line": 157,
+     "words": "printed in the year 1645"
+    },
+    {
+     "line": 173,
+     "words": "in the year 1616"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Williard inserted short, restyled extracts from Parry's English that neither of his Latin copies had, marking them 'addenda'. Such passages are not evidence for the Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "old English translation contains considerable matter"
+    },
+    {
+     "line": 203,
+     "words": "marked by the word"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Williard says he kept the author's sense, but the style sometimes required liberty, and he expects errors remain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "liberty on the part of the Translator"
+    },
+    {
+     "line": 191,
+     "words": "number of errors will no doubt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Nevin says the closing condemnation of the mass in Question 80 is missing from the Catechism's first two editions and was added by the Elector Frederick's authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 715,
+     "words": "wanting in the first two editions"
+    },
+    {
+     "line": 716,
+     "words": "by the authority of the Elector Frederick"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The title page gives the commentary as Dr. Zacharias Ursinus's, translated by the Rev. G. W. Williard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "ZACHARIAS URSINUS"
+    },
+    {
+     "line": 92,
+     "words": "BY THE REV. G. W. WILLIARD"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where this text of the lectures was revised: Nevin's introduction, lines 330-1110, and the translator's preface, lines 90-330"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The only comfort in life and death",
+   "ref": "Question 1",
+   "lines": [
+    3696,
+    3900
+   ],
+   "anchor": {
+    "line": 3773,
+    "words": "a comfort consisting in the assurance of"
+   },
+   "speaker": "The Catechism's answer and Ursinus's exposition",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Comfort is assurance of free forgiveness and hope of eternal life, given by the Spirit through the gospel, and holds under temptation and weak faith.",
+   "limit": "A Reformed teacher's account of what believers may have. It does not report how ordinary people in the Palatinate felt."
+  },
+  {
+   "id": "p2",
+   "label": "How a sinner is righteous before God",
+   "ref": "Question 60",
+   "lines": [
+    21921,
+    22323
+   ],
+   "anchor": {
+    "line": 21929,
+    "words": "Only by a true faith in Jesus Christ"
+   },
+   "speaker": "The Catechism's answer and Ursinus's exposition",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Christ's righteousness is imputed to the believer by grace; faith is the instrument that receives it, and works cannot be the ground.",
+   "limit": "Reformed doctrine as taught from the Catechism, written against rival accounts; scan errors are frequent."
+  },
+  {
+   "id": "p3",
+   "label": "Does faith alone make people careless?",
+   "ref": "Question 64",
+   "lines": [
+    22571,
+    22824
+   ],
+   "anchor": {
+    "line": 22583,
+    "words": "slander which the Papists bring"
+   },
+   "speaker": "Ursinus, answering objections, many of which he attributes to Catholics",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He answers that those joined to Christ bear fruits of thankfulness; good works are required as evidence of faith and gratitude, not as the means of being justified.",
+   "limit": "The objections, two of them traced to Osiander, are stated in order to be answered; they are not the objectors' own full account."
+  },
+  {
+   "id": "p4",
+   "label": "Whether there is predestination",
+   "ref": "On the church: eternal predestination",
+   "lines": [
+    20112,
+    20337
+   ],
+   "anchor": {
+    "line": 20144,
+    "words": "predestination, or election and"
+   },
+   "speaker": "Ursinus's exposition, with objections and replies",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "He affirms an eternal decree saving some and condemning others, argues it from scripture, and replies to objections that it is unfair or takes away comfort.",
+   "limit": "One Reformed theologian's argument. Objections are voiced to be refuted."
+  },
+  {
+   "id": "p5",
+   "label": "Can a believer be sure, or fall away?",
+   "ref": "On predestination, questions VI to IX",
+   "lines": [
+    20575,
+    20712
+   ],
+   "anchor": {
+    "line": 20580,
+    "words": "But of our own election in particular"
+   },
+   "speaker": "Ursinus's exposition",
+   "questions": [
+    "C4.S4",
+    "C4.S3"
+   ],
+   "establishes": "Believers ought to be certain of their own election from faith and repentance; the elect may fall but not wholly or finally.",
+   "limit": "Theological teaching, not a record of anyone's experience. No one may judge another reprobate, he says."
+  },
+  {
+   "id": "p6",
+   "label": "Why infants are baptised",
+   "ref": "Question 74",
+   "lines": [
+    24320,
+    24976
+   ],
+   "anchor": {
+    "line": 24359,
+    "words": "that belong to the covenant and church"
+   },
+   "speaker": "The Catechism's answer and Ursinus's arguments against Anabaptists",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Children of believers belong to God's covenant and church, so baptism, in place of circumcision, is to be given them. Contempt of baptism, he adds, not lack of it, shuts people out.",
+   "limit": "A polemic: Anabaptist objections appear as their opponent frames them, and are condemned in harsh terms."
+  },
+  {
+   "id": "p7",
+   "label": "The Lord's Supper and the mass",
+   "ref": "Question 80",
+   "lines": [
+    27308,
+    27745
+   ],
+   "anchor": {
+    "line": 27416,
+    "words": "testifies to us that we have a free pardon"
+   },
+   "speaker": "Ursinus's exposition against the Catholic mass",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He sets Christ's once-made sacrifice and heavenly presence against daily offering and bodily presence, and says the mass must be abolished.",
+   "limit": "A hostile Reformed account of the mass. Nevin says the answer's closing condemnation was a later addition to the Catechism."
+  },
+  {
+   "id": "p8",
+   "label": "Images in churches",
+   "ref": "Question 98",
+   "lines": [
+    34161,
+    34396
+   ],
+   "anchor": {
+    "line": 34182,
+    "words": "images and statues are not to be"
+   },
+   "speaker": "The Catechism's answer and Ursinus's exposition",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Images of God or saints should be removed from churches even if unworshipped, after teaching, and by public authority, not private persons.",
+   "limit": "A Reformed case against keeping images; the defenders' arguments appear only as objections."
+  }
+ ]
+}

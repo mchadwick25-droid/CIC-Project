@@ -1,0 +1,274 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v1-selected-jacobs-spaeth1915/selections-from-luther-s-prefaces-to-his-works-1539-and-1545",
+ "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
+ "title": "Luther's prefaces to his collected works, 1539 and 1545 (selections)",
+ "row_ids": [
+  "luther_works-v1-selected_jacobs-spaeth1915--selections-from-luther-s-prefaces-to-his-works-1539-and-1545"
+ ],
+ "work_lines": [
+  250,
+  431
+ ],
+ "in_brief": "Two prefaces by Luther to collected editions of his writings, in English. In 1539 he puts Scripture above Fathers, Councils and his own books. In 1545 he looks back and asks readers to bear with his early writings, in which he had yielded much to the pope. The second is marked as taken from a preface to the complete works.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Both pieces are Luther's own prefaces in the first person: one to the first part of his German works, one to the reader of his complete works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 255,
+     "words": "LUTHER'S PREFACE TO THE FIRST PART OF HIS GERMAN WORKS"
+    },
+    {
+     "line": 350,
+     "words": "DR. MARTIN LUTHER TO THE CHRISTIAN READER"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume dates the first preface to 1539 and the second to 1545.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "EDITION OF 1539"
+    },
+    {
+     "line": 351,
+     "words": "EDITION OF 1545"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Luther addresses whoever takes up his books, and in 1545 speaks directly to the Christian reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 313,
+     "words": "I only ask in all kindness"
+    },
+    {
+     "line": 354,
+     "words": "Above all things I beseech the Christian reader"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "In 1539 Luther says others are bent on collecting and printing his books against his wish, and that he cannot prevent it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 296,
+     "words": "Since, however, I cannot prevent it, and, without my wish"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are prefaces to collected works. The volume heads them as selections, and its note marks the 1545 piece as taken from the preface to the Complete Works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 250,
+     "words": "SELECTIONS FROM LUTHER'S PREFACES TO HIS WORKS"
+    },
+    {
+     "line": 415,
+     "words": "From the Preface to the Complete Works (1545)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The 1545 account is Luther's look back. He says he was once a monk and raving papist, ready to kill, or help kill, those who would not obey the pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 356,
+     "words": "knowing that before now I too"
+    },
+    {
+     "line": 360,
+     "words": "zeal, I would have been ready to do murder"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Luther warns that his earliest books concede to the pope many points of faith that he later condemned. He asks readers to put this down to the time and to his ignorance and inexperience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 377,
+     "words": "Therefore, Christian reader, thou wilt find in my earliest books"
+    },
+    {
+     "line": 380,
+     "words": "and condemned for the most horrible blasphemy and abomination"
+    },
+    {
+     "line": 384,
+     "words": "Thou wilt therefore ascribe this my error"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Both prefaces call the pope Antichrist. The editor notes that Luther had repeatedly expressed this conviction long before 1545.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "the pope would not have become"
+    },
+    {
+     "line": 408,
+     "words": "and that the kingdom of his Vicar, the"
+    },
+    {
+     "line": 429,
+     "words": "Long before this Luther had repeatedly expressed the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The volume's translators say they worked from Latin and German. The notes say the English follows the Berlin edition's text, without naming the language of each preface.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "The languages from which the following translations have been"
+    },
+    {
+     "line": 334,
+     "words": "[1] Text as given in the Berlin Edition"
+    },
+    {
+     "line": 415,
+     "words": "[1] From the Preface to the Complete Works (1545). Text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the 1915 Philadelphia edition, volume I. Its contents credit the prefaces to C. M. Jacobs. Notes to both prefaces give the Berlin edition as their text, which the translators call modernized.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "LUTHER'S PREFACES (C. M. Jacobs)"
+    },
+    {
+     "line": 232,
+     "words": "The text of the _Berlin Edition_"
+    },
+    {
+     "line": 334,
+     "words": "[1] Text as given in the Berlin Edition"
+    },
+    {
+     "line": 416,
+     "words": "according to the Berlin Edition of the Buchwald and others"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Luther names Augustine as his example in submitting to Scripture alone, and says that, like Augustine, he is one who has grown by writing and teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "In this I follow the example of St. Augustine"
+    },
+    {
+     "line": 395,
+     "words": "thou mayest know and remember that I am one of those who"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "In 1539 Luther says he would gladly have seen all his books forgotten and destroyed, because he fears that collecting many books draws people away from Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 260,
+     "words": "I would gladly have seen all my books forgotten and destroyed"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture above Fathers, Councils and Luther's own books",
+   "ref": "Preface of 1539",
+   "lines": [
+    259,
+    330
+   ],
+   "anchor": {
+    "line": 280,
+    "words": "Then, too, it was our intention and our hope"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Luther wants his books not to hinder study of Scripture; he grants that some Fathers and Councils should be kept as witnesses, but says the Prophets and Apostles must teach.",
+   "limit": "Luther's own statement about his books and authority, made to readers of his collected works; his reading of Augustine is his own claim."
+  },
+  {
+   "id": "p2",
+   "label": "Luther looks back on his early devotion to the pope",
+   "ref": "Preface of 1545",
+   "lines": [
+    354,
+    411
+   ],
+   "anchor": {
+    "line": 373,
+    "words": "earnest and in all fidelity; the more so because I shrank from"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "He says he fell into the controversy without intending it, was at first alone and unskilled, and conceded to the pope many points that he later condemned.",
+   "limit": "A self-portrait looking back, in a polemical tone; the volume marks the text as taken from the 1545 preface."
+  }
+ ]
+}

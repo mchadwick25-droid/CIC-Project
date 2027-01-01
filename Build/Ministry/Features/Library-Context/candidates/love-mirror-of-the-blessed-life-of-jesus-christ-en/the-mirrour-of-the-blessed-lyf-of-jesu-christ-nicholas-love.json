@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "love-mirror-of-the-blessed-life-of-jesus-christ-en/the-mirrour-of-the-blessed-lyf-of-jesu-christ-nicholas-love",
+ "file": "love_mirror-of-the-blessed-life-of-jesus-christ-enm_powell1908.txt",
+ "title": "The Mirror of the Blessed Life of Jesus Christ, by Nicholas Love (Middle English, ed. Powell, 1908)",
+ "row_ids": [
+  "love_mirror-of-the-blessed-life-of-jesus-christ-enm_powell1908--the-mirrour-of-the-blessed-lyf-of-jesu-christ-nicholas-love-middle-english-ed-l-f-powell--carthusian",
+  "love_mirror-of-the-blessed-life-of-jesus-christ-enm_powell1908--the-mirrour-of-the-blessed-lyf-of-jesu-christ-nicholas-love-middle-english-ed-l-f-powell-2",
+  "love_mirror-of-the-blessed-life-of-jesus-christ-enm_powell1908--the-mirrour-of-the-blessed-lyf-of-jesu-christ-nicholas-love-middle-english-ed-l-f-powell-3",
+  "love_mirror-of-the-blessed-life-of-jesus-christ-enm_powell1908--the-mirrour-of-the-blessed-lyf-of-jesu-christ-nicholas-love-middle-english-ed-l-f-powell"
+ ],
+ "work_lines": [
+  264,
+  18250
+ ],
+ "in_brief": "A Middle English life of Christ for simple readers, adapted from a Latin work ascribed to Bonaventure by Nicholas Love, Carthusian prior of Mount Grace, before 1410. It asks readers to imagine themselves present at Christ's deeds. It also defends church teaching on confession and the sacrament against the Lollards.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book's closing Latin note says Nicholas Love, prior of the Carthusian house of Mount Grace, translated it from Latin into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18246,
+     "words": "Ifte  liber  tranflatus  fuit  de  latino  in  anglicum"
+    },
+    {
+     "line": 18247,
+     "words": "dominum  Nicholaum  loue  /  Priorem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The 1908 editor reports that one manuscript of about 1460 names T. Morton instead. He says nothing is definitely known of Love beyond the manuscripts naming him translator.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "'Explicit  liber  speculum  vite"
+    },
+    {
+     "line": 175,
+     "words": "definitely  known  about  Nicholas  Love"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor dates the translation before 1410, the year it was presented to Archbishop Arundel, whom he calls a vigorous persecutor of the Lollards.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "before  1410  ;  in  that  year  it"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The editor places Love at the Carthusian house of Mount Grace de Ingelby in Yorkshire.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "Nicholas  Love,  prior  of  the  Carthusian  house  of  Mount"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "It is a free translation of parts of the Latin Meditationes Vitae Christi, which the editor says was ascribed most often to Saint Bonaventure, and also to two others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "lation  of  portions  of  the  Latin  Meditationes"
+    },
+    {
+     "line": 166,
+     "words": "the  Augustinian  Cardinal  Bonaventura  Baduarius"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "A reader's note says N in the margin marks matter added in English, and B marks where the Latin author's words resume. Check these marks before citing a passage as Love's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 583,
+     "words": "margine  ponitur  litera"
+    },
+    {
+     "line": 590,
+     "words": "litera  .B.  prout  legenti"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The prologue says books are written in Latin for clergy and also in English for unlearned people, and it offers this one for those of simple understanding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "devou3t  men  r  not  onliche  to  clerkes  in  latyn"
+    },
+    {
+     "line": 671,
+     "words": "englifh  to  lewed  men  and  wommen"
+    },
+    {
+     "line": 690,
+     "words": "of  fymple  vnderftondynge"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The prologue says it was written in English at the urging and prayer of some devout souls, to build up such readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 684,
+     "words": "fore  /  at  the  inftaunce  and  the  prayer  of  fomme  deuoute"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "A devotional life of Christ for meditation, arranged in seven parts for the days of the week, though the ending frees readers from following the days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 963,
+     "words": "is  deuyded  and  departed  in  vij  parties"
+    },
+    {
+     "line": 16999,
+     "words": "femeth  not  conuenient  to  folowe  the  proceffe"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The writer says scenes and speeches that Scripture or the doctors cannot support are to be taken only as devout imagining of what might have happened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 768,
+     "words": "ben  fpoken  of  /  and  it  mowe  not  be  preued"
+    },
+    {
+     "line": 772,
+     "words": "taken  none  othere  wife  than  as  a  devoute"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The writer upholds Church teaching on confession to a priest and on the sacrament against the Lollards, calling them disciples of Antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18052,
+     "words": "how  the  difciples"
+    },
+    {
+     "line": 18053,
+     "words": "of  Antecrift  /  that  ben  cleped  lollardes"
+    },
+    {
+     "line": 7285,
+     "words": "after  the  falfe  opinioun  of  lollardes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in Middle English, translated from Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18246,
+     "words": "de  latino  in  anglicum"
+    },
+    {
+     "line": 687,
+     "words": "englifch  /  with  more  putte  to  in  certeyn  parties"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Powell's 1908 Oxford text follows a Brasenose College manuscript of about 1430, compared with two later ones, with punctuation supplied by the editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "manuscript  I  have"
+    },
+    {
+     "line": 214,
+     "words": "The  two  manuscripts  which  I  have  collated"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor knew twenty-three manuscripts differing little in text, and early printings by Caxton, Pynson and Wynkyn de Worde.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "The  number  of  manuscripts  is  very  great"
+    },
+    {
+     "line": 221,
+     "words": "was  printed  by  Caxton"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The prologue asks readers to make themselves present in mind at what Christ said and did, as if hearing and seeing it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 949,
+     "words": "make  the  in  thy  foule  prefent"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The note at the head of the held file says the scan reads the old long s as f throughout, so 'said' appears as 'faide'. Check spellings against the page image before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The OCR reads the long s as f throughout"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: who it is for and how to imagine Christ",
+   "ref": "Prohemium",
+   "lines": [
+    578,
+    1010
+   ],
+   "anchor": {
+    "line": 605,
+    "words": "C  Prohemium"
+   },
+   "speaker": "Love, speaking as writer and drawing on the Latin author and the church doctors.",
+   "questions": [
+    "C5.S2",
+    "C5.S6",
+    "C7.S3"
+   ],
+   "establishes": "Simple readers are to picture Christ's words and deeds as if present; imagined detail is allowed if it does not go against faith or good conduct.",
+   "limit": "A clergyman's programme for lay devotion. It says what he intended, not how readers used the book.",
+   "read_with": "The note on the N and B marks just before the prologue."
+  },
+  {
+   "id": "p2",
+   "label": "The Lord's Prayer before private prayers",
+   "ref": "Sermon on the mount, on prayer",
+   "lines": [
+    6796,
+    6927
+   ],
+   "anchor": {
+    "line": 6841,
+    "words": "this  mode  worthy  prayere  /  Pater  nofter"
+   },
+   "speaker": "The writer.",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The Lord's Prayer pleases God most and helps people most. Other devout prayers are good if they do not crowd it out; trusting them for bodily safety without right living is folly.",
+   "limit": "One writer's counsel to his readers. It shows a practice he wished to correct, not how widespread it was."
+  },
+  {
+   "id": "p3",
+   "label": "Mary Magdalene and confession to a priest",
+   "ref": "Ch. on Mary Magdalene",
+   "lines": [
+    7270,
+    7440
+   ],
+   "anchor": {
+    "line": 7286,
+    "words": "fchrifte of mowthe is not nedefulle"
+   },
+   "speaker": "The writer, answering an opinion he calls Lollard.",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Against the Lollard view that confessing to God in the heart is enough, the writer requires confession by mouth to a priest for deadly sin.",
+   "limit": "An opponent's view given in order to be answered. It is not a Lollard statement in their own words."
+  },
+  {
+   "id": "p4",
+   "label": "Martha and Mary: active and contemplative life",
+   "ref": "Chapter xxxiii",
+   "lines": [
+    9351,
+    9560
+   ],
+   "anchor": {
+    "line": 9356,
+    "words": "Maria  /  as  holy  men  and  doctoures  wryten"
+   },
+   "speaker": "The writer, condensing the Latin author and then adding remarks of his own.",
+   "questions": [],
+   "establishes": "Active life should purge vice before contemplation; the writer says many recluses and hermits of his time lack that training.",
+   "limit": "A Carthusian's judgement on his own day, not a measure of how many recluses fell short."
+  },
+  {
+   "id": "p5",
+   "label": "Imagining the Passion: the godhead held back",
+   "ref": "Passion, opening",
+   "lines": [
+    12428,
+    12530
+   ],
+   "anchor": {
+    "line": 12428,
+    "words": "C  Of  the  paffioun  of  oure  lorde  Jefu  crifte"
+   },
+   "speaker": "The writer, partly from the Latin author.",
+   "questions": [
+    "C1.S3",
+    "C1.S6"
+   ],
+   "establishes": "Readers should think of Christ as a tender young man suffering fully as man, having held back divine power, to redeem mankind.",
+   "limit": "A devotional instruction for stirring compassion. It is not a formal treatment of doctrine."
+  },
+  {
+   "id": "p6",
+   "label": "Treatise on the sacrament of the altar",
+   "ref": "A short treatise of the sacrament",
+   "lines": [
+    17042,
+    17390
+   ],
+   "anchor": {
+    "line": 17046,
+    "words": "Memoriam  fecit  mirabilium"
+   },
+   "speaker": "The writer of the appended treatise.",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ is truly and bodily present under the form of bread. Those who receive in deadly sin, and heretics who say the bread stays bread, eat to their own harm.",
+   "limit": "A defence of church teaching against dissent. Its account of opponents' reasons is its own."
+  },
+  {
+   "id": "p7",
+   "label": "Lollards, Aristotle and the sacrament",
+   "ref": "Treatise, on miracles and Antichrist",
+   "lines": [
+    18030,
+    18140
+   ],
+   "anchor": {
+    "line": 18088,
+    "words": "fciencer therfore the forfeide maifter of lollardes"
+   },
+   "speaker": "The writer.",
+   "questions": [
+    "C7.S2",
+    "C11.S3"
+   ],
+   "establishes": "The writer says the Lollards' master trusted Aristotle over church teaching on whether bread's qualities can remain without bread, and calls him deceived.",
+   "limit": "A hostile account of a teacher whom these lines do not name. It is evidence for the writer's side of the quarrel."
+  }
+ ]
+}

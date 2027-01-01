@@ -1,0 +1,342 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-divinatione-daemonum-on-the-divination-of-demons-csel-41",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "On the Divination of Demons",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-divinatione-daemonum-on-the-divination-of-demons-csel-41"
+ ],
+ "work_lines": [
+  29631,
+  30543
+ ],
+ "in_brief": "Augustine writes up a discussion with lay Christians about whether pagan gods can foretell events. He answers that demons predict through keen senses and experience, often err, and fall far short of the prophets.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine, reviewing his works, says a discussion made it necessary for him to write a small book on the divination of demons.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11305,
+     "words": "DIVINATIONE  DAEMONVM  LIBER"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11308,
+     "words": "ut  de  diuinatione  daemonum  libellum  scriberem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "It grew from a talk in the octave of a holy season with many lay Christians, where someone said an overthrow of the Serapis temple had been foretold.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29633,
+     "words": "Quodam die in diebus sanctis octauarum"
+    },
+    {
+     "line": 29643,
+     "words": "et affirmaretur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The objections voiced in the opening debate come from Christians, unnamed, who seem to have argued in order to learn how to answer pagans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29640,
+     "words": "tium, quamuis christiani essent"
+    },
+    {
+     "line": 29642,
+     "words": "uiderentur, quid paganis responderi oporteret"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It first records the exchange of objection and answer, then adds a continuous treatment that Augustine had promised and wrote when he had time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29820,
+     "words": "uideantur. ad hoc me postea responsurum esse promisi"
+    },
+    {
+     "line": 29822,
+     "words": "distuli, cum spatium datum est scribendo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "It was written after the overthrow of the Serapis temple at Alexandria, which Bardenhewer (1924) dates to 389. He also gives a range of years for the work, but the scan is damaged there.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29644,
+     "words": "dixisse nescio quem euersionem templi Serapis"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1391,
+     "words": "die  Zerstörung  des  Serapeion"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Augustine ends by hoping his pagan critics will deign to read it, and promises to answer their objections if these reach him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30541,
+     "words": "legant tamen haec nostra"
+    },
+    {
+     "line": 30542,
+     "words": "cum ad nos contradictiones eorum peruenerint"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He holds that demons foretell things through keen senses, swiftness and long experience in airy bodies, and that this does not make them better than good people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29825,
+     "words": "Daemonum eam esse naturam, ut aerii coi^poris sensu"
+    },
+    {
+     "line": 29907,
+     "words": "acrior. nec ideo tamen daemones"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Demons' predictions often fail or deceive, and he sets them far below the prophecy God works through holy angels and prophets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30062,
+     "words": "praenuntiant, cum tamen ab eis longe sit altitudo"
+    },
+    {
+     "line": 30101,
+     "words": "moribus contradicunt. in ceteris autem suis praedicationibus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "In the Retractations he says he stated too boldly how demons learn people's unspoken thoughts. That they do learn them he still holds; by what means is hard or impossible to discover.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11314,
+     "words": "rem  dixi  occultissimam"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11315,
+     "words": "audaciore  asseueratione,"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11316,
+     "words": "daemonum per nonnulla etiam experimenta"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is Zycha's edition (CSEL 41, 1900). Zycha says an eighth-century Cheltenham manuscript, though not free of faults, must be the guide.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1910,
+     "words": "quitate  et  bonitate  facile  primum  locum"
+    },
+    {
+     "line": 1971,
+     "words": "In  textu  constituendo  dux  sequendus  erit  Ch"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin. The held copy is scanned text with variant notes mixed into the pages, so wording needs checking against the print.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29633,
+     "words": "Quodam die in diebus sanctis octauarum"
+    },
+    {
+     "line": 6,
+     "words": "lat (with Latin apparatus criticus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "Bardenhewer lines 1382-1392, where the year range for this work is damaged in the scan; the Retractations entry (lines 11300-11330); the praefatio section (lines 1908-1988)"
+  },
+  {
+   "field": "place",
+   "looked_in": "the work's opening and ending (lines 29631-29665, 30505-30543), the Retractations entry, the praefatio section (lines 1908-1988)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God permits what he does not approve",
+   "ref": "chs. 1.1-2.4",
+   "lines": [
+    29633,
+    29741
+   ],
+   "anchor": {
+    "line": 29673,
+    "words": "respondi non ideo haec uideri iusta debere"
+   },
+   "speaker": "Augustine, with unnamed Christians putting objections",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Against the argument that pagan rites cannot be wrong if the almighty allows them, Augustine answers that God permits many plainly unjust acts and still judges them.",
+   "limit": "The objections are put for argument's sake by Christians; they are not a pagan's own words.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p2",
+   "label": "What demons are and how they know",
+   "ref": "chs. 3.7-4.8",
+   "lines": [
+    29825,
+    29999
+   ],
+   "anchor": {
+    "line": 29831,
+    "words": "praediti^ hoc est acrimonia"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "Demons have airy bodies with sharper senses and greater speed, and long experience, so they foretell and do marvels that lead some to worship them.",
+   "limit": "Augustine's account of spirits and nature, argued within his own time's ideas of the elements."
+  },
+  {
+   "id": "p3",
+   "label": "Disease, suggestion and the reading of signs",
+   "ref": "ch. 5.9",
+   "lines": [
+    30001,
+    30059
+   ],
+   "anchor": {
+    "line": 30007,
+    "words": "potestatem et morbos inmittere"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S2",
+    "C13.S1"
+   ],
+   "establishes": "He says demons are often allowed to send disease, to persuade people toward wrong through images in waking or sleep, and to read bodily signs of their thoughts.",
+   "limit": "Augustine later called his claim about how demons read thoughts too bold."
+  },
+  {
+   "id": "p4",
+   "label": "Why demons' forecasts are not prophecy",
+   "ref": "ch. 6.10",
+   "lines": [
+    30061,
+    30158
+   ],
+   "anchor": {
+    "line": 30064,
+    "words": "nam si quid de illa dei dispositione praenuntiant"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "When demons repeat what they hear from God's order they are right; otherwise they are often mistaken, like a doctor or farmer surprised by events, and they also lie.",
+   "limit": "A theological distinction by one bishop."
+  },
+  {
+   "id": "p5",
+   "label": "The fall of the Serapis temple and the prophets",
+   "ref": "chs. 6.11-8.12",
+   "lines": [
+    30160,
+    30355
+   ],
+   "anchor": {
+    "line": 30162,
+    "words": "Serapis daemon alicui cultorum saorum"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S5",
+    "C11.S2"
+   ],
+   "establishes": "He treats a demon's forecast of the temple's end as a late echo of what God's prophets had long foretold, and says God commanded that believers carry out the overthrow.",
+   "limit": "Augustine's Christian reading of the event, written for argument against pagan claims."
+  },
+  {
+   "id": "p6",
+   "label": "Answer to pagan mockery",
+   "ref": "ch. 10.14",
+   "lines": [
+    30455,
+    30543
+   ],
+   "anchor": {
+    "line": 30507,
+    "words": "tiam suam. illud scio, quod isti inrisores"
+   },
+   "speaker": "Augustine, quoting scripture",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He says the few remaining pagan teachers mock Christians as unlearned, claims their number falls yearly, and answers with Paul on the folly of the cross and with Isaiah.",
+   "limit": "A confident partisan claim about pagan numbers, not a count."
+  }
+ ]
+}

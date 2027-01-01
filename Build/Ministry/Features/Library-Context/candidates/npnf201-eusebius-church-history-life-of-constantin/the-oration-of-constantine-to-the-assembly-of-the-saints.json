@@ -1,0 +1,422 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf201-eusebius-church-history-life-of-constantin/the-oration-of-constantine-to-the-assembly-of-the-saints",
+ "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+ "title": "Constantine, Oration to the Assembly of the Saints",
+ "row_ids": [
+  "npnf201_eusebius-church-history-life-of-constantine--the-oration-of-constantine-to-the-assembly-of-the-saints"
+ ],
+ "work_lines": [
+  68126,
+  70417
+ ],
+ "in_brief": "A long religious address in Constantine's name for the day of the Passion, handed down after Eusebius's Life of Constantine. It argues for one God and for Christ, and treats persecutors as punished. Editors disagree on whether it is genuine.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Eusebius says he intends to annex one of the emperor's translated discourses, the one Constantine inscribed to the assembly of the saints.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66972,
+     "words": "translated I intend to annex, by way of specimen"
+    },
+    {
+     "line": 66973,
+     "words": "which he inscribed"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Richardson (1890) judges the doubts about its authenticity insufficiently grounded. Heikel (1902) concludes that neither Constantine nor Eusebius wrote it and calls it a forgery; he reports that Seeck found no internal grounds against it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60198,
+     "words": "The Authenticity of"
+    },
+    {
+     "line": 60200,
+     "words": "but without sufficient reason"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5417,
+     "words": "Wenn also die Rede weder von Constantin, noch von Eusebius"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5064,
+     "words": "keine inneren Gründe gegen die Echtheit der Oratio gefunden"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The speech opens by saying the day of the Passion has arrived. Richardson says it was given on Good Friday, though the year is not known.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 68151,
+     "words": "in a word, the day of the Passion"
+    },
+    {
+     "line": 60206,
+     "words": "It was delivered"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Richardson reports that it has been placed before 324, but says its mention of events and its character suggest a considerably later date.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60207,
+     "words": "but in what year or where is not known. It has been"
+    },
+    {
+     "line": 60209,
+     "words": "and the character of the work itself suggest"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Eusebius says Constantine wrote his orations in Latin and interpreters put them into Greek. Heikel (1902) argues that the Virgil section here cannot come from a Latin original.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 66969,
+     "words": "The emperor was in the habit of composing his orations"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5335,
+     "words": "sondern von Anfang an diese Form gehabt habe"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The speaker addresses the Church and gathered hearers, among them those he calls beloved doctors and friends, asking them to correct any errors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68152,
+     "words": "best beloved doctors, and ye, my friends"
+    },
+    {
+     "line": 68219,
+     "words": "On you, then, I call, who are best instructed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a long discourse of Christian argument, moving from God and creation through Christ to prophecy, conduct and the fate of persecutors.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 68251,
+     "words": "who is ever above all existence"
+    },
+    {
+     "line": 70285,
+     "words": "To thee, Decius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Eusebius says he intends to annex a speech of this title as a sample, so that no one may think his praise empty. Heikel (1902) argues he never did so.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 66974,
+     "words": "that no one may have"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5413,
+     "words": "nicht dazu, seine Absicht, die Rede Constantins ihr anzuschliessen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It speaks as a victorious ruler who credits his success to piety and treats persecuting emperors as punished by God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70194,
+     "words": "To thee, Piety, I ascribe the cause of my own prosperity"
+    },
+    {
+     "line": 70344,
+     "words": "At length, indeed, the providence of God took vengeance"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The speech draws on an acrostic verse it ascribes to the Erythraean Sibyl and on Virgil's Bucolics, reading both as pointing to Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69462,
+     "words": "occasion, however, having rushed into the sanctuary"
+    },
+    {
+     "line": 69776,
+     "words": "And again, in another passage of the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The speech itself notes that many who accept the Sibyl as a prophetess think these verses a forgery by a Christian; it rejects that, but the Bagster note here calls the acrostic a pious fiction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69730,
+     "words": "however, who admit that the Erythr"
+    },
+    {
+     "line": 69741,
+     "words": "composed after the advent and condemnation of Christ"
+    },
+    {
+     "line": 69564,
+     "words": "be regarded as the pious fiction of some writer"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Richardson says it shows a man of some learning, thought to be taken at second hand from Lactantius and others.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60203,
+     "words": "some learning, though learning taken at second hand"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The oration comes down appended to Eusebius's Life of Constantine, and its editions and translations are largely those of the Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60196,
+     "words": "The Editions and"
+    },
+    {
+     "line": 60201,
+     "words": "appended by Eusebius to his Life of Constantine"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the Bagster translation as revised by Ernest Cushing Richardson for this 1890 series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54312,
+     "words": "In accordance with the instruction of the editor-in-chief"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Richardson says the older translation is inflated, once using fourteen English words for seven Greek ones in this oration; his revision keeps much of its style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60045,
+     "words": "Herod, as, e.g. in the oration of Constantine"
+    },
+    {
+     "line": 54319,
+     "words": "care has been taken so far as possible not to destroy"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Heikel (1902) dates the speech after the Life of Constantine and, from the last strophe of its Sibylline acrostic, probably after the first half of the fifth century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5563,
+     "words": "Jedenfalls nach dem"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5570,
+     "words": "in die Zeit nach der ersten Hälfte des 5. Jahrhunderts"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Richardson's note on the oration, lines 60193-60212, Life IV.32, lines 66965-66978, and the oration's opening, lines 68142-68240"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "One God, not many",
+   "ref": "III",
+   "lines": [
+    68246,
+    68326
+   ],
+   "anchor": {
+    "line": 68277,
+    "words": "argument? To prove that there is One"
+   },
+   "speaker": "The speaker of the oration, presented as Constantine",
+   "questions": [
+    "C2.S1"
+   ],
+   "establishes": "God has no origin; the single steady order of the universe shows one director, since many gods would bring rivalry, confusion and uncertainty in prayer.",
+   "limit": "One speech's argument against many gods, from a speaker whose authorship has been questioned."
+  },
+  {
+   "id": "p2",
+   "label": "Honouring the martyrs",
+   "ref": "XII",
+   "lines": [
+    69060,
+    69127
+   ],
+   "anchor": {
+    "line": 69111,
+    "words": "the martyr’s life is one of sobriety"
+   },
+   "speaker": "The speaker of the oration, presented as Constantine",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Martyrs are remembered with hymns, praise and a bloodless thanksgiving sacrifice by assembled worshipers, and many give modest meals for the needy and those driven from home.",
+   "limit": "The practice as this speaker commends it, in a speech of persuasion; it is not a survey of what churches did."
+  },
+  {
+   "id": "p3",
+   "label": "Christ teaches endurance and sharing",
+   "ref": "XV",
+   "lines": [
+    69211,
+    69291
+   ],
+   "anchor": {
+    "line": 69260,
+    "words": "This is indeed heavenly wisdom, to"
+   },
+   "speaker": "The speaker of the oration, presented as Constantine",
+   "questions": [
+    "C1.S1"
+   ],
+   "establishes": "Christ visited the sick and poor, taught patience and sharing wealth, and forbade retaliation and the sword: better to suffer wrong than do it.",
+   "limit": "A summary of Christ's teaching in one speech. The words on the sword are drawn from the rebuke to a companion at Jesus's arrest, not from a discussion of soldiers."
+  },
+  {
+   "id": "p4",
+   "label": "The Sibyl's acrostic and Virgil as witnesses to Christ",
+   "ref": "XVIII-XIX",
+   "lines": [
+    69441,
+    69848
+   ],
+   "anchor": {
+    "line": 69447,
+    "words": "My desire, however, is to derive"
+   },
+   "speaker": "The speaker of the oration, presented as Constantine",
+   "questions": [
+    "C11.S3",
+    "C16.S2"
+   ],
+   "establishes": "The speaker quotes Sibylline verses about judgment and the cross as inspired, defends them against the charge of Christian forgery, and begins reading Virgil the same way.",
+   "limit": "The speaker's defence of the verses is no proof of their age. The Bagster notes call the acrostic a pious fiction and say the Cicero passage he cites does not refer to it.",
+   "read_with": "Chapters XX-XXI, lines 69849-70184"
+  },
+  {
+   "id": "p5",
+   "label": "Christian life and the coming judgment",
+   "ref": "XXIII",
+   "lines": [
+    70243,
+    70276
+   ],
+   "anchor": {
+    "line": 70247,
+    "words": "Compare our religion with your own."
+   },
+   "speaker": "The speaker of the oration, presented as Constantine",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Christians are described by concord, love, honesty and pity; God will review each life, giving everlasting life to the clear and penalties to the wicked.",
+   "limit": "A self-description set against opponents, showing an ideal."
+  },
+  {
+   "id": "p6",
+   "label": "The ends of the persecutors",
+   "ref": "XXIV-XXV",
+   "lines": [
+    70280,
+    70370
+   ],
+   "anchor": {
+    "line": 70323,
+    "words": "Nicomedia attests the fact; eyewitnesses"
+   },
+   "speaker": "The speaker of the oration, presented as Constantine",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Decius, Valerian and Aurelian are said to have met miserable ends for persecuting, and Diocletian to have lived in dread of lightning. The speaker claims to have witnessed the fire at Nicomedia.",
+   "limit": "A providential reading in a victorious ruler's voice, not a neutral account. Heikel (1902) denies that Constantine wrote it and calls its account of Diocletian's last years and the Nicomedia fire free invention."
+  }
+ ]
+}

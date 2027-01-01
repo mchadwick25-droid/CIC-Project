@@ -1,0 +1,420 @@
+{
+ "schema_version": 1,
+ "work_key": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/palinodiia-ili-kniga-oborony-katholicheskoi-palinodia-or-the",
+ "file": "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t4-rus_giltebrandt1878.txt",
+ "title": "Palinodiia: Zakhariia Kopystensky's book in defence of the Eastern Church (1621-1622)",
+ "row_ids": [
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t4-rus_giltebrandt1878--palinodiia-ili-kniga-oborony-katholicheskoi-palinodia-or-the",
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t4-rus_giltebrandt1878--palinodiia-ili-kniga-oborony-katholicheskoi-palinodia-or-the-2"
+ ],
+ "work_lines": [
+  20553,
+  81022
+ ],
+ "in_brief": "A large Orthodox defence written in 1621-1622 by the Kyiv monk Kopystensky against the union with Rome. It argues about Peter and the pope, the patriarchs, Kyiv's history and persecution. It was first printed in full in 1878.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The Palinodiia is a long defence of the Orthodox Church and its four Eastern patriarchs, answering those who had joined union with Rome and other opponents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21126,
+     "words": "оборону православной вфры святой"
+    },
+    {
+     "line": 76815,
+     "words": "Непрятель нашъ Вреуза"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The editors say it answers not only Lev Krevza's Defence of the Union, printed in 1617, but other polemicists against Orthodoxy as well, beginning with Skarga.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 254,
+     "words": "служить отвфтомь не одному только КревзЪ"
+    },
+    {
+     "line": 246,
+     "words": "напечатано въ 1617 году"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The author is Zakhariia Kopystensky. The preface is signed as hieromonk (a monk who is a priest); the title page calls him archimandrite (head of a monastery).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21202,
+     "words": "Теромонахъ Захар1а"
+    },
+    {
+     "line": 20573,
+     "words": "ПРЕЗЪ АРХИМАНДРИТА ЗАХАР!Ю"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The editors say he headed the Kyiv Caves monastery after Pletenetsky, who died in 1624. They report his death as 1626 by common account, or 1627 by newer research.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 118552,
+     "words": "авторъ «Палиноди», заняль"
+    },
+    {
+     "line": 118590,
+     "words": "онъ скончался 11 марта 1627 года"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The title page gives November 1621. The editors date the writing to 1621-1622.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20578,
+     "words": "ХРистл, 1621-го, МБОЯЦА НОЕМВРТА"
+    },
+    {
+     "line": 118566,
+     "words": "написанный въ 1621—1622 годахъ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Kopystensky says respected churchmen and lay people urged him many times, almost forced him, to write, and that he meant to show he was Orthodox.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20893,
+     "words": "Лкожъ я наймениий оть духовныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He writes for fellow Orthodox, and also for those who had left and for opponents, saying he owes all of them care for their salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20930,
+     "words": "отетупникомъ и противникомь нашимъ"
+    },
+    {
+     "line": 21161,
+     "words": "вфдай, чителнику, же въ благодати"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is an Orthodox partisan's case. He calls those in union apostates and says Orthodox are being harassed through secular power and hostile books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20825,
+     "words": "мордованя заживалють"
+    },
+    {
+     "line": 76815,
+     "words": "Непрятель нашъ Вреуза"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He says he argues from Old and New Testament, respected theologians, and authors and historians, and he lists the books of teachers he used.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21163,
+     "words": "доводячи зъ писма святого, старого и"
+    },
+    {
+     "line": 21451,
+     "words": "КАТАЛОГЪ КНИГЪ УЧИТЕЛЕЙ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The book is in the Ruthenian of the western lands, with Church Slavonic Bible quotations in notes; the volume's preface and editorial notes are Russian.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "a mixed Ruthenian, Church Slavonic, Polish and Latin volume"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors say church reviewers approved the work, yet it stayed unprinted in its day. Copies, often poor, circulated in Western and Eastern Rus; parts of two were printed in Kyiv in 1876.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118578,
+     "words": "въ свЪть не вышла"
+    },
+    {
+     "line": 118579,
+     "words": "мались списки, нерЗдко весьма неисправные"
+    },
+    {
+     "line": 118584,
+     "words": "частью воспроизведенныя"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The text was first printed in full by the Archaeographic Commission in 1878, from a Moscow Synodal copy compared with two other manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "изданная по Синодальному списку"
+    },
+    {
+     "line": 252,
+     "words": "Толетовскимъ спиекомъ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editors note that three letters Kopystensky marked for insertion at the end of Part Three are missing from all three copies they used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117905,
+     "words": "названныхъ трехъ писемъ не находится"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held copy is machine-read text with garbled Polish and some damaged notes. Check page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the Polish quotations (10 percent sample) and some marginal notes are garbled"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editors pass on two reports about the author's own manuscript: that it was recently lost from the Kyiv St Sophia library, and that it is kept in the Krasinski library in Warsaw.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 118581,
+     "words": "недавно утраченъ"
+    },
+    {
+     "line": 118586,
+     "words": "‹драгоцнный автографъ этого памятника борьбы"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The title page, dated 1621, calls him archimandrite. The editors say he took that post after Pletenetsky died in November 1624, so the title page wording may be later than the book.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20573,
+     "words": "ПРЕЗЪ АРХИМАНДРИТА ЗАХАР!Ю"
+    },
+    {
+     "line": 118552,
+     "words": "авторъ «Палиноди», заняль"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where it was written: title page and preface, lines 20553-21205, and the editors' note, lines 118550-118600"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he wrote: preface",
+   "ref": "Preface, columns 313-323",
+   "lines": [
+    20553,
+    21205
+   ],
+   "anchor": {
+    "line": 20893,
+    "words": "Лкожъ я наймениий оть духовныхъ"
+   },
+   "speaker": "Kopystensky",
+   "questions": [
+    "C6.S4",
+    "C9.S5",
+    "C3.S8"
+   ],
+   "establishes": "He reads the split with Rome and recent desertions against end-time prophecies, describes pressure on the Orthodox, and says holding to what was handed down is true unity and love.",
+   "limit": "One Orthodox writer's framing of the quarrel, with his own reckoning of dates and his view of opponents as apostates."
+  },
+  {
+   "id": "p2",
+   "label": "Against the Donation of Constantine",
+   "ref": "On the privilege of Emperor Constantine",
+   "lines": [
+    21231,
+    21450
+   ],
+   "anchor": {
+    "line": 21254,
+    "words": "овшемъ, подметъ небылой речи"
+   },
+   "speaker": "Kopystensky",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He argues the grant to Pope Sylvester is a forgery: councils give patriarchs equal honour, Constantine left Rome to a son, and even learned Latins doubt it.",
+   "limit": "A polemical argument using the historians he names. Its historical claims are his and need checking against other evidence."
+  },
+  {
+   "id": "p3",
+   "label": "Christ the rock; the apostles equal",
+   "ref": "Part I, section 1, article 1",
+   "lines": [
+    21930,
+    22449
+   ],
+   "anchor": {
+    "line": 22287,
+    "words": "Тремй выкладъ, же черезь имя"
+   },
+   "speaker": "Kopystensky, quoting church teachers",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Christ alone is chief shepherd and foundation and shares his offices equally with the apostles; he accepts four readings of 'rock' but relies on two: Christ himself, or Peter's confession.",
+   "limit": "An Orthodox reading of Matthew 16 against papal claims. The patristic quotations are as he gives them."
+  },
+  {
+   "id": "p4",
+   "label": "A persecuted church",
+   "ref": "Part II, section 10, article 4",
+   "lines": [
+    56960,
+    57466
+   ],
+   "anchor": {
+    "line": 57219,
+    "words": "которая преслЪдоване терпитъ, а не’"
+   },
+   "speaker": "Kopystensky, quoting scripture, church teachers and a letter of Patriarch Cyril",
+   "questions": [
+    "C14.S1",
+    "C9.S2"
+   ],
+   "establishes": "Turkish rule over Greeks and harassment of the Rus by uniates, Rome, Poles and Lithuanians should not shake believers; the true church is founded on suffering and does not persecute.",
+   "limit": "Consolation and argument from within a contested struggle, by a writer on the side he calls persecuted. The teachers and Cyril's letter are as he quotes them."
+  },
+  {
+   "id": "p5",
+   "label": "Kyiv's metropolitans and Constantinople",
+   "ref": "Part III, section 2, article 1",
+   "lines": [
+    69349,
+    69485
+   ],
+   "anchor": {
+    "line": 69361,
+    "words": "Бвесь.народъ Роскй, духовный"
+   },
+   "speaker": "Kopystensky, citing chroniclers",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "He says the Rus received faith from Constantinople, its metropolitans were consecrated by that patriarch, and none answered to the pope; Isidore lost the office when he submitted.",
+   "limit": "His historical case, built to deny that union restored an older bond. Treat the history as his claim."
+  },
+  {
+   "id": "p6",
+   "label": "No union without clergy and laity",
+   "ref": "Part IV, section 2, article 2",
+   "lines": [
+    76874,
+    77282
+   ],
+   "anchor": {
+    "line": 76881,
+    "words": "новъ не могли вщинати и"
+   },
+   "speaker": "Kopystensky",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He argues the union needed consent of all clergy orders and lay estates, townspeople included, citing Acts and the councils; laity share in faith questions and elections, not clergy discipline.",
+   "limit": "An argument made against one union by a monk opposed to it; it states what ought to happen."
+  },
+  {
+   "id": "p7",
+   "label": "Prince Ostrozsky and union",
+   "ref": "Part IV, section 2, article 4",
+   "lines": [
+    77718,
+    77975
+   ],
+   "anchor": {
+    "line": 77734,
+    "words": "бовБмъ архитупу не видЪлемъ"
+   },
+   "speaker": "Kopystensky, reporting a printed letter and what he heard",
+   "questions": [],
+   "establishes": "He doubts a printed letter ascribed to Ostrozsky, but argues it backs no desertion: the prince wanted union only if Rome returned to Eastern faith, and refused the uniate bishop.",
+   "limit": "A defender's account of a respected patron after the fact, partly on hearsay from people in Ostroh."
+  }
+ ]
+}

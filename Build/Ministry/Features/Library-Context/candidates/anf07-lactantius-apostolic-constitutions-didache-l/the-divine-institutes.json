@@ -1,0 +1,463 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/the-divine-institutes",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "The Divine Institutes, with the Epitome (Lactantius)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--the-divine-institutes"
+ ],
+ "work_lines": [
+  538,
+  8478
+ ],
+ "in_brief": "Lactantius's seven books attack pagan worship and philosophy and set out Christian teaching, justice, worship and hope; a shorter Epitome follows. He wrote partly in answer to attacks made during persecution. Some passages addressing Constantine are missing from some manuscripts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints the work as Lactantius's. Jerome's list of his books includes Divine institutes against the nations, seven books, and an Epitome of the same work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 478,
+     "words": "His principal work is The Christian Institutions"
+    },
+    {
+     "line": 41043,
+     "words": "institutes against the nations",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Seven books work from the falsehood of pagan worship and philosophy to true wisdom, justice, worship and the happy life, both refuting opponents and instructing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 577,
+     "words": "we have destined seven books"
+    },
+    {
+     "line": 4571,
+     "words": "another thing to instruct, which we do"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The author aims to direct the learned to true wisdom and the unlearned to true religion, and also to strengthen wavering Christians, especially those acquainted with literature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 556,
+     "words": "both the learned may be directed to true wisdom"
+    },
+    {
+     "line": 4444,
+     "words": "we shall strengthen those who belong to us"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "While he taught rhetoric in Bithynia and the temple of God was overthrown, two men wrote against Christianity. He says this moved him to answer all such writers at once.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4487,
+     "words": "When I was teaching rhetorical learning in Bithynia"
+    },
+    {
+     "line": 4567,
+     "words": "overthrow all who everywhere effect"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The volume's note identifies the second writer, a judge who pressed for persecution, as Hierocles.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4505,
+     "words": "Hierocles is referred to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He says Cyprian should not have answered an unbeliever from Scripture, but from reason and the man's own authorities. He undertakes to argue that way.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4573,
+     "words": "he ought to have been refuted not by the testimonies of Scripture"
+    },
+    {
+     "line": 4581,
+     "words": "especially be refuted by his own authorities"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Gibbon, quoted by the American editor, thought two original editions probable and was almost convinced the dedication belongs between 306 and 311. The editor suggests a third edition after Constantine's conversion.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9926,
+     "words": "the probable conjecture of two original editions"
+    },
+    {
+     "line": 9930,
+     "words": "between the years a.d. 306 and a.d. 311"
+    },
+    {
+     "line": 9946,
+     "words": "a third original edition"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The passages addressing Constantine are missing from some manuscripts and editions. The American editor asks whether they are Lactantius's own later additions or come from another edition.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7069,
+     "words": "The address to Constantine is wanting"
+    },
+    {
+     "line": 9938,
+     "words": "wanting in twenty-eight mss"
+    },
+    {
+     "line": 9946,
+     "words": "interpolations of Lactantius himself"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The appended Epitome is addressed to Pentadius and says the seven books were written long before. The translator says its authorship was questioned, but Jerome expressly assigns it to Lactantius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7153,
+     "words": "which we wrote a long time since"
+    },
+    {
+     "line": 482,
+     "words": "The authorship of this abridgment has been questioned"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The volume disagrees on how complete the Epitome is: the translator says it was later found nearly entire, while a note calls the text only a fragment.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 482,
+     "words": "discovered nearly entire"
+    },
+    {
+     "line": 7155,
+     "words": "We have here only a fragment"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The work names Minucius Felix, Tertullian and Cyprian as earlier defenders, and argues heavily from pagan authors such as Cicero and from Sibylline verses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4470,
+     "words": "Minucius Felix was of no ignoble rank"
+    },
+    {
+     "line": 5645,
+     "words": "What does Marcus Tullius say"
+    },
+    {
+     "line": 6810,
+     "words": "Erythræan Sibyl"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Fletcher's English translation in Ante-Nicene Fathers volume 7, made from Migne's edition. Chapter 23 of Book VI is printed only in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 516,
+     "words": "The translation has been made from Migne"
+    },
+    {
+     "line": 6011,
+     "words": "give this chapter in the original Latin"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is read here in English. It was written in Latin: the author sets the Greek word for repentance beside a Latin rendering he offers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6036,
+     "words": "the Greeks better and more significantly speak"
+    },
+    {
+     "line": 6038,
+     "words": "we may speak of in Latin"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The translator calls the author's claims as a theologian open to question, and the American editor says he is not always to be depended on in statements of doctrine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 512,
+     "words": "But his claims as a theologian are open to question"
+    },
+    {
+     "line": 458,
+     "words": "are not to be always depended on"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The author quotes Sibylline verses as prophecy. The volume's elucidation quotes a later scholar that the oracles as we have them are full of interpolations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8439,
+     "words": "They are full of interpolations"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Book V speaks of present persecution: opponents \"torture, put to death, and banish\" Christians. A Book VII address to Constantine, missing from some manuscripts, says Christians under his rule are no longer called impious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4442,
+     "words": "And therefore they torture, put to death, and banish"
+    },
+    {
+     "line": 7072,
+     "words": "But all fictions have now been hushed, most holy Emperor"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory notices, lines 418-520, the openings of Books I and V, and the end of Book VII"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What persecutors did to Christians",
+   "ref": "Book V, ch. 11",
+   "lines": [
+    4882,
+    4908
+   ],
+   "anchor": {
+    "line": 4897,
+    "words": "But it is impossible to relate"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He describes tortures, denied burial, a man in Phrygia who burnt a whole assembly, and judges who avoided killing. He saw a prefect in Bithynia overjoyed when one resister seemed to yield.",
+   "limit": "A Christian's charged account, written to condemn the persecutors. He speaks as a witness to some things and in general terms about the rest."
+  },
+  {
+   "id": "p2",
+   "label": "Religion cannot be forced",
+   "ref": "Book V, ch. 20",
+   "lines": [
+    5136,
+    5158
+   ],
+   "anchor": {
+    "line": 5140,
+    "words": "religion cannot be imposed by force"
+   },
+   "speaker": "Lactantius, challenging pagan priests and persecutors",
+   "questions": [
+    "C9.S2",
+    "C11.S6"
+   ],
+   "establishes": "He says religion must be taught by words, not forced by blows; that Christians teach and hold no one against his will; and that religion is defended by dying and patient endurance, not killing.",
+   "limit": "The argument of a writer whose people were being persecuted. It states what he holds should be done about belief."
+  },
+  {
+   "id": "p3",
+   "label": "Slaves and masters as brothers",
+   "ref": "Book V, ch. 15-16",
+   "lines": [
+    4994,
+    5019
+   ],
+   "anchor": {
+    "line": 5011,
+    "words": "we have no servants"
+   },
+   "speaker": "Lactantius, answering an imagined objector",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He says God made all equal, and Christians regard their servants as brothers and fellow-servants, though bodily conditions still differ.",
+   "limit": "One writer's ideal. It assumes free and slave remain in bodily condition; its concern is equal standing in spirit and before God."
+  },
+  {
+   "id": "p4",
+   "label": "Give to those who cannot repay",
+   "ref": "Book VI, ch. 12-13",
+   "lines": [
+    5676,
+    5737
+   ],
+   "anchor": {
+    "line": 5696,
+    "words": "The ransoming of captives"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C10.S4",
+    "C10.S2",
+    "C12.S5",
+    "C4.S7"
+   ],
+   "establishes": "He urges ransoming captives, care for orphans, widows and the sick, and burial of strangers, without hope of return. God, he says, remits sins for mercy, but that is no licence.",
+   "limit": "Moral teaching, much of it argued against Cicero. It says what should be done; it is not a report of what a particular church did."
+  },
+  {
+   "id": "p5",
+   "label": "Shows, killing and exposed infants",
+   "ref": "Book VI, ch. 20",
+   "lines": [
+    5926,
+    5956
+   ],
+   "anchor": {
+    "line": 5942,
+    "words": "Therefore let no one imagine"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C9.S4",
+    "C8.S5",
+    "C12.S1"
+   ],
+   "establishes": "He rejects watching killing in the arena, says a just man may not wage war or bring capital charges, and condemns strangling or exposing newborns.",
+   "limit": "One writer's strict teaching; the volume's note thinks his words on war and killing go further than Scripture seems to warrant. It is teaching, not a report of what believers practised."
+  },
+  {
+   "id": "p6",
+   "label": "Heresies and the Catholic Church",
+   "ref": "Book IV, ch. 30",
+   "lines": [
+    4358,
+    4392
+   ],
+   "anchor": {
+    "line": 4384,
+    "words": "alone which retains true worship"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C6.S5",
+    "C6.S4"
+   ],
+   "establishes": "He traces divisions to demons, ambition and weak learning, says named groups ceased to be Christians, and marks the true Church by confession and repentance.",
+   "limit": "His side's account of rivals, who also claimed the name. Some editions omit \"Arians\" from the list."
+  },
+  {
+   "id": "p7",
+   "label": "Judgment, fire and waiting after death",
+   "ref": "Book VII, ch. 20-21",
+   "lines": [
+    6808,
+    6888
+   ],
+   "anchor": {
+    "line": 6879,
+    "words": "all are detained in one and a common place"
+   },
+   "speaker": "Lactantius, quoting Sibylline verses and answering objections",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S5",
+    "C3.S7"
+   ],
+   "establishes": "He teaches that those who never knew God are already condemned, the rest are judged, all souls wait in one place, and punishment by fire is everlasting.",
+   "limit": "One writer's picture, mixing Scripture, Sibyls and poets. It should not be read as the settled teaching of the whole church."
+  },
+  {
+   "id": "p8",
+   "label": "When will the end come?",
+   "ref": "Book VII, ch. 25",
+   "lines": [
+    7035,
+    7049
+   ],
+   "anchor": {
+    "line": 7041,
+    "words": "does not exceed the limit of two hundred years"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "He expects the end within about two hundred years at most, and holds that it need not be feared while the city of Rome stands.",
+   "limit": "His calculation from a six-thousand-year scheme. He says those who reckon the years differ considerably."
+  }
+ ]
+}

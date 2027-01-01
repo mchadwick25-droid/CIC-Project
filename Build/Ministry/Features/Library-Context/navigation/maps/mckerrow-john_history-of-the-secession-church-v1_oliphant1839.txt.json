@@ -1,0 +1,13 @@
+{"file":"mckerrow-john_history-of-the-secession-church-v1_oliphant1839.txt","sha256":"3de89541bb57f101e49fa7f007948d876c1181dda036208030c8f8861edfa0a1","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":170112,"covered":0.994,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":118200,"ok":true},"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":0.75,"median_words":17583,"ok":true}},"contents_lines":[[218,467],[1268,1296],[13342,13374],[13385,13408]]},"sections":[
+["preface",1,"PREFACE.",59,206,1031,1,"049e1aaae01d"],
+["part1",1,"PART I. / FROM THE COMMENCEMENT OF THE SECESSION, TILL / THE DIVISION OCCASIONED BY THE CONTROVERSY / ABOUT THE BURGESS OATH.",209,13841,118200,0,"1e792bc1db4f"],
+["part1/chapter1",2,"CHAPTER T.",2517,4372,16031,2,"57279b54dfd1"],
+["part1/chapter2",2,"CHAPTER IL",4375,6586,19470,0,"43bf8b6f4fc5"],
+["part1/chapter3",2,"CHAPTER III.",6589,8285,14768,0,"9f7b34fc6c6f"],
+["part1/chapter4",2,"CHAPTER IV.",8288,9999,15498,0,"83cc4d38e0dc"],
+["part1/chapter5",2,"CHAPTER V.",10002,12058,17583,0,"1f14732406aa"],
+["part1/chapter6",2,"CHAPTER VI.",12061,13841,15236,0,"db284b910359"],
+["part2",1,"PART II. / CONTAINING THE HISTORY OF THE SECESSION FROM / THE BREACH IN THE SYNOD TILL THE / PERIOD OF THE RE-UNION.",13844,19720,50827,0,"2dd2c38cc32d"],
+["part2/chapter7",2,"CHAPTER VII.",15926,18075,18594,0,"e58bb9b2a757"],
+["part2/chapter8",2,"CHAPTER VIII.",18078,19720,14230,0,"425d30a2e171"]
+]}

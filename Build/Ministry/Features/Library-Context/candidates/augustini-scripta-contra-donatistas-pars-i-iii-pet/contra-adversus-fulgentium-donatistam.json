@@ -1,0 +1,335 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/contra-adversus-fulgentium-donatistam",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "Against Fulgentius the Donatist (not by Augustine)",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--contra-adversus-fulgentium-donatistam"
+ ],
+ "work_lines": [
+  78985,
+  80227
+ ],
+ "in_brief": "A short Latin reply to a Donatist named Fulgentius, set out as a back-and-forth exchange. Petschenig prints it among spurious works, not Augustine's, and its date is disputed. The held scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Petschenig prints it as spurious: he holds that the Maurist and Louvain editors had shown it cannot be Augustine's, though the oldest manuscript's title gives it his name.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60844,
+     "words": "duo opuscula spuria addidi"
+    },
+    {
+     "line": 60850,
+     "words": "neutrum opusculum Augustini esse"
+    },
+    {
+     "line": 60873,
+     "words": "INCIP LIBELLUS SCI AUGUSTINI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Louvain editors argued the author was ancient, from a council sentence he cites. Petschenig disbelieves this: the barbarous style suggests a much later age.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60853,
+     "words": "auctorem libelli insulsi contra Fulgentium"
+    },
+    {
+     "line": 60869,
+     "words": "barbarus longe posteriorem aetatem olet"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The reply opens by saying that Fulgentius, addressed as brother, had sent the writer a booklet, which he did not refuse to receive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79002,
+     "words": "quera mihi religio tua, frater Fulgenti, direxit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is set out as an exchange: a Donatist's statements, each followed by a Catholic answer. Later sections name the speakers Fulgentius and Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79063,
+     "words": "Catholicus respondit: Non habet"
+    },
+    {
+     "line": 79969,
+     "words": "XXI. Fulgentius dixit"
+    },
+    {
+     "line": 79978,
+     "words": "Augustinus respondit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Where the text says 'Augustine replied', that is the work's own label. The editor rejects Augustine's authorship, so do not cite those words as his.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 79978,
+     "words": "Augustinus respondit"
+    },
+    {
+     "line": 60850,
+     "words": "neutrum opusculum Augustini esse"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The Catholic side has the answer each time, and the Donatist statements reach us here inside a work written against them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 79015,
+     "words": "contra haec mihi in adiutorio domini paranda"
+    },
+    {
+     "line": 79076,
+     "words": "Catholicus respondit: Haec utique"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It addresses Fulgentius directly as brother, about the booklet he had sent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79002,
+     "words": "frater Fulgenti, direxit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The writer says his answer will be drawn only from the divine reading, that is, from scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79016,
+     "words": "nec aliunde sumenda nisi ex"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "It quotes an opinion of one Marcianus from a Donatist gathering against Caecilian. Petschenig leaves open whether that opinion is genuine or invented.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80165,
+     "words": "Marcianus uester inter ceteros"
+    },
+    {
+     "line": 60854,
+     "words": "in cap. 26 Marciani"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Petschenig names a tenth-century Augiensis manuscript at Karlsruhe as best and oldest, and also uses three later ones of the eleventh and twelfth centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60872,
+     "words": "Aagiensis bybl. Caroliruhensis XCV"
+    },
+    {
+     "line": 60878,
+     "words": "Schafhusiensis 40 saec. XI"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Petschenig's Latin text, printed in the appendix of his third volume (CSEL 53), with the variant readings below.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78985,
+     "words": "II. LIBELLVS ADVERSVS"
+    },
+    {
+     "line": 60844,
+     "words": "In fine uoluminis duo opuscula"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin, which Petschenig calls quite barbarous.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60868,
+     "words": "sermo enim scriptoris satis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with notes mixed into the pages. Check wording against the printed page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The reply mentions acts of Marcellinus, which the editor's note links to Augustine's digest of the conference held in 411. It was therefore written after that conference.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 80035,
+     "words": "quod tibi Marcellini"
+    },
+    {
+     "line": 80064,
+     "words": "14 cf. Breuic. I praef. 32 Matth. 23, 9"
+    },
+    {
+     "line": 60623,
+     "words": "Anno 411 mense hmio iussu Honorii"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Petschenig's footnote refers readers to an article by P. Monceaux on a work of the Donatist Fulgentius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60858,
+     "words": "P. Monceaux, Un ouvrage de Donatiute"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The Louvain editors, printed in Migne, judged the unknown author an African from his rhyming style.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "augustine_scripta-contra-donatistas-opera-omnia-t9-lat_migne-pl43.txt",
+     "line": 50325,
+     "words": "Afrum fuisse"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "One baptism, and are Catholics like the Samaritans?",
+   "ref": "Sections I-III",
+   "lines": [
+    79002,
+    79180
+   ],
+   "anchor": {
+    "line": 79009,
+    "words": "dixisti unum esse baptisma"
+   },
+   "speaker": "The writer, then speakers labelled Donatist and Catholic",
+   "questions": [
+    "C6.S4",
+    "C5.S2a"
+   ],
+   "establishes": "The Donatist reads scripture images of water to claim true baptism; the Catholic answers that the Samaritan figure fits Donatists and that baptism must not be repeated.",
+   "limit": "A polemical exchange by an unknown writer. It shows one way of arguing from scripture images, not Augustine's teaching."
+  },
+  {
+   "id": "p2",
+   "label": "Which church suffers persecution and which inflicts it",
+   "ref": "Sections XXI-XXV",
+   "lines": [
+    79969,
+    80150
+   ],
+   "anchor": {
+    "line": 79987,
+    "words": "Ostendam quoniam haec est uera"
+   },
+   "speaker": "Speakers labelled Fulgentius and Augustine",
+   "questions": [
+    "C9.S5",
+    "C6.S4"
+   ],
+   "establishes": "The Donatist claims the true church is persecuted; the reply says persecuting the wicked is no sin, and suffering counts only when it is for righteousness.",
+   "limit": "A defence of coercion by an unknown author; the label Augustine is not proof he wrote it."
+  },
+  {
+   "id": "p3",
+   "label": "A Donatist rule on traitors turned against Donatists",
+   "ref": "Section XXVI",
+   "lines": [
+    80151,
+    80227
+   ],
+   "anchor": {
+    "line": 80165,
+    "words": "Marcianus uester inter ceteros"
+   },
+   "speaker": "Speakers labelled Fulgentius and Augustine",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The reply quotes a sentence that traitors and incense-offerers may return only by penance, and argues that Donatists rebaptising Catholics break their own elders' rule.",
+   "limit": "The quoted sentence reaches us through an opponent, and the editor leaves its genuineness open."
+  }
+ ]
+}

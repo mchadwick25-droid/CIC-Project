@@ -1,0 +1,20 @@
+{"file":"mcauley_transformed-or-the-history-of-a-river-thief_1876.txt","sha256":"aebad248da25f6c14e3112084e83b1f2ca0c1cc520a8ad311b35571d5a047908","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":12744,"covered":0.954,"families":{"chapter":{"n":17,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":719,"ok":true}},"contents_lines":[[43,99],[44,100]]},"sections":[
+["preface",1,"PREFACE.",103,163,427,1,"249647e20833"],
+["chapter1",1,"CHAPTER I. / CHILDHOOD AND YOUTH.",166,253,540,0,"9ae23ec8ee4d"],
+["chapter2",1,"CHAPTER II. / GOING TO PRISON.",256,349,609,0,"0b80ae277471"],
+["chapter3",1,"CHAPTER III. / THE LOST SHEEP FOUND.",352,475,794,0,"3878b660a5f1"],
+["chapter4",1,"CHAPTER IV. / SEARCHING FOR TRUTH.",478,583,720,0,"a981569e9342"],
+["chapter5",1,"CHAPTER V. / BEHOLD, HE PRA YETH.",586,687,689,0,"5aa39634f7dc"],
+["chapter6",1,"CHAPTER VI. / THE MORNING BREAKETH.",689,784,586,0,"60164e724804"],
+["chapter7",1,"CHAPTER VII. / WORK IN THE PRISON.",787,897,718,0,"64f4e5d277f0"],
+["chapter8",1,"CHAPTER VIII. / OUTSIDE.",900,1004,664,0,"7e4545de8e84"],
+["chapter9",1,"CHAPTER IX. / MERCIES OF GOD.",1007,1119,730,0,"e1d28c008939"],
+["chapter10",1,"CHAPTER X. / ANOTHER NARROW ESCAPE.",1122,1203,553,0,"19a1b255dfaa"],
+["chapter11",1,"CHAPTER XI. / A FRIEND IN NEED.",1206,1347,931,0,"650fada976de"],
+["chapter12",1,"CHAPTER XII. / SA VED.",1349,1446,528,0,"989b44a10d4a"],
+["chapter13",1,"CHAPTER XIII. / UPS AND DOWNS.",1449,1585,785,0,"9dd7b0cb5f6e"],
+["chapter14",1,"CHAPTER XIV. / V/ORK FOR THE MASTER.",1588,1727,860,0,"633394df27ac"],
+["chapter15",1,"CHAPTER XV. / WORD OF TESTIMONY.",1730,1915,1098,0,"34e388db0c61"],
+["chapter16",1,"CHAPTER XVI. / A HELPMEET IN THE LORD.",1917,2053,820,0,"789ed95e22a3"],
+["chapter17",1,"CHAPTER XVII. / PRESENT SAL VA TION.",2056,2139,529,0,"44d2f49873e0"]
+]}

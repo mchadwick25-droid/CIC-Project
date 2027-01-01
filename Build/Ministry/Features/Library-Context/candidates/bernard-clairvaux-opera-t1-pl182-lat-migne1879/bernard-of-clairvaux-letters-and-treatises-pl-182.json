@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "bernard-clairvaux-opera-t1-pl182-lat-migne1879/bernard-of-clairvaux-letters-and-treatises-pl-182",
+ "file": "bernard-clairvaux_opera-t1-pl182-lat_migne1879.txt",
+ "title": "Bernard of Clairvaux, letters and treatises (Latin, Patrologia Latina 182)",
+ "row_ids": [
+  "bernard-clairvaux_opera-t1-pl182-lat_migne1879--bernard-of-clairvaux-letters-and-treatises-pl-182"
+ ],
+ "work_lines": [
+  783,
+  118119
+ ],
+ "in_brief": "Bernard's letters and treatises in Latin, in Migne's 1879 printing of Mabillon's edition. They range from rebukes and crusade preaching to advice for a pope and arguments on grace, baptism and church wealth. The scan is two-columned and often garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives the letters and treatises of Bernard, abbot of Clairvaux. It also prints editors' notes, admonitions and some letters by other people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4839,
+     "words": "EPISTOLAS NUMERO CCCOXCV"
+    },
+    {
+     "line": 70566,
+     "words": "HUGONIS METELLI AD S8, BERNANDUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is volume 182 of Migne's Latin series, in an 1879 Paris printing, carrying Mabillon's edition and prefaces.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128,
+     "words": "PATROLOGLE LATINAE TOMUS. CLXXXII"
+    },
+    {
+     "line": 3536,
+     "words": "D. Mabillonio de nova P sancti Bernardi operum"
+    },
+    {
+     "line": 4,
+     "words": "1879 (title page, read on the page image"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The letters and treatises are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59557,
+     "words": "persequendi Judzi, non sunt trucidandi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Letters and treatises: for example letters of rebuke and advice, the books On Consideration to Pope Eugenius, a defence to William of St Thierry, and a tract for the Templars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73874,
+     "words": "ÀD EUGENIUM TERTIUM"
+    },
+    {
+     "line": 91573,
+     "words": "LIBER AD MILITES TEMPLI"
+    },
+    {
+     "line": 89490,
+     "words": "APOLOGIA-AD GUILLELVUM"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Audiences differ from work to work: a kinsman, the canons of Lyons, the clergy and people of eastern Francia and Bavaria, a pope, and the Templars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4861,
+     "words": "AD ROBERTUM NEPOTEMSUUM"
+    },
+    {
+     "line": 59244,
+     "words": "AD ORIENTALiS FRANCLE CLERUM ET POPULUM"
+    },
+    {
+     "line": 34855,
+     "words": "CANONICOS LUGDUNENSES, DE CONCEPTIONE"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The Templar tract answers repeated requests from Hugo, master of the order. The treatise on grace grew from a bystander's question: what do you do, and hope for, if God does everything?",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91595,
+     "words": "petiisti a me, Hugo charissime"
+    },
+    {
+     "line": 98677,
+     "words": "Quid iu ergo, aii unus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editor dates the call to arms (Letter 363) to 1146 and the letter on the feast of Mary's conception to about 1140.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 59272,
+     "words": "Seripta anno Chrisü 1146"
+    },
+    {
+     "line": 34879,
+     "words": "Scripta circa annum Christi 1140"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The editor places the Apology early, third among Bernard's works, and the Templar tract, with hesitation, between 1132 and 1136.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 89380,
+     "words": "et quidem tertium"
+    },
+    {
+     "line": 91466,
+     "words": "Quo anno seriptus sit iste liber"
+    },
+    {
+     "line": 91475,
+     "words": "Vix ergo anie annum 1132"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor found the call to arms sent, in nearly the same words with changed headings, to several nations, provinces and cities.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59280,
+     "words": "eamdem epistolam non eodem lanium"
+    },
+    {
+     "line": 59282,
+     "words": "ad diversas nationes, provincias et"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "In his letters and treatises Bernard speaks for himself, often to persuade or rebuke one side; in several he reports opponents' positions only to answer them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 101201,
+     "words": "quemdam. asserere nescio quem"
+    },
+    {
+     "line": 89540,
+     "words": "qui de nobis tanquam detraetoribus Cluniacensis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "In the baptism treatise Bernard answers Hugh of Saint-Victor's questions about an unnamed teacher, and says he stands with Ambrose and Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101149,
+     "words": "AD HUGONEM DE"
+    },
+    {
+     "line": 101584,
+     "words": "Ab his ergo duabus columnis, Augustinum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is of two columns: text, variant readings and footnotes run into each other, and many words are garbled. Check any quotation against the page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4869,
+     "words": "Seripia eiroa annum 4449"
+    },
+    {
+     "line": 98749,
+     "words": "Ua danüs. Et ilà grali& operauü"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor sorts the letters into three classes. The third holds doubtful and spurious letters and letters by others, so not every letter printed here is Bernard's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1422,
+     "words": "tertia dubias, spurias e& alienas complectitur"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "letter headings and treatise openings cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preaching the crusade; do not kill the Jews",
+   "ref": "Letter 363, sections 4-8",
+   "lines": [
+    59463,
+    59660
+   ],
+   "anchor": {
+    "line": 59557,
+    "words": "persequendi Judzi, non sunt trucidandi"
+   },
+   "speaker": "Bernard, writing to eastern Francia and Bavaria",
+   "questions": [
+    "C9.S4",
+    "C4.S7",
+    "C11.S1"
+   ],
+   "establishes": "Bernard offers pardon of confessed sins to those who take the cross, and forbids persecuting, killing or expelling Jews, while calling their dispersion just punishment.",
+   "limit": "A crusade appeal. Its protection of Jews rests on a theology that also blames them, treats their subjection as deserved and looks for their conversion.",
+   "read_with": "Letter 365, to the archbishop of Mainz, against a preacher stirring violence against Jews."
+  },
+  {
+   "id": "p2",
+   "label": "A new feast of Mary's conception",
+   "ref": "Letter 174",
+   "lines": [
+    34852,
+    35235
+   ],
+   "anchor": {
+    "line": 34949,
+    "words": "quam ritus Ecclesie"
+   },
+   "speaker": "Bernard, to the canons of Lyons",
+   "questions": [
+    "C7.S8",
+    "C4.S2",
+    "C6.S2"
+   ],
+   "establishes": "Bernard honours Mary and holds she was made holy before birth, but says only Christ was conceived without sin. He rejects the feast as new and unsupported, and submits his view to Rome.",
+   "limit": "One abbot's side in a disputed question of his day; he offers it subject to wiser judgment."
+  },
+  {
+   "id": "p3",
+   "label": "Counsel to a pope on pomp and the two swords",
+   "ref": "On Consideration, Book IV, sections 6-7",
+   "lines": [
+    78458,
+    78656
+   ],
+   "anchor": {
+    "line": 78510,
+    "words": "Petrus hie est, qui nescitur"
+   },
+   "speaker": "Bernard, to Pope Eugenius III",
+   "questions": [
+    "C6.S2",
+    "C9.S3"
+   ],
+   "establishes": "Bernard says the pope's pomp follows Constantine, not Peter; he must meet an unruly flock with word, not steel. The church's material sword is drawn by soldiers, at the priest's nod and emperor's command.",
+   "limit": "Advice to one pope from an abbot who writes, he says, as a mother, not a master. Read the two-swords claim with his advice against using the sword himself."
+  },
+  {
+   "id": "p4",
+   "label": "Gold in churches while the poor lack",
+   "ref": "Apology to William, chapter 12",
+   "lines": [
+    91139,
+    91307
+   ],
+   "anchor": {
+    "line": 91284,
+    "words": "in parietibus, et in pauperibus eget"
+   },
+   "speaker": "Bernard, a Cistercian writing about monastic houses",
+   "questions": [
+    "C7.S4",
+    "C10.S6"
+   ],
+   "establishes": "Bernard attacks costly buildings, images and ornament, especially for monks, and says display draws gifts while the poor go hungry. He allows that bishops, with ordinary people to stir, have a different case.",
+   "limit": "A polemic about monastic houses, not a neutral survey. The scan is rough here."
+  },
+  {
+   "id": "p5",
+   "label": "Killing by the soldier of Christ",
+   "ref": "In Praise of the New Knighthood, chapters 2-3",
+   "lines": [
+    91755,
+    91988
+   ],
+   "anchor": {
+    "line": 91846,
+    "words": "ia dixerim, malicida"
+   },
+   "speaker": "Bernard, to the Knights Templar",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Bernard condemns secular warfare but says Christ's soldier, killing an evildoer, kills evil. Pagans should not be killed if otherwise restrained; as things stand he thinks it better than leaving the just threatened.",
+   "limit": "Written to support one military order; it is an exhortation, not a general teaching on every war."
+  },
+  {
+   "id": "p6",
+   "label": "Grace and free choice",
+   "ref": "On Grace and Free Choice, sections 1-2",
+   "lines": [
+    98673,
+    98806
+   ],
+   "anchor": {
+    "line": 98740,
+    "words": "Tolle liberum arbiirium"
+   },
+   "speaker": "Bernard, with a questioner he quotes",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Asked what is left for us if God does all, Bernard answers that free choice is saved: without it nothing to save, without grace nothing to save it.",
+   "limit": "Opening of a treatise; the questioner's words are not Bernard's. The scan seems to drop a 'not' in the grace clause."
+  },
+  {
+   "id": "p7",
+   "label": "Faith, desire and baptism",
+   "ref": "On Baptism, to Hugh of Saint-Victor, sections 6-9",
+   "lines": [
+    101452,
+    101730
+   ],
+   "anchor": {
+    "line": 101587,
+    "words": "sola fide hominem posse salvari"
+   },
+   "speaker": "Bernard, to Hugh of Saint-Victor",
+   "questions": [
+    "C4.S5",
+    "C3.S7"
+   ],
+   "establishes": "Bernard holds that faith with desire saves one whom death keeps from baptism, not one who scorns it. Infants who die unbaptised are not saved; baptised infants are saved through others' faith.",
+   "limit": "His answer to a particular teacher's claims; the hope for the unbaptised adult depends on faith and unmet desire."
+  }
+ ]
+}

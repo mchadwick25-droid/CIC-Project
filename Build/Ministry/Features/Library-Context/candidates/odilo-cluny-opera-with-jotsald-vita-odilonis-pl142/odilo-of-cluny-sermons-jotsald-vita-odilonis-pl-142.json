@@ -1,0 +1,473 @@
+{
+ "schema_version": 1,
+ "work_key": "odilo-cluny-opera-with-jotsald-vita-odilonis-pl142/odilo-of-cluny-sermons-jotsald-vita-odilonis-pl-142",
+ "file": "odilo-cluny_opera-with-jotsald-vita-odilonis-pl142-lat_migne1853.txt",
+ "title": "Odilo of Cluny's writings and Jotsald's Life of Odilo (Migne, volume 142)",
+ "row_ids": [
+  "odilo-cluny_opera-with-jotsald-vita-odilonis-pl142-lat_migne1853--odilo-of-cluny-sermons-jotsald-vita-odilonis-pl-142"
+ ],
+ "work_lines": [
+  74093,
+  92315
+ ],
+ "in_brief": "Latin writings by and about Odilo, abbot of Cluny, in Migne's 1853 printing. They open with Mabillon's later eulogy. The Life by his disciple Jotsald tells of his virtues, his death and his miracles. Odilo's own letters, saints' lives, hymns, sermons, creed and statute on the dead follow.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This stretch of the Migne volume holds Mabillon's eulogy, Jotsald's Life of Odilo, then Odilo's letters, saints' lives, hymns, sermons, creed and a statute, with later appendices.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 74105,
+     "words": "SANCTI ODILONIS ELOGIUM HISTORICUM"
+    },
+    {
+     "line": 80047,
+     "words": "INCIPIT VITA EJUSDEM PATRIS"
+    },
+    {
+     "line": 83637,
+     "words": "DE VITA BEATI MAIOLI ABBATIS"
+    },
+    {
+     "line": 83395,
+     "words": "SANCTI ODILONIS EPISTOLA"
+    },
+    {
+     "line": 85715,
+     "words": "PREFATIO * IN VITA DOMNE ADALHEIDE"
+    },
+    {
+     "line": 87733,
+     "words": "S. ODILONIS SERMONES"
+    },
+    {
+     "line": 91284,
+     "words": "SANCTI ODILONIS CREDULITAS"
+    },
+    {
+     "line": 91468,
+     "words": "STATUTUM S. ODILONIS DE DEFUNCTIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The opening eulogy is headed as Mabillon's work, reprinted from the Benedictine saints' lives. It is a later scholar's account, not a witness from Odilo's circle.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 74108,
+     "words": "AUCTORE MABILLONIO"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The Life's prologue names its author as the monk Jotsald, who says he was raised under Odilo's teaching and formed by his kindness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79856,
+     "words": "NCIPIT PROLOGUS JOTSALDI MONACHI"
+    },
+    {
+     "line": 79861,
+     "words": "nutritus magni Odilonis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Jotsald sends the Life to a bishop Stephen, whom he knows to be Odilo's nephew and brought to priestly rank through him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79859,
+     "words": "AD STEPHA NUN PONTIFICEM"
+    },
+    {
+     "line": 79897,
+     "words": "quia le nepolem ipsins"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Jotsald writes in grief after Odilo's death. He likens his work to Jerome's memorial pieces, to record Odilo's death and virtues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79889,
+     "words": "quoddam volui de morte virtutibusque ejus"
+    },
+    {
+     "line": 79906,
+     "words": "Quis dabit capiti meo aquam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Life dates Odilo's death to the night of the feast of the Circumcision (1 January), a Sunday, in 1049. Jotsald therefore wrote after that.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81191,
+     "words": "Decessit vero vir sanetus nocte Circumcisionis"
+    },
+    {
+     "line": 81193,
+     "words": "etiam Dominica habebatur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Mabillon says earlier printers issued only a fragment of Jotsald's Life, and that he gives it whole from a Thuanus manuscript, having also used two others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74148,
+     "words": "seu potius ejus"
+    },
+    {
+     "line": 74152,
+     "words": "hie exhibemus integram ex codice ms. bibliothecæ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Jotsald writes as a devoted disciple. His third book reports what God did through Odilo after death, on the word of witnesses he trusts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79861,
+     "words": "nutritus magni Odilonis"
+    },
+    {
+     "line": 83013,
+     "words": "Itaque de his quz dum viveret gessit"
+    },
+    {
+     "line": 83017,
+     "words": "veracium testium"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "Most of the sermons are headed as from the Bibliotheca Cluniacensis; the last two are taken from Martène's printing of manuscripts. They treat feasts such as the Nativity, Mary's birth and the Holy Cross.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87736,
+     "words": "(Biblioth, Cluniac., p. 371.)"
+    },
+    {
+     "line": 87740,
+     "words": "DE NATIVITATE DOMIN; SALYATORIS"
+    },
+    {
+     "line": 90829,
+     "words": "[Apud Marten., Thes. Anecd. V, 621, ex ms. codice D"
+    },
+    {
+     "line": 90973,
+     "words": "DE SANUTA CRUCE"
+    },
+    {
+     "line": 90974,
+     "words": "[Apud Marten. ubi supra, ex ms. Cluniacensi.]"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The first sermon addresses its hearers as dearest brothers. This points to preaching to a religious community, though the lines seen name no house.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 87743,
+     "words": "oportet nos, dilectissimi fratres"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Some sermons survive incomplete in this printing: one is marked as lacking its beginning and another as lacking the rest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90746,
+     "words": "(Deest init.) partum"
+    },
+    {
+     "line": 90971,
+     "words": "Catera desunt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91474,
+     "words": "Decrctum est a beatissimo Patre domino Odilone"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is volume 142 of Migne's Latin Patrology (Paris, 1853). The held file is an uncorrected two-column scan, so names and words are often garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Patrologiae cursus completus, series Latina, tomus CXLII"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair: two columns"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Mabillon says Peter Damian wrote a second Life of Odilo, shortening Jotsald's at Abbot Hugh's urging. He leaves it out because it has nothing Jotsald had not already told.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74242,
+     "words": "petrus Damiani, oardinalis, episcopus Ostiensis"
+    },
+    {
+     "line": 74247,
+     "words": "cum nihil in hac posteriori Vita habeatur quod"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Jotsald's first book treats Odilo's virtues and death, his second a few miracles, and his third what happened through Odilo after death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81350,
+     "words": "de moribus patris Odilonis"
+    },
+    {
+     "line": 81356,
+     "words": "Neque enim miracula vel signa nos Deo commendant"
+    },
+    {
+     "line": 81191,
+     "words": "Decessit vero vir sanetus nocte Circumcisionis"
+    },
+    {
+     "line": 83013,
+     "words": "Itaque de his quz dum viveret gessit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the sermons' opening lines and headings, lines 87733-91283, for when they were preached"
+  },
+  {
+   "field": "place",
+   "looked_in": "Jotsald's prologue (79856-79906) and the first sermon (87733-87990)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jotsald explains why and for whom he writes",
+   "ref": "Jotsald, Life of Odilo, author's prologue",
+   "lines": [
+    79856,
+    79906
+   ],
+   "anchor": {
+    "line": 79861,
+    "words": "nutritus magni Odilonis"
+   },
+   "speaker": "Jotsald, a monk and Odilo's disciple",
+   "questions": [],
+   "establishes": "Jotsald praises the old custom of recording holy lives for later imitation, calls himself Odilo's pupil, and sends the work to Stephen, Odilo's nephew.",
+   "limit": "A writer's own preface with conventional modesty. It states his aim, not how he checked his facts."
+  },
+  {
+   "id": "p2",
+   "label": "Odilo's gifts to the poor, and famine",
+   "ref": "Jotsald, Life of Odilo, Book I, ch. 8-9",
+   "lines": [
+    80349,
+    80485
+   ],
+   "anchor": {
+    "line": 80451,
+    "words": "in usus pauperum confregit"
+   },
+   "speaker": "Jotsald",
+   "questions": [
+    "C10.S4",
+    "C4.S7"
+   ],
+   "establishes": "Jotsald says Odilo buried two dead children in his own garment, broke up church vessels and an imperial crown in famine, and promised almsgivers full remission of sins.",
+   "limit": "A disciple's praise of his abbot. The numbers saved and the deeds are his report, shaped to compare Odilo with earlier saints."
+  },
+  {
+   "id": "p3",
+   "label": "Odilo's last days and death",
+   "ref": "Jotsald, Life of Odilo, Book I, ch. 14",
+   "lines": [
+    80946,
+    81195
+   ],
+   "anchor": {
+    "line": 81024,
+    "words": "Et ut verbis ipsius loquar"
+   },
+   "speaker": "Jotsald, quoting Odilo's words against the devil",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "Near death Odilo drives off the devil in the cross's name, has the creed read with Augustine's exposition, leaves his successor to God and the brothers, and dies.",
+   "limit": "A disciple's account written to show a holy death. The scan is damaged in places."
+  },
+  {
+   "id": "p4",
+   "label": "Why miracles do not prove holiness",
+   "ref": "Jotsald, Life of Odilo, Book II, prologue",
+   "lines": [
+    81344,
+    81391
+   ],
+   "anchor": {
+    "line": 81356,
+    "words": "Neque enim miracula vel signa nos Deo commendant"
+   },
+   "speaker": "Jotsald",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Jotsald says love shows in virtues, not signs, since even Judas worked signs; he then tells a few miracles so Odilo is not thought to lack that grace.",
+   "limit": "One monastic writer's view, stated just before a book of miracle stories."
+  },
+  {
+   "id": "p5",
+   "label": "A hermit's vision and the day for the dead",
+   "ref": "Jotsald, Life of Odilo, Book II, ch. 13",
+   "lines": [
+    82282,
+    82384
+   ],
+   "anchor": {
+    "line": 82373,
+    "words": "Hac igitur occasjone 8anctus Pater"
+   },
+   "speaker": "Jotsald, relaying bishop Richard's report of a hermit's words",
+   "questions": [
+    "C3.S5",
+    "C4.S7"
+   ],
+   "establishes": "A hermit's report that Cluny's prayers and alms free punished souls leads Odilo to order all the faithful departed remembered the day after All Saints.",
+   "limit": "A story passed through a hermit, a pilgrim and a bishop. It is how Cluny's custom was explained, not proof of its origin."
+  },
+  {
+   "id": "p6",
+   "label": "A dead pope freed by Cluny's prayers",
+   "ref": "Jotsald, Life of Odilo, Book II, ch. 14",
+   "lines": [
+    82385,
+    82508
+   ],
+   "anchor": {
+    "line": 82396,
+    "words": "quantam apud Deum is de quo sermo est"
+   },
+   "speaker": "Jotsald",
+   "questions": [
+    "C3.S5",
+    "C13.S7"
+   ],
+   "establishes": "Jotsald tells how Pope Benedict appeared after death in punishment, asked for Odilo's prayers, and was later seen in a monk's dream giving thanks for release.",
+   "limit": "A visionary story told to honour Odilo. Jotsald grants that heeding every vision is vain, yet says many deserve belief."
+  },
+  {
+   "id": "p7",
+   "label": "Cluny's decree on remembering the dead",
+   "ref": "Statute of Odilo on the departed",
+   "lines": [
+    91468,
+    91560
+   ],
+   "anchor": {
+    "line": 91474,
+    "words": "Decrctum est a beatissimo Patre domino Odilone"
+   },
+   "speaker": "Decree in Odilo's name, with the consent of the Cluny brothers",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The decree orders Cluny and its dependent houses to keep a yearly commemoration of all the faithful departed, with bells, offices, masses and food for the poor.",
+   "limit": "A rule for one monastic family. It does not show what other churches did. It is printed from the Bibliotheca Cluniacensis."
+  },
+  {
+   "id": "p8",
+   "label": "Odilo's statement of belief",
+   "ref": "Saint Odilo's Credulitas",
+   "lines": [
+    91284,
+    91345
+   ],
+   "anchor": {
+    "line": 91293,
+    "words": "Credo et confiteor Patrem"
+   },
+   "speaker": "Odilo, in the first person",
+   "questions": [
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "A personal creed confesses the Trinity, the Word who was God born of the Virgin, his death and rising, the Spirit, one baptism and the resurrection.",
+   "limit": "A devotional confession in traditional wording, printed under Odilo's name. It shows belief stated, not argued."
+  }
+ ]
+}

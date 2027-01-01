@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-passing-of-mary-two-latin-forms",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Passing of Mary (two Latin forms)",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-passing-of-mary-two-latin-forms"
+ ],
+ "work_lines": [
+  56464,
+  57063
+ ],
+ "in_brief": "Two Latin legends of Mary's death, burial and being taken into heaven. One speaks as Joseph, the other carries, in one manuscript, a preface in Melito's name. They differ on how her body was taken. Both portray Jews as hostile.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Two Latin narratives of the Virgin Mary's death, the gathering of the apostles, her burial and her being taken into heaven.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56464,
+     "words": "The Passing of Mary."
+    },
+    {
+     "line": 56719,
+     "words": "Here Beginneth the Passing"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first form ends with a narrator who calls himself Joseph, who laid the Lord's body in his tomb. That is the story's own claim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56676,
+     "words": "I am Joseph who laid the Lord’s body in my"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "One manuscript of the second form opens with a letter in the name of Melito, bishop of Sardis. The translator treats its author as a pretended Melito.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56723,
+     "words": "chapter: Melito, servant of Christ, bishop of the church of"
+    },
+    {
+     "line": 36543,
+     "words": "author of the Second Latin Form"
+    },
+    {
+     "line": 36546,
+     "words": "to Leucius, as Pseudo-Melito affirms that his book"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "That Melito preface says it writes to counter Leucius, whom it accuses of corrupting the account of Mary's assumption.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56726,
+     "words": "Leucius, who, having along with ourselves associated"
+    },
+    {
+     "line": 56734,
+     "words": "writing, the assumption of the blessed ever-virgin Mary"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The translator reports that Tischendorf dates the related Greek book no later than the fourth century, and that a book titled the Assumption of Mary is condemned in the Gelasian decree.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36541,
+     "words": "assigns it to a date not later than the fourth century. A book"
+    },
+    {
+     "line": 36542,
+     "words": "under this title is condemned in the decree of Gelasius"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "These two forms are Latin. The translator says the Latin versions differ considerably but all come from one source, probably the Greek text.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36558,
+     "words": "The numerous Latin recensions also differ considerably from each other"
+    },
+    {
+     "line": 36560,
+     "words": "They are all, however, from the same source, and that"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The first form is edited from three Italian manuscripts, the oldest of the thirteenth century; the second from a Venetian manuscript of the fourteenth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36571,
+     "words": "The First Latin Form is edited from three Italian"
+    },
+    {
+     "line": 36574,
+     "words": "The Second Latin Form, which has been previously"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Alexander Walker's English translation in volume 8 of the Ante-Nicene Fathers, from Tischendorf's critical edition. Footnotes record some manuscript differences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35812,
+     "words": "Translated by Alexander Walker, Esq.,"
+    },
+    {
+     "line": 35829,
+     "words": "have been made from the critical edition of Tischendorf"
+    },
+    {
+     "line": 56490,
+     "words": "ms. C has"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The first form's narrator says he made these things known to all, Jews and Gentiles; the second form's Melito preface addresses brethren at Laodicea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56681,
+     "words": "things mentioned above were done by the judgment of God. And I"
+    },
+    {
+     "line": 56724,
+     "words": "to the venerable brethren in the Lord appointed at Laodicea"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The first form speaks from within a church that already venerates Mary's assumption and asks her to remember believers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56684,
+     "words": "cease to declare them. And her, whose assumption is at this day"
+    },
+    {
+     "line": 56686,
+     "words": "entreat that she be mindful of us"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The two forms differ at the end. In the first, angels take up the body from the tomb; in the second, Christ raises it at the apostles' request.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56617,
+     "words": "to the ground, and the holy body was taken up by angels into"
+    },
+    {
+     "line": 57036,
+     "words": "Then the Saviour said: Let it be"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Both forms cast Jews as enemies who wish to burn or overturn Mary's body and are struck down. In each, the man who seizes the bier is healed after turning to Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56591,
+     "words": "they took up weapons, that they might burn her body and kill the"
+    },
+    {
+     "line": 56947,
+     "words": "And going up, he wished to overturn the bier"
+    },
+    {
+     "line": 56609,
+     "words": "prayer he might be saved and made a Christian"
+    },
+    {
+     "line": 56988,
+     "words": "And going up, he kissed the couch"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The Melito preface claims to report what was heard from the apostle John, against Leucius. It is a claim made under a borrowed name.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 56737,
+     "words": "therefore, what we heard from the Apostle John"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "both forms, lines 56464-57063, and the translator's notice, lines 36537-36576, for a place of composition"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for the two Latin forms themselves, as distinct from the Greek book: the translator's notice, lines 36537-36576"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ receives Mary's soul",
+   "ref": "First Latin Form",
+   "lines": [
+    56554,
+    56588
+   ],
+   "anchor": {
+    "line": 56576,
+    "words": "received the soul of His"
+   },
+   "speaker": "The narrator, with Mary and Peter speaking",
+   "questions": [],
+   "establishes": "The apostles watch through the night; on the Lord's day Christ comes with angels and takes Mary's soul to heaven.",
+   "limit": "An apocryphal legend; it shows what was told about Mary, not what happened."
+  },
+  {
+   "id": "p2",
+   "label": "The attack on the bier and Reuben's healing",
+   "ref": "First Latin Form",
+   "lines": [
+    56589,
+    56613
+   ],
+   "anchor": {
+    "line": 56601,
+    "words": "behold, a certain Jew"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The story has Jerusalem's inhabitants plot against the apostles, and a Jew who grabs the bier is maimed, healed and baptised.",
+   "limit": "A hostile portrayal of Jews inside an apocryphal legend; it is evidence of attitudes, not of events."
+  },
+  {
+   "id": "p3",
+   "label": "Body taken up, and Thomas receives the girdle",
+   "ref": "First Latin Form",
+   "lines": [
+    56614,
+    56675
+   ],
+   "anchor": {
+    "line": 56624,
+    "words": "Then the girdle with which the apostles had encircled"
+   },
+   "speaker": "The narrator, with Peter and Thomas speaking",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Angels carry the body to heaven; Thomas receives Mary's girdle, and the apostles find the tomb empty.",
+   "limit": "A legend about Mary's assumption and her girdle. This work alone does not show how widely either was honoured."
+  },
+  {
+   "id": "p4",
+   "label": "Asking Mary to remember believers",
+   "ref": "First Latin Form, ending",
+   "lines": [
+    56676,
+    56708
+   ],
+   "anchor": {
+    "line": 56684,
+    "words": "cease to declare them. And her, whose assumption is at this day"
+   },
+   "speaker": "The narrator calling himself Joseph",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "The narrator urges readers to entreat Mary; one manuscript adds that keeping the book protects a household and brings her help at death.",
+   "limit": "The protective promises come from one manuscript's longer ending, printed in a footnote."
+  },
+  {
+   "id": "p5",
+   "label": "Melito preface against Leucius",
+   "ref": "Second Latin Form, preface in one manuscript",
+   "lines": [
+    56721,
+    56746
+   ],
+   "anchor": {
+    "line": 56737,
+    "words": "therefore, what we heard from the Apostle John"
+   },
+   "speaker": "A writer under the name of Melito of Sardis",
+   "questions": [],
+   "establishes": "The preface rejects Leucius' account of the apostles' teaching and of Mary's assumption, and states a threefold Godhead.",
+   "limit": "It stands in one manuscript only and uses a borrowed name; it is no testimony from the historical Melito."
+  },
+  {
+   "id": "p6",
+   "label": "Mary's prayer and death",
+   "ref": "Second Latin Form, ch. 7-8",
+   "lines": [
+    56866,
+    56896
+   ],
+   "anchor": {
+    "line": 56893,
+    "words": "delivered the soul of St. Mary to Michael"
+   },
+   "speaker": "The narrator, with Mary and Jesus speaking",
+   "questions": [
+    "C3.S5",
+    "C13.S4"
+   ],
+   "establishes": "Mary asks to be spared the sight of evil spirits. Christ says she will see the prince of darkness, as all humans do, but unharmed; he hands her soul to Michael.",
+   "limit": "Imagined speech in a legend about Mary. The protection and escort are promised to her, not here to every believer."
+  },
+  {
+   "id": "p7",
+   "label": "Christ raises Mary's body",
+   "ref": "Second Latin Form, ch. 15-17",
+   "lines": [
+    57009,
+    57063
+   ],
+   "anchor": {
+    "line": 57044,
+    "words": "And immediately Mary rose from the tomb"
+   },
+   "speaker": "The apostles and Christ, within the narrative",
+   "questions": [],
+   "establishes": "The apostles ask that Mary's body be raised as Christ rose; he agrees, and angels carry her into paradise.",
+   "limit": "One form of the legend; the first Latin form tells the taking up differently."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{"file":"maclean-browne_catholicos-of-the-east-and-his-people_1892.txt","sha256":"a707ba1e27f81697d906dd6c50bed6b7a4ea2c4dc7662b15b52eb98b5dcc381a","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":108149,"covered":0.946,"families":{"chapter":{"n":15,"missing":0,"resets":0,"quality":0.99,"clean":0.93,"median_words":6701,"ok":true}},"contents_lines":[[342,390],[421,656],[9509,9563],[17161,17203],[18182,18218]]},"sections":[
+["preface",1,"PREFACE.",196,334,804,1,"6eb3e783b922"],
+["contents",1,"CONTENTS.",339,694,1155,1,"a3b2582b9cb5"],
+["chapter1",1,"CHAPTER I. / INTRODUCTORY.",697,1070,2268,0,"aa83aba75c9f"],
+["chapter2",1,"CHAPTER II. / EVERYDAY LIFE IN THE MOUNTAINS OF KURDISTAN.",1074,1883,4947,0,"029f2067584f"],
+["chapter3",1,"CHAPTER III / THE ASHIRET COUNTRY.",1888,2693,5087,0,"38caadf40061"],
+["chapter4",1,"CHAPTER IV. / EVERYDAY LIFE IN PERSIA.",2698,4429,11287,0,"820c789af790"],
+["chapter5",1,"CHAPTER Y. / EVERYDAY LIFE IN PERSIA— (continued).",4433,5982,9917,2,"03c79f2ec9c7"],
+["chapter6",1,"CHAPTER VI. / CONDITIONS OF LIFE UNDER THE PERSIAN / GOVERNMENT.",5986,6998,6966,0,"289b7995012e"],
+["chapter7",1,"CHAPTEE VII. / MARRIAGE CUSTOMS.",7002,7849,5470,0,"d0927f4a1af7"],
+["chapter8",1,"CHAPTER VIII. / THE SYRIAN AT SCHOOL.",7853,8808,5904,0,"8b41b0951ea1"],
+["chapter9",1,"CHAPTER IX.",8812,10272,8438,0,"171e03a3df82"],
+["chapter10",1,"CHAPTER X. / THE DAILY SERVICES.",10277,11928,9727,0,"6f24f973bfed"],
+["chapter11",1,"CHAPTER XI. / HOLY COMMUNION.",11931,13059,7035,0,"168d7d2bb215"],
+["chapter12",1,"CHAPTER XII. / BAPTISM. BURIAL OP THE DEAD.",13063,14150,6793,0,"733bbf845f15"],
+["chapter13",1,"CHAPTER XIII. / THE CHURCHES OF THE EAST SYRIANS.",14155,14794,4293,0,"9776d6387d22"],
+["chapter14",1,"CHAPTER XIV. / EAST SYRIAN IDEAS, THEOLOGY, LANGUAGE, AND / CHARACTER.",14799,15864,6610,0,"41e1a77450d3"],
+["chapter15",1,"CHAPTER XV. / THE KALENDAB. EASTS AND FESTIVALS. SUNDAYS.",15868,17206,7550,0,"7521d1ea8cef"],
+["index",1,"INDEX.",17210,18539,3663,1,"dcd375b50949"]
+]}

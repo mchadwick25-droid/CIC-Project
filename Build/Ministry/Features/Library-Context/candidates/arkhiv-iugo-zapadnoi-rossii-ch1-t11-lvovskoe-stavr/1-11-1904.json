@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "arkhiv-iugo-zapadnoi-rossii-ch1-t11-lvovskoe-stavr/1-11-1904",
+ "file": "arkhiv-iugo-zapadnoi-rossii_ch1-t11-lvovskoe-stavropigialnoe-bratstvo-protokoly-1599-1702-rus_1904.txt",
+ "title": "Archive of South-Western Russia, part 1, volume 11: papers of the Lviv Stauropegial Brotherhood, 1599-1702",
+ "row_ids": [
+  "arkhiv-iugo-zapadnoi-rossii_ch1-t11-lvovskoe-stavropigialnoe-bratstvo-protokoly-1599-1702-rus_1904--protocols-of-the-lviv-stauropegial-brotherhood-1599-1702"
+ ],
+ "work_lines": [
+  13,
+  42276
+ ],
+ "in_brief": "Minutes, letters and accounts of the Orthodox brotherhood of Lviv from 1599 to 1702, printed in Kyiv in 1904 with an introduction. They show a brotherhood ruling its members, supporting a school and hospital, and in conflict with its bishop.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are the business papers of the Lviv brotherhood. The Kyiv Commission for ancient acts published them, with an introduction signed A. Krylovsky.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20,
+     "words": "состоящей при КТевсномъ"
+    },
+    {
+     "line": 7507,
+     "words": "А. Крыловевй"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The documents are dated from 1599 to 1702.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "(1599—1702 г.г.)"
+    },
+    {
+     "line": 41805,
+     "words": "1. 1599—1625 гг. Запись складчинъ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The introduction says the brotherhood grew from Orthodox people grouped around the Dormition church in Lviv, and that it is first mentioned in 1439.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "около Львовской Успенской церкви"
+    },
+    {
+     "line": 180,
+     "words": "Первое упоминане о немъ относится еще къ 1439 году"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The volume holds minutes of meetings, a record of levies and expenses, an epistle of 1609 and account books for the church, book sales, building works and hospital.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41805,
+     "words": "1. 1599—1625 гг. Запись складчинъ"
+    },
+    {
+     "line": 20966,
+     "words": "5. Епистолия, которую братство"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The minutes were kept as the brotherhood's own record; its statute told members not to carry brotherhood business outside its house.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 306,
+     "words": "19) ДЪла братскя не должны быть выносимы"
+    },
+    {
+     "line": 9933,
+     "words": "Року Божия ;афча, мЪеяца"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The first record collects money and costs for petitioning state authorities on behalf of the Ruthenian people's interests and the Orthodox church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41805,
+     "words": "1. 1599—1625 гг. Запись складчинъ и расходовъ по"
+    },
+    {
+     "line": 41807,
+     "words": "интересы русской народности"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The records give an Orthodox brotherhood's own voice, including a complaint that the Balabans had for generations harassed them, seeking to take church property.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7619,
+     "words": "Болобанъ отъ врода въ родъ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The 1904 introduction tells the story from the Orthodox side. It says the brotherhood was forced in 1708 to accept the church union, which it calls hateful to it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7501,
+     "words": "Братство вынуждено было принять столь \n\n\nненавистпую ему уницо (2 мая 1708 г."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The minutes are in Ruthenian chancery Cyrillic, some notes and passages are Polish, and the introduction and headings are Russian.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9933,
+     "words": "Року Божия ;афча, мЪеяца"
+    },
+    {
+     "line": 7667,
+     "words": "рукопись начинается съ помлнутой страницы"
+    },
+    {
+     "line": 174,
+     "words": "около Львовской Успенской церкви"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The introduction says Patriarch Joachim of Antioch approved the statute on 1 January 1586, and a later patriarchal charter freed the brotherhood from its bishop's authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "Въ концЪ 1585 года прибылъ"
+    },
+    {
+     "line": 215,
+     "words": "утвердилъ (1 января 1586 г.)"
+    },
+    {
+     "line": 1210,
+     "words": "доставлявшую ему право ставропиии"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "An editorial note says the levy record's years run twice over, and suggests the scribe did not put separate entries in order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7538,
+     "words": "въ рукописи рядъ годовЪ начинается"
+    },
+    {
+     "line": 7540,
+     "words": "можно думать, что писарь"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Printed at Kyiv in 1904 as part 1, volume 11 of the Archive of South-Western Russia; footnotes mark corrections and changes seen in the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "Университета св. Владимра"
+    },
+    {
+     "line": 7535,
+     "words": "Гакъ въ подличникЪ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This is a rough scan: figures written as letters and the Polish passages are often garbled. Check dates and sums against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7667,
+     "words": "рукопись начинается съ помлнутой страницы"
+    },
+    {
+     "line": 7535,
+     "words": "Гакъ въ подличникЪ"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The introduction says the brotherhood set itself wide tasks, among them a school, a printing house and a hospital, and was open to clergy and laity, men and women.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "широкля задачи (школу, друкарню, госпиталь"
+    },
+    {
+     "line": 1234,
+     "words": "Доступь въ Львовское братство быль самый широюмй"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The brotherhood's statute of 1586",
+   "ref": "Introduction, chapter I",
+   "lines": [
+    200,
+    450
+   ],
+   "anchor": {
+    "line": 306,
+    "words": "19) ДЪла братскя не должны быть выносимы"
+   },
+   "speaker": "A. Krylovsky, setting out the statute's forty-one points",
+   "questions": [
+    "C6.S8",
+    "C6.S1",
+    "C10.S4",
+    "C10.S5",
+    "C12.S5",
+    "C13.S6"
+   ],
+   "establishes": "The statute covers meetings, discipline, interest-free help, burial and prayer for members, watching clergy and resisting a bishop who goes against law and truth.",
+   "limit": "A rule as given in the 1904 introduction, in Russian. It states what was chartered, not what was done."
+  },
+  {
+   "id": "p2",
+   "label": "Suburban brotherhoods join for Ruthenian rights",
+   "ref": "Record of levies, opening",
+   "lines": [
+    7518,
+    7660
+   ],
+   "anchor": {
+    "line": 7521,
+    "words": "За наставанемъ пановъ браствъ предместя Галицкого"
+   },
+   "speaker": "The Dormition brotherhood, recording a joint pledge",
+   "questions": [],
+   "establishes": "Lviv brotherhoods pledge to act together against guild and office restrictions on Ruthenians, curse defectors, send envoys to Warsaw and ask the Armenians for help, unsuccessfully.",
+   "limit": "One party's record of a civic dispute with Poles. The restrictions are described from the Ruthenian side only."
+  },
+  {
+   "id": "p3",
+   "label": "A member expelled for siding with the bishop",
+   "ref": "Minutes of 1599-1650",
+   "lines": [
+    10100,
+    10162
+   ],
+   "anchor": {
+    "line": 10129,
+    "words": "Тогожъ часу, мЪсяця генваря иг."
+   },
+   "speaker": "The brotherhood's minutes",
+   "questions": [
+    "C14.S7",
+    "C6.S3"
+   ],
+   "establishes": "Havrylo Dorofeevych, accused of backing Bishop Balaban, refuses judgement by cobblers, tailors and furriers; envoys of a patriarch's exarch ask that he be left in peace; after repeated warnings he is cut off.",
+   "limit": "The expelling side's account of its own quarrel. His reasons appear only as they recorded them."
+  },
+  {
+   "id": "p4",
+   "label": "Teachers appointed to the brotherhood school",
+   "ref": "Minutes, entry after the 1604 election",
+   "lines": [
+    10392,
+    10455
+   ],
+   "anchor": {
+    "line": 10392,
+    "words": "Тогожъ часу. Принятый быль отъ всего братства до’ школы"
+   },
+   "speaker": "The brotherhood's minutes",
+   "questions": [
+    "C8.S7",
+    "C12.S3"
+   ],
+   "establishes": "Ivan Boretsky is made rector to teach Greek and Latin, another teacher takes Slavonic, their pay is set and members pledge quarterly sums.",
+   "limit": "An entry recording an appointment and pledges; it does not show what was taught or who attended."
+  },
+  {
+   "id": "p5",
+   "label": "A merchant endows the hospital and school",
+   "ref": "Minutes, December 1637",
+   "lines": [
+    12836,
+    12910
+   ],
+   "anchor": {
+    "line": 12836,
+    "words": "Року Божия захлз, м$елца декемвря"
+   },
+   "speaker": "Gavriil Lankish, Lviv merchant",
+   "questions": [
+    "C10.S4",
+    "C10.S6",
+    "C10.S5"
+   ],
+   "establishes": "Lankish gives several sums, some lent at interest or secured on pledged goods; two parts of the yearly return support the hospital and one the school and church.",
+   "limit": "One donor's deed, in a damaged scan. Its sums and pledges need checking against page images."
+  },
+  {
+   "id": "p6",
+   "label": "Rules for two schoolteachers",
+   "ref": "Minutes, entry before February 1638",
+   "lines": [
+    13100,
+    13135
+   ],
+   "anchor": {
+    "line": 13102,
+    "words": "Тогожъ часу п. и. братия учынили порядокъ"
+   },
+   "speaker": "The brotherhood's minutes",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Two teachers divide fees; children unpaid for are to be dropped; teachers must keep pupils in the fear of God, at study and reverent in church.",
+   "limit": "A regulation, not a report of the classroom."
+  },
+  {
+   "id": "p7",
+   "label": "The 1609 epistle: why Lviv was slow to send its order",
+   "ref": "Epistle of 1609",
+   "lines": [
+    20966,
+    21100
+   ],
+   "anchor": {
+    "line": 20979,
+    "words": "Наймилшие Господу нащему"
+   },
+   "speaker": "The Lviv brotherhood, writing to townspeople of Novyi Konstantyniv",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Lviv explains why it delayed sending its order, says its former metropolitan and bishops fled the flock in evil days, and presents brotherhood as spiritual warfare.",
+   "limit": "A polemical letter from the Orthodox side of the split after union. Bishops named as deserters have no voice here."
+  },
+  {
+   "id": "p8",
+   "label": "Officers, care duties and the entry vow",
+   "ref": "Epistle of 1609, end",
+   "lines": [
+    22200,
+    22336
+   ],
+   "anchor": {
+    "line": 22210,
+    "words": "бает вам мфти: По сем, ведлугь порядку писаня сего, выбервте \nсобЪ старших чтыри браты"
+   },
+   "speaker": "The Lviv brotherhood's order",
+   "questions": [
+    "C6.S1",
+    "C10.S4"
+   ],
+   "establishes": "Four elected elders answer to all yearly; others oversee the hospital and school; a joining brother vows lifelong fidelity under curse.",
+   "limit": "A model order sent to another town; whether Novyi Konstantyniv followed it is not shown here."
+  }
+ ]
+}

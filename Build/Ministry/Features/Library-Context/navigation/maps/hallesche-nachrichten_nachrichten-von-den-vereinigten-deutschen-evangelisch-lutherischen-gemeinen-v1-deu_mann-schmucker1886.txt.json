@@ -1,0 +1,15 @@
+{"file":"hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v1-deu_mann-schmucker1886.txt","sha256":"8190fca63e018304a0a7a681358204bcba2b580690b189ac0c65b8c0257a6f13","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":529267,"covered":0.712,"families":{"chapter":{"n":5,"missing":0,"resets":0,"quality":0.91,"clean":1.0,"median_words":584,"ok":true},"question":{"n":5,"missing":0,"resets":0,"quality":0.72,"clean":1.0,"median_words":73,"ok":true}},"contents_lines":[[1085,3461],[3996,4456],[4013,5655],[7532,7544],[8259,9081],[9236,9263],[9294,9456],[9325,9337],[9586,12395],[9959,10777],[13962,14025],[14469,14473],[22753,31252],[31113,34780],[31120,31144],[31127,31153],[36160,36176],[45029,45334],[45224,45253],[45277,45319]]},"sections":[
+["introduction",1,"Einleitung.",174,626,4614,1,"b754d7bb673e"],
+["contents",1,"Inhalts-Verzeichniß.",629,686,159,1,"de9de1fc26fe"],
+["preface",1,"Vorrede.",689,12695,131792,5,"f0ddcbd1d935"],
+["question1",2,"„1. Frage. Iſt der Graf unter einem angenommenen fremden Namen in Pennſylvanien ges",12697,12702,59,0,"43b6b14d8ea2"],
+["question2",2,"2. Frage. Iſt er, Monſicur Weiſer, mit in ſeinen Conferenzen geweſen?",12704,12707,40,0,"60c2cb668d77"],
+["question3",2,"3. Frage. Iſt Monſieur Weiſer dahin als eine obrigkeitliche Perſon gekommen oder nur als",12709,12716,87,0,"9596082796f6"],
+["question4",2,"4. Frage. Iſt der Herr Graf bei den Conferenzen nur als ein bloſer Spectator und als ein",12718,12733,211,0,"f7a32787927a"],
+["question5",2,"5. Frage. Iſt etwas in Pennſylvanien wahrhaftig Gutes durch ſeine Unternehmung oder Con—",12735,14138,15425,4,"39229ff6237d"],
+["chapter1",1,"Kapitel 1. / Wie es bei dem öffentlichen Gottesdienſt",14140,14344,1598,0,"35db11b49954"],
+["chapter2",1,"Kapitel 2.",14347,14351,20,0,"c709f2d3094a"],
+["chapter3",1,"Kapitel 3. / Vom Ausrufen und Trauen.",14352,14354,6,0,"0c6ca421699a"],
+["chapter4",1,"Kapitel 4. / Von der Beichte und Heiligen Abendmahl.",14356,14521,1149,0,"c465088459eb"],
+["chapter5",1,"| Kapitel 5.",14524,50570,373861,4,"0a4daf81595b"]
+]}

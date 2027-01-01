@@ -1,0 +1,17 @@
+{"file":"reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt","sha256":"6ebddbc247977657b03cc09a715ea20d4350ca493391df16b505a1e674fd8948","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":226674,"covered":0.752,"families":{"chapter":{"n":11,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":14752,"ok":true}},"contents_lines":[[359,507],[480,1386],[585,1002],[1394,1435],[1514,1554],[1520,1542]]},"sections":[
+["introduction",1,"INTRODUCTION.",367,432,264,1,"798bba8e950e"],
+["contents",1,"CONTENTS.",435,4848,31917,1,"dc969c9aa62c"],
+["chapter1",1,"CHAPTER I. / A.D. 1603 — 25.",4850,6327,13188,0,"d48b20fcdf60"],
+["chapter2",1,"CHAP. II. / CHAPTER II,",6330,7977,14569,0,"bb0318fcbb91"],
+["chapter3",1,"CHAP. III. / CHAPTER III.",7980,9459,12915,0,"3a97c249041f"],
+["chapter4",1,"CHAPTER IV / A.D. 1634—38.",9462,11419,17583,0,"7799381c3b39"],
+["chapter5",1,"CHAP. V. / CHAPTER V ,",11422,13151,15585,0,"7be2c5081c1d"],
+["chapter6",1,"CHAPTER VI. / A.D. 1639 — 41.",13154,14788,13904,0,"dfda8fa76ffc"],
+["chapter7",1,"CHAPTER VII, / A.D.",14791,16756,18014,0,"16251dd49411"],
+["chapter8",1,"CHAPTER VIII / A.D. 1 64 1 — 42.",16759,18418,14935,0,"00819ad1c294"],
+["chapter9",1,"CHAP. IX. / CHAPTER IX.",18421,19855,12489,0,"8fc4c06a7ea9"],
+["chapter10",1,"CHAPTER X. / A.D. 1642 — 44.",19858,21720,16759,0,"92d674cc0b2c"],
+["chapter11",1,"CHAPTER XI, / A.D. 1644—45.",21723,24093,20488,0,"d5ad92185970"],
+["appendix",1,"APPENDIX.",24096,28392,22128,1,"9defeb2562dc"],
+["index",1,"INDEX.",28395,28437,63,1,"fbb2bedb9be3"]
+]}

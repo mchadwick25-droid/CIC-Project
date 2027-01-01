@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "stojanovic-stari-srpski-zapisi-i-natpisi-knj3-srp/stojanovi-iii-1905",
+ "file": "stojanovic_stari-srpski-zapisi-i-natpisi-knj3-srp-chu_beograd1905.txt",
+ "title": "Old Serbian records and inscriptions, book III (Stojanović, 1905)",
+ "row_ids": [
+  "stojanovic_stari-srpski-zapisi-i-natpisi-knj3-srp-chu_beograd1905--stojanovic-stari-srpski-zapisi-3"
+ ],
+ "work_lines": [
+  222,
+  46979
+ ],
+ "in_brief": "Ljubomir Stojanović's 1905 collection of Serbian grave inscriptions, manuscript notes, short chronicle entries and additions to earlier volumes, with registers. The records are by many hands, in Church Slavonic and Serbian, and the scan of the older language is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Ljubomir Stojanović collected and arranged the volume; the records in it come from inscriptions and manuscripts by many different writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "СКУПИО  ИХ  И  СРЕДИО\nЉУБ.  СТОЈАНОВИЋ"
+    },
+    {
+     "line": 409,
+     "words": "П  се  писа  Псткко  I|ISkk."
+    },
+    {
+     "line": 9379,
+     "words": "скпаго  доууа,  азх  смеркннк!  н  маломоцшкЈ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume was printed in Belgrade in 1905; Stojanović's preface is dated February in Belgrade and printing took almost four years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 368,
+     "words": "Ребруара  l!)0a\nу  Пеограду."
+    },
+    {
+     "line": 101,
+     "words": "БЕОГРАД\nШТАМПАНО  У  ДРЖАВНОЈ  штампарнји  краљевине  србије\n1905."
+    },
+    {
+     "line": 334,
+     "words": "Штампаље  овпх  трпју  кљига  трајало  је  скоро  четпри\nгоднпо,  и  за  то  време  ирилпчаи  број  занпса  нли  је  где"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Book III holds grave inscriptions, later or copied records, death notices, inscriptions by images, chronicle notes, supplements and registers to the whole work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "5.  Гробни  натаиси  (бр.  47*26 — 4922) .  ....  1"
+    },
+    {
+     "line": 183,
+     "words": "4.  Летоиисачке  белешке  (бр.  5134 — 5535) .  82"
+    },
+    {
+     "line": 189,
+     "words": "Датпрани  записи  (бр.  5536 — 5933) . 139"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Stojanović says he planned the collection twenty-three years earlier and finished it after about five and a half years' work once freed from school duties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "Кад  сам  још  пре  двадесет  и  три  године  нокушао  да  на-\nправим  свод  Српских  Родослова  н  Летоипса,  намнслио  сам"
+    },
+    {
+     "line": 230,
+     "words": "радим,  и  после  рада —  с  малпм  прекидом  —  од  пет  ипо  годпна,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "He says many earlier publishers were unskilled and unreliable, so he compared records with the originals as far as possible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 237,
+     "words": "Нисам  се  смео  ограннчити  простим  прештамнавањем\nизданих  запнса,  јер  многи  нздавачи  нису  били  вештп  сво.ме\nпослу,  и  издања  су  њихова  непоуздана.  Ваљало  их  је  у  ко-\nлнко  је  могуће  више  упоредити  с  оригпналима.  Радећн  то  у"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "He reports about 1500 new records in the collection, a quarter of the total, and about 600 sent by friends and others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 233,
+     "words": "оволнко  нових  записа  и  натпнса  моћп  прикуиитп  (око  1500,\nдакле  */4  од  укупног  броја).  Да  сам  то  знао,  тешко  да  бп"
+    },
+    {
+     "line": 267,
+     "words": "Скоро  половнну  овде  објавњених  новпх  запнса  (око  600)\nпоолалп  су  му  које  мојн  лични  прпјатељн,  које  пријате.кн"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "He included nearly all records to the end of the 17th century, left out some 18th-century ones he thought worthless, and chose few from the 19th. Unreliable editions were often printed in ordinary civil letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 325,
+     "words": "До  краја  XVII  века  упошепн  су  тако  pehn  свп  занпсп\nн  натписп,  а  пз  XVIII  века  пзостављенп  су  пекн?  за  icoje\nсам  држао  да  пемају  пикакве  вредности,  н.  пр.  да  је  кљпга"
+    },
+    {
+     "line": 329,
+     "words": "века  уиосио  сам  само  оне"
+    },
+    {
+     "line": 321,
+     "words": "штампаиа  су  често  грађанскпм  словима."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The records are in Church Slavonic and older Serbian, many in old letters and some in civil letters, framed by Stojanović's Serbian headings and source notes.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "*4726  П  се  дежн  Бог$шк  на  спош  змлн  на  гме(ш)ннтон,  а  ставн\nсннк  шгокк  Л\\иденк."
+    },
+    {
+     "line": 395,
+     "words": "По  снпмку  г.  Н.  Ненадовпћа,  учпте.ва."
+    },
+    {
+     "line": 5452,
+     "words": "ЦариградБ  8зе  царв"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The death notices of rulers come from church service books, among them a typikon of 1382 and another of 1416, as Stojanović lists.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4295,
+     "words": "Романов  Тапик  од  1382  године  у  Берлинској  библиотеци  (St."
+    },
+    {
+     "line": 4299,
+     "words": "Други  је  Данилца  Левооког  од  1416  године  у  Нар.  Библ.  бр.\n590  чије  су  белешке  издане  у  Archiv-у  Јагићеву  XXIII  630,  и  v"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The notes speak as Orthodox scribes, priests and donors; several date themselves by the reigning Ottoman sultan.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9393,
+     "words": "npo'roiu  Кикана.  И  тогда  царксткоу101цоу  цароу  с$лтлна-0$-\nлшан8."
+    },
+    {
+     "line": 9647,
+     "words": "злато  число  ai-,  демелкин  а*  епаута  *а*  Тогдаже  царкствУЈОф«\nцарВ  08леиман8  па  уристТаншу.  ^вТи  не  просто  ки10Ц|Ти,  Hk"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "Stojanović hoped the registers would make the collection much easier to use and show what had been left out, to be gathered and published later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "Пст  регистара  додатпх  па  крају  оие  III  кљиге  не  само\nшто  he  опатно  олакшатп  унотребу  овог  Зборника,  већ  he  се\nлако  moIhi  впдети  којп  су  заппси  случајпо  нлн  намерно  нзо-\nсталп  да  се  пакнадпо  иокуие  и  пздаду."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "The grave inscriptions are arranged by geography, running from the Drina district through Bosnia, Lika and Herzegovina to Montenegro, then from Old Serbia north into Serbia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 378,
+     "words": "Раеиоред  ових  натписа  учињен  је  геограФскн.  Почињући  из\nРађевине  (окр.  Подрински)  предази  се  у  Босну  ка  Зворнику  и  Д."
+    },
+    {
+     "line": 386,
+     "words": "Мостару;  од  Мостара  и  Гацка  на  југ  до  мора  и  до  Боке  и  Црне\nГоре;  затнм  из  Старе  Србије  од  Мушутишта  на  север  у  Србију."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Supplements and a corrections list at the back change earlier entries; Stojanović asks readers to put these into place before using the records.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 353,
+     "words": "трећег  додатка,  и  неке  пснравке.  Зато  молнм  да  се  пре  уно-\nтребе  ових  записа  умесе  све  на  своје  место  пгго  је  у  дода-\nцпма,  п  што  је  у  допунама  п  исправкама  паноменуто,  допуљено"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan reads the Church Slavonic badly, with letters and numbers garbled; check any wording or date against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5338,
+     "words": ".&•  Л±Т.  И  ПОДКНЖ^  Cf  С  BfAHKHMH  СНЛЛМН  ПОД  rpdAb  GfrfT,  Г.ЛНЗК  pfKf  ApđBf,  н  прнл\\н"
+    },
+    {
+     "line": 10273,
+     "words": "По  ТОГЛХ  КИС T'A  г-  годнна  НОДЛ  110  зсмдн  до  s *лл,  и  no-\nTOIIII  МНОГЛ  МКТЛ  Н  ЧЈАЛДХ."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "A date on a service book does not date its death notices. Stojanović says later deaths were added to the 1382 typikon, and nobody knows when those in a 1319 one were entered.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4296,
+     "words": "у  коме  су  доцније  додавате  белешке"
+    },
+    {
+     "line": 4304,
+     "words": "л.  XI,  94)  али  се  не  зна  кад  су  у  њ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The records are far older than the 1905 book: the dated entries of the first supplement alone run from before 1204 to 1842, as Stojanović heads them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8654,
+     "words": "пре  1204. \n\n5536  (жк>  црккх  к"
+    },
+    {
+     "line": 13302,
+     "words": "1842. \n\n*6933  Ciia  книга"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The editor's account of his method",
+   "ref": "Preface",
+   "lines": [
+    222,
+    372
+   ],
+   "anchor": {
+    "line": 237,
+    "words": "Нисам  се  смео  ограннчити  простим  прештамнавањем"
+   },
+   "speaker": "Ljubomir Stojanović, compiler",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "How the records were gathered, compared with originals, chosen and corrected, and which additions were made during printing.",
+   "limit": "A compiler's own account of his work in 1905; it does not vouch for any particular record."
+  },
+  {
+   "id": "p2",
+   "label": "Grave inscriptions from Bosnia and nearby",
+   "ref": "Grave inscriptions, nos. 4726-4736",
+   "lines": [
+    375,
+    475
+   ],
+   "anchor": {
+    "line": 405,
+    "words": "4729  П  се  лежн  Л\\оисакк  Припкокнчк  ма  скон  знјли  на  плсгаггон;"
+   },
+   "speaker": "Inscribed stones, copied by various collectors",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Short epitaphs beginning 'here lies', often saying the dead rests on family land; one asks companions to mourn him.",
+   "limit": "Undated in these lines and scan-damaged; they speak for particular families, not a whole church."
+  },
+  {
+   "id": "p3",
+   "label": "Commemorating founders and rulers",
+   "ref": "Death notices of rulers and patriarchs, 1382 typikon",
+   "lines": [
+    4285,
+    4483
+   ],
+   "anchor": {
+    "line": 4393,
+    "words": "нашшм  8сггакл№|Гно  кткшб  пркждб  нлск  бик*шнмн  штк‘цн  и"
+   },
+   "speaker": "Monks' and copyists' notes, introduced by Stojanović",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Death days of rulers are recorded in service books; a resolution at Hilandar monastery restores yearly memorial wheat and liturgy for founders and curses anyone who breaks it.",
+   "limit": "The memorial resolution is one monastery's; the death notices are of rulers and their kin. Later names were added to the 1382 book, and the Slavonic is badly scanned."
+  },
+  {
+   "id": "p4",
+   "label": "Notes counting the Ottoman conquests",
+   "ref": "Chronicle notes headed 1359-1646 and 1360-1737",
+   "lines": [
+    5376,
+    5497
+   ],
+   "anchor": {
+    "line": 5384,
+    "words": "Да  cf  зна  колнко  t  (0  клд^  с 8  Тоур‘ци  пр-киГлн  нк  wk8\nстрлнб  морл:"
+   },
+   "speaker": "Anonymous chronicle notes",
+   "questions": [],
+   "establishes": "One list counts years since the Turks crossed the sea, naming Gallipoli, Kosovo and others. Another dates the taking of Adrianople, Constantinople and Bosnia, later wars and sieges, and the plundering of Sarajevo.",
+   "limit": "Two short lists by unnamed writers, looking back over centuries. Many figures are unreliable in the scan, and the lists are not independent proof of the dates."
+  },
+  {
+   "id": "p5",
+   "label": "A book given to St Nicholas's church",
+   "ref": "Dated records, 1524",
+   "lines": [
+    9376,
+    9400
+   ],
+   "anchor": {
+    "line": 9391,
+    "words": "Оакрашн  а  сТа  книга  (Ск  KKiTia  ка  л*кго  л*з-лт-  м^ксеца  дј-\nкекра  •д«Г*  ка  НнколА-ПазарТи,  кода  урама  скстаго  Ннколн  н"
+   },
+   "speaker": "Priest Radoslav, scribe",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "The scribe records a book given to the church of St Nicholas at Nikola-Pazar for the givers' souls, asking the saint's intercession, under Sultan Suleiman.",
+   "limit": "One manuscript's colophon; the middle of it is damaged in the scan."
+  },
+  {
+   "id": "p6",
+   "label": "A copied book given for family souls",
+   "ref": "Dated records, 1636, no. 5663",
+   "lines": [
+    10372,
+    10416
+   ],
+   "anchor": {
+    "line": 10394,
+    "words": "Да  cf  зна^,  како  kShii  ciio  KiinrS  lioiiv  шкча,  (U  cfavv  Хаџар,\nov  Ор  кдто  1'opS,  нодкрнлк  нлокдикскон,  н  np-кдлдс  10  kk  црк-\nkkS  о v  \\рли  скстаго  всликомКчсникл  rfvvpria,  да  слоужнтк  зл"
+   },
+   "speaker": "A priest-copyist and a later donor note",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The copyist asks readers to correct mistakes, not curse him. A note says the book was bought and given to St George's church for family souls, and curses anyone who claims it.",
+   "limit": "A single book's notes; names and some words are uncertain in the scan."
+  },
+  {
+   "id": "p7",
+   "label": "Famine and war in Bosnia, 1686-1691",
+   "ref": "Dated records, nos. 5710-5713 (the scan misreads some as 67..)",
+   "lines": [
+    10950,
+    10986
+   ],
+   "anchor": {
+    "line": 10961,
+    "words": "6712  1690  кнст  глад  н  т^жишн  8  Боснн;  Mfpa  пшеннце  50"
+   },
+   "speaker": "Manuscript notes",
+   "questions": [],
+   "establishes": "Records famine with high prices in 1686 and 1690, and says that in 1690 people ate horse, human and other unclean flesh. A 1691 note tells of German forces plundering Sarajevo and doing much harm.",
+   "limit": "A local note of hardship; its figures and some words are damaged in the scan."
+  }
+ ]
+}

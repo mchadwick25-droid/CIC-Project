@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "semedo-alvaro-imperio-de-la-china-y-cultura-evange/imperio-de-la-china-i-cultura-evang-lica-en-l-madrid-1642",
+ "file": "semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642.txt",
+ "title": "The Empire of China and the Gospel's cultivation in it (Álvaro Semedo, Madrid, 1642)",
+ "row_ids": [
+  "semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642--imperio-de-la-china-stele",
+  "semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642--imperio-de-la-china-church-of-the-east"
+ ],
+ "work_lines": [
+  95,
+  16286
+ ],
+ "in_brief": "A Portuguese Jesuit's account, in Spanish, of China, its people and the Christian mission there, printed at Madrid in 1642. Semedo writes as an eyewitness and a partisan of the Jesuit mission. It includes a description and reading of the Christian stone found near Xi'an.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names the Jesuit Álvaro Semedo, a Portuguese from Nisa and procurator general of the China province, as the author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "Compuejlo por el Padre Alvaro Semmedo"
+    },
+    {
+     "line": 119,
+     "words": "Portugal, Procurador General"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This Spanish printing was published by Manuel de Faria i Sousa and printed at Madrid by Juan Sánchez in 1642.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "Publicado por Manuel de Faria i Soufa"
+    },
+    {
+     "line": 137,
+     "words": "luán Sánchez en Madrid"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "A printed notice says two things are not Semedo's own: how many Jesuits Ignatius gave the Portuguese ambassador, and remarks on China's need for bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 284,
+     "words": "En la plana 222. dize*, que el Patriarca Santo"
+    },
+    {
+     "line": 315,
+     "words": "por cuenta del Padre Alvaro Semmedo"
+    },
+    {
+     "line": 317,
+     "words": "también de lo que fe dizede losObif"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Faria i Sousa adds a preface praising Semedo, whom he saw in Madrid. He says that what the book tells of Semedo himself is there through Faria's zeal, against Semedo's wish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 515,
+     "words": "MAKVEL DE FÁJIIÁ ISOFSA"
+    },
+    {
+     "line": 530,
+     "words": "en la propia China, por difeurfo de a 2. años"
+    },
+    {
+     "line": 554,
+     "words": "de  hablar  de  fi ; i aun  loque  fe  habla"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The book has three parts: the land of China, its people and customs, and the beginning, progress, persecutions and state of Christianity there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "Dividírnosle entres partes"
+    },
+    {
+     "line": 681,
+     "words": "el como tuvo principio la Chnftiandad"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Semedo says he writes as an eyewitness who spent twenty-two years looking at things in China, and can speak more surely than writers who did not see them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 693,
+     "words": "yo anduve mirando las cofas de Ja"
+    },
+    {
+     "line": 695,
+     "words": "to loque eferivo, i lo que han efcritootros"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "One reason he gives for writing is that earlier accounts report things that do not exist in China and muddle others. He also brings later news of conversions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 447,
+     "words": "en días Relaciones. Pero no es afsi"
+    },
+    {
+     "line": 456,
+     "words": "EíTaes una de mis razones"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The book is meant for readers who want solid news of China. Near its end it urges royal and Catholic princes to support the mission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 656,
+     "words": "pretendo hazer baftantemSte capazes a 1 os"
+    },
+    {
+     "line": 15578,
+     "words": "OReales i CatolicosPr¡ncipes"
+    },
+    {
+     "line": 15580,
+     "words": "inclinad eííos Fieles ánimos"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author writes for the Jesuit mission and criticises the attempt of other religious, who rushed at the court of Peking to convert the king or die.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15593,
+     "words": "Aora intentaron otrpsReligiofos introduzirfe"
+    },
+    {
+     "line": 15598,
+     "words": "con intento de convertir al Rey, o perecer"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "He writes of Buddhist clergy with open hostility, for instance saying the so-called monks of one great monastery live with women, have children and go out robbing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10406,
+     "words": "Templo, i Mona-Serio de mil Bonzos"
+    },
+    {
+     "line": 10409,
+     "words": "Viven eftos llamados Religiofos, embueltos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "On the Xi'an stone's foreign letters, Semedo relies on Father António Fernandez, who told him they were Syriac. His papers on this were lost in a shipwreck.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8912,
+     "words": "Paflando por Cochim, llegué a Cranganor"
+    },
+    {
+     "line": 8916,
+     "words": "Dixome que las letras eran"
+    },
+    {
+     "line": 8920,
+     "words": "fe en un naufragio una arca"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The last digit of the year the stone was found is damaged in this scan. A visit three years later, dated 1628, points to 1625.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8831,
+     "words": "Brianfe el año de 162$"
+    },
+    {
+     "line": 8895,
+     "words": "Deíde alli a tres años(el de ió z8.)paíTaron"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The book's licences are dated late 1641, and the title page gives 1642.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "En 1 s.de Diziembre de 1 641"
+    },
+    {
+     "line": 138,
+     "words": "Año de 1 642"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He reads the stone's inscription through Catholic practice, suggesting that it may speak of the canonical hours, the Mass and the twenty-seven books of the New Testament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9386,
+     "words": "aquello de los veinte i Jiete libros"
+    },
+    {
+     "line": 9397,
+     "words": "Adonde dizc, Siete vez.es ofrecían"
+    },
+    {
+     "line": 9400,
+     "words": "del Sacrificio de la MiíTa"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The text printed here is in Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "Dividírnosle entres partes"
+    },
+    {
+     "line": 6,
+     "words": "Language: spa"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "A held English book under Semedo's name, printed at London in 1655, says on its title page that it was lately written in Italian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655.txt",
+     "line": 118,
+     "words": "Lately  written  in  Italian"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "title page, approvals, notices, dedication and prefaces, lines 95-576: the original language of Semedo's text and any translator"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why trust this account: twenty-two years of looking",
+   "ref": "Part I, Introduction",
+   "lines": [
+    599,
+    698
+   ],
+   "anchor": {
+    "line": 693,
+    "words": "yo anduve mirando las cofas de Ja"
+   },
+   "speaker": "Semedo, introducing his book",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The author sets out his three parts and rests his credit on having seen what he writes, over twenty-two years.",
+   "limit": "His own claim for his reliability. Parts of the book report things he learned from others."
+  },
+  {
+   "id": "p2",
+   "label": "The stone found near Xi'an, and Semedo's own sight of it",
+   "ref": "Part III, ch. 1",
+   "lines": [
+    8818,
+    8921
+   ],
+   "anchor": {
+    "line": 8901,
+    "words": "Cupome a mi"
+   },
+   "speaker": "Semedo",
+   "questions": [
+    "C12.S8"
+   ],
+   "establishes": "It describes the slab, the cross, its Chinese and unknown letters, and how he went to see and reread it.",
+   "limit": "A Jesuit eyewitness to the stone, not to its making. The year of finding is damaged in this scan."
+  },
+  {
+   "id": "p3",
+   "label": "Semedo's notes on what the inscription means",
+   "ref": "Part III, ch. 1",
+   "lines": [
+    9357,
+    9465
+   ],
+   "anchor": {
+    "line": 9357,
+    "words": "Neceífariolmhazer algunas advertencias"
+   },
+   "speaker": "Semedo, citing a translator in places",
+   "questions": [],
+   "establishes": "He matches phrases of the inscription with Christ's descent to the dead, the New Testament books, canonical hours and the Mass.",
+   "limit": "His interpretations, often marked as likely only. They show a seventeenth-century Jesuit reading, not what the stone's authors meant."
+  },
+  {
+   "id": "p4",
+   "label": "How old Christianity in China is: Semedo's argument",
+   "ref": "Part III, ch. 1",
+   "lines": [
+    9467,
+    9578
+   ],
+   "anchor": {
+    "line": 9467,
+    "words": "Finalmente confia con evidencia"
+   },
+   "speaker": "Semedo",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "From the stone he argues Christianity was planted by the 600s, and suggests this restored an earlier preaching from apostolic times.",
+   "limit": "The dated stone and the older apostolic mission carry different weight. The second rests on inference and later tradition. He admits finding no notice of early Christianity, of either date, in Chinese histories he read."
+  },
+  {
+   "id": "p5",
+   "label": "The Fathers change their dress to the Chinese scholar's",
+   "ref": "Part III, ch. 3",
+   "lines": [
+    10575,
+    10605
+   ],
+   "anchor": {
+    "line": 10582,
+    "words": "para ella mudanza de trage"
+   },
+   "speaker": "Semedo, narrating",
+   "questions": [],
+   "establishes": "To avoid being taken for Buddhist monks, deal with officials and win goodwill, the missionaries adopted Chinese dress, with the Visitor General's approval.",
+   "limit": "A Jesuit account of a Jesuit choice made about the end of 1594. It gives the reasons as the order saw them."
+  },
+  {
+   "id": "p6",
+   "label": "Expulsion, cages and floggings after the persecution",
+   "ref": "Part III, ch. 5",
+   "lines": [
+    12409,
+    12505
+   ],
+   "anchor": {
+    "line": 12468,
+    "words": "Avian quedado en las maros de aquel facrilego"
+   },
+   "speaker": "Semedo, narrating",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "The Fathers expelled from Nanjing were caged; Peking's were better treated. Two Jesuit brothers and sixteen others left in custody were flogged for their faith, one brother tortured first; banishment, prison and slavery followed.",
+   "limit": "Told by the persecuted side, with providential comment. It reports one persecution, not the general condition of Christians in China."
+  },
+  {
+   "id": "p7",
+   "label": "Numbers baptized and favour at court",
+   "ref": "Part III, ch. 7",
+   "lines": [
+    13145,
+    13201
+   ],
+   "anchor": {
+    "line": 13155,
+    "words": "Ya no contamos a cientos"
+   },
+   "speaker": "Semedo",
+   "questions": [],
+   "establishes": "He reports baptisms rising from hundreds to thousands a year, Christian eunuchs in the palace and royal favour for the calendar work.",
+   "limit": "A missionary's figures, hopeful in tone. The scan is rough on numbers, so check the page before quoting one."
+  },
+  {
+   "id": "p8",
+   "label": "Converts at work: healings, and a couple who won their neighbours",
+   "ref": "Part III, ch. 7",
+   "lines": [
+    13421,
+    13482
+   ],
+   "anchor": {
+    "line": 13440,
+    "words": "Inftituyeronfe nuevas Cofadrias"
+   },
+   "speaker": "Semedo, narrating",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "He tells of healings and deliverances, and of a Christian man who built a church while his wife took charge of winning the women.",
+   "limit": "Wonders are reported, not tested. The couple is one example, told to edify."
+  }
+ ]
+}

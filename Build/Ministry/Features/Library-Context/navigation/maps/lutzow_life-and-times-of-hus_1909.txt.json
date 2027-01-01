@@ -1,0 +1,19 @@
+{"file":"lutzow_life-and-times-of-hus_1909.txt","sha256":"243b400616b4fb07514b811ee52e6e0ff01a9b30ad2adffb0aa073803f84e78a","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":149502,"covered":0.899,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":10474,"ok":true}},"contents_lines":[[233,252],[233,269],[15803,15813],[17237,17271],[18067,18442]]},"sections":[
+["preface",1,"PREFACE",64,222,1331,1,"60cd0ff5480d"],
+["contents",1,"CONTENTS",225,302,224,1,"f5d7632cfc5a"],
+["chapter1",1,"CHAPTER I / EUROPE AND BOHEMIA AT THE TIME OF HUS",304,988,5742,0,"07dab565c593"],
+["chapter2",1,"CHAPTER II / THE FORERUNNERS OF HUS",991,2953,16982,0,"c8120094a0a6"],
+["chapter3",1,"CHAPTER III / THE YOUTH OF HUS",2956,4192,10474,0,"d2da57b44b92"],
+["chapter4",1,"CHAPTER IV / THE BEGINNING OF HUS'S OPPOSITION TO THE / CHURCH OF ROME",4195,5066,7298,0,"66bad25380c3"],
+["chapter5",1,"CHAPTER V",5069,7297,19299,0,"7b4630befe0e"],
+["chapter6",1,"CHAPTER VI / HUS IN EXILE",7300,9124,15109,0,"d8cfea9921cc"],
+["chapter7",1,"CHAPTER VII / HUS AT CONSTANCE",9127,10614,12924,0,"937a41c79c41"],
+["chapter8",1,"CHAPTER VIII / THE TRIAL AND DEATH OF HUS",10617,12692,18436,0,"0f127b84dc40"],
+["chapter9",1,"CHAPTER IX / HUS AS A BOHEMIAN PATRIOT",12695,13407,6101,0,"62d7040a411d"],
+["chapter10",1,"CHAPTER X / THE WRITINGS OF HUS — PORTRAITS OF HUS",13410,13854,3793,0,"954c75c0b038"],
+["chapter11",1,"CHAPTER XI / JEROME OF PRAGUE",13857,14419,4908,0,"6a16e13cd6b8"],
+["chapter12",1,"CHAPTER XII / THE HUSSITE WARS",14422,16022,13276,0,"25281e545849"],
+["appendix",1,"APPENDIX",16025,16486,4568,1,"569b04daacac"],
+["bibliography",1,"BIBLIOGRAPHY",16489,16688,888,1,"f23ecf616185"],
+["index",1,"INDEX",16691,18457,8090,1,"380aebf3c2f3"]
+]}

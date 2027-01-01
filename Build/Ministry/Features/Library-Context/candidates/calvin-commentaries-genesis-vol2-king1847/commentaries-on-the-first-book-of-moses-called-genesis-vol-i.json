@@ -1,0 +1,509 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-commentaries-genesis-vol2-king1847/commentaries-on-the-first-book-of-moses-called-genesis-vol-i",
+ "file": "calvin_commentaries-genesis-vol2_king1847.txt",
+ "title": "Calvin's Commentary on Genesis, Volume Two (chapters 24 to 50)",
+ "row_ids": [
+  "calvin_commentaries-genesis-vol2_king1847--commentaries-on-the-first-book-of-moses-called-genesis-vol"
+ ],
+ "work_lines": [
+  320,
+  39432
+ ],
+ "in_brief": "The second half of Calvin's commentary on Genesis, covering chapters 24 to 50, in John King's English. Calvin works through the text in verse order, often arguing against Roman practice and sometimes attacking Jewish readings in hostile words. The held scan text is uncorrected, and the translator softened or left out some passages.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names John Calvin as author and Rev. John King as translator, working from the Latin and comparing the French edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "BY JOHN ‘CALVIN."
+    },
+    {
+     "line": 267,
+     "words": "TRANSLATED FROM THE ORIGINAL LATIN, AND COMPARED"
+    },
+    {
+     "line": 271,
+     "words": "BY THE REV. JOHN KING"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is the second volume of the Calvin Translation Society's Edinburgh edition. Its title page reads M.DCCC.L (1850), though the held file's header says 1847.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 284,
+     "words": "VOLUME SECOND"
+    },
+    {
+     "line": 294,
+     "words": "TRANSLATION SOCIETY. M.DCCC.L."
+    },
+    {
+     "line": 3,
+     "words": "Calvin Translation Society, 1847"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a running commentary on Genesis from chapter 24 to chapter 50, taking the text in verse order. An English and a Latin Bible version are printed side by side before the comments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 326,
+     "words": "CHAPTER XXIV."
+    },
+    {
+     "line": 39431,
+     "words": "END OF THE COMMENTARIES ON THE FIRST BOOK OF MOSES"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 721,
+     "words": "sacred text placed side by side"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator prints a list, taken from Senebier's history of Geneva literature, that dates Calvin's Genesis commentary 1554. He warns that perfect accuracy is perhaps not to be expected in all its dates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 971,
+     "words": "Literary History of Geneva"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 990,
+     "words": "oN GENESIS, : . ;"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 1026,
+     "words": "Perfect accuracy is, perhaps, not to be expected"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Calvin's dedication, in volume one, is dated Geneva, 31 July 1563. It offers the book to Henry, Duke of Vendome, young heir to Navarre, for study, and also speaks to Calvin's \"pious readers\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 2139,
+     "words": "HENRY, DUKE OF VENDOME"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 2631,
+     "words": "GENEVA, July 31st, 1563."
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 2151,
+     "words": "at your tender age"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 2453,
+     "words": "to apprize my pious readers how well it would repay"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "This volume is in English, translated from Calvin's Latin. King also used a French translation published at Geneva, which he dates 1564 (elsewhere 1563) and took to be Calvin's own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "TRANSLATED FROM THE ORIGINAL LATIN, AND COMPARED"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 695,
+     "words": "FRENCH TRANSLATION, published at Geneva in the year"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 697,
+     "words": "reason to doubt that"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 1010,
+     "words": "of 1563, and of the Dedication"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The translator compared versions and formed the impression that Calvin based his Latin Bible text on Leo Juda's Zurich version, altering it where he saw need.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 801,
+     "words": "sion that Calvin took that of Leo Juda as his basis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Calvin writes as an opponent of those he calls Papists, and uses Genesis to attack Roman practice, such as praying to the dead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35328,
+     "words": "the Papists, who would prove hence that the dead are to be"
+    },
+    {
+     "line": 9421,
+     "words": "folly of the Papists is easily refuted"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He reads God's choice of Jacob over Esau as free election, and rejects the view that God chose Jacob because he foresaw some worthiness in him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3391,
+     "words": "mised benediction, was gratuitously elected?"
+    },
+    {
+     "line": 3873,
+     "words": "mistaken in suspending the cause of Jacob's election on the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The translator left some passages he thought indelicate untranslated and omitted one entirely. In chapters 26 and 38 footnotes record words left out of the English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 686,
+     "words": "justly offend against delicacy are left untranslated"
+    },
+    {
+     "line": 4837,
+     "words": "The following passage is here omitted in the translation"
+    },
+    {
+     "line": 22810,
+     "words": "A line or two is here omitted"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Footnotes signed Ed. are not Calvin's. The editor says his notes may point out mistakes and quote other writers, sometimes against Calvin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 771,
+     "words": "or of other men; yet it is not beyond his province"
+    },
+    {
+     "line": 3459,
+     "words": "Namely, that which is general or national"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is raw, uncorrected scan text. Words are sometimes damaged, and Bible text, Latin and commentary are interleaved, so quotations need checking against a printed page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "In the 1563 dedication Calvin says he worked to make the teaching of the Law, long found obscure, familiar. He kept it short partly because he had often despaired of living to finish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 2522,
+     "words": "doctrine of the Law, the obscurity of which has heretofore"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 2531,
+     "words": "progress I have often despaired of life"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Calvin's 1550 letters to Farel follow the commentary's start. In July he had begun Genesis seven days before; in August he hoped to finish three chapters; by November he had laid it aside.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_letters-vol2_bonnet1858.txt",
+     "line": 12990,
+     "words": "I commenced Genesis seven days"
+    },
+    {
+     "file": "calvin_letters-vol2_bonnet1858.txt",
+     "line": 13097,
+     "words": "the first three chapters of my Commentary on Genesis"
+    },
+    {
+     "file": "calvin_letters-vol2_bonnet1858.txt",
+     "line": 13280,
+     "words": "I was compelled to lay Genesis aside for some time"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "King says he occasionally softened an expression that seemed harsh in the original, generally giving the Latin in a note. The English can therefore be milder than Calvin wrote.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 679,
+     "words": "He has occasionally softened an expression"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 682,
+     "words": "he has generally placed the Latin expression before"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "King reports Bishop Horsley's judgement that Calvin was \"a most wretched Expositor of the Prophecies\". King, a warm admirer, answers with opposite testimonies and ranks Calvin above the other Reformers as a commentator.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 617,
+     "words": "a most wretched Expositor of the Prophecies"
+    },
+    {
+     "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+     "line": 369,
+     "words": "Holy Scripture, he far outshines them all"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "how the 1554 list date relates to the 1563 dedication: volume one, translator's preface (lines 334-1060) and dedication (lines 2120-2650), and a search for Genesis in volumes 1, 2 and 4 of Calvin's letters, where the editor's note (volume 1, lines 15400-15401) names a Latin folio printed at Geneva under Robert Etienne's care, but the scan gives its year as 1664, which cannot be right"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Two nations in Rebekah's womb: election",
+   "ref": "Genesis 25:23",
+   "lines": [
+    3303,
+    3669
+   ],
+   "anchor": {
+    "line": 3391,
+    "words": "mised benediction, was gratuitously elected?"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Calvin reads the oracle as God's free choice, distinguishes a general election of a people from a special election to life, and uses Romans 9.",
+   "limit": "Calvin's own argument in a dispute over how to read Romans 9. It shows his reading, not how far others held it."
+  },
+  {
+   "id": "p2",
+   "label": "Jacob's vow, the pillar and the tithe",
+   "ref": "Genesis 28:20-22",
+   "lines": [
+    9360,
+    9611
+   ],
+   "anchor": {
+    "line": 9421,
+    "words": "folly of the Papists is easily refuted"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Calvin sets conditions for a lawful vow, rejects Roman vows, and reads Jacob's tithe as worship joined to a duty of aiding others.",
+   "limit": "Comment on one patriarch's vow. It is not a full statement of Calvin's teaching on tithes or church money. The scan is damaged here, and words are lost where the comment on tithes begins."
+  },
+  {
+   "id": "p3",
+   "label": "Jacob's prayer before meeting Esau",
+   "ref": "Genesis 32:9",
+   "lines": [
+    15268,
+    15375
+   ],
+   "anchor": {
+    "line": 15320,
+    "words": "of prayer in the word of God"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Calvin teaches that true prayer takes its rule from God's word and answers God's own call and promise.",
+   "limit": "A short comment on one biblical prayer, not a whole treatise on prayer."
+  },
+  {
+   "id": "p4",
+   "label": "Mourning, burial and embalming",
+   "ref": "Genesis 50:1-3",
+   "lines": [
+    38560,
+    38715
+   ],
+   "anchor": {
+    "line": 38580,
+    "words": "although the ceremony of mourning over the dead arose"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Calvin allows real grief within bounds, criticises showy mourning, and says burial points to resurrection, and that embalming as Joseph did it is not now lawful.",
+   "limit": "One commentator's counsel. It shows what he approved, not what people in his churches actually did at funerals."
+  },
+  {
+   "id": "p5",
+   "label": "Jacob's name on Ephraim and Manasseh: calling on the dead",
+   "ref": "Genesis 48:16",
+   "lines": [
+    35320,
+    35342
+   ],
+   "anchor": {
+    "line": 35328,
+    "words": "the Papists, who would prove hence that the dead are to be"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Calvin denies that this verse supports praying to the dead; he reads it as adoption into the patriarchs' family.",
+   "limit": "A polemic on one verse. The Roman argument appears only as Calvin reports it.",
+   "read_with": "Calvin's 1551 letter to Richard Le Fevre gives the same reading of this verse, with fuller argument against praying to departed saints (calvin_letters-vol2_bonnet1858.txt, lines 13784-13841)."
+  },
+  {
+   "id": "p6",
+   "label": "Until Shiloh come: Christ promised, against Jewish readings",
+   "ref": "Genesis 49:10",
+   "lines": [
+    36958,
+    37400
+   ],
+   "anchor": {
+    "line": 36960,
+    "words": "genuine sense, if the Jews, with their accustomed malignity"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C5.S2c",
+    "C5.S2d",
+    "C11.S1"
+   ],
+   "establishes": "Calvin reads the verse as a promise of Christ, argues against Jewish interpreters in hostile terms, and also criticises over-eager Christian arguments.",
+   "limit": "Contains harsh language about Jews, including that they deserve to perish unless they open their eyes. It is Calvin's polemic; the Jewish views are his report. Notes marked Ed. are the editor's."
+  },
+  {
+   "id": "p8",
+   "label": "It was not you who sent me, but God",
+   "ref": "Genesis 45:8",
+   "lines": [
+    31198,
+    31383
+   ],
+   "anchor": {
+    "line": 31262,
+    "words": "Away, then, with that vain"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Calvin rejects the view that God only permits evils he later turns to good. God decrees the event for good, he says; the vice and blame stay with those who act.",
+   "limit": "Calvin's own position, argued against other Christians he calls good men, whose distinction appears only as he reports it. He says God's way of acting here is secret and beyond our understanding.",
+   "read_with": "p7, his shorter return to the point at Genesis 50:20."
+  },
+  {
+   "id": "p7",
+   "label": "You meant evil, God meant it for good",
+   "ref": "Genesis 50:19-20",
+   "lines": [
+    39054,
+    39212
+   ],
+   "anchor": {
+    "line": 39107,
+    "words": "20. Ye thought evil against me."
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Calvin holds that God appointed the course of events, yet the guilt of evil deeds belongs to those who do them.",
+   "limit": "Calvin's account of providence drawn from Joseph's words. He urges readers to adore what they cannot understand rather than argue with God.",
+   "read_with": "p8, where Calvin treats the same point at greater length."
+  }
+ ]
+}

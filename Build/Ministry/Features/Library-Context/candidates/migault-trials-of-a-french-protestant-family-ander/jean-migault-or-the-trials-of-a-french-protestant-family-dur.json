@@ -1,0 +1,474 @@
+{
+ "schema_version": 1,
+ "work_key": "migault-trials-of-a-french-protestant-family-ander/jean-migault-or-the-trials-of-a-french-protestant-family-dur",
+ "file": "migault_trials-of-a-french-protestant-family_anderson1852.txt",
+ "title": "Jean Migault; or, The Trials of a French Protestant Family (Anderson's English, 1852)",
+ "row_ids": [
+  "migault_trials-of-a-french-protestant-family_anderson1852--jean-migault-or-the-trials-of-a-french-protestant-family-2",
+  "migault_trials-of-a-french-protestant-family_anderson1852--jean-migault-or-the-trials-of-a-french-protestant-family"
+ ],
+ "work_lines": [
+  90,
+  4432
+ ],
+ "in_brief": "A Huguenot schoolmaster tells his children of persecution in Poitou and the flight to Holland, and records his own abjuration with shame. This English of 1852 comes from a French book said to be itself translated from English, so it stands at several removes from Migault's own words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jean Migault, a Protestant schoolmaster of Poitou who had also served as church clerk and notary, tells the story in the first person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 748,
+     "words": "commenced during his lifetime to officiate as clerk"
+    },
+    {
+     "line": 795,
+     "words": "also to exercise the functions of notary until 1681"
+    },
+    {
+     "line": 4424,
+     "words": "Jean Mioault."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The first part is signed at Mauzé, April 1683. The prefatory letter and the end are dated Amsterdam, September 1689.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1915,
+     "words": "Mauze, A'pril 1683"
+    },
+    {
+     "line": 620,
+     "words": "Amsterdam, September 1689"
+    },
+    {
+     "line": 4428,
+     "words": "Amsterdam, September 1689"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "He writes to his children, chiefly the four eldest, but also for the good of the others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "I commenced my journal at Mauze"
+    },
+    {
+     "line": 652,
+     "words": "tinue it at Amsterdam, chiefly for my four eldest"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "After his wife's death he wanted the children to know her virtues and sufferings, and the dangers from which God had brought them out of France.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 713,
+     "words": "Since it pleased God, my dear children, to take to"
+    },
+    {
+     "line": 645,
+     "words": "should be unacquainted with your mother's"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a family memoir: a letter of preface, an account ending with his wife's death, and a second account of what followed until the family reached Holland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 616,
+     "words": "PKEFATORY LETTER TO MY CHILDREN"
+    },
+    {
+     "line": 1967,
+     "words": "In order to continue regularly the line of my"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is a persecuted Protestant's account. It also shows Catholics who helped him, among them neighbours and a vicar who rescued his wife.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1213,
+     "words": "The vicar, M. Billon, who just at this moment"
+    },
+    {
+     "line": 1315,
+     "words": "How blessed did I feel it to see these good Papists"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He calls his own signing of a Catholic abjuration a baseness and sin, and records public confession of it at Rotterdam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2747,
+     "words": "was that I had the baseness to write my name at"
+    },
+    {
+     "line": 4305,
+     "words": "signed an abjuration made a public confession of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work was written in French. The French title the translator gives is \"Journal de Jean Migault\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "The French title is as follows"
+    },
+    {
+     "line": 167,
+     "words": "session an old manuscript in French, written by"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is William Anderson's English translation with his own historical introduction, published at Edinburgh in 1852, from a French book dated Paris 1825.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "WILLIAM ANDEKSON"
+    },
+    {
+     "line": 154,
+     "words": "and the book is dated, Paris 1825"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Anderson reports the French preface: a poor man in Spitalfields, London, had an old French manuscript written by a forefather, and it was revised and published in Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "benevolent society in Spitalfields"
+    },
+    {
+     "line": 169,
+     "words": "The paper was produced, and, with the consent of"
+    },
+    {
+     "line": 170,
+     "words": "the owner, revised, and published in Paris"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Four pages torn from the manuscript are missing between his being followed at La Rochelle and his release from prison. A bracketed editorial note supplies a supposition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2709,
+     "words": "In this part of the narrative four pages are"
+    },
+    {
+     "line": 2713,
+     "words": "show, that the author consented to sign a formal"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The note supposes barbarous treatment, with worry for two hidden children, forced him to sign. Where Migault's text resumes, he names fear for his own safety and alarm for his family.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2714,
+     "words": "abjuration; being, no doubt, forced to the"
+    },
+    {
+     "line": 2716,
+     "words": "Rochelle, added to anxiety for his two children who"
+    },
+    {
+     "line": 2750,
+     "words": "in my fears for"
+    },
+    {
+     "line": 2751,
+     "words": "my personal safety"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The d'Olbreuzes sheltered him and many others. M. d'Olbreuze's sister, the Duchess of Brunswick-Lüneburg and Zell, had used her influence to delay measures against Mauzé.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2100,
+     "words": "the Duchess of Brunswick Lun^bourg and Zell, that"
+    },
+    {
+     "line": 2109,
+     "words": "d'Olbreuze, her worthy brother"
+    },
+    {
+     "line": 2425,
+     "words": "It was not to our family alone that M. d'Olbreuze"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Anderson published it partly because of recent Roman Catholic movements in his country, and says he left the narrative's form and style unimproved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "Recent movements among the Roman Catholic"
+    },
+    {
+     "line": 196,
+     "words": "not ventured to affect the simplicity of the story"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The 1910 French editors say the 1825 French book retranslated an English book of 1824, and that Anderson, not knowing that one, turned the French back into English.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "migault_journal-fra_weiss-clouzot1910.txt",
+     "line": 251,
+     "words": "les auteurs de cette publi"
+    },
+    {
+     "file": "migault_journal-fra_weiss-clouzot1910.txt",
+     "line": 306,
+     "words": "Anderson, ignorant le petit volume anglais de 1824"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The 1910 editors say the missing abjuration pages were later published, in 1846, as a supplement drawn from another copy of Migault's manuscript.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "migault_journal-fra_weiss-clouzot1910.txt",
+     "line": 267,
+     "words": "c'est-à-dire les pages relatives à l'ab"
+    },
+    {
+     "file": "migault_journal-fra_weiss-clouzot1910.txt",
+     "line": 288,
+     "words": "publia sous le titre de Supplément au"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dragoons are billeted on Protestants to force conversion",
+   "ref": "First account, Mougon, August 1681",
+   "lines": [
+    848,
+    954
+   ],
+   "anchor": {
+    "line": 853,
+    "words": "billeted on the Protestants, whom they never left"
+   },
+   "speaker": "Jean Migault",
+   "questions": [
+    "C9.S5",
+    "C9.S1"
+   ],
+   "establishes": "Soldiers were lodged only on Protestants, stripped them of goods, and moved on when a household gave up its faith; many went to mass.",
+   "limit": "One family's view of one district. His remarks on how quickly neighbours gave way are a participant's judgement."
+  },
+  {
+   "id": "p2",
+   "label": "His wife is held at a blazing fire and rescued by Catholics",
+   "ref": "First account, 22 August 1681",
+   "lines": [
+    956,
+    1321
+   ],
+   "anchor": {
+    "line": 1165,
+    "words": "The soldiers now amused"
+   },
+   "speaker": "Migault, reporting what happened to his wife",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Soldiers held his weakened wife in the chimney-place to make her renounce Protestantism; a vicar and Catholic women next door got her away.",
+   "limit": "He was hidden at the time and tells the worst of it from report. Catholics appear as rescuers, while his neighbours blame the plan on the parish priest."
+  },
+  {
+   "id": "p3",
+   "label": "His wife's death, her psalms and her last words",
+   "ref": "First account, February 1683",
+   "lines": [
+    1806,
+    1917
+   ],
+   "anchor": {
+    "line": 1876,
+    "words": "that in her sleep during the night"
+   },
+   "speaker": "Migault",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "She died a week after childbirth, firm in faith; she knew the psalms so well that she sang them even in illness.",
+   "limit": "A widower's tribute, written weeks later and meant as an example to his children."
+  },
+  {
+   "id": "p4",
+   "label": "Crowds come to Mauzé as other churches are closed",
+   "ref": "Second account, before the Revocation",
+   "lines": [
+    2045,
+    2139
+   ],
+   "anchor": {
+    "line": 2074,
+    "words": "during a whole year, was crowded with a large number"
+   },
+   "speaker": "Migault",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Protestants from churches under interdict filled Mauzé to hear preaching, so many that the church there could not know everyone to whom they gave tokens for the Lord's table.",
+   "limit": "One town that escaped for a time, which he credits to a duchess's intercession."
+  },
+  {
+   "id": "p5",
+   "label": "His daughter Jeanne refuses to sign",
+   "ref": "Second account, late 1685",
+   "lines": [
+    2356,
+    2405
+   ],
+   "anchor": {
+    "line": 2391,
+    "words": "dear Jeanne. In Tain did the priest present the"
+   },
+   "speaker": "Migault",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Seized by dragoons and pressed by a priest, Jeanne refused to abjure, and denied a false statement that she could not write.",
+   "limit": "He was not present. A proud father's account of one girl's case."
+  },
+  {
+   "id": "p6",
+   "label": "Abjuration, shame and welcome back",
+   "ref": "Second account, La Rochelle and after",
+   "lines": [
+    2725,
+    2854
+   ],
+   "anchor": {
+    "line": 2745,
+    "words": "On coming out of prison, I was conducted by an"
+   },
+   "speaker": "Migault",
+   "questions": [
+    "C4.S4",
+    "C9.S2"
+   ],
+   "establishes": "After signing, he fell near despair; young women sheltering at Madame d'Olbreuze's held out Peter's denial and hope of pardon.",
+   "limit": "His own experience. Four torn pages before it hide what led to the signature."
+  },
+  {
+   "id": "p7",
+   "label": "A failed night escape from the coast",
+   "ref": "Second account, January 1688",
+   "lines": [
+    3564,
+    3742
+   ],
+   "anchor": {
+    "line": 3702,
+    "words": "barges, which we recognised as belonging"
+   },
+   "speaker": "Migault",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Dozens gathered on the shore at night. Many were ferried to the ship, but Migault's party was left, and daybreak showed guard boats; aiding such flight was punishable by death.",
+   "limit": "One attempt, which he follows with his own complaint against the King's policy."
+  },
+  {
+   "id": "p8",
+   "label": "Love of God above the names Papist and Protestant",
+   "ref": "Closing reflections",
+   "lines": [
+    4346,
+    4420
+   ],
+   "anchor": {
+    "line": 4360,
+    "words": "It will not be asked of us, on the"
+   },
+   "speaker": "Migault, then quoting his late wife",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He regrets bitter talk among many Reformed brethren and says the great day will ask about love of God in Christ, not party name.",
+   "limit": "One layman's reflection in exile. It stands in the same book as his shame at having abjured."
+  }
+ ]
+}

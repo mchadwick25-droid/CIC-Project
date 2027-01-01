@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-17-18-l/mansi-xvii-councils-from-871-constantinople-879-880",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-17-18-lat_welter-facsimile1902.txt",
+ "title": "Mansi's collection of councils, volume 17: councils from 871 and Constantinople 879-880",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-17-18-lat_welter-facsimile1902--mansi-xvii-councils-from-871-constantinople-879-880"
+ ],
+ "work_lines": [
+  33,
+  68652
+ ],
+ "in_brief": "Council records and Pope John VIII's letters, including the Constantinople synod of 879-880 under Photius. That synod rejected the council that had condemned him. The editors call it false and dispute its papal letters. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A volume of council records and papers: acts and canons of synods, Pope John VIII's letters, lives and editors' notes, ending with an appendix on royal envoys.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "EORUM, QU IN TOMO XVIL"
+    },
+    {
+     "line": 373,
+     "words": "Conctliabulum Conftantinopolitanum"
+    },
+    {
+     "line": 57624,
+     "words": "FRANCISCVS DE ROYE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The texts come from many hands, in an edition built on Labbe, Cossart and Coleti with Mansi's additions; its contents note says Mansi has died.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "PHIL. LABBEUS ET GABR. COSSARTIUS"
+    },
+    {
+     "line": 101,
+     "words": "JOANNES DOMINICUS MANSI"
+    },
+    {
+     "line": 196,
+     "words": "Manfi cura, qui ad Archiepifcopatum Lucenfem evectus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title page gives 872 to 884, though the volume opens with a council dated 871.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "Ab anno DCCCLXXIL ufque"
+    },
+    {
+     "line": 521,
+     "words": "Anno 871. habitum."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is Welter's facsimile of Antonio Zatta's Venice printing, in a scan that also holds volume 18, which is not part of this work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "EN FAC-SIMILE"
+    },
+    {
+     "line": 140,
+     "words": "APUD ANTONIUM ZATTA."
+    },
+    {
+     "line": 68661,
+     "words": "TOMUS DECIMUS OCTAVUS."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The volume is largely Latin; the Constantinople synod's acts are printed in Greek with a Latin translation beside it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39057,
+     "words": "NPAKTIKA A ACTQ"
+    },
+    {
+     "line": 39069,
+     "words": "Conftantinopoli congregatz fub Photio"
+    },
+    {
+     "line": 38126,
+     "words": "feudofynodi a&ta Grece confcripta"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Binius says Greek acts of Photius's synod survived in Vatican, Columna and Augsburg manuscripts. The Greek printed here comes from a Vatican manuscript, copied by Pope Clement XI's order for the Jesuit Hardouin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38127,
+     "words": "bibliotheca Vaticana & Columnenfi"
+    },
+    {
+     "line": 39050,
+     "words": "prodit ex mf. Greco codice bibliothecz Vaticane"
+    },
+    {
+     "line": 39052,
+     "words": "tran(cribi juffit, & ad P. Joannem Harpuinum"
+    },
+    {
+     "line": 38128,
+     "words": "incodice Bavarico Auguftano"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editors treat the 879-880 council as a false synod and say Photius falsified papal documents there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39047,
+     "words": "PSEUDO-SYNODUS PHOTIANA."
+    },
+    {
+     "line": 38084,
+     "words": "quidem accepiffe certum eft , fed non illud"
+    },
+    {
+     "line": 38086,
+     "words": "a Photio falfatum reperitur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Editors suspect Photius altered John VIII's letter; Mansi, citing a fragment in Ivo of Chartres, prefers that John sent a second letter, paraphrased in the Greek.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53992,
+     "words": "Ex Manii fuppl"
+    },
+    {
+     "line": 54009,
+     "words": "Quare {ufpicatus eft a"
+    },
+    {
+     "line": 54037,
+     "words": "potius maluerim, quam illud"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The acts' heading says the synod gathered at Constantinople under Photius for the church's union.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39071,
+     "words": "pro unione fanétz Dei & Apoftolicz"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Pope John VIII's letters here address particular people, such as Emperor Charles and the bishops of King Louis's realm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2354,
+     "words": "XXI AD CAROLUM [MPERATOREM."
+    },
+    {
+     "line": 11047,
+     "words": "CXLIV. AD EPISCOPOS IN REGNO"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is uncorrected: long s reads as f, Greek is badly garbled, and columns and margin notes are often mixed together.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair: long s"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Baronius, quoted by Binius, says this synod cursed the councils held against Photius under Pope Hadrian. Binius denies that Pope John called it for that: John meant only to restore Photius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38449,
+     "words": "Baronius his verbis"
+    },
+    {
+     "line": 38062,
+     "words": "ob Photii reftitutionem dumtaxat"
+    },
+    {
+     "line": 38065,
+     "words": "ad of&ava {ynodi abrogationem"
+    },
+    {
+     "line": 38725,
+     "words": "lice fedis, cum. deteftatione omnium"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Binius finds it remarkable that Greek historians of Emperor Basil's reign say nothing of the 879-880 synod, while nearly all speak of the council that had deposed Photius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38132,
+     "words": "pleudofynodo illud dignum eft admiratione"
+    },
+    {
+     "line": 38135,
+     "words": "cum e contra ferme omnes de"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The editors' heading dates the Constantinople synod to 879. Baronius, quoted by Binius, puts its fifth session in January of the next year and its last in March.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38170,
+     "words": "anno Domini pcccLxxrx."
+    },
+    {
+     "line": 38677,
+     "words": "quinta eft adtio celebrata, ponitur anno"
+    },
+    {
+     "line": 38734,
+     "words": "Poft triduum vero, nempe decimatertia Menfis Mar"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place for the whole compilation beyond Venice and the Paris reprint: title pages and licence, lines 33-200"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "John VIII begs the emperor for help against the Saracens",
+   "ref": "John VIII, Letter XXI to Emperor Charles",
+   "lines": [
+    2354,
+    2517
+   ],
+   "anchor": {
+    "line": 2364,
+    "words": "Uanta & qualia per impiam gentem"
+   },
+   "speaker": "Pope John VIII, writing to Emperor Charles",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "He describes Christian blood shed, people carried off, towns emptied and bishops scattered to Rome, and urges the emperor to act without further delay.",
+   "limit": "A pope's urgent appeal for troops; its picture of the damage is his own. The scan mixes the columns: sentences are out of order, and some run into the next letter."
+  },
+  {
+   "id": "p2",
+   "label": "Pulchar of Amalfi urged to get pacts with Saracens broken",
+   "ref": "John VIII, Letter XXXIX to Pulchar of Amalfi",
+   "lines": [
+    4052,
+    4100
+   ],
+   "anchor": {
+    "line": 4067,
+    "words": "pientia tua labores atque decertes"
+   },
+   "speaker": "Pope John VIII, writing to Pulchar, prefect of Amalfi",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "He urges Pulchar to work so that people break their pacts with pagans, promising support if they do; if they refuse, Pulchar is to act on the plan he himself proposed.",
+   "limit": "One letter in one southern Italian dispute; the other side's reasons are not given here."
+  },
+  {
+   "id": "p3",
+   "label": "Pardon for those who die fighting pagans",
+   "ref": "John VIII, Letter CXLIV to bishops of Louis's realm",
+   "lines": [
+    11047,
+    11109
+   ],
+   "anchor": {
+    "line": 11079,
+    "words": "quies eos zternz vitz fufcipiet"
+   },
+   "speaker": "Pope John VIII, answering bishops",
+   "questions": [
+    "C9.S4",
+    "C4.S7"
+   ],
+   "establishes": "Asked whether those who fell defending church and realm can receive pardon, he says those who die in Catholic devotion fighting pagans gain eternal rest, and absolves them as far as he lawfully may.",
+   "limit": "One pope's answer to one question; the scan mixes it with a neighbouring letter."
+  },
+  {
+   "id": "p4",
+   "label": "No adding to or taking from the creed",
+   "ref": "Acts of the Constantinople synod, creed reading",
+   "lines": [
+    53372,
+    53433
+   ],
+   "anchor": {
+    "line": 53399,
+    "words": "preter hoc facrum fymbolum aufit alterum"
+   },
+   "speaker": "The synod of 879-880, as recorded in its acts",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "The creed definition is read and acclaimed; anyone who writes another creed, or adds to or takes from the Nicene one, is condemned.",
+   "limit": "Acts the editors reject as a false synod; Latin and garbled Greek run side by side."
+  },
+  {
+   "id": "p5",
+   "label": "A later Greek writer on the creed without addition",
+   "ref": "Account from Nilus of Rhodes",
+   "lines": [
+    38856,
+    39028
+   ],
+   "anchor": {
+    "line": 38869,
+    "words": "tentibus occidentalibus in hzc verba"
+   },
+   "speaker": "Nilus, metropolitan of Rhodes, quoted by the editors; he quotes a letter under Pope John's name",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "He says the synod made peace with the West and anathematised changes to the creed. He quotes a letter, given as Pope John's, setting those who first dared to add to it with Judas.",
+   "limit": "A later account that the editors call schismatic falsehood. Binius says the letter was forged by Photius or someone else (lines 25090-25116 and 38098-38104). The Latin and Greek columns are mixed.",
+   "read_with": "The letter and Binius's note on it, lines 24914-25116"
+  },
+  {
+   "id": "p6",
+   "label": "Was John's letter altered?",
+   "ref": "Editor's note on the Photian synod's letter",
+   "lines": [
+    53997,
+    54048
+   ],
+   "anchor": {
+    "line": 54009,
+    "words": "Quare {ufpicatus eft a"
+   },
+   "speaker": "Mansi's supplement, discussing earlier scholars",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "It reports a suspicion, shared by writers since Baronius, that Photius altered the pope's letter in translating it, then weighs Ivo's fragment and prefers a second letter.",
+   "limit": "An eighteenth-century editor's judgment on a disputed document; it settles nothing."
+  },
+  {
+   "id": "p7",
+   "label": "Rome and Constantinople to honour each other's sentences",
+   "ref": "Synod of Constantinople, from the appendix to the Libellus synodicus",
+   "lines": [
+    38758,
+    38792
+   ],
+   "anchor": {
+    "line": 38779,
+    "words": "fimum papam Joannem fuerunt, ut ii quoque"
+   },
+   "speaker": "The synod of 879-880, quoted by a compiler from Balsamon",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Italian clergy in Asia, Europe or Libya sentenced by Pope John stand sentenced under Photius too; clergy or laity sentenced by Photius, under John too. The Roman see's privileges stay unchanged.",
+   "limit": "One synod's rule, quoted at second hand. Baronius, quoted by Binius just before it, calls the canon a device of Photius to cut off appeals to Rome.",
+   "read_with": "Baronius's objection, quoted by Binius, lines 38689-38711"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{"file":"shidiak-memoir_memoir-of-asaad-esh-shidiak_1834.txt","sha256":"0cce6ad924b6987320d1c66369f104790e8424c804c1933f17b08a7e6f66fddb","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":22344,"covered":0.991,"families":{"section":{"n":6,"missing":0,"resets":0,"quality":1.0,"clean":0.83,"median_words":3696,"ok":true}},"contents_lines":[]},"sections":[
+["section1",1,"SECTION I.",125,458,2366,0,"b4c0e6349ff7"],
+["section2",1,"SECTION IT.",461,934,3696,0,"547de85c540d"],
+["section3",1,"SECTION III.",937,1524,4549,0,"3f189f394055"],
+["section4",1,"SECTION IV.",1527,2033,3340,0,"2040977d7946"],
+["section5",1,"SECTION V.",2036,2733,4847,0,"6ded0113e6b0"],
+["section6",1,"SECTION VI.",2736,3159,3345,0,"52ed71bce570"]
+]}

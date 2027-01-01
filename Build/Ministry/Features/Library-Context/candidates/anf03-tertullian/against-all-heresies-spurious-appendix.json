@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/against-all-heresies-spurious-appendix",
+ "file": "anf03_tertullian.xml",
+ "title": "Against All Heresies (a spurious appendix to Tertullian's works)",
+ "row_ids": [
+  "anf03_tertullian--against-all-heresies-spurious-appendix-2",
+  "anf03_tertullian--against-all-heresies-spurious-appendix"
+ ],
+ "work_lines": [
+  55298,
+  55898
+ ],
+ "in_brief": "A short Latin catalogue of heresies from Simon Magus to Praxeas, which this volume calls spurious. An editor it cites gives it to Victorinus of Pettau, while another leaves the author uncertain. It is an opponent's summary, and the text is damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This volume prints it as an appendix and calls it spurious: it stands with Tertullian's works but is not treated as his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55306,
+     "words": "this spurious treatise"
+    },
+    {
+     "line": 1335,
+     "words": "spurious works which the editions of Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Thelwall reports that Oehler gives it to Victorinus of Pettau, whom Jerome says wrote against all heresies; Allix leaves the author quite uncertain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1337,
+     "words": "Oehler attributes to Victorinus Petavionensis"
+    },
+    {
+     "line": 1349,
+     "words": "Jerome distinctly says Victorinus"
+    },
+    {
+     "line": 1350,
+     "words": "Allix leaves"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Thelwall says that if Victorinus wrote it, it is earlier than Nicaea, since Victorinus died a martyr probably about 303.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1352,
+     "words": "the book falls clearly within the Ante-Nicene period"
+    },
+    {
+     "line": 1353,
+     "words": "Victorinus fell a martyr in the Diocletian persecution"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a brief catalogue of heresies and their teachings, running from Simon Magus to Praxeas, with each teacher or group summed up in a few lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55322,
+     "words": "summarize some few particulars"
+    },
+    {
+     "line": 55336,
+     "words": "Of these the first of all is Simon Magus"
+    },
+    {
+     "line": 55883,
+     "words": "Praxeas introduced"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer calls teachings he reports obscene, sacrilegious and blasphemous. His summaries are an opponent's, not the groups' own words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55416,
+     "words": "which we blush to recount"
+    },
+    {
+     "line": 55833,
+     "words": "These have a blasphemy common"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He passes over heresies within Judaism and chooses those who made the gospel their starting point.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55333,
+     "words": "To those I betake myself who have chosen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is in Latin. A translator's note calls its author's Latin incorrect, and another calls one passage very careless.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55824,
+     "words": "lawful to render it so in so incorrect a one"
+    },
+    {
+     "line": 55875,
+     "words": "The Latin here is very careless"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Thelwall's English follows Oehler's Latin text, with notes on readings and guesses by Routh and others, in volume 3 of the Ante-Nicene Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55311,
+     "words": "Translated by Rev. S."
+    },
+    {
+     "line": 55410,
+     "words": "So Oehler gives in his"
+    },
+    {
+     "line": 376,
+     "words": "ANTE-NICENE FATHERS"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The text is damaged in places. On Valentinus, a note says it is corrupt and unintelligible unless two omissions are supplied.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55608,
+     "words": "But the text is here"
+    },
+    {
+     "line": 55636,
+     "words": "the passage is wholly unintelligible"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "It says Marcion was excommunicated for raping a virgin. A note reports that no such statement is brought forward in two of Tertullian's works, nor, apparently, in Irenaeus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55763,
+     "words": "excommunicated because of a rape"
+    },
+    {
+     "line": 55765,
+     "words": "reminds us that neither in the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The text says Victorinus was careful to support Praxeas's heresy. A note says nobody knows who he is and reports Oehler's idea that Victor, bishop of Rome, is meant.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 55892,
+     "words": "careful to corroborate"
+    },
+    {
+     "line": 55886,
+     "words": "believes the name to be a mistake for Victor"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The work reaches readers as one of the spurious pieces that editions of Tertullian have generally printed after his works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1335,
+     "words": "spurious works which the editions of Tertullian"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A bracketed heading says the work begins as a fragment, and the introduction also calls it a fragment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55319,
+     "words": "The Work Begins as a"
+    },
+    {
+     "line": 1336,
+     "words": "The fragment, <i>adv. omnes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "A bracketed note takes the words calling Marcion a bishop's son as a sign of early date, though not necessarily before Nicaea.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 55760,
+     "words": "son of a bishop:"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the work and its notes, lines 55298-55898, and the introduction's note on spurious works, lines 1300-1420"
+  },
+  {
+   "field": "place",
+   "looked_in": "the work and its notes, lines 55298-55898, and the introduction, lines 1300-1420"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the work's opening and close, lines 55298-55340 and 55844-55898, and the introduction, lines 1300-1420"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "From Simon Magus to the Nicolaitans",
+   "ref": "Chapter I",
+   "lines": [
+    55315,
+    55421
+   ],
+   "anchor": {
+    "line": 55336,
+    "words": "Of these the first of all is Simon Magus"
+   },
+   "speaker": "The unnamed writer",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "It sums up Simon, Menander, Saturninus, Basilides and Nicolaus. Among their reported teachings are a world made by angels, a Christ who did not truly suffer, and no resurrection.",
+   "limit": "A hostile summary. It should not be read as these teachers' own words, and a note says one sentence on Saturninus is partly guesswork."
+  },
+  {
+   "id": "p2",
+   "label": "Cerdo, Marcion and Apelles",
+   "ref": "Chapter VI",
+   "lines": [
+    55739,
+    55811
+   ],
+   "anchor": {
+    "line": 55741,
+    "words": "To this is added one Cerdo"
+   },
+   "speaker": "The unnamed writer",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "It gives Cerdo, followed by Marcion, two gods, an unborn phantom Christ, resurrection of the soul only and a cut-down Luke and Paul. Apelles differs on Christ's flesh.",
+   "limit": "An opponent's outline. The charge against Marcion's morals is one a note does not find in Tertullian's own books."
+  },
+  {
+   "id": "p3",
+   "label": "Montanists, Passover, Christ's deity and Praxeas",
+   "ref": "Chapters VII-VIII",
+   "lines": [
+    55815,
+    55896
+   ],
+   "anchor": {
+    "line": 55827,
+    "words": "Other heretics swell the list who are called"
+   },
+   "speaker": "The unnamed writer",
+   "questions": [
+    "C2.S4",
+    "C7.S6",
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "It condemns claims that the Paraclete said more in Montanus than Christ did, keeping Passover on the fourteenth, denying Christ's deity, and calling Christ the Father.",
+   "limit": "One catalogue's verdicts in a sentence or two each. It does not record what any council or church decided."
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/the-instructions-of-commodianus-instructiones",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "The Instructions of Commodianus",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--the-instructions-of-commodianus-instructiones"
+ ],
+ "work_lines": [
+  19597,
+  21310
+ ],
+ "in_brief": "Short verse instructions, here in English prose, by a convert from paganism. They attack the pagan gods, then urge Jews, waverers, believers and clergy to live strictly. They expect a coming Antichrist, a thousand-year reign and judgment by fire. The writer's date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "A bracketed note says the initials of the last poem, read backwards, give the name Commodianus Mendicus Christi (Commodian, beggar of Christ).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21264,
+     "words": "Dr. Schaff says this"
+    },
+    {
+     "line": 21267,
+     "words": "backwards , we find the name Commodianus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The writer says he long attended pagan shrines and left them through reading the law. This English calls his parents ignorant; Monceaux (1905) reads that they did not know he went.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19638,
+     "words": "in like manner have wandered for a long time"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37983,
+     "words": "à l’insu même de"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Held scholars differ widely: this volume heads him A.D. 240; another editor puts his prime about 270; Monceaux (1905) argues for about 305 to 313; Brewer (1906) for 458 to 466.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19606,
+     "words": "[ a.d. 240.] Our"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42424,
+     "words": "Flourished about 270. There is wide variety of opinion"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37770,
+     "words": "entre 305 et 31 3"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 1614,
+     "words": "zwischen  458  und  466"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The introducer says he seems to have been a North African bishop; Brewer (1906) argues he was a layman who lived at Arles; Dombart (1887) says his birthplace and home are uncertain.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19607,
+     "words": "author seems to have been a North-African bishop"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 264,
+     "words": "III.  Der  Aufenthalt  Kommodians  inArles"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 272,
+     "words": "sondern  dem  Laienstande  an"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 148,
+     "words": "Commodianus  ubi  natus  sit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The title calls them instructions for Christian discipline and against the pagan gods, expressed in acrostics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19627,
+     "words": "The Instructions of Commodianus in favour of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Gennadius says Commodian followed Tertullian, Lactantius and Papias and taught voluntary poverty. Dombart (1887) holds that Lactantius was later than Commodian; Monceaux (1905) that Commodian borrowed from Lactantius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42424,
+     "words": "Commodianus ,"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42436,
+     "words": "Tertullian, Lactantius and Papias as authorities"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 205,
+     "words": "At  Lactantium  aetate  non  prio"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37764,
+     "words": "c’est donc Commodien qui est l’emprunteur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Separate pieces address different people, among them pagans, Jews, rich men, judges, catechumens, penitents, Christian women, ministers and shepherds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20391,
+     "words": "XXXVIII.—To the Jews."
+    },
+    {
+     "line": 20574,
+     "words": "XLVI.—To Catechumens."
+    },
+    {
+     "line": 21039,
+     "words": "LXIX.—To God’s Shepherds."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "He says he warns others because he was once ignorant and wandering himself, and now instructs the ignorant in the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19643,
+     "words": "Thoroughly taught by these things, I instruct the"
+    },
+    {
+     "line": 20273,
+     "words": "For I also who admonish you was the same, ignorant,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The introducer calls his diction the rough speech of North Africa, and the volume places him among Latin Christian writers of that country.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19621,
+     "words": "his diction is the wretched patois of North"
+    },
+    {
+     "line": 553,
+     "words": "Minucius Felix and Commodian are thrown in as a sort of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is a prose translation by the Rev. Robert Ernest Wallis, so the acrostic verse form cannot be seen in it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19593,
+     "words": "[Translated by the Rev. Robert Ernest"
+    },
+    {
+     "line": 19619,
+     "words": "As a poetical work the following prose version"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The introducer says two poems survive; the second, which Cardinal Pitra discovered in 1852, is not included here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19615,
+     "words": "Of his writings, two poems only"
+    },
+    {
+     "line": 21308,
+     "words": "This second poem was discovered by Cardinal Pitra"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The introducer says he has been thought to lean towards Praxeas and the millenarians, perhaps on insufficient grounds, yet goes on to describe his millenarianism as reflecting a very early age.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19609,
+     "words": "supposed to incline to some ideas of Praxeas"
+    },
+    {
+     "line": 19611,
+     "words": "Millenarianism reflects the views of a very primitive age"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Gennadius judged the writing crude, saying Commodian was better able to overthrow pagan teaching than to establish Christian teaching.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42431,
+     "words": "because he was very little acquainted with our literature"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The pieces addressed to the Jews are hostile: he calls them evil men, stiff-necked, and a people more unbelieving than any other.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20393,
+     "words": "Evil always, and recalcitrant, with a stiff neck"
+    },
+    {
+     "line": 20420,
+     "words": "There is not an unbelieving people such as yours"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A convert's preface and the origin of demons",
+   "ref": "chs. I-III",
+   "lines": [
+    19634,
+    19678
+   ],
+   "anchor": {
+    "line": 19665,
+    "words": "When Almighty God, to beautify the nature of the world,"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "He tells of leaving pagan shrines, then says the dead offspring of fallen angels wander and overthrow bodies, and are what pagans worship.",
+   "limit": "One writer's account of the demons, drawing on the story of angels and women; not shared teaching by itself."
+  },
+  {
+   "id": "p2",
+   "label": "Warnings to the rich",
+   "ref": "chs. XXIX-XXX",
+   "lines": [
+    20182,
+    20228
+   ],
+   "anchor": {
+    "line": 20208,
+    "words": "Learn, O thou who art about to die, to show"
+   },
+   "speaker": "Commodian, to rich men",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He warns the rich who trust their wealth of eternal punishment and urges them to be humble, to look on the poor and give up deceit.",
+   "limit": "Sharp moral preaching, aimed first at a rich man who does not believe in a life after death. One writer's warning, not a rule about owning property."
+  },
+  {
+   "id": "p3",
+   "label": "Antichrist, first resurrection and the fire of judgment",
+   "ref": "chs. XLI-XLV",
+   "lines": [
+    20434,
+    20570
+   ],
+   "anchor": {
+    "line": 20535,
+    "words": "From heaven will descend the city in the first"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C3.S8",
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "He expects Nero and Elias, then a heavenly city where those martyred under Antichrist marry and have children for a thousand years, and judgment by fire.",
+   "limit": "A vivid poetic picture from one writer, with obscure places; do not press details."
+  },
+  {
+   "id": "p4",
+   "label": "Catechumens, the faithful and penitents",
+   "ref": "chs. XLVI-XLIX",
+   "lines": [
+    20574,
+    20643
+   ],
+   "anchor": {
+    "line": 20631,
+    "words": "Thou art become a penitent; pray night and day;"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C4.S4",
+    "C4.S5",
+    "C7.S5"
+   ],
+   "establishes": "He reminds catechumens that baptism washes, asks the faithful whether one once washed can be immersed again, and tells penitents to weep openly and stay near the Church.",
+   "limit": "Exhortation, not a rule of procedure; some lines are hard to construe."
+  },
+  {
+   "id": "p5",
+   "label": "Dress and adornment of Christian women",
+   "ref": "chs. LIX-LX",
+   "lines": [
+    20824,
+    20877
+   ],
+   "anchor": {
+    "line": 20860,
+    "words": "not right in God that a faithful Christian woman should be"
+   },
+   "speaker": "Commodian, to Christian women",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "He condemns gold, silk, dyed hair and eye paint and urges women to show their wealth by giving.",
+   "limit": "A male preacher's rebuke; it shows what he objected to, and not what women thought."
+  },
+  {
+   "id": "p6",
+   "label": "To one who wishes for martyrdom",
+   "ref": "ch. LXII",
+   "lines": [
+    20909,
+    20925
+   ],
+   "anchor": {
+    "line": 20910,
+    "words": "Since, O son, thou desirest martyrdom, hear."
+   },
+   "speaker": "Commodian, to a would-be martyr",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He tells one who desires martyrdom to live well first, and says a person who conquers by good deeds is a martyr, even in peace.",
+   "limit": "One writer's counsel. He calls martyrdom a matter suited for the blessed, and warns against trusting in blood alone."
+  },
+  {
+   "id": "p7",
+   "label": "Gifts from usury are rejected",
+   "ref": "ch. LXV",
+   "lines": [
+    20978,
+    20996
+   ],
+   "anchor": {
+    "line": 20986,
+    "words": "or if thou hast lent on usury, taking"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C10.S5",
+    "C10.S2"
+   ],
+   "establishes": "He says God rejects charity given from gains wrung from others, naming lending at twenty-four per cent.",
+   "limit": "A rebuke in one short poem; some phrases are obscure in this English."
+  },
+  {
+   "id": "p8",
+   "label": "Do not wail for dead sons",
+   "ref": "ch. LXXIII",
+   "lines": [
+    21121,
+    21139
+   ],
+   "anchor": {
+    "line": 21123,
+    "words": "it is not right either to go forth in black garments"
+   },
+   "speaker": "Commodian, to Christians",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "He allows grief of mind but rebukes black clothes, torn faces and beaten breasts as pagan behaviour.",
+   "limit": "His demand; the rebuke implies that some Christians did mourn this way."
+  }
+ ]
+}

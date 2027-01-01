@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "channing-sermon-at-the-ordination-of-jared-sparks/a-sermon-delivered-at-the-ordination-of-the-rev-jared-sparks",
+ "file": "channing_sermon-at-the-ordination-of-jared-sparks-baltimore_1819.txt",
+ "title": "Channing's sermon at the ordination of Jared Sparks in Baltimore (1819)",
+ "row_ids": [
+  "channing_sermon-at-the-ordination-of-jared-sparks-baltimore_1819--a-sermon-delivered-at-the-ordination-of-the-rev-jared-sparks",
+  "channing_sermon-at-the-ordination-of-jared-sparks-baltimore_1819--a-sermon-delivered-at-the-ordination-of-the-rev-jared-sparks-2"
+ ],
+ "work_lines": [
+  8,
+  1480
+ ],
+ "in_brief": "William Ellery Channing's 1819 ordination sermon sets out how one class of Christians read Scripture and what they believed: God is one person, Jesus is distinct from and inferior to him, and God is a morally perfect Father. It argues against Trinitarian and Calvinist teaching.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "William Ellery Channing, minister of the Church of Christ in Federal Street, Boston, wrote and delivered the sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "B¥  WILLIAM  ELLERY  CHANNING"
+    },
+    {
+     "line": 2,
+     "words": "Creator: William Ellery Channing, Minister"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It was preached on 5 May 1819 at the ordination of Jared Sparks to the First Independent Church in Baltimore.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "REV.  JARED  SPARKS"
+    },
+    {
+     "line": 43,
+     "words": "MAV   5,    1819."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Sparks's society held opinions that had drawn much remark and reproach, so Channing left the usual ordination themes and set out what distinguished that class of Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78,
+     "words": "seem  to  demand  a  departure"
+    },
+    {
+     "line": 89,
+     "words": "I  have thought  it  my  duty  to  lay  before  you"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Channing says he speaks because sincere Christians feared the day would give influence to principles they thought false. Closing addresses turn to Sparks, the church and society, and all hearers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "Many  good  minds,  many  sincere  Christians"
+    },
+    {
+     "line": 1347,
+     "words": "My  friend  and  brother"
+    },
+    {
+     "line": 1393,
+     "words": "Brethren  of  this  church  and  society"
+    },
+    {
+     "line": 1413,
+     "words": "To  all  who  hear  me"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "An ordination sermon in two parts: the principles for interpreting Scripture, then doctrines that Channing says Scripture so read expresses, followed by the customary addresses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "There  are  two  natural  divisions"
+    },
+    {
+     "line": 1345,
+     "words": "I  now  turn  to  the  usual  addresses"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It speaks for one party, the liberal Christians who sympathised with Sparks's society, and argues against Trinitarian and Calvinist teaching. Channing grants that differences exist among his own side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "that  class  of  Christians  in  our"
+    },
+    {
+     "line": 437,
+     "words": "protest  against  the  unnatural  and  unscriptural"
+    },
+    {
+     "line": 991,
+     "words": "a  difference  of  opin*"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "What opponents believe is given here in Channing's words, to be answered. It is not their own statement of their doctrine.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 895,
+     "words": "This  system  teaches,  that  God  brings  us"
+    },
+    {
+     "line": 730,
+     "words": "Trinitarians  profess  to  derive  some  important"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held copy is a Boston reprint of 1819 by Hews & Goss, published by request, in uncorrected scan text. Some words are misread, and the scan marks missing pages at its start and end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Boston: re-printed by Hews & Goss"
+    },
+    {
+     "line": 51,
+     "words": "PUBLISHED   BY   REQUEST."
+    },
+    {
+     "line": 7,
+     "words": "no OCR error corrected"
+    },
+    {
+     "line": 12,
+     "words": "Missing  Page"
+    },
+    {
+     "line": 1801,
+     "words": "Missing  Page"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The same volume also prints the Charge by Eliphalet Porter and the Address to the Society by Nathaniel Thayer. Neither is part of Channing's sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1483,
+     "words": "BY  ELIPHALET  PORTER"
+    },
+    {
+     "line": 1612,
+     "words": "BY  NATHANIEL  THAYER"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The sermon is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "I  have thought  it  my  duty  to  lay  before  you"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "A closing note says the author meant to add notes, and refers readers to Dr. Campbell's work on the Gospels and to Bishop Fowler's treatise on the design of Christianity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1463,
+     "words": "Dr.  Campbell  on  the  Gospels"
+    },
+    {
+     "line": 1467,
+     "words": "design  of  Christianity,  by  Bishop  Fowler"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The doctrines he sets out are God's unity as one person, Jesus distinct from and inferior to God, God's moral perfection and fatherly character, Christ's mission to free from sin, and Christian virtue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "We believe in the doctrine of God's"
+    },
+    {
+     "line": 793,
+     "words": "there is one God, and that Jesus Christ is a being"
+    },
+    {
+     "line": 873,
+     "words": "To  give  our  views  of  God,  in  one  word"
+    },
+    {
+     "line": 1109,
+     "words": "that it is the recovery of men to virtue"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The closing note lists texts, among them 1 John 5:7 and Acts 20:28, that Trinitarians cite but Channing thinks interpolated, doubtful or mistranslated. He wants them dropped from the dispute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1469,
+     "words": "which are either interpolations"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Reading Scripture with reason",
+   "ref": "Part I, principles of interpretation",
+   "lines": [
+    109,
+    382
+   ],
+   "anchor": {
+    "line": 140,
+    "words": "Our  leading  principle  in  interpreting"
+   },
+   "speaker": "William Ellery Channing, for the liberal Christians",
+   "questions": [
+    "C5.S2",
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S2e"
+   ],
+   "establishes": "Channing holds that the Bible is written in human language, to be interpreted like other books, with reason weighing context, figure, author and occasion.",
+   "limit": "One preacher's statement for his party in 1819. He says these principles are often misunderstood and that opponents accuse his side of exalting reason over revelation."
+  },
+  {
+   "id": "p2",
+   "label": "Against the doctrine of the Trinity",
+   "ref": "Part II, first head: God's unity",
+   "lines": [
+    389,
+    510
+   ],
+   "anchor": {
+    "line": 437,
+    "words": "protest  against  the  unnatural  and  unscriptural"
+   },
+   "speaker": "William Ellery Channing, for the liberal Christians",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Channing states God's unity as one person and argues that the Trinity subverts it and is not stated in the New Testament.",
+   "limit": "A polemical case against Trinitarians. His account of their doctrine and of the apostolic age is his argument, not neutral report."
+  },
+  {
+   "id": "p3",
+   "label": "Christ distinct from God and inferior",
+   "ref": "Part II, second head, on Jesus",
+   "lines": [
+    647,
+    729
+   ],
+   "anchor": {
+    "line": 648,
+    "words": "a  being  distinct  from  the  one  God"
+   },
+   "speaker": "William Ellery Channing, for the liberal Christians",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He holds that Jesus is a being distinct from and inferior to God, and reads the few texts calling Christ God in that light.",
+   "limit": "His own reading and that of those he speaks for. He elsewhere says some of them believe in Christ's pre-existence."
+  },
+  {
+   "id": "p4",
+   "label": "God as Father, against election",
+   "ref": "Part II, third head: moral perfection",
+   "lines": [
+    792,
+    959
+   ],
+   "anchor": {
+    "line": 873,
+    "words": "To  give  our  views  of  God,  in  one  word"
+   },
+   "speaker": "William Ellery Channing, for the liberal Christians",
+   "questions": [
+    "C2.S2",
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "Channing presents God's character as a father's and rejects inherited depravity and the selection of some for salvation by irresistible agency.",
+   "limit": "The description of the system called orthodoxy is its opponent's. It shows what Channing objected to, not how its holders put it."
+  },
+  {
+   "id": "p5",
+   "label": "What Christ's death does",
+   "ref": "Part II, fourth head: mediation",
+   "lines": [
+    960,
+    1107
+   ],
+   "anchor": {
+    "line": 1012,
+    "words": "in  making  God  placable  or  merciful"
+   },
+   "speaker": "William Ellery Channing, for the liberal Christians",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "He says Christ came to rescue men from sin, rejects the idea that his death makes God merciful, and rejects infinite satisfaction.",
+   "limit": "He says his own side disagrees on how Christ's death relates to forgiveness, so no single liberal view of that point follows."
+  },
+  {
+   "id": "p6",
+   "label": "Holiness, the Spirit and true piety",
+   "ref": "Part II, fifth head: Christian virtue",
+   "lines": [
+    1108,
+    1227
+   ],
+   "anchor": {
+    "line": 1128,
+    "words": "not  physical,  not  compulsory"
+   },
+   "speaker": "William Ellery Channing, for the liberal Christians",
+   "questions": [
+    "C4.S1",
+    "C2.S4"
+   ],
+   "establishes": "Channing grounds virtue in conscience and free effort, describes the Spirit's influence as persuasive not compulsory, and measures piety by conduct rather than transports.",
+   "limit": "One preacher's account. He adds that he also honours warmth and true religious feeling when it springs from improved character."
+  },
+  {
+   "id": "p7",
+   "label": "Charity toward those who differ",
+   "ref": "Part II, the benevolent virtues",
+   "lines": [
+    1244,
+    1320
+   ],
+   "anchor": {
+    "line": 1284,
+    "words": "making  creeds  for  his  church,  and  cast  out"
+   },
+   "speaker": "William Ellery Channing, for the liberal Christians",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He urges charitable judgment toward those who differ and objects to making creeds and casting out sincere people for differing in interpretation.",
+   "limit": "A plea from one side, whose opinions he says had drawn reproach. He speaks of the church's history generally, not of any particular case of expulsion."
+  }
+ ]
+}

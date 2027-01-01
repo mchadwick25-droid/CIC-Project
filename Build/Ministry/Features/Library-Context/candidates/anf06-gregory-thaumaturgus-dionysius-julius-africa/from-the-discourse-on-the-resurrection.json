@@ -1,0 +1,505 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/from-the-discourse-on-the-resurrection",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Methodius, extracts from the Discourse on the Resurrection",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--from-the-discourse-on-the-resurrection"
+ ],
+ "work_lines": [
+  35318,
+  36647
+ ],
+ "in_brief": "Methodius argues against Origen and others that the dead will rise in their flesh and that the body is no fetter to the soul. Much of the English is Photius's digest, so check who is speaking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is by Methodius. Photius, whose selections make up much of what is printed here, calls him bishop and martyr.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35865,
+     "words": "Methodius, Bishop and Martyr, of which that which follows is a"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "This volume's translator makes him bishop of Olympus and Patara, then, following Jerome, of Tyre. Harnack in 1904 accepts Olympus in Lycia and rejects Patara and Tyre.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 29758,
+     "words": "of all bishop, simultaneously of Olympus and Patara"
+    },
+    {
+     "line": 29760,
+     "words": "He was afterwards removed,"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8525,
+     "words": "Daß  er  Bischof  von  Olympus  in  Lycien  war"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8526,
+     "words": "nicht  in  Patara"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Harnack says Methodius's writings cannot be dated, though he may have been writing from about 270. The translator places the works against Origen long after Origen's death.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8583,
+     "words": "Die  Schriften  sind  nicht"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8737,
+     "words": "kann  schon  um  d.  J.  270  geschrieben  haben"
+    },
+    {
+     "line": 29769,
+     "words": "long after the death of Adamantius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The work is a dialogue. The Greek preserved by Epiphanius has the speaker rally a companion, Auxentius, against Aglaophon, Proclus and Origen's arguments on the resurrection.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+     "line": 33443,
+     "words": "ἡμῖν ὁ ᾿Αγλαοφῶν μετὰ Πρόχλου χαὶ Ωριγένους τοῖς ἀνατρεπτικοῖς"
+    },
+    {
+     "file": "epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+     "line": 33438,
+     "words": "v Αὐξέντιον χαὶ χαλέσας αὐτόν"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It answers people who hold that the resurrection is without flesh, and that the body is a bond or fetter the soul will not take up again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35357,
+     "words": "in order that their opinion, that the resurrection is without flesh,"
+    },
+    {
+     "line": 35367,
+     "words": "body will not co-exist with the soul in the eternal state, because it"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The work argues against Origen. The translator calls Methodius chiefly Origen's antagonist, yet says he was himself much influenced by Origen's allegorical method.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29771,
+     "words": "Methodius is known chiefly as the antagonist of"
+    },
+    {
+     "line": 29773,
+     "words": "no small degree by the method of Origen"
+    },
+    {
+     "line": 35866,
+     "words": "that the body is not the fetter of the soul, as Origen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Printed here are Part I, a continuous stretch; Part II, a short passage on images from John of Damascus; and Part III, extracts from Photius. A Jonah fragment from the same book appears separately.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35328,
+     "words": "God did not make"
+    },
+    {
+     "line": 35842,
+     "words": "From St. John Damascene, Orat. 2,"
+    },
+    {
+     "line": 35863,
+     "words": "From Photius, Bibliotheca"
+    },
+    {
+     "line": 36654,
+     "words": "On the History of Jonah."
+    },
+    {
+     "line": 36655,
+     "words": "From the Book on the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "A large part of the Greek is preserved by Epiphanius in his refutation of Origen. The edition of Epiphanius also points to a Slavonic translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29785,
+     "words": "For the larger fragments we are indebted to Epiphanius"
+    },
+    {
+     "file": "epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+     "line": 32564,
+     "words": "Τῶν Φριγένους ἐπιτομὴ ἐκ τῶν Μεϑοδίου."
+    },
+    {
+     "file": "epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+     "line": 32595,
+     "words": "setzung des Slaven in der früheren Methodiusausgabe von Bonwetsch"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Part III is largely a digest: it often reports what \"he says\" or what \"the saint\" says, so wording there may be Photius's summary rather than Methodius's own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35864,
+     "words": "I. Read the Book on the Resurrection by St."
+    },
+    {
+     "line": 35902,
+     "words": "must consider how the saint states this"
+    },
+    {
+     "line": 35980,
+     "words": "Read a compendious interpretation of some"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Some passages set out views in order to refute them. Near the end, a paragraph on Lazarus and the rich man stands among opinions of Origen, before Methodius's reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36575,
+     "words": "opinions which he refutes. And there may be a doubt concerning"
+    },
+    {
+     "line": 36605,
+     "words": "Wherefore, the saint says as follows: Setting forth that the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A note in this volume, citing Dupin, doubts that the passage on images, as John of Damascus quotes it, belongs to Methodius, or else says it must be understood differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37038,
+     "words": "I very much question whether the passage"
+    },
+    {
+     "line": 37039,
+     "words": "or, if it does, it must be taken in another"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The Methodius section is marked as William R. Clark's translation, made almost entirely from Migne's text. Harnack reports many new pieces from the Slavonic in Bonwetsch's 1891 edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29725,
+     "words": "Clark, M.A., Vicar of St. Mary Magdalen"
+    },
+    {
+     "line": 29796,
+     "words": "entirely from the text of Migne"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8531,
+     "words": "von  Jahn  (1805)  und"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Harnack reports that Methodius says elsewhere that this treatise on the resurrection was not yet finished as its author wished.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8587,
+     "words": "sagt,  noch  nicht  nach  den  Wünschen  ihres  Verfassers  vollendet"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Harnack, citing the work's introduction, says Methodius was at Patara as a visitor. The speaker also recalls fire he saw on Olympus in Lycia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8544,
+     "words": "Dort  ist  er  zum  Besuche  gewesen"
+    },
+    {
+     "line": 35784,
+     "words": "on Olympus, which is a mountain of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The work was written in Greek; the Greek of long stretches survives in Epiphanius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+     "line": 32564,
+     "words": "Τῶν Φριγένους ἐπιτομὴ ἐκ τῶν Μεϑοδίου."
+    },
+    {
+     "file": "epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+     "line": 32592,
+     "words": "Methodius de resurr. I20ff; S. 242"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Photius's extracts set Athenagoras beside Methodius on the devil and cite Justin on flesh and the kingdom. Harnack says Methodius knew and used works of both.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35907,
+     "words": "He says, as was said also by"
+    },
+    {
+     "line": 36360,
+     "words": "VI. Now Justin of Neapolis,"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8654,
+     "words": "Werke  des  Justin,  des  Irenäus,  des  Athenagoras"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the readers Methodius wrote for: lines 35318-36647 and 29729-29821 of this volume, Harnack's Methodius section"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why God made humanity mortal, and will remake it",
+   "ref": "Part I, I-VII",
+   "lines": [
+    35327,
+    35473
+   ],
+   "anchor": {
+    "line": 35380,
+    "words": "skins, in order that, by the dissolution of the"
+   },
+   "speaker": "Methodius's side of the dialogue, addressing Aglaophon",
+   "questions": [
+    "C2.S7",
+    "C3.S6"
+   ],
+   "establishes": "Evil is disobedience by free will, not God's work; death, the coats of skins, uproots sin, so the body can be raised, like a recast statue, without blemish.",
+   "limit": "One side of a dispute with Origen's followers. The reading of the coats of skins is argued against a rival reading of the same verse."
+  },
+  {
+   "id": "p2",
+   "label": "The world renewed by fire, not destroyed",
+   "ref": "Part I, VIII-IX",
+   "lines": [
+    35474,
+    35563
+   ],
+   "anchor": {
+    "line": 35476,
+    "words": "For the whole world will be deluged with fire from"
+   },
+   "speaker": "Methodius's side of the dialogue",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Creation will pass through fire and be renewed, not annihilated, so that the risen have a world to live in; scriptural talk of destruction means change to a better state.",
+   "limit": "Methodius's reading of the texts he quotes, argued against people who expect the universe to end."
+  },
+  {
+   "id": "p3",
+   "label": "Like angels, but not angels",
+   "ref": "Part I, X-XII",
+   "lines": [
+    35564,
+    35686
+   ],
+   "anchor": {
+    "line": 35569,
+    "words": "shall obtain the resurrection shall then be as the angels."
+   },
+   "speaker": "Methodius answering Aglaophon's objection, which he restates",
+   "questions": [
+    "C3.S6",
+    "C13.S4"
+   ],
+   "establishes": "The risen are like angels in not marrying and not decaying, but remain human, soul and body; a resurrection without flesh would be none.",
+   "limit": "The opponent's argument is quoted in order to be answered. This is one writer's account of angels and the risen body."
+  },
+  {
+   "id": "p4",
+   "label": "Seed, tabernacles and a tree that would not burn",
+   "ref": "Part I, XIV",
+   "lines": [
+    35747,
+    35815
+   ],
+   "anchor": {
+    "line": 35784,
+    "words": "on Olympus, which is a mountain of"
+   },
+   "speaker": "Methodius's side of the dialogue, telling what he saw",
+   "questions": [
+    "C3.S6",
+    "C5.S2"
+   ],
+   "establishes": "God can more easily remake a person than make one; the Feast of Tabernacles points to the raised body; a tree unharmed by fire on Olympus prefigures the righteous.",
+   "limit": "Includes a dismissive remark on Jewish reading of Scripture. The fire and tree are the writer's own report and symbolic use."
+  },
+  {
+   "id": "p5",
+   "label": "The devil, free choice, and unwanted thoughts",
+   "ref": "Part III, I.VII-X",
+   "lines": [
+    35907,
+    35973
+   ],
+   "anchor": {
+    "line": 35957,
+    "words": "to avoid doing, evil; since otherwise we should not be punished for"
+   },
+   "speaker": "Photius reporting what Methodius says; bracketed notes are editorial",
+   "questions": [
+    "C2.S7",
+    "C4.S3",
+    "C13.S1"
+   ],
+   "establishes": "The devil was made by God and turned by envy; doing evil is in our power, but whether evil thoughts come is not; the habit of imagining evil is rooted out only by death.",
+   "limit": "A digest, with puzzling bracketed attributions. Check wording against the Greek before quoting it as Methodius's own."
+  },
+  {
+   "id": "p6",
+   "label": "Romans 7: thoughts we cannot stop, acts we can",
+   "ref": "Part III, II.I-III",
+   "lines": [
+    35980,
+    36225
+   ],
+   "anchor": {
+    "line": 36064,
+    "words": "For it is not in our power to think or"
+   },
+   "speaker": "Methodius on Paul, as given in Photius's synopsis",
+   "questions": [
+    "C4.S3",
+    "C13.S1"
+   ],
+   "establishes": "Paul's struggle concerns thoughts, not deeds: we cannot keep thoughts out, but can refuse to obey them; Christ and the Spirit free from the law of sin.",
+   "limit": "One interpretation of Romans 7, argued within a debate on body and sin."
+  },
+  {
+   "id": "p7",
+   "label": "Against a risen form without the flesh",
+   "ref": "Part III, XII-XVI",
+   "lines": [
+    36442,
+    36548
+   ],
+   "anchor": {
+    "line": 36450,
+    "words": "Then he says, refuting Origen, Origen therefore thinks"
+   },
+   "speaker": "Photius's extracts: Methodius stating Origen's view and answering it",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Methodius reports Origen as saying only the bodily form rises, then argues from Christ as first born of the dead and from melted statues that flesh must rise.",
+   "limit": "Origen's view here is an opponent's statement of it. Do not quote the restated position as Methodius's, or as Origen's own words."
+  },
+  {
+   "id": "p8",
+   "label": "Lazarus, the rich man, and the soul after death",
+   "ref": "Part III, XIX",
+   "lines": [
+    36574,
+    36632
+   ],
+   "anchor": {
+    "line": 36575,
+    "words": "concerning Lazarus and the rich man. The simpler persons think that these"
+   },
+   "speaker": "Origen's opinion as reported, then Methodius's reply from \"the saint says\"",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The reported view: after death the soul may have a form like the body's. Methodius replies that God alone is bodiless; souls are rational bodies, with members visible to reason.",
+   "limit": "The speaker changes midway. The first paragraph is a view under attack, not Methodius's teaching.",
+   "read_with": "Part III, V, lines 36304-36312: before the resurrection our souls are with God."
+  }
+ ]
+}

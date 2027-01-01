@@ -1,0 +1,18 @@
+{"file":"fox_journal-v2_ellwood-text-pickard1901.txt","sha256":"ee32039a174f06f17cc6ebf76ed97c36924069f7542d6112e8e08060ee45cbc7","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":254770,"covered":0.836,"families":{"chapter":{"n":14,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":13831,"ok":true}},"contents_lines":[[213,590],[620,683]]},"sections":[
+["introduction",1,"INTRODUCTION",185,678,3751,1,"800d8400cb23"],
+["chapter1",1,"CHAPTER 1.",683,3223,29493,0,"2997c900b10d"],
+["chapter2",1,"CHAPTER II.",3228,4399,12316,0,"145fe6ec90fd"],
+["chapter3",1,"CHAPTER III.",4404,5630,12894,0,"16b2fdaf4e8b"],
+["chapter4",1,"CHAPTER IV.",5635,6477,8821,0,"7b8b6018c928"],
+["chapter5",1,"CHAPTER V.",6482,7762,13831,0,"7689fe57def1"],
+["chapter6",1,"CHAPTER VI.",7767,9020,13733,0,"c960b438b4a6"],
+["chapter7",1,"CHAPTER VII.",9025,10489,15077,0,"f224cde520fb"],
+["chapter8",1,"CHAPTER VIII.",10494,12416,20038,0,"09605298339b"],
+["chapter9",1,"CHAPTER IX.",12421,14054,16167,0,"5b15934d17ac"],
+["chapter10",1,"CHAPTER X.",14059,15282,12869,0,"86895cc91cbb"],
+["chapter11",1,"CHAPTER XI.",15287,16740,15136,0,"4776ac915f62"],
+["chapter12",1,"CHAPTER XII.",16745,18145,14140,0,"d01e7bbb3c1c"],
+["chapter13",1,"CHAPTER XIII.",18150,19344,12332,0,"7bb389dcd89c"],
+["chapter14",1,"CHAPTER XIV.",19349,20946,16084,0,"b3f9aba9c56a"],
+["appendix",1,"APPENDIX;",20951,29413,37458,1,"7c7e8ace3b18"]
+]}

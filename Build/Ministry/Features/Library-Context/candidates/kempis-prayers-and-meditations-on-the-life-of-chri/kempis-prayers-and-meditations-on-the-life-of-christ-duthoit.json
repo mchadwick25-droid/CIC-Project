@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-prayers-and-meditations-on-the-life-of-chri/kempis-prayers-and-meditations-on-the-life-of-christ-duthoit",
+ "file": "kempis_prayers-and-meditations-on-the-life-of-christ_duthoit1904.txt",
+ "title": "Prayers and Meditations on the Life of Christ, by Thomas a Kempis (Duthoit's English)",
+ "row_ids": [
+  "kempis_prayers-and-meditations-on-the-life-of-christ_duthoit1904--kempis-prayers-and-meditations-on-the-life-of-christ-duthoit"
+ ],
+ "work_lines": [
+  506,
+  14838
+ ],
+ "in_brief": "Prayers and meditations on the life, death and rising of Jesus, on to Pentecost and the apostles' preaching. They speak as one living under a religious rule. Duthoit and Pohl give them to Thomas a Kempis, who lived at the monastery of Agnetenberg; others had disputed that. This is Duthoit's 1904 English from Pohl's Latin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Duthoit takes Thomas a Kempis's authorship for granted. He thinks an earlier translator's words, \"contested by none\", perhaps too strong, and sends curious readers to Pohl's 1895 essay and edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 543,
+     "words": "I shall here take the question of authorship for granted"
+    },
+    {
+     "line": 539,
+     "words": "haustively treated by Dr. M. J. Pohl"
+    },
+    {
+     "line": 535,
+     "words": "stronger than one would nowadays care to use"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Duthoit reports that Thomas was born at Kempen in 1380, was schooled at Deventer under Florentius Radewyn's care, spent practically all his later life at Agnetenberg, and died in 1471.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 578,
+     "words": "He was born in 1380"
+    },
+    {
+     "line": 745,
+     "words": "At Agnetenberg he spent practically the rest of his life"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The book moves from Christ's life and Passion to his resurrection and Pentecost, joining thanksgivings with petitions and with exhortations to the soul or the reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1199,
+     "words": "Devout thanksgivings for the whole Life of Jesus"
+    },
+    {
+     "line": 4478,
+     "words": "Weep with her, O faithful servant of Jesus"
+    },
+    {
+     "line": 358,
+     "words": "CONCERNING THE RESURRECTION OF CHRIST, AND HIS"
+    },
+    {
+     "line": 497,
+     "words": "Of the preaching of the Apostles, and the spread"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface urges anyone who wants to be cleansed of faults, grow in virtue and die well to practise meditating on the life and Passion of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1182,
+     "words": "exercise thyself in the Life and in the Passion of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Some meditations speak directly to a reader living under monastic vows and discipline, telling them to meditate on the scourging while being punished for faults.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4647,
+     "words": "who livest under the strict rule of monastic life"
+    },
+    {
+     "line": 4663,
+     "words": "receive discipline in memory of the Passion"
+    },
+    {
+     "line": 6411,
+     "words": "false to the vow made at thy Profession"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The voice is that of a professed member of a religious order: it speaks of the life in Religion it has taken on, of fellow-religious, and of \"our holy father Augustine\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5389,
+     "words": "the burden of the life in Religion which I have"
+    },
+    {
+     "line": 3183,
+     "words": "not only of my fellow-religious"
+    },
+    {
+     "line": 11292,
+     "words": "Our holy father Augustine also wept much"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The book prays within Catholic belief: it asks deliverance from purgatory, trusts the saints' merits and prayers, and speaks of priests' power to celebrate Mass.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13812,
+     "words": "most grievous pains of purgatory"
+    },
+    {
+     "line": 11468,
+     "words": "in thy merits and in the prayers of the saints"
+    },
+    {
+     "line": 3062,
+     "words": "to celebrate Mass, so long as the world shall last"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The Passion meditations speak of the Jews in harsh terms, calling them savage and wicked, and speak of their accursed tongues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4421,
+     "words": "how great was the savagery of those miserable Jews"
+    },
+    {
+     "line": 4493,
+     "words": "accursed tongues of Jews"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work was written in Latin. This English is a translation by W. Duthoit of the Latin text edited by M. J. Pohl.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "TRANSLATED FROM THE TEXT OF THE EDITION"
+    },
+    {
+     "line": 921,
+     "words": "in four Parts, etc. Written originally in Latin by"
+    },
+    {
+     "line": 1120,
+     "words": "this fact, the appearance last year of Dr. Pohl's text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This version came out in London in 1904. Duthoit judges Miles Pinkney's 1664 version the only earlier English one that truly gives the book; two later Protestant versions cut, altered or enlarged it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "London: Kegan Paul, Trench, Trubner"
+    },
+    {
+     "line": 1129,
+     "words": "October, 1903"
+    },
+    {
+     "line": 1112,
+     "words": "is the only English translation (in any true sense of the word)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Duthoit reports that Kettlewell's version left out three chapters and made other omissions; Kettlewell's preface says words sanctioning \"Mariolatry\" and the invocation of saints were excluded.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1043,
+     "words": "The three omitted chapters are XXVI and"
+    },
+    {
+     "line": 1035,
+     "words": "are carefully excluded"
+    },
+    {
+     "line": 1047,
+     "words": "I have counted fifty-six"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is an uncorrected machine reading of the 1904 print, with page heads and notes running into the text. Check quotations against the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged apart from this header"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Pohl's 1902 edition argues for Thomas from an early list of his works, other old witnesses and the style. He answers Zenner, who denied Thomas wrote it and suspected a Carthusian, Henry Arnoldi.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+     "line": 17503,
+     "words": "Orationes et Meditationes de vita"
+    },
+    {
+     "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+     "line": 17926,
+     "words": "sed etiam Henricum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Pohl says the work was first two separate treatises, which had been joined into one by the end of the fifteenth century.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+     "line": 17468,
+     "words": "duos primitus fuisse tractatus"
+    },
+    {
+     "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+     "line": 17473,
+     "words": "monio constat; sed eosdem iam exeunte"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Pohl reports that others had given the work to Denis the Carthusian, whose own editors listed it as doubtful, and that Bonaventure and Ludolph of Saxony had also been named.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+     "line": 17866,
+     "words": "institutos dicit hos tractatus a s."
+    },
+    {
+     "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+     "line": 17872,
+     "words": "Ab aliis Dionysius Rickelius"
+    },
+    {
+     "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+     "line": 17907,
+     "words": "Ipsi opus in"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "Duthoit's introduction, lines 506-1131, and title page; Pohl's 1902 Latin volume, on the work's title, parts and author, lines 17425-18060"
+  },
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 506-1131, and the opening chapters; where the book was written was not settled there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: why meditate on Christ's life and Passion",
+   "ref": "Treatise I, Part I, preface",
+   "lines": [
+    1152,
+    1196
+   ],
+   "anchor": {
+    "line": 1182,
+    "words": "exercise thyself in the Life and in the Passion of"
+   },
+   "speaker": "The author, addressing the reader",
+   "questions": [],
+   "establishes": "The book presents meditation on Christ's life and Passion as the way to cleansing, virtue, insight into scripture, consolation and a happy death.",
+   "limit": "A devotional opening by one author; it states the book's aim and is not a report of how widely it was practised."
+  },
+  {
+   "id": "p2",
+   "label": "God made man: the meaning of the Incarnation",
+   "ref": "Treatise I, Part I, ch. 4",
+   "lines": [
+    1478,
+    1595
+   ],
+   "anchor": {
+    "line": 1518,
+    "words": "appearing among men true God and true man"
+   },
+   "speaker": "The author, praying to Christ",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Christ is praised as true God and true man, consubstantial with the Father, who took flesh from Mary to save by suffering and death.",
+   "limit": "One writer's belief voiced as prayer and praise; it is devotion, not argued proof."
+  },
+  {
+   "id": "p3",
+   "label": "Jesus prays for his enemies, and the reader must forgive",
+   "ref": "Treatise I, Part II, ch. 20",
+   "lines": [
+    5871,
+    6029
+   ],
+   "anchor": {
+    "line": 5968,
+    "words": "forgive thy brother his trespasses against thee"
+   },
+   "speaker": "The author, praying and then exhorting his own soul",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Christ's prayer from the cross grounds hope of pardon for great sinners and a duty to forgive and pray for those who wrong you.",
+   "limit": "One author's devotional counsel on personal wrongs; its remarks on the crucifiers are harsh."
+  },
+  {
+   "id": "p4",
+   "label": "The crowd's cry, and bearing slander patiently",
+   "ref": "Treatise I, Part II, ch. 13",
+   "lines": [
+    4411,
+    4571
+   ],
+   "anchor": {
+    "line": 4421,
+    "words": "how great was the savagery of those miserable Jews"
+   },
+   "speaker": "The author, praying and addressing the faithful reader",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "The meditation blames the Jews bitterly for Christ's death, then urges the reader to bear reproach and slander meekly after his example.",
+   "limit": "Shows one devotional writer's language about Jews; it is not evidence of what Jews did or of any policy.",
+   "read_with": "Ch. 14, which again blames the Jews but then has the writer name himself, for his sins, as the cause of Christ's suffering"
+  },
+  {
+   "id": "p5",
+   "label": "The Last Supper and the sacrament",
+   "ref": "Treatise I, Part I, ch. 23",
+   "lines": [
+    3021,
+    3097
+   ],
+   "anchor": {
+    "line": 3073,
+    "words": "to have God verily present with us"
+   },
+   "speaker": "The author, praying to Christ",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "God is held to be truly present, hidden in the sacrament; the petition asks for contrition, confession, faith and love before receiving it.",
+   "limit": "A prayer stating belief and preparation; it does not describe how often people received."
+  },
+  {
+   "id": "p6",
+   "label": "Tears: what they do, and prayers through Mary and saints",
+   "ref": "Treatise II, Part I, chs. 9-10",
+   "lines": [
+    11322,
+    11593
+   ],
+   "anchor": {
+    "line": 11330,
+    "words": "they make prayer fruitful"
+   },
+   "speaker": "The author, in ch. 10 praying to Jesus, Mary, Mary Magdalene and John",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Tears of contrition are said to aid prayer and shorten purgatory; the writer then asks Mary, Mary Magdalene and John to plead for him.",
+   "limit": "One writer's devotion. Purgatory is mentioned in passing and not explained."
+  },
+  {
+   "id": "p7",
+   "label": "The first believers hold all things in common",
+   "ref": "Treatise II, Part II, ch. 7",
+   "lines": [
+    14677,
+    14838
+   ],
+   "anchor": {
+    "line": 14709,
+    "words": "all property was held in common"
+   },
+   "speaker": "The author, praying to Christ",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "The meditation praises the first church for common property and care of the needy, a way of life it says the apostles learned from Jesus.",
+   "limit": "A fifteenth-century writer's praise of the apostles, resting on Acts; not independent evidence about the first century."
+  }
+ ]
+}

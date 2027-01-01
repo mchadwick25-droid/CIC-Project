@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "work_key": "borromeo-aggiunta-lettere-ita-bassaglia1762/aggiunta-di-una-nuova-raccolta-di-lettere-di-s-carlo-borrome",
+ "file": "borromeo_aggiunta-lettere-ita_bassaglia1762.txt",
+ "title": "Supplement of further letters of Saint Carlo Borromeo (Venice, 1762)",
+ "row_ids": [
+  "borromeo_aggiunta-lettere-ita_bassaglia1762--aggiunta-lettere-1762"
+ ],
+ "work_lines": [
+  11,
+  1180
+ ],
+ "in_brief": "A short Italian supplement printed at Venice in 1762. It holds letters by Carlo Borromeo and letters to him from Cesare Speciano in Rome, largely about disputes with the Jesuits. The printer's note takes Borromeo's side, and the printed footnotes argue against the Jesuits.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title presents letters of Carlo Borromeo, archbishop of Milan and cardinal of Santa Prassede.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "ARCIVESCOVO DI MILANO"
+    },
+    {
+     "line": 22,
+     "words": "CARDINALE DI S. PRASSEDE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Not every letter is Borromeo's: letters of July 1579 are headed from Cesare Speciano to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 406,
+     "words": "Cefare Spètiano"
+    },
+    {
+     "line": 447,
+     "words": "Cefare Spettano."
+    },
+    {
+     "line": 596,
+     "words": "Cefare Spetiàno"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This Venice printing of 1762 by Pietro Bassaglia adds to the printer's earlier Venice collection a new set first printed at Lugano.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "N VENEZIA; MDCCLXII."
+    },
+    {
+     "line": 68,
+     "words": "Perilche fi fono affrettati di darle"
+    },
+    {
+     "line": 73,
+     "words": "maio bene di aggiugnere alla mia edizione"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The printer says persons of standing had jealously kept these letters. He examined them, had knowledgeable people examine them, and found them authentic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "Perfonaggi ragguardevoli"
+    },
+    {
+     "line": 70,
+     "words": "e fatte e j aminare da perfone"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The printer says the letters show Borromeo's devout care, and the poor response and less upright conduct of certain religious toward him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "gofio in chiaro lume"
+    },
+    {
+     "line": 93,
+     "words": "dotte men rette , che tennero verfo di lui"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Borromeo's own marginal notes are printed inside the text, set apart by italics. This plain-text scan does not show italics, so they may pass as ordinary text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "tanto devo avvertire y che le pollille fatte"
+    },
+    {
+     "line": 101,
+     "words": "te^ come nelP edizione di Lugano^ inferite"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The printed footnotes argue against the Jesuits. One says Borromeo sought to correct abuses of worldly policy already rooted in the Society.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "doleva pure il Sdnto Cdrdtnale corregger gliahu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These are letters on church business. They include a postscript on seminary students, reports from Rome, and appeals to Pope Gregory XIII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "Pofcritto , Io voglio"
+    },
+    {
+     "line": 457,
+     "words": "I parlò S. Beatitudine anche della"
+    },
+    {
+     "line": 673,
+     "words": "A Noftro Signore"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Borromeo's letters here go to Speciano in Rome, to Pope Gregory XIII and to a Monsignor Fontana.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 374,
+     "words": "CESARESPETIANO"
+    },
+    {
+     "line": 674,
+     "words": "PAPA GREGORIO XIII."
+    },
+    {
+     "line": 1103,
+     "words": "A Monfignor Fontana"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The dated letters run through July and October 1579 to January 1581, from Rome and Milan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 432,
+     "words": "Roma IV. Luglio MDLXXVIIII."
+    },
+    {
+     "line": 1162,
+     "words": "Di Roma In Ottobre MDLXXVIIIL"
+    },
+    {
+     "line": 1081,
+     "words": "Milano U XIX. Gennaro MDLXXXL"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The first letter is dated 6 February, but the scan damages the year. It appears to read 1578, earlier than the other letters.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "alU VI. di Fsbr;iro Moixxvin"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "Two disputes drive much of the set: Jesuit admission of Milan seminary students, and a case against a Jesuit named Mazzarino.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 142,
+     "words": "Io voglio penfare , che quel Gio:"
+    },
+    {
+     "line": 540,
+     "words": "L a Caufa del Mazzarino tuttavia dii-"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "In January 1581 Borromeo wrote ahead of the Jesuit General Congregation, which was to elect a General.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 678,
+     "words": "A Ccòftàndofi ii tempo da farfi cotti"
+    },
+    {
+     "line": 796,
+     "words": "Regiftrata al T, i8."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The letters are in Italian. A footnote gives in Latin a brief of Pius V dated 18 July 1570.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 206,
+     "words": "Il Breve qui fopra mentovato"
+    },
+    {
+     "line": 209,
+     "words": "Pius Papa V. Ditelo FUio Carolo"
+    },
+    {
+     "line": 267,
+     "words": "ftantihus &e. Datum Roma i8. Julii 1570."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A long footnote tells how Acquaviva, as General, scattered Jesuits who opposed his changes. The note writer gives it as a story heard from the former Jesuit Quadrio, not as Borromeo's own words.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 884,
+     "words": "to Spettante al Suddetto Aquaviva"
+    },
+    {
+     "line": 933,
+     "words": "fiantemente e/so dimoflrato , fu difperfo"
+    },
+    {
+     "line": 937,
+     "words": "Se fo/se a te toccata la forte"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "relationship",
+   "looked_in": "whole file, lines 1-1185, for who chose the letters or wrote the footnotes"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "whole file, lines 1-1185, for which archive or register the volume and letter numbers after the letters refer to"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The printer's account of where the letters came from",
+   "ref": "Il libraio a chi legge",
+   "lines": [
+    49,
+    103
+   ],
+   "anchor": {
+    "line": 68,
+    "words": "Perilche fi fono affrettati di darle"
+   },
+   "speaker": "The printer (libraio), in his own voice",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The printer's story of how these letters reached print: kept privately, printed at Lugano, checked and reprinted here, with Borromeo's notes left inside the text as at Lugano.",
+   "limit": "A publisher recommending his own book; his judgment of authenticity names no examiner and describes no method."
+  },
+  {
+   "id": "p2",
+   "label": "Seminary students drawn to the Jesuits",
+   "ref": "Postscript of the 6 February letter, to Speciano",
+   "lines": [
+    140,
+    395
+   ],
+   "anchor": {
+    "line": 182,
+    "words": "chè in quelle non ci è quello dubio"
+   },
+   "speaker": "Borromeo; one footnote quotes a brief of Pius V, and the other notes are editorial",
+   "questions": [
+    "C16.S5"
+   ],
+   "establishes": "Borromeo fears losing his best students to the Jesuits, citing many vacant parishes. He says he helps students called to other orders.",
+   "limit": "His side of a dispute, sent to be put to the pope and cardinals; the year in the scan is damaged."
+  },
+  {
+   "id": "p3",
+   "label": "Reports from Rome on the Mazzarino case",
+   "ref": "Speciano to Borromeo, 4 to 25 July 1579",
+   "lines": [
+    404,
+    645
+   ],
+   "anchor": {
+    "line": 494,
+    "words": "pur bene aver riguardo à tante buó"
+   },
+   "speaker": "Cesare Speciano, reporting others, including the pope",
+   "questions": [],
+   "establishes": "Speciano reports cardinals' talk, theologians who judged one of Mazzarino's propositions heretical, and the pope's hesitation to shame the Society by punishing him, given its good works.",
+   "limit": "One correspondent's reports and hearsay from Rome, hostile to Mazzarino; these letters do not give Mazzarino's own account."
+  },
+  {
+   "id": "p4",
+   "label": "Borromeo tries to shape the election of a Jesuit General",
+   "ref": "Letters of January 1581 to Gregory XIII and Speciano",
+   "lines": [
+    673,
+    984
+   ],
+   "anchor": {
+    "line": 968,
+    "words": "f ekttione dd P. Oltvero"
+   },
+   "speaker": "Borromeo; the footnotes are editorial",
+   "questions": [],
+   "establishes": "He asks the pope to have abuses in the Society investigated, favours Father Adorno, and advises against electing Fathers Olivero or Acquaviva.",
+   "limit": "An archbishop's private lobbying, not the outcome; the footnotes add a later, anti-Jesuit reading of what followed."
+  }
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "zurich-letters-first-series-1558-1579-robinson1842/the-zurich-letters-first-series-letters-of-the-elizabethan-b",
+ "file": "zurich-letters_first-series-1558-1579_robinson1842.txt",
+ "title": "The Zurich Letters, first series: English bishops and preachers writing to the Zurich reformers",
+ "row_ids": [
+  "zurich-letters_first-series-1558-1579_robinson1842--the-zurich-letters-first-series-letters-of-the-elizabethan-bishops-and"
+ ],
+ "work_lines": [
+  60,
+  18576
+ ],
+ "in_brief": "Letters by English bishops, preachers and others, mostly to reformers at Zurich, from Elizabeth's first two decades, in Hastings Robinson's 1842 English. They report public affairs, among them the quarrel over clergy dress. Each letter is one writer's view, so name the writer when quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The collection has many writers, named at the head of each letter. They include Sampson, Jewel, Grindal, Horn, Richard Hilles and, once, Queen Elizabeth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 870,
+     "words": "THOMAS  SAMPSON  TO  PETER  MARTYR"
+    },
+    {
+     "line": 1340,
+     "words": "JOHN JEWEL TO PETER MARTYR"
+    },
+    {
+     "line": 9340,
+     "words": "BISHOPS GRINDAL AND HORN TO HENRY BULLINGER"
+    },
+    {
+     "line": 604,
+     "words": "Richard Hilles to Henry Bullinger"
+    },
+    {
+     "line": 17026,
+     "words": "QUEEN ELIZABETH TO THE THIRTEEN CANTONS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The series runs from December 1558 through 1579, with a letter of Queen Elizabeth dated 1590 added. The editor prints it in date order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "about  twenty-one  years  from  the  accession"
+    },
+    {
+     "line": 168,
+     "words": "a  letter  of  later  date,  written  in  1590"
+    },
+    {
+     "line": 269,
+     "words": "The  letters  are  printed  in  the  order  of  their"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The editor says English Protestants who had taken refuge at Zurich and elsewhere under Mary kept up a close correspondence with their hosts after returning under Elizabeth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "favourers  of  the  Reformation"
+    },
+    {
+     "line": 116,
+     "words": "close  correspondence  with  their  late  hosts"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Most letters go to Zurich reformers such as Peter Martyr, Bullinger and Gualter. An appendix prints seven letters from the Zurich side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 870,
+     "words": "THOMAS  SAMPSON  TO  PETER  MARTYR"
+    },
+    {
+     "line": 9340,
+     "words": "BISHOPS GRINDAL AND HORN TO HENRY BULLINGER"
+    },
+    {
+     "line": 17298,
+     "words": "Rodolph Gualter to Bishop Cox"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are letters. The editor says they were written almost wholly about the public affairs of the time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 271,
+     "words": "written  as  they  are,  almost"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The letters can be confidential and personal. Sampson asks Peter Martyr to keep the secrets of his heart to himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 931,
+     "words": "I  deposit,  my  father,  with  all  simplicity,  with  yourself  alone,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The writers disagree among themselves. Humphrey and Sampson hold prescribed clergy dress inconsistent with Christian liberty; Grindal and Horn hold that ministers may wear it without impiety.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8663,
+     "words": "That the prescribing habits"
+    },
+    {
+     "line": 9401,
+     "words": "The  sum  of  our  controversy  is  this.  We  hold  that  the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The English is Robinson's translation; the originals are in Latin, and he invites those who read it to compare. The same file prints the Latin after the index.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 239,
+     "words": "of  the  Editor  to  make  it  as  plain  and  literal"
+    },
+    {
+     "line": 267,
+     "words": "that  the  elegance  of  the  Latinity"
+    },
+    {
+     "line": 300,
+     "words": "will  be  found  to  vary  from  the  original  Latin"
+    },
+    {
+     "line": 20814,
+     "words": "THOMAS  SAMPSON  AD   PETRUM   MARTYREM"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Hastings Robinson edited and translated the letters for the Parker Society, printed at Cambridge in 1842, aiming at a plain and literal version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "HASTINGS  liyBINSON,  D.D."
+    },
+    {
+     "line": 239,
+     "words": "of  the  Editor  to  make  it  as  plain  and  literal"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor printed from copies procured from Zurich by John Hunter of Bath. The keeper of the archives attested that they had been accurately collated with the originals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 186,
+     "words": "The  copies  from  which  the  present  collection  is  printed"
+    },
+    {
+     "line": 191,
+     "words": "The  accuracy  of  their  collation  with  the  original"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Corrigenda list places where the translation departs from the Latin, and the editor says some meanings stay uncertain because of punctuation and handwriting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "will  be  found  to  vary  from  the  original  Latin"
+    },
+    {
+     "line": 321,
+     "words": "precise  meaning  is  left  uncertain"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The Zurich keeper, speaking of the whole collection, says almost all are originals in their writers' hands. Cox, Bedford and a duke only signed theirs, and Queen Elizabeth's is a copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "Almost all these letters are origi"
+    },
+    {
+     "line": 222,
+     "words": "signatures, are in the handwriting"
+    },
+    {
+     "line": 223,
+     "words": "That of queen Elizabeth is only a copy"
+    },
+    {
+     "line": 215,
+     "words": "here  refers  to  the  whole  of  the  Letters"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Most letters here come from convinced Protestants, many of them bishops, writing to friends and allies. Jewel, for one, calls the bishops still in office under the old religion a great hindrance.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1378,
+     "words": "are  a  great  hindrance  to  us"
+    },
+    {
+     "line": 1380,
+     "words": "having  none  there  on  our  side"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Letters were used in the quarrel. Grindal and Horn say they printed Bullinger's letter to Humphrey and Sampson, names omitted. The two had complained that private letters were published without their consent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9350,
+     "words": "the  omission  of  the  names  of  our  brethren"
+    },
+    {
+     "line": 8747,
+     "words": "forth  to  the  public  your  private  letters  to  us"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sampson asks whether to accept church office",
+   "ref": "Letter I, Sampson to Peter Martyr, 17 December [1558]",
+   "lines": [
+    867,
+    957
+   ],
+   "anchor": {
+    "line": 901,
+    "words": "quired  neither  the  consent  of  the  clergy,  nor  of  the  people"
+   },
+   "speaker": "Thomas Sampson, writing from Strasbourg",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Before returning to England, Sampson questions the headship title and says bishops are elected without the consent of clergy or people and carry heavy costs.",
+   "limit": "One man's questions, sent before he reached England; they are not answers or church policy."
+  },
+  {
+   "id": "p2",
+   "label": "Jewel reports the state of religion and a planned disputation",
+   "ref": "Letter IV, Jewel to Peter Martyr, 20 March 1559",
+   "lines": [
+    1337,
+    1537
+   ],
+   "anchor": {
+    "line": 1420,
+    "words": "Harpsfield.  Our  first  proposition  is,  that  it  is  contrary  to  the"
+   },
+   "speaker": "John Jewel, later bishop of Salisbury",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Jewel says he found the mass still everywhere, though things now begin to shake. A disputation before the council is planned on prayer language, local rites and the mass.",
+   "limit": "A partisan report written before the debate took place; his words on opponents are polemic, not neutral testimony."
+  },
+  {
+   "id": "p3",
+   "label": "Lever on vestments, few preachers and no discipline",
+   "ref": "Letter XXXV, Lever to Bullinger, 10 July 1560",
+   "lines": [
+    4963,
+    5166
+   ],
+   "anchor": {
+    "line": 5020,
+    "words": "there  is  hardly  one  in  a  hundred  who  is  both  able  and  willing"
+   },
+   "speaker": "Thomas Lever, preacher at Coventry",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Lever reports Edward's order of prayer restored, ornaments prescribed for clergy, many parishes without clergy, and very few ministers able and willing to preach.",
+   "limit": "One preacher's estimate in 1560; the 'one in a hundred' is his impression, not a count."
+  },
+  {
+   "id": "p4",
+   "label": "Humphrey and Sampson against the vestments",
+   "ref": "Letter LXXI, Humphrey and Sampson to Bullinger, July 1566",
+   "lines": [
+    8468,
+    8874
+   ],
+   "anchor": {
+    "line": 8693,
+    "words": "that  these  things  are  our  principal  object"
+   },
+   "speaker": "Laurence Humphrey and Thomas Sampson",
+   "questions": [
+    "C7.S4",
+    "C7.S2",
+    "C7.S1"
+   ],
+   "establishes": "The two reject prescribed habits and list blemishes, including organs, kneeling at communion, women baptizing and lack of discipline.",
+   "limit": "The objecting side's case, sent to win Zurich's support. Grindal and Horn give the bishops' side in Letter LXXV."
+  },
+  {
+   "id": "p5",
+   "label": "Grindal and Horn defend conforming",
+   "ref": "Letter LXXV, Grindal and Horn to Bullinger and Gualter, 6 February 1567",
+   "lines": [
+    9337,
+    9680
+   ],
+   "anchor": {
+    "line": 9401,
+    "words": "The  sum  of  our  controversy  is  this.  We  hold  that  the"
+   },
+   "speaker": "Bishops Edmund Grindal and Robert Horn",
+   "questions": [
+    "C7.S4",
+    "C7.S2",
+    "C7.S1",
+    "C6.S3"
+   ],
+   "establishes": "The bishops hold the habits may be worn without impiety, deny several charges, say clergy share decisions in convocation, and tolerate some practices until better times.",
+   "limit": "Two bishops' account of their own conduct and of their critics, sent to Zurich asking its continued help."
+  },
+  {
+   "id": "p6",
+   "label": "Bullinger answers on the habits",
+   "ref": "Appendix, Letter III, Bullinger to Humphrey and Sampson, 1 May 1566",
+   "lines": [
+    17594,
+    18120
+   ],
+   "anchor": {
+    "line": 17618,
+    "words": "approve  of  your  officiating,  if  so  commanded,  at  an  altar"
+   },
+   "speaker": "Heinrich Bullinger, for himself and Gualter",
+   "questions": [
+    "C7.S4",
+    "C6.S7"
+   ],
+   "establishes": "Bullinger rejects the mass vestments at an altar, but judges cap and surplice no reason to leave the ministry. Rulers need not always await clergy consent, yet bishops should not silently sanction unjust ordinances.",
+   "limit": "Advice from Zurich on an English dispute, given at a distance; he says he wishes to force no conscience."
+  },
+  {
+   "id": "p7",
+   "label": "Pilkington on the wider quarrel over church order",
+   "ref": "Letter CX, Pilkington to Gualter, 20 July 1573",
+   "lines": [
+    14783,
+    14910
+   ],
+   "anchor": {
+    "line": 14860,
+    "words": "authority,  and  cannot  make  any  innovation  without  the  sanction"
+   },
+   "speaker": "James Pilkington, bishop of Durham",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Pilkington says the whole church order, though not its doctrine, is now attacked in print, and that bishops cannot change things without queen and law.",
+   "limit": "A bishop's view of his opponents and of his own limits; the critics' case is reported by him, not by them."
+  }
+ ]
+}

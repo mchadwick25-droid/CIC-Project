@@ -1,0 +1,12 @@
+{"file":"vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt","sha256":"9944dd01b4a63507c85d76eb9f9ea46f741d29217046c7623e23fb3952926aee","extractor":"1.0","language":["chu","lat","deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":331518,"covered":1.0,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":0.9,"clean":1.0,"median_words":304646,"ok":true},"chapter-deu":{"n":7,"missing":0,"resets":0,"quality":0.88,"clean":1.0,"median_words":5002,"ok":true}},"contents_lines":[[50,84],[563,698],[812,1486],[1306,1318],[1390,1405],[1464,1849],[1649,1923],[1753,1764],[1971,2052],[2089,2333],[2171,2591],[2367,2644],[2710,2814],[2848,3118],[2928,3442],[3165,3502],[3423,3445],[3610,3626],[3799,4035],[4047,4203]]},"sections":[
+["contents",1,"INHALT.",45,64,92,1,"251b55940924"],
+["part1",1,"Erste Abtheilung.",67,44301,304646,0,"10b1363ea7bb"],
+["part1/chapter-deu1",2,"Erstes Capitel.",20544,21051,4914,0,"ec175baed987"],
+["part1/chapter-deu2",2,"Zweites Capitel. / Sein Leben.",21053,21285,2437,0,"8e2b600353b2"],
+["part1/chapter-deu3",2,"Drittes Capitel.",21287,21627,3542,0,"2290f8a2d836"],
+["part1/chapter-deu4",2,"Viertes Capitel.",21629,22848,13224,0,"51053170daf4"],
+["part1/chapter-deu5",2,"Fünftes Capitel.",22850,23323,5090,0,"522d02549a54"],
+["part1/chapter-deu6",2,"Sechstes Capitel.",23326,24751,15898,0,"822be89567ce"],
+["part1/chapter-deu7",2,"Siebentes Capitel.",24753,44301,147663,4,"de4139f200cf"],
+["part2",1,"ZWEITE ABTHEILUNG (SCHLUSS). / VON / Dr. AUGUST PFIZMAIER, / WIRKLICHEM MITGLIEDE DER KAISERLICHEN AKADEMIE DER WISSENSCHAFTEN.",44303,53537,26750,0,"0c5d9cbe709c"]
+]}

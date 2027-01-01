@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "bonaventure-life-of-saint-francis-legenda-maior-sa/bonaventure-legenda-maior-the-life-of-saint-francis-english",
+ "file": "bonaventure_life-of-saint-francis-legenda-maior_salter1904.txt",
+ "title": "Bonaventure's Life of Saint Francis (the Legenda maior), English translation of 1904",
+ "row_ids": [
+  "bonaventure_life-of-saint-francis-legenda-maior_salter1904--legenda-maior"
+ ],
+ "work_lines": [
+  277,
+  9882
+ ],
+ "in_brief": "The official Life of Francis of Assisi, written for his Order, in Salter's 1904 English. The translator dates it 1260-1263 and says it used earlier Lives that were then suppressed. It is a devoted account, grouped partly by theme, followed by miracles reported after his death.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator identifies this as Saint Bonaventure's Life of Saint Francis. The author writes that as a child he was saved from death by calling on Francis and by Francis's merits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9910,
+     "words": "Saint Bon a Ventura's Life or Legend of St."
+    },
+    {
+     "line": 388,
+     "words": "how I was snatched from the jaws of death"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator says it was composed between 1260 and 1263 at the bidding of a General Chapter of the Order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9912,
+     "words": "or \" Aurea Legenda,\" was composed between 1 260"
+    },
+    {
+     "line": 9913,
+     "words": "and 1263, at the bidding of a Chapter-General of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The author says the brothers' love, the General Chapter's unanimous urging and his own devotion moved him. His chief motive was gratitude for a life saved, and saving Francis's deeds and words from being lost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 383,
+     "words": "Brethren moved me thereunto, and the unanimous"
+    },
+    {
+     "line": 392,
+     "words": "with me the chief motive for undertaking this"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The translator says it was meant to replace earlier Lives and be the official biography, and that another Chapter ordered the earlier Lives suppressed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9914,
+     "words": "It was intended to supersede former"
+    },
+    {
+     "line": 9917,
+     "words": "another Chapter-General ordered the suppression"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The translator says Bonaventure drew largely on the earlier Lives, borrowing many passages, sometimes word for word, from Celano and the Three Companions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9920,
+     "words": "biography. Many passages in it are borrowed"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The author says he went to Francis's birthplace and talked carefully with Francis's living friends, especially his chief followers, about his life and death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 418,
+     "words": "familiar friends that were yet living"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The author chose a plain style and did not always follow time order, sometimes grouping matters of one kind from different periods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "gether the history according unto chronology"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Fifteen chapters on Francis's life, death and canonisation are followed by a separate account of miracles after his death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 440,
+     "words": "fifteen chapters, as set down below"
+    },
+    {
+     "line": 7374,
+     "words": "HERE BEGINNETH THE NARRATION OF"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author writes as a devotee. He presents Francis as God's messenger, fit to be identified with the angel of the sixth seal in the Apocalypse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 338,
+     "words": "Angel ascending from the sunrising and bearing the"
+    },
+    {
+     "line": 379,
+     "words": "Feeling myself unworthy and insufficient to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The translator says the author held a balance between the two extreme parties in the Order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9923,
+     "words": "fully held the balance between the two extreme"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The author means the true story to be handed down to later generations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "might be handed down unto posterity by me"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The English is a translation, and the translator's note gives the Latin title and the Latin printed text it was made from, so the original is Latin.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9933,
+     "words": "published by the Rev. Fathers of the College of"
+    },
+    {
+     "line": 9911,
+     "words": "Francis, usually known as the \" Legenda Major,\""
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Miss B. Gurney Salter's translation for the Temple Classics, dated September 1904. She added the side headings, which the scan mixes into the running text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9890,
+     "words": "Saint Francis has been made especially for the Temple Classics"
+    },
+    {
+     "line": 9893,
+     "words": "Miss Salter has added the marginalia and the Note which"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The translator says the Quaracchi Latin text rests on a fourteenth-century Vatican manuscript compared with others, and counts 93 manuscripts in all.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9942,
+     "words": "7570 (of the fourteenth century) in the Vatican"
+    },
+    {
+     "line": 9945,
+     "words": "There are 93 codices in all"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A footnote says a paragraph found in some editions, about the Pope first rejecting Francis, is by a later Minister General, not Bonaventure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1514,
+     "words": "A paragraph inserted here in some editions"
+    },
+    {
+     "line": 1517,
+     "words": "of the Minister-General who succeeded him"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Prologue, lines 277-500, and the translator's note, lines 9880-9960"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how the author wrote this Life",
+   "ref": "Prologue, sections 3-5",
+   "lines": [
+    379,
+    437
+   ],
+   "anchor": {
+    "line": 418,
+    "words": "familiar friends that were yet living"
+   },
+   "speaker": "Bonaventure, in the first person",
+   "questions": [
+    "C16.S1",
+    "C16.S2"
+   ],
+   "establishes": "His motives, his visit to Francis's birthplace and talks with companions, and his choices of plain style and topical order.",
+   "limit": "His own account of his method. Read it with the translator's note, which says he also borrowed from earlier written Lives."
+  },
+  {
+   "id": "p2",
+   "label": "Francis gives up his inheritance and serves lepers",
+   "ref": "Chapter II, sections 4-6",
+   "lines": [
+    965,
+    1105
+   ],
+   "anchor": {
+    "line": 965,
+    "words": "Then this father according unto the flesh"
+   },
+   "speaker": "Bonaventure, narrating, with words he gives Francis",
+   "questions": [
+    "C12.S6",
+    "C10.S4"
+   ],
+   "establishes": "Francis strips before the bishop, calls God alone father, begs, and lives among lepers, washing their sores; a healing by his kiss follows.",
+   "limit": "Told after Francis's death by an official biographer to show holiness; the speeches are the biographer's presentation."
+  },
+  {
+   "id": "p3",
+   "label": "The pope approves a Rule of gospel poverty",
+   "ref": "Chapter III, sections 9-10",
+   "lines": [
+    1506,
+    1628
+   ],
+   "anchor": {
+    "line": 1506,
+    "words": "Now when he had come unto the Roman"
+   },
+   "speaker": "Bonaventure, narrating; a cardinal and Pope Innocent speak",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Some cardinals doubt such poverty can be kept; one answers that to call it impossible blasphemes against Christ. The Pope approves the Rule after a parable and a dream.",
+   "limit": "The Order's official version of its own approval. A footnote says a later general added an episode of the Pope first repulsing Francis."
+  },
+  {
+   "id": "p4",
+   "label": "Harsh penance, and keeping away from women",
+   "ref": "Chapter V, sections 1-5",
+   "lines": [
+    2179,
+    2409
+   ],
+   "anchor": {
+    "line": 2369,
+    "words": "that intimate intercourse with women, holding"
+   },
+   "speaker": "Bonaventure, with sayings he gives Francis",
+   "questions": [
+    "C8.S5",
+    "C7.S5"
+   ],
+   "establishes": "Francis eats little, sleeps on the ground, scourges \"brother ass\", and tells brothers to shun converse with women except confession or brief instruction.",
+   "limit": "Ideals of a celibate men's order as its official biographer praised them; it does not show how all brothers lived. Section 7 adds that Francis disliked extreme severity in others."
+  },
+  {
+   "id": "p5",
+   "label": "Francis preaches before the Sultan",
+   "ref": "Chapter IX, sections 7-8",
+   "lines": [
+    4616,
+    4763
+   ],
+   "anchor": {
+    "line": 4616,
+    "words": "Howbeit his glowing charity urged his"
+   },
+   "speaker": "Bonaventure, narrating, with speeches of Francis and the Sultan",
+   "questions": [
+    "C11.S4",
+    "C11.S6",
+    "C9.S2"
+   ],
+   "establishes": "In wartime Francis crosses to the Sultan, preaches, offers a trial by fire and refuses gifts. The Sultan declines to convert.",
+   "limit": "A Christian account only, written after Francis's death. The Sultan's words reach us through this author."
+  },
+  {
+   "id": "p6",
+   "label": "The manger at Greccio",
+   "ref": "Chapter X, section 7",
+   "lines": [
+    5120,
+    5182
+   ],
+   "anchor": {
+    "line": 5127,
+    "words": "celebrate the memory of the Birth of the Child"
+   },
+   "speaker": "Bonaventure, narrating",
+   "questions": [
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "With the Pope's licence Francis keeps Christmas with a manger, ox and ass, Mass and preaching; a knight reports seeing a child.",
+   "limit": "One celebration, told with its vision and later cures from the hay as proofs."
+  },
+  {
+   "id": "p7",
+   "label": "The vision of the seraph and the wounds",
+   "ref": "Chapter XIII, sections 1-4",
+   "lines": [
+    6280,
+    6469
+   ],
+   "anchor": {
+    "line": 6372,
+    "words": "he beheld a Seraph haring six wings"
+   },
+   "speaker": "Bonaventure, narrating",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "On the mountain Francis sees a crucified figure within a seraph, and marks of nails and a side wound appear on his body.",
+   "limit": "The author's account of a marvel he holds true. The scan has errors such as \"haring\" for \"having\"."
+  },
+  {
+   "id": "p8",
+   "label": "Francis's last illness, death and farewell",
+   "ref": "Chapter XIV, sections 3-6",
+   "lines": [
+    6874,
+    7064
+   ],
+   "anchor": {
+    "line": 6890,
+    "words": "naked on the naked earth"
+   },
+   "speaker": "Bonaventure, narrating, with words of Francis",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "He lies naked on the ground, accepts a lent habit, urges patience, poverty and loyalty to the Roman Church, hears John's gospel and dies.",
+   "limit": "A holy death shaped to show likeness to Christ, with visions reported by others."
+  }
+ ]
+}

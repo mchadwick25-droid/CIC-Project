@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-institutes-christian-religion-vol3-beveridg/institutes-of-the-christian-religion-book-iv-of-the-external",
+ "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+ "title": "Calvin, Institutes of the Christian Religion, Book IV: the Church, the sacraments and civil government",
+ "row_ids": [
+  "calvin_institutes-christian-religion-vol3_beveridge1845--institutes-of-the-christian-religion-book-iv-of-the-external"
+ ],
+ "work_lines": [
+  92,
+  24965
+ ],
+ "in_brief": "The last book of Calvin's Institutes, on the Church, the sacraments and civil government, in Beveridge's English. Calvin argues his own position, often against Rome and the Anabaptists. His final revision is dated 1559. The scanned text is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the work to John Calvin, in a new English translation by Henry Beveridge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "BY JOHN CALVIN."
+    },
+    {
+     "line": 64,
+     "words": "A NEW TRANSLATION,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Calvin's letter to the reader in the final revision is dated Geneva, 1 August 1559. Beveridge says that edition was printed at Geneva under Calvin's own eye.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 6086,
+     "words": "Geneva, 1st August 1559."
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 1872,
+     "words": "edition printed at Geneva under Calvin's own eye by Robert"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Calvin says he improved the work in the second and every later edition, but was not satisfied until it was arranged in the order it has in this last revision.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 5990,
+     "words": "This I attempted not only in the Second Edition,"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 5994,
+     "words": "arranged in the order in which it now appears."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "In 1559 Calvin says he aimed to prepare candidates for the sacred office to study Scripture. Beveridge quotes the same aim from the 1539 preface. It covers the whole Institutes, not Book IV alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 6063,
+     "words": "been, so to prepare and train candidates for the sacred office,"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 1684,
+     "words": "distinctly states this, and says"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Calvin's earlier address to King Francis I says he first wrote elementary instruction for the French, then also set it before the king as a confession of the doctrine his persecutors were attacking.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 4747,
+     "words": "And I toiled at the task chiefly for the sake of my"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 4771,
+     "words": "so inflames the rage of those madmen who are this day,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Book IV is the last book of a treatise of doctrine. Its twenty chapters treat the Church, the sacraments and civil government.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 104,
+     "words": "The twenty Chapters of which it consists may be conveniently reduced"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 98,
+     "words": "In the former Books an exposition has been given"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Calvin writes as an opponent of the Papacy. He says at the start that he will guard pious readers against its corruptions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 322,
+     "words": "at the same time guarding pious readers against the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He also attacks Anabaptists, for example over infant baptism, where he calls opponents furious madmen. Their arguments appear here as he reports them in order to answer them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 16171,
+     "words": "furious madmen cease not to assail this holy ordinance"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 15710,
+     "words": "stating the arguments of Anabaptists."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Calvin argues from Scripture and also cites early writers such as Augustine and Cyprian. He makes Scripture the test by which even councils are weighed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 5010,
+     "words": "What if I should answer with Cyprian, and"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 8173,
+     "words": "cussed to the standard of Scripture."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "In a notice to the 1545 French edition, Calvin says he wrote the work first in Latin and then translated it into French himself. The held text is Beveridge's English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 5936,
+     "words": "view have composed the present book. And first I wrote it"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 5898,
+     "words": "FRENCH EDITION, PUBLISHED AT GENEVA IN 1545"
+    },
+    {
+     "line": 64,
+     "words": "A NEW TRANSLATION,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Beveridge says he used a copy of the 1559 edition as a guard but took the Amsterdam edition of 1671 as his standard, including its headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 2186,
+     "words": "adulteration, the Translator availed himself of a copy of the"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 2194,
+     "words": "Works, published at Amsterdam in 1671, it has been regarded"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held volume's title page is dated 1846 (M.DCCC.XLVI), though the file header gives 1845.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 75,
+     "words": "M.DCCC.XLVI."
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 6,
+     "words": "Print Basis: Edinburgh: The Calvin Translation Society, 1845"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The file is raw, uncorrected scanned text. Page heads and footnotes, many quoting Calvin's French wording, break into the sentences, so check quotations against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 15,
+     "words": "OCR quality: Raw, uncorrected djvu OCR."
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol3_beveridge1845.txt",
+     "line": 983,
+     "words": "French, \" Pour donner exemple, s'il advenoit qu'une Eglise tint que"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Beveridge holds that the first edition was printed at Basle in 1536, and that most of it stands almost unaltered in the last. So parts of the text are older than 1559.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 493,
+     "words": "printed at Basle in 1536 is truly the first"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 1643,
+     "words": "greater part of it is still to be found almost unaltered in the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The lists of section summaries before each chapter are the headings of the 1671 edition, which Beveridge gathered there from the margins. Quote Calvin from the numbered sections themselves.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 2195,
+     "words": "as the standard ; and, accordingly, all the headings of books,"
+    },
+    {
+     "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+     "line": 2201,
+     "words": "placed in immediate succession under each chapter, previous"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The chapter on infant baptism ends by answering Servetus by name. Calvin counts him among the Anabaptists and reports his arguments as an opponent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17087,
+     "words": "series of conceits which Servetus, not the least among the"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The visible and invisible Church and its marks",
+   "ref": "Book IV, ch. 1, sec. 7-10",
+   "lines": [
+    742,
+    913
+   ],
+   "anchor": {
+    "line": 819,
+    "words": "Hence the form of the Church appears and stands forth"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C6.S4",
+    "C14.S5"
+   ],
+   "establishes": "Calvin distinguishes the Church known to God from the visible one, which includes hypocrites, and names preached word and rightly given sacraments as its marks.",
+   "limit": "His own doctrine, argued from Scripture with a saying of Augustine. It goes on to call revolt from a church with these marks a denial of God and Christ."
+  },
+  {
+   "id": "p2",
+   "label": "Peter, the keys and the rock",
+   "ref": "Book IV, ch. 6, sec. 3-7",
+   "lines": [
+    4939,
+    5144
+   ],
+   "anchor": {
+    "line": 4939,
+    "words": "3. That example, therefore, which is seen to have been"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Calvin takes the rock to be what Peter confessed, Christ the Son of God. He grants Peter a place among the first, but denies that Christ's words gave him power over the other apostles.",
+   "limit": "An argument against papal primacy, with the opposing case put in Calvin's words. He admits some Fathers took the rock to be Peter."
+  },
+  {
+   "id": "p3",
+   "label": "What authority councils have",
+   "ref": "Book IV, ch. 9, sec. 8-13",
+   "lines": [
+    8162,
+    8434
+   ],
+   "anchor": {
+    "line": 8162,
+    "words": "8. What, then, you will say, is there no authority"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Councils are to be weighed by Scripture. Calvin embraces Nicaea, Constantinople, first Ephesus and Chalcedon on doctrine, says councils can err, and still commends a council of true bishops for settling disputes.",
+   "limit": "Calvin's judgment of the councils, and his own telling of their history. \"Council of Nice\" in section 9 is the later one under Irene, on images, which he rejects."
+  },
+  {
+   "id": "p4",
+   "label": "How to baptize, who may, and unbaptized children",
+   "ref": "Book IV, ch. 15, sec. 19-22",
+   "lines": [
+    15438,
+    15657
+   ],
+   "anchor": {
+    "line": 15489,
+    "words": "20. It is here also pertinent to observe, that it is improper"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C7.S1",
+    "C3.S7",
+    "C4.S5"
+   ],
+   "establishes": "Calvin leaves immersion or sprinkling free, though he says the early Church immersed. He rejects baptism by lay people, women included, and holds that believers' children who die unbaptized are not shut out of heaven.",
+   "limit": "His ruling for his own side. The comfort on unbaptized children is stated for believers' children, where the sign is not neglected or despised."
+  },
+  {
+   "id": "p5",
+   "label": "Why infants of believers are baptized",
+   "ref": "Book IV, ch. 16, sec. 8-9",
+   "lines": [
+    16088,
+    16169
+   ],
+   "anchor": {
+    "line": 16088,
+    "words": "8. Every one must now see that"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C7.S1",
+    "C7.S8"
+   ],
+   "establishes": "Calvin defends infant baptism as a seal of God's promise to parents and children, and asserts that every ancient writer traces it to the apostles' days.",
+   "limit": "Polemic against those who refuse infant baptism. He admits no infant baptism by apostles is expressly narrated; the early origin is his assertion."
+  },
+  {
+   "id": "p6",
+   "label": "What is received in the Lord's Supper",
+   "ref": "Book IV, ch. 17, sec. 10-11",
+   "lines": [
+    17970,
+    18054
+   ],
+   "anchor": {
+    "line": 17970,
+    "words": "10. The sum is, that the flesh and blood of Christ feed"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Calvin holds that bread and wine are signs through which the Spirit truly gives believers communion in Christ's body and blood, not an empty symbol.",
+   "limit": "These sections give his positive view; the next ones dispute Roman and other accounts of Christ's presence. He says the reality is offered to all at the table but received with benefit only by believers."
+  },
+  {
+   "id": "p7",
+   "label": "Civil government and the care of religion",
+   "ref": "Book IV, ch. 20, sec. 2-3",
+   "lines": [
+    23479,
+    23563
+   ],
+   "anchor": {
+    "line": 23522,
+    "words": "3. But we shall have a fitter opportunity of speaking of"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Calvin says civil government is not to be done away with, and that its purposes include keeping idolatry, blasphemy and other public offences against religion from spreading.",
+   "limit": "He says this does not let people make laws about worship at their pleasure. It is his theory of the magistrate, not a record of practice."
+  },
+  {
+   "id": "p8",
+   "label": "Obeying bad rulers, and where obedience stops",
+   "ref": "Book IV, ch. 20, sec. 30-32",
+   "lines": [
+    24839,
+    24964
+   ],
+   "anchor": {
+    "line": 24873,
+    "words": "31. But whatever may be thought of the acts of the"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "God may raise avengers against tyrants, but private people are commanded only to obey and suffer. Magistrates appointed to curb kings must do so. No command against God is to be obeyed.",
+   "limit": "Calvin's own teaching. His examples of called deliverers are biblical, and he applies the officials' duty to the estates of kingdoms only with 'perhaps'.",
+   "read_with": "Book IV, ch. 20, sec. 10-12 (lines 23928-24122), where Calvin takes up the death penalty and war."
+  }
+ ]
+}

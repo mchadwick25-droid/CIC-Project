@@ -1,0 +1,473 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t2-polemica-lat-oehler18/an-answer-to-the-jews",
+ "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+ "title": "An Answer to the Jews (Against the Jews)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--an-answer-to-the-jews"
+ ],
+ "work_lines": [
+  49145,
+  51255
+ ],
+ "in_brief": "A Latin argument, handed down as Tertullian's, that the law of Moses was temporary and that Christ has come. It is sharply polemical about Jews. Whether he wrote the later chapters is disputed. This scan lacks the opening, which is read here in the held English translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "occasion",
+   "statement": "The treatise opens, in the held English translation, with a recent day-long dispute between a Christian and a Jewish proselyte, clouded by the noise of partisans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12534,
+     "words": "dispute was held between a Christian and a Jewish proselyte"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12536,
+     "words": "By the opposing din, moreover, of some partisans"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The writer says he set the questions down in writing, to be read, because the spoken dispute could not settle them point by point.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12539,
+     "words": "disputation, could be less fully elucidated point by point"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12540,
+     "words": "that the pen should determine"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "It argues from a Christian side that Gentiles are admitted to God's law, and that Israel cannot keep the privilege of grace to itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12547,
+     "words": "that Gentiles are admissible to God’s Law"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12548,
+     "words": "enough to prevent Israel from priding himself"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The argument holds that carnal circumcision and the old law were to cease, and that the Christians, once not God's people, have become his people by accepting a new law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49369,
+     "words": "Tetus lex et circumcisio camalis cessatura pronuntiata est"
+    },
+    {
+     "line": 49399,
+     "words": "ideo nos, qui non populus dei retro, facti sumus populns eius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The treatise says it is manifest that the Jews' sufferings and dispersion happened to them on account of Christ. This is polemic against Jews, not evidence of what Jews held.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51025,
+     "words": "manifestum est propter"
+    },
+    {
+     "line": 51026,
+     "words": "Christum ludaeis ista accidisse"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The work held here is in Latin. An English translation, credited to S. Thelwall, is also held.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49215,
+     "words": "Sed Abraliam, Mnquis, circumcisus est"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12527,
+     "words": "[Translated by the Rev. S."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The Latin is Oehler's edition of Tertullian, tome II, in an uncorrected scan where the notes on variant readings are mixed in with the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Quinti Septimii Florentis Tertulliani quae supersunt omnia, Tomus II"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "This scan lacks the opening. Page 690 repeats Against Praxeas, and after 693 the pages jump to 704, already inside chapter 2. The held English translation supplies chapter 1.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48910,
+     "words": "690 QUIIfTI 8EPTIM1I FLOREIfTIS"
+    },
+    {
+     "line": 49093,
+     "words": "ADVERSUS PRAXEA5. 693"
+    },
+    {
+     "line": 49145,
+     "words": "704 QUINTI 8EPTINII FLORENTIS"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12531,
+     "words": "Occasion of Writing"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The English edition's annotator holds it was written while Tertullian was a Catholic, about A.D. 198, and reports 208 from Allix. Kaye's list agrees it is pre-Montanist; Neander's puts it among the Montanist works.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12514,
+     "words": "was written while our author was a Catholic"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12517,
+     "words": "following Baronius, will have it as late"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1092,
+     "words": "37. Adv. Judæos"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1104,
+     "words": "8. Adv. Judæos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "authorship",
+   "statement": "The translator Thelwall agrees with Neander that the treatise is spurious at least from the start of chapter 9. He finds the earlier half can still be taken as genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1204,
+     "words": "I confess I agree with Neander"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1206,
+     "words": "of c. 9, it is spurious"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1210,
+     "words": "recognize the earlier half"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The annotator reports Neander's view that another hand finished the work, taking matter from Against Marcion Book III, and says Bishop Kaye admits the facts Neander cites.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12517,
+     "words": "Neander thinks the work, after the quotation"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12520,
+     "words": "what is said on the same chapter of Isaiah in the Third Book"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12521,
+     "words": "Bp. Kaye admits the very striking"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The account of Jerusalem's ruin and the loss of grace runs closely parallel to a passage in Book III of Against Marcion, shown by shared Latin wording.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50996,
+     "words": "deatitit apud iilos dei gratia"
+    },
+    {
+     "line": 51008,
+     "words": "modium a Tiberio usque ad Vespasianum"
+    },
+    {
+     "line": 8160,
+     "words": "apud illos destitit dei gratia"
+    },
+    {
+     "line": 8168,
+     "words": "tempus medium a Tiberio usque ad Vetpi^"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Thelwall raises the objection that Jerome quotes the work as Tertullian's. He believes Jerome does so when expounding Daniel, and says the work's treatment of Daniel ends with chapter 8.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1206,
+     "words": "If it be urged that Jerome expressly"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1208,
+     "words": "believe, when he is expounding Daniel"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The closing chapters argue that Christ has already come. They distinguish a first coming in humility from a second in glory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50964,
+     "words": "ludaei necdum venisse"
+    },
+    {
+     "line": 51060,
+     "words": "mus Christi habitus a prophetis demonstratos totidem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "The last chapter speaks directly to opponents in error about Christ's coming, whom the writer identifies as Jews. The opening says the questions were set down for reading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51058,
+     "words": "abundantia erroris"
+    },
+    {
+     "line": 50965,
+     "words": "recognoscant ludaei exitum"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12540,
+     "words": "that the pen should determine"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the note heading the treatise (anf03 lines 12513-12528) and the opening of chapter 1"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God's law given before Moses, from Adam on",
+   "ref": "ch. 2",
+   "lines": [
+    49145,
+    49213
+   ],
+   "anchor": {
+    "line": 49151,
+    "words": "ante legem Moysi scriptam in tabulis lapideis"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Argues that an unwritten natural law preceded Moses, that Adam was made uncircumcised, and that Abel, Noah, Enoch and Melchizedek pleased God without the law of Moses.",
+   "limit": "A Christian argument against Jewish practice. The first part of chapter 2 is not in this scan."
+  },
+  {
+   "id": "p2",
+   "label": "Circumcision as a passing sign, not salvation",
+   "ref": "ch. 3",
+   "lines": [
+    49215,
+    49321
+   ],
+   "anchor": {
+    "line": 49215,
+    "words": "Sed Abraliam, Mnquis, circumcisus est"
+   },
+   "speaker": "The writer, answering objections he puts in a Jewish opponent's mouth",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Answers the objections from Abraham and from Moses' son: circumcision was given as a sign to mark Israel, not to save.",
+   "limit": "The objections are voiced by the writer. It reads Jerusalem's ban on Jews as deserved, a polemical judgment."
+  },
+  {
+   "id": "p3",
+   "label": "The new law turns swords into ploughs",
+   "ref": "ch. 3",
+   "lines": [
+    49339,
+    49403
+   ],
+   "anchor": {
+    "line": 49355,
+    "words": "obliterata veteri iege"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C9.S4",
+    "C11.S1"
+   ],
+   "establishes": "Reads Isaiah's swords and ploughshares as fulfilled in Christians, whose new law turns old vengeance and war into peaceful work.",
+   "limit": "One writer's reading of prophecy, made to show the old law has ended. It gives no ruling on serving as a soldier."
+  },
+  {
+   "id": "p4",
+   "label": "The sabbath was temporary; keep sabbath always",
+   "ref": "ch. 4",
+   "lines": [
+    49423,
+    49514
+   ],
+   "anchor": {
+    "line": 49437,
+    "words": "Unde nos intellegimus"
+   },
+   "speaker": "The writer, citing what the Jews say",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Holds that Christians should rest from servile work at all times, not only each seventh day, and that the weekly sabbath was temporary.",
+   "limit": "A Christian case against Jewish observance. It does not describe what Christians did on any day of the week."
+  },
+  {
+   "id": "p5",
+   "label": "The wood of Elisha and Isaac as the cross",
+   "ref": "ch. 13",
+   "lines": [
+    50916,
+    50956
+   ],
+   "anchor": {
+    "line": 50916,
+    "words": "Adbuc ^buius ligni sacramentum"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C5.S2c",
+    "C1.S3"
+   ],
+   "establishes": "Reads the wood by which Elisha raised a sunken iron as Christ's cross, freeing people from error in baptism, and the wood Isaac carried as a figure of Christ carrying his cross.",
+   "limit": "Figural reading by one writer. It falls in the part of the treatise whose authorship is disputed."
+  },
+  {
+   "id": "p6",
+   "label": "Jerusalem's ruin blamed on rejecting Christ",
+   "ref": "ch. 13",
+   "lines": [
+    50993,
+    51056
+   ],
+   "anchor": {
+    "line": 51023,
+    "words": "Haec igitur cum i)ati"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Says Israel's loss of grace, land and city followed from not knowing Christ, and uses the dispersion as proof that Christ has come.",
+   "limit": "Hostile polemic about Jews from a Christian side, in the disputed later chapters. Not evidence of Jewish belief."
+  },
+  {
+   "id": "p7",
+   "label": "Two comings of Christ, one lowly, one glorious",
+   "ref": "ch. 14",
+   "lines": [
+    51058,
+    51222
+   ],
+   "anchor": {
+    "line": 51058,
+    "words": "Dtscite nunc ex 'abundantia erroris Testri ducatum"
+   },
+   "speaker": "The treatise's writer, addressing Jewish opponents",
+   "questions": [
+    "C5.S2c",
+    "C11.S1"
+   ],
+   "establishes": "Explains that the prophets foretold a lowly coming and a later glorious one, and reads Joshua the priest and the two goats this way.",
+   "limit": "The writer's answer to Jewish objections, using prophecy. It falls in the disputed later chapters."
+  }
+ ]
+}

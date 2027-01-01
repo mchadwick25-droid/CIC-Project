@@ -1,0 +1,378 @@
+{
+ "schema_version": 1,
+ "work_key": "patrologia-orientalis-tomus16-synaxaire-arabe-jaco/le-synaxaire-arm-nien-de-ter-isra-l-iv-mois-de-tr-bayan-fren",
+ "file": "patrologia-orientalis-tomus16_synaxaire-arabe-jacobite-barmahat-bachons-synaxaire-armenien-tre-fra_graffin-nau1922.txt",
+ "title": "Armenian church calendar of saints (Synaxarion of Ter Israel), month of Tre (French translation)",
+ "row_ids": [
+  "patrologia-orientalis-tomus16_synaxaire-arabe-jacobite-barmahat-bachons-synaxaire-armenien-tre-fra_graffin-nau1922--synaxaire-armenien-de-ter-israel-vi28",
+  "patrologia-orientalis-tomus16_synaxaire-arabe-jacobite-barmahat-bachons-synaxaire-armenien-tre-fra_graffin-nau1922--synaxaire-armenien-de-ter-israel-mois-de-tre-french"
+ ],
+ "work_lines": [
+  93,
+  10398
+ ],
+ "in_brief": "Saints' lives read day by day in Armenian churches, for the month of Tre (9 November to 8 December), in Bayan's French. He holds that Ter Israel compiled the calendar in the thirteenth century; some passages come from the 1834 printing. It is later church memory, not eyewitness record.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a synaxarion: short saints' lives and commemorations set out day by day, here for the Armenian month of Tre, from 9 November to 8 December.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "LE SYNAXAmE ARMENIEN"
+    },
+    {
+     "line": 181,
+     "words": "1\" DE TRE, 9 Novembre."
+    },
+    {
+     "line": 10142,
+     "words": "30 TRE, 8 Decembre."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "An 1834 preface, translated by Bayan, says Ter Israel, a learned man of the early thirteenth century, shortened and arranged saints' lives, martyr histories and homilies day by day.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17476,
+     "words": "Apres lui, Ter Israel"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17478,
+     "words": "fit un abrege des vies des saints"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bayan, writing in 1909, says the synaxarion was compiled in the thirteenth century.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17597,
+     "words": "compile au xme siecle directement"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "It draws on a larger collection, the Tcharentir, which Bayan thinks probably from the eleventh century. The 1834 preface adds that Ter Israel included extracts from the Bible and old traditions.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17597,
+     "words": "directement sur les Tcharentirs qui sont"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17476,
+     "words": "Apres lui, Ter Israel"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17478,
+     "words": "fit un abrege des vies des saints"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "This part rests on a Paris manuscript, A, compared with the Constantinople printed edition of 1834, B. The catalogue Bayan quotes says manuscript A was copied in 1316 in Crimea.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "A = Bibliothique Nationale, Fonds"
+    },
+    {
+     "line": 124,
+     "words": "B = Edition de Constanlinople"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17427,
+     "words": "le menologe a ete copie en 765"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Bayan says he adds variants and other versions from the 1834 printing, B. Passages here opened with a bracket marked B, such as the first finding of Saint Gregory's relics, appear to be such additions.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3512,
+     "words": "Premiere invention des restes de saint Gregoire"
+    },
+    {
+     "line": 124,
+     "words": "B = Edition de Constanlinople"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17414,
+     "words": "ajoutons les variantes et les autres redactions"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The 1834 preface says the Armenian churches had a custom of reading the synaxarion before vespers, while the faithful gathered for the service.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17518,
+     "words": "il etait de coutume de donner dans les eglises"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17519,
+     "words": "vepres, lecture du synaxaire"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Its hearers, on that account, were worshippers in Armenian churches. The text itself asks for the saint's prayers on behalf of the children of the Armenian church.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17519,
+     "words": "en attendant la convocation des fideles"
+    },
+    {
+     "line": 3750,
+     "words": "nous les enfants do reglise"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It honors Saint Gregory as the Armenians' illuminator, calls Arius a heretic, and honors as saints monks who died for the image of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3749,
+     "words": "notre pere saint et notre illuminateur"
+    },
+    {
+     "line": 3639,
+     "words": "concile de Nicee contre Arius"
+    },
+    {
+     "line": 7787,
+     "words": "moururent au milieu de grandes tortures pour rimage"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is Armenian. In the held file only Bayan's French translation can be read; the Armenian text is scanned as unusable characters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "LE SYNAXAmE ARMENIEN"
+    },
+    {
+     "line": 6,
+     "words": "Arabic and Armenian originals are not usable from this OCR"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "G. Bayan edited and translated this part; it is in Patrologia Orientalis 16, printed in Paris in 1922.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "PUBLIE ET TRADUIT"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1922"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The lives of early figures are later church memory, set down and copied centuries afterwards. They show how Armenians remembered these people, not eyewitness reports.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17597,
+     "words": "compile au xme siecle directement"
+    },
+    {
+     "line": 3706,
+     "words": "Saint Gregoire, ainsi que tout le monde"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The 1834 editors say they completed the book with chosen lives of saints and events of Armenia later than its author. So matter found only in B may be later than Ter Israel.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17575,
+     "words": "posterieurs a 1'epoque"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17576,
+     "words": "dont nous avons fait un choix pour completer 1'ouvrage"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The 1834 preface says a fifteenth-century reworking added doubtful legends, and that this altered text was printed twice and read in churches until the 1834 edition returned to Ter Israel's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17501,
+     "words": "choix, des legendes douteuses"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17507,
+     "words": "Ce texte altere du synaxaire de Khlatetsi"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17567,
+     "words": "du synaxaire de Khlatetsi, defectueux"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages and source note, lines 93-130, and Bayan's preface in the Navasard fascicle of Patrologia Orientalis 5, lines 17375-17600"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Stephen defends images before the emperor",
+   "ref": "21 Tre (29 November)",
+   "lines": [
+    7496,
+    7785
+   ],
+   "anchor": {
+    "line": 7716,
+    "words": "ordre des saints peres de nous prosterner"
+   },
+   "speaker": "The compiler's narrative; the speech is the monk Stephen's to the emperor",
+   "questions": [
+    "C2.S8",
+    "C6.S7"
+   ],
+   "establishes": "Stephen rejects the council the emperor called against images and argues that honouring an image of the incarnate Christ passes to the one pictured; he is killed.",
+   "limit": "A saint's life told from the image-venerating side; the dialogue is not a court record, and the emperor's words are as his opponents tell them."
+  },
+  {
+   "id": "p2",
+   "label": "Asking Saint Gregory to pray for us",
+   "ref": "10 Tre (18 November), Gregory",
+   "lines": [
+    3702,
+    3752
+   ],
+   "anchor": {
+    "line": 3749,
+    "words": "notre pere saint et notre illuminateur"
+   },
+   "speaker": "The compiler or later editor, addressing Gregory",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "The feast ends by asking Gregory, their illuminator, to remember the children of the Armenian church before Christ, so that Christ may grant them salvation.",
+   "limit": "It falls in a section opened with the mark B, so it seems to come from the 1834 edition. It shows liturgical practice, not a defence of it."
+  },
+  {
+   "id": "p3",
+   "label": "Catholicos Nerses: care for the sick, rebuking kings",
+   "ref": "11 Tre (19 November)",
+   "lines": [
+    3754,
+    3920
+   ],
+   "anchor": {
+    "line": 3796,
+    "words": "construisit dans les villes, les villages"
+   },
+   "speaker": "The compiler's narrative",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Nerses is remembered for building shelters and hospices with income for the lame, blind and lepers, forbidding marriage of near kin and rebuking kings' crimes.",
+   "limit": "A saint's life written long after, with miracles; its account of what he founded and of the kings is church memory."
+  },
+  {
+   "id": "p4",
+   "label": "Abraham and Khoren, Armenian confessors in Persia",
+   "ref": "30 Tre (8 December)",
+   "lines": [
+    10144,
+    10205
+   ],
+   "anchor": {
+    "line": 10146,
+    "words": "Denchapouh, sur Tordrc de"
+   },
+   "speaker": "The compiler's narrative",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "A Persian official tells Abraham and Khoren to deny Christ. They refuse, are beaten, lose their ears and are sent to work royal land; later they bring alms to jailed Armenian nobles.",
+   "limit": "Church memory of a few men within a persecution, not a measure of it. A second telling follows later, in a bracketed section marked B."
+  }
+ ]
+}

@@ -1,0 +1,426 @@
+{
+ "schema_version": 1,
+ "work_key": "baldaeus-naauwkeurige-beschryvinge-van-malabar-en/baldaeus-naauwkeurige-beschryvinge-ceylon-with-the-churches",
+ "file": "baldaeus_naauwkeurige-beschryvinge-van-malabar-en-choromandel-en-ceylon-nld_1672.txt",
+ "title": "Baldaeus on Ceylon, with the churches of Jaffna (Dutch, 1672)",
+ "row_ids": [
+  "baldaeus_naauwkeurige-beschryvinge-van-malabar-en-choromandel-en-ceylon-nld_1672--baldaeus-beschryvinge-ceylon-and-the-jaffna-churches"
+ ],
+ "work_lines": [
+  30640,
+  62806
+ ],
+ "in_brief": "The Ceylon part of a Dutch Reformed minister's 1672 book, describing the island, its wars and the churches and schools of Jaffna where he served. He claims to write as an eyewitness, was a party to the mission, and openly opposes Hindu and Catholic practice. A Portuguese siege narrative closes it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Philippus Baldaeus; a portrait inscription says he spent one year at Galle and eight in the kingdom of Jaffna, and was then at Geervliet, aged 38.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 568,
+     "words": "PHILIP PUS BALD"
+    },
+    {
+     "line": 574,
+     "words": "8 Annos,Iam in Geervliet"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Baldaeus signs his dedication at Geervliet on 15 August 1671; the title page gives 1672, and the printing privilege is dated March 1669.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "Geervliet den 15 Au"
+    },
+    {
+     "line": 137,
+     "words": "den xviij Marty in't Jaar"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1672"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The book is dedicated to Cornelis de Witt and addressed in its preface to the Christian reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "Cornelis de Wit,"
+    },
+    {
+     "line": 377,
+     "words": "Chriftelijke Lezer, heb ik de Landen der"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface says he publishes so that others may have a trodden road to go further, and prays that the salvation of those he calls heathen may be furthered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 381,
+     "words": "zoo zuilen anderen een gebaanden"
+    },
+    {
+     "line": 412,
+     "words": "zulken oogh wit mach gelezen werden"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "This part is a description of the island in chapters, mixing geography, wars, peoples and customs with a church-by-church account of Jaffna and its schools.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30648,
+     "words": "Ceylon 3 Zijne gelegentheyd"
+    },
+    {
+     "line": 54673,
+     "words": "Provintie in Jafnapatan , en Kerken daar onder"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He claims to speak as eye and ear witness, having lived in many of these places, travelled through them and accompanied major sieges and campaigns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 403,
+     "words": "oogh- en oor-getuyge van de voornoemde"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a minister of the Dutch Reformed church there, opposing what he calls idolatry and popish errors, with help from the Dutch commander.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "Dienaar des Godlijken Woords"
+    },
+    {
+     "line": 54557,
+     "words": "roeyen van deze Afgoderye"
+    },
+    {
+     "line": 54401,
+     "words": "Paapfche dwalingen van het"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in Dutch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: nld"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "An English translation printed by the Churchills in 1703 is held separately; its title says it was translated from the High Dutch of 1672.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "baldaeus_true-and-exact-description-of-malabar-and-coromandel-and-ceylon_churchill1703.txt",
+     "line": 1,
+     "words": "translated from the High-Dutch printed at Amsterdam, 1672"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is uncorrected scan text of the Amsterdam 1672 printing: long s reads as f, side notes are mixed into lines, and figures can be damaged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "legible Dutch with the long s read as f"
+    },
+    {
+     "line": 8,
+     "words": "side notes are mixed into the lines"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The preface hopes others will go further in the footsteps of Abraham Rogerius and himself among those he calls heathen. It says he searched many writings on religion, and also had day registers and maps.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 323,
+     "words": "zien dat' anderen na de voet van"
+    },
+    {
+     "line": 399,
+     "words": "gillers der voor-gevallene zaken"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The closing account of the siege of Colombo is a Portuguese narrative by the besieged, which Baldaeus says he had translated word for word after his own Ceylon text was printed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59160,
+     "words": "verhaal der Belegering van"
+    },
+    {
+     "line": 59186,
+     "words": "van woorde tot woorde verduy"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Baldaeus prints a letter from Joan Maetsuycker at Batavia praising the Jaffna churches and announcing more ministers. The 1703 English dates it 1662; the Dutch scan reads two ways.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 55644,
+     "words": "Oorts is het mygeen kleyne vreugt"
+    },
+    {
+     "line": 55639,
+     "words": "fchreven uyt Batavia"
+    },
+    {
+     "file": "baldaeus_true-and-exact-description-of-malabar-and-coromandel-and-ceylon_churchill1703.txt",
+     "line": 45446,
+     "words": "Sept. 18. 1662."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "His counts of Christians, baptisms and schoolchildren come from a participant's own report and the church rolls; read scanned digits against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 55397,
+     "words": "keurigh overzien van alle de Rollen"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Attendance figures do not count communicants. At Telipole he had often had 2,000 hearers, while the communicants, fifteen in April 1661, had grown to some thirty when he left.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54086,
+     "words": "des zelfden Jaars met"
+    },
+    {
+     "line": 54100,
+     "words": "menigmaal een getal van"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "He says the Brahmins of Jaffna bear the name of Christians and speak well of the Ten Commandments and the faith, yet keep to their old ways of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55938,
+     "words": "Hoewel zy Chriftenen zijn"
+    },
+    {
+     "line": 56015,
+     "words": "Hoewel deze Lieden de Name"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Suppressing Hindu practice, and mixed marriages",
+   "ref": "Part 2, Jaffna churches",
+   "lines": [
+    54475,
+    54668
+   ],
+   "anchor": {
+    "line": 54550,
+    "words": "Ik moet bekennen , dat den Heer"
+   },
+   "speaker": "Baldaeus",
+   "questions": [
+    "C9.S5",
+    "C8.S4",
+    "C8.S7"
+   ],
+   "establishes": "He says the commander helped him root out idolatry, warns against allowing incoming Hindu painters cremation and ceremonies, doubts that death is a right penalty for mixed unions, and describes pupils teaching pupils.",
+   "limit": "One minister's account of his own district, written by a party to the suppression; it does not give the Hindu or Muslim side."
+  },
+  {
+   "id": "p2",
+   "label": "Village churches, schools and a baptised Brahmin",
+   "ref": "Part 2, Jaffna churches",
+   "lines": [
+    54233,
+    54443
+   ],
+   "anchor": {
+    "line": 54279,
+    "words": "Daar woont een geleerden Bramine"
+   },
+   "speaker": "Baldaeus",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He tells of a learned Brahmin he baptised who put Jesus' life into verse, and of schoolchildren able to argue against purgatory, Mass and indulgences.",
+   "limit": "The minister's report of his own converts and pupils; he himself says one old Brahmin's knowledge seemed more head than faith."
+  },
+  {
+   "id": "p3",
+   "label": "Sunday worship and teaching in Tamil",
+   "ref": "Part 2, Jaffna churches",
+   "lines": [
+    55488,
+    55638
+   ],
+   "anchor": {
+    "line": 55490,
+    "words": "Malabaarze groote Letters op"
+   },
+   "speaker": "Baldaeus",
+   "questions": [
+    "C7.S4",
+    "C5.S6a",
+    "C5.S6b"
+   ],
+   "establishes": "Commandments, Lord's Prayer and creed stood written up in Tamil; without the minister a schoolmaster read a sermon; teaching by word of mouth did most. He lists Matthew, catechisms, prayers and some psalms in Tamil.",
+   "limit": "How he says these churches were ordered under him, with a complaint that critics rate Catholic labours above Protestant ones."
+  },
+  {
+   "id": "p4",
+   "label": "The Governor-General on reading and the cost of mission",
+   "ref": "Part 2, Maetsuycker's letter",
+   "lines": [
+    55636,
+    55698
+   ],
+   "anchor": {
+    "line": 55666,
+    "words": "het lezen ende fchrijven voor dat"
+   },
+   "speaker": "Joan Maetsuycker, in a letter Baldaeus prints",
+   "questions": [
+    "C5.S6a"
+   ],
+   "establishes": "He reports many books needed and often neglected, and thinks basic religious instruction matters more than reading, which would spread Christianity slowly and cost the Company much.",
+   "limit": "An official's view in a friendly letter, not Baldaeus's own; it shows one opinion about literacy, not what schools then did."
+  },
+  {
+   "id": "p5",
+   "label": "A dispute about souls passing into new bodies",
+   "ref": "Part 2, chapter XLVI",
+   "lines": [
+    56055,
+    56221
+   ],
+   "anchor": {
+    "line": 56113,
+    "words": "Mach mygedenken,dat eens een"
+   },
+   "speaker": "Baldaeus, reporting his opponents' argument and his reply",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "They argue that a child born disabled must carry a soul that sinned before; he answers from John 9 and says God does not always send suffering because of sin.",
+   "limit": "Their case is told only through him. He says the belief will not easily be driven even from the Christians there."
+  },
+  {
+   "id": "p6",
+   "label": "Child betrothals and parents' consent",
+   "ref": "Part 2, chapter XLVII",
+   "lines": [
+    56626,
+    56843
+   ],
+   "anchor": {
+    "line": 56629,
+    "words": "Trouw - beloften te"
+   },
+   "speaker": "Baldaeus",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He refused to let girls of eight or nine make marriage promises before him, fearing later aversion and unfaithfulness, and praises the rule requiring both parents' consent.",
+   "limit": "His own practice and judgement, with general remarks on local custom that are an outsider's."
+  },
+  {
+   "id": "p7",
+   "label": "In whose name was Christ baptised?",
+   "ref": "Part 2, Jaffna churches (Telipole)",
+   "lines": [
+    54133,
+    54177
+   ],
+   "anchor": {
+    "line": 54134,
+    "words": "derlijke Vrage voor van een Indiaan"
+   },
+   "speaker": "Baldaeus, reporting a question from Michael Fonseca and the answer given",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Fonseca objects that Christ, if baptised in the name of Father, Son and Spirit, was baptised in his own. The answer: he was baptised as mediator; the Father is first, but none is greater.",
+   "limit": "The minister's own report of the exchange, including his statement that the questioner was satisfied."
+  }
+ ]
+}

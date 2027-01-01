@@ -1,0 +1,10 @@
+{"file":"rabbath_documents-inedits-histoire-du-christianisme-en-orient-t2-fra-ita-lat_picard1910.txt","sha256":"c5a09e50ff8ba32b6ca179ea548e6bde959ebffb11f18e527541c05e609fde71","extractor":"1.0","language":["fra","ita","lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":255741,"covered":0.676,"families":{"chapter-fra":{"n":6,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":3030,"ok":true}},"contents_lines":[[1274,19526],[4500,5278],[5357,5383],[8914,9029],[10881,11913],[12054,14126],[12752,12767],[14215,14532],[14589,15012],[15113,15247],[15281,15330],[15342,15485],[16016,16094],[18725,18962],[18832,18847],[26496,26519],[29224,29271],[29285,29314],[29320,29382],[29456,29603]]},"sections":[
+["preface",1,"PRÉFACE",73,9103,75278,5,"429a1bc4d310"],
+["chapter-fra1",1,"Chapitre premier",9105,9355,2428,0,"ffab266fd1c2"],
+["chapter-fra2",1,"Chapitre II / De quelques raretés et coutumes du pays:",9358,9687,3188,0,"dfb3f738c463"],
+["chapter-fra3",1,"Chapitre III / Des fruits êe la Mission de Notre-Dame (TAlep :",9690,10066,3439,0,"2fce8e5cf4c4"],
+["chapter-fra4",1,"Chapitre IV / Les fruits de la mission de S^ Ignace de Seyde,",10068,10380,3030,0,"ed5bcc1bd3ee"],
+["chapter-fra5",1,"Chapitre V.",10382,10534,1413,0,"6d043204e22b"],
+["chapter-fra6",1,"Chapitre VI. / Exemples de vertus signalées.",10536,30931,159478,4,"f82cc0320a30"],
+["contents",1,"TABLE DES MATIÈRES",30934,33042,7439,1,"8d8db61d1ac6"]
+]}

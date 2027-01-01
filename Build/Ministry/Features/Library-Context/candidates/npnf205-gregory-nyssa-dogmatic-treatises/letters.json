@@ -1,0 +1,473 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf205-gregory-nyssa-dogmatic-treatises/letters",
+ "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+ "title": "Letters of Gregory of Nyssa (the selection in this volume)",
+ "row_ids": [
+  "npnf205_gregory-nyssa-dogmatic-treatises--letters"
+ ],
+ "work_lines": [
+  46857,
+  48917
+ ],
+ "in_brief": "Eighteen letters given as Gregory of Nyssa's: festival and friendly greetings, requests for help, a journey home, a country house, plans for a martyrs' chapel, advice on choosing a bishop, and his own defence in quarrels over faith and standing. They come from different times, and several can be dated only roughly.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints these eighteen letters as Gregory of Nyssa's; its notes speak of him as their writer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46857,
+     "words": "VI.--Letters."
+    },
+    {
+     "line": 47069,
+     "words": "Gregory followed Basil's example, being assured"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Recipients differ letter by letter, among them Eusebius, the city of Sebasteia, Ablabius, the church at Nicomedia, three women and Flavian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46864,
+     "words": "Letter I.--To Eusebius"
+    },
+    {
+     "line": 46985,
+     "words": "Letter II.--To the City of Sebasteia"
+    },
+    {
+     "line": 47102,
+     "words": "Letter III.--To Ablabius"
+    },
+    {
+     "line": 47683,
+     "words": "Letter XIII.--To the Church at Nicomedia"
+    },
+    {
+     "line": 48307,
+     "words": "Letter XVII.--To Eustathia, Ambrosia, and Basilissa"
+    },
+    {
+     "line": 48619,
+     "words": "Letter XVIII.--To Flavian"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "They range widely: a festival gift, a defence of belief, a journey home, a testimonial, an estate described, advice on electing a bishop, building instructions and a complaint about an insult.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46881,
+     "words": "is the letter itself, in which there is"
+    },
+    {
+     "line": 47008,
+     "words": "with our own lips a profession of our faith"
+    },
+    {
+     "line": 47104,
+     "words": "The Lord, as was meet and right, brought us safe through"
+    },
+    {
+     "line": 47222,
+     "words": "Letter V.--A Testimonial."
+    },
+    {
+     "line": 47749,
+     "words": "glorify God. To this end it is well, I think, to look out for high"
+    },
+    {
+     "line": 48055,
+     "words": "I write you this letter from the sacred Vanota"
+    },
+    {
+     "line": 48189,
+     "words": "endeavour to explain the whole structure by a verbal description. The"
+    },
+    {
+     "line": 48834,
+     "words": "What licence, then, has he to put an insult upon us"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The letters come from different times. The volume's table, based on Heyns and Rupp, runs from 360 (Letters X, XI, XV) to 393 (to Flavian); its introduction puts Letter XV long after his monastery years.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 387,
+     "words": "(Based on Heyns and Rupp.)"
+    },
+    {
+     "line": 391,
+     "words": "360. Letters x. xi. xv."
+    },
+    {
+     "line": 439,
+     "words": "393. Letter to Flavian."
+    },
+    {
+     "line": 667,
+     "words": "from the Letter to Adelphus, written long afterwards"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Letter XIII's date is disputed. The volume's table puts it in 386; Zacagni and Page link its dispute to one placed in 400 or 401, when the editor has no evidence that Gregory still lived.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 47868,
+     "words": "is uncertain; Zacagni and Page think that the dispute here"
+    },
+    {
+     "line": 47871,
+     "words": "evidence that Gregory's life was prolonged so far."
+    },
+    {
+     "line": 435,
+     "words": "386. Letter xiii."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Letter II follows an earlier written defence against charges of opposing Nicaea and receiving Marcellus's followers without proper inquiry. Like-minded brethren had then asked the writer for a separate profession of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46992,
+     "words": "they say that the charges which are being circulated"
+    },
+    {
+     "line": 46996,
+     "words": "under the name of Marcellus."
+    },
+    {
+     "line": 46998,
+     "words": "in another letter we made a sufficient defence against the"
+    },
+    {
+     "line": 47007,
+     "words": "the brethren who are of one mind with us begged us to make separately"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The quarrel letters give the writer's own side. Letter XVIII is his account of a visit to Helladius, who, he says, slighted him and claimed to have suffered many injuries from him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48636,
+     "words": "I will briefly detail to you the whole tragic story."
+    },
+    {
+     "line": 48769,
+     "words": "owing to many injuries done him"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "In Letter X the writer calls Basil the addressee's disciple but his own \"father and teacher\". The editor thinks the addressee was probably the pagan orator Libanius, whose name one manuscript gives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47490,
+     "words": "Basil, who was your disciple, but my"
+    },
+    {
+     "line": 47513,
+     "words": "Socrates, H. E. iv. 26: it was probably Libanius; rather than"
+    },
+    {
+     "line": 47517,
+     "words": "pagan. The Cod. Medic. has Libanius' name as a title to both Letters."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Letter XII sends the writer's reply to Eunomius to a reader, and blames its delay on a lack of people to copy it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47613,
+     "words": "though my reply to the heresy (of Eunomius)"
+    },
+    {
+     "line": 47614,
+     "words": "was no one to transcribe it."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor says the first fourteen letters were edited once, by Zacagni in 1698 from a Vatican manuscript; a better Medicean manuscript also has them, which Zacagni did not see.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46942,
+     "words": "The first fourteen of these Letters have been once edited; i.e."
+    },
+    {
+     "line": 46946,
+     "words": "Zacagni did not see the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The text is broken in places. Letter XIII has a gap marked as unintelligible, and a translator's note calls a passage in Letter XIV very corrupt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47741,
+     "words": "[What follows is unintelligible, and something has probably been lost.]"
+    },
+    {
+     "line": 48023,
+     "words": "This passage is very corrupt, and I have put the best sense I"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The editor's note says Harman Chaloner Ogle, who died in 1887, translated these letters, speaking of the first fourteen; his own notes are initialled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46949,
+     "words": "Harman Chaloner Ogle, Fellow of Magdalen College, Oxford (Ireland"
+    },
+    {
+     "line": 46953,
+     "words": "notes added by him are signed with his initials."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The translator's and editor's notes discuss the Greek wording behind the English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48026,
+     "words": "prologizontas. But prolochizontas would suit the context better;"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor says Caraccioli printed the letters to Adelphius and Amphilochius from the Medicean manuscript in 1731, and that Letter XVII was published at Paris in 1606.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2590,
+     "words": "For the Letter to Adelphius, and that (on Church Architecture) to"
+    },
+    {
+     "line": 48519,
+     "words": "This Letter was published, Paris 1606, by R. Stephens"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "On the quarrel with Helladius, the volume's introduction says the account comes entirely from Gregory himself and Gregory Nazianzen, and that there were possibly faults on both sides.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 886,
+     "words": "The connexion led to a misunderstanding. As to the"
+    },
+    {
+     "line": 889,
+     "words": "from his great namesake. Possibly there were faults on both sides."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the midwinter feast and Easter fall when they do",
+   "ref": "Letter I, to Eusebius",
+   "lines": [
+    46866,
+    46939
+   ],
+   "anchor": {
+    "line": 46866,
+    "words": "When the length of the day begins to expand in winter-time"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Reads the season of each feast as a sign. Christ appears in flesh when the nights begin to shorten; at Easter's equal days and full moon, the life of light is to prevail.",
+   "limit": "One writer's symbolic reading of the calendar, not a history of how the dates were fixed. A translator's note calls the bracketed words about the night of evil corrupt, with lines probably lost."
+  },
+  {
+   "id": "p2",
+   "label": "A confession of the Trinity tied to baptism",
+   "ref": "Letter II, to the city of Sebasteia",
+   "lines": [
+    46997,
+    47058
+   ],
+   "anchor": {
+    "line": 47009,
+    "words": "with full conviction"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C2.S3",
+    "C4.S5"
+   ],
+   "establishes": "States faith in Father, Son and Spirit from the baptismal command, anathematises talk of three Gods and Arian teaching, and counts those who agree as one with him.",
+   "limit": "One bishop's profession of faith, made at the request of like-minded brethren after he had already answered charges against him in another letter."
+  },
+  {
+   "id": "p3",
+   "label": "A welcome home",
+   "ref": "Letter III, to Ablabius",
+   "lines": [
+    47102,
+    47150
+   ],
+   "anchor": {
+    "line": 47104,
+    "words": "The Lord, as was meet and right, brought us safe through"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Describes travel by mule carriage between heavy showers, crowds from riverside villages, and a choir of virgins with wax torches filing into the church.",
+   "limit": "One journey and one town's welcome, told by the person welcomed."
+  },
+  {
+   "id": "p4",
+   "label": "How to choose a bishop",
+   "ref": "Letter XIII, to the church at Nicomedia",
+   "lines": [
+    47683,
+    47862
+   ],
+   "anchor": {
+    "line": 47685,
+    "words": "May the Father of mercies and the God of all comfort"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Urges a divided church to choose its president for spiritual character and skill, not birth or wealth, pointing to apostles who were poor working people.",
+   "limit": "Advice to one church at one election; part of the letter is broken. It shows an ideal, not how elections usually went."
+  },
+  {
+   "id": "p5",
+   "label": "Building a martyrs' chapel",
+   "ref": "Letter XVI, to Amphilochius",
+   "lines": [
+    48176,
+    48279
+   ],
+   "anchor": {
+    "line": 48178,
+    "words": "I am well persuaded that by God's grace the business of the Church of"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C7.S4",
+    "C10.S6"
+   ],
+   "establishes": "Asks for masons and describes a cross-shaped chapel with an octagon at its centre. He discusses workmen's pay, scarce timber and his own poverty.",
+   "limit": "A practical request about one building, partly in jest; it does not say how churches were funded generally."
+  },
+  {
+   "id": "p6",
+   "label": "Sacred places and a divided church",
+   "ref": "Letter XVII, to Eustathia, Ambrosia and Basilissa",
+   "lines": [
+    48307,
+    48516
+   ],
+   "anchor": {
+    "line": 48312,
+    "words": "The meeting with the good and the beloved"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C11.S1",
+    "C6.S8"
+   ],
+   "establishes": "After visiting the holy places, grieves at rival altars and defends his teaching on Christ. He calls all who share humanity neighbours, yet calls hatred of God's enemies lawful, naming Jews, idolaters and Arians.",
+   "limit": "Sharp controversial writing by one bishop; its words about Jews and opponents are his own polemic.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p7",
+   "label": "A bishop insulted by a bishop",
+   "ref": "Letter XVIII, to Flavian",
+   "lines": [
+    48619,
+    48845
+   ],
+   "anchor": {
+    "line": 48621,
+    "words": "Things with us, O man of God, are not in a good way"
+   },
+   "speaker": "Gregory, as the volume attributes it",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Recounts being left waiting, met with silence and sent off without a meal by Helladius. He argues that their rank is equal and that no canon could sanction such an insult.",
+   "limit": "One party's account of a quarrel, written to win support; Helladius's side is given only as the writer reports it."
+  }
+ ]
+}

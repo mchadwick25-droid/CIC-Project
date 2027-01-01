@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "penn-account-of-travails-in-holland-and-germany-16/an-account-of-w-penn-s-travails-in-holland-and-germany-1677",
+ "file": "penn_account-of-travails-in-holland-and-germany_1694.txt",
+ "title": "William Penn's journal of his travels in Holland and Germany in 1677",
+ "row_ids": [
+  "penn_account-of-travails-in-holland-and-germany_1694--an-account-of-w-penn-s-travails-in-holland-and-germany-1677-2",
+  "penn_account-of-travails-in-holland-and-germany_1694--an-account-of-w-penn-s-travails-in-holland-and-germany-1677"
+ ],
+ "work_lines": [
+  37,
+  9904
+ ],
+ "in_brief": "Penn's journal of a Quaker preaching journey through Holland and Germany in 1677, printed in 1694, with letters inserted. It records meetings, Friends' rules agreed at Amsterdam, and visits to Princess Elizabeth and the followers of de Labadie. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A travel journal that also carries letters and epistles Penn wrote to various people and groups during the journey.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "Containing alfo Divers Letters and"
+    },
+    {
+     "line": 66,
+     "words": "THis Enfuing Journal of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "William Penn wrote it in the first person. The preface to the reader and the closing farewell carry his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "THis Enfuing Journal of"
+    },
+    {
+     "line": 271,
+     "words": "the Beft Things,"
+    },
+    {
+     "line": 9480,
+     "words": "William Perm."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The journey was made in 1677, and this printing is dated 1694. A further epistle at the end is dated 1678.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "Anno MDCLXXVII."
+    },
+    {
+     "line": 56,
+     "words": "wsll-hm near shore Jitch, 1694."
+    },
+    {
+     "line": 9904,
+     "words": "Month, 1678."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Penn says the journal lay unpublished until a copy turned up among a late countess's papers, and a frequenter of that family urged him to allow printing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "SatisfaBionj as the"
+    },
+    {
+     "line": 74,
+     "words": "But a Copy that was found"
+    },
+    {
+     "line": 78,
+     "words": "Hands of a Terfon that"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Penn says he wrote it for himself, some relations and particular friends. He let it be published for the common good, hoping to help both ministers and those under their ministry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "written for my own and fome Relations"
+    },
+    {
+     "line": 93,
+     "words": "received a Vifpenfaiion of the fame"
+    },
+    {
+     "line": 96,
+     "words": "rpho are under the fame"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The journey was a religious mission. Penn writes that they visited Friends and held meetings because God had brought them to this country for that end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 423,
+     "words": "for that end God brought us into this"
+    },
+    {
+     "line": 45,
+     "words": "For the Service of the Gofpel"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is one Quaker traveller's account. He reads responses to the meetings as the Lord's power at work and reports the hearers' inward states.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 333,
+     "words": "BlelTed Earneft of his Love"
+    },
+    {
+     "line": 1547,
+     "words": "Meeting; that the Lord in a more"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Penn travelled with George Fox, George Keith, Robert Barclay and others, and the company later split onto different routes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 361,
+     "words": "over were G. Fox, G."
+    },
+    {
+     "line": 1936,
+     "words": "and my felf got ready to btgiri"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "At Herford he visited Elizabeth, Princess Palatine, and a countess staying with her. He had already written to them from England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1332,
+     "words": "This is the City where the Princd"
+    },
+    {
+     "line": 1710,
+     "words": "n Remembrance of a Promife I rnade"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "At Wiewart he visited the community that had followed Jean de Labadie, and heard testimony from the learned Anna Maria Schurman and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5761,
+     "words": "fion-houfe of the Family"
+    },
+    {
+     "line": 5815,
+     "words": "Shurmans Chamber, where"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The held edition prints the journal and letters in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "THis Enfuing Journal of"
+    },
+    {
+     "line": 7370,
+     "words": "OThai thou mayefl for ever"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "London printing sold by T. Sowle, 1694. The held text is uncorrected scan text: long s shows as f and many words are garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "printed and sold by T. Sowle"
+    },
+    {
+     "line": 7,
+     "words": "long s rendered as f by the OCR"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Testimonies of other people come through Penn's pen. After one he says these are only short hints of what was said.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5908,
+     "words": "hefe are but Ihort hints"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "A note in the journal says the story from 27 of the seventh month to 10 of the eighth is told in a following letter to the Countess.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7351,
+     "words": "The Narrative from the ^7th of"
+    },
+    {
+     "line": 7354,
+     "words": "inferred in the following Letter to"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Penn copies in the rules Friends agreed at Amsterdam, first at the general meeting and then, on marriage and other matters, at a more select meeting the next evening.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 504,
+     "words": "At the General Meeting of Friends"
+    },
+    {
+     "line": 750,
+     "words": "the Refolutions w^ere thefe following"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Penn had met de Labadie six years before and judged him unstable and a sect-master. He was not allowed to see de Labadie's people, though he says he believed well of some.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1385,
+     "words": "I was moved toVifit this Man"
+    },
+    {
+     "line": 1390,
+     "words": "unftablenefs of the"
+    },
+    {
+     "line": 1424,
+     "words": "I  believed  well  of  fome"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the language in which the letters to German and Dutch readers were first sent: preface, lines 64-275, and letters near lines 3296-3300 and 7360-7370"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "preface and journal openings, lines 56-500"
+  },
+  {
+   "field": "place",
+   "looked_in": "where Penn wrote up the journal: preface, lines 64-275"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rules agreed by Friends at Amsterdam",
+   "ref": "General meeting at Amsterdam and the smaller meeting next day",
+   "lines": [
+    504,
+    847
+   ],
+   "anchor": {
+    "line": 580,
+    "words": "order, though the Doftrine of Chrifl:"
+   },
+   "speaker": "Resolutions of two Friends' meetings, copied by Penn",
+   "questions": [
+    "C14.S7",
+    "C7.S7"
+   ],
+   "establishes": "Sets up meetings, steps for admonishing a member, how those who leave are regarded, marriage before Friends, book approval and open accounts.",
+   "limit": "Rules as agreed at two meetings on successive days in 1677; they show what was resolved, not how it was practised."
+  },
+  {
+   "id": "p2",
+   "label": "A plea to the King of Poland for Friends in Danzig",
+   "ref": "Letter written for Friends of Danzig",
+   "lines": [
+    869,
+    1249
+   ],
+   "anchor": {
+    "line": 918,
+    "words": "We da reverently believe that there"
+   },
+   "speaker": "Penn, writing in the name of Friends of Danzig",
+   "questions": [
+    "C4.S6",
+    "C9.S5",
+    "C5.S2a",
+    "C7.S4"
+   ],
+   "establishes": "States beliefs, including a light given to everyone and scripture understood by the Spirit; explains why Friends leave public worship and meet to wait upon God; argues that force cannot convert.",
+   "limit": "A petition shaped to win a ruler's protection, written by Penn for others. Scan errors are frequent."
+  },
+  {
+   "id": "p3",
+   "label": "Meetings at Princess Elizabeth's court",
+   "ref": "Herford, first visit",
+   "lines": [
+    1326,
+    1926
+   ],
+   "anchor": {
+    "line": 1547,
+    "words": "Meeting; that the Lord in a more"
+   },
+   "speaker": "Penn, narrating",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Describes meetings at court and among servants: silence, speaking, strong emotion, and the Princess unable to speak for her full heart.",
+   "limit": "Penn's account of how others were moved. The Princess's few words, and her satisfaction, reach us only through his report."
+  },
+  {
+   "id": "p4",
+   "label": "Frankfurt hearers and a noblewoman's saying",
+   "ref": "Frankfurt",
+   "lines": [
+    2065,
+    2158
+   ],
+   "anchor": {
+    "line": 2152,
+    "words": "faid (he ) it will never be well with"
+   },
+   "speaker": "Penn, with words he attributes to a young noblewoman",
+   "questions": [],
+   "establishes": "Lutherans and Calvinists attend meetings; two noblewomen respond, and one says it will not be well with them until persecution comes.",
+   "limit": "A short visit seen through the visitor's eyes. Her words are reported in English by Penn."
+  },
+  {
+   "id": "p5",
+   "label": "The Labadist household at Wiewart",
+   "ref": "Wiewart",
+   "lines": [
+    5743,
+    6324
+   ],
+   "anchor": {
+    "line": 5881,
+    "words": "Ivon having done, A. M, Shurman,"
+   },
+   "speaker": "Penn, reporting Ivon, Schurman, a Somerdyke sister and others, then speaking himself",
+   "questions": [
+    "C8.S1",
+    "C6.S9"
+   ],
+   "establishes": "Members tell why they left the common churches, including two women's accounts; Penn answers with his own story and urges them to wait on Christ's light.",
+   "limit": "The members' words are Penn's short report. He came with a message of his own for them."
+  },
+  {
+   "id": "p6",
+   "label": "A preaching ban on Friends at Kriegsheim",
+   "ref": "Kriegsheim",
+   "lines": [
+    3264,
+    3295
+   ],
+   "anchor": {
+    "line": 3269,
+    "words": "it feems the Infpeftor of the"
+   },
+   "speaker": "Penn, narrating",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "A Calvinist inspector ordered a local officer to stop preaching among Friends; the officer asked them to comply, and the meeting still went on quietly.",
+   "limit": "One local case. Penn's account of the officer's motive is his own judgment."
+  },
+  {
+   "id": "p7",
+   "label": "Why Friends do not take off the hat",
+   "ref": "Herford, meeting the Count of Donau",
+   "lines": [
+    7118,
+    7215
+   ],
+   "anchor": {
+    "line": 7171,
+    "words": "After this he fell to the Hatv"
+   },
+   "speaker": "Penn, reporting his talk with a count",
+   "questions": [],
+   "establishes": "Penn argues that hat honour is a custom of pride and not God's planting, and that refusing it marks separation from the world.",
+   "limit": "Penn's side of one conversation; the Count's replies are only briefly given."
+  }
+ ]
+}

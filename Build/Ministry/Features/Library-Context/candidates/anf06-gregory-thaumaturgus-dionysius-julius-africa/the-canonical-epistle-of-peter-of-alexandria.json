@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-canonical-epistle-of-peter-of-alexandria",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Peter of Alexandria's canons on those who lapsed in persecution",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-canonical-epistle-of-peter-of-alexandria"
+ ],
+ "work_lines": [
+  26588,
+  27729
+ ],
+ "in_brief": "Rulings headed with Peter, bishop of Alexandria, on how to receive Christians who failed in persecution. Penance varies with what each suffered. Later comments by Balsamon and Zonaras are printed with each canon.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The rules are headed as canons of Peter, archbishop of Alexandria, and the translator's introduction says Peter wrote them about those who had lapsed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26599,
+     "words": "The Canons of the Blessed Peter,"
+    },
+    {
+     "line": 25777,
+     "words": "wrote in the fourth year of the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The first canon speaks of the fourth passover of the persecution having arrived. The translator dates the canons to 306, in the fourth year of the persecution.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26607,
+     "words": "But since the fourth"
+    },
+    {
+     "line": 25778,
+     "words": "306, some Canons Penitential"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "They are fifteen numbered rulings, mostly on penance and church standing after a fall, headed as given in Peter's sermon on penitence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26600,
+     "words": "Archbishop of Alexandria, as They are Given in His Sermon on"
+    },
+    {
+     "line": 27695,
+     "words": "No one shall find fault with us for observing the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "An added note says that, like Basil's canonical letters, these are compilations of canons accepted by the churches of Peter's jurisdiction.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28231,
+     "words": "Like the famous Canonical Epistles of St. Basil"
+    },
+    {
+     "line": 28232,
+     "words": "compilations of canons accepted by the churches of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "They answer how to treat Christians who failed under persecution: some after torture, some from prison, some from fear, some by tricks or through slaves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26608,
+     "words": "passover of the persecution has arrived, it is sufficient, in the case"
+    },
+    {
+     "line": 26724,
+     "words": "But as for those who have suffered none of these things"
+    },
+    {
+     "line": 26893,
+     "words": "In the case of those who have sent Christian"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Peter weighs how much each person suffered and how freely they acted, and also defends those who paid money or fled to escape.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26616,
+     "words": "contended sorely and resisted long; for they did not come to this of"
+    },
+    {
+     "line": 27483,
+     "words": "Against those who have given money that they might"
+    },
+    {
+     "line": 27536,
+     "words": "Hence neither is it lawful to accuse those who"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Peter says that imprisoned martyrs wrote to him about people in Libya and their fellow ministers who had been forced to take part in sacrifice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27639,
+     "words": "martyrs have written to me respecting those in Libya"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Another held volume shows the Council in Trullo approving the canons of Peter, archbishop of Alexandria and martyr, by name among earlier Fathers' rulings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 26744,
+     "words": "and of Peter, Archbishop of Alexandria and Martyr; of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This English edition prints each canon followed by comments from Balsamon and Zonaras. The translator's introduction is by James Hawkins.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26595,
+     "words": "With the Commentaries of Theodore"
+    },
+    {
+     "line": 25730,
+     "words": "by the translator, the Rev. James B. H. Hawkins"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The comments and notes discuss Peter's Greek wording, for instance the word for wounds or torments that cannot be healed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26652,
+     "words": "signifies medical care, and"
+    },
+    {
+     "line": 26611,
+     "words": "Another reading is"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The comments under each canon are not Peter's. Another held volume places Zonaras and Balsamon in the twelfth century, long after him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 3576,
+     "words": "Zonaras and Balsamon (of the twelfth century)"
+    },
+    {
+     "line": 26635,
+     "words": "canons treat of those who have in the persecution"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Peter speaks to people who share his teaching, with phrases like \"as ye know\", and the heading says the canons come from a sermon.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26827,
+     "words": "as ye know, when another infant"
+    },
+    {
+     "line": 26600,
+     "words": "as They are Given in His Sermon on"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Later readers disagree on the penance in Canon III. Balsamon counts three years, Zonaras says they will profit after the fourth, and a summary in another held volume adds four years to earlier penance.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 26741,
+     "words": "repentance, the canon punishes with three years"
+    },
+    {
+     "line": 26751,
+     "words": "they shall be profited; that is, after the"
+    },
+    {
+     "line": 43178,
+     "words": "If they fell voluntarily, without torments or",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Another held volume prints short summaries of the same fifteen canons. It quotes Johnson's remark, at Canon XI, that the Greek is certainly corrupted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43161,
+     "words": "The Canons of the Blessed Peter",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    },
+    {
+     "line": 43214,
+     "words": "The truth is, there is occasion for a critic",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Canon XIII says Herod had Zacharias killed after his child escaped with Elisabeth. A note in another held volume calls this a legend that Jerome refuted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27598,
+     "words": "sought to kill another infant that had been previously born"
+    },
+    {
+     "line": 43221,
+     "words": "This canon contains",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The translator says Peter himself was beheaded in the ninth year of the persecution, which he puts in 311, some years after these canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25768,
+     "words": "twelve years as bishop, and in the ninth year of the persecution"
+    },
+    {
+     "line": 25770,
+     "words": "in the year of our Lord 311"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the canons and comments, lines 26588-27729, and the introduction, lines 25667-25831"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Penance for those who fell",
+   "ref": "Canons I-III, with comments",
+   "lines": [
+    26606,
+    26754
+   ],
+   "anchor": {
+    "line": 26622,
+    "words": "bewailing their fault: it is sufficient, I say"
+   },
+   "speaker": "Peter; comments by Balsamon and Zonaras",
+   "questions": [
+    "C9.S2",
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "Penance is graded: forty more days after torture and three years' mourning, a further year for those only imprisoned. Those who fell from fear are set the parable of the barren fig-tree.",
+   "limit": "One Alexandrian bishop's rules in one persecution. The comments are later, and later readers count the years for those who fell from fear differently."
+  },
+  {
+   "id": "p2",
+   "label": "Those who got round the sacrifice",
+   "ref": "Canon V",
+   "lines": [
+    26806,
+    26888
+   ],
+   "anchor": {
+    "line": 26812,
+    "words": "the faith, but being in much tribulation, as boys endowed with sagacity"
+   },
+   "speaker": "Peter; comments by Balsamon and Zonaras",
+   "questions": [
+    "C9.S2",
+    "C7.S5"
+   ],
+   "establishes": "People who feigned, passed by the altars, gave a writing or sent a heathen in their place receive six months' penance, though some confessors had pardoned them.",
+   "limit": "Peter's ruling; the report of pardons by confessors is something he says he has heard."
+  },
+  {
+   "id": "p3",
+   "label": "Slaves sent to sacrifice for masters",
+   "ref": "Canons VI-VII",
+   "lines": [
+    26892,
+    26964
+   ],
+   "anchor": {
+    "line": 26893,
+    "words": "In the case of those who have sent Christian"
+   },
+   "speaker": "Peter; comments by Balsamon and Zonaras",
+   "questions": [
+    "C8.S3",
+    "C9.S2"
+   ],
+   "establishes": "Slaves forced to sacrifice for their masters get a year's penance; the masters who forced them get three. Peter calls them fellow-servants under one Master and says the masters failed to be just.",
+   "limit": "A ruling on this act alone, from one bishop. It takes for granted that Christians own Christian slaves."
+  },
+  {
+   "id": "p4",
+   "label": "Against rushing to martyrdom",
+   "ref": "Canon IX, with comments",
+   "lines": [
+    27037,
+    27157
+   ],
+   "anchor": {
+    "line": 27067,
+    "words": "you up, and not, ye shall deliver up yourselves"
+   },
+   "speaker": "Peter; comments by Balsamon and Zonaras",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Those who gave themselves up are still to be received, but Peter argues from Christ and the apostles that Christians should wait or flee, not hand themselves over.",
+   "limit": "One bishop's judgment on volunteering; it does not show what all Christians in Egypt thought or did."
+  },
+  {
+   "id": "p5",
+   "label": "Clergy who volunteered and fell",
+   "ref": "Canon X, with comments",
+   "lines": [
+    27161,
+    27361
+   ],
+   "anchor": {
+    "line": 27162,
+    "words": "Whence it is not right either that those of the"
+   },
+   "speaker": "Peter; the long comment is Zonaras's and Balsamon's",
+   "questions": [
+    "C6.S8",
+    "C9.S2"
+   ],
+   "establishes": "Clergy who deserted by their own choice, lapsed and then returned to the struggle lose their office but keep communion.",
+   "limit": "The later comment goes on to attack bishops who resigned their sees; that is a much later quarrel, not Peter's."
+  },
+  {
+   "id": "p6",
+   "label": "Paying and fleeing are no fault",
+   "ref": "Canons XII-XIII",
+   "lines": [
+    27482,
+    27603
+   ],
+   "anchor": {
+    "line": 27483,
+    "words": "Against those who have given money that they might"
+   },
+   "speaker": "Peter; comments by Balsamon and Zonaras",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Those who paid to be left alone, or left everything and withdrew, are not to be accused, even if others were then held.",
+   "limit": "Peter's defence, argued from Scripture, against any who \"persist in contending with them\"; it shows his judgment, not general agreement."
+  },
+  {
+   "id": "p7",
+   "label": "Sacrifice forced on the body",
+   "ref": "Canon XIV",
+   "lines": [
+    27633,
+    27690
+   ],
+   "anchor": {
+    "line": 27636,
+    "words": "chains, and for their good affection towards the faith have bravely"
+   },
+   "speaker": "Peter; comments by Balsamon and Zonaras",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Those whose hands or mouths were forced into the sacrifice, against their will, are counted confessors and may be placed in the ministry.",
+   "limit": "Peter relies on letters from imprisoned martyrs and the witness of fellow ministers."
+  },
+  {
+   "id": "p8",
+   "label": "Fast days and the Lord's day",
+   "ref": "Canon XV",
+   "lines": [
+    27694,
+    27729
+   ],
+   "anchor": {
+    "line": 27705,
+    "words": "again, on which day we have received it for a custom not even to bow"
+   },
+   "speaker": "Peter; comments by Balsamon and Zonaras",
+   "questions": [
+    "C7.S6",
+    "C7.S5",
+    "C7.S4"
+   ],
+   "establishes": "Wednesday and Friday are fasts by tradition, for the plot to betray Christ and his suffering; Sunday is a day of joy without kneeling.",
+   "limit": "Stated as received custom by one bishop; note that the reason given for Wednesday is a charge against the Jews."
+  }
+ ]
+}

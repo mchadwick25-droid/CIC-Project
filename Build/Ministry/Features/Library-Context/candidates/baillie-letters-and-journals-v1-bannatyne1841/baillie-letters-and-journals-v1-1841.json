@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "baillie-letters-and-journals-v1-bannatyne1841/baillie-letters-and-journals-v1-1841",
+ "file": "baillie_letters-and-journals-v1_bannatyne1841.txt",
+ "title": "Robert Baillie's Letters and Journals, volume 1 (1637-1641)",
+ "row_ids": [
+  "baillie_letters-and-journals-v1_bannatyne1841--baillie-letters-and-journals-v1-1841"
+ ],
+ "work_lines": [
+  13,
+  26976
+ ],
+ "in_brief": "Robert Baillie, a minister at Kilwinning, writes to family, colleagues and others about the Scottish quarrel over the new Service-Book, the Glasgow Assembly, the army at Duns and London in 1640-41. He begins by loving bishops and comes to want them removed. David Laing's 1841 edition adds opponents' papers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are the letters and journals of Robert Baillie. Letters of 1637 and early 1638 are dated or written from Kilwinning; the title page names him later Principal of Glasgow University.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 906,
+     "words": "ROBERT  BAILLIE,  the  author"
+    },
+    {
+     "line": 5967,
+     "words": "Kilw[inning]  Jan.  2,  1637."
+    },
+    {
+     "line": 24,
+     "words": "PRINCIPAL  OF  THE  UNIVERSITY  OF  GLASGOW."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor's memoir says Baillie was born at Glasgow on 30 April 1602, against an earlier date of 1599, and died there towards the end of August 1662.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 907,
+     "words": "was  born  in  the  Saltmarket"
+    },
+    {
+     "line": 915,
+     "words": "The  date  hitherto  assigned  for  his  birth"
+    },
+    {
+     "line": 3316,
+     "words": "died  at  Glasgow  towards  the  end"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The work as a whole runs from 1637 to 1662; this first volume covers 1637 to 1641.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "M.DC.XXXVII.—M.DC.LXII."
+    },
+    {
+     "line": 5865,
+     "words": "M.DC.XXXVIL— M.DC.XL1."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The early letters answer the proclaiming of a new Liturgy, or Service-Book, for the Scottish church, which Baillie calls the matter of his greatest affliction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5908,
+     "words": "The  Proclamation  of  our  Liturgie"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The letters go to named people, among them his cousin William Spang, minister of the Scots church at Campvere, colleagues, the Archbishop of Glasgow and Baillie's wife.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 477,
+     "words": "WILLIAM  SPANG,  frequently  transmitted"
+    },
+    {
+     "line": 4865,
+     "words": "MINISTER  OP  THE  SCOTISH  CHURCH"
+    },
+    {
+     "line": 6360,
+     "words": "To  My  LORD  ARCHBISHOP  OF  GLASoow."
+    },
+    {
+     "line": 16931,
+     "words": "[To  MRS.  BAILLIE  AT  KILWINNING.]"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The volume mixes private letters with narratives of public events, such as a history of the Glasgow General Assembly written for Spang about half a year afterwards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10728,
+     "words": "HISTORY  OF  THE  GENERAL  ASSEMBLY"
+    },
+    {
+     "line": 10733,
+     "words": "after  ane  half  year"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Baillie writes as a participant. In January 1637 he says he loves bishops but blames pride and greed, and means to accept what he can with peace of conscience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5963,
+     "words": "Bifliopes  I  love"
+    },
+    {
+     "line": 5950,
+     "words": "what  I  can  digeft"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The editor says Baillie at first favoured a limited episcopacy and came only slowly to work with those who sought its total abolition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1492,
+     "words": "was  hitherto  in  favour  of  a  limited"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The letters are in the Scots English of the period, printed in old spelling.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5908,
+     "words": "The  Proclamation  of  our  Liturgie"
+    },
+    {
+     "line": 16975,
+     "words": "neglect  not  thy  prayers"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "David Laing's 1841 Bannatyne Club edition takes its text chiefly from a transcript dated 1701, revised against Baillie's original copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "chiefly  from  that  of  1701"
+    },
+    {
+     "line": 517,
+     "words": "DAVID  LAING."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Laing says the 1775 printing was only a selection, leaving out family matters and whole groups of letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 434,
+     "words": "Selection  from  Baillie"
+    },
+    {
+     "line": 440,
+     "words": "great  light  on  the  spirit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The appendix papers were mostly written by opponents of Baillie and the Presbyterian party. Do not read them as his voice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 508,
+     "words": "mostly  written  by  the  opponents"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan reads the old long s as f and breaks many words. Check the printed page before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5950,
+     "words": "what  I  can  digeft"
+    },
+    {
+     "line": 5963,
+     "words": "Bifliopes  I  love"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "At the 1638 Assembly Baillie wanted the bishop's office removed from the Scottish church for ever, but did not want it declared wicked and unlawful in itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12263,
+     "words": "I  thought  that  office  neceffarlie"
+    },
+    {
+     "line": 12267,
+     "words": "count  that  for  wicked"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Later letters report from the field and from London: Baillie served as a preacher with the army at Duns in 1639, and in 1641 watched the trial of the Earl of Strafford.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14525,
+     "words": "being  chofen  preacher  by  the  gentlemen"
+    },
+    {
+     "line": 18855,
+     "words": "By  favour  we  got  place  within  the  raile"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "First alarm at the new Liturgy, and loving bishops",
+   "ref": "To Mr. William Wilkie, 2 January 1637",
+   "lines": [
+    5906,
+    5968
+   ],
+   "anchor": {
+    "line": 5963,
+    "words": "Bifliopes  I  love"
+   },
+   "speaker": "Robert Baillie, to William Wilkie",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Baillie fears the new forms will end the church's peace, objects to their coming without a church assembly, and still says he loves bishops.",
+   "limit": "One minister's private view at the start of the quarrel; the editor says his position on bishops later changed."
+  },
+  {
+   "id": "p2",
+   "label": "An armed preacher in the Covenanters' camp at Duns",
+   "ref": "Narrative of the 1639 campaign",
+   "lines": [
+    14521,
+    14670
+   ],
+   "anchor": {
+    "line": 14528,
+    "words": "a  couple  of  Dutch  piftols"
+   },
+   "speaker": "Robert Baillie",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Baillie carried a sword and pistols but says ministers were there only to pray and preach. He describes colours reading 'For Christ's Crown and Covenant', psalms in the tents, and swearing too.",
+   "limit": "A committed chaplain's glowing picture of his own side's army, written after peace was made. It gives his view of a just cause, not a general teaching on war."
+  },
+  {
+   "id": "p3",
+   "label": "Women of Glasgow attack a minister who defended the Liturgy",
+   "ref": "Letter to William Spang, 4 October 1637",
+   "lines": [
+    6720,
+    6766
+   ],
+   "anchor": {
+    "line": 6749,
+    "words": "with  neaves,  and  ftaves"
+   },
+   "speaker": "Robert Baillie, to William Spang",
+   "questions": [],
+   "establishes": "After William Annan preached for the Liturgy, women railed at him, and at night hundreds of women beat him, though he escaped without bloody wounds.",
+   "limit": "Baillie's account, partly reporting what was said; elsewhere he calls such fury unchristian. The women's threats reach us only through him."
+  },
+  {
+   "id": "p4",
+   "label": "Fear of popery, of the mob and of civil war",
+   "ref": "Letter to William Spang, 4 October 1637",
+   "lines": [
+    6826,
+    6893
+   ],
+   "anchor": {
+    "line": 6839,
+    "words": "to  revenge  the  crying  finns"
+   },
+   "speaker": "Robert Baillie, to William Spang",
+   "questions": [],
+   "establishes": "Baillie says people think popery is at the door, deplores the crowd's fury and resisting authority, faults the bishops as well as their opponents, and fears he may be killed.",
+   "limit": "A frightened observer's letter from the middle of events; his forecasts and judgments of motive are his own."
+  },
+  {
+   "id": "p5",
+   "label": "The Covenant sworn, and Glasgow split over kneeling at Communion",
+   "ref": "To William Spang, 5 April 1638",
+   "lines": [
+    8414,
+    8488
+   ],
+   "anchor": {
+    "line": 8436,
+    "words": "man  and  woman,  fworn  it"
+   },
+   "speaker": "Robert Baillie, to William Spang",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Baillie reports nearly all noblemen asked had signed, and men and women swore it in willing ministers' parishes; three towns held out. In Glasgow one party planned Communion kneeling, the other sitting.",
+   "limit": "A supporter-side tally soon after the event, partly hearsay; he also notes one signer who reportedly said he was forced."
+  },
+  {
+   "id": "p6",
+   "label": "Crowding and noise at the Glasgow Assembly",
+   "ref": "History of the General Assembly at Glasgow, 1638",
+   "lines": [
+    10920,
+    10965
+   ],
+   "anchor": {
+    "line": 10947,
+    "words": "maks  fuch  dinn"
+   },
+   "speaker": "Robert Baillie, writing to William Spang in 1639",
+   "questions": [],
+   "establishes": "Baillie complains that crowds made such din in church that his people might learn manners even from Canterbury, the Pope, Turks or pagans, though he thinks their reverence runs to adoring timber and stones.",
+   "limit": "One member's irritation about crowds at a great public sitting, not a description of ordinary Sunday worship."
+  },
+  {
+   "id": "p7",
+   "label": "Deposing and excommunicating the bishops",
+   "ref": "History of the General Assembly at Glasgow, 1638",
+   "lines": [
+    12150,
+    12226
+   ],
+   "anchor": {
+    "line": 12189,
+    "words": "Excommunication  feemed  to  me"
+   },
+   "speaker": "Robert Baillie, writing to William Spang in 1639",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The Assembly tried bishops on charges including Arminian teaching and misconduct. Baillie first voted to depose without immediate excommunication, then changed and joined the majority.",
+   "limit": "The charges are as the Assembly heard them against absent opponents. Baillie calls one adultery only very probable, and another was still to be proved. He was a voter, not a neutral reporter."
+  },
+  {
+   "id": "p8",
+   "label": "A minister's charge to his wife on prayer and the children",
+   "ref": "To Mrs. Baillie, 5 November 1640",
+   "lines": [
+    16931,
+    16992
+   ],
+   "anchor": {
+    "line": 16975,
+    "words": "neglect  not  thy  prayers"
+   },
+   "speaker": "Robert Baillie, to his wife",
+   "questions": [
+    "C7.S3",
+    "C8.S7"
+   ],
+   "establishes": "He asks her to pray morning and evening with the servants, and to read and pray alone; to put Rob to school, teach Rob and Harie the beginnings of God's fear, and care for Lillie.",
+   "limit": "One father's instructions to one household; they do not show how widely families did this."
+  }
+ ]
+}

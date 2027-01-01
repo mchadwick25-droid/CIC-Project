@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf212-leo-great-gregory-great/the-sermons-of-leo-the-great",
+ "file": "npnf212_leo-great-gregory-great.xml",
+ "title": "The Sermons of Leo the Great (selected)",
+ "row_ids": [
+  "npnf212_leo-great-gregory-great--the-sermons-of-leo-the-great"
+ ],
+ "work_lines": [
+  13177,
+  22082
+ ],
+ "in_brief": "Selected sermons of Leo, bishop of Rome from 440 to 461, translated by Charles Lett Feltoe. Preached for feasts, fasts and collections, they teach about Christ, urge giving and fasting, attack rival groups, speak harshly of Jews, and claim Peter's authority for Rome.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermons are those of Leo, bishop of Rome. Feltoe says only sermons generally held genuine are included, and that several doubtful ones were left out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 359,
+     "words": "represented, though several of the doubtful ones"
+    },
+    {
+     "line": 358,
+     "words": "Only those that are generally held genuine are"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "They come from Leo's time as bishop, 440 to 461; the brief sermon at his ordination is the earliest in the collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 477,
+     "words": "and on Sept. 29 he was ordained both"
+    },
+    {
+     "line": 478,
+     "words": "His brief sermon on the occasion"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The headings tie them to set occasions: Leo's anniversary, the collections for the poor, fasts, Christmas, Epiphany, Lent, Holy Week, Easter and saints' days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13340,
+     "words": "On His Birthday, III"
+    },
+    {
+     "line": 13711,
+     "words": "On the Collections, V."
+    },
+    {
+     "line": 14495,
+     "words": "On the Feast of the Nativity"
+    },
+    {
+     "line": 17210,
+     "words": "On Lent, IV."
+    },
+    {
+     "line": 21228,
+     "words": "On the Feast of S. Laurence the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Leo addresses hearers as dearly beloved; on Peter and Paul he speaks of the feast being honoured especially in our city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20964,
+     "words": "honoured with special and peculiar exultation in our"
+    },
+    {
+     "line": 14501,
+     "words": "Our Saviour, dearly-beloved, was born today"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are preached addresses that explain the feast or fast and press hearers to give, fast and avoid rival teaching such as that of the Manichees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13637,
+     "words": "because at this season formerly the Gentiles used superstitiously"
+    },
+    {
+     "line": 17246,
+     "words": "enter on those mystic days which are dedicated"
+    },
+    {
+     "line": 13677,
+     "words": "exhort you also to show due zeal in informing"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Feltoe calls Leo a dogmatic rather than a speculative theologian, and says Christ is the beginning and end of all his sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 941,
+     "words": "As a theologian Leo is thoroughly Western in type"
+    },
+    {
+     "line": 986,
+     "words": "Christian life; and above all the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Feltoe translated a selection, mostly from the Ballerini text as given by Migne, and says he erred towards too few sermons rather than too many.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 357,
+     "words": "too few rather than too many of the Sermons"
+    },
+    {
+     "line": 375,
+     "words": "The text rendered is for the most part that of the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Feltoe calls Leo Latin-speaking and infers, partly from his own admitted ignorance of Greek, that his education was Christian and Latin. The sermons here are in English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 415,
+     "words": "ignorance of Greek, that his education was"
+    },
+    {
+     "line": 420,
+     "words": "Latin-speaking pope and bishop of Rome"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Feltoe's manuscript notes list a number of Vatican copies of the sermons as lectionaries, books of church readings, from about the eighth to the twelfth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 999,
+     "words": "Character of a Lectionary of about the 8th century"
+    },
+    {
+     "line": 1011,
+     "words": "in Roman characters (12th century), a lectionary"
+    },
+    {
+     "line": 1012,
+     "words": "parchment (12th century):  a lectionary containing"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Parts of the Nativity preaching share the Tome's wording about Christ's two natures almost word for word, as the translator's notes mark.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14564,
+     "words": "repeated in almost the same words in Letter"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Several Passion sermons lay the guilt for the crucifixion on the Jews in harsh words, above that of Pilate and the soldiers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18695,
+     "words": "Yet the Jews’ guilt was"
+    },
+    {
+     "line": 18720,
+     "words": "people, falls the full weight of that crime"
+    },
+    {
+     "line": 18297,
+     "words": "from what pool of hatred, O ye Jews"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Leo claims Peter's authority for Rome. The translator calls the apostles' death there very debatable ground, and Peter's connexion with Rome very apocryphal.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13445,
+     "words": "whose authority prevails in his See"
+    },
+    {
+     "line": 20968,
+     "words": "known that this is very debatable ground"
+    },
+    {
+     "line": 20973,
+     "words": "comparison with the very apocryphal connexion of S. Peter"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Feltoe's prefatory note and introduction, lines 338-992, and the headings of the sermons cited; no church is named for each"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Peter still works through his successors",
+   "ref": "Sermon III",
+   "lines": [
+    13337,
+    13501
+   ],
+   "anchor": {
+    "line": 13430,
+    "words": "The dispensation of Truth therefore abides"
+   },
+   "speaker": "Leo, on the anniversary of becoming bishop",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Leo says grace, not birth, makes bishops, that Peter still acts in his see, and that Peter, primate of all bishops, should be honoured in Leo's own person.",
+   "limit": "Leo's own account of his office to hearers including visiting bishops. It shows a claim, not that others accepted it."
+  },
+  {
+   "id": "p2",
+   "label": "Alms, the poor and the Manichees",
+   "ref": "Sermon IX",
+   "lines": [
+    13503,
+    13705
+   ],
+   "anchor": {
+    "line": 13593,
+    "words": "those who wish Christ to spare them, have mercy"
+   },
+   "speaker": "Leo, urging the collection",
+   "questions": [
+    "C10.S2",
+    "C10.S4",
+    "C9.S5",
+    "C4.S7"
+   ],
+   "establishes": "Leo urges giving to the collection, calls feeding the needy the purchase money of heaven, asks hearers to seek out those ashamed to ask, and tells them to report hidden Manichees to their presbyters.",
+   "limit": "Preaching in Rome. The dating to 444 rests on editors. It shows what was urged, not how much was given."
+  },
+  {
+   "id": "p3",
+   "label": "Joy at the Nativity for all",
+   "ref": "Sermon XXI",
+   "lines": [
+    14492,
+    14621
+   ],
+   "anchor": {
+    "line": 14504,
+    "words": "No one is kept from"
+   },
+   "speaker": "Leo, at Christmas",
+   "questions": [
+    "C1.S8",
+    "C1.S2"
+   ],
+   "establishes": "Leo says no one is kept from the joy: saint, sinner and gentile are each invited, since Christ, true God and true man, came to free all.",
+   "limit": "Festival preaching. It states the Christmas message broadly and does not treat how a person joins the church."
+  },
+  {
+   "id": "p4",
+   "label": "Christians who bow to the sun",
+   "ref": "Sermon XXVII, chs. 3-6",
+   "lines": [
+    15648,
+    15796
+   ],
+   "anchor": {
+    "line": 15693,
+    "words": "some Christians think it is so proper to do this"
+   },
+   "speaker": "Leo, at Christmas",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Leo rebukes astrology and complains that some Christians bow to the rising sun before entering Peter's church, telling them to stop.",
+   "limit": "A preacher's complaint about some hearers. He himself allows that some may mean to worship the Creator."
+  },
+  {
+   "id": "p5",
+   "label": "Lent: fasting, slaves and rivals",
+   "ref": "Sermon XLII",
+   "lines": [
+    17206,
+    17424
+   ],
+   "anchor": {
+    "line": 17413,
+    "words": "Rule your slaves and those who"
+   },
+   "speaker": "Leo, before Lent",
+   "questions": [
+    "C7.S5",
+    "C8.S3",
+    "C11.S7",
+    "C7.S6"
+   ],
+   "establishes": "Leo says fasting must include stopping wrongdoing, tells hearers to treat slaves fairly without chains, and warns against Manichees who receive the bread but refuse the cup.",
+   "limit": "One sermon. It asks for gentler treatment of slaves, not their release, and its account of Manichees is an opponent's."
+  },
+  {
+   "id": "p6",
+   "label": "Blame for the crucifixion",
+   "ref": "Sermon LIX, chs. 1-3",
+   "lines": [
+    18628,
+    18728
+   ],
+   "anchor": {
+    "line": 18720,
+    "words": "people, falls the full weight of that crime"
+   },
+   "speaker": "Leo, in Holy Week",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Leo calls Pilate guilty but says the Jewish leaders and people bear far greater guilt, addressing them as false Jews and unholy leaders.",
+   "limit": "Hostile preaching about Jews in Holy Week. It is Leo's reading of the Gospel story, not a neutral account of what happened."
+  },
+  {
+   "id": "p7",
+   "label": "Peter, Paul and Christian Rome",
+   "ref": "Sermon LXXXII",
+   "lines": [
+    20944,
+    21148
+   ],
+   "anchor": {
+    "line": 20998,
+    "words": "These are they who promoted thee"
+   },
+   "speaker": "Leo, on the feast of the apostles Peter and Paul",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Leo says the two apostles made Rome a disciple of truth and head of the world through Peter's see, and calls their merits equal.",
+   "limit": "Festival praise of Rome's apostles. The translator doubts Peter's connexion with Rome as history."
+  },
+  {
+   "id": "p8",
+   "label": "Who are the poor in spirit",
+   "ref": "Sermon XCV, chs. 1-3",
+   "lines": [
+    21775,
+    21905
+   ],
+   "anchor": {
+    "line": 21846,
+    "words": "when He says “blessed are the poor in"
+   },
+   "speaker": "Leo, preaching on the Beatitudes",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Leo says poverty alone does not win the kingdom; humility does, which the poor reach more easily, though many rich people have it too.",
+   "limit": "One sermon's reading of the first beatitude. It does not settle whether wealth must be given up."
+  }
+ ]
+}

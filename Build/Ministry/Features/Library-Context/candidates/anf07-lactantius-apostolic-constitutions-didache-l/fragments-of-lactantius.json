@@ -1,0 +1,333 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/fragments-of-lactantius",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "Fragments of Lactantius",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--fragments-of-lactantius"
+ ],
+ "work_lines": [
+  10798,
+  11068
+ ],
+ "in_brief": "Four short pieces of Lactantius preserved by later writers, on the emotions, verse metre and the Gauls. The volume adds two poems: The Phoenix, whose author is disputed, and one on the Passion, which Brandt puts about 1500.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The set opens with four short numbered prose pieces: on the emotions, on verse metre, on the metres of comedy, and on why Gauls were called Galatians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10804,
+     "words": "these motions or affections of the mind exist from the beginning"
+    },
+    {
+     "line": 10814,
+     "words": "on the metres of comedies, thus speaks"
+    },
+    {
+     "line": 10820,
+     "words": "The Gauls, he says, were from ancient times called Galatians"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The volume's notes trace the pieces to Muratori's collection, to Maximus Victorinus, to the grammarian Rufinus, and to Jerome's commentary on Galatians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10808,
+     "words": "Muratorii Antiquit. Ital. med. æv."
+    },
+    {
+     "line": 10812,
+     "words": "Maxim. Victorin. de carmine heroico."
+    },
+    {
+     "line": 10818,
+     "words": "the grammarian, on"
+    },
+    {
+     "line": 10830,
+     "words": "Commentar. in ep. ad Gal."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The last three pieces come through later writers who report or quote Lactantius, sometimes as Firmianus. Their own comments are mixed with his words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10810,
+     "words": "Within our memory, also"
+    },
+    {
+     "line": 10820,
+     "words": "We will bring forward the sentiments of our"
+    },
+    {
+     "line": 10828,
+     "words": "And it is no wonder if he said this"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Jerome's list of Lactantius' works includes four books of letters to Probus, two to Severus and two to his pupil Demetrianus (the English translation of Jerome prints 'Demetrius').",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41047,
+     "words": "four books of Epistles to Probus"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41048,
+     "words": "two books of"
+    },
+    {
+     "line": 9302,
+     "words": "A Treatise Addressed to His Pupil Demetrianus"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 11223,
+     "words": "auditorem suum epistularum libros duos"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Brandt's edition prints two further fragments from Jerome, who reports, with disapproval, that Lactantius took the Holy Spirit as a name for Father or Son and denied the Spirit's substance. The four pieces omit them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 11107,
+     "words": "adserunt spiritum sanctum saepe patrem"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 11119,
+     "words": "negat substantiam et errore ludaico"
+    },
+    {
+     "line": 10820,
+     "words": "We will bring forward the sentiments of our"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The volume also places two poems under the same heading: The Phoenix, marked as by an uncertain author, and a poem on the Passion, marked as formerly ascribed to Lactantius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10838,
+     "words": "By an Uncertain Author. Attributed to"
+    },
+    {
+     "line": 10967,
+     "words": "Formerly Ascribed to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Who wrote The Phoenix is disputed. Fletcher, translating here, thinks it comparatively modern. Brandt gives it to a young Lactantius not yet a Christian. A 1922 handbook calls his authorship the general view.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 496,
+     "words": "appears to be of a comparatively modern date"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 832,
+     "words": "hoc Carmen conposnisse existimauerunt, sed adulescentem"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40482,
+     "words": "Daß Lactantius der Dichter sei"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "The volume's note finds no manuscript authority for giving the Passion poem to Lactantius. Brandt places its author about 1500, probably an Italian; he reports that Manitius still thought it ancient.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 11046,
+     "words": "authority for ascribing the above to"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 893,
+     "words": "quem existimo circiter annum 1500"
+    },
+    {
+     "line": 502,
+     "words": "bears the impress of a later age"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 901,
+     "words": "etiamnunc Carmen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Brandt prints these fragments in Latin, the language in which the later writers quote them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 11139,
+     "words": "lactantius de motibus animi"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 11021,
+     "words": "LIBRORVM PERDITORVM FRAGMENTA"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The Passion poem speaks in the voice of Christ on the cross, addressing a person who enters a church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10969,
+     "words": "are entering the precincts"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The pieces on comic metres and on the Gauls are drawn from writing Lactantius addressed to Probus; the second is cited from a third volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10814,
+     "words": "on the metres of comedies, thus speaks"
+    },
+    {
+     "line": 10820,
+     "words": "in his third volume to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "A ninth-century Verona manuscript of The Phoenix is one of the three Brandt follows. The 1922 handbook names Gregory of Tours as the oldest witness giving the poem to Lactantius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 683,
+     "words": "saeculi IX, in quo Phoenix"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40488,
+     "words": "Aeltester Zeuge für das Gedicht"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the ANF heading and notes, lines 10798-10832; Jerome, On Illustrious Men 80; Brandt's fragment pages"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the four fragments and their notes, lines 10804-10832; Brandt's fragment pages"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "On the emotions: good when governed, sinful beyond bounds",
+   "ref": "Fragment I",
+   "lines": [
+    10804,
+    10808
+   ],
+   "anchor": {
+    "line": 10804,
+    "words": "usefully and advantageously introduced into human nature"
+   },
+   "speaker": "Lactantius, as excerpted",
+   "questions": [],
+   "establishes": "The emotions were given to humanity from creation. Ruled by reason within limits they lead to eternal reward; turned to evil they bring everlasting punishment.",
+   "limit": "One short excerpt without its surrounding argument. Brandt files it among fragments whose original work is uncertain."
+  },
+  {
+   "id": "p2",
+   "label": "The Phoenix: a bird reborn through death",
+   "ref": "The Phoenix",
+   "lines": [
+    10836,
+    10961
+   ],
+   "anchor": {
+    "line": 10842,
+    "words": "is a happy spot, retired"
+   },
+   "speaker": "The poet; authorship disputed",
+   "questions": [],
+   "establishes": "A Latin poem retells the story of the bird that burns, is reborn from itself and gains eternal life by death.",
+   "limit": "The volume marks its author as uncertain. The lines retell a fable about a bird that attends the sun god; the 1922 handbook finds pagan and Christian ideas mixed in it."
+  },
+  {
+   "id": "p3",
+   "label": "Christ speaks from the cross",
+   "ref": "A Poem on the Passion of the Lord",
+   "lines": [
+    10965,
+    11038
+   ],
+   "anchor": {
+    "line": 10971,
+    "words": "who, though innocent, suffered for your crime"
+   },
+   "speaker": "Christ, as voiced by an unknown poet",
+   "questions": [],
+   "establishes": "The poem has Christ retell his life and death and urge the hearer to adore the cross and turn from worldly goods.",
+   "limit": "Not safe evidence for Lactantius or his time: the volume's note rejects the attribution and Brandt dates the poem about 1500, though he reports that Manitius still thought it the work of an ancient poet.",
+   "read_with": "The volume's General Note, lines 11046-11048."
+  }
+ ]
+}

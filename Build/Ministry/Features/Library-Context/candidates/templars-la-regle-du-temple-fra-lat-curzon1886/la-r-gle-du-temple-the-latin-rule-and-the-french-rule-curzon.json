@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "templars-la-regle-du-temple-fra-lat-curzon1886/la-r-gle-du-temple-the-latin-rule-and-the-french-rule-curzon",
+ "file": "templars_la-regle-du-temple-fra-lat_curzon1886.txt",
+ "title": "The Rule of the Temple: the Latin Rule and the French Rule and statutes (Curzon, 1886)",
+ "row_ids": [
+  "templars_la-regle-du-temple-fra-lat_curzon1886--la-r-gle-du-temple-the-latin-rule-and-the-french-rule-curzon-188"
+ ],
+ "work_lines": [
+  13,
+  19097
+ ],
+ "in_brief": "The Templars' own Rule: the Latin Rule linked to the Council of Troyes in 1128, a French version that sometimes changes it, and further French statutes on officers, daily life, penalties and admission. The 1886 editor warns that most parts cannot be dated.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints the Templars' Rule as a compound collection: a French translation of the Latin Rule, hierarchical statutes, election and penal chapters, conventual regulations, penalty examples and a reception ritual.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128,
+     "words": "C'est d'abord une traduction"
+    },
+    {
+     "line": 192,
+     "words": "Enfin, un dernier chapitre"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1886 editor says the collection is not all of one period or one author, and that its texts were copied one after another without revision.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "de la même"
+    },
+    {
+     "line": 122,
+     "words": "crits à la suite les uns des autres"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The Latin prologue says the writer, John Michael, set it down by command of the council and of Bernard, abbot of Clairvaux, to whom the task had been entrusted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2424,
+     "words": "Ego Iohannes Michaelensis"
+    },
+    {
+     "line": 2452,
+     "words": "Glarevallis B[ernardi]"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The editor says nobody knows what in the surviving Latin Rule really goes back to the 1128 council and Bernard's inspiration; some articles are probably later than the first drafting.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 203,
+     "words": "véritablement à la date de 1128"
+    },
+    {
+     "line": 207,
+     "words": "sont postérieurs à ceux"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor says no date, even approximate, can be given to the separate parts, except the historical penalty examples near the end, which he places between 1257 and 1265 from events mentioned and not mentioned.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "On ne saurait assigner à aucune"
+    },
+    {
+     "line": 241,
+     "words": "nous pouvons fixer des dates"
+    },
+    {
+     "line": 247,
+     "words": "années (entre 1257 et 1265)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Which language came first was disputed. Schnürer (1903) reports that Prutz held the French Rule older than the Latin; Schnürer himself calls the French a considerably later translation of the Latin.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "templars_die-urspruengliche-templerregel-lat-deu_schnuerer1903.txt",
+     "line": 405,
+     "words": "daß der franzöfiihe Tert der als urjprünglich geltenden Regel älter"
+    },
+    {
+     "file": "templars_die-urspruengliche-templerregel-lat-deu_schnuerer1903.txt",
+     "line": 7269,
+     "words": "Die lateiniihe Tempflerregel ift die Borlage"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The Latin Rule is printed in notes beneath a French translation. The editor says the rest of the Rule, as it survives, can never have been composed in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "Nous imprimons le texte de cette Règle latine en note"
+    },
+    {
+     "line": 429,
+     "words": "jamais la Règle du Temple, telle que"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editor warns that the French translation, later than the Latin, contradicts it in important places, for instance on a novitiate and on recruiting among excommunicated knights.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "La traduction française est également postérieure"
+    },
+    {
+     "line": 227,
+     "words": "Ceux-ci parlent d'un noviciat"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Three manuscript copies of the thirteenth and fourteenth centuries, at Rome, Paris and Dijon, are the basis of the edition; the Dijon copy holds only the first two parts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "copies, des xine et xrve"
+    },
+    {
+     "line": 308,
+     "words": "lement les deux premières parties"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Henri de Curzon edited the Rule for the Société de l'histoire de France (1886). For the Latin he collated an older conciliar printing with a late twelfth-century manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "HENRI DE CURZON"
+    },
+    {
+     "line": 2253,
+     "words": "sur le ms. original"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The prologue addresses those who give up their own will and wish to serve the true king as knights, especially men still in secular knighthood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2258,
+     "words": "Omnibus in primis sermo noster dirigitur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "The prologue says they met at Troyes on the feast of Saint Hilary in 1128, heard the order's observance from Master Hugh, approved what seemed good and rejected what seemed unreasonable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2367,
+     "words": "in sollempnitate Sancti Hylarii"
+    },
+    {
+     "line": 2371,
+     "words": "ex ore ipsius predicti magistri Hugonis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "These are the order's own norms. The editor says they show it was governed by strict monastic law, but do not prove that no secret or guilty practices crept into some houses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 632,
+     "words": "La Règle, il est vrai, ne prouve qu'une chose"
+    },
+    {
+     "line": 645,
+     "words": "il n'ait pu se glisser"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "Copies were restricted: the Rule itself says no brother should hold the statutes or the Rule without the convent's leave, unless he was an officer who could hold them for his duties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9971,
+     "words": "Nul frere ne doit tenir retrais ne règle"
+    },
+    {
+     "line": 9978,
+     "words": "nus frere ne les tenist"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editor judges that comparison leaves no doubt that the Rule of Saint Benedict is its source, though some authors linked the Templars to the Augustinians.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 517,
+     "words": "auteurs ont rattaché les Templiers"
+    },
+    {
+     "line": 522,
+     "words": "ne peut laisser aucun doute sur la source"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Schnürer's 1903 study disagrees with this editor: he separates a first Latin redaction, from the Troyes council and edited by Bernard, from a second made by Patriarch Stephen of Jerusalem in 1130.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "templars_die-urspruengliche-templerregel-lat-deu_schnuerer1903.txt",
+     "line": 398,
+     "words": "Gurzon Sieht ebenfalls"
+    },
+    {
+     "file": "templars_die-urspruengliche-templerregel-lat-deu_schnuerer1903.txt",
+     "line": 7278,
+     "words": "Die erite Redaktion ftammt von dem Konzil von Troyes"
+    },
+    {
+     "file": "templars_die-urspruengliche-templerregel-lat-deu_schnuerer1903.txt",
+     "line": 7288,
+     "words": "Der Batriarh Stephan von Jerufalem war es"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's introduction, lines 112-1728, on where the French statutes were drawn up (he says only 'no doubt' at the order's seat, and in the East)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: the Council of Troyes and how the Rule was made",
+   "ref": "Prologue, arts. 1-8 (French; Latin in notes)",
+   "lines": [
+    2236,
+    2672
+   ],
+   "anchor": {
+    "line": 2259,
+    "words": "summo ac vero régi"
+   },
+   "speaker": "The prologue's writer, speaking for the council; he names himself John Michael",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "How the order's own Rule tells its beginning: an appeal to secular knights, Hugh's account to the council at Troyes, the named churchmen present, and the approval given.",
+   "limit": "The order's official account of its own founding rule. The editor says one cannot tell which parts of the surviving Latin text date from 1128."
+  },
+  {
+   "id": "p2",
+   "label": "Daily office, and prayers when a brother cannot attend",
+   "ref": "Arts. 9-10",
+   "lines": [
+    2681,
+    2758
+   ],
+   "anchor": {
+    "line": 2751,
+    "words": "pro matutinis"
+   },
+   "speaker": "The Rule's legislators, addressing the brothers",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Brothers are to hear matins and the whole office; one sent away on the house's business says set numbers of Our Fathers in its place.",
+   "limit": "A rule for members of this military order, in the French with the Latin in notes. It states what was required, not what was done."
+  },
+  {
+   "id": "p3",
+   "label": "Excommunicated knights: the French changes the Latin",
+   "ref": "Arts. 12-13",
+   "lines": [
+    2780,
+    2855
+   ],
+   "anchor": {
+    "line": 2797,
+    "words": "Ubi autem milites non excommunicatos"
+   },
+   "speaker": "The Rule; the editor's note marks the difference",
+   "questions": [
+    "C16.S2",
+    "C16.S4"
+   ],
+   "establishes": "The Latin sends brothers to knights who are not excommunicated; the French sends them to excommunicated knights. A bishop must then hear an applicant.",
+   "limit": "A rule on recruiting, with the editor's footnote on the change. It shows that the French cannot be quoted for what the Latin says without checking it."
+  },
+  {
+   "id": "p4",
+   "label": "Married brothers, no sisters, no kissing of women",
+   "ref": "Arts. 69-71 (Latin 55, 56, 72)",
+   "lines": [
+    4713,
+    4797
+   ],
+   "anchor": {
+    "line": 4751,
+    "words": "Perillouse chose est compaignie de feme"
+   },
+   "speaker": "The Rule's legislators",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Married men could join the confraternity on terms but not wear white or live with the brothers; receiving sisters is stopped; brothers may kiss no woman, even mother or sister.",
+   "limit": "A men's order's own rule for itself. It gives the legislators' view of women, not women's voices. The editor notes one later case of a woman vowed to the order."
+  },
+  {
+   "id": "p5",
+   "label": "Offences that cost a brother his place in the order",
+   "ref": "Arts. 224-232",
+   "lines": [
+    8534,
+    8591
+   ],
+   "anchor": {
+    "line": 8539,
+    "words": "La première chose par qui frère dou Temple"
+   },
+   "speaker": "The statutes of the order",
+   "questions": [],
+   "establishes": "Lists nine causes of expulsion, among them simony, revealing chapter business, killing a Christian, theft, plotting, going over to the Saracens, heresy and fleeing the standard.",
+   "limit": "An early form of the penal code, according to the editor, who says a later version adds two offences. It states rules, not cases."
+  },
+  {
+   "id": "p6",
+   "label": "How brothers might punish a slave of the house",
+   "ref": "Art. 336",
+   "lines": [
+    10127,
+    10158
+   ],
+   "anchor": {
+    "line": 10128,
+    "words": "ne doit batre esclaf"
+   },
+   "speaker": "The statutes of the order",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "The order had slaves. A brother needed leave to iron, pillory or run through a slave, but could whip one who had earned it without leave, taking care not to maim.",
+   "limit": "A disciplinary rule from the conventual regulations, undated by the editor; the scan misprints its number as 330. It does not show how often it was applied."
+  },
+  {
+   "id": "p7",
+   "label": "Receiving a brother: warnings, questions and vows",
+   "ref": "Arts. 657-678",
+   "lines": [
+    15837,
+    16179
+   ],
+   "anchor": {
+    "line": 15906,
+    "words": "vos requerés mult grant chose"
+   },
+   "speaker": "The presiding officer and the applicant, as scripted in the ritual",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "The applicant hears the hardships and the motives he should have, answers questions on marriage, other vows, debt, health and status, and vows obedience, chastity, poverty and help for the Holy Land.",
+   "limit": "A scripted form of admission, not a record of one man's reception. The footnotes report a lost leaf in the Paris and in the Rome manuscript."
+  }
+ ]
+}

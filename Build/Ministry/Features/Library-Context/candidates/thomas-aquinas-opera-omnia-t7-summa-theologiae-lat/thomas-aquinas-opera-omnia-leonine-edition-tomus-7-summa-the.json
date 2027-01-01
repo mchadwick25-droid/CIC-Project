@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-aquinas-opera-omnia-t7-summa-theologiae-lat/thomas-aquinas-opera-omnia-leonine-edition-tomus-7-summa-the",
+ "file": "thomas-aquinas_opera-omnia-t7-summa-theologiae-lat_leonine1892.txt",
+ "title": "Summa theologiae, first half of the Second Part, questions 71 to 114: sin, law and grace (with Cajetan's commentary)",
+ "row_ids": [
+  "thomas-aquinas_opera-omnia-t7-summa-theologiae-lat_leonine1892--thomas-aquinas-opera-omnia-leonine-edition-tomus-7-summa-theolog"
+ ],
+ "work_lines": [
+  18,
+  63050
+ ],
+ "in_brief": "Thomas Aquinas's Latin questions on sin, law and grace, printed in 1892 with Cardinal Cajetan's later commentary. Each article opens with arguments Thomas answers, so read his reply.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the text as the work of Thomas Aquinas of the Order of Preachers, with commentaries by Thomas de Vio Cajetan, a cardinal of the same order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "THOMAE  AQUINATIS"
+    },
+    {
+     "line": 53,
+     "words": "THOMAE  DE  YIO  CAIETANI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This volume holds questions 71 to 114 of the first half of the Second Part, on sin, law and grace, each split into articles that argue a single point.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "A  QUAESTIONE  LXXI  AD  QUAESTIONEM  CXIV"
+    },
+    {
+     "line": 147,
+     "words": "IN    SEX    ARTICULOS    DIVISA"
+    },
+    {
+     "line": 145,
+     "words": "DE  VITIIS  ET  PECCATIS  SECUNDUM  SE"
+    },
+    {
+     "line": 25027,
+     "words": "UTRUM  LEX  SIT  ALIQUID  RATIONIS"
+    },
+    {
+     "line": 56698,
+     "words": "DE  EFFECTIBUS  GRATIAE."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "An article opens with arguments Thomas means to answer. His own view comes after 'Respondeo dicendum' and in the numbered answers. Quoting an opening 'it seems' as his teaching reverses him.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14777,
+     "words": "D  PRiMUM  sic  PROCEDiTUR.  Videtur  quod"
+    },
+    {
+     "line": 14832,
+     "words": "Respondeo  dicendum  quod  secundum  fidem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Long blocks headed 'Commentaria Cardinalis Caietani' are Cajetan's commentary, printed between and beside the articles. They are not Thomas's words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 364,
+     "words": "Commentaria  Cardinalis  Caietani"
+    },
+    {
+     "line": 367,
+     "words": "IN  titulo  quaestionis  septuagesimaeprimae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Thomas argues as a theologian bound to Catholic faith: on original sin he opens by saying what must be held according to that faith, then reasons about how it can be.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14832,
+     "words": "secundum  fidem"
+    },
+    {
+     "line": 14928,
+     "words": "alia  via  procedendum  est"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The prologue to the whole work, printed in volume 4 of this edition, says Thomas means to set out Christian teaching in a way suited to the instruction of beginners.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 870,
+     "words": "gruit  ad  eruditionem  incipientium."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The same prologue says beginners were hindered by others' writings: too many useless questions, teaching out of proper order, and repetition that bred weariness and confusion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 874,
+     "words": "plurimum  impediri :  partim  quidem  propter"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Thomas argues from named authorities, among them scripture, Augustine and Aristotle, whom he calls 'the Philosopher'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14824,
+     "words": "Sed  contra  est  quod  Apostolus  dicit,  Rom.v"
+    },
+    {
+     "line": 14808,
+     "words": "Philosophus  dicit,  in  III  Ethic."
+    },
+    {
+     "line": 14838,
+     "words": "ut  patet  per  Augustinum  in  plurimis  suis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Cajetan also tests the argument. On keeping the old ceremonies he raises a doubt that Augustine and Thomas erred, then upholds their conclusion, citing the Council of Florence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43970,
+     "words": "Videtur  autem  quod  Augustinus  et  Auctor  in  ea"
+    },
+    {
+     "line": 44000,
+     "words": "ideo  utrumque  salvare  oportet."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "Thomas's part is older than his death. A chronological table in the 1735 Acta Sanctorum, scanned with errors, puts that in 1274. When within his life it was written is not settled here.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "acta-sanctorum_martii-tomus-1-lat_1735.txt",
+     "line": 9489,
+     "words": "An.  1 274  S.  Thomas  Aquinas"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "Cajetan signs off his commentary at Rome on 29 December 1511. The editors of volume 6 treat a Venice printing of 1514 as the first.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61637,
+     "words": "Romae,  anno  salutis  mdxi"
+    },
+    {
+     "line": 61638,
+     "words": "die  xxix  mensis  Decembris"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t6-summa-theologiae-lat_leonine1891.txt",
+     "line": 197,
+     "words": "tanquam  omnium  prima  habenda  est"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text is in Latin, both Thomas's articles and Cajetan's commentary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "CONSEQUENTER  considerandum  est  de  vitiis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is volume 7 of the Leonine edition, printed at Rome by the press of the Propaganda Fide in 1892. Its title page says the text was checked against Vatican manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "AD  CODICES  MANUSCRIPTOS  VATICANOS  EXACTA"
+    },
+    {
+     "line": 75,
+     "words": "PROPAGANDA  FIDE MDCCCXCII"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Notes under the columns record variant readings from the witnesses, marked by letters. This copy is machine-read from a two-column page, so notes, running heads and text are interleaved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "a)  contrariantur.  -  contrariatur  codices."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The letters in the variant notes appear to be those explained in volume 6, which lists eleven manuscripts in the Vatican library and a Venice printing of 1478 for this half of the Second Part.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3708,
+     "words": "singularum.  -  sinf;ularium  ABCDEGHIKLa"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t6-summa-theologiae-lat_leonine1891.txt",
+     "line": 107,
+     "words": "inservierunt  sequentes  codices  Bibliothecae  Apostolicae"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t6-summa-theologiae-lat_leonine1891.txt",
+     "line": 186,
+     "words": "Anno  domini  M.cccc.Lxxvni"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "The title pages (lines 18-150) and the end of the volume (lines 62900-63088); no preface by the editors was found in this volume by searching for 'praefatio'."
+  },
+  {
+   "field": "date",
+   "looked_in": "Volume 4's preface and prologue (lines 170-900) and the dated table in the 1735 Acta Sanctorum; no year for the writing of these questions was found."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Does the first sin pass to Adam's descendants?",
+   "ref": "Summa theologiae I-II, q. 81, art. 1",
+   "lines": [
+    14765,
+    15029
+   ],
+   "anchor": {
+    "line": 14834,
+    "words": "originaliter  transit  in  posteros"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Thomas holds that the first sin passes by origin to descendants, which is why newborns are baptised; he compares the whole race to one body moved by one will.",
+   "limit": "One theologian's account. He rejects other explanations of how it passes. Cajetan's commentary follows from the next lines and is not part of the article."
+  },
+  {
+   "id": "p2",
+   "label": "Can the devil make a person sin?",
+   "ref": "Summa theologiae I-II, q. 80, art. 1",
+   "lines": [
+    13976,
+    14158
+   ],
+   "anchor": {
+    "line": 14107,
+    "words": "diabolus  non  sit  causa  peccati"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "The devil is not the direct or sufficient cause of sin; he can only persuade or set something desirable before a person. The person's own will is the direct cause.",
+   "limit": "A scholastic analysis of causes. It says what the devil can do to the will, not how ordinary believers experienced temptation."
+  },
+  {
+   "id": "p3",
+   "label": "Does any sin deserve eternal punishment?",
+   "ref": "Summa theologiae I-II, q. 87, art. 3",
+   "lines": [
+    20863,
+    21024
+   ],
+   "anchor": {
+    "line": 20938,
+    "words": "inducunt  reatum  aeter"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C3.S2"
+   ],
+   "establishes": "Sins that turn a person from God and take away charity are of themselves beyond repair and carry a debt of eternal punishment, though God's power can repair them.",
+   "limit": "Thomas's argument for the justice of endless punishment, answering objections that it is out of proportion. It speaks of kinds of sin, not of particular persons."
+  },
+  {
+   "id": "p4",
+   "label": "Keeping the Jewish law after Christ's passion",
+   "ref": "Summa theologiae I-II, q. 103, art. 4",
+   "lines": [
+    43695,
+    43962
+   ],
+   "anchor": {
+    "line": 43780,
+    "words": "ita  etiam  peccaret  mortaliter"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Thomas holds that keeping the old law's ceremonies now is mortal sin, weighs Jerome against Augustine on the apostles, and follows Augustine's three periods of time.",
+   "limit": "A Christian theologian's verdict on Jewish observance, written from outside it. It is not evidence of how Jews or Jewish believers understood their practice.",
+   "read_with": "Cajetan's commentary after it (from line 43963) tests the reasoning and upholds it."
+  },
+  {
+   "id": "p5",
+   "label": "Old law on slaves, wives and children",
+   "ref": "Summa theologiae I-II, q. 105, art. 4",
+   "lines": [
+    46457,
+    46880
+   ],
+   "anchor": {
+    "line": 46596,
+    "words": "Nam  quantum  ad  servos"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C8.S3",
+    "C8.S4"
+   ],
+   "establishes": "Thomas defends Mosaic household law as fitting: sabbath rest, release in the seventh year for Israelite servants, no penalty where a beaten slave died days later, and divorce permitted only for hardness of heart.",
+   "limit": "His defence of Old Testament laws, not a rule he lays down for Christians of his own day or an account of their households. He treats a slave as the master's possession."
+  },
+  {
+   "id": "p6",
+   "label": "Can anyone earn eternal life without grace?",
+   "ref": "Summa theologiae I-II, q. 109, art. 5",
+   "lines": [
+    51564,
+    51687
+   ],
+   "anchor": {
+    "line": 51619,
+    "words": "sine  gratia  homo  non  potest  mereri"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Eternal life exceeds what human nature can reach, so without grace no one can merit it, though by nature people can do some good things such as farming or friendship.",
+   "limit": "One article within a longer question on grace; merit itself is treated later, in question 114."
+  },
+  {
+   "id": "p7",
+   "label": "Can a person know they are in grace?",
+   "ref": "Summa theologiae I-II, q. 112, art. 5",
+   "lines": [
+    56444,
+    56642
+   ],
+   "anchor": {
+    "line": 56563,
+    "words": "coniecturaliter"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "No one can know with certainty without a special revelation; a person may judge by signs, such as delight in God and no awareness of mortal sin, but only imperfectly.",
+   "limit": "Thomas's theological answer. It speaks of knowing one's present state, not of whether a person will persevere to the end."
+  }
+ ]
+}

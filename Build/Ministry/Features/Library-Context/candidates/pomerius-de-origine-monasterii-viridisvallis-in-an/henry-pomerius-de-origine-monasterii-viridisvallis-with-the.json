@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "pomerius-de-origine-monasterii-viridisvallis-in-an/henry-pomerius-de-origine-monasterii-viridisvallis-with-the",
+ "file": "pomerius_de-origine-monasterii-viridisvallis-in-analecta-bollandiana-4-lat_1885.txt",
+ "title": "Henry Pomerius, The Origin of the Monastery of Groenendael, with the Life of Ruusbroec",
+ "row_ids": [
+  "pomerius_de-origine-monasterii-viridisvallis-in-analecta-bollandiana-4-lat_1885--henry-pomerius-de-origine-monasterii-viridisvallis-with-the-life-of-ruusbroec-analecta-bollandiana-4"
+ ],
+ "work_lines": [
+  15492,
+  18632
+ ],
+ "in_brief": "A Latin history of the house of Groenendael, holding a Life of its first prior, John Ruusbroec, by a later brother of the house. The editors date it within 1414 to 1421. It is reverent, tells miracles and visions, and relies on brothers' reports.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Henry Pomerius, a brother of Groenendael (the Green Valley), wrote this history of his house with a Life of its first prior, John Ruusbroec.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15175,
+     "words": "conscriptam ab Henrico Pomerio"
+    },
+    {
+     "line": 15539,
+     "words": "Et ego, minimus frater Viridis Vallis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editors say Pomerius was born at Brussels in 1382, a year after Ruusbroec died, was a schoolmaster and Louvain town secretary before entering religion, and died in 1469.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15278,
+     "words": "Natus est Henricus Pomerius Bruxellis"
+    },
+    {
+     "line": 15287,
+     "words": "secretarius juratus opidi Lovanii"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editors' preface dates the book between 1414 and 1421; their closing note argues for 1417 to 1421.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15352,
+     "words": "absolutus fuit intra annos 1414 et 1421"
+    },
+    {
+     "line": 19303,
+     "words": "intra annos 1417 ac 1421 Vitam Rusbrochii scripsisse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Pomerius addresses the brothers at Bethleem near Louvain, and with them all the faithful, especially canons regular.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15542,
+     "words": "vobis in Bethleem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says he took up the work reluctantly, overcome by obedience to a superior's command.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15508,
+     "words": "victus obedientia, huic opusculo manum apposui"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He says he relies on John of Holaer and John of Schoonhoven, brothers who declare they saw these things or heard them by truthful report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15555,
+     "words": "scribo relatione didici tam credibilium personarum"
+    },
+    {
+     "line": 15587,
+     "words": "confratrum nostri"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The editors argue that Schoonhoven wrote a Life of Ruusbroec, now lost, which passed into Pomerius's second part; they note others deny it existed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15252,
+     "words": "transcribi legique desierit, et tandem perierit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It has three parts: the beginnings of the house, the life and ways of Ruusbroec, and the lay cook John of Leeuwen with others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15598,
+     "words": "Deinceps ad vitam et mores laudabiles"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is a reverent account from inside the house, written chiefly for love of Ruusbroec, and it reports miracles and visions of him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15600,
+     "words": "cujus amore et reverentia principaliter coepi"
+    },
+    {
+     "line": 17828,
+     "words": "tantae tamen integritatis fuere reperta"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Pomerius writes in Latin. He lists Ruusbroec's books and gives their opening words in what he calls \"our idiom\", which is not Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17205,
+     "words": "nostro idiomate"
+    },
+    {
+     "line": 15549,
+     "words": "inculto et humili stilo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The Bollandists printed it in 1885 in Analecta Bollandiana, from a Brussels manuscript, which they describe as of the fifteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15175,
+     "words": "nunc primum e codice Bibliothecae"
+    },
+    {
+     "line": 15192,
+     "words": "codex eodem seculo quo vixit Pomerius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Pomerius calls Ruusbroec sixty years old when he moved to Groenendael; the editors' note says fifty would be right.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16750,
+     "words": "Postquam autem jam sexagenarius"
+    },
+    {
+     "line": 16803,
+     "words": "Quinquagenarius potius dicendus erat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "After the third part the volume prints William Jordaens's lament for the deacon John of Cureghem. It is a separate work, not Pomerius's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19249,
+     "words": "Explicit planctus venerabilis fratris Wilhelmi Jordani"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editors praise Pomerius as highly trustworthy. As one of two reasons for printing the Life then, they say the archbishop of Mechelen was pressing Rome to ratify Ruusbroec's public cult.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15272,
+     "words": "nemo fortassis majorem"
+    },
+    {
+     "line": 15404,
+     "words": "apud Sanctam Sedem ut cultus publicus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editors' preface and closing note (lines 15162-15375, 19261-19303) and the prologue (lines 15497-15610); none says where Pomerius wrote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A scorned community takes a rule",
+   "ref": "Part I, ch. 14-17",
+   "lines": [
+    16159,
+    16352
+   ],
+   "anchor": {
+    "line": 16254,
+    "words": "coepit zizania in agrum Dominicum"
+   },
+   "speaker": "Pomerius",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The founders sought a quiet place and built a chapel, were mocked for living together in secular dress and harried by hunters, and took the habit of canons regular.",
+   "limit": "The house's own story of its start, told two generations later. It does not show what their critics held beyond what is reported here."
+  },
+  {
+   "id": "p2",
+   "label": "Masses for a mother in purgatory",
+   "ref": "Part II, ch. 2-3",
+   "lines": [
+    16606,
+    16676
+   ],
+   "anchor": {
+    "line": 16665,
+    "words": "quanto crebrius sibi taliter occurrebat"
+   },
+   "speaker": "Pomerius",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Says Ruusbroec's dead mother appeared to him asking for help, and after his first mass told him his offering had freed her from purgatory.",
+   "limit": "A vision told in a saint's Life. It shows what this house believed could happen through a mass, not a general teaching set out in argument."
+  },
+  {
+   "id": "p3",
+   "label": "Against Bloemardinne",
+   "ref": "Part II, ch. 5",
+   "lines": [
+    16716,
+    16747
+   ],
+   "anchor": {
+    "line": 16722,
+    "words": "Erat in oppido Bruxellensi eo tempore"
+   },
+   "speaker": "Pomerius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Says a Brussels woman who wrote on a spirit of liberty had a following, and that Ruusbroec, then a secular priest, opposed and exposed her writings.",
+   "limit": "Hostile and second-hand: her own writings are not quoted here. Her teaching appears only in Pomerius's hostile description."
+  },
+  {
+   "id": "p4",
+   "label": "Gerson's suspicion of a book",
+   "ref": "Part II, ch. 7",
+   "lines": [
+    16790,
+    16837
+   ],
+   "anchor": {
+    "line": 16824,
+    "words": "quod non scripta prioris originalia"
+   },
+   "speaker": "Pomerius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Says Gerson suspected a part of The Spiritual Espousals of heresy, without condemning it outright, and later honoured Ruusbroec after a letter from Schoonhoven.",
+   "limit": "Defends the prior. The change in Gerson's opinion is Pomerius's report; Gerson's own words are not given here."
+  },
+  {
+   "id": "p5",
+   "label": "Geert Groote and the fear of hell",
+   "ref": "Part II, ch. 8-11",
+   "lines": [
+    16838,
+    17006
+   ],
+   "anchor": {
+    "line": 16959,
+    "words": "adhuc nullo timore sollicitor"
+   },
+   "speaker": "Pomerius",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Groote visits, queries a passage in his books, then presses fear of hell on the prior, who answers that he is ready for whatever God decides, life or death.",
+   "limit": "Speeches recalled inside a Life meant to honour Ruusbroec. Pomerius says one report reached him through another person."
+  },
+  {
+   "id": "p6",
+   "label": "How he composed his books",
+   "ref": "Part II, ch. 14-16",
+   "lines": [
+    17105,
+    17218
+   ],
+   "anchor": {
+    "line": 17113,
+    "words": "Spiritu sancto, ea quae mente sibi occurrebant"
+   },
+   "speaker": "Pomerius",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Says Ruusbroec went alone into the forest, wrote on a wax tablet what came to him, was once found ringed by light, and lists his books.",
+   "limit": "The inspiration and the light are what the brothers told. The list of titles is useful but is this house's list."
+  },
+  {
+   "id": "p7",
+   "label": "The old priest at the altar",
+   "ref": "Part II, ch. 27-29",
+   "lines": [
+    17567,
+    17665
+   ],
+   "anchor": {
+    "line": 17625,
+    "words": "propter talia prohibeatis missas celebrare"
+   },
+   "speaker": "Pomerius",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Describes daily mass, a near collapse at the consecration, the provost telling him to stop, his plea to go on, and the way he received the Eucharist without moving his lips.",
+   "limit": "One priest's devotion, told as a mark of holiness. It is not a rule of how others received."
+  },
+  {
+   "id": "p8",
+   "label": "Death, relics and reburial",
+   "ref": "Part II, ch. 31-34",
+   "lines": [
+    17710,
+    17842
+   ],
+   "anchor": {
+    "line": 17771,
+    "words": "Capitulum XXXIII. De quibusdam reliquiis"
+   },
+   "speaker": "Pomerius",
+   "questions": [
+    "C13.S5",
+    "C12.S5"
+   ],
+   "establishes": "Reports his death in 1381, a tooth and hair kept as relics, a beguine's toothache eased, and his body found, about five years later, whole but for the tip of the nose.",
+   "limit": "Healing and preservation are claims of the house's tradition. Pomerius says he heard about the body from brothers and from laymen who had seen it."
+  }
+ ]
+}

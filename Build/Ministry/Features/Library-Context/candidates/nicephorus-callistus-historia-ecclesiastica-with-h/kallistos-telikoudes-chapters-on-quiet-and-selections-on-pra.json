@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "work_key": "nicephorus-callistus-historia-ecclesiastica-with-h/kallistos-telikoudes-chapters-on-quiet-and-selections-on-pra",
+ "file": "nicephorus-callistus_historia-ecclesiastica-with-hesychast-tracts-pg147-grc-lat_migne1865.txt",
+ "title": "Kallistos Telikoudes, chapters on quiet living and selections on prayer and attention",
+ "row_ids": [
+  "nicephorus-callistus_historia-ecclesiastica-with-hesychast-tracts-pg147-grc-lat_migne1865--kallistos-telikoudes-chapters-on-quiet-and-selections-on"
+ ],
+ "work_lines": [
+  32384,
+  33322
+ ],
+ "in_brief": "Chapters on a life of stillness and selections on prayer and attention, both printed under the name of Kallistos Telikoudes. The chapters counsel beginner monks. This uncorrected scan lacks the opening of the chapters and the end of the selections.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Migne's contents list and running heads give both pieces to Kallistos Telikoudes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "CALLISTUS TELICOUDES."
+    },
+    {
+     "line": 32544,
+     "words": "CALLISTI TELICUD"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "There are two pieces: chapters on a quiet way of life, and selections from the holy Fathers on prayer and attention.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 317,
+     "words": "Capituta de quieta eonversatione. 817"
+    },
+    {
+     "line": 32840,
+     "words": "SELECTA EX SANCTIS PATRIBUS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The chapters' opening is missing from this scan. The contents list starts them at column 817, but the text passes from another author's work to column 821.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 317,
+     "words": "Capituta de quieta eonversatione. 817"
+    },
+    {
+     "line": 32218,
+     "words": "815 CALLISTI DE PRECATIONE."
+    },
+    {
+     "line": 32387,
+     "words": "DE QUIETA CONVERSATIONE."
+    },
+    {
+     "line": 62960,
+     "words": "ΠΕΡῚ ἩΣΥΧΑΣΤΙΚΗΣ ΤΡΙΓΗΣ",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The Selections also break off before their end. The 1893 Philokalia prints both pieces and can supply the missing opening and close.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33321,
+     "words": "ineffabili bouitate, nobis parata sunt remedia"
+    },
+    {
+     "line": 33328,
+     "words": "CALLISTI CATAPIIUGTOT"
+    },
+    {
+     "line": 62957,
+     "words": "ΤΟΥ ΤΗΛΗΚΟΥΔΗ",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    },
+    {
+     "line": 63544,
+     "words": "πνευματικῆς θεωρίας καὶ ταύτην πά",
+     "file": "philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The first pages of the Selections are printed twice in this scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32840,
+     "words": "SELECTA EX SANCTIS PATRIBUS"
+    },
+    {
+     "line": 33093,
+     "words": "SELECTA EX SANCTIS PATRIBUS"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "A damaged footnote on the Selections seems to say they carry no author's name, and mentions Kallistos; the rest cannot be read.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 32927,
+     "words": "Callisti Totic"
+    },
+    {
+     "line": 33183,
+     "words": "C) Siue auctoris omine."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The chapters address a single reader as holy one, and recall what that reader has heard from the writer by living voice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32410,
+     "words": "tribus awudiisti, saucte"
+    },
+    {
+     "line": 32778,
+     "words": "predicta omnia viva voce audisti"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer teaches a life of stillness for beginner monks, built on unceasing prayer, psalms, reading, meditation and a little manual work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32553,
+     "words": "Quiuque sunt tranquillitatis opera"
+    },
+    {
+     "line": 32569,
+     "words": "Eaest monachorum qui p:cem agere incipiunt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Much of the wording on the five works of stillness also stands in the Xanthopouloi's rule in this volume; these pages do not settle who drew on whom.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 32637,
+     "words": "ὀφεῖλε! μὴ συνε,ὥς ἐξέρχεσθαι τῆς κέλλης"
+    },
+    {
+     "line": 31145,
+     "words": "συν:γῶς ἐξέρχεσθαι τῆς αὐτοῦ χέλλης."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "For chapters on prayer the writer points readers above all to the New Theologian, Hesychius and Nikephoros.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32563,
+     "words": "nis Theologi ct flesyci"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The main file gives the Greek with a Latin translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Greek with parallel or following Latin translation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca, volume 147, in an uncorrected scan; quotations need checking against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Paris: J.-P. Migne (Petit-Montrouge)"
+    },
+    {
+     "line": 9,
+     "words": "Nothing was stripped, normalised, corrected"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the contents list lines 299-330, the text lines 32384-33322, and the 1893 Philokalia heading around file lines 62940-63000"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the chapters as they survive in this scan, lines 32384-32812, and their opening in the 1893 Philokalia, file lines 62951-63000"
+  },
+  {
+   "field": "place",
+   "looked_in": "the chapters and selections, lines 32384-33322"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Changing from task to task, with prayer first",
+   "ref": "Chapters on quiet, from column 821",
+   "lines": [
+    32393,
+    32550
+   ],
+   "anchor": {
+    "line": 32410,
+    "words": "tribus awudiisti, saucte"
+   },
+   "speaker": "Kallistos Telikoudes to one reader",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "When prayer grows wearisome, turn to reading, psalms or light work and come back; prayer leads all work, and it brings peace and tears.",
+   "limit": "One teacher's counsel to one reader. The text begins mid-argument because the earlier columns are missing."
+  },
+  {
+   "id": "p2",
+   "label": "The five works of stillness and the prayer of the heart",
+   "ref": "Chapters on quiet",
+   "lines": [
+    32551,
+    32704
+   ],
+   "anchor": {
+    "line": 32553,
+    "words": "Quiuque sunt tranquillitatis opera"
+   },
+   "speaker": "Kallistos Telikoudes",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The beginner stays in his cell with unceasing prayer joined to the breath, psalms, reading and work; the prayer of the heart, with or without all its words, leads to love and tears.",
+   "limit": "Instruction for beginners in stillness. Much of the wording is shared with the Xanthopouloi rule."
+  },
+  {
+   "id": "p3",
+   "label": "Do not go looking for visions of light",
+   "ref": "Chapters on quiet, conclusion",
+   "lines": [
+    32705,
+    32815
+   ],
+   "anchor": {
+    "line": 32770,
+    "words": "eim qui tenebra est et se esse lucem fingit"
+   },
+   "speaker": "Kallistos Telikoudes",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The monk should not seek God's appearing, lest he receive darkness posing as light; if light comes unsought he should neither accept nor scorn it, but ask one able to teach.",
+   "limit": "A monastic caution about spiritual experience, addressed to one reader. The advice to ask a teacher stands in the Greek; the Latin beside it leaves it out."
+  },
+  {
+   "id": "p4",
+   "label": "Guarding the mind, at home or in the marketplace",
+   "ref": "Selections from the Fathers on prayer and attention",
+   "lines": [
+    33076,
+    33322
+   ],
+   "anchor": {
+    "line": 33291,
+    "words": "in naturali monasterio sedct"
+   },
+   "speaker": "The compiler of the Selections",
+   "questions": [
+    "C7.S3",
+    "C13.S1",
+    "C7.S2"
+   ],
+   "establishes": "Temperance and watchfulness guard the mind against the devil's darts; the body is a natural monastery anywhere; the communicant is to be clean and to live to God.",
+   "limit": "A compilation, titled as drawn from the holy Fathers, whose compiler is uncertain. It breaks off unfinished in this scan."
+  }
+ ]
+}

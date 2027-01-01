@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "anf04-tertullian4-minucius-felix-commodian-origen1/on-fasting-in-opposition-to-the-psychics-de-jejunio",
+ "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+ "title": "On Fasting, against the Psychics (De ieiunio)",
+ "row_ids": [
+  "anf04_tertullian4-minucius-felix-commodian-origen1-2--on-fasting-in-opposition-to-the-psychics-de-jejunio"
+ ],
+ "work_lines": [
+  9729,
+  10965
+ ],
+ "in_brief": "Tertullian defends the extra fasts of the New Prophecy against other Christians he calls Psychics, who treat added fasting as a free choice and the prophecy as false. It shows what was practised and disputed, in the words of a fierce partisan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome lists \"On fasts\" among the volumes Tertullian composed directly against the church; the Ante-Nicene edition prints it as his, translated by S. Thelwall.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40511,
+     "words": "He composed, moreover, directly against the church, volumes: On modesty"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40512,
+     "words": "On persecution, On fasts"
+    },
+    {
+     "line": 9739,
+     "words": "Translated by the Rev. S."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Ante-Nicene note says circa A.D. 208; Monceaux (1901) puts it after 213; Harnack (1904) soon after 217/8, early in Callistus's time.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9735,
+     "words": "[Written, say,"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 1597,
+     "words": "jejunio (après 213)"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 16654,
+     "words": "Bald  nach  217/8.    De  monog.  und  De  ieiunio"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 16043,
+     "words": "also  in  die  frühe  Zeit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer says opponents he calls Psychics reject the New Prophecies and attack his side's added fasts as novelty, heresy or false prophecy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9773,
+     "words": "the New Prophecies are rejected"
+    },
+    {
+     "line": 9787,
+     "words": "They are therefore constantly reproaching us"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "He writes for the New Prophecy's side, and says Montanus, Priscilla and Maximilla preach no other God and overturn no rule of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9773,
+     "words": "not that Montanus and Priscilla"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It argues against the Psychics, at times addressing them directly as \"you\", while speaking of \"we\" who receive the Paraclete.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10498,
+     "words": "It is the spirit of the devil"
+    },
+    {
+     "line": 10623,
+     "words": "we, who receive Him, must necessarily observe"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a polemical defence that reports the opponents' arguments and answers them with examples from the Old and New Testaments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9800,
+     "words": "For, so far as pertains to fasts, they oppose to us"
+    },
+    {
+     "line": 10205,
+     "words": "We produce, too, our remaining"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The writer says he has already published a defence of single marriage, on the related question of the limit of marrying.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9777,
+     "words": "Concerning the limit of marrying, we have already"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The opponents' views appear as the writer reports them, for example that fasting beyond fixed days is a matter of choice, not command.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9816,
+     "words": "fasting was to be indifferently observed"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "His charges against opponents' eating, drinking and conduct are sharp attacks in a quarrel, not a neutral report of how they lived.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10817,
+     "words": "For to you your belly is god"
+    },
+    {
+     "line": 10835,
+     "words": "fervour in sauce-pans"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The edition's editor says the work is designed to justify extreme Montanist fasts and makes fasting grounds for dividing believers and accusing brethren.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10891,
+     "words": "designed to justify the extremes of Montanistic fasts"
+    },
+    {
+     "line": 10906,
+     "words": "for dividing the household of faith"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English is the translation of S. Thelwall in the Ante-Nicene series.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9739,
+     "words": "Translated by the Rev. S."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "A Latin text is held in the CSEL 20 edition of Reifferscheid and Wissowa, as a scan with damaged letters and apparatus mixed into the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 15475,
+     "words": "DE IEIUNIO ADUEESUS PSYCHICOS."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The 1890 CSEL editors say this work is in no manuscript now surviving. Its text rests chiefly on Gagny's Paris edition of 1545, an editor they count untrustworthy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 323,
+     "words": "traduntur  libro  manuscripto  nunc  quidem  superstite"
+    },
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 295,
+     "words": "Tertulliani  editio  ab  Ioanne  Gangneio"
+    },
+    {
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+     "line": 346,
+     "words": "inter  suspectae  fidei  auctores  numerandum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The edition's editor lists the Psychics' fasts as yearly Paschal, Wednesdays and Fridays, and dry-food days, which he says some opposed; chapter 2 reports them calling dry-food fasts a novelty close to heathen superstition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10930,
+     "words": "to have observed a system of fasting"
+    },
+    {
+     "line": 10932,
+     "words": "We learn that the customary fasts of"
+    },
+    {
+     "line": 9826,
+     "words": "Xerophagies, however,"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the quarrel over fasting is about",
+   "ref": "ch. 1",
+   "lines": [
+    9743,
+    9793
+   ],
+   "anchor": {
+    "line": 9780,
+    "words": "battle is the battle of the secondary"
+   },
+   "speaker": "The author, against the Psychics",
+   "questions": [
+    "C7.S5",
+    "C2.S4"
+   ],
+   "establishes": "He lists the disputed practices: fasts of his side's own, stations held till evening, dry food and no bathing, and says opponents reject the New Prophecy.",
+   "limit": "One side's account of the quarrel, mixed with insults; the opponents' motives are his accusation."
+  },
+  {
+   "id": "p2",
+   "label": "The opponents' case as he reports it",
+   "ref": "ch. 2",
+   "lines": [
+    9797,
+    9872
+   ],
+   "anchor": {
+    "line": 9808,
+    "words": "they think that those days were definitely"
+   },
+   "speaker": "The author, reporting the Psychics",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "He says they keep fixed fasts only for the days when the Bridegroom was taken, leave other fasting to choice, and call dry-food fasts heathen-like.",
+   "limit": "The opponents' arguments given by their critic; he presents them in order to refute them."
+  },
+  {
+   "id": "p3",
+   "label": "Fasting and Adam's sin",
+   "ref": "ch. 3-4",
+   "lines": [
+    9874,
+    9970
+   ],
+   "anchor": {
+    "line": 9906,
+    "words": "habitually accounted food as poison"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C4.S2",
+    "C7.S5"
+   ],
+   "establishes": "He traces fasting to Adam's eating, says the cause of death passes to him with his birth, and that fasting makes God satisfaction.",
+   "limit": "His theology offered to support strict fasting; it is one writer's account of sin and satisfaction."
+  },
+  {
+   "id": "p4",
+   "label": "Stations and hours of prayer",
+   "ref": "ch. 10",
+   "lines": [
+    10334,
+    10451
+   ],
+   "anchor": {
+    "line": 10365,
+    "words": "these three hours, as being more marked"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S3",
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "He discusses fast days kept till the ninth hour or later, and the third, sixth and ninth hours as special times of prayer.",
+   "limit": "Argument for longer fasts; it shows that practice differed, since opponents ended stations at the ninth hour."
+  },
+  {
+   "id": "p5",
+   "label": "Fasting as training for prison",
+   "ref": "ch. 12",
+   "lines": [
+    10523,
+    10577
+   ],
+   "anchor": {
+    "line": 10540,
+    "words": "the prison must be familiarized"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He says fasting prepares Christians for prison and torture, and tells scornfully of Pristinus, who was given drugged wine and died denying.",
+   "limit": "The Pristinus story is a polemical anecdote against opponents' prisoners; nothing here lets it be checked."
+  },
+  {
+   "id": "p6",
+   "label": "Bishops' fasts and councils in Greece",
+   "ref": "ch. 13",
+   "lines": [
+    10581,
+    10641
+   ],
+   "anchor": {
+    "line": 10627,
+    "words": "throughout the provinces of Greece"
+   },
+   "speaker": "The author, to the Psychics",
+   "questions": [
+    "C7.S5",
+    "C7.S6",
+    "C6.S3"
+   ],
+   "establishes": "He says opponents themselves fast beyond fixed days and keep fasts bishops order, and reports councils in Greek provinces that fast and discuss deeper questions.",
+   "limit": "A debating point; the note on councils is brief and comes from one African writer."
+  },
+  {
+   "id": "p7",
+   "label": "Seasons, the Passover and the yearly dry fasts",
+   "ref": "ch. 14-15",
+   "lines": [
+    10645,
+    10744
+   ],
+   "anchor": {
+    "line": 10686,
+    "words": "xerophagies in the year"
+   },
+   "speaker": "The author, answering the charge of Judaising",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "He names a yearly Passover, fifty days of joy, Stations on the fourth and sixth days, and his side's two weeks of dry food each year.",
+   "limit": "A defence that his practice is small and lawful; it describes customs as one party states them."
+  }
+ ]
+}

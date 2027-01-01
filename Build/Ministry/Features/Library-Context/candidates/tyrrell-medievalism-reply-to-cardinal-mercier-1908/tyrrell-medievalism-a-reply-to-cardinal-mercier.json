@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "tyrrell-medievalism-reply-to-cardinal-mercier-1908/tyrrell-medievalism-a-reply-to-cardinal-mercier",
+ "file": "tyrrell_medievalism-reply-to-cardinal-mercier_1908.txt",
+ "title": "Medievalism: George Tyrrell's reply to Cardinal Mercier (1908)",
+ "row_ids": [
+  "tyrrell_medievalism-reply-to-cardinal-mercier_1908--tyrrell-medievalism-a-reply-to-cardinal-mercier"
+ ],
+ "work_lines": [
+  936,
+  6833
+ ],
+ "in_brief": "George Tyrrell's open letter of May 1908 answering Cardinal Mercier, whose Lenten Pastoral had named him as the most typical Modernist. Tyrrell owns the name Modernist, holds to the Roman Church, and rejects Mercier's view of papal authority. The book also prints Mercier's Pastoral, so both sides can be read.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is Tyrrell's open letter answering Cardinal Mercier's Lenten Pastoral of 1908, followed through point by point.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 938,
+     "words": "A   REPLY  TO   CARDINAL   MERCIER"
+    },
+    {
+     "line": 1093,
+     "words": "Permit  me  then  to  make  a  few  comments  on  the text"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The reply is signed G. Tyrrell. The title page names George Tyrrell.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6831,
+     "words": "G.  TYRRELL."
+    },
+    {
+     "line": 26,
+     "words": "GEORGE  TYRRELL"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Tyrrell signs the reply from London on 17 May 1908. He says he came across the Pastoral only after Lent was over.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6833,
+     "words": "LONDON,  May  17,  1908"
+    },
+    {
+     "line": 6798,
+     "words": "nor  did  I  know  of  its  existence  till  Lent  was over"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Tyrrell says Mercier named him as the most typical embodiment of Modernism, drew on his writings, and won the Pope's special commendation for the Pastoral.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 942,
+     "words": "to  mention  me  by name  in  your  Lenten  Pastoral"
+    },
+    {
+     "line": 947,
+     "words": "received  the  special  commendation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He addresses Mercier directly, saying he wished his words to reach the cardinal first, who might then keep them from his Pastoral's readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6806,
+     "words": "to  write  to  you,  rather  than  about  you"
+    },
+    {
+     "line": 6809,
+     "words": "to  keep  them  from  the  readers  of  your Pastoral"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Tyrrell writes as a Roman Catholic who owns the name Modernist and rejects the view that puts all teaching authority in the Pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 989,
+     "words": "I  am  not  ashamed  of  \"  Modernism"
+    },
+    {
+     "line": 6768,
+     "words": "it  seems  to  me  I  must hold  to  the  Roman  Church"
+    },
+    {
+     "line": 1535,
+     "words": "individualistic conception  of  papal  authority"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "He says he was ready to become a Catholic at eighteen and was a Jesuit at nineteen, and that he no longer accepts any of his first reasons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3668,
+     "words": "the  mature  age  of  eighteen  I  was  ready"
+    },
+    {
+     "line": 3680,
+     "words": "At nineteen  I  was  a  Jesuit"
+    },
+    {
+     "line": 3670,
+     "words": "Not  one  of  the  reasons  on which  I  acted"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He disclaims speaking for all Modernists: he says he represents himself alone, and names others who disagree with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3894,
+     "words": "I represent  myself  alone"
+    },
+    {
+     "line": 3894,
+     "words": "Abb6  Loisy  is impatient  of  me"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The volume also prints Mercier's Pastoral in English before the reply and in French after it. The English leaves out the Lenten indult.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "THE    LENTEN    PASTORAL"
+    },
+    {
+     "line": 6838,
+     "words": "LETTRE    PASTORALE    ET    MANDEMENT"
+    },
+    {
+     "line": 924,
+     "words": "Here  follows  the  Lenten  Indult"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The two sides dispute what Modernism is. Mercier defines it as faith drawn from the devout soul alone; Tyrrell calls that the opposite of the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "the  devout  soul  should  draw  the  object  and  motive"
+    },
+    {
+     "line": 1417,
+     "words": "direct  opposite  of  the  truth"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the London printing by Longmans, Green, and Co., dated 1908.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "LONGMANS,    GREEN,    AND    CO."
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1908 (title page"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The reply is in English. The Pastoral appears in English and, in the appendix, in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 940,
+     "words": "YOUR  EMINENCE"
+    },
+    {
+     "line": 6850,
+     "words": "MES   BIEN   CHERS"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Tyrrell grants that Mercier's view of the papacy is shared by the Pope, nearly all the bishops and most clergy and laity. He denies that such a majority is the Church's true consensus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2908,
+     "words": "that  in  this  view  of  the  Papacy"
+    },
+    {
+     "line": 2913,
+     "words": "majority  is  the  same  thing"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He says his standing as a Roman Catholic depends on denying that the Vatican Council settled the matter, and admits this takes ingenuity and some risk of sophistry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2925,
+     "words": "Roman  Catholic  depends"
+    },
+    {
+     "line": 2937,
+     "words": "a  certain  risk  of  sophistry"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Mercier's Pastoral set out to explain why Modernism was condemned: first in a papal list of errors of July 1907, then in the encyclical Pascendi that September.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "On  the  3rd  of  July,  1907"
+    },
+    {
+     "line": 123,
+     "words": "following  September"
+    },
+    {
+     "line": 177,
+     "words": "motives  that  have  led"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Mercier traces Tyrrell's views to a Protestant early education. Tyrrell rejects this, saying he took little interest in religious questions until he was fifteen.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 454,
+     "words": "Tyrrell is a convert whose early"
+    },
+    {
+     "line": 3654,
+     "words": "the age of fifteen, I took as little interest"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mercier: Modernism, church authority and who has left",
+   "ref": "Lenten Pastoral",
+   "lines": [
+    184,
+    311
+   ],
+   "anchor": {
+    "line": 266,
+    "words": "Before  God  and  your  conscience  you  belong to  her  no  more"
+   },
+   "speaker": "Cardinal Mercier, to his diocese, printed with Tyrrell's reply",
+   "questions": [
+    "C6.S2",
+    "C6.S4",
+    "C6.S5",
+    "C14.S7"
+   ],
+   "establishes": "Mercier defines Modernism, says the bishops united with the Pope alone teach officially, and tells those who reject this authority to leave, promising a welcome if they repent and return.",
+   "limit": "This is the cardinal's side, not Tyrrell's; it states what the reply is answering.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Tyrrell: tradition belongs to the whole Church",
+   "ref": "Ch. IV",
+   "lines": [
+    1951,
+    2102
+   ],
+   "anchor": {
+    "line": 2006,
+    "words": "every  baptised  Christian  is a  commissioned  apostle"
+   },
+   "speaker": "Tyrrell, answering Mercier",
+   "questions": [
+    "C6.S3",
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "Tyrrell argues that bishops gather and witness a tradition living in the whole Church, laity included, of which Scripture is only a part.",
+   "limit": "One Modernist's theology, argued against the official view of his day, not a statement of Catholic teaching.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "On the Vatican Council and Scripture's inerrancy",
+   "ref": "Ch. VI",
+   "lines": [
+    2901,
+    2991
+   ],
+   "anchor": {
+    "line": 2948,
+    "words": "mechanical  view  of  Scriptural  inerrancy  has"
+   },
+   "speaker": "Tyrrell",
+   "questions": [
+    "C5.S3a",
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Tyrrell denies the Vatican Council settled papal authority, says the mechanical view of Scripture's inerrancy has given way, and sets out Doellinger's case that the Council was neither free nor representative.",
+   "limit": "Tyrrell calls the case against the Council plausible but says it does not commend itself to him, since other accepted councils could be faulted likewise. His view of inerrancy is asserted, not argued."
+  },
+  {
+   "id": "p4",
+   "label": "Tyrrell on how he became a Catholic",
+   "ref": "Ch. VII",
+   "lines": [
+    3633,
+    3703
+   ],
+   "anchor": {
+    "line": 3680,
+    "words": "At nineteen  I  was  a  Jesuit"
+   },
+   "speaker": "Tyrrell, about himself",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Tyrrell says the reasons that first brought him into the Church no longer hold for him, and that study gave his Catholicism other foundations.",
+   "limit": "Recollection inside a controversy, offered to answer the charge of Protestantism."
+  },
+  {
+   "id": "p5",
+   "label": "The moral root: truthfulness against official methods",
+   "ref": "Ch. XX",
+   "lines": [
+    6493,
+    6612
+   ],
+   "anchor": {
+    "line": 6499,
+    "words": "a  rigorous  honesty  with  oneself"
+   },
+   "speaker": "Tyrrell",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Tyrrell says Modernism's difference from Medievalism is moral: honesty and respect for other minds, against diplomacy and repression in church government.",
+   "limit": "A sharp accusation by a party to the quarrel, made in general terms. The officials he accuses do not answer here."
+  },
+  {
+   "id": "p6",
+   "label": "Why he holds to the Roman Church",
+   "ref": "Conclusion",
+   "lines": [
+    6701,
+    6794
+   ],
+   "anchor": {
+    "line": 6714,
+    "words": "If  the  Roman  Church  still holds  me"
+   },
+   "speaker": "Tyrrell",
+   "questions": [
+    "C14.S4",
+    "C14.S7"
+   ],
+   "establishes": "Tyrrell stays because of the Church's old and wide Christian experience, says no excommunication can cut his inward bond, and would look elsewhere if the Council had wholly succeeded.",
+   "limit": "One man's stance in May 1908; it does not show what others censured did."
+  }
+ ]
+}

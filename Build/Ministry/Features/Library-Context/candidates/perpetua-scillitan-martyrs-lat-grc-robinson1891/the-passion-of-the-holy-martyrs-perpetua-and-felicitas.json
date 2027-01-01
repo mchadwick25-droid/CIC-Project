@@ -1,0 +1,497 @@
+{
+ "schema_version": 1,
+ "work_key": "perpetua-scillitan-martyrs-lat-grc-robinson1891/the-passion-of-the-holy-martyrs-perpetua-and-felicitas",
+ "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt",
+ "title": "The Passion of the Holy Martyrs Perpetua and Felicitas (Latin, with Greek version)",
+ "row_ids": [
+  "perpetua-scillitan-martyrs-lat-grc_robinson1891--the-passion-of-the-holy-martyrs-perpetua-and-felicitas"
+ ],
+ "work_lines": [
+  3438,
+  6647
+ ],
+ "in_brief": "An account of Christian martyrs, joining Perpetua's prison record and Saturus's vision to a narrator's frame that tells of the deaths in the amphitheatre. Robinson's 1891 edition prints Latin and Greek. Who compiled it is disputed, and the held scan is often damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The compiler says Perpetua herself told the whole course of her martyrdom from that point and left it written by her own hand and in her own understanding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3638,
+     "words": "haec ordinem"
+    },
+    {
+     "line": 3640,
+     "words": "Manu sua et suo sensu reliquit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A second first-person section is Saturus's vision, which the text says he wrote himself. The framing narrative says it carries out Perpetua's charge to record the games.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5242,
+     "words": "XI. Sed et Saturus benedictus hanc uisionem suam edidit"
+    },
+    {
+     "line": 5737,
+     "words": "mentum tantae gloriae describendae, tamen quasi mandatum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Who compiled the frame is disputed. Robinson (1891) argues for Tertullian, the ANF editor thinks Tertullian only edited it, and the ANF translator calls the writer unknown.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2859,
+     "words": "the composition points to Tertullian as its author"
+    },
+    {
+     "line": 59449,
+     "words": "think Tertullian was the <i>editor</i> of the story, not its",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 59475,
+     "words": "Who the writer of the remaining portion was, is not",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Robinson calls Geta Caesar's birthday the text's only decisive note of time. The ANF translator dates the deaths about 202, under Septimius Severus. The Greek heading names Valerian and Gallienus, which Robinson calls a mistake.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4763,
+     "words": "natale tune Getae Caesaris"
+    },
+    {
+     "line": 984,
+     "words": "only decisive note of time"
+    },
+    {
+     "line": 59461,
+     "words": "reign of Septimius Severus, about the year 202",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 1078,
+     "words": "same mistake as to the emperors"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Robinson says the Monte Cassino Latin names no town and argues for Carthage, which the ANF translator calls the general opinion. The Greek version and some later notices say Thuburbo, which he doubts.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1565,
+     "words": "no locality whatever is assigned to the"
+    },
+    {
+     "line": 1571,
+     "words": "remains rested in a Basilica at Carthage which bore their names"
+    },
+    {
+     "line": 1755,
+     "words": "So that we may regard the whole"
+    },
+    {
+     "line": 59468,
+     "words": "general opinion is, that Carthage was the scene",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Robinson argues the Latin is the original and the Greek a later translation; he reports that Harris, who first held the reverse, changed his view. The ANF notice quotes Milman for a Greek original.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "support the view that the Latin is the original and the Greek a"
+    },
+    {
+     "line": 311,
+     "words": "seen reason to change"
+    },
+    {
+     "line": 59485,
+     "words": "indications that the acts of these African martyrs are translated from",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Robinson says only one manuscript keeps the work nearly whole. Two other Latin witnesses lack the preface. A Greek version, found in Jerusalem in 1889, keeps it in altered form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "in only one manuscript"
+    },
+    {
+     "line": 218,
+     "words": "In the spring of the year"
+    },
+    {
+     "line": 855,
+     "words": "Montanistic tendency, or to a desire to shorten the treatise for"
+    },
+    {
+     "line": 3089,
+     "words": "in a modified form in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A narrator's frame holds two first-person accounts: Perpetua's of prison, hearing and visions, and Saturus's vision. The frame then tells of the deaths in the amphitheatre.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3640,
+     "words": "Manu sua et suo sensu reliquit"
+    },
+    {
+     "line": 5548,
+     "words": "Hae uisiones insigniores ipsorum martyrum"
+    },
+    {
+     "line": 5904,
+     "words": "Inluxit dies uictoriae illorum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The preface says new proofs of faith, like the old ones, should be written down and read so that God is honoured and people are strengthened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3450,
+     "words": "Si uetera fidei exempla, et Dei gratiam testificantia"
+    },
+    {
+     "line": 3622,
+     "words": "digerimus et ad gloriam Dei lectione celebramus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The preface addresses brothers and little children, so that those who were present may remember and those who now learn by hearing may share with the martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3628,
+     "words": "fratres et filioli"
+    },
+    {
+     "line": 3629,
+     "words": "rememoremini gloriae Domini"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The narrator writes as a believer who honours new prophecies and new visions as promised gifts of the Spirit, and will not have God's grace confined to ancient times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3618,
+     "words": "nouas pariter repromissas et agnoscimus et honoramus"
+    },
+    {
+     "line": 3623,
+     "words": "aut imbecillitas aut desperatio fidel apud ueteres tantum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The work's Montanism is argued. Robinson calls its tone distinctly Montanistic, meaning its stress on the Spirit's present work. The ANF translator reports that some called the narrator, or the martyrs too, Montanists.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3080,
+     "words": "The distinctly Montanistic tone of the Martyrdom"
+    },
+    {
+     "line": 3093,
+     "words": "connoting the emphasis laid on the present work"
+    },
+    {
+     "line": 59476,
+     "words": "some have maintained",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Robinson suggests the visions drew on the Shepherd of Hermas and the Apocalypse of Peter. This is his argument from likeness; he words it cautiously.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "Visions appear to be the Shepherd of Hermas and the Apocalypse"
+    },
+    {
+     "line": 1773,
+     "words": "Visions of the African Martyrs may have been suggested by the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Robinson's 1891 Cambridge edition: a fresh Latin text from the manuscripts, printed with the Greek and notes. The held file is uncorrected scan text and often damaged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "edition I have given a fresh recension of the Latin text from the"
+    },
+    {
+     "line": 8,
+     "words": "no OCR error corrected"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The shorter Latin Acts are a different, later rewriting with a long exchange before the judge. Robinson judges that material untrustworthy, so do not quote it as this Passion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1017,
+     "words": "There was no account of the"
+    },
+    {
+     "line": 1020,
+     "words": "terial carries with it its own condemnation"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Robinson finds separate styles in the parts by Perpetua, Saturus and the compiler, and so accepts the martyrs as authors. He also thinks the compiler smoothed away Perpetua's rougher phrases.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2811,
+     "words": "Perpetua has a distinct style of her own"
+    },
+    {
+     "line": 2820,
+     "words": "a fair case may be made"
+    },
+    {
+     "line": 2816,
+     "words": "the rougher phrases"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: new visions and gifts of the Spirit belong to now",
+   "ref": "ch. I",
+   "lines": [
+    3450,
+    3632
+   ],
+   "anchor": {
+    "line": 3625,
+    "words": "cum semper Deus operetur quae"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The narrator holds that the Spirit still gives prophecies, visions and powers to the church, and that new examples deserve recording and reading.",
+   "limit": "One narrator's argument, apparently against people who rank old things higher. The Greek pages and apparatus are interleaved."
+  },
+  {
+   "id": "p2",
+   "label": "Perpetua: her father, baptism and first days in prison",
+   "ref": "chs. II-III",
+   "lines": [
+    3633,
+    4014
+   ],
+   "anchor": {
+    "line": 3798,
+    "words": "nisi quod sum, Christiana"
+   },
+   "speaker": "The narrator, then Perpetua in the first person, quoting her father",
+   "questions": [
+    "C8.S1",
+    "C9.S1"
+   ],
+   "establishes": "A young married mother tells how she called herself Christian to her father, was baptised, was jailed, and feared for her nursing child.",
+   "limit": "Her own account as the compiler transmits it. It shows one household and one imprisonment, not prison or baptism in general."
+  },
+  {
+   "id": "p3",
+   "label": "The hearing before Hilarianus and the sentence",
+   "ref": "ch. VI",
+   "lines": [
+    4409,
+    4615
+   ],
+   "anchor": {
+    "line": 4419,
+    "words": "Christiana es? inquit"
+   },
+   "speaker": "Perpetua, quoting her father and Hilarianus",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Asked to sacrifice for the emperors' safety, she refuses, says she is Christian, and is condemned with the others to the beasts; her father is beaten.",
+   "limit": "A prisoner's own account of one hearing before an acting governor, not an official court record."
+  },
+  {
+   "id": "p4",
+   "label": "Dinocrates: praying for a dead brother",
+   "ref": "chs. VII-VIII",
+   "lines": [
+    4616,
+    4802
+   ],
+   "anchor": {
+    "line": 4620,
+    "words": "pro eo petere debere"
+   },
+   "speaker": "Perpetua",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "She prays for her brother, dead at seven; she sees him thirsty in a dark place, later washed and drinking, and understands he was moved from punishment.",
+   "limit": "One martyr's visions and her reading of them. Visions and a prayer, not a statement of doctrine about the dead."
+  },
+  {
+   "id": "p5",
+   "label": "The vision of the fight with the Egyptian",
+   "ref": "ch. X",
+   "lines": [
+    4840,
+    5241
+   ],
+   "anchor": {
+    "line": 5239,
+    "words": "sed contra diabolum esse pugnaturam"
+   },
+   "speaker": "Perpetua",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "On the eve of the games she sees herself made a man, beating an Egyptian, and concludes her real fight is against the devil.",
+   "limit": "A dream and her interpretation of it, the end of her own writing. It is not a statement about women or Egyptians in general."
+  },
+  {
+   "id": "p6",
+   "label": "Saturus sees paradise, a bishop and a presbyter",
+   "ref": "chs. XI-XIII",
+   "lines": [
+    5242,
+    5546
+   ],
+   "anchor": {
+    "line": 5541,
+    "words": "Corrige plebem tuam"
+   },
+   "speaker": "Saturus, quoting angels, elders, Optatus and Aspasius",
+   "questions": [
+    "C3.S6",
+    "C6.S8"
+   ],
+   "establishes": "Saturus sees angels, a garden and the throne, then Bishop Optatus and the presbyter-teacher Aspasius apart and sad, and angels telling Optatus to correct his quarrelling people.",
+   "limit": "One martyr's vision. It shows his picture of heaven and of a local quarrel, not what that quarrel was about."
+  },
+  {
+   "id": "p7",
+   "label": "Felicitas gives birth; Perpetua challenges the tribune",
+   "ref": "chs. XV-XVI",
+   "lines": [
+    5554,
+    5884
+   ],
+   "anchor": {
+    "line": 5729,
+    "words": "Modo ego patior quod patior"
+   },
+   "speaker": "The narrator, quoting a jailer, Felicitas and Perpetua",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Felicitas, eight months pregnant, bears a daughter before the games and says another will suffer in her; Perpetua wins better treatment from the tribune.",
+   "limit": "The narrator's account. The saying of Felicitas reaches us only through his report."
+  },
+  {
+   "id": "p8",
+   "label": "The last meal, the amphitheatre and the deaths",
+   "ref": "chs. XVII-XXI",
+   "lines": [
+    5886,
+    6589
+   ],
+   "anchor": {
+    "line": 6313,
+    "words": "pudoris potius memor quam"
+   },
+   "speaker": "The narrator, quoting martyrs and crowd",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "The prisoners turn their last meal into an agape, warn onlookers, face the animals and die by the sword; Saturninus had wished to face every beast.",
+   "limit": "A believer's celebrating account of one spectacle. It does not show how many suffered elsewhere or how often.",
+   "read_with": "p1"
+  }
+ ]
+}

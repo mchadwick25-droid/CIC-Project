@@ -1,0 +1,483 @@
+{
+ "schema_version": 1,
+ "work_key": "waldensians-nobla-leicon-pro-destefano1909/la-nobla-lei-on-the-noble-lesson-waldensian-poem-critical-te",
+ "file": "waldensians_nobla-leicon-pro_destefano1909.txt",
+ "title": "The Noble Lesson (La Nobla Leiçon), a Waldensian poem, in De Stefano's 1909 critical text",
+ "row_ids": [
+  "waldensians_nobla-leicon-pro_destefano1909--la-nobla-leicon-the-noble-lesson-waldensian-poem-critical-2",
+  "waldensians_nobla-leicon-pro_destefano1909--la-nobla-leicon-the-noble-lesson-waldensian-poem-critical"
+ ],
+ "work_lines": [
+  5412,
+  7985
+ ],
+ "in_brief": "A Waldensian poem of religious teaching by an unknown author. It joins Bible history, moral precept and a warning that the end is near, speaking from the side of the persecuted. Its date is disputed, and this 1909 critical text often repairs lines.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1909 editor says nothing is known of who wrote the seven Waldensian poems, this one among them. He takes its author to be a Waldensian of the Cottian Alps.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 242,
+     "words": "La Noble Leçon étant l’œuvre d’un poète vaudois"
+    },
+    {
+     "line": 434,
+     "words": "pour auteur un Vaudois des Alpes Cottiennes"
+    },
+    {
+     "line": 555,
+     "words": "savons rien de leur origine et de leurs auteurs"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Line 6 of the edited text says 1100 years are fully complete since the hour was written that we are in the last time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5425,
+     "words": "Ben ha mil e cent anç compli entierament"
+    },
+    {
+     "line": 5426,
+     "words": "Que fo [ejscripta l’ora; c’ar sen al derier temp."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor accepts 1100 as the text's reading but judges that the poem cannot be older than the later fourteenth century, probably its end.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4856,
+     "words": "tout en admettant que le texte portait bien la date"
+    },
+    {
+     "line": 4857,
+     "words": "je suis persuadé que le poème n’a pu être composé qu’à"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The date is disputed. The editor reports that Montet thought the original read 1400, that one fragment does read 1400, and that others placed the poem much earlier.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4820,
+     "words": "M. Montet a soutenu, dès lors, que l'original devait bien plutôt"
+    },
+    {
+     "line": 4825,
+     "words": "que C* ne la donne réellement en chiffres romains"
+    },
+    {
+     "line": 4774,
+     "words": "sur elle pour faire remonter au XIl"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editor knows four manuscripts with the full text, at Geneva, Cambridge, Dublin and Zurich, the last from the eighteenth century, besides a short fragment at Cambridge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 736,
+     "words": "le texte complet de la Noble Leçon sont au nombre de quatre"
+    },
+    {
+     "line": 812,
+     "words": "Nous devons mentionner ici un manuscrit fragmentaire"
+    },
+    {
+     "line": 874,
+     "words": "Date du XVIII"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "De Stefano's 1909 critical text prefers the Geneva and Dublin family of readings but follows the spelling of the Cambridge manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2362,
+     "words": "la famille a semble"
+    },
+    {
+     "line": 2398,
+     "words": "j’ai préféré adopter celle du"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The editor often repairs lines for sense or metre, adding, dropping or changing words; he says, for one, that he supplied the angel Gabriel's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6488,
+     "words": "J’ai pris la liberté de"
+    },
+    {
+     "line": 6489,
+     "words": "pléter le vers avec le nom de l’ange"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The held file calls the verse Old Occitan. The 1909 editor finds its language fairly modern, much like fifteenth-century speech on the western side of the Cottian Alps, but no certain guide to date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Old Occitan verse and manuscript variants"
+    },
+    {
+     "line": 5293,
+     "words": "malheureusement point possible d’en tirer une induction"
+    },
+    {
+     "line": 7,
+     "words": "Old Occitan verse and manuscript variants"
+    },
+    {
+     "line": 5296,
+     "words": "la langue du poème est relativement assez"
+    },
+    {
+     "line": 5326,
+     "words": "elle ressemble beaucoup aux dialectes parlés au XV"
+    },
+    {
+     "line": 5327,
+     "words": "siècle sur le versant occidental des Alpes Cottiennes"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The editor classes it as religious teaching verse with three strands: Bible history, moral precept, and warning of the coming judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3308,
+     "words": "notre poème prend donc place parmi"
+    },
+    {
+     "line": 3315,
+     "words": "les motifs qui forment le tissu de la Noble Leçon sont au"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The poem addresses its hearers as brothers and calls them to hear a noble lesson.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5415,
+     "words": "O fraires, entende una nobla leiçon"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The opening urges watching, prayer and good works because \"we see\" the world nearing its end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5417,
+     "words": "Sovent deven velhar e istar en oracion"
+    },
+    {
+     "line": 5423,
+     "words": "Car nos veen aquest mont de la fin apropiar"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The poem speaks from the side of the persecuted: it says a good person who will not swear, lie, kill or take revenge is called vaudes and judged punishable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7484,
+     "words": "Que non volha maudire, ni jurar, ni mentir"
+    },
+    {
+     "line": 7490,
+     "words": "Ilh diçon qu’ es vaudes e degne de punir"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor reads the poem's two paths after death as the Waldensian denial of purgatory. The line itself names two paths only.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3552,
+     "words": "la négation de l’existence du Purgatoire"
+    },
+    {
+     "line": 5501,
+     "words": "Que tuit li ome del mont per dui chamin tenren"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor reports that the poem's text reached us in a corrupt state, though he thinks this has perhaps been somewhat overstated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1009,
+     "words": "On a déjà relevé l’état de corruption"
+    },
+    {
+     "line": 1033,
+     "words": "un peu exagérées"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor does not take the 1100 years as the poem's own date. He explains them as end-time reckoning drawn from Revelation, and thinks a conventional figure perhaps the most plausible reading.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5158,
+     "words": "comme le résultat d’un calcul basé sur"
+    },
+    {
+     "line": 5280,
+     "words": "serait de penser que le poète a employé cette date de 1100"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The first full printing was Samuel Morland's in 1658. Its heading says the poem was written in the year 1100, a dating the 1909 editor rejects.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 882,
+     "words": "tants of the Valleys in the Year 1100"
+    },
+    {
+     "line": 888,
+     "words": "Cette édition de Morland est la première du texte complet"
+    },
+    {
+     "line": 4775,
+     "words": "cette illusion est tombée"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Watch, the end is near: two paths",
+   "ref": "lines 1-26",
+   "lines": [
+    5412,
+    5555
+   ],
+   "anchor": {
+    "line": 5415,
+    "words": "O fraires, entende una nobla leiçon"
+   },
+   "speaker": "the poem's voice",
+   "questions": [
+    "C3.S8",
+    "C3.S1"
+   ],
+   "establishes": "Calls hearers to watch, pray and do good, since no one knows their end; at judgement the good go to glory and the wicked to torment, and few are saved.",
+   "limit": "One Waldensian poem's preaching, as edited in 1909. Line 6's date is disputed."
+  },
+  {
+   "id": "p2",
+   "label": "Why there is evil: Adam, and the law of nature",
+   "ref": "lines 51-93",
+   "lines": [
+    5721,
+    5931
+   ],
+   "anchor": {
+    "line": 5733,
+    "words": "E perque es aquest mal entre l’umanagent?"
+   },
+   "speaker": "the poem's voice",
+   "questions": [
+    "C2.S7",
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "Traces evil among people to Adam, who won death for himself and those after him and sowed evil's seed in them. God set a natural law in his heart and left him free.",
+   "limit": "A short verse retelling; several lines are damaged or emended. It states what Adam passed on without arguing how guilt or infants stand."
+  },
+  {
+   "id": "p3",
+   "label": "The old law and Christ's new law",
+   "ref": "lines 237-273",
+   "lines": [
+    6628,
+    6814
+   ],
+   "anchor": {
+    "line": 6634,
+    "words": "Ben defent la lei velha fornigar e avoutrar"
+   },
+   "speaker": "the poem's voice, contrasting the two laws",
+   "questions": [
+    "C8.S4",
+    "C9.S4"
+   ],
+   "establishes": "Sets Christ's law against the old: no divorce, no oaths, no revenge, love of enemies, forgiveness of all, no killing or hatred, no scorn for the stranger.",
+   "limit": "Teaching of the poem, following Gospel sayings. It states the ideal and does not show how far Waldensians kept it."
+  },
+  {
+   "id": "p4",
+   "label": "Persecuted apostles, and the few who still follow",
+   "ref": "lines 346-375",
+   "lines": [
+    7325,
+    7431
+   ],
+   "anchor": {
+    "line": 7409,
+    "words": "Mas enapres li apostol foron alcuns doctors"
+   },
+   "speaker": "the poem's voice",
+   "questions": [
+    "C6.S4",
+    "C9.S1"
+   ],
+   "establishes": "Says teachers after the apostles showed Christ's way, a few still do under persecution, and that saints never persecuted; false shepherds love their sheep only for the fleece.",
+   "limit": "A persecuted group's account of itself and its opponents, not a history of either. Its \"Jews and Saracens\" as persecutors is stock wording; the editor says Saracen could mean any enemy of Christianity."
+  },
+  {
+   "id": "p5",
+   "label": "The good man is called vaudes",
+   "ref": "lines 376-391",
+   "lines": [
+    7480,
+    7560
+   ],
+   "anchor": {
+    "line": 7490,
+    "words": "Ilh diçon qu’ es vaudes e degne de punir"
+   },
+   "speaker": "the poem's voice, reporting what persecutors say",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Says a good person who will not curse, swear, lie, kill or take revenge is labelled vaudes and called worthy of punishment, while those who do such things are called upright.",
+   "limit": "Polemic from one side. The persecutors' words are reported by the poem, not recorded from them."
+  },
+  {
+   "id": "p6",
+   "label": "Deathbed confession and who can forgive",
+   "ref": "lines 392-433",
+   "lines": [
+    7561,
+    7704
+   ],
+   "anchor": {
+    "line": 7567,
+    "words": "Ma segont i’escriptura"
+   },
+   "speaker": "the poem's voice, including its picture of a priest and a dying man",
+   "questions": [
+    "C4.S7",
+    "C6.S2",
+    "C7.S5",
+    "C6.S8"
+   ],
+   "establishes": "Mocks a priest who sells pardon to a dying man, denies that any pope since Silvester, or any prelate, can forgive one mortal sin, and says what shepherds should do instead.",
+   "limit": "A satirical scene, not a record of a case. It attacks bought absolution and still asks sinners to confess and do penance."
+  },
+  {
+   "id": "p7",
+   "label": "Repentance and the three laws",
+   "ref": "lines 434-467",
+   "lines": [
+    7706,
+    7854
+   ],
+   "anchor": {
+    "line": 7782,
+    "words": "De las très [noblas] leis que Dio done al mont"
+   },
+   "speaker": "the poem's voice",
+   "questions": [
+    "C4.S1",
+    "C5.S2a"
+   ],
+   "establishes": "Calls for repentance, poverty of spirit and chastity. Tells of three laws: reason's knowledge of God, the fear of God taught through Moses, and now the love of God in following Christ.",
+   "limit": "A verse summary for hearers, not a treatise on grace or on scripture."
+  },
+  {
+   "id": "p8",
+   "label": "Antichrist and the last judgement",
+   "ref": "lines 468-491",
+   "lines": [
+    7856,
+    7947
+   ],
+   "anchor": {
+    "line": 7875,
+    "words": "Adonca sere fait lo derier jujament"
+   },
+   "speaker": "the poem's voice, quoting the judge's sentences",
+   "questions": [
+    "C3.S8",
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Warns of many antichrists, then pictures the burning world, the resurrection, and judgement, with the wicked sent to an infernal fire that has no end.",
+   "limit": "Preaching built on Gospel judgement scenes. It asserts endless fire rather than arguing for it."
+  }
+ ]
+}

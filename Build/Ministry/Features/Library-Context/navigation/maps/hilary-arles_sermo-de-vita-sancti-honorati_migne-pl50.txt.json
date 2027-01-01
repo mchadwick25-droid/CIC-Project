@@ -1,0 +1,10 @@
+{"file":"hilary-arles_sermo-de-vita-sancti-honorati_migne-pl50.txt","sha256":"a79ea0b57b02bb802b35814387f6900c5cd6a556d5073a59b226689e985122a5","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":10340,"covered":0.921,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":0.97,"clean":0.62,"median_words":1124,"ok":true}},"contents_lines":[]},"sections":[
+["chapter1",1,"CAPUT PRIMUM. / Consularis Honorati nobilitas. Baptizatur adolescens.",185,411,1314,0,"2d9f5249a0d6"],
+["chapter2",1,"CAPUT 1I.",414,602,956,0,"0931d94e860c"],
+["chapter3",1,"CAPUT 1].",604,861,1266,2,"3afbcc48adc0"],
+["chapter4",1,"CAPUT IV.",862,1036,944,0,"839e1fed7402"],
+["chapter5",1,"CAPUT V.",1039,1260,1124,0,"744bfe05dda5"],
+["chapter6",1,"CAPUT VI. / Honoratus fit. episcopus εἰ episcopaliter vivit. —",1262,1402,679,0,"0cacd865d654"],
+["chapter7",1,"CAPUT Vil.",1405,1774,1983,0,"266f637e6126"],
+["chapter8",1,"CAPUT VIII.",1775,2028,1254,0,"251aa1566862"]
+]}

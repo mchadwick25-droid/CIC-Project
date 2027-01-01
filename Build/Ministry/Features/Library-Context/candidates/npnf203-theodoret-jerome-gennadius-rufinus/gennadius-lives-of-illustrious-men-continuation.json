@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf203-theodoret-jerome-gennadius-rufinus/gennadius-lives-of-illustrious-men-continuation",
+ "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+ "title": "Gennadius' continuation of Jerome's Lives of Illustrious Men",
+ "row_ids": [
+  "npnf203_theodoret-jerome-gennadius-rufinus--gennadius-lives-of-illustrious-men-continuation-3",
+  "npnf203_theodoret-jerome-gennadius-rufinus--gennadius-lives-of-illustrious-men-continuation-2",
+  "npnf203_theodoret-jerome-gennadius-rufinus--gennadius-lives-of-illustrious-men-continuation"
+ ],
+ "work_lines": [
+  41825,
+  43978
+ ],
+ "in_brief": "Gennadius adds short notices of church writers to Jerome's catalogue. He lists their books, sometimes judges them, and sometimes says whether he has read a work. The translator doubts or brackets some closing chapters, among them the one that calls Gennadius a presbyter of Marseilles.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The opening list is headed as the authors Gennadius added after Jerome's death. The translator notes that this is in a few manuscripts only.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41832,
+     "words": "List of the Authors whom"
+    },
+    {
+     "line": 41833,
+     "words": "Gennadius added, after the Death of the Blessed Jerome."
+    },
+    {
+     "line": 41833,
+     "words": "This is in a"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator says the bulk of the work, probably chapters 1 to 90, was composed about 480. The rest was added perhaps within a few years, by Gennadius or more probably by two other hands.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 38483,
+     "words": "were by Gennadius, has grounds. The bulk of the work at least was"
+    },
+    {
+     "line": 38485,
+     "words": "added perhaps within a few years by Gennadius or more probably two"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The introduction reports rival datings, \"about 430\" or 492 to 495. It finds the case for the earlier almost conclusive, because Timotheus Aelurus, who died in 477, is spoken of as living.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38474,
+     "words": "was written about 430 according to some, or 492 to 495 according to"
+    },
+    {
+     "line": 38477,
+     "words": "that Gennadius speaks of Timotheus Aelurus who died in"
+    },
+    {
+     "line": 38483,
+     "words": "were by Gennadius, has grounds. The bulk of the work at least was"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a catalogue of writers in short numbered notices, giving each one's standing, books and sometimes a judgement on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41832,
+     "words": "List of the Authors whom"
+    },
+    {
+     "line": 42467,
+     "words": "Aquileia, was not the least among the doctors of the church and had a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "It continues Jerome's catalogue, and in its first notice it explains why Jerome left out James of Nisibis: Jerome did not then know Syriac.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42129,
+     "words": "in his catalogue of writers, will be easily explained if we note that"
+    },
+    {
+     "line": 42132,
+     "words": "period, he did not know the Syriac language or literature and therefore"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Gennadius sometimes says he has read or translated a work, and sometimes reports only what is said, or what has come to his knowledge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43281,
+     "words": "written in an unaffected style. I have read his Familiar"
+    },
+    {
+     "line": 43459,
+     "words": "I translated by request of the"
+    },
+    {
+     "line": 43664,
+     "words": "man scholastic in style and vigorous in statement, is said to have"
+    },
+    {
+     "line": 43765,
+     "words": "many works. Such as have come to my knowledge are the following"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The translator says Gennadius passes critical judgment more often than Jerome does, and gives glimpses of his own \"semi-Pelagian\" point of view.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 38489,
+     "words": "more irregular than Jerome’s but he more frequently expresses a"
+    },
+    {
+     "line": 38491,
+     "words": "own—the semi-Pelagian—point of view."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He calls Pelagius and Nestorius heresiarchs, and says a book, which he ascribes to Prosper, attacks works of Cassian that the church finds salutary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43669,
+     "words": "regard as his also an anonymous book against certain works of"
+    },
+    {
+     "line": 43670,
+     "words": "Cassianus, which the church of God finds salutary, but which he brands"
+    },
+    {
+     "line": 42970,
+     "words": "the heresiarch,"
+    },
+    {
+     "line": 43121,
+     "words": "the heresiarch, was"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Gennadius wrote in Latin: he speaks of putting Greek works into Latin himself.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 42336,
+     "words": "instructions, translated into Latin translating with the same"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Ernest Cushing Richardson's English translation with introduction and notes. He weighs manuscript readings but says the evidence given is not enough for a critical text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38400,
+     "words": "Ernest Cushing Richardson,"
+    },
+    {
+     "line": 38735,
+     "words": "Of course this is not enough"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The translator says chapter 92 has no real place in the text, and brackets chapter 94 onward because a large part of the manuscripts end with John of Antioch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43834,
+     "words": "is omitted by A T 25 30 31 a e 21 etc. etc. etc. and really has no"
+    },
+    {
+     "line": 43862,
+     "words": "From this point to the end is bracketed, as a large part of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The last chapter, where \"I Gennadius\" is a presbyter of Marseilles and lists his own books, is rejected by the introduction as by a later hand. Do not cite it without that warning.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 38478,
+     "words": "477 as still living. This compels the rejection of the paragraph on"
+    },
+    {
+     "line": 43968,
+     "words": "a presbyter of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "A note on chapter 73 dates its Timotheus to 380-385, but the chapter describes a man made bishop after Proterius was killed, opposed to Chalcedon. The note appears wrong.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43443,
+     "words": "Bishop of Alexandria 380, died 385."
+    },
+    {
+     "line": 43444,
+     "words": "had been put to death by the"
+    },
+    {
+     "line": 43457,
+     "words": "church was refuted and overthrown at the Council of Chalcedon."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The printed date \"about 430\" cannot fit the work as it stands. Its notices speak of a book against the council of Chalcedon and of a death in the reign of Zeno.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38474,
+     "words": "was written about 430 according to some"
+    },
+    {
+     "line": 43455,
+     "words": "city, and the synod of Chalcedon, and all the Western bishops were"
+    },
+    {
+     "line": 43814,
+     "words": "in the reign"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening list, lines 41832-41840, the last chapter, lines 43968-43975, and the introduction, lines 38427-38497"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the opening, lines 41832-42165, the last chapters, lines 43929-43975, and the introduction, lines 38427-38497"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the opening, lines 41832-42165, the last chapters, lines 43929-43975, and the introduction, lines 38427-38497"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "James of Nisibis, and a writer Jerome could not read",
+   "ref": "Chapter I",
+   "lines": [
+    42121,
+    42165
+   ],
+   "anchor": {
+    "line": 42129,
+    "words": "in his catalogue of writers, will be easily explained if we note that"
+   },
+   "speaker": "Gennadius",
+   "questions": [],
+   "establishes": "He lists James's writings and Chronicle, explains by language why Jerome, who praised James in his own Chronicle, omitted him from his catalogue, and tells of James's burial within Nisibis and later removal by Julian.",
+   "limit": "Written well after James. The story of the burial and city is Gennadius' report, not a contemporary account."
+  },
+  {
+   "id": "p2",
+   "label": "Evagrius and the eight principal sins",
+   "ref": "Chapter XI",
+   "lines": [
+    42322,
+    42350
+   ],
+   "anchor": {
+    "line": 42329,
+    "words": "things of use to monks among which are these: Suggestions against"
+   },
+   "speaker": "Gennadius",
+   "questions": [],
+   "establishes": "Evagrius wrote for monks, answering eight principal sins with scripture; Gennadius says he translated some of these works from Greek into Latin.",
+   "limit": "An admiring notice by a later translator. It shows how Evagrius was received by this writer."
+  },
+  {
+   "id": "p3",
+   "label": "Rufinus as translator and teacher",
+   "ref": "Chapter XVII",
+   "lines": [
+    42464,
+    42494
+   ],
+   "anchor": {
+    "line": 42482,
+    "words": "account, the same Rufinus, ever through the grace of God published an"
+   },
+   "speaker": "Gennadius",
+   "questions": [],
+   "establishes": "He praises Rufinus' translations and his exposition of the Creed, and says Rufinus answered a jealous detractor in two volumes.",
+   "limit": "Gennadius takes Rufinus' side here and leaves the detractor unnamed. It is not a neutral account of that quarrel."
+  },
+  {
+   "id": "p4",
+   "label": "Tichonius the Donatist and reading Revelation",
+   "ref": "Chapter XVIII",
+   "lines": [
+    42499,
+    42529
+   ],
+   "anchor": {
+    "line": 42510,
+    "words": "Scriptures, compressing them into one volume. He also expounded the"
+   },
+   "speaker": "Gennadius",
+   "questions": [
+    "C5.S5",
+    "C3.S8"
+   ],
+   "establishes": "A Donatist wrote rules for finding the sense of scripture and read Revelation spiritually, doubting a thousand-year earthly reign and two bodily resurrections.",
+   "limit": "A summary of Tichonius by a catholic writer of a later time. Read Tichonius himself for his argument."
+  },
+  {
+   "id": "p5",
+   "label": "Augustine's works",
+   "ref": "Chapter XXXIX",
+   "lines": [
+    42851,
+    42878
+   ],
+   "anchor": {
+    "line": 42855,
+    "words": "bishop of Hipporegensis, a man renowned throughout the world for"
+   },
+   "speaker": "Gennadius, with the translator's textual notes",
+   "questions": [],
+   "establishes": "Gennadius praises Augustine's learning, faith and life and names works on the Trinity, incarnation and resurrection.",
+   "limit": "Editions add a sentence about much speaking and sin; the translator says it almost certainly is not original."
+  },
+  {
+   "id": "p6",
+   "label": "Cassian's writings for monks",
+   "ref": "Chapter LXII",
+   "lines": [
+    43241,
+    43272
+   ],
+   "anchor": {
+    "line": 43247,
+    "words": "experience, and in forcible language, or to speak more clearly, with"
+   },
+   "speaker": "Gennadius",
+   "questions": [],
+   "establishes": "Cassian, a presbyter at Marseilles, founded two monasteries, one for men and one for women. He wrote from experience on monks' practice and the eight principal sins, and wrote seven books against Nestorius.",
+   "limit": "A warm notice by an admirer. It lists titles more than it explains teaching."
+  },
+  {
+   "id": "p7",
+   "label": "Prosper and Faustus on grace and free will",
+   "ref": "Chapters LXXXV-LXXXVI",
+   "lines": [
+    43661,
+    43717
+   ],
+   "anchor": {
+    "line": 43671,
+    "words": "as injurious, and in fact, some of the opinions of Cassian and Prosper"
+   },
+   "speaker": "Gennadius",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Cassian and Prosper differed on grace and free will. Faustus taught that grace invites, goes before and helps the will, and that any gain is grace's gift.",
+   "limit": "Gennadius' summary, favouring one side of a live dispute. Prosper's own case is not set out."
+  },
+  {
+   "id": "p8",
+   "label": "Faith under the Vandal kings",
+   "ref": "Chapters XCV-XCVII",
+   "lines": [
+    43875,
+    43924
+   ],
+   "anchor": {
+    "line": 43881,
+    "words": "This letter was an exhortation to"
+   },
+   "speaker": "Gennadius, or a continuator: chapters bracketed by the translator",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Honoratus urged an exile to endure for Christ. Cerealis answered an Arian bishop from scripture. Eugenius, under King Huneric, wrote out the catholic faith; exiled, he left behind works urging his people to remember it.",
+   "limit": "These chapters are bracketed as absent from many manuscripts. They give one side of the conflict with the Arians."
+  }
+ ]
+}

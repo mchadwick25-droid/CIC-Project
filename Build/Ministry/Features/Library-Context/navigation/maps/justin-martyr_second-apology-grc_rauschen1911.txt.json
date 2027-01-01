@@ -1,0 +1,17 @@
+{"file":"justin-martyr_second-apology-grc_rauschen1911.txt","sha256":"8bb0caf6507a738561f9568a4c9d6d84dd0c128c7e0d58c04f14294e25fae1cb","extractor":"1.0","language":["grc"],"method":"markup","grade":"marked-up","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":3390},"sections":[
+["chapter1",1,"chapter 1",96,113,146,0,"eec63514ca93"],
+["chapter2",1,"chapter 2",114,162,479,0,"3882de371fb3"],
+["chapter3",1,"chapter 3",163,177,134,0,"08b530675a4b"],
+["chapter4",1,"chapter 4",178,199,208,0,"d68e76306b66"],
+["chapter5",1,"chapter 5",200,221,206,0,"87af5c09995d"],
+["chapter6",1,"chapter 6",222,254,352,0,"c3a2ce9785ee"],
+["chapter7",1,"chapter 7",255,271,147,0,"c220738c1af1"],
+["chapter8",1,"chapter 8",272,295,225,0,"60f91f45bee1"],
+["chapter9",1,"chapter 9",296,315,203,0,"a40e30a820f2"],
+["chapter10",1,"chapter 10",316,341,252,0,"be886faf67b4"],
+["chapter11",1,"chapter 11",342,366,251,0,"a2037041bcba"],
+["chapter12",1,"chapter 12",367,397,296,0,"425f66f855d6"],
+["chapter13",1,"chapter 13",398,416,178,0,"d7e7d781bcc7"],
+["chapter14",1,"chapter 14",417,429,108,0,"4bc062676f95"],
+["chapter15",1,"chapter 15",430,447,108,0,"bd894a14c23b"]
+]}

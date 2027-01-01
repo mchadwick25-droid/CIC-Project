@@ -1,0 +1,429 @@
+{
+ "schema_version": 1,
+ "work_key": "morland-history-evangelical-churches-piemont-1658/the-valleys-own-documents-as-printed-by-morland-the-brief-co",
+ "file": "morland_history-evangelical-churches-piemont_1658.txt",
+ "title": "Documents of the Piedmont valley churches as printed by Morland (1658)",
+ "row_ids": [
+  "morland_history-evangelical-churches-piemont_1658--the-valleys-own-documents-printed-by-morland"
+ ],
+ "work_lines": [
+  7132,
+  33579
+ ],
+ "in_brief": "Morland's 1658 history prints confessions, a declaration, petitions, a letter and signed statements about the churches of the Piedmont valleys, from older confessions to the 1655 massacre. They differ in author and kind. Morland argues for these churches, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Morland collected the book, but the documents have different authors: valley ministers and family heads, the churches in supplication, unnamed Protestants writing after the massacre, a French captain and other witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "compiled  with  much  pains  and  induftry"
+    },
+    {
+     "line": 7939,
+     "words": "with  general  confent  by  the  Miniflers,  and  Heads"
+    },
+    {
+     "line": 31378,
+     "words": "Cdfitaine  au  Regiment  de  Grancey"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The pieces differ in date: the Angrogna confession, 12 September 1532; a confession of Piedmont's Reformed churches, apparently 1655, the last figure unclear in the scan; the massacre papers, after the killings of April 1655.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7941,
+     "words": "aflembled  in  J^grogne  the  12.  of"
+    },
+    {
+     "line": 9020,
+     "words": "A  brief  Confcflioii  of  Faith  publifhed  by  the"
+    },
+    {
+     "line": 31055,
+     "words": "Upon  Saturday  the  feventeenth  of  Jpril"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The book was printed in London in 1658 by Henry Hills for Adoniram Byfield.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "Printed  byHf"
+    },
+    {
+     "line": 79,
+     "words": "Alley,  1658."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "Several documents stand in French, Italian or the valleys' own language beside Morland's English, such as the 1655 confession in Italian and the captain's declaration in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9029,
+     "words": "HAvendo  intefo  che  It  nojlri"
+    },
+    {
+     "line": 7707,
+     "words": "Tranflatedout  of  their  own  Language"
+    },
+    {
+     "line": 31377,
+     "words": "JE  Sieur  du  Petit  Bourg,  premier"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The set holds confessions of faith, a declaration, petitions to the Duke of Savoy, a letter about the massacre, and signed attestations with accounts of individual deaths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7936,
+     "words": "A  brief  Confeflion  of  Faith"
+    },
+    {
+     "line": 29858,
+     "words": "The  humble  fupplication  of  the  poor  Evangelical"
+    },
+    {
+     "line": 31707,
+     "words": "The  Acteftation  of  divers  Perfons"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Morland takes the valley churches' side. He calls the events the execution of a Popish design upon them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31049,
+     "words": "count of  the  Popifli  Defign  upon  the  poor  Evangelical  Churches"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Morland dedicates his book to Oliver Cromwell as Lord Protector. The petitions inside it are addressed to the churches' own prince, his Royal Highness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "To  His  mojl  Serene  Highnefs"
+    },
+    {
+     "line": 29859,
+     "words": "to  His  Royal  Highnefs."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The 1655 petition answers an order giving families in named places three days to leave their homes on pain of death, unless they showed within twenty days they had become Catholics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29889,
+     "words": "to  quit  houfes  and  efiates  mthin"
+    },
+    {
+     "line": 29890,
+     "words": "upon  pain  of  Death"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Morland says originals of some documents are in the Cambridge University Library, and that he kept other attestations in his own custody.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31042,
+     "words": "the  true  Originals  of  lome  whereof  he  hath"
+    },
+    {
+     "line": 31045,
+     "words": "referved  rhe  reft  in  his  own  cuftody"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "One item here, an abbreviated confession presented to Bohemian kings in 1508 and 1535, is from people its heading says were falsely called Waldenses, not a Piedmont composition.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 8128,
+     "words": "which  was  prefented  to  Ladiflaiis  King  of  Bohemia"
+    },
+    {
+     "line": 8130,
+     "words": "By  his  Subje<n:s  f  a  illy  called"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Morland's heading dates one ancient confession to 1120, from certain manuscripts, long before Calvin or Luther. The date is his.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7165,
+     "words": "out  of  certain  Manufcripts,  bearing  date"
+    },
+    {
+     "line": 7167,
+     "words": "time  of  either  CalVm  or  Luther"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The wording comes from a rough machine reading: long s shows as f and words are broken or misread. Check a page image before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "exact wording must be checked against the page image before quotation"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The 1655 confession declares agreement with the Reformed churches of France, Great Britain, Switzerland and elsewhere, and receives the Augsburg Confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9885,
+     "words": "es of  France,  Great  Brittain"
+    },
+    {
+     "line": 9890,
+     "words": "ConfefTion  of  Augsbottrg"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The court of Savoy told it otherwise. Morland prints its account, which says the duke offered to hear the valley people but they followed seditious leaders of a rebellion. He calls it false.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 33633,
+     "words": "infert  alfo  what  the"
+    },
+    {
+     "line": 33660,
+     "words": "falffty  thereof"
+    },
+    {
+     "line": 33810,
+     "words": "to  the  advice  of  certain  feditious"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Angrogna confession of 1532",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    7936,
+    8037
+   ],
+   "anchor": {
+    "line": 7985,
+    "words": "Auricular  Confeflion  is  not  commanded  of  God"
+   },
+   "speaker": "The ministers and heads of families assembled at Angrogna",
+   "questions": [
+    "C4.S3",
+    "C7.S5"
+   ],
+   "establishes": "Articles on election, free will, good works, oaths, confession to God alone, the Lord's Day, revenge, magistrates, fasting, marriage, and two sacraments.",
+   "limit": "Morland's English of articles the valleys' assembly is said to have sworn; not a report of what every household believed."
+  },
+  {
+   "id": "p2",
+   "label": "The 1603 declaration under threat",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    8040,
+    8126
+   ],
+   "anchor": {
+    "line": 8100,
+    "words": "Reformed  Churches  to  hold  and  acknowledg  us"
+   },
+   "speaker": "The Waldensians of Mattie, Meana and the marquisate of Saluzzo",
+   "questions": [
+    "C9.S3",
+    "C6.S4"
+   ],
+   "establishes": "They profess loyalty to their prince, say they would lose homes and life rather than their religion, and ask the Reformed churches to own them as members.",
+   "limit": "They set themselves apart from the valleys of Lucerna and Perosa, who still had free exercise by treaty. The scan's year reads '15 03'; the 1655 confession's mention of a 1603 protestation points to 1603."
+  },
+  {
+   "id": "p3",
+   "label": "The 1655 confession on salvation, Church and sacraments",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    9452,
+    9747
+   ],
+   "anchor": {
+    "line": 9694,
+    "words": "That  the  Holy  Supper  was"
+   },
+   "speaker": "The Reformed churches of Piedmont",
+   "questions": [
+    "C4.S1",
+    "C7.S2",
+    "C4.S5"
+   ],
+   "establishes": "Articles on Christ's sacrifice, justification by his merit alone, good works as needed yet earning nothing, the Church, and the sacraments of Baptism and the Supper.",
+   "limit": "A formal statement made to answer accusers, printed in Italian and English; it sets out teaching, not daily practice."
+  },
+  {
+   "id": "p4",
+   "label": "Kings, creeds and the closing protestation",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    9863,
+    9924
+   ],
+   "anchor": {
+    "line": 9879,
+    "words": "And  for  a  more  ample  declaration"
+   },
+   "speaker": "The Reformed churches of Piedmont",
+   "questions": [
+    "C9.S3",
+    "C6.S4"
+   ],
+   "establishes": "Obedience to rulers in what agrees with God's word, the creed and Lord's Prayer as basics, and their claim to agree with Reformed churches abroad.",
+   "limit": "The claim of unbroken witness from the apostles' days is the churches' own claim about themselves.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Petition to the Duke against the order to leave",
+   "ref": "Book II, ch. 5",
+   "lines": [
+    29837,
+    29928
+   ],
+   "anchor": {
+    "line": 29879,
+    "words": "THe  mcjl  faithfull  and  obedient  Stibje^is"
+   },
+   "speaker": "The Reformed subjects of the valleys",
+   "questions": [
+    "C9.S3",
+    "C9.S1"
+   ],
+   "establishes": "Families driven into mountains and snow ask the Duke to recall the order, honour old concessions, and say they will pray for his prosperity.",
+   "limit": "A petition in the deferential style owed to a prince; it blames false information rather than the Duke."
+  },
+  {
+   "id": "p6",
+   "label": "A letter written after the massacre",
+   "ref": "Book II, ch. 6",
+   "lines": [
+    31259,
+    31357
+   ],
+   "anchor": {
+    "line": 31331,
+    "words": "on  us  with  fuch  violence  on  every  fide"
+   },
+   "speaker": "Unnamed distressed Protestants of the valleys, as Morland supposes",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Survivors describe troops and others turning on them after promises of safety, flight into the mountains, killings and prisoners.",
+   "limit": "Morland says it is only supposed to be theirs. It is a plea written in grief to fellow Christians, and this scan breaks off mid-sentence at the foot of a page."
+  },
+  {
+   "id": "p7",
+   "label": "A French captain's declaration",
+   "ref": "Book II, ch. 6",
+   "lines": [
+    31364,
+    31612
+   ],
+   "anchor": {
+    "line": 31400,
+    "words": "of  the  Regiment  of  Grancey"
+   },
+   "speaker": "The Sieur du Petit Bourg, a captain in the army used against the valleys",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He states he saw people massacred and houses burned, denies it was by his orders, and says he saw the Marquis of Pianezza order no quarter for prisoners.",
+   "limit": "One officer's statement, clearing himself against a printed account that laid the orders on him; two other captains attest his signature. Printed in French with Morland's English."
+  },
+  {
+   "id": "p8",
+   "label": "Attestations and first accounts of deaths",
+   "ref": "Book II, ch. 6",
+   "lines": [
+    31707,
+    31830
+   ],
+   "anchor": {
+    "line": 31720,
+    "words": "WE  whofe  Names  are  here  underwritten"
+   },
+   "speaker": "Persons who sign the attestation, then the accounts Morland prints",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Signatories affirm the narrative is true; accounts follow of people killed, some after refusing to say a prayer or renounce their religion.",
+   "limit": "Contains extreme violence. Morland keeps the signatures himself rather than printing names here; some details are at second hand, gathered by a partisan compiler."
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{"file":"hefele-leclercq_histoire-des-conciles-tome1-1-cyprien-novatiens-baptheme-slice-fra_1907.txt","sha256":"6ff4a4aa10c991527c581d9b34d846c60232d4ed36a875cc9cd8e1219e251729","extractor":"1.0","language":["fra"],"method":"curated","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":12369},"sections":[
+["section5",1,"5. Premiers conciles à Carthage et à Rome dans ïaffaire",13,379,3407,0,"80858ed4c4da"],
+["section6",1,"6. Synodes de 255 et 256 relatifs au baptême des hérétiques.",382,1422,8645,0,"1aace4ab8a44"],
+["section6/sub1",2,"1. On se demande avant tout lequel des deux avait l'antiquité",746,1057,2564,0,"9b569bd4918f"],
+["section6/sub2",2,"2. Voyons maintenant si le pape Etienne tenait pour valide le",1059,1249,1449,0,"9ab6656f8640"],
+["section6/sub3",2,"3.11 nous reste à préciser ce que, suivant la décision d'Etienne,",1251,1422,1417,0,"84a3a84283f2"]
+]}

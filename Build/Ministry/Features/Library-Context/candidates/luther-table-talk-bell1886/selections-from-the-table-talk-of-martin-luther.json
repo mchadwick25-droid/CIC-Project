@@ -1,0 +1,515 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-table-talk-bell1886/selections-from-the-table-talk-of-martin-luther",
+ "file": "luther_table-talk_bell1886.txt",
+ "title": "Selections from the Table Talk of Martin Luther",
+ "row_ids": [
+  "luther_table-talk_bell1886--selections-from-the-table-talk-of-martin-luther"
+ ],
+ "work_lines": [
+  36,
+  3824
+ ],
+ "in_brief": "A topical selection of Luther's reported table conversation, in Captain Henry Bell's seventeenth-century English, printed by Cassell in 1886. Followers noted and arranged the talk, and translator and editors stand between it and us. Check who speaks in each entry, and treat Bell's story of the book's survival with care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Aurifaber says he sorted under topics the words Anthony Lauterbach wrote down from Luther's mouth, and added histories he himself noted from Luther in 1545 and 1546.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "Anthony Lauterbach himself noted and wrote out of the holy mouth of"
+    },
+    {
+     "line": 137,
+     "words": "the same by me were collected into sure and"
+    },
+    {
+     "line": 140,
+     "words": "in the years 1545 and 1546, before the"
+    },
+    {
+     "line": 142,
+     "words": "and with all diligence writ and noted down"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "Aurifaber signs his preface at Eisleben. In one entry Luther speaks as if in Wittenberg, of the Bible as prepared 'here at Wittemberg' and put into German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "_Given at Eisleben_"
+    },
+    {
+     "line": 508,
+     "words": "the same here at Wittemberg"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The dates given for the first printing do not match. Morley says 1566; the Aurifaber preface printed here, which sends the book to press, is dated 7 July 1569.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "publication of his “Table Talk”"
+    },
+    {
+     "line": 71,
+     "words": "was in 1566, in a substantial folio"
+    },
+    {
+     "line": 133,
+     "words": "also now finished this tome of his Discourses"
+    },
+    {
+     "line": 166,
+     "words": "_Given at Eisleben_, _July 7th_, _1569_."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Some entries carry their own dates, such as 1532, 1535 and 1539, so the book reports talk and events from different years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3157,
+     "words": "In the year 1532, throughout all Germany was a great drought"
+    },
+    {
+     "line": 2067,
+     "words": "On the 18th of August, 1535"
+    },
+    {
+     "line": 3793,
+     "words": "Anno 1539, the 16th of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Bell tells of a copy hidden from an imperial burning order, found in 1626 and translated while he was imprisoned, he says without being shown a cause. A footnote blames a pay dispute.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "to make an Edict throughout the whole Empire"
+    },
+    {
+     "line": 232,
+     "words": "anno 1626, a German gentleman"
+    },
+    {
+     "line": 284,
+     "words": "which was done without showing me any cause"
+    },
+    {
+     "line": 3820,
+     "words": "commitment was because he was urgent with the Lord Treasurer"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is Captain Henry Bell's English translation, ordered printed by Parliament in 1646, in Cassell's National Library, 1886, with an introduction signed H. M. Bell's own narrative is dated 1650.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "CASSELL & COMPANY, LIMITED:"
+    },
+    {
+     "line": 376,
+     "words": "Whereupon the House of Commons, the 24th of February"
+    },
+    {
+     "line": 401,
+     "words": "WHEREAS Captain Henry Bell hath strangely discovered"
+    },
+    {
+     "line": 120,
+     "words": "1575. H. M."
+    },
+    {
+     "line": 38,
+     "words": "NATIONAL LIBRARY"
+    },
+    {
+     "line": 389,
+     "words": "the 3rd day of July, 1650"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "It is a selection. Morley says each paragraph stands unabridged as Bell translated it, chosen to show Luther's mind truly, but that Bell's translation was itself not complete.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "these Selections every paragraph stands unabridged"
+    },
+    {
+     "line": 89,
+     "words": "the choice of matter than a resolve"
+    },
+    {
+     "line": 80,
+     "words": "but even that was not"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Morley also says the folio of Bell he printed from had been prepared for reprint by an earlier editor, who revised passages he meant to reprint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "Even the folio"
+    },
+    {
+     "line": 85,
+     "words": "has been prepared for reprint by some preceding editor"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The heading of Bell's narrative says he translated the book from High German into English. Latin phrases also stand in the talk as printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "by him translated out of the High German"
+    },
+    {
+     "line": 2714,
+     "words": "_Mundus regitur opinionibus_"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The book is grouped under topical headings. It mixes sayings marked 'said Luther' with anecdotes, short maxims, accounts of events and a public prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 432,
+     "words": "THE BIBLE, or Holy Scripture, said Luther"
+    },
+    {
+     "line": 2394,
+     "words": "BRIEF SENTENCES OF THE CATECHISM"
+    },
+    {
+     "line": 3159,
+     "words": "Luther called together the whole assembly into the church"
+    },
+    {
+     "line": 1616,
+     "words": "Of the World_, _and of the Manner thereof"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "This is Luther as his followers present him. Aurifaber speaks of the holy mouth of Luther, and Morley calls Aurifaber Luther's friend and disciple.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "wrote out of the holy mouth of"
+    },
+    {
+     "line": 70,
+     "words": "by his friend, Johann"
+    },
+    {
+     "line": 96,
+     "words": "disciple of Luther, thirty-six years younger"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Aurifaber dedicates the printed book to persons of rank, so that by reading it they may set an example to their subjects and citizens.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "dedicate the same to your Highnesses, Graces, Honours and Worships"
+    },
+    {
+     "line": 153,
+     "words": "to the end that by diligent"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Aurifaber says these discourses should not be lost and may satisfy the soul's spiritual hunger. Bell says a German gentleman sent him a copy and urged him to translate it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "the spiritual hunger and thirst of the soul"
+    },
+    {
+     "line": 159,
+     "words": "we should in"
+    },
+    {
+     "line": 255,
+     "words": "he earnestly moved me in his letter"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The heading of Bell's narrative says the talks were held with learned men and divines, and names Philip Melanchthon, Justus Jonas, Caspar Cruciger, Johannes Bugenhagen and others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 178,
+     "words": "HELD WITH DIVERS LEARNED MEN AND PIOUS DIVINES"
+    },
+    {
+     "line": 179,
+     "words": "MELANCTHON, CASPARUS CRUCIGER, JUSTUS JONAS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Not every line is Luther's. Some entries give speeches by others, such as the Bishop of Salzburg or Melanchthon, and some are told by a narrator. Check who is speaking before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1119,
+     "words": "Salzburg said unto me, “Four ways and means there are"
+    },
+    {
+     "line": 1458,
+     "words": "“The Pope,” said Melancthon"
+    },
+    {
+     "line": 3159,
+     "words": "Luther called together the whole assembly"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Bell reports that two Assembly reviewers said Luther, in these discourses, withdrew his earlier view on consubstantiation. This is a 1646 judgement; test it against Luther's own writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 374,
+     "words": "especially in regard that Luther, in the said Discourses"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Seeking Christ in Scripture, and the text above the Fathers",
+   "ref": "Of God's Word",
+   "lines": [
+    533,
+    595
+   ],
+   "anchor": {
+    "line": 537,
+    "words": "The chief lesson and study in Divinity"
+   },
+   "speaker": "Luther, as reported in the Table Talk",
+   "questions": [
+    "C5.S2a",
+    "C5.S1d"
+   ],
+   "establishes": "Luther is reported teaching that readers should seek Christ in Scripture, with prayer and the Spirit, and that one Bible text outweighs many writings and glosses, the Fathers' included.",
+   "limit": "Reported sayings, partly aimed at Rome's use of the Fathers, passed on by followers and read here in Bell's seventeenth-century English."
+  },
+  {
+   "id": "p2",
+   "label": "Temptation, assurance and Christ's atonement",
+   "ref": "Of God's Word, on trials and temptations",
+   "lines": [
+    1077,
+    1110
+   ],
+   "anchor": {
+    "line": 1094,
+    "words": "for when Satan disputeth with me"
+   },
+   "speaker": "Luther, as reported in the Table Talk",
+   "questions": [
+    "C4.S4",
+    "C13.S1"
+   ],
+   "establishes": "When the devil questions whether God is gracious to him, Luther says he answers with Christ's death for him, not with the text promising the kingdom to whoever loves God wholly.",
+   "limit": "His own described practice, in table-talk form. It does not set out a full doctrine of assurance."
+  },
+  {
+   "id": "p3",
+   "label": "Why both the Gospel and the Law are preached",
+   "ref": "Of the Law and the Gospel",
+   "lines": [
+    2745,
+    2795
+   ],
+   "anchor": {
+    "line": 2748,
+    "words": "Philip Melancthon demanded of Luther"
+   },
+   "speaker": "Luther, as reported in the Table Talk",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Answering Melanchthon's worry that people would grow worse, Luther says grace must be preached, and the Commandments too. Comforted consciences must then prove their faith by the good works God commands.",
+   "limit": "Short reported exchanges and a condemnation of the Antinomians; their position appears only as Luther describes it."
+  },
+  {
+   "id": "p4",
+   "label": "The power of prayer",
+   "ref": "Of Prayer, opening entry",
+   "lines": [
+    3024,
+    3069
+   ],
+   "anchor": {
+    "line": 3027,
+    "words": "No human creature can believe"
+   },
+   "speaker": "Luther, as reported in the Table Talk",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Luther is reported saying that prayer is known by experience, should be made with confidence through Christ, and should be prayed with heart and lips.",
+   "limit": "Reported sayings on his own experience of prayer. The remark that prayer 'in Popedom' was conditional and uncertain is Luther's judgement, not a neutral description."
+  },
+  {
+   "id": "p5",
+   "label": "Public prayer for rain, 1532",
+   "ref": "Of Luther's Prayer for a gracious Rain",
+   "lines": [
+    3154,
+    3193
+   ],
+   "anchor": {
+    "line": 3157,
+    "words": "In the year 1532, throughout all Germany"
+   },
+   "speaker": "The compilation's narrator, quoting Luther's prayer",
+   "questions": [
+    "C7.S3",
+    "C14.S2",
+    "C14.S3"
+   ],
+   "establishes": "In a drought Luther leads a church in prayer that blames greed and usury and presses God on his promises, asking why he does not hear.",
+   "limit": "A narrated account with a long quoted prayer. Rain within half an hour, lasting a fortnight, is the narrator's report, and he calls the change miraculous."
+  },
+  {
+   "id": "p6",
+   "label": "Whom to give to",
+   "ref": "Giving to the Poor that truly stand in need",
+   "lines": [
+    2017,
+    2041
+   ],
+   "anchor": {
+    "line": 2020,
+    "words": "St. John saith, “He that hath this world’s goods"
+   },
+   "speaker": "Luther, as reported in the Table Talk",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "Luther is reported urging help for those truly in need, while refusing idle beggars and putting bread for his wife and children first.",
+   "limit": "His remarks about need and idleness in 'this town', which the entry leaves unnamed; one man's rule for his own giving, not a program of poor relief."
+  },
+  {
+   "id": "p7",
+   "label": "Refusing to submit his cause at Worms",
+   "ref": "Of Luther's Journey and Proceedings at Worms",
+   "lines": [
+    3494,
+    3619
+   ],
+   "anchor": {
+    "line": 3565,
+    "words": "God’s Word is not my word"
+   },
+   "speaker": "Luther, as narrator, quoting opponents and advisers",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "In a first-person account, Luther refuses to leave a matter touching Scripture to the Emperor's or the Empire's decision, while offering to yield on other points.",
+   "limit": "A later retelling at table, not the diet's record. The heading says 1520, while another entry dates the summons to 1521.",
+   "read_with": "Lines 982-1008, another reported account of the same refusal."
+  },
+  {
+   "id": "p8",
+   "label": "No new revelations: the vision on Good Friday",
+   "ref": "Of the Pre-eminence of God's Word",
+   "lines": [
+    2229,
+    2254
+   ],
+   "anchor": {
+    "line": 2239,
+    "words": "desire no new revelations"
+   },
+   "speaker": "Luther, as reported in the Table Talk",
+   "questions": [
+    "C2.S4",
+    "C13.S3"
+   ],
+   "establishes": "Luther says he wants no angels or new revelations, only God's Word and Spirit, and tells of dismissing a vision of Christ as the devil's juggling.",
+   "limit": "One reported personal story; it shows his stance toward visions here, not a full teaching on the Spirit."
+  }
+ ]
+}

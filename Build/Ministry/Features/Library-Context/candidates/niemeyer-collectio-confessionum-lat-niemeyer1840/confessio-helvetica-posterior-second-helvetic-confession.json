@@ -1,0 +1,472 @@
+{
+ "schema_version": 1,
+ "work_key": "niemeyer-collectio-confessionum-lat-niemeyer1840/confessio-helvetica-posterior-second-helvetic-confession",
+ "file": "niemeyer_collectio-confessionum-lat_niemeyer1840.txt",
+ "title": "The Second Helvetic Confession, in Latin (Niemeyer's collection)",
+ "row_ids": [
+  "niemeyer_collectio-confessionum-lat_niemeyer1840--confessio-helvetica-posterior-second-helvetic-confession"
+ ],
+ "work_lines": [
+  30089,
+  35251
+ ],
+ "in_brief": "A long Latin confession of faith from the Swiss Reformed churches, published in 1566 and ascribed by the 1840 editor to Bullinger. It sets out Reformed teaching chapter by chapter and claims the faith of the ancient church. The scan is very rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1840 editor names Heinrich Bullinger of Zurich as its author. He reports that a Zurich manuscript's title once named \"H. B.\" and that Bullinger pasted a slip over it naming the ministers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2994,
+     "words": "Heorico Bulliogero Toriel"
+    },
+    {
+     "line": 30199,
+     "words": "oontezta ex testimoniis yeritatis per H. B."
+    },
+    {
+     "line": 30201,
+     "words": "Bnllingeros honc titulum scidula obtexit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It was published in 1566: the editor records a Zurich printing by Froschauer in March of that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3069,
+     "words": "Tiguri. Escudebat Chrutopbo"
+    },
+    {
+     "line": 3070,
+     "words": "Heiue Martio MDLXVl."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Accounts of its writing differ. Schaff says Bullinger composed it in 1562 for his own use and enlarged it two years later; Niemeyer reports accounts that name 1564 and 1565.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3012,
+     "words": "bane confesrionem anno 15C5. in gratiam"
+    },
+    {
+     "line": 3016,
+     "words": "eam anno 1S64, quo gra?is"
+    },
+    {
+     "file": "schaff_second-helvetic-confession-heidelberg-catechism_1919.txt",
+     "line": 193,
+     "words": "Bullinger composed the Second Helvetic Confession in 1562"
+    },
+    {
+     "file": "schaff_second-helvetic-confession-heidelberg-catechism_1919.txt",
+     "line": 197,
+     "words": "Two years afterwards he elaborated it more fully"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editor says Elector Frederick III, pressed by Lutherans with a diet at Augsburg near, asked Bullinger late in 1565 for a confession; Bullinger sent one he had already written.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3029,
+     "words": "Initabant eoad AagostaDa"
+    },
+    {
+     "line": 3039,
+     "words": "leliqoit Anoo 15d5. ezeunte literat dedit ad BuUiagera"
+    },
+    {
+     "line": 3042,
+     "words": "BoUiogerot mitit eam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Its preface denies that these churches spread the teachings some opponents wrongly ascribe to them, and seeks to show they made no schism from other churches of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30221,
+     "words": "talia in Ecclesiis nostris .ipargere dogmata"
+    },
+    {
+     "line": 30231,
+     "words": "tekismate non seiansere alque abrumpere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface is addressed to all the faithful in Germany and foreign nations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30094,
+     "words": "CNIVERSIS ')"
+    },
+    {
+     "line": 30095,
+     "words": "n FIDELIBUS PERGERMANIAM"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The subscription names ministers of Zurich, Bern, Schaffhausen, St Gall, Chur, Mulhouse and Biel, joined by Geneva and Neuchatel, with assent reported from Poland, Scotland and Hungary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30275,
+     "words": "Belvetia ministri^ qui sunt Tiguri"
+    },
+    {
+     "line": 30281,
+     "words": "qmbus adiunxerunt se et mimetri"
+    },
+    {
+     "line": 30285,
+     "words": "ministri Ecclesiae Potonicae"
+    },
+    {
+     "line": 30287,
+     "words": "Scotiearum quoqu^"
+    },
+    {
+     "line": 30297,
+     "words": "hteini m Hnngaria"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a confession and \"simple exposition\" of orthodox faith, in numbered chapters that run to thirty, on the civil magistrate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30204,
+     "words": "Confessio et oxpositio breyit et simplex orthodoxae fidei"
+    },
+    {
+     "line": 35145,
+     "words": "D E MAGf STR A TU."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Before the chapters it prints an imperial edict of Gratian, Valentinian and Theodosius and a creed linked to Damasus, to claim the name of catholic Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30315,
+     "words": "Edictum Imperatoriam"
+    },
+    {
+     "line": 30321,
+     "words": "Impp. Gratianus, Valentinianas et Tbeodosius"
+    },
+    {
+     "line": 30340,
+     "words": "ipsius Sjmbolo."
+    },
+    {
+     "line": 30414,
+     "words": "ab omnibas hibendui, non pro baareliciij"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "This is the churches' own case for their faith. It rejects Roman claims for the pope and also condemns Anabaptist teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32842,
+     "words": "Non pi*obamus ergo doctrinam"
+    },
+    {
+     "line": 34059,
+     "words": "ecclcsiastica. DamDamus Aoabaplifbi^"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The confession is in Latin here. The editor also records a German translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3072,
+     "words": "ioierprelatia eius conreMion» gerinnnica"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Niemeyer prints the text from the 1568 edition, noting differences from a Zurich manuscript, an Oxford collection and Kindler's edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3237,
+     "words": "Equidem editionem anoi 1568."
+    },
+    {
+     "line": 3238,
+     "words": "dita tum e libro mann scriptO| qui in bibliotheca Turicenid"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held scan has many letter errors and garbled places. It is a second witness, so wording should be checked against a page image before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Treat as a second witness: check every wording"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The list of assenting churches grew. Schaff says Glarus, Basel, Appenzell, Neuchatel, Poland, Hungary and Scotland are not in the first edition's title and were added in later ones.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "schaff_second-helvetic-confession-heidelberg-catechism_1919.txt",
+     "line": 261,
+     "words": "Giants, Basle, Appenzell, Neafchatel, Poland"
+    },
+    {
+     "file": "schaff_second-helvetic-confession-heidelberg-catechism_1919.txt",
+     "line": 263,
+     "words": "period, and hence are not mentioned in the first edition"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Niemeyer's note says Bullinger pasted a slip over an earlier passage in the Zurich manuscript, which said the pope makes himself Christ's adversary, and wrote the present wording on it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32871,
+     "words": "ijttiiucre aitvcrsarium t/iristi"
+    },
+    {
+     "line": 32873,
+     "words": "Tur. I>ull. iy^i"
+    },
+    {
+     "line": 32875,
+     "words": "cliartae ugglutinavit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Bullinger wrote it: the editor's preface, lines 2992-3050, and the confession's preface and subscriptions, lines 30089-30314"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The preface: unity without schism, and readiness to be corrected",
+   "ref": "Preface and subscriptions",
+   "lines": [
+    30089,
+    30314
+   ],
+   "anchor": {
+    "line": 30262,
+    "words": "j4nte omnia vero prolestamur"
+   },
+   "speaker": "The ministers subscribing the confession",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The churches say differences of wording and ceremony need not divide, claim agreement with other churches and the apostolic church, and offer to yield to better teaching from God's word.",
+   "limit": "Their own statement, not proof that other churches agreed. The editor's footnotes at lines 30126-30214, with a different manuscript wording of the preface, are mixed in and are not the published text."
+  },
+  {
+   "id": "p2",
+   "label": "Who judges the meaning of scripture",
+   "ref": "Chapter II, interpretation, fathers, councils, traditions",
+   "lines": [
+    30588,
+    30687
+   ],
+   "anchor": {
+    "line": 30632,
+    "words": "Ergo non alium sustinemus in cansa"
+   },
+   "speaker": "The confession speaking for its churches",
+   "questions": [
+    "C5.S1d",
+    "C5.S2a",
+    "C6.S3"
+   ],
+   "establishes": "Scripture is read from itself, its language and setting, by the rule of faith and love; fathers and councils are heard where they agree with it; human traditions are refused; only God through scripture judges.",
+   "limit": "A statement of principle by these churches. The scan is very rough, worst in the chapter's heading and opening lines."
+  },
+  {
+   "id": "p3",
+   "label": "Predestination in Christ and hope for all",
+   "ref": "Chapter X",
+   "lines": [
+    31469,
+    31589
+   ],
+   "anchor": {
+    "line": 31516,
+    "words": "dum est tamcn de omniliuK"
+   },
+   "speaker": "The confession speaking for its churches",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "God chose by grace in Christ; one should hope well of all, not pry into who is saved, look to Christ as the mirror of election, and rest on the general promises.",
+   "limit": "One Reformed statement of the doctrine. It should not stand for every Reformed writer or church."
+  },
+  {
+   "id": "p4",
+   "label": "Faith, good works and reward",
+   "ref": "Chapter XVI",
+   "lines": [
+    32567,
+    32706
+   ],
+   "anchor": {
+    "line": 32569,
+    "words": "siri per fidem io Christumy et non pcr ulla opcra bona"
+   },
+   "speaker": "The confession speaking for its churches",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "People are saved freely through faith, not by works; works necessarily spring from faith and are wanted by God; reward is grace, God crowning his own gifts.",
+   "limit": "Teaching, argued from scripture and Augustine. It says what should follow from faith, not how members lived."
+  },
+  {
+   "id": "p5",
+   "label": "One head, the true church and its marks",
+   "ref": "Chapter XVII",
+   "lines": [
+    32842,
+    33061
+   ],
+   "anchor": {
+    "line": 32942,
+    "words": "veram esse ecclesiam"
+   },
+   "speaker": "The confession speaking for its churches",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Christ alone is head, not the Roman pontiff; sound preaching above all marks the true church; those who separate from it cannot live before God, though people kept from sacraments unwillingly are not excluded.",
+   "limit": "Argument against Rome from one side. Which churches bear the marks is the confession's own judgement."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism once, for infants, not by midwives",
+   "ref": "Chapter XX",
+   "lines": [
+    33998,
+    34075
+   ],
+   "anchor": {
+    "line": 34053,
+    "words": "Doccmns, baplismum io ecclesia non"
+   },
+   "speaker": "The confession speaking for its churches",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Baptism is given once and seals adoption; added rites are not needed; women and midwives should not baptise; infants of the faithful should be baptised, against the Anabaptists.",
+   "limit": "The rule these churches taught. It does not show how baptisms were carried out."
+  },
+  {
+   "id": "p7",
+   "label": "The Lord's supper: eating by the Spirit",
+   "ref": "Chapter XXI",
+   "lines": [
+    34077,
+    34339
+   ],
+   "anchor": {
+    "line": 34196,
+    "words": "Est et spinttalis maudocalio corporis Cbristi"
+   },
+   "speaker": "The confession speaking for its churches",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The faithful receive Christ's body and blood spiritually, by the Holy Spirit through faith, while bread and wine are received outwardly; eating with the mouth bodily is rejected.",
+   "limit": "These churches' doctrine, stated against others. The chapter runs on past these lines, and the scan is rough, so exact wording needs a page image."
+  },
+  {
+   "id": "p8",
+   "label": "The magistrate, the sword, heretics and war",
+   "ref": "Chapter XXX",
+   "lines": [
+    35145,
+    35251
+   ],
+   "anchor": {
+    "line": 35187,
+    "words": "Coerceat et haereticos"
+   },
+   "speaker": "The confession speaking for its churches",
+   "questions": [
+    "C9.S4",
+    "C9.S5"
+   ],
+   "establishes": "Magistrates should protect true religion, punish crime and also incorrigible heretics who blaspheme and trouble the church, and may wage war after seeking peace; subjects owe obedience and taxes.",
+   "limit": "What these churches taught in 1566 about rulers. It does not record what any magistrate did."
+  }
+ ]
+}

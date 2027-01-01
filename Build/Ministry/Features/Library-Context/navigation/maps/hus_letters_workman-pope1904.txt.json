@@ -1,0 +1,18 @@
+{"file":"hus_letters_workman-pope1904.txt","sha256":"8ecc745e42d903d88b009964ca97801b2387f1b80e4e1e0261faf832028ece27","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":104599,"covered":0.931,"families":{"part":{"n":6,"missing":0,"resets":0,"quality":0.72,"clean":0.83,"median_words":11324,"ok":true},"letter":{"n":8,"missing":0,"resets":0,"quality":0.96,"clean":0.88,"median_words":1395,"ok":true}},"contents_lines":[[305,637],[317,753],[329,384],[403,452],[668,1212],[762,804],[13503,14181],[14213,14481]]},"sections":[
+["introduction",1,"INTRODUCTION",311,1089,3638,1,"ff3e655e334f"],
+["contents",1,"CONTENTS",1092,1375,1668,1,"aef5211e1241"],
+["part1",1,"Part L— Letters Written Before the Death of",1378,3622,18105,2,"8909c8e59070"],
+["part1/letter1",2,"LETTEE I",1612,1784,1395,0,"8985ed1fb6e5"],
+["part1/letter2",2,"LETTER II",1786,1889,788,0,"503b5f703315"],
+["part1/letter3",2,"LETTER III",1891,2141,2066,0,"f169790fc657"],
+["part1/letter4",2,"LETTER IV",2143,2244,876,0,"6daba99d97e1"],
+["part1/letter5",2,"LETTER V",2247,2461,1744,0,"a710733f8b92"],
+["part1/letter6",2,"LETTER VI",2463,2966,4335,0,"2ff8f208ed1d"],
+["part1/letter7",2,"LETTEE VII",2969,3139,1345,0,"9feb8005043c"],
+["part1/letter8",2,"LETTER VIH",3142,3622,3840,0,"d2796e1b1905"],
+["part2",1,"Part II. — From the Death of Zbinek to the",3625,4758,9739,0,"7cdadf951e7a"],
+["part3",1,"Part III. — Letters Written during the Exile",4761,7147,18789,0,"3551a2178922"],
+["part4",1,"Part IV* — Letters Written on the Journey to",7150,8537,11324,0,"cabad3ecfc4b"],
+["part5",1,"Part V, — Letters Written during the Imprison^",8540,9937,10490,0,"5c772ec8527f"],
+["part6",1,"Part VI. — Letters Written from the Franciscan",9940,14483,28966,0,"8e6e020a7386"]
+]}

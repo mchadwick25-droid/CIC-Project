@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/against-two-letters-of-the-pelagians-contra-duas-epistulas-p",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "Against Two Letters of the Pelagians",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--against-two-letters-of-the-pelagians-contra-duas-epistulas"
+ ],
+ "work_lines": [
+  15994,
+  18345
+ ],
+ "in_brief": "In four books to Boniface of Rome, Augustine answers two Pelagian letters, one said to be Julian's and one from eighteen bishops. He denies their charges and then examines what they say of creation, marriage, the law, free will and the saints. He calls on Cyprian and Ambrose as witnesses.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine says in his Retractations, quoted at the head, that he wrote four books to Boniface, bishop of the Roman church, against two Pelagian letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16014,
+     "words": "Then follow four books which I wrote to Boniface"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition dates the work to 420 or a little later; its introduction says the books were written late in 420 or early in 421.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16029,
+     "words": "a.d. 420, or a little later"
+    },
+    {
+     "line": 1575,
+     "words": "These books were written late in 420, or early in 421"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Boniface, bishop of Rome, whom Augustine asks to examine it and correct anything that displeases him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16041,
+     "words": "most blessed and venerable Pope Boniface"
+    },
+    {
+     "line": 16060,
+     "words": "if perchance anything should displease you, for your correction"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Boniface had given the two letters to Augustine's colleague Alypius, and sent them on because Augustine was attacked in them by name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16014,
+     "words": "when they came into his hands he had sent them to me"
+    },
+    {
+     "line": 16060,
+     "words": "you yourself condescended to give those letters to him"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The first letter is one Julian is said to have sent to Rome. The second, Augustine says, was sent to the bishop of Thessalonica by eighteen \"so-called bishops\" who shared Julian's error.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16059,
+     "words": "which Julian is said to have sent to Rome"
+    },
+    {
+     "line": 16059,
+     "words": "which eighteen so-called bishops, sharers in his error, dared to write to Thessalonica"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A four-book reply. It quotes the letters' charges and answers them, then takes five things the writers praise: creation, marriage, the law, free will and the saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16068,
+     "words": "Let us now, therefore, reply to Julian"
+    },
+    {
+     "line": 17601,
+     "words": "the praise, to wit, of the creature, the praise of marriage"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is one side of the dispute. Augustine sets the Manicheans and the Pelagians against each other as opposite errors, and presents his own teaching as the catholic faith that condemns both.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16678,
+     "words": "The catholic Church condemns both"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The account of how Pope Zosimus treated Caelestius is Augustine's defence of the Roman clergy against the letter's charge that they had reversed their judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16712,
+     "words": "Moreover, they accuse the Roman clergy"
+    },
+    {
+     "line": 16718,
+     "words": "was approved. And therefore his pamphlet was called catholic"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "In Book IV Augustine brings passages from Cyprian and Ambrose as witnesses, while saying he does not rank such writers with the canonical Scriptures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17980,
+     "words": "to bring forward some proofs from the writings of the holy men"
+    },
+    {
+     "line": 17980,
+     "words": "Not that I would put the authority of any controversialist on a level"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The edition's introduction says Alypius brought the letters from Italy to Africa and appears to have carried Augustine's answer to Italy in 421.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1539,
+     "words": "Thus provided, Alypius returned to Africa"
+    },
+    {
+     "line": 1575,
+     "words": "Alypius appears to have conveyed them to Italy"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work has a Latin title, Contra duas epistolas pelagianorum; this is an English translation of the Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16010,
+     "words": "contra duas epistolas pelagianorum."
+    },
+    {
+     "line": 682,
+     "words": "carefully compared with the Latin throughout"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Robert Ernest Wallis's translation from the Edinburgh series, revised by Benjamin Warfield for the Nicene and Post-Nicene Fathers, with a preface dated 1887.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 630,
+     "words": "Against two letters of the pelagians."
+    },
+    {
+     "line": 670,
+     "words": "translated by Dr. Wallis; the others by Dr. Holmes"
+    },
+    {
+     "line": 702,
+     "words": "New York, September, 1887."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The introduction says Julian later disowned the letter to Rome, perhaps because it had been falsified in places. Warfield, who wrote the introduction, adds that the letter seems certainly to have been Julian's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1537,
+     "words": "Julian afterwards repudiated this letter"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Warfield judges Augustine's defence of the Roman clergy less successful than his other replies, and calls Pope Zosimus's policy wavering.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1562,
+     "words": "and then defends (with less success) the Roman clergy"
+    },
+    {
+     "line": 1562,
+     "words": "wavering policy is said well and strongly"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Retractations extract and the opening of Book I, lines 16004-16065, the close of Book IV, lines 18338-18344, and the introduction, lines 1554-1578"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Free will did not perish with Adam",
+   "ref": "Book I, ch. 4-8",
+   "lines": [
+    16066,
+    16148
+   ],
+   "anchor": {
+    "line": 16078,
+    "words": "by the sin of the first man free will perished from the human race"
+   },
+   "speaker": "Augustine, quoting Julian's charge and answering it",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Free will remains for sinning and people sin willingly; freedom to live well was lost and is given only by unearned grace.",
+   "limit": "Augustine's reply; the opening quotation is Julian's description of his opponents."
+  },
+  {
+   "id": "p2",
+   "label": "What baptism removes and what remains",
+   "ref": "Book I, ch. 26-28",
+   "lines": [
+    16420,
+    16458
+   ],
+   "anchor": {
+    "line": 16457,
+    "words": "no one in this life is without sin"
+   },
+   "speaker": "Augustine, after quoting a Pelagian accusation",
+   "questions": [
+    "C4.S5",
+    "C4.S7",
+    "C10.S2"
+   ],
+   "establishes": "Baptism forgives all sins; the baptised still struggle with desire, and lesser daily sins are cleansed by prayer and almsgiving.",
+   "limit": "His account of life after baptism; the first quoted words are the opponents' charge, not his view."
+  },
+  {
+   "id": "p3",
+   "label": "Heresies on two sides: Manicheans and Pelagians",
+   "ref": "Book II, ch. 1-4",
+   "lines": [
+    16660,
+    16708
+   ],
+   "anchor": {
+    "line": 16676,
+    "words": "The Manicheans say that the good God is not the Creator"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He sets the two against each other point by point, on creation, desire, free will, the soul and baptism, and condemns both.",
+   "limit": "A polemicist's summary of two groups; it is not their own statement of belief."
+  },
+  {
+   "id": "p4",
+   "label": "Rome, Zosimus and unbaptised infants",
+   "ref": "Book II, ch. 6-8",
+   "lines": [
+    16734,
+    16772
+   ],
+   "anchor": {
+    "line": 16758,
+    "words": "that infants can be endowed with the rewards of eternal life"
+   },
+   "speaker": "Augustine, quoting Pope Innocent and answering the letter",
+   "questions": [
+    "C3.S7",
+    "C6.S2",
+    "C4.S5"
+   ],
+   "establishes": "He argues that Rome under Innocent and Zosimus stood firm, and quotes Innocent that infants without baptism do not have life.",
+   "limit": "Augustine's reading of contested proceedings; Caelestius's side is reported only through him."
+  },
+  {
+   "id": "p5",
+   "label": "The twins, one baptised and one not",
+   "ref": "Book II, ch. 16",
+   "lines": [
+    16905,
+    16912
+   ],
+   "anchor": {
+    "line": 16907,
+    "words": "one baptized, the other without baptism"
+   },
+   "speaker": "Augustine, addressing the Pelagians",
+   "questions": [
+    "C3.S7",
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "He puts two infants who die, one baptised and one not, to argue that their difference cannot rest on merit or foreseen deeds.",
+   "limit": "A debating case aimed at his opponents; it rests on their own admission, as he reports it, that baptism is necessary for every age."
+  },
+  {
+   "id": "p6",
+   "label": "All sins washed away, weakness still to be healed",
+   "ref": "Book III, ch. 5",
+   "lines": [
+    17138,
+    17175
+   ],
+   "anchor": {
+    "line": 17140,
+    "words": "Baptism, therefore, washes away indeed all sins"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S5",
+    "C4.S4",
+    "C4.S1"
+   ],
+   "establishes": "Baptism remits every sin but leaves a weakness to fight; full salvation, when one cannot sin, is still hoped for.",
+   "limit": "A theological answer to a charge; it speaks of the baptised in general."
+  },
+  {
+   "id": "p7",
+   "label": "Church writers beside the Scriptures",
+   "ref": "Book IV, ch. 20",
+   "lines": [
+    17977,
+    17983
+   ],
+   "anchor": {
+    "line": 17980,
+    "words": "Not that I would put the authority of any controversialist"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "He cites earlier catholic teachers to show his faith is old, while denying that their authority is level with the canonical books.",
+   "limit": "A statement of how he uses earlier writers in this argument."
+  },
+  {
+   "id": "p8",
+   "label": "Whether a council was needed to condemn",
+   "ref": "Book IV, ch. 34",
+   "lines": [
+    18338,
+    18344
+   ],
+   "anchor": {
+    "line": 18341,
+    "words": "very few heresies can be found"
+   },
+   "speaker": "Augustine, answering the letter's complaint",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Against the complaint that bishops were made to sign without a synod, he holds that most heresies were rightly condemned where they arose.",
+   "limit": "The complaint is the Pelagians'; the answer is one bishop's view of procedure."
+  }
+ ]
+}

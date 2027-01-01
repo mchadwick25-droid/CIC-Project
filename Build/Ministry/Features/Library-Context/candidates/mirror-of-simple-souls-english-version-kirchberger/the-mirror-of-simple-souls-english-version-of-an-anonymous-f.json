@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "mirror-of-simple-souls-english-version-kirchberger/the-mirror-of-simple-souls-english-version-of-an-anonymous-f",
+ "file": "mirror-of-simple-souls_english-version-kirchberger1927.txt",
+ "title": "The Mirror of Simple Souls, in the fifteenth-century English version (edited 1927)",
+ "row_ids": [
+  "mirror-of-simple-souls_english-version-kirchberger1927--the-mirror-of-simple-souls-english-version-of-an-anonymous-frenc"
+ ],
+ "work_lines": [
+  1420,
+  15505
+ ],
+ "in_brief": "A dialogue on the soul's way to freedom in God, written in French by an author its 1927 editor calls unknown, and put into English by M.N. The translator inserted explanations. The editor warns that some passages can be read as Pantheism or Quietism.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1927 editor, Clare Kirchberger, calls the author unknown. She reports Underhill's 1911 conjecture of a secular priest or Carthusian on the Flanders-France border.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1749,
+     "words": "We cannot determine with any exactness"
+    },
+    {
+     "line": 1753,
+     "words": "have been a secular priest or a Carthusian"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Extracts printed by Langlois from the condemned book of Marguerite Porete, burnt at Paris in 1310, closely match this text on the virtues, nature and consolations. This suggests, without proving, one work.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16062,
+     "words": "brûlée à Paris",
+     "file": "porete_marguerite-in-revue-historique-54-fra_langlois1894.txt"
+    },
+    {
+     "line": 16125,
+     "words": "quod anima adnihilata in amore Conditoris",
+     "file": "porete_marguerite-in-revue-historique-54-fra_langlois1894.txt"
+    },
+    {
+     "line": 16163,
+     "words": "adniehilata dat licentiam virtutibus nec est amplius in earum servitute",
+     "file": "porete_marguerite-in-revue-historique-54-fra_langlois1894.txt"
+    },
+    {
+     "line": 3633,
+     "words": "Virtues, I take leave of"
+    },
+    {
+     "line": 6300,
+     "words": "receive in love without desiring"
+    },
+    {
+     "line": 4015,
+     "words": "giveth to nature all that she asketh"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor puts the work at the end of the thirteenth century, from its approval by Godfrey of Fontaines, who appears to have died in 1306. She puts M.N.'s English late in the fourteenth.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1835,
+     "words": "approximate date of the composition. Of"
+    },
+    {
+     "line": 1832,
+     "words": "who flourished c. 1286-1303, and who appears"
+    },
+    {
+     "line": 1952,
+     "words": "towards the end of the fourteenth century"
+    },
+    {
+     "line": 1813,
+     "words": "belongs to the end of the thirteenth century"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The book names a river called Oise or Meuse. With the approvers' links to Liège, the editor places the author in that borderland.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10983,
+     "words": "that is called Oise or Meuse"
+    },
+    {
+     "line": 1756,
+     "words": "He refers to a river, flowing through many"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The original was French; this English was made from it. The editor in 1927 reported that no trace of the French original had been found.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2934,
+     "words": "many years gone wrote out of French"
+    },
+    {
+     "line": 1437,
+     "words": "appeared, nor has any trace been found of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editor knew three fifteenth-century English manuscripts, a Latin version made from the English, and Latin versions that appear to come from the lost French.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1449,
+     "words": "second third of the fifteenth century, and"
+    },
+    {
+     "line": 1537,
+     "words": "and it appears that they are"
+    },
+    {
+     "line": 1431,
+     "words": "together with a Latin translation made from"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "An English translator signing M.N. put it into English from French, then revised it because some words had been mistaken. M.N.'s identity is unknown to the editor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2934,
+     "words": "many years gone wrote out of French"
+    },
+    {
+     "line": 2941,
+     "words": "thereof have been mistaken, therefore, if"
+    },
+    {
+     "line": 1926,
+     "words": "sail from one unknown sea into another"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editor speaks of M.N. glosses: in the text, passages opening M. and closing N. are these explanations. Do not quote them as the author's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3318,
+     "words": "M. Ye auditors of this book, take keep of"
+    },
+    {
+     "line": 1509,
+     "words": "M. N. glosses without mention or apology,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The editor modernised spelling and made changes and omissions, partly for doctrinal reasons; she says it is no critical text. Chapter summaries are late additions she kept.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1622,
+     "words": "sense, of space, and of doctrinal expediency"
+    },
+    {
+     "line": 1464,
+     "words": "added analyses of the subject-matter of these"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "A spiritual treatise largely in dialogue, where Love, Reason, the Soul, Holy Church and other personified figures speak.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1670,
+     "words": "the form of a dialogue, in which the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The book says it was made for children of Holy Church, to help them toward the life of perfection; the opening calls on actives and contemplatives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3412,
+     "words": "I made this book, that it should the"
+    },
+    {
+     "line": 3226,
+     "words": "AN EXHORTATION TO A SOUL TO ASCEND TO THE"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The author's prologue reports three readers, a Franciscan, a Cistercian cantor and Master Godfrey of Fontaines. Godfrey did not blame it but counselled that few should see it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3071,
+     "words": "The first was a Friar Minor of great name"
+    },
+    {
+     "line": 3105,
+     "words": "And after him a monk of the Cistercians'"
+    },
+    {
+     "line": 3115,
+     "words": "not that many* should see it, and for this"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "An opening parable compares the soul to a princess who loved a distant king through his painted image; the soul says the king gave her this book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3298,
+     "words": "saith the soul that had this"
+    },
+    {
+     "line": 3304,
+     "words": "comfort of myself: and to call"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "It ranks souls led by Love above the 'Holy Church the little' governed by Reason, and the souls are said to be above the law, not against it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7606,
+     "words": "these, that be thus so much* above you, you"
+    },
+    {
+     "line": 7612,
+     "words": "Love leadeth them, and"
+    },
+    {
+     "line": 14284,
+     "words": "not against the law, witness of truth"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor says some passages verge on Pantheism and Quietism and may be read that way. She judges that the book as a whole tells against that reading, and annotates them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2790,
+     "words": "verges on Pantheism and on its corollary"
+    },
+    {
+     "line": 2794,
+     "words": "The general impression is against this reading"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "The editor judges the author's chief sources to be Augustine, Clement of Alexandria, Dionysius with the Victorines, and the Letter to the Brethren of Mons Dei.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1771,
+     "words": "scholastic philosophy. His chief sources"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The princess and the painted image of the king",
+   "ref": "Div. I",
+   "lines": [
+    3220,
+    3320
+   ],
+   "anchor": {
+    "line": 3298,
+    "words": "saith the soul that had this"
+   },
+   "speaker": "Love and the soul; the translator's gloss begins at the end",
+   "questions": [],
+   "establishes": "A king's daughter comforts herself for a distant love with a painted likeness; the soul says this book likewise presents something of the love of God.",
+   "limit": "A parable framing this one book. The soul speaks of her own distance; it is not a statement about images in worship."
+  },
+  {
+   "id": "p2",
+   "label": "Three readers' verdicts on the book",
+   "ref": "Author's Prologue",
+   "lines": [
+    3056,
+    3150
+   ],
+   "anchor": {
+    "line": 3071,
+    "words": "The first was a Friar Minor of great name"
+   },
+   "speaker": "The author, reporting John of Querayn, Dom Frank and Godfrey of Fontaines",
+   "questions": [],
+   "establishes": "Three named churchmen are said to have read the book without blame. The friar and Godfrey urge that few should see it; Godfrey fears readers might leave their own way for one they cannot reach.",
+   "limit": "The prologue's own report; the editor draws some details about the three from the Latin version. It is no official church ruling."
+  },
+  {
+   "id": "p3",
+   "label": "The soul takes leave of the virtues",
+   "ref": "Div. III, with translator's gloss",
+   "lines": [
+    3620,
+    3745
+   ],
+   "anchor": {
+    "line": 3655,
+    "words": "She taketh leave of virtues"
+   },
+   "speaker": "The soul, then translator M.N. explaining",
+   "questions": [],
+   "establishes": "The soul says she is free of her servitude to the virtues. M.N. explains that she now has them as their mistress, without the former painful struggle.",
+   "limit": "A claim about souls far advanced in this book's scheme. The mild explanation is the translator's gloss, not the author's."
+  },
+  {
+   "id": "p4",
+   "label": "No desire for fasting, masses or sermons",
+   "ref": "Div. III, ch. 7",
+   "lines": [
+    4006,
+    4172
+   ],
+   "anchor": {
+    "line": 4012,
+    "words": "This soul desireth not despite nor poverty,"
+   },
+   "speaker": "Love, then translator M.N.",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Love says such a soul desires neither fasting nor prayers and gives nature what it asks. M.N. says this does not mean leaving duties undone or sinning.",
+   "limit": "Easily misread alone. The reading with safeguards is M.N.'s; the text speaks only of one kind of soul."
+  },
+  {
+   "id": "p5",
+   "label": "Love without seeking consolations",
+   "ref": "Div. IV, ch. 4",
+   "lines": [
+    6286,
+    6345
+   ],
+   "anchor": {
+    "line": 6300,
+    "words": "receive in love without desiring"
+   },
+   "speaker": "Love and the soul",
+   "questions": [
+    "C2.S6",
+    "C7.S3"
+   ],
+   "establishes": "Pure love asks no sweet feelings in prayer and wills God's will, not that God do the soul's will; the one who loves truly thinks of giving, not asking.",
+   "limit": "One strand of this book's teaching on prayer and feeling, addressed to advanced souls."
+  },
+  {
+   "id": "p6",
+   "label": "Holy Church the little and the great",
+   "ref": "Div. V, ch. 6",
+   "lines": [
+    7540,
+    7640
+   ],
+   "anchor": {
+    "line": 7606,
+    "words": "these, that be thus so much* above you, you"
+   },
+   "speaker": "Holy Church, the Holy Ghost and Love",
+   "questions": [],
+   "establishes": "The souls led by Love are called Holy Church and sustain the Church; the Church governed by Reason concedes they are above her, yet not against her.",
+   "limit": "Dramatic personification. The editor's note denies it means a division in the Church; do not read it as a plain institutional claim."
+  },
+  {
+   "id": "p7",
+   "label": "The seven estates of the soul",
+   "ref": "Div. XIV",
+   "lines": [
+    13688,
+    14150
+   ],
+   "anchor": {
+    "line": 13702,
+    "words": "some things of the seven estates that"
+   },
+   "speaker": "The soul",
+   "questions": [],
+   "establishes": "She sets out stages from keeping the commandments, through the counsels and surrender of will, to a freed and clarified state; the seventh is kept for glory.",
+   "limit": "This author's map of the spiritual life; parts of the text here are corrupt, as the editor notes."
+  },
+  {
+   "id": "p8",
+   "label": "Beyond works and asking",
+   "ref": "Div. XX",
+   "lines": [
+    15215,
+    15362
+   ],
+   "anchor": {
+    "line": 15336,
+    "words": "There she prayeth not"
+   },
+   "speaker": "Love, then the soul",
+   "questions": [],
+   "establishes": "The highest soul is called above the works of virtue and without dread; she prays no more, receiving what she has from God's goodness.",
+   "limit": "The editor's note reports a Latin translator's view that this applies to times of prayer only. Read with Division VIII's gloss on praying."
+  }
+ ]
+}

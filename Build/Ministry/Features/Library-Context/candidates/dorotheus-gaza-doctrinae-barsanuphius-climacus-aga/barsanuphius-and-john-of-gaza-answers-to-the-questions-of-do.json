@@ -1,0 +1,321 @@
+{
+ "schema_version": 1,
+ "work_key": "dorotheus-gaza-doctrinae-barsanuphius-climacus-aga/barsanuphius-and-john-of-gaza-answers-to-the-questions-of-do",
+ "file": "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88.txt",
+ "title": "Barsanuphius and John of Gaza: replies to Dorotheus's questions",
+ "row_ids": [
+  "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88--barsanuphius-john-answers"
+ ],
+ "work_lines": [
+  139568,
+  140358
+ ],
+ "in_brief": "Nine short questions from a monk, with replies, printed in Latin and Greek among Dorotheus of Gaza's instructions. They are addressed to the old man Barsanuphius and his disciple John. They concern speech, mourning, humility, obedience, food and company.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a short set of questions and answers. The Latin numbers nine questions, and each is followed by a reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139580,
+     "words": "JNTERROGATIO I."
+    },
+    {
+     "line": 140125,
+     "words": "Responsio. Si viderit homo"
+    },
+    {
+     "line": 140332,
+     "words": "Interrogatio 9."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The group's heading addresses the questions to the great old man Barsanuphius and his disciple, abbot John, called the Prophet for his gift of insight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139574,
+     "words": "Ad magnum senem sanctum Barsanuphium, et ad"
+    },
+    {
+     "line": 139575,
+     "words": "ejus discipulum abbatem Joannem, cognomento"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The first question is headed as Dorotheus's to abbot John. The replies are headed simply 'Responsio', so the answerer of each should not be assumed to be Barsanuphius.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 139581,
+     "words": "Abbatis Doruthei ad abbatem Joannem."
+    },
+    {
+     "line": 140125,
+     "words": "Responsio. Si viderit homo"
+    },
+    {
+     "line": 140195,
+     "words": "Responsio Sedens ad mensam"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The set sits among Dorotheus's instructions, under the running number Doctrina XXI, and is headed as the work of abbot Dorotheus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139571,
+     "words": "EJUSDEM ABBATIS DOROTIIEI."
+    },
+    {
+     "line": 139584,
+     "words": "DOCTRINA XXI."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The questions are practical troubles of a monk: a too-free tongue, keeping mourning among lay people, bearing insult, obedience, food in sickness, table manners and being caught up in talk.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139588,
+     "words": "Quomodo possuni nimiam libertatem restringere"
+    },
+    {
+     "line": 139705,
+     "words": "Quo pacto possum quotidianam habens"
+    },
+    {
+     "line": 140335,
+     "words": "Quid faciam, quia timeo pudorem contemptus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The counsel is monastic. It stresses cutting off one's own will and obeying the abbot, who will answer for what he orders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140042,
+     "words": "in omnibus obedire debes. Qui enim imperat tibi"
+    },
+    {
+     "line": 140004,
+     "words": "priam voluntatem in cunctis amputare"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The replies speak to one person, a monk living under an abbot, and at times call him 'brother'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140035,
+     "words": "Frater, volens esse, non debet omnino"
+    },
+    {
+     "line": 140043,
+     "words": "abbss tuus, tuum judicium portat, qui rationem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "No date stands with the replies. The notice Migne prints reports that the Bollandists and others place Dorotheus, the questioner, in the late sixth century, and that Oudin dated him differently.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 121961,
+     "words": "Ex quibus temporum notationibus sub finen"
+    },
+    {
+     "line": 121964,
+     "words": "dinum, qui auctorem quo de agimus, modo ultra seculi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The volume prints Greek with a Latin translation. In this scan the Latin is readable but the Greek is largely garbled, so this record rests on the Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Language: grc (Greek with Latin; the Latin columns are what the OCR reads"
+    },
+    {
+     "line": 18,
+     "words": "garbled - SECOND WITNESS ONLY"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The notice Migne prints says it keeps Hilarion of Verona's Latin version of Dorotheus's twenty-four instructions, revised by Fronto Ducaeus. These replies are printed as the twenty-first of them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 121990,
+     "words": "ili. Versionem retinuimus Hilarionis Veronensis"
+    },
+    {
+     "line": 121971,
+     "words": "insignis hujus archimandrite Dorothei"
+    },
+    {
+     "line": 139584,
+     "words": "DOCTRINA XXI."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The front matter warns that there were two men named Barsanuphius and two named Dorotheus, one of each defending the errors of Severus and one keeping sound teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122103,
+     "words": "Cum duo Dorothei, totidemque Darsanuphii"
+    },
+    {
+     "line": 122104,
+     "words": "alteri Severi errores defenderunt,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The printed Latin is a translation, read here from an uncorrected scan with misread letters and stray Greek. Check any wording against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 122097,
+     "words": "Ex interpretatione Hilarionis Veronensis"
+    },
+    {
+     "line": 139580,
+     "words": "JNTERROGATIO I."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The notice names Dorotheus as pupil of John, Barsanuphius's disciple. It reports, from the writer of Dositheus's Life, that he knew both old men when he withdrew to abbot Seridus's monastery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121957,
+     "words": "Dorotheus archimandrita Palestinus, Joannem abbatem"
+    },
+    {
+     "line": 121959,
+     "words": "cum ad ablíatis Seridi cenobium secessit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the heading and the nine questions and replies, lines 139568-140358"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the heading of the set, lines 139568-139600, and Migne's notice and front matter, lines 121951-122390, for how these replies came down"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Which leads to salvation faster, labour or humility",
+   "ref": "Doctrina XXI, question 4",
+   "lines": [
+    139765,
+    139842
+   ],
+   "anchor": {
+    "line": 139776,
+    "words": "Labor verus non est extra humilitatem."
+   },
+   "speaker": "A question from Dorotheus and the reply",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The reply joins labour to humility: labour without it is useless; humility with labour, or with contempt borne, reaches salvation quickly, and humility alone more slowly.",
+   "limit": "Counsel to one monk, known here in a Latin translation. The reply is not labelled with the name of either Old Man."
+  },
+  {
+   "id": "p2",
+   "label": "Obedience and giving up one's own will",
+   "ref": "Doctrina XXI, question 6",
+   "lines": [
+    140015,
+    140115
+   ],
+   "anchor": {
+    "line": 140042,
+    "words": "in omnibus obedire debes."
+   },
+   "speaker": "A question from Dorotheus and the reply",
+   "questions": [],
+   "establishes": "The reply tells a monk to obey in everything, to take heavy orders back to the abbot, and to consult him when brothers ask something harmful or beyond his strength.",
+   "limit": "A rule of life inside a monastery, for one disciple. It is not a teaching about obedience for Christians in general."
+  },
+  {
+   "id": "p3",
+   "label": "Sickness, food and the body",
+   "ref": "Doctrina XXI, questions 7 and 8",
+   "lines": [
+    140117,
+    140251
+   ],
+   "anchor": {
+    "line": 140168,
+    "words": "egrotatione qux a Deo est, etiam bellum minuitur."
+   },
+   "speaker": "Questions from Dorotheus and the replies",
+   "questions": [
+    "C13.S2",
+    "C12.S1"
+   ],
+   "establishes": "The reply tells apart a weakness that comes from demons, met with bodily labour, from true sickness or injury, which should be indulged in measure; it also advises on leaving the table.",
+   "limit": "Ascetic advice to one monk about his own body, not medical teaching. The scan is rough and mixed with Greek."
+  }
+ ]
+}

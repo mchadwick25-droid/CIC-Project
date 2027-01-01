@@ -1,0 +1,41 @@
+{
+ "frozen_at_utc": "2026-12-25T16:38:32+00:00",
+ "settings": {
+  "embedder": "bge-small-en-v1.5",
+  "embedder_by_language": {
+   "lat": "sphilberta",
+   "grc": "sphilberta"
+  },
+  "other_embedder": "multilingual-e5-small",
+  "reranker": "minilm-l6-msmarco",
+  "vector_source": "text",
+  "context_weight": 0.5,
+  "weights": {
+   "words": 1.0,
+   "meaning": 0.5
+  },
+  "other_weights": {
+   "words": 0.25,
+   "meaning": 1.0
+  },
+  "rrf_k": 20,
+  "depth": 100,
+  "rerank_depth": 20,
+  "rerank_share": 0.5
+ },
+ "confidence": {
+  "strong_from": 0.0,
+  "weak_below": -5.0
+ },
+ "files_sha256": {
+  "search.py": "23536b5f5d736fcfb154f4ce521c763deb0d2edc74fa1f4622481ffb8a5ce4ce",
+  "fuse.py": "0b6d9f8674bedb960dc01ae035b15f6a601475e4349ef39f7126c12c944c7de9",
+  "normalize.py": "7f309744839e54eecfdb2e057ef9b213a8550a48bab1e636f02618430014f391",
+  "vocabulary.py": "ad424abf9ba1f29266892c118bd987bb103968af3d6a0e7f650b7094e45925e0",
+  "vocabulary.yaml": "925d7a699a3cdc95fc8fb80899c918d68968b6f82d919e5ee29d12052e462af2",
+  "store.py": "4608e3d25028b0268defdd739ff2b7315c7343d6c0e0d81af5b2dbcf467a8fe5",
+  "models.py": "707137e12c80ccfdcdfc8c3671752a5898926502f2da42665673d5d16ab0c7c3",
+  "catalog.py": "8b998e92ea212edf12a52ed497f72400a1c6e72a0f10dc3e6d9bd983c8fb4fa3",
+  "segments.py": "356c896d785b65aad46a7edf79d5bbe6dd039e7485f8ecf3f12de6c0bdd24766"
+ }
+}

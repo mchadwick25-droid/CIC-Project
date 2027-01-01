@@ -1,0 +1,513 @@
+{
+ "schema_version": 1,
+ "work_key": "akty-istoricheskie-t1-1334-1598-rus-arkheografiche/moscow-s-letters-on-isidore-and-the-council-of-florence-akty",
+ "file": "akty-istoricheskie_t1-1334-1598-rus_arkheograficheskaia-kommissiia1841.txt",
+ "title": "Moscow's letters on Metropolitan Isidore and the Council of Florence",
+ "row_ids": [
+  "akty-istoricheskie_t1-1334-1598-rus_arkheograficheskaia-kommissiia1841--moscow-s-letters-on-isidore-and-the-council-of-florence-akty-istoricheskie-i"
+ ],
+ "work_lines": [
+  8378,
+  13771
+ ],
+ "in_brief": "Letters from Moscow's Grand Prince, Metropolitan Jonah and Russian bishops, 1441 to 1459, on rejecting Isidore, appointing Jonah and refusing Jonah's rival Gregory. They give Moscow's side only. The 1841 scan is in old Russian and has many errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are separate official letters and a bishops' sworn charter, printed by number among other state and church documents in an 1841 collection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8378,
+     "words": "Посланте ВеликагГо Кия"
+    },
+    {
+     "line": 9632,
+     "words": "Послание Вкаикаго Кия"
+    },
+    {
+     "line": 12518,
+     "words": "Соворнля гРАМОТА Рус"
+    },
+    {
+     "line": 12963,
+     "words": "Окружное послАнтЕ МитРо"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Grand Prince Vasilii II writes in 1441 and 1448, Metropolitan Jonah in his own letters, and Russian bishops in the sworn charter of 1458.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8392,
+     "words": "Велики Князь Московьск и всея"
+    },
+    {
+     "line": 9632,
+     "words": "Послание Вкаикаго Кия"
+    },
+    {
+     "line": 12716,
+     "words": "Посллнтв МитрополитА"
+    },
+    {
+     "line": 12518,
+     "words": "Соворнля гРАМОТА Рус"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "The bishops' charter says they met in the Mother of God cathedral in Moscow. Jonah's letters to the Kiev prince and of December 1459 say they were written in Moscow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12537,
+     "words": "еже есть на МосквБ"
+    },
+    {
+     "line": 11088,
+     "words": "А писана на Москва"
+    },
+    {
+     "line": 13759,
+     "words": "Декемьврля въ 20 день"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The editors date the other letters 1448, 1449-1454, 1458, 1459 after February, and 20 December 1459.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9632,
+     "words": "41. — 1448. Послание"
+    },
+    {
+     "line": 10837,
+     "words": "47. — 1449 — 1454."
+    },
+    {
+     "line": 12518,
+     "words": "61. — 1458. Соворнля"
+    },
+    {
+     "line": 13400,
+     "words": "65. — 1459 посль"
+    },
+    {
+     "line": 13615,
+     "words": "66. — 1459 Декльрл 20."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The letter to the patriarch counts 453 years of Christianity in Rus, and the editors reckon from this that it was written in 1441.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66702,
+     "words": "пятдесять и три альта"
+    },
+    {
+     "line": 66711,
+     "words": "что се послаше писано въ 1441"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Grand Prince writes to the Patriarch of Constantinople and to Emperor Constantine Palaeologus. Jonah writes to a prince in Kiev, to bishops in Lithuania and Novgorod, and to lords in Lithuania.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8378,
+     "words": "Посланте ВеликагГо Кия"
+    },
+    {
+     "line": 9632,
+     "words": "41. — 1448. Послание Вкаикаго"
+    },
+    {
+     "line": 10837,
+     "words": "ПосллинаЕ Митго"
+    },
+    {
+     "line": 12964,
+     "words": "полита Тоны Литовскимь Епископлмъ"
+    },
+    {
+     "line": 13401,
+     "words": "Миттополитл Тоны Новгородскому"
+    },
+    {
+     "line": 13615,
+     "words": "1459 Декльрл 20. Посланте"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "In 1441 Vasilii reports that Isidore came back from the council with a letter from the Pope and teachings Moscow judged foreign, and asks leave to choose another metropolitan at home.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8632,
+     "words": "Принесе же къ намъ и оть Римъекаго"
+    },
+    {
+     "line": 8739,
+     "words": "свободно намь сътворите въ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Jonah's letters of 1458 and 1459 warn against Gregory, whom he calls Isidore's disciple, who had come from Rome claiming to be metropolitan of Kiev and all Rus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12863,
+     "words": "Исизоровъ Григорей, и именуеть себя Митро"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "All of these write from Moscow's side. Isidore and Gregory appear as their opponents describe them, in harsh names such as wolf and apostate. The 1841 editors' notes take the same side.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13037,
+     "words": "ры, злаго Сидора, преже бывшаго"
+    },
+    {
+     "line": 12646,
+     "words": "Исидора прежебывшаго Митрополита Русскаго"
+    },
+    {
+     "line": 12750,
+     "words": "оть ученья Римьске церкви, оть того волка"
+    },
+    {
+     "line": 67625,
+     "words": "Но зараза Исидорова"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Jonah says that when he was in Constantinople, the patriarch and his council blessed him to be next metropolitan if Isidore died or something else befell him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11010,
+     "words": "щенный и воеленьски Соборъь Исидору такъ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The letters are in old Russian full of church phrasing. The scan often garbles words, names and headings, so any quotation needs checking against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8389,
+     "words": "Всесвятьйший мой Владыко"
+    },
+    {
+     "line": 8,
+     "words": "yat read as a soft or hard sign"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors took the 1441 letter from a miscellany of the second half of the fifteenth century in the Kirillov monastery library, and other letters from a manuscript of the Moscow Synodal Library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8789,
+     "words": "библотекв Кирилло-Бълозерскаго монастяря"
+    },
+    {
+     "line": 13767,
+     "words": "сковской Синодальнойбибеотенть"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Metropolitan Platon printed almost the same 1441 letter as one to Emperor John Palaeologus. That copy counts 455 years, not 453, and has a long gap. The editors place it in 1443.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 66718,
+     "words": "напечатано послаше В. Князя Васимя къ Греческому"
+    },
+    {
+     "line": 8610,
+     "words": "По сп. Митр. Платона «и пять"
+    },
+    {
+     "line": 8712,
+     "words": "Митр, Платона начинается пропускъ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The manuscript of the bishops' charter lacks their names and signatures. The editors infer it was copied to preserve old forms of church government.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12660,
+     "words": "имень Епископовь ие озпачено"
+    },
+    {
+     "line": 12662,
+     "words": "старинныхь формь Терархическаго"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "In the 1448 letter Vasilii says he gathered Russia's bishops and had them make Jonah metropolitan, from great need and not pride. Their church, he says, still seeks Constantinople's blessing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9808,
+     "words": "правиломь, събравъ напие земли"
+    },
+    {
+     "line": 9814,
+     "words": "великую нужду «е сотворихомь"
+    },
+    {
+     "line": 9823,
+     "words": "благословешя требуеть и ищеть"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The editors report a surviving letter of Patriarch Gregory to the same Kiev prince Jonah wrote to. It praises the union of Florence and urges him to accept Isidore.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66958,
+     "words": "Одно послаше Цареградскако Патриарха"
+    },
+    {
+     "line": 66962,
+     "words": "хваля Флорентискую уно"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the other letters were written: headings, endings and source notes of those to the patriarch, the emperor, the bishop of Smolensk, the Lithuanian bishops and Novgorod, between lines 8378 and 13599"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Rus takes its metropolitans from Constantinople, not Rome",
+   "ref": "1441, Vasilii II to Patriarch Mitrophan, first part",
+   "lines": [
+    8378,
+    8608
+   ],
+   "anchor": {
+    "line": 8439,
+    "words": "ти Латыньскую вфру"
+   },
+   "speaker": "Grand Prince Vasilii II",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "Vasilii tells of Vladimir testing faiths and choosing the Greek one, of metropolitans sent from Constantinople, of Jonah refused there, and of accepting Isidore only reluctantly.",
+   "limit": "The Grand Prince's own telling to the patriarch, shaped to support his request. The story of Vladimir is his retelling, centuries later.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "What Isidore brought back, the bishops' verdict, and the request",
+   "ref": "1441, Vasilii II to the patriarch, second part",
+   "lines": [
+    8592,
+    8786
+   ],
+   "anchor": {
+    "line": 8632,
+    "words": "Принесе же къ намъ и оть Римъекаго"
+   },
+   "speaker": "Grand Prince Vasilii II",
+   "questions": [
+    "C2.S5",
+    "C3.S5",
+    "C6.S3"
+   ],
+   "establishes": "Vasilii lists the Pope's letter on the Spirit's procession, unleavened bread and cleansing after death, Isidore's Latin ways, the bishops' examination, and asks to appoint a metropolitan in Rus.",
+   "limit": "One side's account of what Isidore taught and did. It states what Moscow objected to, not the council's own decree.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "How Moscow came to make Jonah metropolitan itself",
+   "ref": "1448, Vasilii II to Emperor Constantine",
+   "lines": [
+    9632,
+    9861
+   ],
+   "anchor": {
+    "line": 9758,
+    "words": "«что уже сътворимь? ты не успь прити"
+   },
+   "speaker": "Grand Prince Vasilii II",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Vasilii says Jonah reached Constantinople after Isidore was appointed, and that after years of war and no metropolitan the bishops consecrated Jonah, relying on canons for cases of need.",
+   "limit": "Moscow's defence to the emperor. It says the step was taken from great need and that Moscow still seeks Constantinople's blessing, apart from recent disputes."
+  },
+  {
+   "id": "p4",
+   "label": "Jonah tells a Kiev prince why no one was sent to Constantinople",
+   "ref": "1449-1454, Jonah to Prince Alexander Vladimirovich",
+   "lines": [
+    10837,
+    11101
+   ],
+   "anchor": {
+    "line": 10940,
+    "words": "иномудрствующу‘ и къ Латыномь при"
+   },
+   "speaker": "Metropolitan Jonah",
+   "questions": [
+    "C6.S1",
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Jonah says emperor and patriarch then leaned to the Latins, so Rus sent no one; the Grand Prince and clergy studied canons and precedent and made him metropolitan.",
+   "limit": "Jonah defending his own office. His claim that the Pope was named in Constantinople only at Hagia Sophia and the palace is unchecked here; he says travellers can tell more."
+  },
+  {
+   "id": "p5",
+   "label": "Russian bishops pledge loyalty to Moscow's metropolitan and refuse Gregory",
+   "ref": "1458, sworn charter of the Russian bishops",
+   "lines": [
+    12518,
+    12715
+   ],
+   "anchor": {
+    "line": 12653,
+    "words": "не приступати, ни грамоть памъь оть него не"
+   },
+   "speaker": "The bishops of the Russian metropolitanate",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "The bishops promise to stay with Jonah and successors chosen in Moscow, and to take no letters or counsel from Gregory, whom they link with the Florentine council.",
+   "limit": "A copy without names or signatures. It shows what bishops were to promise, not how each acted."
+  },
+  {
+   "id": "p6",
+   "label": "Jonah's account to a bishop of Isidore's journey, flight and Gregory",
+   "ref": "1458, Jonah to Bishop Misail of Smolensk",
+   "lines": [
+    12716,
+    12962
+   ],
+   "anchor": {
+    "line": 12831,
+    "words": "свое прихожеше, да нощетатствомь бфжалъ"
+   },
+   "speaker": "Metropolitan Jonah",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Jonah says Isidore went to the council though the prince forbade it, brought the Pope's letter, was rejected and fled; he now urges refusing Gregory.",
+   "limit": "A warning to one bishop in Lithuania, from Gregory's rival. The motives it gives Isidore are Jonah's judgement."
+  },
+  {
+   "id": "p7",
+   "label": "Circular to the Lithuanian bishops against Gregory",
+   "ref": "1458, Jonah to the bishops in Lithuania",
+   "lines": [
+    12963,
+    13226
+   ],
+   "anchor": {
+    "line": 13084,
+    "words": "того, иже во Флорентш, оного окааннаго"
+   },
+   "speaker": "Metropolitan Jonah",
+   "questions": [
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "Jonah urges holding to the seven councils, calls the Florence gathering accursed, and defends his consecration by all the bishops of the Grand Prince's realm.",
+   "limit": "A party to the contest for the same see, arguing his own right. The bishops addressed are not heard here."
+  },
+  {
+   "id": "p8",
+   "label": "Jonah recounts Isidore's conduct at Riga and his escape",
+   "ref": "20 December 1459, Jonah to Lithuanian princes and lords",
+   "lines": [
+    13615,
+    13771
+   ],
+   "anchor": {
+    "line": 13656,
+    "words": "онъ тогды же, какъ слыпипиь, идучи къ Риму"
+   },
+   "speaker": "Metropolitan Jonah",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Jonah says Isidore honoured the Latin church at Riga, punished elders who objected, and was later ordered to stay in a monastery, from which he fled.",
+   "limit": "Written in 1459 by an opponent, long after the events. It shows how Jonah told the story to Orthodox in Lithuania."
+  }
+ ]
+}

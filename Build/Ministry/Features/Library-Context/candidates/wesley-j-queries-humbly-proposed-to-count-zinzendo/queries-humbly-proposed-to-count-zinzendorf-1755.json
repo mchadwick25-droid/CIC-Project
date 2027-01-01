@@ -1,0 +1,351 @@
+{
+ "schema_version": 1,
+ "work_key": "wesley-j-queries-humbly-proposed-to-count-zinzendo/queries-humbly-proposed-to-count-zinzendorf-1755",
+ "file": "wesley-j_queries-humbly-proposed-to-count-zinzendorf_1755.txt",
+ "title": "Queries humbly proposed to Count Zinzendorf (London, 1755)",
+ "row_ids": [
+  "wesley-j_queries-humbly-proposed-to-count-zinzendorf_1755--queries-humbly-proposed-to-count-zinzendorf-1755-2",
+  "wesley-j_queries-humbly-proposed-to-count-zinzendorf_1755--queries-humbly-proposed-to-count-zinzendorf-1755"
+ ],
+ "work_lines": [
+  12,
+  1448
+ ],
+ "in_brief": "A 1755 London pamphlet putting the charges against the Moravians to Count Zinzendorf as numbered questions, prompted by James Hutton's newspaper letter. It is the accusers' case, not the Moravians' own account. The scan is badly damaged, and whether a name was signed is unclear.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A printed set of questions to Count Zinzendorf about the Moravians, arranged as an examination under numbered heads, with a letter to James Hutton before it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "of Queries at an Examination."
+    },
+    {
+     "line": 60,
+     "words": "To M. James HurTon."
+    },
+    {
+     "line": 231,
+     "words": "I. With regard to Yourself and your"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The queries are addressed to Zinzendorf, called Bishop of the Moravian Church, and the Moravian Brethren. The opening letter is to James Hutton.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "To the Right Reverend and Right Hinourable"
+    },
+    {
+     "line": 197,
+     "words": "Vox Lordſhip will expect neither"
+    },
+    {
+     "line": 201,
+     "words": "ſome important Queries, to your"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The opening letter answers Hutton's letter of 31 December in the London Daily Advertiser. The writer says his queries come to the point, by the method the Moravians had repeatedly desired.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65,
+     "words": "of December 3 1, publiſhed in the"
+    },
+    {
+     "line": 147,
+     "words": "None, 1 think, will have the"
+    },
+    {
+     "line": 149,
+     "words": "« come to the point."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The letter to Hutton carries a damaged date ending in 1755.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "8 FR, el * Ty 1755,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer speaks for himself and many others, says he writes from good will and love of truth, and asks as an enquirer, not a judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "Addreſs, wherein I take upon me,"
+    },
+    {
+     "line": 208,
+     "words": "Mankind. Accordingly I have endeavoured"
+    },
+    {
+     "line": 225,
+     "words": "Suitable to the Character not of s Judge"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is the accusers' side. It gathers the chief charges against the Moravians into questions, and is not a Moravian account of their teaching or life.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "In order therefore to bring this matter"
+    },
+    {
+     "line": 108,
+     "words": "Parts of © the Charge againſt the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The writer says that asking 'Are these your words?' always means: have you said this, or anything to the same effect. Quoted lines may not be exact.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 322,
+     "words": "By this queſtion, * Are theſe 50 A"
+    },
+    {
+     "line": 324,
+     "words": "this, or any thing to the ſame effect?"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The pamphlet is in English. It quotes many sayings and hymn lines as the Moravians' own words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "Vox Lordſhip will expect neither"
+    },
+    {
+     "line": 807,
+     "words": "Are not theſe words in one of your"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The title page shows London, a seller in Ludgate Street, a second under the Royal Exchange whose name is garbled in the scan, and a price of sixpence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "oy 6 LON D O N."
+    },
+    {
+     "line": 25,
+     "words": "in Ludgate-Street, ani"
+    },
+    {
+     "line": 26,
+     "words": "under the Royal"
+    },
+    {
+     "line": 29,
+     "words": "Price Six Pence."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan, badly garbled in places, with long s and broken words. Check any wording against a page image before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "SL 223 aum Aw"
+    },
+    {
+     "line": 1062,
+     "words": "Bnglifh- je able wir Oe"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The letter to Hutton ends on a phrase about adding the writer's name, but the scan is damaged there, so whether one was given is unclear. The file's catalogue header names John Wesley.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "beruhe adding my Name."
+    },
+    {
+     "line": 2,
+     "words": "Creator: John Wesley (1703-1791)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Wesley's Journal prints, under October 1753, a Bedford man's account whose complaints about debts, the chapel loan and trading \"for the Saviour\" are worded much like several queries on Moravian honesty.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4756,
+     "words": "general observation in Bedford that the Brethren are the",
+     "file": "wesley-j_journal-v4_curnock1909.txt"
+    },
+    {
+     "line": 4696,
+     "words": "In spring 1750 they began building the chapel",
+     "file": "wesley-j_journal-v4_curnock1909.txt"
+    },
+    {
+     "line": 1115,
+     "words": "That in Spring 1750"
+    },
+    {
+     "line": 1127,
+     "words": "9. Is that Obſervation juſt, which has"
+    },
+    {
+     "line": 1136,
+     "words": "now trade for the Saviour"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The writer closes by telling Zinzendorf that if he is convinced most of the objections are just, and will amend what can be amended, silence will be a sufficient answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1440,
+     "words": "That the Bulk of the precedin"
+    },
+    {
+     "line": 1445,
+     "words": "then ſilence"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The ninth head repeats crude sexual sayings and a marriage hymn. The writer asks the Moravians whether these are their own words, and introduces them as words \"said to be\" theirs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1182,
+     "words": "to uſe any other, than thoſe which are"
+    },
+    {
+     "line": 1183,
+     "words": "ſaid to be your own Words"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "title page, letter to Hutton and close, lines 12-228 and 1420-1448; Wesley's Journal volume 4 (Curnock) where it mentions Zinzendorf, Rimius or queries. The project's file header gives John Wesley."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the questions were put, and to whom",
+   "ref": "Letter to Hutton and address",
+   "lines": [
+    60,
+    228
+   ],
+   "anchor": {
+    "line": 147,
+    "words": "None, 1 think, will have the"
+   },
+   "speaker": "The writer of the queries, quoting Hutton's letter at length",
+   "questions": [],
+   "establishes": "The writer answers Hutton's public letter, defends queries as a way to get plain answers, and states his motive toward Zinzendorf and the Brethren.",
+   "limit": "The writer's own account of his motive. The scan is badly damaged in this part, and the signature or lack of one is unclear."
+  },
+  {
+   "id": "p2",
+   "label": "Questions on claims made for the leader and church",
+   "ref": "Query head I",
+   "lines": [
+    231,
+    300
+   ],
+   "anchor": {
+    "line": 252,
+    "words": "6. Do not you judge your Churth"
+   },
+   "speaker": "The writer, asking; charges are not admitted",
+   "questions": [],
+   "establishes": "The writer asked whether Zinzendorf's writings ranked with the Bible, and whether he judged his church the only true church and infallible.",
+   "limit": "These are questions that carry accusations. They show what was charged in 1755, not what the Moravians believed or answered."
+  },
+  {
+   "id": "p3",
+   "label": "Questions on the law, good works and self-denial",
+   "ref": "Query head V",
+   "lines": [
+    657,
+    797
+   ],
+   "anchor": {
+    "line": 699,
+    "words": "Our method is, Ta preach no"
+   },
+   "speaker": "The writer, quoting words he puts to the Brethren",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The charge that Brethren taught believing as the only duty, set law and good works aside, and behaved loosely at merry meetings.",
+   "limit": "A critic's selection of sayings, not shown in context, and by his own rule not necessarily word for word. It is not proof of Moravian teaching.",
+   "read_with": "The writer's rule on quoted words, lines 322-324."
+  }
+ ]
+}

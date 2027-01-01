@@ -1,0 +1,472 @@
+{
+ "schema_version": 1,
+ "work_key": "odo-cluny-occupatio-lat-swoboda1900/odo-of-cluny-occupatio-swoboda-1900",
+ "file": "odo-cluny_occupatio-lat_swoboda1900.txt",
+ "title": "The Occupatio, a long Latin poem attributed to Abbot Odo of Cluny",
+ "row_ids": [
+  "odo-cluny_occupatio-lat_swoboda1900--odo-of-cluny-occupatio-swoboda-1900"
+ ],
+ "work_lines": [
+  1307,
+  11366
+ ],
+ "in_brief": "A long Latin poem in seven books, running from the angels' and Adam's fall to Christ, the church and the last judgment. It attacks pride and lust, and its last book turns on the author's own day. Its 1900 editor printed it from one manuscript and argued that it is Odo of Cluny's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The poem's closing line calls it the Occupatio of lord Abbot Odo. The 1900 editor attributes it to Odo of Cluny, mainly for its many likenesses to Odo's other works.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 11366,
+     "words": "EXPLICIT OCVPATIO DOMNI ODONIS ABBATIS"
+    },
+    {
+     "line": 613,
+     "words": "menti sunt similitudines, quae inter"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The editor knew only one manuscript of the whole work, of about the tenth or eleventh century, now divided between two Paris libraries. He judged it split but not mutilated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "exhibetur. In unico enim id exstat libro manuscripto"
+    },
+    {
+     "line": 120,
+     "words": "Atque codex Parisinus bibliothecae"
+    },
+    {
+     "line": 202,
+     "words": "Hos quaterniones ut in codice Parisino"
+    },
+    {
+     "line": 264,
+     "words": "igitur est saeculi X./XI."
+    },
+    {
+     "line": 259,
+     "words": "Liber manuscriptus, quo totum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is Antonius Swoboda's first edition, published at Leipzig in 1900, with a Latin preface signed at Vienna in May 1900. The held file is an uncorrected scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76,
+     "words": "PRIMVM EDIDIT"
+    },
+    {
+     "line": 1302,
+     "words": "Scribebam Vindobonae mense Maio anni MDCCCC."
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The opening poem addresses a much loved brother, unnamed there, who has asked the author for a poem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1317,
+     "words": "Frater amande nimis,"
+    },
+    {
+     "line": 1320,
+     "words": "Inde poema uoles,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Near the end the author says he has worked at these verses to hold back a wandering mind and wean it from passing things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11179,
+     "words": "Haec dum metra stilus diu iam procudit agrestis"
+    },
+    {
+     "line": 11188,
+     "words": "670 Vt consueta bonis dissuescat hiare caducis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Seven verse books, each with a lyric preface, run from the angels' and Adam's fall to Christ, the church and the end. The editor would call them meditations, many close to sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1083,
+     "words": "Singulis libris Odo praefationes praemisit metris lyricis"
+    },
+    {
+     "line": 832,
+     "words": "esse dixerim. Quas meditationes magna quidem ex parte"
+    },
+    {
+     "line": 785,
+     "words": "Agitur libro primo de angelorum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editor says the poet's aim is not to narrate sacred history but to show how pride and lust work against salvation, reading Scripture mostly as allegory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 809,
+     "words": "non tarn id poetae in animo est"
+    },
+    {
+     "line": 817,
+     "words": "primis secutus nihil fere admittit historicum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The last book says wantonness rages through almost the whole world. It grieves that it rages even in cloisters, and among ministers of the altar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10277,
+     "words": "Grex pius ergo dies non cessat plangere tales"
+    },
+    {
+     "line": 10322,
+     "words": "Heu, pudet! in claustris olim studio stabilitis"
+    },
+    {
+     "line": 10430,
+     "words": "Grandius est ipsos altaris adesse ministros"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The poem speaks of monks' shared life and of cloisters, and in the last book the author addresses chaste men, rejoicing with them and fearing the dangers near them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9322,
+     "words": "Hie modus est monachis, quos uita ligat socialis"
+    },
+    {
+     "line": 10955,
+     "words": "Con^auden do uiris loquimur nunc pauca pudicis"
+    },
+    {
+     "line": 10322,
+     "words": "Heu, pudet! in claustris olim studio stabilitis"
+    },
+    {
+     "line": 10994,
+     "words": "His, dum gaudemus, uicina pericla timemus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The poem is in Latin with many Greek words. The editor notes rare and newly shaped words, loose quantities and a word order often very tangled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 876,
+     "words": "saepe occurrunt uocabula Graeca"
+    },
+    {
+     "line": 1078,
+     "words": "ordinem autem uerborum multis locis maxime"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The editor says Odo drew allegorical readings from older church writers and ninth-century commentaries. Marginal notes, which the editor believes copied from an earlier exemplar, name Gregory, Ambrose, Augustine and Boethius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 818,
+     "words": "ductus ratione"
+    },
+    {
+     "line": 828,
+     "words": "ecclesiae doctorum scriptis uel e commentariis nono saeculo"
+    },
+    {
+     "line": 357,
+     "words": "Beatus gregorius in uerbis beati iob"
+    },
+    {
+     "line": 386,
+     "words": "concludi necesse est omnes glossas"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor matches passages of the poem with Odo's Collationes, two sermons, the Life of Gerald and John's Life of Odo, and names such likenesses as his strongest argument.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 613,
+     "words": "menti sunt similitudines, quae inter"
+    },
+    {
+     "line": 646,
+     "words": "Praeterea, ut breuis sim, hos"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Twelve lines on the body and blood of the Lord, taken from the start of Book VI, also survived apart and were printed among Odo's hymns. The editor says scholars had missed their source.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 496,
+     "words": "sacraniento corporis et sanguinis Domini"
+    },
+    {
+     "line": 497,
+     "words": "huius operis excerptos esse omnes adhuc uiros"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor calls the manuscript's text good on the whole, but reports corruptions, transposed and omitted lines and badly damaged Greek. The scan adds its own misreadings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 401,
+     "words": "quod textum omnino bonum"
+    },
+    {
+     "line": 402,
+     "words": "praebet. Attamen mendis talibus"
+    },
+    {
+     "line": 436,
+     "words": "maxtme dubium est, misere corrupta esse uidentur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The editor says the poet thought the coming of Antichrist and the end of the world were near, and so in Book VII he censures the ways of his own time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 802,
+     "words": "septimo libro poeta, quippe qui ad"
+    },
+    {
+     "line": 803,
+     "words": "uentum Antichristi et finem mundi propinquum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "A twelfth-century catalogue of Cluny's library lists Odo's Occupations in verse, which the editor takes as this poem. He thinks that volume probably lost, but allows that it could be the surviving manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 486,
+     "words": "302. c Volumen, in quo continentur supradicte occu"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date of composition: Swoboda's preface, lines 106-1303, and the end of Book VII, lines 10955-11366"
+  },
+  {
+   "field": "place",
+   "looked_in": "Swoboda's preface, lines 106-1303, and the opening poem, lines 1307-1378"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The poem's opening address to a brother",
+   "ref": "General preface",
+   "lines": [
+    1309,
+    1378
+   ],
+   "anchor": {
+    "line": 1317,
+    "words": "Frater amande nimis,"
+   },
+   "speaker": "The author, to an unnamed brother",
+   "questions": [],
+   "establishes": "The author answers a brother's wish for a poem, speaks of his own limits and accepts the task.",
+   "limit": "Compressed lyric verse, hard to construe; the brother is not named in these lines."
+  },
+  {
+   "id": "p2",
+   "label": "Bread and wine become flesh and blood",
+   "ref": "Book VI, on the supper",
+   "lines": [
+    8351,
+    8579
+   ],
+   "anchor": {
+    "line": 8480,
+    "words": "Mox caro fit panis, uinum mox denique sanguis."
+   },
+   "speaker": "The author, quoting Christ's words",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The author teaches that at Christ's word bread becomes flesh and wine blood, keeping their smell, colour and taste; communicants must be clean.",
+   "limit": "One monastic writer's teaching in verse. It should not be read back into later formal definitions, or taken as every contemporary's view."
+  },
+  {
+   "id": "p3",
+   "label": "All things held in common, and monks",
+   "ref": "Book VI, on Pentecost and the first church",
+   "lines": [
+    9269,
+    9382
+   ],
+   "anchor": {
+    "line": 9322,
+    "words": "Hie modus est monachis, quos uita ligat socialis"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "The first believers called nothing their own. The author applies this to monks, says few are monks in practice and many in name, and warns against holding back, with Ananias in view.",
+   "limit": "An ideal drawn from Acts and urged on monks. The remark that few live up to it is a moralist's complaint, not a count."
+  },
+  {
+   "id": "p4",
+   "label": "The church battered outside and tempted within",
+   "ref": "Book VII, opening",
+   "lines": [
+    10057,
+    10185
+   ],
+   "anchor": {
+    "line": 10057,
+    "words": "Aecclesiae corpus totum pollebat ab intus,"
+   },
+   "speaker": "The author",
+   "questions": [],
+   "establishes": "Good and bad grow together in the church until the harvest, and after baptism the faithful must still fight pride and lust.",
+   "limit": "Figurative, allegorical preaching in verse; its Old Testament kings stand for vices."
+  },
+  {
+   "id": "p5",
+   "label": "Abuses in cloisters and at the altar",
+   "ref": "Book VII",
+   "lines": [
+    10322,
+    10481
+   ],
+   "anchor": {
+    "line": 10328,
+    "words": "Cum puer offertur tamquam Samuhel nutriendus"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "The author denounces the corruption of a child offered to a cloister by one charged with raising him, unchaste altar ministers, and the harm done when leaders fall.",
+   "limit": "A moralist's denunciation, sensitive in content. It gives no names, places or numbers, so it cannot show how common these things were."
+  },
+  {
+   "id": "p6",
+   "label": "Mercy for those who fell after baptism",
+   "ref": "Book VII",
+   "lines": [
+    10835,
+    10954
+   ],
+   "anchor": {
+    "line": 10863,
+    "words": "475 Nee spretus spernit, spondet quin dona reuersis."
+   },
+   "speaker": "The author, citing God's words from Scripture",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "The author urges the fallen to return: the judge is to be feared, yet God welcomes those who turn back, as parables of mercy show.",
+   "limit": "Exhortation in verse; it does not describe a procedure of confession or penance."
+  },
+  {
+   "id": "p7",
+   "label": "The judgment and the heavenly city",
+   "ref": "Book VII, ending",
+   "lines": [
+    11035,
+    11366
+   ],
+   "anchor": {
+    "line": 11283,
+    "words": "Vrbs ea caelestis, dicta est quae"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S6"
+   ],
+   "establishes": "Christ comes suddenly as judge, the wicked share the devil's fire without end, and the saved see God in the city of peace.",
+   "limit": "One writer's imagery drawn largely from Scripture; the author also pauses near lines 11179-11204 to speak about writing the poem."
+  }
+ ]
+}

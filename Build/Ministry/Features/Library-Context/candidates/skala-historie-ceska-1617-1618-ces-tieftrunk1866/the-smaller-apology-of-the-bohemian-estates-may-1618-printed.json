@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "skala-historie-ceska-1617-1618-ces-tieftrunk1866/the-smaller-apology-of-the-bohemian-estates-may-1618-printed",
+ "file": "skala_historie-ceska-1617-1618-ces_tieftrunk1866.txt",
+ "title": "The smaller Apology of the Bohemian estates (May 1618), with twelve reasons on church building",
+ "row_ids": [
+  "skala_historie-ceska-1617-1618-ces_tieftrunk1866--menshi-apologie-stavuv-1618"
+ ],
+ "work_lines": [
+  8089,
+  8795
+ ],
+ "in_brief": "In May 1618 the Bohemian estates who received communion in both kinds explained why they threw two royal governors and a secretary from a window. They point to the 1609 religious peace and to one church pulled down and another ordered to be given up, and deny acting against the emperor. Skála's history gives the text in Czech, with twelve reasons attached.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "It speaks in the name of the lords, knights, Prague townsmen and town delegates who receive communion in both kinds and confess the Bohemian Confession, gathered at Prague Castle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8089,
+     "words": "rytířstvo,  Pražané"
+    },
+    {
+     "line": 8091,
+     "words": "tělo  a  krev  pána"
+    },
+    {
+     "line": 8092,
+     "words": "k  konfessí  české  přiznáváme"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Skála says the directors carefully corrected this smaller Apology in the courtroom, then had it read word for word to the townspeople.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8084,
+     "words": "direktoři  uvažovali  a  korrigovali  bedlivě"
+    },
+    {
+     "line": 8087,
+     "words": "slovo  od  slova,  jakž  potom"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Skála places that reading on Friday 25 May 1618, and says the estates approved a letter to the emperor the next day and sent it to Vienna with the Apology.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7827,
+     "words": "pátek  po  na  nebe  vstoupení"
+    },
+    {
+     "line": 8084,
+     "words": "Téhož  dne  také  direktoři"
+    },
+    {
+     "line": 8800,
+     "words": "d^  máje,  mév8e  sobě"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It announces itself to everyone. It hopes the emperor will not take the deed amiss, and that Catholic friends at home will hold the estates excused and help defend the land's liberties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8094,
+     "words": "známo  činíme  vůbec  přede"
+    },
+    {
+     "line": 8605,
+     "words": "Pročež  nenadějeme  se"
+    },
+    {
+     "line": 8607,
+     "words": "naši  domácí  milí"
+    },
+    {
+     "line": 8618,
+     "words": "netoliko  vymluvené  míti"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The estates say they could get no answer to their petitions, feared trial before their own enemies, and so threw Slavata, Martinic and a secretary out of a window.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8443,
+     "words": "K  kterémužto  určitému  dnu"
+    },
+    {
+     "line": 8555,
+     "words": "ke  dvoum  z  nich"
+    },
+    {
+     "line": 8565,
+     "words": "z  okna  vyhodili"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a public justification, called an apology: it recounts grievances, defends the deed and the arming of the kingdom, and says a further apology may follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8589,
+     "words": "při  tomto  n^sem  společném"
+    },
+    {
+     "line": 8623,
+     "words": "daUí  naií  ajpologii"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is one party's case. It blames the troubles on ill-disposed secular and church persons, above all the Jesuits, and on officials it calls enemies of the common peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8095,
+     "words": "po  mnohých  předeSlých  nátiscích"
+    },
+    {
+     "line": 8098,
+     "words": "nejSkodlivějSí  sekty  jezuvitské"
+    },
+    {
+     "line": 8122,
+     "words": "království  a  zemití  obecného"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Skála gives two printed German replies, issued, he says, in the emperor's name. The second speaks as evangelicals, calls the complaints of oppression mere talk, and asks what in Bohemia is freer than religion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13064,
+     "words": "ospravedlňovati,  tou  příčinou"
+    },
+    {
+     "line": 13543,
+     "words": "upřimému,  evangelickému  a  apoštolskému"
+    },
+    {
+     "line": 14004,
+     "words": "to  jest  toliko  svévolná"
+    },
+    {
+     "line": 14006,
+     "words": "svobodnějšího  jako  náboženství"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The text stands inside Skála's history, which says it was afterwards printed; printed copies went with letters to Silesia, Lusatia, the Empire and Hungary.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8087,
+     "words": "potom  i  vůbec  vytištěna  jest"
+    },
+    {
+     "line": 8877,
+     "words": "psáni  a  osvědčeni  odeslána"
+    },
+    {
+     "line": 8878,
+     "words": "apologii  tištěnou  dnův  následujících"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This copy is the Czech text within volume II of Skála's history, covering 1617 and 1618, prepared by Karel Tieftrunk and published in Prague in 1866.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "PAVLA  SKALY  ZE"
+    },
+    {
+     "line": 38,
+     "words": "KAREL  TIEFTRUJSTK"
+    },
+    {
+     "line": 43,
+     "words": "1617  a  1618"
+    },
+    {
+     "line": 46,
+     "words": "V  PRAZE.  NÁKLADEM"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "This version is in Czech. One hostile reply says the apology came out printed in both Czech and German, as a declaration of why the three estates had to arm for defence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8089,
+     "words": "My  páni,  rytířstvo"
+    },
+    {
+     "line": 13583,
+     "words": "jedna  v  českém  i  v  německém  jazyku"
+    },
+    {
+     "line": 13585,
+     "words": "obranný  a  omluvný  spis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Twelve reasons were attached to the Apology, arguing that subjects of clergy and monasteries too may build churches under the 1609 Letter of Majesty and the agreement between the two sides.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8632,
+     "words": "K  dotčené  apologii  bylo  přiloženo"
+    },
+    {
+     "line": 8633,
+     "words": "i  lidé  podf"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan often loses or swaps Czech letters and lets margin years and page numbers into the text. Check wording against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8091,
+     "words": "pod  obojí  Eq[>&9obott"
+    },
+    {
+     "line": 8210,
+     "words": "147  V  tpm."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "This is the first and smaller of two apologies. Skála reports the directors' president saying a much fuller second one was being written by Krištof Fictum and Jan Milner.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11863,
+     "words": "poněvadž  druhá  apologie"
+    },
+    {
+     "line": 11865,
+     "words": "kteráž  se  již  spisuje"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Slavata, one of the men thrown out, answers this first apology in his memoirs. He calls false a charge he takes as aimed at himself and Martinic: trying to give the crown to another.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "slavata_pameti-1608-1619-dil2-ces_jirecek1868.txt",
+     "line": 1159,
+     "words": "nestoudně křivě falešné a nepravdivě v své první apologí"
+    },
+    {
+     "line": 8134,
+     "words": "kteříž  na  onen  čas  i  nynějšího  krále"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Among their grievances, the estates say the archbishop had the church at Klostergrab razed, and that the people of Broumov were ordered to give theirs up to the abbot, but refused.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8403,
+     "words": "zbořiti,  rozmetati  a  s  zemí"
+    },
+    {
+     "line": 8405,
+     "words": "A  Broumovským  se  tož  poručení  stalo"
+    },
+    {
+     "line": 8407,
+     "words": "Čehož  když  jsou  se  učiniti  zpěčovali"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who drafted the wording: Skála's account of 25 May, lines 7800-7870 and 8050-8092, and the close of the text, lines 8589-8630"
+  },
+  {
+   "field": "place",
+   "looked_in": "the first printing's place and printer: lines 8084-8090 and 8870-8885"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The religious peace of 1609, and who attacked it",
+   "ref": "Apology, opening",
+   "lines": [
+    8089,
+    8153
+   ],
+   "anchor": {
+    "line": 8112,
+    "words": "abv  jedna  strana  druhou  nehaněla"
+   },
+   "speaker": "The estates under both kinds",
+   "questions": [],
+   "establishes": "Rudolf's Letter of Majesty and the two sides' agreement, they say, let both worship freely without abusing each other; Matthias confirmed it; opponents refused to sign and called them heretics.",
+   "limit": "The estates' own telling of the settlement and of their opponents' motives. It is a party statement made to justify violence."
+  },
+  {
+   "id": "p2",
+   "label": "Pressure on office-holders, clergy and towns",
+   "ref": "Apology",
+   "lines": [
+    8159,
+    8192
+   ],
+   "anchor": {
+    "line": 8188,
+    "words": "lidmi  náboženství  svého  pod  jednou"
+   },
+   "speaker": "The estates under both kinds",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They complain of sown discord, that some wavered or left the faith under promises and threats, and that Catholics placed in office expelled people and replaced priests who held their parishes lawfully.",
+   "limit": "Accusations by one side, without names or cases here. 'Under political pretexts' is the estates' judgement of their opponents' reasons."
+  },
+  {
+   "id": "p3",
+   "label": "The churches at Broumov and Klostergrab",
+   "ref": "Apology",
+   "lines": [
+    8283,
+    8346
+   ],
+   "anchor": {
+    "line": 8337,
+    "words": "dostavěti  a  jich  k  službám"
+   },
+   "speaker": "The estates under both kinds",
+   "questions": [],
+   "establishes": "Their opponents, they say, got an imperial order stopping the Broumov church. The defensors, with others, answered that it and Klostergrab's could be finished, if people stayed peaceful and obeyed their lords in civil matters.",
+   "limit": "Shows how the estates read the 1609 grant for subjects of church lords, the very point in dispute."
+  },
+  {
+   "id": "p4",
+   "label": "A church pulled down and townsmen jailed",
+   "ref": "Apology",
+   "lines": [
+    8377,
+    8411
+   ],
+   "anchor": {
+    "line": 8403,
+    "words": "zbořiti,  rozmetati  a  s  zemí"
+   },
+   "speaker": "The estates under both kinds",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The emperor, they say, rejected their complaint; the archbishop razed the Klostergrab church; some Broumov people, refusing to hand their church to the abbot, were summoned to Prague Castle and jailed.",
+   "limit": "The estates' report, two days after the outbreak. It speaks of the prisoners as still held; Skála, just before it, reports the estates ordering their release."
+  },
+  {
+   "id": "p5",
+   "label": "The window: why they say they did it",
+   "ref": "Apology",
+   "lines": [
+    8533,
+    8587
+   ],
+   "anchor": {
+    "line": 8564,
+    "words": "čímž  v  skutku  a  v  pravdě"
+   },
+   "speaker": "The estates under both kinds",
+   "questions": [],
+   "establishes": "Calling Slavata and Martinic destroyers of law and peace, they say they threw them and their secretary out 'by ancient custom', the men surviving; they also denounce the secretary Michna, who fled.",
+   "limit": "A justification by those who did it, not a neutral account of the day or the three men. Slavata's own memoirs, also held, answer it."
+  },
+  {
+   "id": "p6",
+   "label": "Not against the emperor or peaceful Catholics",
+   "ref": "Apology, close",
+   "lines": [
+    8589,
+    8624
+   ],
+   "anchor": {
+    "line": 8598,
+    "words": "se  přitom  žádnému  jinému"
+   },
+   "speaker": "The estates under both kinds",
+   "questions": [],
+   "establishes": "The arming, they say, is not meant against the emperor or Catholics who keep the peace; no other cleric or layman was harmed, and Prague and the kingdom are quiet.",
+   "limit": "A claim about intention and calm made at the start of the rising; it cannot show what followed."
+  },
+  {
+   "id": "p7",
+   "label": "Twelve reasons for the right to build churches",
+   "ref": "Attached reasons",
+   "lines": [
+    8632,
+    8795
+   ],
+   "anchor": {
+    "line": 8651,
+    "words": "po  dnešní  den  žádný"
+   },
+   "speaker": "The estates under both kinds",
+   "questions": [],
+   "establishes": "They quote the Letter of Majesty that no one, peasants included, may be forced from their religion, and argue that church and monastery estates count as crown property.",
+   "limit": "Legal argument by one side. Its quotations of the 1609 documents are as printed here and in a rough scan."
+  }
+ ]
+}

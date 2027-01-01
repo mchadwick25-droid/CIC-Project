@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-opera-omnia-sermones-ad-novicios-lat-pohl19/opera-omnia-sermones-ad-novicios-vita-lidewigis-virginis",
+ "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+ "title": "Kempis: Sermons to the Novices and the Life of the virgin Lidwina (Latin, Pohl 1905)",
+ "row_ids": [
+  "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905--opera-omnia-sermones-ad-novicios-vita-lidewigis-virginis"
+ ],
+ "work_lines": [
+  243,
+  18388
+ ],
+ "in_brief": "Two Latin works in Pohl's 1905 edition of Thomas a Kempis: thirty sermons gathered for novices under a religious rule, and a life of the sick virgin Lidwina of Schiedam. The writer reworked the life for canons near Brielle, leaving out matter that might raise doubts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "place",
+   "statement": "In an example after Sermon 20 the writer calls a monastery dedicated to the virgin Saint Agnes \"our monastery\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7975,
+     "words": "nasterium nostrum in honore sanctae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "A note in the manuscript, apparently sixteenth-century, calls it the author's own handwriting. It says the Life was shortened, \"as they say\", from the main legend, dropping what seemed faulty and superstitious.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18558,
+     "words": "bellus iste. Nam prototypus est manu authoris scriptus"
+    },
+    {
+     "line": 18560,
+     "words": "relictis lis quae mendosa et superstitiosa videbantur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "An 1846 note that Pohl prints says the manuscript nowhere gives Thomas's name, yet nobody doubts he wrote both works. Pohl cites other early copies and a chronicler who do name him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18512,
+     "words": "dont le nom ne se trouve nullepart."
+    },
+    {
+     "line": 18522,
+     "words": "Or personne ne doute que"
+    },
+    {
+     "line": 19701,
+     "words": "paterfraterthomas kempis"
+    },
+    {
+     "line": 19811,
+     "words": "descripsit Wfraterthomas \\\\ dekempis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Pohl says he reproduces the author's own manuscript, which he labels A1, as faithfully as he can. In 1905 it was in the university library at Louvain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18419,
+     "words": "autographum bibliothecae universitatis"
+    },
+    {
+     "line": 20217,
+     "words": "ut autographum exceptis eis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The text is volume six of Michael Joseph Pohl's edition of Thomas a Kempis's complete works, printed by Herder at Freiburg in 1905.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "VOLVMEN SEXTVM"
+    },
+    {
+     "line": 121,
+     "words": "SVMPTIBVS HERDER"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Both works are written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 254,
+     "words": "Sermones quos per modum"
+    },
+    {
+     "line": 13066,
+     "words": "bellum de vita sanctae, et patientissimae"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The sermons are talks the writer gave at different times \"to our novices\", gathered into one and shared with his brothers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 254,
+     "words": "Sermones quos per modum"
+    },
+    {
+     "line": 255,
+     "words": "dulcis collationis pro noviciis nostris"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The sermon book has thirty sermons in three parts, and the writer says that in many places he added brief examples after a sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 393,
+     "words": "Iste liber continet XXX sermones, et"
+    },
+    {
+     "line": 272,
+     "words": "idcirco more beati Gregorii"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The Life is addressed to the canons regular of the monastery of Saint Elizabeth near Brielle in Zeeland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13050,
+     "words": "Eligiosis fratribus canonicis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The writer read a booklet on Lidwina's life at the brothers' request, and sends it recast in the shorter, plainer style they had long wanted. Their prior's advice encouraged him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13066,
+     "words": "bellum de vita sanctae, et patientissimae"
+    },
+    {
+     "line": 13079,
+     "words": "consilium venerabilis prioris vestri"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Pohl holds that Thomas worked from the earlier Life in the Acta Sanctorum. The 1912 translator says he kept nearly all its wording, and that it was largely John Gerlac's German put into Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20116,
+     "words": "Quem libellum de vita LidewigisThomas"
+    },
+    {
+     "line": 20125,
+     "words": "consensione a nullo, quod"
+    },
+    {
+     "file": "kempis_st-lydwine-of-schiedam_scully1912.txt",
+     "line": 129,
+     "words": "throughout a Kempis has retained even"
+    },
+    {
+     "file": "kempis_st-lydwine-of-schiedam_scully1912.txt",
+     "line": 318,
+     "words": "edited by a Kempis, is little more than"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Pohl knows only Hirsche as doubting that John Brugman wrote both older Lives; Hirsche denied him the first, and Pohl argues against this.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20128,
+     "words": "quam de lohanne Brugmanno utriusque"
+    },
+    {
+     "line": 20158,
+     "words": "Poterat eodem iure vel potius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The writer says that, advised by some religious, he left out many things that might raise doubts or tangled questions, preferring what would teach conduct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13089,
+     "words": "omisi inserere: quae forte quibusdam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Pohl says the sermons were not composed in one stretch, and that the collection cannot have been finished before 1425. The Life cannot predate 1448, the year given for its closing miracles.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18382,
+     "words": "vante signa in diebus nostris."
+    },
+    {
+     "line": 19662,
+     "words": "tam esse non posse"
+    },
+    {
+     "line": 19668,
+     "words": "esse certe non potest"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The writer counts himself as professed in the same order and rule as the canons he addresses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13059,
+     "words": "ordinis et regulae professores, iustum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held Latin is an uncorrected scan with misread letters, line numbers and headings inside sentences; check quotations against the page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13046,
+     "words": "CIPIT PROLOGVS IN VITAM LIDEWIGIS"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "an exact year for either work: the sermon prologue (lines 243-285), the close of the Life (lines 18370-18388) and Pohl's section on their age (lines 19593-19668)"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the Life was written: its first prologue (lines 13046-13128) and Pohl's description of the manuscript (lines 18411-18640)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Brothers dwelling and singing together",
+   "ref": "Sermon 1",
+   "lines": [
+    419,
+    676
+   ],
+   "anchor": {
+    "line": 451,
+    "words": "Vere fratres nulla maior"
+   },
+   "speaker": "The preacher, to novices",
+   "questions": [
+    "C7.S4",
+    "C13.S1",
+    "C12.S1"
+   ],
+   "establishes": "Common life under one rule is praised as joy: night vigils, sung hours, daily work, reading and silence. These also serve as weapons that drive back the devil.",
+   "limit": "A preacher's ideal for novices; it does not show how well any house lived it."
+  },
+  {
+   "id": "p2",
+   "label": "Guarding speech, working, obeying",
+   "ref": "Sermon 7",
+   "lines": [
+    2212,
+    2388
+   ],
+   "anchor": {
+    "line": 2277,
+    "words": "propriae voluntatis cum vera humilitate"
+   },
+   "speaker": "The preacher, to novices",
+   "questions": [],
+   "establishes": "Novices are to keep psalms in mind, weigh words, waste no time and set shared duty and obedience above private devotion.",
+   "limit": "Exhortation to people under a rule, not to lay Christians in general."
+  },
+  {
+   "id": "p3",
+   "label": "War against vices and the devil",
+   "ref": "Sermon 18",
+   "lines": [
+    5964,
+    6405
+   ],
+   "anchor": {
+    "line": 6021,
+    "words": "nunc aeterni ignis incendia"
+   },
+   "speaker": "The preacher, to novices",
+   "questions": [
+    "C13.S1",
+    "C3.S1"
+   ],
+   "establishes": "Temptation is lifelong war; a novice should arm himself by prayer and by thinking on Christ's passion, the martyrs and hell's torments.",
+   "limit": "Devotional counsel using vivid images of hell to stir the lukewarm."
+  },
+  {
+   "id": "p4",
+   "label": "Taking up the cross daily",
+   "ref": "Sermon 20",
+   "lines": [
+    7353,
+    7929
+   ],
+   "anchor": {
+    "line": 7427,
+    "words": "quia non de suis meritis et operibus"
+   },
+   "speaker": "The preacher, to the brothers",
+   "questions": [
+    "C14.S1",
+    "C4.S1"
+   ],
+   "establishes": "Poverty, pain and scorn sent by God make a saving cross; inward cross-bearers trust God's mercy and Christ's merits, not their own works.",
+   "limit": "Spoken of religious under obedience; the trust described sits beside talk of rewards for patient endurance."
+  },
+  {
+   "id": "p5",
+   "label": "Why and how the Life was abridged",
+   "ref": "Life of Lidwina, prologue",
+   "lines": [
+    13046,
+    13128
+   ],
+   "anchor": {
+    "line": 13089,
+    "words": "omisi inserere: quae forte quibusdam"
+   },
+   "speaker": "The writer, to the canons near Brielle",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "The writer shortened an existing account at the canons' request, omitting puzzling matter and leaving wonders beyond his experience to greater judges.",
+   "limit": "His own statement of method, made in general terms. A later note in the manuscript gives a blunter reason for the cuts."
+  },
+  {
+   "id": "p6",
+   "label": "Alms from a sickbed",
+   "ref": "Life of Lidwina, part 1, chs. 16-22",
+   "lines": [
+    14461,
+    14830
+   ],
+   "anchor": {
+    "line": 14477,
+    "words": "cuniae inde sumptum, tam largiflue"
+   },
+   "speaker": "The writer, narrating",
+   "questions": [
+    "C10.S4",
+    "C13.S3"
+   ],
+   "establishes": "Lidwina sells goods and sends food and money to poor households. The narrative says wine, money, meat and peas were wondrously supplied or increased.",
+   "limit": "A saint's life written to edify; the wonders are its report, not independent testimony."
+  },
+  {
+   "id": "p7",
+   "label": "Caught up to purgatory and paradise",
+   "ref": "Life of Lidwina, part 2, ch. 7",
+   "lines": [
+    15658,
+    15819
+   ],
+   "anchor": {
+    "line": 15671,
+    "words": "etiam animas amicorum"
+   },
+   "speaker": "The writer, narrating Lidwina's vision",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Lidwina is said to see souls, her friends among them, punished in purgatorial places, and to afflict herself afterwards to relieve them. She is then shown heaven's joys, and Mary gives her a garland.",
+   "limit": "A vision told in a saint's life; it shows what was told and believed in this circle."
+  },
+  {
+   "id": "p8",
+   "label": "Burial, the chapel and healings",
+   "ref": "Life of Lidwina, part 2, chs. 31-33",
+   "lines": [
+    18133,
+    18388
+   ],
+   "anchor": {
+    "line": 18218,
+    "words": "firmitatibus curatos asserebant; rectores"
+   },
+   "speaker": "The writer, citing also a physician's testimony",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "Many who visited her tomb said they were cured, a chapel was built in 1434, and three healings are told on a physician's witness.",
+   "limit": "Healings are reported claims in a hagiography; the physician's words reach us through this text."
+  }
+ ]
+}

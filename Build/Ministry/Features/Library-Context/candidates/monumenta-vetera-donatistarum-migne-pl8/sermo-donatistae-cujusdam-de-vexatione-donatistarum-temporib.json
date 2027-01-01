@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "monumenta-vetera-donatistarum-migne-pl8/sermo-donatistae-cujusdam-de-vexatione-donatistarum-temporib",
+ "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+ "title": "A Donatist sermon on the killings at Carthage (the Passion of Donatus)",
+ "row_ids": [
+  "monumenta-vetera-donatistarum_migne-pl8--sermo-donatistae-cujusdam-de-vexatione-donatistarum"
+ ],
+ "work_lines": [
+  89,
+  727
+ ],
+ "in_brief": "A Latin sermon by an unnamed Donatist preacher for the yearly memorial of people killed by soldiers in church at Carthage. It tells the violence from the victims' side and attacks the Catholics. Its date and title are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermon is unsigned. Its editor calls the writer's name unknown and judges him an African, hostile to the Catholics but not unlearned and well versed in scripture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "Ceterum opus istud est Afri cujusdam scriptoris"
+    },
+    {
+     "line": 226,
+     "words": "Nomen scriptoris ignotum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Monceaux (1920) argues the preacher was a Donatist bishop and eyewitness. His dating points to Donatus of Carthage, but he says the style gives reason to hesitate.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3156,
+     "words": "C'est donc à lui qu'il faudrait attribuer notre sermon"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3158,
+     "words": "des considérations littéraires justifient l'hésitation"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3292,
+     "words": "L'auteur est un témoin oculaire des événements"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A sermon for the yearly commemoration of Donatist dead, headed 12 March. It tells of killings by soldiers in church at Carthage, set inside exhortation and attack.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "4. Idus Martii Serme de Passione SS. Donati et"
+    },
+    {
+     "line": 541,
+     "words": "Nam et anniversalis dies religiosa devotione"
+    },
+    {
+     "line": 519,
+     "words": "cohors militum progreditur ad Chris"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor places the events around 340 or a little after, before Macarius was sent to Africa about 348.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "runtur contigisse circa annum $40, aut paulo post,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Monceaux instead dates the killings to 12 March 317, from the phrase about Caecilian's persecution, and the sermon to about 320.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3085,
+     "words": "C'est donc le 12 mars 317"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3136,
+     "words": "On ne se trompera guère en le plaçant vers 320"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The events narrated took place at Carthage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 326,
+     "words": "Res apud Carthaginem gesta est"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The preacher addresses his hearers as most faithful brothers, and says such remembrance strengthens the faithful and rouses the untaught to endure trials.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "scelus est edicere (idelissimi"
+    },
+    {
+     "line": 297,
+     "words": "quia fideles commemorando corroborantur, et rudes quosque ad tolerantiam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "He argues that if accounts of open persecution are read yearly to honour martyrs, deceits worked under cover of religion should likewise be written and read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "in honorem martyrum"
+    },
+    {
+     "line": 249,
+     "words": "cur non magis subdolæ fraudes"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It speaks for the Donatist side: its opponents are traditors serving the devil, and it turns the name Catholic into a taunt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 648,
+     "words": "Nam et hoc ad injuriam magnopere procu"
+    },
+    {
+     "line": 503,
+     "words": "traditorum furiis ministrantes"
+    },
+    {
+     "line": 328,
+     "words": "Diabolo tamen omnium istorum consiliatore existente"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The manuscript title names Donatus and Advocatus, but the editor finds neither name in the sermon. A note prefers a Passion of Honoratus; Monceaux reports a proposed correction to Donatus, bishop of Advocata.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "Inscribitur in manuscripto : De passione sanctorum"
+    },
+    {
+     "line": 575,
+     "words": "cum potius dici debe"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3251,
+     "words": "Senno de Passione Donati ep[iscopi)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Honoratus, bishop of Sicilibba, is wounded; a bishop arriving from Abvocata is killed. A note in this edition takes them as one man; Monceaux treats them as two.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 527,
+     "words": "episcopi jugulum tribuni gladius elsi non penetravit"
+    },
+    {
+     "line": 621,
+     "words": "At vero memoratus episcopus ex Abvocatensi"
+    },
+    {
+     "line": 743,
+     "words": "Honoratus scilicet epi"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3195,
+     "words": "l'évêque d'Advocata fut tué avec de nombreux fidèles"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Mabillon first printed it from a manuscript then about five hundred years old, belonging to the bishop of Châlons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "Nunc primum editus ez Codice ms. Bibliotheca Illus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The sermon is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "Language: lat"
+    },
+    {
+     "line": 233,
+     "words": "Si. manifesta persecutionum gesta non otiose"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text reprints Mabillon from Migne's volume 8 as uncorrected scan text. Two columns and footnotes are mixed, so sections often appear out of order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    },
+    {
+     "line": 79,
+     "words": "and a two-column page layout typical of"
+    },
+    {
+     "line": 485,
+     "words": "VIII. Denique hujus odii semper oxitus effusione"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editor links the officials Leontius and Ursatius to other witnesses, including Optatus, as men active against the Donatists in the cause of unity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "Ursatii velut operariorum unitatis in Donatistas"
+    },
+    {
+     "line": 152,
+     "words": "Ursatium aliis priorem fuisse osten"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Monceaux calls it the only fairly precise information we have on the persecution of 317. That value rests on his date, which this edition's editor does not share.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3263,
+     "words": "seuls renseignements un peu précis"
+    },
+    {
+     "line": 185,
+     "words": "runtur contigisse circa annum $40, aut paulo post,"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Donatists should record these deeds",
+   "ref": "Sermon, opening (§ I)",
+   "lines": [
+    229,
+    324
+   ],
+   "anchor": {
+    "line": 249,
+    "words": "cur non magis subdolæ fraudes"
+   },
+   "speaker": "The preacher",
+   "questions": [],
+   "establishes": "He asks that hidden frauds be written and read like open persecutions, to warn the unwary, strengthen the faithful and prepare beginners for trials.",
+   "limit": "One Donatist preacher's reason for commemoration. Footnotes and page headings are mixed into these lines."
+  },
+  {
+   "id": "p2",
+   "label": "The call to unity, money, soldiers and a profaned basilica",
+   "ref": "Sermon, §§ II-IV",
+   "lines": [
+    299,
+    397
+   ],
+   "anchor": {
+    "line": 311,
+    "words": "Christus, inquit, amator unitatis est, unitas igi"
+   },
+   "speaker": "The preacher, who gives the devil a short speech",
+   "questions": [
+    "C9.S5",
+    "C9.S2"
+   ],
+   "establishes": "He presents unity as the devil's scheme: lapsed clergy restored, money offered, judges and troops brought in, the rich threatened, a basilica turned into a place of revelry.",
+   "limit": "A polemical account from the injured side. The words about unity are put in the devil's mouth by the preacher. Columns are interleaved, with editor's notes."
+  },
+  {
+   "id": "p3",
+   "label": "Soldiers with clubs in the basilica",
+   "ref": "Sermon, §§ V-X",
+   "lines": [
+    453,
+    565
+   ],
+   "anchor": {
+    "line": 519,
+    "words": "cohors militum progreditur ad Chris"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C9.S5",
+    "C9.S1",
+    "C13.S5"
+   ],
+   "establishes": "Worshippers gather knowing what may come; soldiers kill with clubs; a bishop's throat is wounded; the dead are buried inside, and the day is kept yearly.",
+   "limit": "A partisan account. Sections are out of order in the scan, and notes are mixed in."
+  },
+  {
+   "id": "p4",
+   "label": "A dying catechumen, the burials and victory by being killed",
+   "ref": "Sermon, §§ XI-XIV",
+   "lines": [
+    567,
+    727
+   ],
+   "anchor": {
+    "line": 613,
+    "words": "cum catechamenus puer expers"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C9.S2",
+    "C12.S5",
+    "C4.S5"
+   ],
+   "establishes": "A dying boy under instruction begs for baptism; a visiting bishop is killed; families seek their dead and bury them; being killed by the enemy is called triumph.",
+   "limit": "One sermon's telling. The scan splits the closing section, and the next work's opening notes stand among these lines."
+  }
+ ]
+}

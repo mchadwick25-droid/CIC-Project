@@ -1,0 +1,433 @@
+{
+ "schema_version": 1,
+ "work_key": "corpus-reformatorum-v27-confutatio-et-apologia-con/confutatio-confessionis-augustanae-1530-latin-corpus-reforma",
+ "file": "corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859.txt",
+ "title": "The Catholic Confutation of the Augsburg Confession, 1530 (Latin)",
+ "row_ids": [
+  "corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859--confutatio-confessionis-augustanae-1530-latin-corpus-reformatorum-27"
+ ],
+ "work_lines": [
+  3651,
+  12882
+ ],
+ "in_brief": "The Catholic answer to the Augsburg Confession, drawn up by theologians for the Emperor at the Diet of 1530 and reworked several times. It takes the Lutheran articles one by one. This Latin form was not read aloud; a German version was, on 3 August.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "occasion",
+   "statement": "Bindseil reports that after the Augsburg Confession was read at the Diet on 25 June 1530, the Emperor had theologians chosen to examine and refute it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 664,
+     "words": "Pestqnam Confessio gennanica die 25. Innii 1530"
+    },
+    {
+     "line": 712,
+     "words": "Hoc consilio, ut Augulstanam Confessionem ezaminarent et refellerent"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Bindseil names John Faber, John Eck and John Cochlaeus as leading members of the theologians, and calls them very sharp opponents of Luther and his cause.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 713,
+     "words": "elegerat, inter quos emioebant loh. Faber, loh. Eccius et loh. Cochlaeus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Bindseil describes a long, rejected first draft given to the Emperor on 13 July, then repeated reworking into shorter and milder forms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 801,
+     "words": "Hoc d. 13. lulii cum acervo libellorom"
+    },
+    {
+     "line": 1317,
+     "words": "prima prolixior et acrior, theologomm catholicomm nomine conscripta"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "According to Bindseil, the final answer was read in German before the princes and estates of the Empire on 3 August 1530.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 782,
+     "words": "translata et sic tandem germnnice die 3. Aagusti coram omnibus Principibus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Bindseil says this Latin fifth form was put into German, and the German was read. The Latin printed here is therefore not the wording heard on 3 August.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2098,
+     "words": "formulam latinae CoofatatioDis qiiiDtam iossn Imperatoris io germanicam"
+    },
+    {
+     "line": 3582,
+     "words": "ConfutatiojMm latinam in Comitiis Angustanis seriptam, sed non praelectam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The answer was presented in the Emperor's name, not the theologians'. Its prologue speaks of the Emperor handing the Confession to learned men and then weighing their response.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2108,
+     "words": "sic disposita, ut non"
+    },
+    {
+     "line": 3666,
+     "words": "Sacra Gaesarea Mnieatas"
+    },
+    {
+     "line": 3724,
+     "words": "viris dtversarum natfonnm eandem confessionem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The answer is directed to the Elector and to the princes and cities who had put forward the Confession, and it urges them to agree with the Roman church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12795,
+     "words": "andita et intelleota hac Be"
+    },
+    {
+     "line": 12809,
+     "words": "tam dementi admonitioni; existimare possunt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is an article-by-article reply, accepting, qualifying or rejecting each point, then a second part on the church practices the Lutherans counted as abuses, and an epilogue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4966,
+     "words": "Quod autem fidei mentionem hic faciunt"
+    },
+    {
+     "line": 7835,
+     "words": "ad secandom partem Confessionta"
+    },
+    {
+     "line": 12717,
+     "words": "EPILOGDS. 10)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This witness is in Latin. The same volume prints a German version after it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3582,
+     "words": "ConfutatiojMm latinam in Comitiis Angustanis seriptam"
+    },
+    {
+     "line": 12883,
+     "words": "B. CONFUTATIO 6ERMANICA."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Bindseil's 1859 text follows the Dessau manuscript as Michael Weber published it in 1810, compared with other editions; variant readings fill the footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3628,
+     "words": "Nostra quoque Edltio ez hoc Codice Deesaviensi a Webero edltb repetetur"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "It argues from scripture, councils and church writers: on praying to saints it appeals to the whole church and to Augustine, Bernard, Jerome, Cyprian, Chrysostom and Basil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7402,
+     "words": "Nam pro invocandis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Bindseil prints it before Melanchthon's Apology of the Augsburg Confession because the Apology was written to refute it and looks to it almost everywhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 646,
+     "words": "Melanthonia Apologiae bnius Confesaionia praemittenda"
+    },
+    {
+     "line": 647,
+     "words": "quod illa ad hanc refutandam scripta fcre nbique"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Bindseil reports that earlier scholars differ over which of the drafts was which, for example whether the third was in the Emperor's name alone.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1339,
+     "words": "De tertia formula Koellnerns et Franckius inteir se dissentiunt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Bindseil says the Dessau copyist made many mistakes and omissions, yet its text stands closest to the German read aloud. Other editions carry later additions, as in the article on priests' marriage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2057,
+     "words": "Codex Dessaviensis , quamquam scribae"
+    },
+    {
+     "line": 2059,
+     "words": "quoniam ad lectionem formulae germanicae"
+    },
+    {
+     "line": 2064,
+     "words": "Insunt adeo Editionibus Fabricii"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Bindseil reports that the Emperor would give the Lutheran princes a copy only if they wrote no more on the matter and printed none of it. They refused those terms.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2124,
+     "words": "sed his conditionibus, ne posthaec rem pluribns scriptis"
+    },
+    {
+     "line": 2167,
+     "words": "hae coodHione ezemplum recusarunt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The number of theologians who drew it up is reported differently. Bindseil collects counts from 20 to 26, and the printed lists of names vary too.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 737,
+     "words": "Namerus eorum \\arie refertar, aUi dlcunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The prologue in the Emperor's name",
+   "ref": "Prologue",
+   "lines": [
+    3651,
+    3886
+   ],
+   "anchor": {
+    "line": 3666,
+    "words": "Sacra Gaesarea Mnieatas"
+   },
+   "speaker": "The answer, speaking of the Emperor's action",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The Emperor is presented as receiving the Confession, having learned men examine it, sharing their response with the estates and ordering it read to end division.",
+   "limit": "This is how the answering side framed its own procedure. The bracketed block prints a different, shorter prologue from two other drafts; do not mix them."
+  },
+  {
+   "id": "p2",
+   "label": "Original sin and desire after baptism",
+   "ref": "Article II",
+   "lines": [
+    4182,
+    4294
+   ],
+   "anchor": {
+    "line": 4184,
+    "words": "In secmido vero arttculo confessionis compro"
+   },
+   "speaker": "The Catholic answer",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Accepts that all are born with original sin, but rejects defining it as lack of fear and trust of God, or as desire that remains sin after baptism.",
+   "limit": "One side's answer to one article. The bracketed block that follows is an earlier, longer draft that Bindseil takes from Cochlaeus; footnotes interrupt these lines."
+  },
+  {
+   "id": "p3",
+   "label": "Grace and the merit of works",
+   "ref": "Article IV",
+   "lines": [
+    4573,
+    4788
+   ],
+   "anchor": {
+    "line": 4573,
+    "words": "[Ad artic IV.]'«)"
+   },
+   "speaker": "The Catholic answer",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Condemns the Pelagian claim to earn eternal life without grace, yet holds that works done with grace's help are meritorious, citing scripture. Of themselves works have no merit; God's grace makes them worthy.",
+   "limit": "It states the Catholic side's position in 1530. The bracketed block that follows is an earlier draft, and the footnotes carry other drafts' wording."
+  },
+  {
+   "id": "p4",
+   "label": "The church does not consist only of the holy",
+   "ref": "Article VII",
+   "lines": [
+    5436,
+    5617
+   ],
+   "anchor": {
+    "line": 5438,
+    "words": "Septimus confessionis articulttSy quo affirma"
+   },
+   "speaker": "The Catholic answer",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Rejects calling the church a gathering of saints if that excludes sinners, using the gospel images of the threshing floor, the net and the ten virgins.",
+   "limit": "It answers the Lutheran definition as the answerers understood it; read the Confession's own article before judging what Lutherans meant."
+  },
+  {
+   "id": "p5",
+   "label": "Asking the saints to pray",
+   "ref": "Article XXI",
+   "lines": [
+    7329,
+    7830
+   ],
+   "anchor": {
+    "line": 7331,
+    "words": "Postremo loco^^) articulum proponunt"
+   },
+   "speaker": "The Catholic answer",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Rejects the Lutheran refusal to invoke saints, arguing from church consensus, scripture and the fathers that saints intercede, with Christ as the one mediator of redemption.",
+   "limit": "A polemical defence by one side. The scan is uncorrected, and footnote variants interrupt the argument."
+  },
+  {
+   "id": "p6",
+   "label": "Communion in one kind for lay people",
+   "ref": "Part two, Article I",
+   "lines": [
+    7839,
+    8450
+   ],
+   "anchor": {
+    "line": 7839,
+    "words": "Qnod in confesstone Principiim et ciyitatam"
+   },
+   "speaker": "The Catholic answer",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Defends giving lay people the bread alone, arguing from Acts, Emmaus, church writers and councils, and that Christ is whole under each kind. It grants that many churches once gave lay people both.",
+   "limit": "Its historical arguments are its own claims in 1530, not tested history."
+  },
+  {
+   "id": "p7",
+   "label": "Priests' marriage",
+   "ref": "Part two, Article II",
+   "lines": [
+    8455,
+    9358
+   ],
+   "anchor": {
+    "line": 8455,
+    "words": "Qnod secundo loco memorant^^) fnterabuaiis"
+   },
+   "speaker": "The Catholic answer",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Holds that breaking celibacy is the real abuse, appealing to councils and popes, while noting that the early church admitted married men and the Greek church keeps this.",
+   "limit": "The dating of the rule to the apostles is the answerers' claim. The end of the article refuses to tolerate marriage of clergy."
+  },
+  {
+   "id": "p8",
+   "label": "The closing appeal and warning",
+   "ref": "Epilogue",
+   "lines": [
+    12717,
+    12816
+   ],
+   "anchor": {
+    "line": 12808,
+    "words": "non esset futurus huio chnstianae ac"
+   },
+   "speaker": "The Catholic answer, speaking of the Emperor and on his behalf",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "The Emperor hopes the signers will now obey the Roman church; if not, he says duty will require him to act as defender of the church.",
+   "limit": "A warning from one side at the Diet; these lines do not show what was later done."
+  }
+ ]
+}

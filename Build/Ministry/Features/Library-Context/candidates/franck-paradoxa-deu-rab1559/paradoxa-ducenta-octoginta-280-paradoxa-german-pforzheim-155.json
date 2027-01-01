@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "franck-paradoxa-deu-rab1559/paradoxa-ducenta-octoginta-280-paradoxa-german-pforzheim-155",
+ "file": "franck_paradoxa-deu_rab1559.txt",
+ "title": "Sebastian Franck, 280 Paradoxes (German, Pforzheim printing of 1559)",
+ "row_ids": [
+  "franck-paradoxa-deu-rab1559-paradoxa-ducenta-octoginta-280-paradoxa-german-pforzheim-1559-printing-of-the-1534"
+ ],
+ "work_lines": [
+  82,
+  32406
+ ],
+ "in_brief": "Sebastian Franck's numbered 'wonder-sayings', in German with Latin theses, printed at Pforzheim in 1559. He argues that Christian truth runs against what the world believes, that Scripture's letter is dead without the Spirit, and that the true church is invisible. The scan is damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as Sebastian Franck of Wörd. The scan has damaged the surname there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "ben / durch Sebastianum Srans"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "This printing's title page is dated 1559 (M. D. LIX.).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "M. D. LIX."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The colophon says the book was printed at Pforzheim by Georg Rab.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32400,
+     "words": "Getruckt zů Pfoꝛnbeym / bey"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Franck calls his philosophy 'Paradoxa', in German 'Wunderred' (wonder-sayings): numbered theses, given in Latin and German, followed by his explanations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "radoxa intituliert / vnd Paradoxũ ein Wun"
+    },
+    {
+     "line": 1115,
+     "words": "LDeus quid sit, nescitur."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He gives his reason for the title: true theology, the right sense of Scripture, is an everlasting paradox, certain and true against what the whole world believes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "derred oder wunderwort verteütscht / weil"
+    },
+    {
+     "line": 222,
+     "words": "ewig Paradoxum / wið allen wahn / schein /"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface speaks to 'my reader', and asks whoever is spiritual to weigh what he says, test it freely and keep what is good.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 912,
+     "words": "Ist yemandt Geistlich / der erweg"
+    },
+    {
+     "line": 967,
+     "words": "Hiemit laß dir mein Leser/ gedient fein)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Franck says he thinks nothing of separation and sects: each person can be devout where he is, without running after a special sect, baptism or church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 699,
+     "words": "ner sonderung vnd sect nichts."
+    },
+    {
+     "line": 700,
+     "words": "für sich selbs wol from̃ sein/ wo er ist/"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He holds that the church is no visible party bound to time, person or place, but a spiritual, invisible body of all Christ's members.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 747,
+     "words": "el thůn wirt biß ans end / weil die kirch nit"
+    },
+    {
+     "line": 756,
+     "words": "sonder ein geistlicher / vnsichtbarer leib allet"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is written in German, and its theses are given in a Latin form before the German one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "Scriptura sine luce, uita & interprete"
+    },
+    {
+     "line": 1116,
+     "words": "Niemandt weiß was Gott ist."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He argues from Scripture and also cites church writers and pagan authors, such as John of Damascus, Bernard, Seneca and Cicero.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1289,
+     "words": "ben/liß Damascenum libro 3. capite 8. Bern."
+    },
+    {
+     "line": 1291,
+     "words": "Ben Heyden Senecam adLucilium Epiftola"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "At the end of the preface he offers, if this work pleases and God allows, some hundreds more paradoxes from ancient and recent writers and Scripture, and a chronicle of Germany.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 976,
+     "words": "vnd es Gott zůlassen wirdt / so wil ich eins"
+    },
+    {
+     "line": 988,
+     "words": "cken / vnd ein Chronica über Germaniam/"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Dirk Philips, in the held English translation, answers a different printed text, headed as two letters by Franck, and rejects its view that ceremonies should cease after the church's decay.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "dirk-philips_enchiridion_kolb1910.txt",
+     "line": 24577,
+     "words": "LETTERS BY SEBASTIAN FRANCK"
+    },
+    {
+     "file": "dirk-philips_enchiridion_kolb1910.txt",
+     "line": 24554,
+     "words": "ago by Sebastian Franck has come into my hands."
+    },
+    {
+     "file": "dirk-philips_enchiridion_kolb1910.txt",
+     "line": 25085,
+     "words": "Therefore what Sebastian Franck professes is"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This digital text is a damaged scan of a German black-letter print; the file's own header advises checking quotations against page images. Even the author's name is broken.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND WITNESS for exact wording"
+    },
+    {
+     "line": 101,
+     "words": "ben / durch Sebastianum Srans"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He holds that Scripture without the light, life and explanation of the Spirit is a dead letter and a dark lantern, and that heresies and sects come from its letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "Sie Schꝛifft ist on das liecht"
+    },
+    {
+     "line": 178,
+     "words": "Ketzerey vnd Secten auß dem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "for when the work was first written or published: title page (lines 82-106), preface (lines 185-1110), colophon (lines 32390-32406)"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "title page, preface (lines 82-1110) and colophon (lines 32390-32406)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why 'paradox': the Gospel against the world's judgement",
+   "ref": "Preface",
+   "lines": [
+    185,
+    303
+   ],
+   "anchor": {
+    "line": 222,
+    "words": "ewig Paradoxum / wið allen wahn / schein /"
+   },
+   "speaker": "Franck, in his preface",
+   "questions": [],
+   "establishes": "Franck defines a paradox as a saying certain and true that the world holds untrue, and says the world has made a comfortable god to its own liking.",
+   "limit": "One writer's programme statement. The scan is rough, so wording needs checking."
+  },
+  {
+   "id": "p2",
+   "label": "The letter of Scripture and the Spirit",
+   "ref": "Preface",
+   "lines": [
+    300,
+    401
+   ],
+   "anchor": {
+    "line": 344,
+    "words": "tes. Darumb ist der Buchftab on das liecht"
+   },
+   "speaker": "Franck, in his preface",
+   "questions": [
+    "C5.S2b",
+    "C5.S1d"
+   ],
+   "establishes": "Franck says the letter without the Spirit's light is a dark lantern that kills; God's word is its sense as Christ and the Spirit open it.",
+   "limit": "His own rule of reading, argued against those who take Scripture by the letter. It does not show how others read."
+  },
+  {
+   "id": "p3",
+   "label": "The invisible church and the refusal of sects",
+   "ref": "Preface",
+   "lines": [
+    654,
+    873
+   ],
+   "anchor": {
+    "line": 756,
+    "words": "sonder ein geistlicher / vnsichtbarer leib allet"
+   },
+   "speaker": "Franck, in his preface",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Franck rejects founding new sects: the true church is Christ's scattered, invisible body, which he believes he is in wherever he is, and only God knows its members.",
+   "limit": "One writer's doctrine of the church, argued in his own name against gathered groups."
+  },
+  {
+   "id": "p4",
+   "label": "God is also the God of the heathen",
+   "ref": "Paradox 82",
+   "lines": [
+    8175,
+    8365
+   ],
+   "anchor": {
+    "line": 8175,
+    "words": "Gaott ist auch der Heiden Gott."
+   },
+   "speaker": "Franck",
+   "questions": [
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "Franck argues that God loves all peoples alike, that whoever in any nation fears God and does right pleases him, and that Israel was chosen for the nations' sake.",
+   "limit": "Franck's reading. It speaks sharply of Jews as misunderstanding their election; do not pass that on as fact about Jews."
+  },
+  {
+   "id": "p5",
+   "label": "Temples, images, feasts, sacrifices and ceremonies",
+   "ref": "Paradox 89",
+   "lines": [
+    9754,
+    10160
+   ],
+   "anchor": {
+    "line": 9758,
+    "words": "Tempel / Bilder / Fest / Opffer / vnnd Ce⸗"
+   },
+   "speaker": "Franck",
+   "questions": [
+    "C7.S4",
+    "C2.S8"
+   ],
+   "establishes": "Franck holds these have no place in the New Testament: worship is inward, ceremonies are in themselves no service of God, and images do not fit a God without form.",
+   "limit": "His polemic, including claims about early Christians, Jews and pagans that are his own and need separate checking."
+  },
+  {
+   "id": "p6",
+   "label": "Every misfortune begins in God's name",
+   "ref": "Paradox 199",
+   "lines": [
+    21696,
+    21731
+   ],
+   "anchor": {
+    "line": 21698,
+    "words": "In Gottes nammen faͤhet sich ales"
+   },
+   "speaker": "Franck",
+   "questions": [
+    "C15.S5"
+   ],
+   "establishes": "Franck says no quarrel or war is so bad that it is not begun in God's name: warriors pray for forgiveness as they forgive, then kill one another.",
+   "limit": "A moral complaint from one writer, not a history of any war."
+  },
+  {
+   "id": "p7",
+   "label": "No one knows what God is",
+   "ref": "Paradox 1",
+   "lines": [
+    1115,
+    1285
+   ],
+   "anchor": {
+    "line": 1138,
+    "words": "sagen noch wissen: Dañ Gott ist allein ihm"
+   },
+   "speaker": "Franck, quoting older writers",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Franck argues that God cannot be defined or grasped and is known as he is only to himself, supporting this from pagan and Christian writers.",
+   "limit": "The passage gathers authorities for one point; some quoted words belong to those authors, not to Franck."
+  }
+ ]
+}

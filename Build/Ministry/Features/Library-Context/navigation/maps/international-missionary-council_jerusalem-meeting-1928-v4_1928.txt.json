@@ -1,0 +1,15 @@
+{"file":"international-missionary-council_jerusalem-meeting-1928-v4_1928.txt","sha256":"ca07c93b8c9ac671c75b972860b50cdb2232ba24f45e1cf937ba0475f8bdd81d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":68143,"covered":0.964,"families":{"part":{"n":3,"missing":0,"resets":0,"quality":0.85,"clean":1.0,"median_words":31674,"ok":true},"chapter":{"n":8,"missing":0,"resets":0,"quality":0.99,"clean":1.0,"median_words":5448,"ok":true}},"contents_lines":[[238,410],[241,315],[359,413],[1702,1708],[2361,2371],[9250,9264],[9598,9610]]},"sections":[
+["contents",1,"TABLE OF CONTENTS",235,431,575,1,"eb1f636e1769"],
+["part1",1,"‘Part One / PRELIMINARY PAPERS",434,8452,57219,0,"54791a7fcf67"],
+["part1/chapter1",2,"CHAPTER I / WHE NEGRO IN THE UNITED STATES / OF AMERICA",513,1247,5448,0,"40c36227b901"],
+["part1/chapter2",2,"CHAPTER II / AGENCIES FOR INTER-RACIAL COOPERA- / TION IN THE UNITED STATES",1250,4003,19300,0,"20d49541ea2f"],
+["part1/chapter3",2,"CHAPTER III / RELATIONS BETWEEN THE BLACK AND / WHITE RACES IN SOUTH AFRICA",4006,5853,13504,0,"f30f8c6154a1"],
+["part1/chapter4",2,"CHAPTER IV / RELATIONS BETWEEN THE OCCIDENTAL / AND ORIENTAL’ PEOPLES ON) THE / ' PACIFIGICOAST ‘OF NORTH AME",5856,8452,18474,0,"0ad16a62e377"],
+["part2",1,"Part Two / THE COUNCIL'S DISCUSSION",8455,9338,6129,0,"22f40ff1cb65"],
+["part2/chapter5",2,"CHAPTER V / THE PROBLEM OF THE AMERICAN / NEGRO",8482,8647,1221,0,"37bdceff4ae1"],
+["part2/chapter6",2,"CHAPTER VI / THE RACE PROBLEM IN AFRICA",8650,8786,983,0,"9ab421a7a58f"],
+["part2/chapter7",2,"CHAPTER VII / SUMMARY OF THE COUNCIL'S / DISCUSSION",8789,9338,3762,0,"2dd6c53a58f8"],
+["part3",1,"Part Three / THE COUNCIL'S STATEMENT",9341,9727,2339,0,"7df4c590c4f3"],
+["part3/chapter8",2,"CHAPTER VIII / RACIAL RELATIONSHIPS",9359,9727,2279,0,"70efebafdfd7"],
+["index",1,"INDEX",9730,10647,1482,1,"5bb3bb7ea682"]
+]}

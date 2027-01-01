@@ -1,0 +1,10 @@
+{"file":"james-bartlett_labadist-colony-in-maryland_jhu1899.txt","sha256":"be4f9370dfa38de2550d3d1a78ee55e829fbfe87ee3c413df3dd77fedadc3569","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":17881,"covered":0.635,"families":{"chapter":{"n":5,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":1984,"ok":true}},"contents_lines":[[55,125],[2162,2176],[2183,2212]]},"sections":[
+["contents",1,"CONTENTS.",69,89,38,1,"33256c86c780"],
+["introduction",1,"INTRODUCTION.",92,159,561,1,"7e68a0613f5a"],
+["chapter1",1,"CHAPTER I. / DOCTRINES OF THE LABADISTS.",162,417,2005,0,"a8365a002ffa"],
+["chapter2",1,"CHAPTER II. / GOVERNMENT OF THE LABADISTS.",420,622,1791,0,"862b0c36e3fd"],
+["chapter3",1,"CHAPTER III. / LABADIE AND THE LABADISTS.",625,901,1964,0,"b59e35b39fe3"],
+["chapter4",1,"CHAPTER IV. / COLONIZATION IN AMERICA.",904,1410,3961,0,"3fd2a8b6c80a"],
+["chapter5",1,"CHAPTER V. / LABADISTS AND THE MANOR.",1413,1622,1627,0,"2b5444db3e33"],
+["bibliography",1,"BIBLIOGRAPHY.",1625,2818,5869,5,"84443dc34cda"]
+]}

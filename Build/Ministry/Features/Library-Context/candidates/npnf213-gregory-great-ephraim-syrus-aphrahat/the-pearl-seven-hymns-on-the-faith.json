@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf213-gregory-great-ephraim-syrus-aphrahat/the-pearl-seven-hymns-on-the-faith",
+ "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+ "title": "Ephraim the Syrian, The Pearl: seven hymns on the faith",
+ "row_ids": [
+  "npnf213_gregory-great-ephraim-syrus-aphrahat--the-pearl-seven-hymns-on-the-faith"
+ ],
+ "work_lines": [
+  21773,
+  22277
+ ],
+ "in_brief": "Seven Syriac hymns that the editor gives to Ephraim, in which a pearl becomes a picture of the Son and of faith. The poet warns against prying into God, answers people he calls heretics, and asks God to make priests and kings peaceful.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor presents these seven hymns as Ephraim's, among the hymns he chose from that author's writings.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 10435,
+     "words": "selection from the voluminous writings of Ephraim"
+    },
+    {
+     "line": 10479,
+     "words": "The remaining series, of seven Hymns On the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor finds internal evidence of date only in some Nisibene Hymns. As hymns against disputers, these may belong to Ephraim's later years at Edessa, where he places most of the controversial ones.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12891,
+     "words": "none yields internal evidence of its date"
+    },
+    {
+     "line": 12918,
+     "words": "It is probable that most of his Hymns that are"
+    },
+    {
+     "line": 22175,
+     "words": "1.  As in a race saw I the disputers"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The poet addresses his hearers as my brethren while he studies a pearl held in his hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21794,
+     "words": "On a certain day a pearl did I take up, my"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The hymns answer people who probe and dispute about God and the Son, whom the poet calls heretics and schismatics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22115,
+     "words": "perplexed are all the heretics by simple things"
+    },
+    {
+     "line": 22154,
+     "words": "therefore these blind schismatics defiled thy fair beauty"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Seven verse hymns on faith, known also as The Pearl, that turn one image into a string of types of the Son, the Church and faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10479,
+     "words": "The remaining series, of seven Hymns"
+    },
+    {
+     "line": 21794,
+     "words": "On a certain day a pearl did I take up, my"
+    },
+    {
+     "line": 21807,
+     "words": "the Church, and the Son within her"
+    },
+    {
+     "line": 22047,
+     "words": "Yet by thee is faith painted in types and emblems"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The poet writes as one inside the Church, asking the Gift, figured as the pearl, to rest there, against Jews, heathens and false teachings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22162,
+     "words": "Come, Thou Gift of Holy Church, stay, rest in"
+    },
+    {
+     "line": 22161,
+     "words": "Word it is which conquered both Jews and Heathens"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The editor treats Ephraim as a writer of Syriac verse, built on parallel clauses with a fixed number of syllables to the line.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12706,
+     "words": "Hymnody is constructed on the Hebrew"
+    },
+    {
+     "line": 12718,
+     "words": "shall consist of a fixed number of"
+    },
+    {
+     "line": 22076,
+     "words": "Syriac means naked and Apostle"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This English is J. B. Morris's version from the Oxford Library of the Fathers, revised by the editor, who softened its severe literalness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21782,
+     "words": "REV. J. B. Morris, M.A."
+    },
+    {
+     "line": 10482,
+     "words": "I have carefully revised and in parts rewritten"
+    },
+    {
+     "line": 10489,
+     "words": "to tone down somewhat of the exceeding severity"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A note says a line about error hidden in hymns probably alludes to Bardesanes, whose verse led Ephraim to answer with hymns of his own.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 22241,
+     "words": "This alludes probably to Bardesanes"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The hymns speak sharply of Jews, among other opponents, as when they call the circumcised vain babblers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22163,
+     "words": "The circumcised have troubled Thee"
+    },
+    {
+     "line": 22158,
+     "words": "come up from the depth of Judaism"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The third hymn describes baptism of Ethiopians with an image of black men made white, which needs care before it is repeated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21936,
+     "words": "out of black men he made men white"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The last hymn complains of priests who teach war, and ends by asking God to make priests and kings peaceful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22269,
+     "words": "Instead of the priesthood praying for royalty that wars"
+    },
+    {
+     "line": 22272,
+     "words": "make the priests and kings peaceful"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "editor's preface, lines 10430-10520, and the notes to the seven hymns, lines 21793-22277"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The pearl and the limits of searching",
+   "ref": "Hymn I",
+   "lines": [
+    21793,
+    21857
+   ],
+   "anchor": {
+    "line": 21833,
+    "words": "Search thou out the sea, but search not out the Lord of"
+   },
+   "speaker": "Ephraim; in stanzas 3-4 the pearl speaks",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The pearl shows the Son as wholly light and beyond grasping, and warns hearers not to pry into the depths of the Godhead.",
+   "limit": "A poem's teaching about reverence before God; it is not a treatise on how God may be known."
+  },
+  {
+   "id": "p2",
+   "label": "Faith that questioning breaks",
+   "ref": "Hymn IV, stanzas 1-3",
+   "lines": [
+    21989,
+    22021
+   ],
+   "anchor": {
+    "line": 21991,
+    "words": "The fool, who goes astray, grazes the faith"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "The thief's faith is praised; probing questions are said to blind faith, and faith is one whole that heretics break apart.",
+   "limit": "Said against opponents in a dispute; it shows this poet's distrust of probing, not a rule about every doubt."
+  },
+  {
+   "id": "p3",
+   "label": "Disputers and the love of first place",
+   "ref": "Hymn VII, stanzas 1-4",
+   "lines": [
+    22175,
+    22230
+   ],
+   "anchor": {
+    "line": 22204,
+    "words": "They made contests for the throne, to see which should"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He blames disputes on Satan, including rivalry among priests for the throne, some seeking it by bribe or fraud.",
+   "limit": "Ephraim's polemical picture in verse, laying the rivalry on Satan. It shows how he judged such contests, and is weak evidence for any particular one."
+  },
+  {
+   "id": "p4",
+   "label": "A prayer for priests and kings",
+   "ref": "Hymn VII, stanza 7",
+   "lines": [
+    22266,
+    22274
+   ],
+   "anchor": {
+    "line": 22269,
+    "words": "Instead of the priesthood praying for royalty that wars"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "He complains that priests who should pray for wars to cease teach war, and asks God to make priests and kings peaceful.",
+   "limit": "A short prayer closing a hymn; which priests and kings are meant is not said in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "Against those who call Christ only a man or a creature",
+   "ref": "Hymn VII, stanza 5",
+   "lines": [
+    22231,
+    22244
+   ],
+   "anchor": {
+    "line": 22232,
+    "words": "to write in their tracts that He is only a"
+   },
+   "speaker": "Ephraim, reporting opponents in order to reject them",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He charges opponents with writing that Christ is only a Son of man. He says the wicked one named Christ a creature or a thing made, when He was the Maker.",
+   "limit": "One side's hostile report in verse; the stanza calls the writers \"others\". The guess at Bardesanes belongs to a note."
+  }
+ ]
+}

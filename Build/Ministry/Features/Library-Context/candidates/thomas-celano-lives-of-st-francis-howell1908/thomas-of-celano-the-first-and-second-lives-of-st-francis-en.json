@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-celano-lives-of-st-francis-howell1908/thomas-of-celano-the-first-and-second-lives-of-st-francis-en",
+ "file": "thomas-celano_lives-of-st-francis_howell1908.txt",
+ "title": "Thomas of Celano, the First and Second Lives of St Francis (English, 1908)",
+ "row_ids": [
+  "thomas-celano_lives-of-st-francis_howell1908--thomas-of-celano-the-first-and-second-lives-of-st-francis-englis"
+ ],
+ "work_lines": [
+  12,
+  14440
+ ],
+ "in_brief": "Two Lives of Francis of Assisi by Thomas of Celano, in Howell's 1908 English with his introduction. The First was written at the pope's bidding. The Second, a supplement, draws on the memories of Francis's companions. Both aim to honour him and edify the brothers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Howell says little is known of Thomas: a native of Celano, probably received into the Order by Francis between 1213 and 1216, later sent to Germany.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "VERY little is known of the life of Thomas"
+    },
+    {
+     "line": 78,
+     "words": "He was probably admitted by S."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Howell dates the First Life between July 1228 and February 1229, written by commission of Pope Gregory IX.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "wrote the First Life of S. Francis by commission"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Howell dates the Second Life between 1244 and 1247, commissioned by Crescentius of Jesi, the Order's Minister-General.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "between 1244 and 1247, nothing"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The First Life's preface says Pope Gregory bade the author write, setting out what he heard from Francis himself or learned from trusted witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 870,
+     "words": "at the bidding of the lord and glorious Pope Gregory"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Second Life's preface says the Chapter-General and the Minister enjoined writers who had long known Francis closely to record his deeds and words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6133,
+     "words": "pleasure of the entire holy assembly"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Howell calls the Second Life a supplement to the First. He says its companions might almost be described as its authors, with Thomas as editor shaping their material and adding some of his own.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "the Second Life, which is in the nature of a"
+    },
+    {
+     "line": 219,
+     "words": "We might almost go so far as to describe them"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Howell says the companions gave Thomas oral and written material, and that a considerable part of the written was early stuff later found in the Speculum Perfectionis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "The material for the Second Life which the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Howell judges that Thomas was probably away from Italy in Francis's last years and did not belong to the inner circle of companions.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "all probability absent from Italy during the closing"
+    },
+    {
+     "line": 211,
+     "words": "any case he did not belong to the inner circle of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "Howell says the aim is to edify the brothers with chosen incidents; chronology is largely disregarded, names often omitted, and unedifying events passed over.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 526,
+     "words": "biography. The primary object of the author"
+    },
+    {
+     "line": 528,
+     "words": "putting before them selected incidents and"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Howell says the authors wrote to edify the brothers; the Second Life's preface addresses the Minister-General directly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 527,
+     "words": "to edify the Brethren by"
+    },
+    {
+     "line": 6128,
+     "words": "TO THE MINISTER-GENERAL OF THE ORDER"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The writer is a follower who calls Francis most blessed father and a true saint, and tells his worldly youth as a pattern of conversion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 869,
+     "words": "the acts and life of our most blessed father"
+    },
+    {
+     "line": 972,
+     "words": "man, whom to-day we revere as a saint"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Howell says miracles were demanded as proof of sanctity and are more prominent in the Second Life, which presents Francis more fully as a saint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 539,
+     "words": "Miracles, moreover, were demanded as the"
+    },
+    {
+     "line": 550,
+     "words": "extraordinary man : in the Second, as a Saint"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Howell reports that Tamassia judged the Lives largely without historical value; Howell finds the evidence insufficient and calls them a truthful memorial.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "great extent destitute of"
+    },
+    {
+     "line": 502,
+     "words": "to me it seems insufficient to establish"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The Lives were written in Latin; this is an English translation by A. G. Ferrers Howell.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 735,
+     "words": "THE present translation is based on the text"
+    },
+    {
+     "line": 208,
+     "words": "prout potuimus recte scire"
+    },
+    {
+     "line": 2,
+     "words": "Creator: Thomas of Celano; translated by"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "Howell's 1908 translation follows d'Alençon's 1906 Latin edition. It gives the two Lives, not the treatise on miracles that edition also prints.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 735,
+     "words": "THE present translation is based on the text"
+    },
+    {
+     "line": 149,
+     "words": "The treatise on the Miracles of S. Francis"
+    },
+    {
+     "line": 2,
+     "words": "Creator: Thomas of Celano; translated by"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The First and Second Lives treat Brother Elias differently; Howell says some call this blamable inconsistency and argues that it is not.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "on his treatment of Brother Elias"
+    },
+    {
+     "line": 374,
+     "words": "fore to be charged with blamable inconsistency"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Howell's introduction and translator's note, lines 66-760, and the two prefaces, lines 855-900 and 6125-6215; no place of writing is stated there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Francis strips before the bishop of Assisi",
+   "ref": "First Life, Part I, ch. 6",
+   "lines": [
+    1342,
+    1435
+   ],
+   "anchor": {
+    "line": 1413,
+    "words": "put off and cast aside all his garments"
+   },
+   "speaker": "Thomas of Celano",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "His father demands the money and brings him before the bishop; Francis gives back all his clothes, and the bishop covers him with his mantle.",
+   "limit": "A follower's telling of a founding moment, with its meaning supplied by the writer."
+  },
+  {
+   "id": "p2",
+   "label": "The first brothers' poverty, work and discipline",
+   "ref": "First Life, Part I, ch. 15",
+   "lines": [
+    2229,
+    2375
+   ],
+   "anchor": {
+    "line": 2305,
+    "words": "they stayed in lepers' houses"
+   },
+   "speaker": "Thomas of Celano",
+   "questions": [
+    "C10.S7",
+    "C8.S5"
+   ],
+   "establishes": "Brothers own nothing but a poor tunic, work with their hands, serve in lepers' houses, share affection in common, and punish their bodies severely.",
+   "limit": "An admiring picture of the early brotherhood held up as a model; it shows ideals as much as daily practice."
+  },
+  {
+   "id": "p3",
+   "label": "Preaching to the birds and care for creatures",
+   "ref": "First Life, Part I, ch. 21",
+   "lines": [
+    2939,
+    3080
+   ],
+   "anchor": {
+    "line": 2950,
+    "words": "being a man of the most fervent"
+   },
+   "speaker": "Thomas of Celano, with Francis's words",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Francis urges birds to praise their Creator, silences swallows while preaching, and returns caught creatures to freedom, all seen as creatures answering God.",
+   "limit": "Wonder stories told to show holiness; the writer says the brothers and Francis related the bird sermon."
+  },
+  {
+   "id": "p4",
+   "label": "The vision of the seraph and the marks",
+   "ref": "First Life, Part II, ch. 3",
+   "lines": [
+    4226,
+    4338
+   ],
+   "anchor": {
+    "line": 4233,
+    "words": "saw in a vision of God a man like a"
+   },
+   "speaker": "Thomas of Celano",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "At Alverna, two years before death, Francis sees a crucified seraph; nail-like marks appear on his hands and feet and a scar on his side.",
+   "limit": "The writer reports what few saw, naming Elias and Rufino; this is a devout account, not a medical one."
+  },
+  {
+   "id": "p5",
+   "label": "The death of Francis and his brothers' mixed grief and joy",
+   "ref": "First Life, Part II, ch. 8-9",
+   "lines": [
+    4805,
+    5113
+   ],
+   "anchor": {
+    "line": 4833,
+    "words": "sing with a loud voice praises"
+   },
+   "speaker": "Thomas of Celano",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Francis asks for praises and John's Gospel, is laid on sackcloth sprinkled with ashes, and dies. The townspeople sing; the brothers weep, then turn to joy at the marks on his body.",
+   "limit": "A saint's death shaped to edify; it shows how one community framed its grief."
+  },
+  {
+   "id": "p6",
+   "label": "Francis's curse on brothers who set bad examples",
+   "ref": "Second Life, ch. 115-116",
+   "lines": [
+    11391,
+    11515
+   ],
+   "anchor": {
+    "line": 11439,
+    "words": "dishonoured the holy"
+   },
+   "speaker": "Thomas of Celano, with sayings and a prayer of Francis",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Francis praises brothers' humble apologies, curses those who shame the Order by evil example, and foretells a time when it will be ill spoken of.",
+   "limit": "Written years after Francis's death, with the writer's own warnings added; the words put in Francis's mouth reach us through him."
+  },
+  {
+   "id": "p7",
+   "label": "Compassion for the poor",
+   "ref": "Second Life, ch. 51-52",
+   "lines": [
+    9062,
+    9147
+   ],
+   "anchor": {
+    "line": 9068,
+    "words": "compassion for the poor"
+   },
+   "speaker": "Thomas of Celano",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Francis reads Christ in every poor person, envies anyone poorer, and makes a brother who doubted a poor man's poverty beg his pardon.",
+   "limit": "Two anecdotes told to model a virtue; they show the ideal the writer urged."
+  },
+  {
+   "id": "p8",
+   "label": "The Second Life's preface on its sources",
+   "ref": "Second Life, Preface",
+   "lines": [
+    6125,
+    6211
+   ],
+   "anchor": {
+    "line": 6138,
+    "words": "deeds and also of the words"
+   },
+   "speaker": "Thomas of Celano, speaking for the companions",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The writers say long companionship made them know Francis better than others, admit memory blunted by time, and say the work adds events of his conversion that earlier legends missed.",
+   "limit": "The writers' own claim about their reliability; it is addressed to their superior."
+  }
+ ]
+}

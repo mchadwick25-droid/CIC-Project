@@ -1,0 +1,43 @@
+three threads
+start 36 MB
+eng lpc, no rerank                 first 0.71s then median 112 ms worst 179 ms; memory 514 MB
+eng lpc, reranked                  first 0.87s then median 366 ms worst 428 ms; memory 882 MB
+eng all entries, reranked          first 0.82s then median 354 ms worst 448 ms; memory 1080 MB
+lat all                            first 1.42s then median 150 ms worst 188 ms; memory 2297 MB
+grc all                            first 0.37s then median 31 ms worst 48 ms; memory 2298 MB
+passages 1010 MB
+fts_folded_data 213 MB
+vectors 90 MB
+fts_english_data 87 MB
+context 50 MB
+sqlite_autoindex_passages_1 43 MB
+fts_context_data 20 MB
+bindings_row 11 MB
+bindings 10 MB
+passages_words 8 MB
+passages_file 6 MB
+fts_context_docsize 5 MB
+fts_folded_docsize 3 MB
+fts_english_docsize 2 MB
+
+one thread
+start 36 MB
+eng lpc, no rerank                 first 0.68s then median 79 ms worst 136 ms; memory 475 MB
+eng lpc, reranked                  first 1.14s then median 598 ms worst 657 ms; memory 734 MB
+eng all entries, reranked          first 1.11s then median 605 ms worst 793 ms; memory 926 MB
+lat all                            first 1.32s then median 64 ms worst 134 ms; memory 2128 MB
+grc all                            first 0.25s then median 10 ms worst 12 ms; memory 2128 MB
+passages 1010 MB
+fts_folded_data 213 MB
+vectors 90 MB
+fts_english_data 87 MB
+context 50 MB
+sqlite_autoindex_passages_1 43 MB
+fts_context_data 20 MB
+bindings_row 11 MB
+bindings 10 MB
+passages_words 8 MB
+passages_file 6 MB
+fts_context_docsize 5 MB
+fts_folded_docsize 3 MB
+fts_english_docsize 2 MB

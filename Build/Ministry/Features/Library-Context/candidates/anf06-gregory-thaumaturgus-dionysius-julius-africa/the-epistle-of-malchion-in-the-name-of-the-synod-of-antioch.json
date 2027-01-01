@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-epistle-of-malchion-in-the-name-of-the-synod-of-antioch",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Letter of the Synod of Antioch against Paul of Samosata, with fragments of Malchion's disputation",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-epistle-of-malchion-in-the-name-of-the-synod-of-antioch"
+ ],
+ "work_lines": [
+  17306,
+  17631
+ ],
+ "in_brief": "Extracts of a church council's letter announcing that it has excommunicated Paul of Samosata, bishop of Antioch, and replaced him. Fragments follow on how Christ was God and man. The charges come from Paul's opponents. Jerome credits the writing to Malchion.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is sent in the name of many: Helenus, Hymenaeus and other named people, Malchion among them, with bishops, presbyters, deacons and churches of the region.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17314,
+     "words": "to the whole Catholic Church under heaven, Helenus and"
+    },
+    {
+     "line": 17317,
+     "words": "Theodorus and Malchion and Lucius"
+    },
+    {
+     "line": 17320,
+     "words": "churches of God, send greeting"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Jerome says Malchion wrote the council's letter. McGiffert, editor of the held Eusebius, thinks this probably only Jerome's guess; Harnack in 1904 thinks Malchion's authorship likely.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 40909,
+     "words": "and yet another extended epistle written by him",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "line": 41960,
+     "words": "we shall probably be safe in assuming that the statement",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 7969,
+     "words": "das  Synodalschreibeu  (wohl  von  Malchion",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Dionysius and Maximus, to bishops, presbyters and deacons throughout the world, and to the whole Catholic Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17312,
+     "words": "To Dionysius and Maximus, and to all our fellows"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a council's circular letter: it describes Paul's conduct and teaching, announces his excommunication and names his successor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17472,
+     "words": "to excommunicate this man, who thus opposeth God Himself"
+    },
+    {
+     "line": 17473,
+     "words": "appoint in his place another bishop"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writers had called on distant bishops for help. Firmilian had twice come, believed Paul's promise to change and delayed; he died before arriving again.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17322,
+     "words": "We wrote to many of the bishops"
+    },
+    {
+     "line": 17335,
+     "words": "promised to give up these opinions, he believed him"
+    },
+    {
+     "line": 17344,
+     "words": "assembled, and were calling for him"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The translator's notice places the synod at Antioch, and the letter says Firmilian was making for Antioch as the writers assembled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17287,
+     "words": "of Antioch, which Eusebius calls the final council"
+    },
+    {
+     "line": 17339,
+     "words": "And now Firmilian was minded to"
+    },
+    {
+     "line": 17344,
+     "words": "assembled, and were calling for him"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Old scholars differ. The translator's notice puts the synod apparently about 269; McGiffert, following Lipsius, probably as early as 265 and not after 268; Harnack puts Paul's removal by 268 at latest.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17289,
+     "words": "This synod met"
+    },
+    {
+     "line": 41945,
+     "words": "was held in all probability as early as",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 7949,
+     "words": "abgesetzt  spätestens  268",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is the account of Paul's opponents. McGiffert says its picture of him is very black and may be overdrawn, though he thinks it generally truthful.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41797,
+     "words": "paints his character in very black colors",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 41798,
+     "words": "It may be somewhat overdrawn",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 41801,
+     "words": "We may rely then upon its general truthfulness",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "On the women in Paul's household the writers allow that one might grant he did nothing disgraceful; their complaint there includes the suspicion and example given.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17444,
+     "words": "even although one should admit that he has been doing nothing"
+    },
+    {
+     "line": 17446,
+     "words": "suspicion that springs out of such a course of conduct"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The letter survives here in extracts that Eusebius quotes, joined by his linking words. It once enclosed memoranda and a copy of Dionysius's letter.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42001,
+     "words": "following extracts from their writing",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 17321,
+     "words": "they proceed thus"
+    },
+    {
+     "line": 17332,
+     "words": "we have also subjoined a copy"
+    },
+    {
+     "line": 17412,
+     "words": "by those memoranda which we sent you"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Further fragments, headed only as apparently from the same letter, come by way of Leontius of Byzantium; the disputation extracts come from Peter the Deacon and Leontius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17504,
+     "words": "Apparently of the Same Epistle of the Synod of Antioch"
+    },
+    {
+     "line": 17507,
+     "words": "In Leontius of Byzantium"
+    },
+    {
+     "line": 17585,
+     "words": "Petrus Diaconus, De Incarnat"
+    },
+    {
+     "line": 17622,
+     "words": "From the same Acts in Leontius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Eusebius adds that Paul would not give up the church building until the emperor Aurelian, petitioned, ordered it given to those recognised by the bishops of Italy and Rome.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42324,
+     "words": "But as Paul refused to",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 42327,
+     "words": "to those to whom the bishops of Italy and of the city of Rome",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The letter is Greek: the held Greek edition of Eusebius gives its greeting. The English here is a translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11659,
+     "words": "Διονυσίῳ xci Me&iuo καὶ τοῖς κατὰ τὴν οἰχουμένην πᾶσιν",
+     "file": "eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is S. D. F. Salmond's English in Ante-Nicene Fathers volume 6, with notice and notes. Its Malchion section prints the letter extracts, later fragments and disputation pieces together.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14665,
+     "words": "Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 17307,
+     "words": "The Epistle Written by Malchion"
+    },
+    {
+     "line": 17583,
+     "words": "the Acts of the Disputation Conducted by Malchion"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The letter reports Paul saying Jesus Christ is from below. McGiffert holds Paul can hardly have used those words; they are the writers' inference from his positions.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17413,
+     "words": "that passage in which he says that Jesus Christ is from"
+    },
+    {
+     "line": 42186,
+     "words": "quoted in the epistle can hardly have been used by Paul himself",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Athanasius reports people he treats as brothers, who doubted the word, alleging Paul's judges wrote that the Son is not coessential with the Father. Lacking the letter, he argues they rejected only a bodily sense.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 58974,
+     "words": "for I have not the Epistle in question",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 58980,
+     "words": "have said in writing that the Son is not coessential with the Father",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 59053,
+     "words": "For they who deposed the Samosatene took Coessential in a",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charges against Paul's life, worship and household",
+   "ref": "Letter, sections 2-4",
+   "lines": [
+    17346,
+    17469
+   ],
+   "anchor": {
+    "line": 17351,
+    "words": "whereas he was formerly poor and beggarly"
+   },
+   "speaker": "The synod's writers, quoted by Eusebius",
+   "questions": [
+    "C6.S8",
+    "C7.S4",
+    "C14.S6"
+   ],
+   "establishes": "They charge ill-gotten wealth, worldly display, stopping psalms to Christ, women singing in Paul's honour, denial that the Son came from heaven, and scandal over women.",
+   "limit": "An opposing council's indictment of one bishop, in extracts. McGiffert thinks it may be somewhat overdrawn. It does not show how bishops in general lived."
+  },
+  {
+   "id": "p2",
+   "label": "The council removes Paul and names Domnus",
+   "ref": "Letter, close",
+   "lines": [
+    17470,
+    17499
+   ],
+   "anchor": {
+    "line": 17473,
+    "words": "and to appoint in his place another bishop"
+   },
+   "speaker": "The synod's writers",
+   "questions": [
+    "C6.S1",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "The council excommunicates Paul, appoints Domnus, son of an earlier bishop, and asks recipients to exchange letters of communion with him instead.",
+   "limit": "Shows what the council declared. Eusebius reports that Paul did not give up the building until the emperor was later petitioned."
+  },
+  {
+   "id": "p3",
+   "label": "Word and Wisdom in Christ: the doctrinal fragments",
+   "ref": "Later fragments and disputation",
+   "lines": [
+    17503,
+    17631
+   ],
+   "anchor": {
+    "line": 17543,
+    "words": "but that Wisdom in verity came of itself substantially into His body"
+   },
+   "speaker": "The letter's fragments and Malchion disputing with Paul",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Against the view that Wisdom dwelt in Christ as in others, only more, these pieces insist that the Son was united with him in substance.",
+   "limit": "Short excerpts preserved by other writers, some known through Latin, and only apparently from the letter. Harnack says spurious pieces survive beside genuine ones. Paul's position appears as his opponents state it."
+  }
+ ]
+}

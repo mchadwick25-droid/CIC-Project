@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "work_key": "iglesia-catolica-concordato-con-espana-1851-spa-la/concordato-of-1851-between-the-holy-see-and-spain-madrid-185",
+ "file": "iglesia-catolica_concordato-con-espana-1851-spa-lat-ita_madrid1851.txt",
+ "title": "The Concordat of 1851 between the Holy See and Spain (official Madrid printing)",
+ "row_ids": [
+  "iglesia-catolica_concordato-con-espana-1851-spa-lat-ita_madrid1851--concordato-of-1851-between-the-holy-see-and-spain-madrid"
+ ],
+ "work_lines": [
+  13,
+  4749
+ ],
+ "in_brief": "The official 1851 printing of Spain's agreement with Pius IX, in Latin and Spanish, with ratifications, the pope's confirming letter and royal decrees. It keeps Catholicism as the nation's only religion and arranges schooling, dioceses, appointments, clergy pay and church property.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints a treaty of 46 articles with its legal papers: the enabling law, powers of the negotiators, ratifications, the pope's confirming letter and royal decrees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "la  Ley  de  autorización  al  Gobierno"
+    },
+    {
+     "line": 32,
+     "words": "Plenipotencias ,  Ratificaciones,  Cange  de  estas"
+    },
+    {
+     "line": 3159,
+     "words": "Art  46  y  último"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The agreement is between Pius IX and Queen Isabel II. Archbishop Juan Brunelli, nuncio, negotiated for the pope, and Manuel Bertrán de Lis, minister of state, for the queen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 595,
+     "words": "Brunelli ,  Arzobispo  de  Tesalónica"
+    },
+    {
+     "line": 661,
+     "words": "al  Excmo.  Sr.  D.  Manuel  Bertrán  de  Lis"
+    },
+    {
+     "line": 666,
+     "words": "y  su  Ministro  de  Estado"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It was signed at Madrid on 16 March 1851 and made law of the state by a decree of 17 October 1851. The volume's title page is dated 1851.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3167,
+     "words": "en  Madrid  á  16  de  Marzo"
+    },
+    {
+     "line": 3186,
+     "words": "diez  y  siete  de  Octubre"
+    },
+    {
+     "line": 39,
+     "words": "IMPRENTA  NACIONAL. 1851."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preamble says both sides wished to settle all church affairs in a stable, canonical way. The pope's letter looks back to Spain's recent upheavals and the harm they did the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "inibi  ecclesiastica  negotia  omnia  stabili"
+    },
+    {
+     "line": 3276,
+     "words": "tiempos  por  lamentables  revoluciones"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "This is the settlement as the two parties state it. The treaty speaks of the good of religion and the benefit of the Church in Spain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 552,
+     "words": "benevolentia,  Religionis  bono,  Ecclesimque"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The royal order of publication tells all courts, officials and authorities, civil, military and church, to keep the law and have it kept.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3182,
+     "words": "mandamos  á  todos  los  Tribunales"
+    },
+    {
+     "line": 3183,
+     "words": "Autoridades,  así  civiles  como  militares  y  eclesiásticas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The articles are printed in Latin and Spanish side by side. The pope's commission to Brunelli is in Italian with a Spanish version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 545,
+     "words": "In  nomine  Sanctissimse"
+    },
+    {
+     "line": 620,
+     "words": "Art.  1.®  Religio  Catholica  Apostólica"
+    },
+    {
+     "line": 673,
+     "words": "La  religión  católica,"
+    },
+    {
+     "line": 110,
+     "words": "Monsignor  Giovanni  Brunelli ,  Arcivesco-"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held text is uncorrected scan text of the Madrid Imprenta Nacional printing. Columns lose letters and signature pages are garbled, so quoted clauses need checking against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "EN  LA  IMPRENTA  NACIONAL."
+    },
+    {
+     "line": 486,
+     "words": "Cacion  de  parroquias"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Article 44 keeps the Spanish Crown's royal prerogatives under earlier agreements, especially that of 1753 between Benedict XIV and Ferdinand VI, so far as this one does not change them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3130,
+     "words": "Art.  44.  El  Santo  Padre"
+    },
+    {
+     "line": 3137,
+     "words": "BenedictoXIV  y  el"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The minister told the queen that carrying it out would need much time, and that some provisions had to wait until dioceses and parishes were reorganised. An article does not show practice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 483,
+     "words": "palizada  la  primera  organización"
+    },
+    {
+     "line": 485,
+     "words": "circunscripción  de  Diócesis  y"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The minister, Ventura González Romero, calls it the broadest concordat known in the Catholic world. That is the government's own estimate in presenting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 480,
+     "words": "el  mas  ámplio  de  cuantos  se  conoce"
+    },
+    {
+     "line": 525,
+     "words": "Ventura  González  Romero."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The pope's confirming letter, dated at Rome in September 1851 and printed with a Spanish version, was ordered published by the queen, without prejudice to her Crown's rights.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4170,
+     "words": "Las  Letras  apostólicas  expedidas  en  cinco  de  Setiembre"
+    },
+    {
+     "line": 4172,
+     "words": "sin  perjuicio  de  las  regalías"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "The articles keep Catholicism as the sole religion, match schooling to its doctrine, redraw dioceses, and regulate church appointments, clergy funding and church property.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 673,
+     "words": "La  religión  católica,"
+    },
+    {
+     "line": 682,
+     "words": "En  su  consecuencia  la"
+    },
+    {
+     "line": 789,
+     "words": "En  atención  á  las  poderosas"
+    },
+    {
+     "line": 2056,
+     "words": "rencia  de  pueblos,  de  clases"
+    },
+    {
+     "line": 2818,
+     "words": "atenderse  á  la  dotación  del  Culto"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "for which language governs a dispute: the preamble and closing articles, lines 536-690 and 3127-3190"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The sole religion, schools and banned books",
+   "ref": "Concordat, arts. 1-4",
+   "lines": [
+    620,
+    800
+   ],
+   "anchor": {
+    "line": 673,
+    "words": "La  religión  católica,"
+   },
+   "speaker": "The treaty, agreed by pope and queen",
+   "questions": [
+    "C9.S5",
+    "C8.S7"
+   ],
+   "establishes": "Catholicism stays the only religion to the exclusion of other worship; teaching must match its doctrine; bishops get state support against people who try to corrupt the faithful, and against harmful books.",
+   "limit": "Law agreed in 1851 between two powers. It shows what was promised, not how it was enforced or how dissenters or believers lived under it.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p2",
+   "label": "How parish priests are chosen",
+   "ref": "Concordat, art. 26",
+   "lines": [
+    2055,
+    2096
+   ],
+   "anchor": {
+    "line": 2056,
+    "words": "rencia  de  pueblos,  de  clases"
+   },
+   "speaker": "The treaty",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Parishes are filled by open competition on Trent's rules: bishops list three approved candidates and the queen names one. Church and lay patrons must also choose from approved candidates.",
+   "limit": "Covers parish posts only, not bishops or cathedral chapters. It is the rule laid down, not a report of appointments."
+  },
+  {
+   "id": "p3",
+   "label": "What pays for worship and clergy",
+   "ref": "Concordat, art. 38",
+   "lines": [
+    2758,
+    2936
+   ],
+   "anchor": {
+    "line": 2818,
+    "words": "atenderse  á  la  dotación  del  Culto"
+   },
+   "speaker": "The treaty",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Worship and clergy are funded from returned church property, crusade alms, military order revenues and a levy on land, buildings and livestock; unsold church goods return, their value put into state debt.",
+   "limit": "The planned funding in Spain in 1851. It does not show what was collected or how much reached parishes."
+  },
+  {
+   "id": "p4",
+   "label": "Church property and past buyers",
+   "ref": "Concordat, arts. 41-42",
+   "lines": [
+    2990,
+    3088
+   ],
+   "anchor": {
+    "line": 3065,
+    "words": "clara  que  los  que  durante"
+   },
+   "speaker": "The pope, decreeing at the queen's request, within the treaty",
+   "questions": [],
+   "establishes": "The Church may acquire property and have it respected, and the pope declares that buyers of church goods under earlier civil laws will not be troubled.",
+   "limit": "A legal concession for public peace. It gives no figures on what was sold or who bought."
+  },
+  {
+   "id": "p5",
+   "label": "The pope's account of the agreement",
+   "ref": "Apostolic Letter of September 1851",
+   "lines": [
+    3194,
+    3612
+   ],
+   "anchor": {
+    "line": 3516,
+    "words": "se  estableciese  ante  todas  cosas"
+   },
+   "speaker": "Pius IX",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Pius says he sent his envoy after Spain accepted conditions on property, restitution and endowment, and wanted above all the Catholic religion to rule alone, other worship removed.",
+   "limit": "The pope's own view of his aims, in a letter confirming the treaty. The government's side is stated separately.",
+   "read_with": "p1"
+  }
+ ]
+}

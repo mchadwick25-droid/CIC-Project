@@ -1,0 +1,17 @@
+{"file":"ellis_martyr-church-christianity-in-madagascar_1870.txt","sha256":"f22765cc50a6ede0c7d61495a71f96f9513c04d580504304564ada26e27db10d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":115450,"covered":0.978,"families":{"chapter":{"n":14,"missing":0,"resets":0,"quality":0.91,"clean":1.0,"median_words":7495,"ok":true}},"contents_lines":[[167,402],[173,408],[15870,15914],[15991,16011],[16086,16094],[16122,16129]]},"sections":[
+["contents",1,"CONTENTS.",170,577,2059,1,"3ae680097b85"],
+["chapter1",1,"CHAPTER I.",580,1805,8657,0,"bd2d447cb857"],
+["chapter2",1,"CHAPTEE II.",1808,2636,5880,0,"f3dec718d7a4"],
+["chapter3",1,"CHAPTEE III.",2639,3627,7124,0,"aff1addff6ed"],
+["chapter4",1,"CHAPTER IV.",3630,4607,7200,0,"68befad85019"],
+["chapter5",1,"CHAPTEE V.",4610,5659,7645,0,"290539bd55cd"],
+["chapter6",1,"CHAPTER VI.",5662,6811,8323,0,"25be37cd906c"],
+["chapter7",1,"CHAPTEE VII.",6814,7700,6238,0,"4b9b05c2e2fd"],
+["chapter8",1,"CHAPTEE VIII.",7703,8801,8104,0,"35491ab3d441"],
+["chapter9",1,"CHAPTEE IX.",8804,9810,7495,0,"fbba968874dd"],
+["chapter10",1,"CHAPTER X.",9813,10908,8071,0,"b03b759b5368"],
+["chapter11",1,"CHAPTER XI.",10911,11980,7750,0,"c9ace366e312"],
+["chapter12",1,"CHAPTER XII.",11983,13022,7325,0,"76efc0eb7c64"],
+["chapter13",1,"CHAPTEE XIII.",13025,13985,6825,0,"d41c241067dc"],
+["chapter14",1,"CHAPTEK XIV.",13988,16559,16244,0,"0aabd9e87063"]
+]}

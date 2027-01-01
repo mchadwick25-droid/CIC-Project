@@ -1,0 +1,10 @@
+{"file":"zankov_eastern-orthodox-church_lowrie1929.txt","sha256":"0c5a9678f8ecfab6c083b7b27af058493fddae3477b3b0b6487ab2f268b1f634","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":38679,"covered":0.916,"families":{"chapter":{"n":6,"missing":0,"resets":0,"quality":0.99,"clean":0.67,"median_words":7262,"ok":true}},"contents_lines":[]},"sections":[
+["contents",1,"CONTENTS",416,499,260,1,"55fedf49e4b0"],
+["chapter1",1,"CHAPTER I / INTRODUCTORY",502,1470,5624,0,"2155d9cf30d3"],
+["chapter2",1,"CHAPTER II / THE CREED",1473,2639,7262,0,"d237a946b4e1"],
+["chapter3",1,"CHAPTER Tf! / THE CHURCH",2642,3918,7776,0,"9d00e72b8cd8"],
+["chapter4",1,"CHAPTER IV / THE CULT?",3921,4708,4887,0,"bf5d48bd7216"],
+["chapter5",1,"CHAPTER Y: / PIETY AND ACTIVITY",4711,5892,7330,2,"2d0852f7458b"],
+["chapter6",1,"CHAPTER VI / RETROSPECT AND PROSPECT",5895,6327,2541,0,"031c09650219"],
+["bibliography",1,"BIBLIOGRAPHY",6330,6747,1220,1,"5c0d491caef4"]
+]}

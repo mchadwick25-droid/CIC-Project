@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-little-garden-of-roses-and-valley-of-lilies/the-little-garden-of-roses-and-valley-of-lilies",
+ "file": "kempis_little-garden-of-roses-and-valley-of-lilies_1867.txt",
+ "title": "The Little Garden of Roses and Valley of Lilies (1867 English)",
+ "row_ids": [
+  "kempis_little-garden-of-roses-and-valley-of-lilies_1867--the-little-garden-of-roses-and-valley-of-lilies"
+ ],
+ "work_lines": [
+  91,
+  10868
+ ],
+ "in_brief": "Two books of short devotional chapters on the virtues, presented as Thomas a Kempis's, in an English translation. The writer speaks to a \"brother\" and to people consecrated to God. The translator says the counsels were addressed to religious communities but also suit Christians in the world. The scanned text is damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator's preface presents the Little Garden of Roses and the Valley of Lilies as works of piety written by Thomas a Kempis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 353,
+     "words": "principal works of piety written"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "The translator says some deny that the Imitation of Christ is Kempis's, and holds these two books more practical than it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 355,
+     "words": "Jmitatiim of Ckrist, which some deny to"
+    },
+    {
+     "line": 366,
+     "words": "a correct translation is now for the first"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The second book's prologue says the first treats virtues as roses in Jesus's garden, and this one other virtues as lilies planted in humility.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4757,
+     "words": "This little book may be called the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The chapters read for this record open with a Bible verse in Latin and English and then give short counsels, often as separate maxims.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 910,
+     "words": "\" Cum sancto sanctus eris, et cum"
+    },
+    {
+     "line": 5996,
+     "words": "When thou art drawn to evil, by"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The writer speaks to a \"beloved brother in Christ\" and gives rules for a person consecrated to God, including conduct during the novitiate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 918,
+     "words": "beloved brother in Christ, lest thou"
+    },
+    {
+     "line": 2004,
+     "words": "A person consecrated to God,"
+    },
+    {
+     "line": 2023,
+     "words": "life, when, during his novitiate, he"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The translator says the counsels were addressed to religious communities not wholly shut off from the world, and that they also suit Christians living in the world.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 380,
+     "words": "a Kempis are addressed to religious communities"
+    },
+    {
+     "line": 389,
+     "words": "even still greater, await christians who"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The translator's view is that the author wished to protect these communities from the contagion of the world's maxims and examples.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 387,
+     "words": "that the pious author wishes to protect"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The counsels speak of reading in the refectory or choir, of a superior and of a novitiate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8081,
+     "words": "Those that in the refectory, or"
+    },
+    {
+     "line": 3775,
+     "words": "or accuse his superior : whence"
+    },
+    {
+     "line": 2023,
+     "words": "life, when, during his novitiate, he"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer calls Augustine \"our blessed father\" and offers him, with others, as an example of what good company does.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 981,
+     "words": "that our blessed father Augustine"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The held file's title calls this a translation from the original Latin. The preface claims it is the first correct one, and closes by asking prayers for \"the translator\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "now first correctly translated from the original Latin"
+    },
+    {
+     "line": 366,
+     "words": "a correct translation is now for the first"
+    },
+    {
+     "line": 696,
+     "words": "to pray for the spiritual welfare of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The file header gives Baltimore, 1867. The dedication, to the Rev. John McCloskey as pastor of St Joseph's, New York, is signed from New York by publishers who were his former parishioners.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publisher: Baltimore: John Murphy, 1867"
+    },
+    {
+     "line": 91,
+     "words": "Rev. JOHN McCLOSKEY, &c."
+    },
+    {
+     "line": 107,
+     "words": "THI3 LITTLE WORK 18 RESPECTFULLY DEDICATED"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The preface, the rules for pious reading and the method of meditation belong to the English book. The preface calls the rules a compendium handed down by spiritual masters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 419,
+     "words": "compendium of all that hnve"
+    },
+    {
+     "line": 423,
+     "words": "RULES FOR PIOUS READING."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is a scan with garbled words and page headings mixed into sentences; check wording against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 934,
+     "words": "cr3 iViends of oidei and to the well"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Pohl's Latin text of both books is also held, in his 1918 volume of Thomas's works. He calls the two almost twins in matter and language.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
+     "line": 86,
+     "words": "HORTVLVS ROSARVM"
+    },
+    {
+     "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
+     "line": 25496,
+     "words": "extent codices, modo vidimus, et argu"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Pohl says he could trace no manuscript of the Valley of Lilies that was not copied from the old printed editions, apart from one that gave him chapter 15.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
+     "line": 25498,
+     "words": "tamen ne unum quidem eius codicem ex"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Pohl cites an anonymous list of Thomas's books that includes the Little Garden of Roses. He dates it to 1488 in one place and between 1471 and 1488 in another.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
+     "line": 28640,
+     "words": "ris Tabulae librorum et tractatuum fratris"
+    },
+    {
+     "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
+     "line": 25560,
+     "words": "ab anonymo intra annos 1471"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date of writing: the dedication and translator's preface (lines 91-700), the second book's prologue and the closing lines; the preface names only a century, garbled in the scan at line 345"
+  },
+  {
+   "field": "place",
+   "looked_in": "the translator's preface, the second book's prologue and the opening and closing chapters"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Praying always, and reading to steady the mind",
+   "ref": "Garden of Roses, ch. 12",
+   "lines": [
+    2548,
+    2957
+   ],
+   "anchor": {
+    "line": 2589,
+    "words": "Unceasing prayer, then, is of"
+   },
+   "speaker": "The author, in his own voice, counselling readers",
+   "questions": [
+    "C7.S3",
+    "C5.S2a"
+   ],
+   "establishes": "Why pray without ceasing, how desire and good deeds count as prayer, and how Scripture and devout reading recall a distracted spirit.",
+   "limit": "One writer's counsel to devout readers, much of it for religious life; it advises, and does not show what was practised."
+  },
+  {
+   "id": "p2",
+   "label": "Daily acts in common life as serving Jesus",
+   "ref": "Garden of Roses, ch. 17",
+   "lines": [
+    3982,
+    4363
+   ],
+   "anchor": {
+    "line": 4007,
+    "words": "He that comforts a brother in"
+   },
+   "speaker": "The author, in a long chain of sayings",
+   "questions": [
+    "C12.S1",
+    "C3.S5"
+   ],
+   "establishes": "Refectory reading, comforting a brother, singing in place of a sick brother, washing feet and offering Mass for the faithful departed are each read as something done to Jesus or with him.",
+   "limit": "A devotional reading of community duties, not a timetable or rule; the images are the author's own."
+  },
+  {
+   "id": "p3",
+   "label": "Dryness in prayer",
+   "ref": "Valley of Lilies, ch. 2",
+   "lines": [
+    5001,
+    5135
+   ],
+   "anchor": {
+    "line": 5018,
+    "words": "dryness, coldness or sadness, be"
+   },
+   "speaker": "The author, addressing one who prays",
+   "questions": [
+    "C14.S2"
+   ],
+   "establishes": "When prayer turns dry or sad, keep praising God. Devout souls have been tried this way to learn patience; the loss may also follow abuse of the gift, and is a father's correction.",
+   "limit": "Spiritual advice about dryness in devotion, which is narrower than every unanswered prayer or grief."
+  },
+  {
+   "id": "p4",
+   "label": "Fear of eternal punishment as a remedy",
+   "ref": "Valley of Lilies, ch. 11",
+   "lines": [
+    5958,
+    6099
+   ],
+   "anchor": {
+    "line": 5996,
+    "words": "When thou art drawn to evil, by"
+   },
+   "speaker": "The author, addressing the reader",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "The writer urges thinking on eternal fire, pains that never end and the coming judgment, to resist fleshly desire and pride.",
+   "limit": "Preaching for self-discipline by one devotional writer; it uses hell as a motive and does not argue the doctrine."
+  },
+  {
+   "id": "p5",
+   "label": "The prayer to Jesus and Mary on the way",
+   "ref": "Valley of Lilies, ch. 13",
+   "lines": [
+    6258,
+    6525
+   ],
+   "anchor": {
+    "line": 6316,
+    "words": "\" Jesus and Mary, be ever"
+   },
+   "speaker": "The author, addressing the reader as a pilgrim",
+   "questions": [
+    "C7.S7",
+    "C7.S3"
+   ],
+   "establishes": "Recommends a short repeated prayer to Jesus and Mary as guard in life and help at death, and speaks of communion as spiritual table-fellowship.",
+   "limit": "One writer's devotion and recommendation; it does not settle how widely the prayer was used."
+  },
+  {
+   "id": "p6",
+   "label": "Idle talk, purgatory and staying in retirement",
+   "ref": "Valley of Lilies, ch. 15",
+   "lines": [
+    6696,
+    6808
+   ],
+   "anchor": {
+    "line": 6771,
+    "words": "jests, dread the pains of purgatory"
+   },
+   "speaker": "The author, to a \"dear brother\"",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Warns a brother fond of idle jests of punishment in purgatory for trifling acts, idle words and evil thoughts; then, more gravely, of hell without end. Urges penance and solitude now.",
+   "limit": "A warning in passing, in vivid terms; it is not a full account of purgatory."
+  },
+  {
+   "id": "p7",
+   "label": "Bearing sickness and poverty with Lazarus",
+   "ref": "Valley of Lilies, ch. 20",
+   "lines": [
+    7779,
+    7967
+   ],
+   "anchor": {
+    "line": 7822,
+    "words": "afflict thee, in remission of such"
+   },
+   "speaker": "The author, to the suffering poor and to a weak brother",
+   "questions": [
+    "C14.S1",
+    "C4.S7"
+   ],
+   "establishes": "Suffering is to be borne as God's chastisement, in remission of sins not fully repented or satisfied, with the hope Lazarus had.",
+   "limit": "Counsel of patience from one writer; it does not show what material help the poor or sick received."
+  },
+  {
+   "id": "p8",
+   "label": "How to read the Scriptures",
+   "ref": "Valley of Lilies, ch. 21",
+   "lines": [
+    7968,
+    8252
+   ],
+   "anchor": {
+    "line": 7982,
+    "words": "All that is written in the Old"
+   },
+   "speaker": "The author, addressing the reader",
+   "questions": [
+    "C5.S2a",
+    "C5.S1d"
+   ],
+   "establishes": "Scripture gives what salvation needs; read it humbly with the doctors' explanations, keep to prayer and Mass, and do not search curiously.",
+   "limit": "One writer's counsel; his high view of Scripture stands beside reliance on the Church's doctors, so read the whole chapter."
+  }
+ ]
+}

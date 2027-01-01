@@ -1,0 +1,20 @@
+{"file":"edwards-jonathan-jr_salvation-of-all-men-strictly-examined_1790.txt","sha256":"66ae72b17b4ef78657a41f517d0ee43e89c930e49bab68895c48599dfd805d83","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",15,15,13465]],"evidence":{"words":144053,"covered":0.912,"families":{"chapter":{"n":15,"missing":1,"resets":0,"quality":1.0,"clean":0.73,"median_words":9788,"ok":true}},"contents_lines":[[149,161],[152,222],[1082,1331],[1368,1388],[1701,2142],[2672,2684],[2746,4007],[4058,4338],[4695,4704],[5694,5748],[6137,6284],[8729,9438],[12073,12105],[13981,14010],[14143,14159],[16922,16966]]},"sections":[
+["preface",1,"P R E F A C E.",115,225,604,1,"d5c590c87c8b"],
+["chapter1",1,"CHAP. L",228,1419,9818,2,"ae70580a80ea"],
+["chapter2",1,"CHAP. 11.",1422,2721,10772,2,"0c0e7b890261"],
+["chapter3",1,"CHAP. III.",2724,4404,14001,0,"12f34a70de36"],
+["chapter4",1,"CHAP. IV.",4407,5550,9759,0,"b71436384677"],
+["chapter5",1,"C H A P. V. / Is j4nnlhllation the Punifnment of the c\\amned\\",5552,6377,6903,0,"29f9cde23c02"],
+["chapter6",1,"CHAP. VI. / The Juflict of endlefs Punifhment confifling in Mifery,",6380,7031,5602,0,"8289856f35bd"],
+["chapter7",1,"C H A P. VII.",7034,7166,1154,0,"25a179e77067"],
+["chapter8",1,"CHAP. VIII.",7169,8589,11738,0,"8dd6d0137513"],
+["chapter9",1,"CHAP. IX.",8592,9754,8656,0,"af83429a8ef8"],
+["chapter10",1,"C H A P. X.",9757,11001,10104,0,"983671093bdb"],
+["chapter11",1,"C H A P. Xi.",11004,11789,6642,0,"e59b88a477c6"],
+["chapter12",1,"CHAP. XII.",11792,13134,10919,0,"9d8eb60c2dc5"],
+["chapter13",1,"CHAP. Xlil.",13137,13462,2720,0,"a93860a17890"],
+["chapter14",1,"CHAP. XIV.",13465,15401,15669,0,"4ae6b9c5fe3c"],
+["chapter16",1,"CHAP. XVI.",15404,16227,6920,0,"77994dc65e8e"],
+["appendix",1,"APPENDIX;",16230,19358,11092,1,"82502ccde740"],
+["errata",1,"ERRATA.",19361,19541,531,1,"1f010490e193"]
+]}

@@ -1,0 +1,496 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars1-lat-reifferscheid-wissowa-c/the-shows-de-spectaculis",
+ "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt",
+ "title": "The Shows (Tertullian, De Spectaculis)",
+ "row_ids": [
+  "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20--the-shows-de-spectaculis"
+ ],
+ "work_lines": [
+  565,
+  2149
+ ],
+ "in_brief": "A Latin treatise by Tertullian arguing that Christians must stay away from circus, theatre, athletic contests and arena. He ties the shows to idolatry, stirred passions, indecency and cruelty, answers Christians who saw no biblical ban, and ends with the coming judgement as a greater spectacle.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this as Tertullian's. Another treatise in the volume, On Idolatry, speaks of having already filled a volume of its own on spectacles and such pleasures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 611,
+     "words": "Quinti Septimi Florentis Tertulliani"
+    },
+    {
+     "line": 2931,
+     "words": "culis autem et uoluptatibus eiusmodi suum iam uolumen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "On Idolatry, chapter 13, speaks of a volume on spectacles as already filled, which points to On the Shows coming first. One Ante-Nicene editor's note nevertheless says it came after.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2931,
+     "words": "culis autem et uoluptatibus eiusmodi suum iam uolumen"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 4989,
+     "words": "<i>De Spectaculis</i> was written after this treatise"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "In On the Chaplet, chapter 6, he says he also dealt with this matter in Greek, for the sake of Christians fond of the shows.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+     "line": 42236,
+     "words": "Sed et huic materiae propter"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 7990,
+     "words": "for the sake of our own play-lovers, sufficiently dealt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "An editor's note in the Ante-Nicene Fathers translation reports that Neander dated the treatise about 197, and that Kaye and Allix held it was written at Carthage.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 6536,
+     "words": "dates this treatise <i>circa</i>"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 6537,
+     "words": "it was written at Carthage is the conviction of Kaye"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Old scholars disagreed about whether Tertullian had joined the New Prophecy (Montanism) when he wrote it: Neander placed it before, Kaye probably after.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 6526,
+     "words": "It is the opinion"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 6529,
+     "words": "concerning the military life, which savour of Montanism"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1143,
+     "words": "III. <i>Montanist</i> (probably)."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It addresses God's servants: both those about to approach God, apparently candidates for baptism, and those who have already testified and confessed that they have done so.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 569,
+     "words": "uoluptates adimat, dei s,erui, cognos,cite,"
+    },
+    {
+     "line": 570,
+     "words": "ad deum acceditis, recognoscite, qui iam, accessisse uos"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 6546,
+     "words": "Catechumens, called elsewhere Novitioli"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Some Christians wanted a text of Scripture before giving up the shows, since no passage forbids them by name. Pagans too argued that such pleasures do not offend God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 746,
+     "words": "quorundam eni^n,"
+    },
+    {
+     "line": 749,
+     "words": "spectaculorum de scripturis auctoritatem exposcit"
+    },
+    {
+     "line": 575,
+     "words": "qui, in ista causa aduersus nos ita argu,mentari"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is an argued moral treatise: it takes the origins, titles, equipment, places and skills of the shows in turn to show idolatry, then argues further from passion, indecency and cruelty.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1344,
+     "words": "13. Satis, opinor, impleuimus ordinem, quot et quibus modis"
+    },
+    {
+     "line": 1397,
+     "words": "scripta sit. quasi parum etiam de spectaculis pronuntietur,"
+    },
+    {
+     "line": 1442,
+     "words": "omne enim spectaculum sine concussione spiritus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It is one side of a live argument among Christians: Tertullian quotes the case for attending, such as that God himself watches from heaven and is not defiled, and rejects it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1671,
+     "words": "dei. nouam proxime defensionem"
+    },
+    {
+     "line": 1673,
+     "words": "caelo spectat nec contaminatur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For the origins of the games he relies on pagan writers, naming among others Timaeus, Varro and Suetonius, since many of his own people know little of the matter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 865,
+     "words": "de instrumentis ethnicalium litterarum, extapt auctores multi,"
+    },
+    {
+     "line": 868,
+     "words": "Timaeus refert duce Tyrreno"
+    },
+    {
+     "line": 920,
+     "words": "positum est apud Suetonium Tranquillum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "This text is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 567,
+     "words": "1. Qui status fidei, quae ratio ueritatis,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The Latin is Reifferscheid and Wissowa's critical edition (Vienna corpus, volume 20, 1890). Hartel and Wissowa saw the volume through to print after Reifferscheid's early death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "praematura morte ex semiperfecto opere auocaretur, reliquit"
+    },
+    {
+     "line": 1,
+     "words": "vol. XX: Q. Sept. Florent. Tertulliani Opera"
+    },
+    {
+     "line": 483,
+     "words": "Guilelmus Hartel et Georgius Wissowa"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors list three witnesses for this work: a ninth-century Paris manuscript (the Agobardinus), Gagny's printed edition of 1545, and readings from John Clement's manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 541,
+     "words": "I. De spectaculis (ABC)"
+    },
+    {
+     "line": 489,
+     "words": "A = Parisin. 1622 saec. IX siue Agobardinus."
+    },
+    {
+     "line": 494,
+     "words": "B = editio Ioannis Gangnei Parisina"
+    },
+    {
+     "line": 498,
+     "words": "C = lectiones codicis Ioannis Clementis Angli"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held Latin is uncorrected scan text with the critical notes mixed into it and stray letters inside words. Check any quotation against the printed page or another copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "It treats circus, theatre, stadium and amphitheatre in turn, and closes by setting the Lord's coming and the last judgement before Christians as another kind of spectacle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1525,
+     "words": "17. Similiter inpudicitiam omnem amoliri iubemur"
+    },
+    {
+     "line": 1625,
+     "words": "19. Exspectabimus nunc ut et amphitheatri repudium"
+    },
+    {
+     "line": 2077,
+     "words": "30. Quale autem spectaculum in proximo est aduentus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The editors bracket letters no longer readable in the Paris manuscript, and report a gap near the end, in chapter 30, where they think a mention of the amphitheatre is lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 526,
+     "words": "uncinis textui interpositis includuntur eae litterae, quae in A iam"
+    },
+    {
+     "line": 2144,
+     "words": "lacunam significaui: amphitheatri mentio deest"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Latin text, chapters 1-30, lines 565-2149, and the CSEL preface, lines 93-500; only the Ante-Nicene editor's note reports a view"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Good creation, bad use: the answer to pagan arguments",
+   "ref": "chapters 1-2",
+   "lines": [
+    565,
+    744
+   ],
+   "anchor": {
+    "line": 621,
+    "words": "omnia a deo instituta et homini attributa,"
+   },
+   "speaker": "Tertullian, first reporting the arguments he answers",
+   "questions": [
+    "C12.S1",
+    "C2.S7",
+    "C13.S1"
+   ],
+   "establishes": "Pleaders say God made everything in the shows. He replies that a hostile angel has turned God's good creation, and man himself, to wrong uses.",
+   "limit": "The pro-attendance case is reported by its opponent. The reply is his theology of creation and corruption."
+  },
+  {
+   "id": "p2",
+   "label": "No text forbids it? Psalm 1 and baptism",
+   "ref": "chapters 3-4",
+   "lines": [
+    745,
+    861
+   ],
+   "anchor": {
+    "line": 842,
+    "words": "cum aquam inLgressij"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S1",
+    "C5.S2b",
+    "C7.S1"
+   ],
+   "establishes": "He applies Psalm 1 to the shows, then argues that renouncing the devil, his pomp and his angels at baptism covers them too, if they can be shown to rest on idolatry.",
+   "limit": "His reading of the psalm and of the baptismal words, against fellow Christians who wanted a plainer command. The proof about idolatry comes in the chapters that follow."
+  },
+  {
+   "id": "p3",
+   "label": "Temples and public places are not in themselves defiling",
+   "ref": "chapter 8",
+   "lines": [
+    1024,
+    1097
+   ],
+   "anchor": {
+    "line": 1091,
+    "words": "modum circum uel theatrum spectator."
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He says streets, markets, baths and even homes are not free of idols, yet a believer may enter a temple for an honest reason unconnected with its worship; what is done there defiles.",
+   "limit": "His own rule of practice. It does not show how other Christians acted, and the chapter is mainly about idols in the circus."
+  },
+  {
+   "id": "p4",
+   "label": "The shows stir up frenzy and passion",
+   "ref": "chapters 15-16",
+   "lines": [
+    1405,
+    1524
+   ],
+   "anchor": {
+    "line": 1442,
+    "words": "omne enim spectaculum sine concussione spiritus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "He says every show shakes the spirit with rivalry, anger and grief, and describes the circus crowd arriving already frantic and stirred up over its bets.",
+   "limit": "A hostile description of spectators, useful for what went on at the circus but written to condemn it."
+  },
+  {
+   "id": "p5",
+   "label": "Watching people die in the amphitheatre",
+   "ref": "chapter 19",
+   "lines": [
+    1625,
+    1664
+   ],
+   "anchor": {
+    "line": 1629,
+    "words": "bonum est cum puniuntur nocentes,"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C9.S4",
+    "C12.S1"
+   ],
+   "establishes": "He calls it good that the guilty are punished, yet says the innocent should not enjoy it, warns that innocent people are condemned too, and deplores gladiators sold for public pleasure.",
+   "limit": "One Christian writer's argument about watching executions and fights. It is not a general teaching on whether courts may impose death."
+  },
+  {
+   "id": "p6",
+   "label": "Refusing the shows marks a Christian; a demon from the theatre",
+   "ref": "chapters 24-26",
+   "lines": [
+    1853,
+    1961
+   ],
+   "anchor": {
+    "line": 1915,
+    "words": "quae theatrum adiit tet injde cum daemonio rediit,"
+   },
+   "speaker": "Tertullian, who also reports a demon's reply during an exorcism",
+   "questions": [
+    "C13.S2",
+    "C12.S1"
+   ],
+   "establishes": "He says pagans recognise a new Christian chiefly by refusal of the shows, asks how one who said Amen can cheer a gladiator, and tells of a woman who came home from the theatre possessed.",
+   "limit": "Argument and cautionary stories told by the author to support his case; he calls the Lord to witness the possession. No one else's account is given."
+  },
+  {
+   "id": "p7",
+   "label": "The joys Christians have instead",
+   "ref": "chapter 29",
+   "lines": [
+    2024,
+    2076
+   ],
+   "anchor": {
+    "line": 2027,
+    "words": "dei patris et domini reconciliatio,"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "He names reconciliation with God, truth, pardon, freedom, a clear conscience and no fear of death as greater pleasures, along with driving out demons, working cures and seeking revelations.",
+   "limit": "An exhortation about what should delight a believer; it does not report how believers actually felt."
+  },
+  {
+   "id": "p8",
+   "label": "The last judgement as the coming spectacle",
+   "ref": "chapter 30",
+   "lines": [
+    2077,
+    2149
+   ],
+   "anchor": {
+    "line": 2077,
+    "words": "30. Quale autem spectaculum in proximo est aduentus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S1",
+    "C11.S1"
+   ],
+   "establishes": "He expects the Lord soon and imagines rejoicing to see kings in darkness and persecutors, philosophers and performers in fire. He would rather gaze on, and taunt, those who raged against the Lord.",
+   "limit": "Heated rhetoric closing one treatise. The taunts echo gospel scenes of Jesus's opponents, so read them with care on the Jews. It shows how he pictured judgement, not a settled church teaching."
+  }
+ ]
+}

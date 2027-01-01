@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "claret-apuntes-regimen-de-la-diocesis-santiago-de/claret-apuntes-para-el-regimen-de-la-diocesis-1863",
+ "file": "claret_apuntes-regimen-de-la-diocesis-santiago-de-cuba-spa_1863.txt",
+ "title": "Claret, notes for governing his diocese (Apuntes), with bishops' replies",
+ "row_ids": [
+  "claret_apuntes-regimen-de-la-diocesis-santiago-de-cuba-spa_1863--claret-apuntes-para-el-regimen-de-la-diocesis-1863"
+ ],
+ "work_lines": [
+  13,
+  11100
+ ],
+ "in_brief": "Antonio Maria Claret wrote these notes on how a bishop should govern, pray and oversee clergy and people while archbishop of Santiago de Cuba. This reprint adds footnotes; the volume also holds other bishops' replies, a life of Pedro de Castro and an account of El Escorial.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Claret says he wrote these Apuntes, notes drawn from Scripture, the Fathers, Doctors of the Church and his own experience, for his own use and for governing his diocese.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4814,
+     "words": "Muy Señor mío y apreciable hermano: Para mi uso, y para"
+    },
+    {
+     "line": 4815,
+     "words": "escribí unos Apuntes de autoridades"
+    },
+    {
+     "line": 125,
+     "words": "EL ARZOBISPO DE SANTIAGO DE CUBA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "His prologue says the Queen called him from Cuba to be her confessor. On the way the bishop of Cadiz read the notes and praised them, and that praise led to their printing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "Hallándome ocupado en mi diócesis de Santiago de"
+    },
+    {
+     "line": 190,
+     "words": "«lie leido y releido, y vuelto á leer, los preciosos"
+    },
+    {
+     "line": 212,
+     "words": "tud de estas palabras de tan insigne Prelado, y de"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "He says he sent a copy to all the prelates on 19 October 1857, asking their opinion, and that the replies are given in the Appendix.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "A los 19 del mes de octubre del mismo año de"
+    },
+    {
+     "line": 218,
+     "words": "1857 pasé un ejemplar á todos los Prelados pidiendo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The prologue calls this a reprint in few copies, with footnotes added, because the first copies had run out and newly made bishops wanted them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 221,
+     "words": "Mas como se tiraron pocos"
+    },
+    {
+     "line": 227,
+     "words": "Además debo advertir que en esta reimpresión he"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The notes existed by mid-1857, when the bishop of Cadiz read them, and Claret sent out copies that October.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "su satisfacción, y á 8 de junio me escribió en estos"
+    },
+    {
+     "line": 218,
+     "words": "1857 pasé un ejemplar á todos los Prelados pidiendo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a plan in numbered points: beliefs about Christ and the Church, the Pope, councils, a bishop's duties to God, people and himself, officials, priests and the seminary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10836,
+     "words": "Apuntes de «n plan para eontervar la tummura de la"
+    },
+    {
+     "line": 10874,
+     "words": "Sección tercera. ^Los religiosos"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The notes guide a bishop's government of his diocese. Claret sent them to the archbishops and bishops of Spain, and reprinted them for bishops newly appointed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4805,
+     "words": "que eontioie la earta que he dirigido á todos los"
+    },
+    {
+     "line": 222,
+     "words": "plares se agolaron ya; y como los Señores que entran"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as a Roman Catholic who holds that the Church is Christ's only true spouse, and that those who leave faith in and obedience to the Pope are no longer Catholics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "2/ Creer que la Iglesia católica, apostólica,"
+    },
+    {
+     "line": 503,
+     "words": "piedra que es el Papa; pues que si de esta fé y"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He names heretics, schismatics, Protestants and Jansenists as enemies of the Pope, counts some philosophers, writers and jurists as worse enemies within, and fears bad clergy may prove the worst.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 783,
+     "words": "Papa los herejes, los cismáticos, los proieslaotes"
+    },
+    {
+     "line": 792,
+     "words": "Hay también enemigos internos, que se"
+    },
+    {
+     "line": 855,
+     "words": "Los peores enemigos que quizá tendrá"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Spanish, with some Latin quotations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "Hallándome ocupado en mi diócesis de Santiago de"
+    },
+    {
+     "line": 497,
+     "words": "wdificabo Ecclesiam meam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The first appendix gives the replies he received, see by see. Under Santiago de Cuba, Havana had so far said nothing against the notes, and the bishop-elect of Puerto Rico praised them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5720,
+     "words": "HABANA. El limo. Sr. Obispo de la Habana nada ha dicho"
+    },
+    {
+     "line": 5723,
+     "words": "PUERTO RICO. El Umo. Sr. Obispo electo de Puerto"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The volume also holds a life of Don Pedro de Castro, offered as an embodiment of the notes, and a description of El Escorial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5778,
+     "words": "que contiene la personificación de los Apuntes en"
+    },
+    {
+     "line": 7656,
+     "words": "APÉNDICE III,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The scan text is uncorrected, and letters and numbers are often garbled. The covering letter's year reads 1897 where the prologue gives 1857, so check the page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 4834,
+     "words": "Madrid 19 de oetubre de 1897."
+    },
+    {
+     "line": 218,
+     "words": "1857 pasé un ejemplar á todos los Prelados pidiendo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The held printing belongs to 1865: its title page reads 1865 and the text calls 1865 the present year. Our file header's 1863 does not fit.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "número 8. 1865."
+    },
+    {
+     "line": 10560,
+     "words": "En el curso del presente año de 1865, son 60 los discípulos"
+    },
+    {
+     "line": 4,
+     "words": "1863 (host date; the year is not legible"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He says provincial councils should meet every three years, laments that they do not, and wants clergy to appeal against their bishop to the metropolitan, never to civil courts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1312,
+     "words": "por el sagrado Concilio de Trente que cada tres"
+    },
+    {
+     "line": 1318,
+     "words": "¿por qué no los hay? ¿Quién tiene la culpa?"
+    },
+    {
+     "line": 1545,
+     "words": "Prelado, que acuda al metropolitano, pero no ala"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Claret signs a certificate in the volume as former archbishop of Santiago de Cuba, now archbishop of Trajanopolis and the Queen's confessor, vouching for his copies of two letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7625,
+     "words": "Ariobispo dimistonarío"
+    },
+    {
+     "line": 7626,
+     "words": "de Santiago de Cuba, y actualmenle Arzobispo de"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages and prologue, lines 13-232, for where the notes were first written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the notes came to be printed",
+   "ref": "Prologue",
+   "lines": [
+    160,
+    232
+   ],
+   "anchor": {
+    "line": 172,
+    "words": "Hallándome ocupado en mi diócesis de Santiago de"
+   },
+   "speaker": "Claret",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Gives Claret's own account of leaving Cuba, the Cadiz bishop's praise, the circulation to prelates in 1857 and the reprint with added notes.",
+   "limit": "His own account of the book's reception."
+  },
+  {
+   "id": "p2",
+   "label": "Peter, the Pope and the witnesses he cites",
+   "ref": "Jesus's kingdom, point 3; Obediencia al Papa",
+   "lines": [
+    494,
+    766
+   ],
+   "anchor": {
+    "line": 494,
+    "words": "Jesucristo prometió que edificarla sn"
+   },
+   "speaker": "Claret",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Claret reads \"on this rock\" as a promise to Peter and his successors, makes obedience to the Pope the mark of the true Church, and lists councils and early writers for Rome's authority.",
+   "limit": "One Catholic archbishop's argument. The selection and wording of the authorities are his; check the quotations against their sources before use."
+  },
+  {
+   "id": "p3",
+   "label": "Councils and what a bishop must do",
+   "ref": "Concilios; Que son los Obispos",
+   "lines": [
+    1197,
+    1745
+   ],
+   "anchor": {
+    "line": 1363,
+    "words": "1/ Los Obispos soD ios sucesores de los"
+   },
+   "speaker": "Claret",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Calls for diocesan councils every year and provincial ones every three; lists what bishops must do: prayer, teaching, a seminary, missioners, a house for erring priests, and no clergy appeals to civil courts.",
+   "limit": "A rule for what should happen, not a report that it did; he himself complains that provincial councils are not being held."
+  },
+  {
+   "id": "p4",
+   "label": "Seminary, clergy and the choice of ordinands",
+   "ref": "Obligaciones del Obispo: Eclesiasticos",
+   "lines": [
+    2082,
+    2401
+   ],
+   "anchor": {
+    "line": 2104,
+    "words": "1.* Tener un Seminario bien arreglado, según"
+   },
+   "speaker": "Claret",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Shows how he would have bishops screen candidates, keep a private record of every priest and deal with bad ones; a footnote tells of one ordination he regrets.",
+   "limit": "One bishop's policy and experience. He assumes that a bad cleric who denies a charge is lying, so the accused are heard only through him.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Care of the people: the poor, the sick, schools",
+   "ref": "Seglares; Religiosas",
+   "lines": [
+    2503,
+    2632
+   ],
+   "anchor": {
+    "line": 2586,
+    "words": "guiente: 1/ Visitar y socorrer á los pobres"
+   },
+   "speaker": "Claret",
+   "questions": [
+    "C10.S4",
+    "C8.S7"
+   ],
+   "establishes": "Asks a bishop to found girls' schools, bring in Sisters to nurse the sick, help the poor, prisoners, orphans, widows and pilgrims, and burn bad books while supplying good ones.",
+   "limit": "Duties set for a prelate; not a report of what was done in Cuba."
+  },
+  {
+   "id": "p6",
+   "label": "The pastoral visitation",
+   "ref": "La santa pastoral visita",
+   "lines": [
+    2708,
+    2936
+   ],
+   "anchor": {
+    "line": 2764,
+    "words": "tará reservadamente al Prelado una lisia üe todos"
+   },
+   "speaker": "Claret",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Prescribes what happens before, during and after a visit: a confidential list of parishioners causing scandal, preaching and confirmation, refusal of gifts, close inspection of the parish priest, and secret informants afterwards.",
+   "limit": "An ideal of episcopal discipline, written by a bishop for bishops; it is not a record of any one visit."
+  },
+  {
+   "id": "p7",
+   "label": "Cuba, Havana and Puerto Rico in the replies",
+   "ref": "Appendix I",
+   "lines": [
+    5709,
+    5762
+   ],
+   "anchor": {
+    "line": 5723,
+    "words": "PUERTO RICO. El Umo. Sr. Obispo electo de Puerto"
+   },
+   "speaker": "Claret, reporting replies and quoting the bishop-elect of Puerto Rico",
+   "questions": [],
+   "establishes": "Records that Havana had so far said nothing against the notes, and quotes the bishop-elect of Puerto Rico, who would reread them monthly and print the seminary section for his students.",
+   "limit": "A courteous reply from one recipient, printed by the author."
+  }
+ ]
+}

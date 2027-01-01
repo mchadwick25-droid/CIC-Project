@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "catholic-sabha-v2-nos5-6-mal-1922/catholic-sabha-volume-2-numbers-5-and-6-1922",
+ "file": "catholic-sabha_v2-nos5-6-mal_1922.txt",
+ "title": "Catholic Sabha, volume 2, numbers 5 and 6 (a Malayalam church monthly, 1922)",
+ "row_ids": [
+  "catholic-sabha_v2-nos5-6-mal_1922--catholic-sabha-volume-2-numbers-5-and-6-1922"
+ ],
+ "work_lines": [
+  13,
+  4103
+ ],
+ "in_brief": "A double issue of a Malayalam church monthly from 1922. Its pieces cover Clement of Rome, canon law, gospel work in India, vocation and the young, and answer Roman Catholic writers on Rome's authority. The scan is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The opening leaf names an editorial committee for a monthly concerned with a Syrian church. The committee's names are badly damaged in the scan.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "സിറിയ സിസഭയുടെ"
+    },
+    {
+     "line": 29,
+     "words": "പത്രാശിപക: മ്മുദ്ടി"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The calendar leaf is headed Chingam, August and September. The Library's header, from the page image, gives 1922 and Malayalam year 1098; the scan text garbles the year.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "_ചിങ്ങ1008. ഓഗസ്റ്റ്‌"
+    },
+    {
+     "line": 4,
+     "words": "after the cover prints \"1922\""
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a church magazine carrying separate pieces: on Clement, canon law, gospel work in India, Rome's primacy, questions and answers, vocation and youth training.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "നിയമവിഭാഗ ക്കാം"
+    },
+    {
+     "line": 90,
+     "words": "ദൈവവിളി. ്ു ൨൧൩."
+    },
+    {
+     "line": 92,
+     "words": "അഭ്യസനം ക ൨൨൨."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "It is written in Malayalam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3886,
+     "words": "നമ്മുടെ യെൌവ നക്കാരുടെ അഭ്യസനം"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writers speak for the Syrian side against Roman claims: an article denies that Rome's precedence gave the pope lordship over other patriarchs or the whole church.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2610,
+     "words": "ത്രിയക്കീസന്മാരുടെ മേലൊ, പൊതുസഭയുടെ"
+    },
+    {
+     "line": 2611,
+     "words": "സവ്വാധിപത്യമൊ ഉണ്ടായിരുന്നുയെന്നു"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The Rome article answers a Father Romeos, C.D. He had attacked, in several numbers of the Nasrani Deepika, Catholic Sabha's earlier criticism of articles defending the pope's infallibility.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2242,
+     "words": "“മാര്‍പ്പംപ്പ്ായുടെ അപ്രമാദിത്വം"
+    },
+    {
+     "line": 2245,
+     "words": "റോമ്മെവൂസ. സി. ഡി."
+    },
+    {
+     "line": 2246,
+     "words": "നസ്രാണി ദിപികയുടെ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "A questions and answers piece replies to questions put by a paper called Kammela Kusumam, over whether Malankara Syrians had belonged to the Roman church.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2658,
+     "words": "കസൂമാധിപന്മാരെയും"
+    },
+    {
+     "line": 2694,
+     "words": "വശ്യം കമ്മേലകുസമം പൂറപ്പെട്ടിരിക്കുന്നതുു്‌"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Another piece replies to the Katholika Doothan, which had argued for Peter's authority from the Acts of the Apostles.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3002,
+     "words": "കാതോലിക്കു ദൂതയമെറ തെറവിദ്ധാരണ"
+    },
+    {
+     "line": 3017,
+     "words": "ധാനാധികാരം സികരിച്ച വിധം"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Its readers are addressed as members of one community: the closing article speaks of our young people, our parents and our church.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3886,
+     "words": "നമ്മുടെ യെൌവ നക്കാരുടെ അഭ്യസനം"
+    },
+    {
+     "line": 4079,
+     "words": "നമ്മുടെ മാതാപിതാക്കന്മാരും സഭയും"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is one double issue, numbered five and six of volume two by the host record, as uncorrected scan text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "volume 2, numbers 5 and 6"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is badly damaged in places. Use it to locate matter, not to quote; any English here is our own reading of imperfect text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16,
+     "words": "കാട താല്‌ റ്്ഭ"
+    },
+    {
+     "line": 29,
+     "words": "വ ം  പത്രാശിപക"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Several pieces are polemical. Their readings of councils, Acts and Syrian history are the writers' arguments, made against named Roman Catholic opponents.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3012,
+     "words": "ഒരു മവപടി ചുരുക്കി പറയേണ്ടതു"
+    },
+    {
+     "line": 2277,
+     "words": "ഫ്‌ ദര്‍ റോമ്മെവുസ്‌ വാദിക്കുന്നു"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "\"Catholic\" here need not mean Roman Catholic. The closing article explains the Catholic Church as the church of Christ throughout the world.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3931,
+     "words": "കാതോലിക്ക സഭ"
+    },
+    {
+     "line": 3932,
+     "words": "ലാകമെങ്ങുമുള്ള ക്രിസ്ത സഭയെ"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "A questioner's letter from Trivandrum, printed in the issue, takes the magazine to be run to uphold the true principles of the Jacobite church.",
+   "basis": "text",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3390,
+     "words": "തിരുവനന്തപ്ും"
+    },
+    {
+     "line": 3405,
+     "words": "ബായ സഭയുടെ സാക്ഷാലുമള തത്വങ്ങളെ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "opening leaves, lines 13-135, and the closing lines of the issue"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "the file header and the opening leaves, lines 1-135"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Clement's letter and Rome",
+   "ref": "article on Clement's teaching about the church, opening",
+   "lines": [
+    161,
+    221
+   ],
+   "anchor": {
+    "line": 183,
+    "words": "അതു നവിനറോമ്മാസഭ"
+   },
+   "speaker": "the magazine's writer",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The writer dates Clement's letter to Corinth to 96 and denies that its tone of authority teaches the universal papal power later read into it.",
+   "limit": "A 1922 reading aimed at Roman claims, not Clement's own words; scan damaged. The same article goes on to treat Clement as bishop of Rome."
+  },
+  {
+   "id": "p2",
+   "label": "Rome's precedence and the council canons",
+   "ref": "article answering Father Romeos, the canons of Nicaea, Constantinople and Chalcedon",
+   "lines": [
+    2543,
+    2644
+   ],
+   "anchor": {
+    "line": 2552,
+    "words": "നിഖ്ലാ, കുസ്തൂന്തീനൊല്പ്പോലിസ്‌"
+   },
+   "speaker": "the magazine's writer",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Argues from canons of three councils that precedence followed a city's standing in the empire and was one of honour, not of rule.",
+   "limit": "One side's argument in a controversy; it grants that the pope objected to Chalcedon's canon. Its Malayalam quotations of the canons have not been checked against the councils' texts."
+  },
+  {
+   "id": "p3",
+   "label": "Questions on Malankara and Rome",
+   "ref": "questions and answers, opening",
+   "lines": [
+    2647,
+    2798
+   ],
+   "anchor": {
+    "line": 2703,
+    "words": "കര സുൂറിയാനിക്കാർ റോമ്മാസഭയി"
+   },
+   "speaker": "the magazine's writer, replying to questions put by the paper Kammela Kusumam",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Answers that the Mar Yohannan who signed as bishop of Persia and India was not under the pope, and that another Mar Yohannan's reported visit to Rome would not make the Malankara Syrians Roman.",
+   "limit": "Historical claims made to win a dispute; the writer says some records needed to test one point were not to hand. Numbers and names are damaged."
+  },
+  {
+   "id": "p4",
+   "label": "Peter's place among the apostles",
+   "ref": "reply to the Katholika Doothan, first part",
+   "lines": [
+    3002,
+    3088
+   ],
+   "anchor": {
+    "line": 3057,
+    "words": "അദ്ദേഹം സന്നഫദോസിലെ അംഗം"
+   },
+   "speaker": "the magazine's writer",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "From Acts, argues that Peter was sent by the church, answered to it, and spoke at the Jerusalem council as one member while James gave the ruling.",
+   "limit": "A Syrian writer's reading of Acts against a Roman Catholic one, known here only through this reply. He grants that Peter took the lead in the early chapters."
+  },
+  {
+   "id": "p5",
+   "label": "Training the young",
+   "ref": "closing article on the education of young people",
+   "lines": [
+    3886,
+    4101
+   ],
+   "anchor": {
+    "line": 3890,
+    "words": "യെരവ്വനക്കാരില്‍ ആശ്രയിച്ചിരിക്കുന്നു"
+   },
+   "speaker": "a writer signing as a well-wisher",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Says a church's future rests on its young people and asks parents and church to teach inherited Eastern customs against copying Western ways.",
+   "limit": "One writer's exhortation in 1922; it shows a worry and a wish, not how children were in fact raised."
+  },
+  {
+   "id": "p6",
+   "label": "What the rock is, and who inherits from Peter",
+   "ref": "reply to the Katholika Doothan, later part",
+   "lines": [
+    3122,
+    3262
+   ],
+   "anchor": {
+    "line": 3144,
+    "words": "പത്രോസാകുന്ന പറേ എന്നു"
+   },
+   "speaker": "the magazine's writer",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Argues that the rock is the faith Peter confessed, not his person, and that all bishops share equally in what the apostles handed on; neither Rome's pope nor Antioch's patriarch holds it alone.",
+   "limit": "One Syrian writer's case in a controversy. That most early fathers read the rock this way is his claim, not tested here."
+  },
+  {
+   "id": "p7",
+   "label": "Gospel work in India, the Eastern way",
+   "ref": "article on gospel work in India, closing",
+   "lines": [
+    2156,
+    2235
+   ],
+   "anchor": {
+    "line": 2232,
+    "words": "തിയല്ലാ, പൌരസ്‌ത്യ സമ്വ്ൃദായമാണു്‌"
+   },
+   "speaker": "the magazine's writer",
+   "questions": [],
+   "establishes": "Says Western methods do not suit Eastern ideals, asks what the Syrians have done to spread the gospel in twenty centuries in India, and calls for work begun on an Eastern pattern.",
+   "limit": "One writer's appeal. He says he does not attack the Western missionaries' good work, and the population figures are his. The scan is damaged.",
+   "read_with": "lines 1936-2155, a long extract from an Indian Christian's speech in New York, which is not the writer's own words."
+  }
+ ]
+}

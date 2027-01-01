@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "gedeon-kanonikai-diataxeis-v1-grc-1888/patriarchal-acts-after-1821-gedeon-kanonikai-diataxeis-i",
+ "file": "gedeon_kanonikai-diataxeis-v1-grc_1888.txt",
+ "title": "Acts of the patriarchs of Constantinople after 1821, in Gedeon's Kanonikai diataxeis, volume 1",
+ "row_ids": [
+  "gedeon_kanonikai-diataxeis-v1-grc_1888--patriarchal-acts-after-1821-gedeon-kanonikai-diataxeis-i"
+ ],
+ "work_lines": [
+  36,
+  17046
+ ],
+ "in_brief": "Gedeon's 1888 collection of patriarchal rulings runs back to Gregory the Theologian. Its acts after 1821 deal mostly with dowries and marriage, and its index notes quote later letters on fasting, betrothal, marriage and burial. The held scan is uncorrected Greek with many garbled letters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The documents are rulings and letters of patriarchs of Constantinople, many issued with their synod. Manouil Gedeon collected them and signs the prologue.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "του παναγιωτάτου ημών πατρός"
+    },
+    {
+     "line": 117,
+     "words": "^.  ^.  Γεδεων."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Gedeon calls it a collection of canonical ordinances, letters, decrees and answers to questions by patriarchs from Gregory the Theologian to Dionysius of Adrianople, set out in time order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "των κανονικών οιατάξεων"
+    },
+    {
+     "line": 89,
+     "words": "προβαίνοντες κατά"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Gedeon thinks the book useful to all Orthodox and to every lover of history, for practical use and for studying church law and social conditions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "Οτι πάσι τοις όρθοδόξοις"
+    },
+    {
+     "line": 99,
+     "words": "πλην της πρακτικής αυτής ωφελείας"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The selection has limits. Gedeon omits papers on parish rights, monastery boundaries and rules, and condemnations of false teaching, and acts already printed in volume 5 of the Syntagma of Rhalles and Potles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "ουδέν εγγραφον"
+    },
+    {
+     "line": 103,
+     "words": "έξηρέθησαν δ'άπό τοΟ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Dated acts after 1821 found in this volume include marriage and dowry acts of October and December 1827, January 1836, December 1835 and February 1839.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12701,
+     "words": "χιλιοστφ όκτακοσιοστφ είκοστω έβδόμω"
+    },
+    {
+     "line": 12782,
+     "words": "Έν μηνί Δεκεμβ"
+    },
+    {
+     "line": 13026,
+     "words": "όκτακοσιοστω τριακοστω εκτφ"
+    },
+    {
+     "line": 14383,
+     "words": "Δεκεμβρίου λα"
+    },
+    {
+     "line": 14763,
+     "words": "Φεβρουαρίου ι"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The index notes also quote patriarchal letters: on fasting in the cholera of 1865, on betrothals and on marriages after seduction (both 1868), on burial (1869), and on betrothal and marriage (1887).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16454,
+     "words": "επέτρεψε κατάλυσιν της νηστείας του αύγούστου"
+    },
+    {
+     "line": 15482,
+     "words": "20 Οκτωβρίου 1869"
+    },
+    {
+     "line": 16289,
+     "words": "Εν μηνι νοεμβρ"
+    },
+    {
+     "line": 16160,
+     "words": "αύτής. ^ αωςη '. Ιουλίου ιβ'.»"
+    },
+    {
+     "line": 16328,
+     "words": "πορνείας συνοικέσια"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Gedeon notes at the end of each document where he drew it from. Gregory's 1835 marriage letter, for one, was copied from a Patriarchate register.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "έν τψ τέλει εκάστης διατάξεως"
+    },
+    {
+     "line": 14386,
+     "words": "18 κώδηκος του Οικουα"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is volume 1, printed in Constantinople at the Patriarchal Press in 1888. A second volume was to follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1888"
+    },
+    {
+     "line": 3,
+     "words": "ek tou Patriarchikou Typographeiou"
+    },
+    {
+     "line": 16562,
+     "words": "μεν εν τω Β' Τόμω"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The acts are in Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14338,
+     "words": "προς σύναψαν νομίμου"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The 1827 dowry act was issued after lay leaders and the heads of guilds in the capital petitioned the church to end ruinous dowry customs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12427,
+     "words": "προσέφερον ήμΓν κοινήν"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "These are the patriarchate's own official acts. Where they describe what lay people did or wanted, it is mostly the church authority reporting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12427,
+     "words": "προσέφερον ήμΓν κοινήν"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Gedeon adds Patriarch Germanos IV's letter lifting curses and penalties incurred under the dowry rules of Agathangelos and Samuel, to complete the record.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13047,
+     "words": "Ει; συαπλήρωσιν εκοιοόααεν"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is uncorrected machine reading, with many letters garbled and accents unreliable. Check names, numbers and dates against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13202,
+     "words": "ευλογία ει/^ μετά πάντων"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The thirteen dowry articles of 1827 were drawn up by ten arbiters chosen from the community's leading laymen and guilds, then confirmed by the patriarch and synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12460,
+     "words": "τες εξ αυτών δέκα διαιτηταΐ"
+    },
+    {
+     "line": 12488,
+     "words": "και τη κοινή του γένους συναινέσει"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Germanos IV says the penalties attached to the 1827 dowry rules failed: people went on giving dowries as before, and most, or rather all, had fallen under the curses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13133,
+     "words": "χοινοβλαβή της προικοοοσίας"
+    },
+    {
+     "line": 13141,
+     "words": "και έκτοτε άχρι τούδε οί πλείους"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The printed text is not always complete. In the 1827 dowry act Gedeon leaves out further curses on offenders and says so in a bracketed note.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12667,
+     "words": "πλέον αί συνήθεις"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ruinous dowry payments and a lay petition",
+   "ref": "Document 109 (Agathangelos, 1827), opening",
+   "lines": [
+    12261,
+    12460
+   ],
+   "anchor": {
+    "line": 12261,
+    "words": "ΑΓΑΘΑΓΓΕΑΟΥ ΤΟΥ ΑΠΟ ΧΑ"
+   },
+   "speaker": "Patriarch Agathangelos",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Describes how large payments to grooms had become a debt demanded even of the poor, ruined households, delayed marriages and soured married life.",
+   "limit": "A patriarch's case for reform in Constantinople's Orthodox community, in strong language. It does not measure how common each harm was."
+  },
+  {
+   "id": "p2",
+   "label": "Curses and a promised imperial decree back the dowry rules",
+   "ref": "Document 109 (Agathangelos, 1827), close",
+   "lines": [
+    12640,
+    12716
+   ],
+   "anchor": {
+    "line": 12656,
+    "words": "έπικατάρατος είη"
+   },
+   "speaker": "Patriarch Agathangelos",
+   "questions": [],
+   "establishes": "Confirms thirteen articles on dowries, curses those who break them and blesses those who keep them, and says an imperial firman will add civil punishment.",
+   "limit": "The threat and the promised firman are stated here; these lines do not show whether a firman was issued. Gedeon omits further curses. A later patriarch reports that the rules were not kept.",
+   "read_with": "Document 112, Germanos IV, lines 13059-13202"
+  },
+  {
+   "id": "p3",
+   "label": "What a patriarch may relax, and what not",
+   "ref": "Document 112, Germanos IV",
+   "lines": [
+    13059,
+    13229
+   ],
+   "anchor": {
+    "line": 13095,
+    "words": "περί τε τα δόγματα, τά μυστήρια"
+   },
+   "speaker": "Patriarch Germanos IV, with former patriarchs, the patriarch of Jerusalem and bishops",
+   "questions": [],
+   "establishes": "Germanos says dogmas, sacraments, traditions and canons cannot be altered, but that he may ease penalties. The dowry rules having proved unworkable, he frees the living and the dead from their curses.",
+   "limit": "A pastoral easing of penalties on one matter, dowries. He still praises the advice in the rules. The date line is damaged in this scan; an earlier note of Gedeon's gives 1841 (line 8553)."
+  },
+  {
+   "id": "p4",
+   "label": "Three things a lawful marriage requires",
+   "ref": "Document 114, Gregory, 31 December 1835",
+   "lines": [
+    14333,
+    14387
+   ],
+   "anchor": {
+    "line": 14345,
+    "words": "έναπαιτοΰνται τρία τινά"
+   },
+   "speaker": "Patriarch Gregory (formerly of Serres)",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Requires spouses of the same church, a priest's blessing and the bishop's permission, and declares a marriage lacking any one of them void.",
+   "limit": "An official ruling of 1835 for Orthodox people. It states the rule, not how often mixed marriages happened."
+  },
+  {
+   "id": "p5",
+   "label": "No relaxing the forbidden degrees of kinship",
+   "ref": "Document 115, Gregory, 10 February 1839",
+   "lines": [
+    14388,
+    14786
+   ],
+   "anchor": {
+    "line": 14712,
+    "words": "τον παρόντα πατριαρχικον"
+   },
+   "speaker": "Patriarch Gregory with former patriarchs, the patriarch of Jerusalem and bishops",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Restates the kinship limits for marriage, by blood, by marriage and by baptism, and says no leniency will be given. In a footnote Gedeon links it to an Ionian draft law.",
+   "limit": "An official tome. Take the exact degrees from the page images; the Ionian connection is in the editor's footnote."
+  },
+  {
+   "id": "p6",
+   "label": "Fast put off during cholera",
+   "ref": "Index note: Patriarch Sophronios, 1865",
+   "lines": [
+    16453,
+    16492
+   ],
+   "anchor": {
+    "line": 16453,
+    "words": "'Ένεκα της εν Κ]πόλει χολερικής"
+   },
+   "speaker": "Patriarch Sophronios, quoted by the editor",
+   "questions": [
+    "C7.S5",
+    "C12.S4"
+   ],
+   "establishes": "Sophronios tells Constantinople's parishes to break the coming fifteen-day August fast, on doctors' advice about cholera, and to keep it at a better time. He calls this an exception for this occasion only.",
+   "limit": "Quoted inside an index note. It is one emergency ruling, not a change to the fasting rule."
+  },
+  {
+   "id": "p7",
+   "label": "Orthodox cemeteries opened to Anglican dead",
+   "ref": "Index note: Gregory, 20 October 1869",
+   "lines": [
+    15479,
+    15520
+   ],
+   "anchor": {
+    "line": 15490,
+    "words": "άρ/ιεπισκόπου Κανταβριγίας"
+   },
+   "speaker": "Patriarch Gregory, quoted by the editor",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Anglicans lacking their own cemetery may be buried in Orthodox ones. For other non-Orthodox without clergy, Orthodox priests may accompany if relatives ask.",
+   "limit": "Quoted in an index note. Asked for by the Archbishop of Canterbury. It grants no ownership of the grave, and Orthodox priests stand aside where other clergy exist."
+  },
+  {
+   "id": "p8",
+   "label": "Betrothal needs consent, and not too young",
+   "ref": "Index note: Dionysius, November 1887",
+   "lines": [
+    16161,
+    16289
+   ],
+   "anchor": {
+    "line": 16202,
+    "words": "μετά τήν τοιαύτην όφειλετικήν έξέτασιν"
+   },
+   "speaker": "Patriarch Dionysius (of Adrianople), quoted by the editor",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He tells people to seek the consent of the couple and of their parents or guardians, to avoid betrothals at an unripe age, and to keep betrothals within two years.",
+   "limit": "An official letter complaining that earlier advice was ignored in places. It shows what was ordered, not how far people obeyed."
+  }
+ ]
+}

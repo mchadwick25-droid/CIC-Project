@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "cloud-of-unknowing-cloud-and-other-treatises-mccan/the-cloud-of-unknowing-the-epistle-of-privy-counsel-and-rela",
+ "file": "cloud-of-unknowing_cloud-and-other-treatises_mccann1924.txt",
+ "title": "The Cloud of Unknowing and other treatises, edited by Justin McCann, with Augustine Baker's commentary",
+ "row_ids": [
+  "cloud-of-unknowing_cloud-and-other-treatises_mccann1924--the-cloud-of-unknowing-the-epistle-of-privy-counsel-and-related-treatises-modern-spelling-ed-justin-mccann-wit"
+ ],
+ "work_lines": [
+  207,
+  19100
+ ],
+ "in_brief": "A 1924 volume centred on the Cloud of Unknowing, by an unnamed English writer, with the Epistle of Privy Counsel, a version of Denis, a short Trinity tract and Augustine Baker's commentary of 1629, a later Benedictine's reading. Editor and commentator disagree about the date.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints the Cloud of Unknowing, the Epistle of Privy Counsel, a short Trinity tract, a version of Denis's Hid Divinity and Augustine Baker's commentary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Five short works in modern spelling"
+    },
+    {
+     "line": 284,
+     "words": "its attendant treatises, some six in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "McCann says every attempt to identify the author has failed; he imagines, on admittedly weak grounds, a university man who became a country parish priest.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 323,
+     "words": "the problem of the authorship"
+    },
+    {
+     "line": 501,
+     "words": "The above argument is obviously weak"
+    },
+    {
+     "line": 505,
+     "words": "formed for himself. He pictures him as a"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "McCann calls the Epistle of Privy Counsel, Hid Divinity and four other named treatises undoubtedly the Cloud writer's. Underhill reports that some critics disputed the shorter works, though she thinks them his.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 290,
+     "words": "wrote. Associated with both, and"
+    },
+    {
+     "line": 423,
+     "words": "critics have even disputed the claim",
+     "file": "cloud-of-unknowing_book-of-contemplation_underhill1912.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "McCann places the Cloud somewhere about the middle of the fourteenth century.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "Cloud of Unknowing was written in"
+    },
+    {
+     "line": 211,
+     "words": "England somewhere about the middle"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Baker dated the book about 1500; McCann notes that Baker knew it only in a sixteenth-century revised text, to which that judgement refers.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14166,
+     "words": "that it was penned about the year"
+    },
+    {
+     "line": 14179,
+     "words": "Father Baker knew the Cloud only in the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "McCann reads the Cloud as addressed to one disciple of twenty-four, and thinks the Epistle was perhaps for the same person.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 558,
+     "words": "The Cloud in particular is addressed to a"
+    },
+    {
+     "line": 568,
+     "words": "The Epistle of Privy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Epistle of Privy Counsel says it speaks especially to one friend's inward disposition, not to everyone who may hear it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10245,
+     "words": "special to thyself, and not to all those that"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Baker's commentary, written in 1629, was for the English Benedictine nuns at Cambrai, whom he was directing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 705,
+     "words": "The commentary was written by Father"
+    },
+    {
+     "line": 708,
+     "words": "to the community of English Benedictine"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Baker is a later reader who treats the Cloud as for contemplatives only, normally taken up after other exercises and a divine call.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14900,
+     "words": "Our author of the Cloud doth not meddle"
+    },
+    {
+     "line": 15072,
+     "words": "by former exercises, and must await the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "McCann finds the author's mystical teacher in the writer called Dionysius, and says he made much use of an exposition by the 'Abbot of St Victor'.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 521,
+     "words": "theological basis, his special mystical teacher"
+    },
+    {
+     "line": 534,
+     "words": "made much use, as he tells us"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The treatises are in English of the Midland dialect, with some slight Northern signs; this edition modernises some words and simplifies some syntax.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 403,
+     "words": "question. The English of the author is"
+    },
+    {
+     "line": 761,
+     "words": "seemed better sometimes to replace them"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "McCann's 1924 edition works from manuscripts. He says the fifteenth-century copies of the Cloud agree closely, and that he added the Epistle's chapter headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 749,
+     "words": "that the fifteenth-century MSS. of London"
+    },
+    {
+     "line": 10303,
+     "words": "Ampleforth MS. The chapter headings of the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "McCann says the Cloud had been printed twice before, in 1871 and 1912. The Epistle, apart from some selections, and Hid Divinity are printed here for the first time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "twice already"
+    },
+    {
+     "line": 305,
+     "words": "Counsel and Dens Hid Divinity are here"
+    },
+    {
+     "line": 307,
+     "words": "selections from the former were prefixed"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Hid Divinity is not a plain translation: its prologue says it follows the Abbot of Saint Victor's sense as well as the letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12902,
+     "words": "have much followed the sentence of the"
+    },
+    {
+     "line": 532,
+     "words": "Hid Divinity is a free version of the Mystical"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "McCann says he left out much of Baker's supplementary matter, rearranged what he printed and modernised it to some extent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 735,
+     "words": "mentary for the press. A good deal of"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "McCann suggests the Epistle perhaps answered a request for further explanation of the Cloud, and that Hid Divinity was probably made to defend the Cloud's teaching. He calls the latter's occasion unknown.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 570,
+     "words": "disciple, in response to a request for the"
+    },
+    {
+     "line": 573,
+     "words": "nothing as to the occasion of Denis Hid"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where in England the treatises were written: McCann's introduction, lines 207-770"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Love for friend and foe alike",
+   "ref": "Cloud, chs. 24-25",
+   "lines": [
+    5566,
+    5748
+   ],
+   "anchor": {
+    "line": 5622,
+    "words": "alike kin unto him, and no man stranger"
+   },
+   "speaker": "The Cloud's author",
+   "questions": [],
+   "establishes": "During the contemplative work no one is loved more than another; afterwards the worker prays for foe as for friend, and special affections remain lawful.",
+   "limit": "It describes a soul fully given to this work, as the author sees it, not ordinary conduct."
+  },
+  {
+   "id": "p2",
+   "label": "The naked offering of one's being, and clever critics",
+   "ref": "Privy Counsel, prologue and ch. 1",
+   "lines": [
+    10238,
+    10485
+   ],
+   "anchor": {
+    "line": 10324,
+    "words": "I offer unto thee, without any looking"
+   },
+   "speaker": "The author to one disciple",
+   "questions": [
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "Pray without curious thought, offering God your bare being; he answers learned people who call this too subtle, saying the simplest person can do it.",
+   "limit": "Advice shaped to one reader's disposition, which the prologue says plainly. The chapter headings are McCann's."
+  },
+  {
+   "id": "p3",
+   "label": "Christ as porter and door into contemplation",
+   "ref": "Privy Counsel, ch. 9",
+   "lines": [
+    11775,
+    11944
+   ],
+   "anchor": {
+    "line": 11844,
+    "words": "For our Lord is not only porter himself"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Christ is porter by his Godhead and door by his Manhood; entry is through sorrow over one's sins in beholding his passion.",
+   "limit": "It answers how one enters this way of prayer. It is not a full teaching about salvation."
+  },
+  {
+   "id": "p4",
+   "label": "The soul in the image of the Trinity",
+   "ref": "Trinity tract",
+   "lines": [
+    12701,
+    12868
+   ],
+   "anchor": {
+    "line": 12803,
+    "words": "Be ye, then, be ye reformed with virtues"
+   },
+   "speaker": "The tract's writer, printed with the Cloud",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Mind, reason and will image the Trinity; sin lost the likeness, and faith, hope and charity restore it.",
+   "limit": "McCann names seven treatises as the author's, and this is not one of them; a note says it draws on Augustine. It offers an analogy in the soul, not a proof."
+  },
+  {
+   "id": "p5",
+   "label": "God beyond all affirming and denying",
+   "ref": "Hid Divinity, ch. 5",
+   "lines": [
+    13897,
+    14057
+   ],
+   "anchor": {
+    "line": 14040,
+    "words": "he is darkness, nor he is light"
+   },
+   "speaker": "The English translator, rendering Denis",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "No reason, understanding or name reaches God; he is neither darkness nor light, and surpasses both affirming and denying.",
+   "limit": "A very compressed English version of an older work, influenced by a later commentator. Read it with the Latin printed alongside."
+  },
+  {
+   "id": "p6",
+   "label": "Baker on who wrote the Cloud and who should read it",
+   "ref": "Commentary, Part One, ch. 1",
+   "lines": [
+    14154,
+    14460
+   ],
+   "anchor": {
+    "line": 14218,
+    "words": "Who the author of it was is unknown"
+   },
+   "speaker": "Augustine Baker, writing to the nuns in 1629",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Baker did not know the author, guessed a date about 1500, said his house's copy was written in 1582 and advised wary reading.",
+   "limit": "His dating rests on a revised text, and his account of the copy includes hearsay and conjecture."
+  },
+  {
+   "id": "p7",
+   "label": "Baker on who may practise this prayer",
+   "ref": "Commentary, Part One, ch. 4",
+   "lines": [
+    14892,
+    15075
+   ],
+   "anchor": {
+    "line": 14900,
+    "words": "Our author of the Cloud doth not meddle"
+   },
+   "speaker": "Augustine Baker",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The Cloud is for those prepared and called; two signs mark the call, peace about past sins and distaste for meditation; those unable to meditate may begin at once.",
+   "limit": "A seventeenth-century Benedictine's framework, with its own ranks of prayer. It is not the fourteenth-century author speaking."
+  },
+  {
+   "id": "p8",
+   "label": "God cannot be thought, only loved",
+   "ref": "Cloud, ch. 6",
+   "lines": [
+    3584,
+    3630
+   ],
+   "anchor": {
+    "line": 3608,
+    "words": "he may well be loved, but not"
+   },
+   "speaker": "The Cloud's author, answering a question put in the disciple's voice",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Asked what God is, he answers that he does not know: God may be held by love but not by thought, and even good thoughts of his kindness are set aside in this work.",
+   "limit": "One teacher's account of contemplative prayer. He still calls it good at times to think on God's kindness."
+  }
+ ]
+}

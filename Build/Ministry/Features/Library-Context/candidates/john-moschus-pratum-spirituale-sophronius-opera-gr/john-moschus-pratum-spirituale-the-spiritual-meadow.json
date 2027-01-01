@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "work_key": "john-moschus-pratum-spirituale-sophronius-opera-gr/john-moschus-pratum-spirituale-the-spiritual-meadow",
+ "file": "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt",
+ "title": "John Moschus, The Spiritual Meadow (Pratum Spirituale)",
+ "row_ids": [
+  "john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3--pratum-spirituale"
+ ],
+ "work_lines": [
+  3367,
+  24182
+ ],
+ "in_brief": "A collection of short stories about monks and other believers, dedicated by John to Sophronius. It defends the church it calls catholic against Nestorians and Severians, and tells visions and wonders. Here the Latin translation is readable; the Greek scan is not.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication is written in the first person by John, here called Eviratus, to Sophronius the sophist, and presents the book as the writer's own gathering.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3756,
+     "words": "JOANNIS EVIRATUS"
+    },
+    {
+     "line": 3757,
+     "words": "DILECTO suo IN CHRISTO, SOPHRONIO SOPHISTR"
+    },
+    {
+     "line": 3782,
+     "words": "Ex his ego"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Migne notice says John Moschus lived as a monk at St Theodosius, in the Jordan desert and at the New Laura of St Sabas, then travelled widely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3379,
+     "words": "monasticam vitam in conobio 8. Theodosii"
+    },
+    {
+     "line": 3380,
+     "words": "in deserto ad Jordanem et in nova S. Sabe laura coluit"
+    },
+    {
+     "line": 3382,
+     "words": "per longinquam peregrinationem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Lipomanus of Verona, in a preface printed here, says John of Damascus and a council at Nicaea cite the book as Sophronius's. He argues John wrote it, but allows Sophronius may have shared the writing.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3672,
+     "words": "Damascenus quam synodus librum Sophronio patriarchæ Hierosolymitano inscribunt"
+    },
+    {
+     "line": 3675,
+     "words": "Scriptor libri"
+    },
+    {
+     "line": 3684,
+     "words": "Nam is totius itineris libri hujus auetoris fuit individuus"
+    },
+    {
+     "line": 3694,
+     "words": "quoniam uns cum Joanne"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Lipomanus conjectured composition about the year 600. The Migne notice says its monks' lives reach Heraclius's time, and reports Bollandus's note that John died in 620.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3717,
+     "words": "circa annum Domini sexcentesimum, illum ſuisse conseriptum"
+    },
+    {
+     "line": 3384,
+     "words": "usque ad Heraelii"
+    },
+    {
+     "line": 3400,
+     "words": "Diem obiisse supremuin a. C. 620"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A collection of short accounts of holy people's virtues. The writer likens it to a crown of flowers picked from a meadow, hence the name Meadow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3776,
+     "words": "virtutes sanctorum virorum, qui temporibus"
+    },
+    {
+     "line": 3783,
+     "words": "flores pucherrimos decerpens, coronam tibi"
+    },
+    {
+     "line": 3786,
+     "words": "Quamobrem presens quoque opus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The writer says virtue is formed by right faith and meditation, and also by written accounts of others' virtuous lives, so he recorded the Fathers' deeds for the good of souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3791,
+     "words": "verum et aliorum conversalio"
+    },
+    {
+     "line": 3800,
+     "words": "sanctorum Patruni recte facta"
+    },
+    {
+     "line": 3801,
+     "words": "pro animarum lurro descripsi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The book is offered to Sophronius, addressed as the writer's faithful son, and through him to everyone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3785,
+     "words": "eamque libi, ac per te omnibus offero"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The stories take the side of the church that the book calls catholic and apostolic: followers of Nestorius and Severus are urged or shown to join it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5389,
+     "words": "accederetque"
+    },
+    {
+     "line": 5390,
+     "words": "ad sanctam catholicam et apostolicam Eeclegiam"
+    },
+    {
+     "line": 12733,
+     "words": "Severianus sum, et non communico Ecclesiz"
+    },
+    {
+     "line": 3397,
+     "words": "invehitur in heresin Severi Acephali"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Not every story is first-hand. One chapter retells, from Rufinus's church history, how the boy Athanasius played at baptising.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21743,
+     "words": "autem qui ecclesiasticam conseripsit"
+    },
+    {
+     "line": 3397,
+     "words": "se profecisse ex aliorum scriptis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The writer travels with Sophronius: one story begins with the two going together to the house of Stephen the philosopher for instruction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9983,
+     "words": "Ego et dominus meus Sophronius perrezimns"
+    },
+    {
+     "line": 9984,
+     "words": "philosophi Stephani domum, docirinæ gralia"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Migne notice says the book is not free of fabulous stories. Its visions and wonders are best read as what was told and believed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3384,
+     "words": "fabulosis non destitutum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Written in Greek. This edition prints the Greek beside a Latin translation made by the monk Ambrose of Camaldoli.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "Language: grc (Greek with Latin"
+    },
+    {
+     "line": 3617,
+     "words": "ex Greco Latinus per doctum virum Ambrosium"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The Migne notice says the earlier printed Greek lacked many chapters, which Cotelier supplied from manuscripts and published in Greek and Latin in 1681.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3503,
+     "words": "tom. XIII. Sed Grmea"
+    },
+    {
+     "line": 3504,
+     "words": "ximis capitibus (i) truncs"
+    },
+    {
+     "line": 3505,
+     "words": "Supp evit Jo. Baptista Cotelerius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Held in Migne's Patrologia Graeca 87.3 (1860) as raw scan text. The Latin is mostly readable but has errors; the Greek is garbled and only a second witness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Publisher: Paris: Migne, Patrologia Graeca vol. 87 part 3, 1860"
+    },
+    {
+     "line": 12,
+     "words": "Latin columns are what the OCR reads"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Copies differed in length. The Migne notice counts 219 chapters in the printed editions and reports that some older copies were fuller, with as many as 342 stories.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3408,
+     "words": "In editis codicibus absolvitur capitibus"
+    },
+    {
+     "line": 3469,
+     "words": "codices alios aliis"
+    },
+    {
+     "line": 3470,
+     "words": "narrationum capita 342"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the book was written: the Migne notice, lines 3367-3420, Lipomanus's preface, lines 3610-3725, and the dedication, lines 3756-3842"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A monk in communion with Nestorians is urged to leave",
+   "ref": "Chapter 26",
+   "lines": [
+    5374,
+    5523
+   ],
+   "anchor": {
+    "line": 5394,
+    "words": "omnes hzreses sic dicunt"
+   },
+   "speaker": "John's narration; the elder Cyriacus and the brother Theophanes",
+   "questions": [
+    "C6.S4",
+    "C3.S7"
+   ],
+   "establishes": "Theophanes objects that every sect claims to be the only way to salvation. He is shown heretics in flames, told that virtue without right belief ends there, and joins the catholic church.",
+   "limit": "A Chalcedonian monastic tale with a vision; it shows how one side argued, not how Nestorians saw themselves. Latin translation, uncorrected scan."
+  },
+  {
+   "id": "p2",
+   "label": "A patriarch's trial by fire with a Severian stylite",
+   "ref": "Chapter 36",
+   "lines": [
+    6426,
+    6601
+   ],
+   "anchor": {
+    "line": 6581,
+    "words": "jactavit stolam suam in mediis"
+   },
+   "speaker": "One of the Fathers, telling of Ephrem, patriarch of Antioch",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Ephrem urges a pillar-monk to join the church; challenged to a fire ordeal, he throws his vestment into the flames, it survives, and the monk renounces Severus.",
+   "limit": "A second-hand miracle story told from the patriarch's side. It is not independent evidence that the event happened."
+  },
+  {
+   "id": "p3",
+   "label": "A Syrian monk who would not take communion",
+   "ref": "Chapter 106",
+   "lines": [
+    12673,
+    12763
+   ],
+   "anchor": {
+    "line": 12733,
+    "words": "Severianus sum, et non communico Ecclesiz"
+   },
+   "speaker": "Abbot Theodore, telling of a Syrian Severian monk in a hospice near the Pharos",
+   "questions": [
+    "C6.S4",
+    "C6.S5"
+   ],
+   "establishes": "Theodore admires the Syrian's life, asks God who believes rightly, and sees a filthy dove over the man's head, which he takes as the answer.",
+   "limit": "One abbot's vision, from the Chalcedonian side; it grants the opponent's holy life while rejecting his faith."
+  },
+  {
+   "id": "p4",
+   "label": "An old monk offers himself for captives",
+   "ref": "Chapter 112",
+   "lines": [
+    13550,
+    13749
+   ],
+   "anchor": {
+    "line": 13735,
+    "words": "octo numismatibus, ei tres istos dimittte"
+   },
+   "speaker": "John's narration of abbot Leo in the Oasis",
+   "questions": [],
+   "establishes": "In a Mazices raid, Leo gives raiders eight coins and himself to free three sick monks; too weak to go on, he is beheaded.",
+   "limit": "One story, set under the emperor Tiberius; told to praise laying down one's life for friends."
+  },
+  {
+   "id": "p5",
+   "label": "A lay scholar who lends books and writes against Jews",
+   "ref": "Chapter 172",
+   "lines": [
+    18495,
+    18603
+   ],
+   "anchor": {
+    "line": 18535,
+    "words": "seribentem contra Judæos invenirem"
+   },
+   "speaker": "John, from his own visits to Cosmas in Alexandria",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Cosmas owns many books and lends them freely. John says he always found him reading or writing against Jews, eager to convert them, and was often sent by him to speak with them.",
+   "limit": "A friend's admiring portrait of one man. It reports the aim of conversion, not the content of the writings or Jewish replies."
+  },
+  {
+   "id": "p6",
+   "label": "A wife has her pagan husband lend to God",
+   "ref": "Chapter 185",
+   "lines": [
+    19879,
+    20151
+   ],
+   "anchor": {
+    "line": 19910,
+    "words": "demus illa sub ſenore Deo"
+   },
+   "speaker": "Maria, a woman at Samos, telling of a couple at Nisibis",
+   "questions": [
+    "C10.S2",
+    "C10.S4",
+    "C8.S4"
+   ],
+   "establishes": "The husband gives their savings to the poor at the church door; months later a found coin and a gem in a fish repay him, and he becomes Christian.",
+   "limit": "An edifying tale John heard from Maria, with reward in money. It shows how almsgiving was commended, not what those who received it thought."
+  },
+  {
+   "id": "p7",
+   "label": "Shepherd boys imitate the liturgy",
+   "ref": "Chapter 196",
+   "lines": [
+    21540,
+    21740
+   ],
+   "anchor": {
+    "line": 21607,
+    "words": "Venite celebremus missam, et offeramus sacrificium"
+   },
+   "speaker": "Gregory, prefect of Africa, about his own district near Apamea",
+   "questions": [
+    "C7.S2",
+    "C7.S4",
+    "C8.S7"
+   ],
+   "establishes": "Boys know the offering prayer because children stood before the altar and received communion first after the clergy, and priests in some places prayed aloud; fire consumes their mock offering.",
+   "limit": "Customs are mentioned in passing: children near the altar as church habit, prayers aloud only in some places. The fire from heaven is a wonder story told on one man's word."
+  },
+  {
+   "id": "p8",
+   "label": "A husband forces his wife to give up communion",
+   "ref": "Chapter 30",
+   "lines": [
+    5842,
+    5976
+   ],
+   "anchor": {
+    "line": 5902,
+    "words": "aulem ambo Severiani dogmatis"
+   },
+   "speaker": "The weeping monk Isidore, met at a monastery in Cyprus, confessing his past",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "A Severian couple: the wife takes communion with a catholic neighbour, and her husband violently makes her cast it out, a deed he now mourns in penance.",
+   "limit": "A Chalcedonian tale with visions, told as a confession; it shows the weight both sides gave to communion, through one side's telling."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{"file":"evans-frederick_shakers-compendium-of-the-origin-history-principles-rules_1859.txt","sha256":"ed0f4f82c6fd9158cfcb88cbc3cf34339d1422acf9b1b830cc0783ef0a680dbf","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":34002,"covered":0.961,"families":{"chapter":{"n":15,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":1596,"ok":true}},"contents_lines":[[251,311],[259,307],[3714,3735],[3750,3769],[4035,4062]]},"sections":[
+["introduction",1,"INTRODUCTION.",110,243,804,1,"1e848a07e458"],
+["contents",1,"CONTENTS.",246,314,205,1,"1bdd5544ad2d"],
+["chapter1",1,"CHAPTER I. / ORIGm OF THE SOCIETY.",317,712,2552,0,"197411cbc6c5"],
+["chapter2",1,"CHAPTER II. / BISE, PROGRESS, AND PRESENT STATE OF THE / SOCIETY.",715,1206,2995,0,"069b1f8c98d6"],
+["chapter3",1,"CHAPTER III. / QUAI^IPICATIOXS FOE MEMBERSHIP, AND RULES AND / REGULATIONS.",1209,1609,2621,0,"1b48510a9365"],
+["chapter4",1,"CHAPTER IV. / CHAKACTEEISTICS AND DOCTRINES OF JESUS CHRIST.",1612,1867,1746,0,"4d5859890223"],
+["chapter5",1,"CHAPTER V. / CHARACTER OF THE PRIMITIVE CHRISTIAN CHURCH.",1870,2026,1013,0,"d0289f5b4489"],
+["chapter6",1,"CHAPTER VI.",2029,2212,1195,0,"4ec71480eef6"],
+["chapter7",1,"CHAPTER VII. / RISE OF THE \" TWO WIT]SrESSE8.\"",2215,2435,1447,0,"3c7853b63cfe"],
+["chapter8",1,"CHAPTER VIII. / CHARACTER OF THE CHTJKCH OF CHRISt's SECOND / APPEARING.",2438,2542,710,0,"9ab8000b8b8b"],
+["chapter9",1,"CHAPTER IX. / MODE OF WORSHIP.",2545,2634,559,0,"befa6220caed"],
+["chapter10",1,"CHAPTER X. / DOCTRINES OF THE CHURCH OF CHRISt's SECOND / APPEARING.",2637,3389,4771,0,"d0b780300169"],
+["chapter11",1,"CHAPTER XI. / BIOGRAPHY OF THE SIX FOUNDERS OF THE / SHAKER SOCIETY. / ANN LEE.",3392,4445,7061,0,"8402b41fd66f"],
+["chapter12",1,"CHAPTER XII. / WILLIAM LEE.",4448,4541,589,0,"cf9a4ca5db0c"],
+["chapter13",1,"CHAPTER XIII. / JAMES WHITTAKER.",4544,5128,4207,0,"8562bd108e06"],
+["chapter14",1,"CHAPTER XIV. / JOHN HOCKNELL.",5131,5164,203,0,"5e57ec387d71"],
+["chapter15",1,"CHAPTER XV. / JOSEPH MEACHAM AND LUCY WRIGHT.",5167,5424,1003,0,"88ba7cf15273"]
+]}

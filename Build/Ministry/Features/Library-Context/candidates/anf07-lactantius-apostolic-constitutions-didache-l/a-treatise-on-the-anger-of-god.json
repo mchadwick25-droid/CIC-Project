@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/a-treatise-on-the-anger-of-god",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "On the Anger of God, addressed to Donatus (Lactantius)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--a-treatise-on-the-anger-of-god"
+ ],
+ "work_lines": [
+  8479,
+  9284
+ ],
+ "in_brief": "Lactantius argues to Donatus, against Epicurean and Stoic views, that God is rightly angry. Whoever loves the good must hate the wicked, he says, and denying God's anger destroys religion. The work refers back to his Divine Institutes and is read here in Fletcher's English.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints the treatise among Lactantius's works. Jerome's list of Lactantius's books includes a most beautiful one, On the wrath of God.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 486,
+     "words": "The treatise on The Anger of God is directed mainly"
+    },
+    {
+     "line": 41042,
+     "words": "a most beautiful one On the wrath of God,",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The work is addressed to Donatus, whom the author calls most beloved. It is written so that Donatus may know how to refute those who make God without emotions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8485,
+     "words": "Addressed to Donatus"
+    },
+    {
+     "line": 9148,
+     "words": "This is what I had to say, most beloved"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The editor identifies this Donatus with the confessor of On the Deaths of Persecutors, chapters 16 and 35, who was repeatedly tortured and was freed after six years in prison.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8487,
+     "words": "He was a confessor and sore sufferer"
+    },
+    {
+     "line": 10223,
+     "words": "Having been nine times exposed to racks"
+    },
+    {
+     "line": 10505,
+     "words": "a jail, which had been your residence for six years"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Many, including some philosophers, held that God is not subject to anger. The author calls this a great error to be refuted, lest Donatus be deceived by it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8493,
+     "words": "that God is not subject to anger"
+    },
+    {
+     "line": 8493,
+     "words": "lest you yourself also should be deceived"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is an argued refutation of philosophers' views in numbered chapters, closing with a peroration that quotes Sibylline verses and exhorts readers to virtue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8528,
+     "words": "wrong sentiments respecting the Supreme God"
+    },
+    {
+     "line": 9150,
+     "words": "I should use an epilogue by way of peroration"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author writes as a follower of God's teaching against Epicureans and Stoics. The prophets suffice for believers, he says, but the philosophers must be answered by reason and argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9152,
+     "words": "All the prophets, being filled with the Divine Spirit"
+    },
+    {
+     "line": 9154,
+     "words": "it was necessary to refute them by reason"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The author refers back to his own Divine Institutes, saying he has already answered related errors in its second and fourth books and replied to the Peripatetics in its sixth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8518,
+     "words": "in the second book of the Divine Institutes"
+    },
+    {
+     "line": 8522,
+     "words": "partly refuted in the fourth book"
+    },
+    {
+     "line": 9005,
+     "words": "in the sixth book of the Institutions"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Book II of the Divine Institutes, as held, sets the subject of God's anger aside, to be treated more widely in a work devoted to it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2167,
+     "words": "let this subject of discussing the anger of God be laid aside for the present"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The argument works with earlier writers, quoting or answering Cicero and Lucretius, discussing Epicurus, and taking definitions of anger that Seneca listed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8668,
+     "words": "Farewell to God,” says Cicero"
+    },
+    {
+     "line": 8734,
+     "words": "as though forgetful of atoms"
+    },
+    {
+     "line": 9007,
+     "words": "which Seneca enumerated in the books"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The treatise is read here in English. The translator's notes quote Latin words of the text, so the text translated was Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8497,
+     "words": "concealed his knowledge."
+    },
+    {
+     "line": 8526,
+     "words": "other editions read"
+    },
+    {
+     "line": 516,
+     "words": "The translation has been made from Migne"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is William Fletcher's English translation in Ante-Nicene Fathers volume 7, made from Migne's edition, with most notes taken from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "head master of Queen Elizabeth’s School"
+    },
+    {
+     "line": 516,
+     "words": "The translation has been made from Migne"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The notes report places where editions read differently, for example where one has dissipant in place of disputant.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8526,
+     "words": "other editions read"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The translator judges that Lactantius's claims as a theologian are open to question, holding peculiar opinions on many points and succeeding better against error than for truth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 512,
+     "words": "But his claims as a theologian are open to question"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The author cites Sibylline verses as testimony that unbelievers can accept or at least not oppose. Read them as part of his argument, not as independent evidence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9156,
+     "words": "testimonies which they can either believe"
+    },
+    {
+     "line": 9158,
+     "words": "Authors of great number and weight have made mention"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He argues that whoever loves the good must hate the wicked, so a kind God must also be angry; those who deny God's anger, he says, destroy all religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8583,
+     "words": "he who loves the good also hates the wicked"
+    },
+    {
+     "line": 9152,
+     "words": "believing that God is without anger, destroy all religion"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Held scholars disagree. Harnack (1904) argues for the end of 305 at latest, if its Donatus is the later-imprisoned confessor; Monceaux (1905) for 310 or early 311; Schanz's handbook (1922) lists 313/14.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23927,
+     "words": "Also ist De ira spätestens",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 25940,
+     "words": "il a dû être écrit en 310 ou au commence",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt"
+    },
+    {
+     "line": 1650,
+     "words": "313/14 Laetantius „de ira dei“",
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory notices, lines 418-520, and the treatise's opening and ending"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why God's anger had to be defended",
+   "ref": "Ch. 1-2",
+   "lines": [
+    8491,
+    8533
+   ],
+   "anchor": {
+    "line": 8528,
+    "words": "some say that He neither does a kindness"
+   },
+   "speaker": "Lactantius, addressing Donatus",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "He lays out the steps to truth and the four possible positions on whether God has anger, kindness, both or neither.",
+   "limit": "One Christian teacher's framing of a debate with philosophers; it sets up the argument and does not yet prove it."
+  },
+  {
+   "id": "p2",
+   "label": "Whoever loves good must hate evil",
+   "ref": "Ch. 5",
+   "lines": [
+    8575,
+    8596
+   ],
+   "anchor": {
+    "line": 8583,
+    "words": "For if God is not angry with the impious"
+   },
+   "speaker": "Lactantius, answering the Stoics",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "He reports the Stoic case that God is kind but never angry, then answers that love of the righteous requires anger at the wicked.",
+   "limit": "The Stoic view is given in the author's own summary of it, in order to answer it."
+  },
+  {
+   "id": "p3",
+   "label": "Why God does not remove evils",
+   "ref": "Ch. 13",
+   "lines": [
+    8903,
+    8910
+   ],
+   "anchor": {
+    "line": 8907,
+    "words": "God is able to do whatever He wishes"
+   },
+   "speaker": "Lactantius, answering an argument he gives as Epicurus's",
+   "questions": [
+    "C2.S7",
+    "C14.S1"
+   ],
+   "establishes": "God could remove evils but does not wish to, because without evil there is no wisdom or virtue; wisdom leads to knowing God and to immortality.",
+   "limit": "One philosophical answer about evil in general, built on what evil does for human wisdom."
+  },
+  {
+   "id": "p4",
+   "label": "Just anger and the discipline of a household",
+   "ref": "Ch. 17",
+   "lines": [
+    9005,
+    9025
+   ],
+   "anchor": {
+    "line": 9017,
+    "words": "slaves, children, wives, and pupils"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "He separates vengeful rage from just anger, which restrains faults in slaves, children, wives and pupils, and argues that God must likewise be angry at offences.",
+   "limit": "His argument about God's anger takes a master's power over a household for granted. He says those under one's power ought to be restrained, but to argue about God, not to set household rules."
+  },
+  {
+   "id": "p5",
+   "label": "God's patience and his lasting anger",
+   "ref": "Ch. 20-21",
+   "lines": [
+    9078,
+    9137
+   ],
+   "anchor": {
+    "line": 9133,
+    "words": "But the divine anger remains for ever"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C2.S2"
+   ],
+   "establishes": "God delays punishment so that sinners may reform; he can punish the dead with eternal torments; his anger is ended for those who stop sinning.",
+   "limit": "One writer's teaching, argued from reason and a few scriptural commands. It addresses delay and repentance more than the detail of judgment."
+  },
+  {
+   "id": "p6",
+   "label": "Design in the world against chance atoms",
+   "ref": "Ch. 10",
+   "lines": [
+    8706,
+    8809
+   ],
+   "anchor": {
+    "line": 8768,
+    "words": "there is nothing in the whole world which has not"
+   },
+   "speaker": "Lactantius, answering the atomists",
+   "questions": [
+    "C2.S1"
+   ],
+   "establishes": "He argues from seeds, living bodies, the heavens and human reason that the world was made and is governed by God, not by atoms or mindless nature.",
+   "limit": "An ancient argument using the physics of its day, aimed at Epicurean and related views as he reports them."
+  },
+  {
+   "id": "p7",
+   "label": "Give wealth to many and worship in the heart",
+   "ref": "Ch. 23",
+   "lines": [
+    9239,
+    9267
+   ],
+   "anchor": {
+    "line": 9263,
+    "words": "bestowed on the welfare of many"
+   },
+   "speaker": "Lactantius, exhorting his readers",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He urges readers to love and fear God, says wealth stirs up lusts and does not make a person happy, asks that it serve the welfare of many, and wants God consecrated in the heart.",
+   "limit": "A closing moral appeal in general terms, not a rule for giving."
+  }
+ ]
+}

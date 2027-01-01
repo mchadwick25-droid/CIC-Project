@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "bernard-clairvaux-life-and-works-v2-eales1889/bernard-of-clairvaux-life-and-works-eales-vol-2-letters-cxlv",
+ "file": "bernard-clairvaux_life-and-works-v2_eales1889.txt",
+ "title": "Bernard of Clairvaux, Life and Works, volume 2 (Eales): letters 146 to 380",
+ "row_ids": [
+  "bernard-clairvaux_life-and-works-v2_eales1889--bernard-of-clairvaux-life-and-works-eales-vol-2-letters-cxlvi-cc"
+ ],
+ "work_lines": [
+  298,
+  25508
+ ],
+ "in_brief": "Letters 146 to 380 of Bernard of Clairvaux in English, including his long letter against Abelard, with a description of Clairvaux. A few letters are by other people. Bernard writes to popes, bishops, abbots, rulers and whole peoples. What he says of opponents is accusation, not neutral report.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Most of the letters are Bernard's. Some he wrote in other people's names, such as one for the Archbishop of Rheims, and a few were written to him by others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "Letters  No.  CXC.  to  No.  CCCLXXX"
+    },
+    {
+     "line": 7128,
+     "words": "To  the  Same,  in  the  Person  of  the  Archbishop"
+    },
+    {
+     "line": 22557,
+     "words": "Letter  was  written  to  S.  Bernard,  and  by  that  Bernard"
+    },
+    {
+     "line": 24879,
+     "words": "From  the  Abbot"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is volume 2, second edition, 1889, of Eales's English version of Mabillon's text. Its note says the Gaume Paris printing of 1839 was used for the translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "Second Edition."
+    },
+    {
+     "line": 131,
+     "words": "the text of which has been used in this translation"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Volume 1's preface says W. F. Cobb translated letters 127 to 173 and 175 to 298, which covers much of this volume. Eales translated the rest.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bernard-clairvaux_life-and-works-v1_eales1889.txt",
+     "line": 634,
+     "words": "Letters 127- 173 and 175-298"
+    },
+    {
+     "file": "bernard-clairvaux_life-and-works-v1_eales1889.txt",
+     "line": 635,
+     "words": "have been translated by the Rev. W."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "Bernard wrote these in Latin; the volume is an English translation. The volume 1 preface speaks of the Latin of his writings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bernard-clairvaux_life-and-works-v1_eales1889.txt",
+     "line": 339,
+     "words": "Latin in which they are"
+    },
+    {
+     "line": 131,
+     "words": "the text of which has been used in this translation"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editors' dates on the letters run from the 1120s to 1153, Bernard's last year, and many are approximate. The numbering does not strictly follow time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19639,
+     "words": "LETTER CCCXI.1 ( Circa a.d. 1125.)"
+    },
+    {
+     "line": 17888,
+     "words": "LETTER CCLXXXVIII. (a.d. 1153.)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Besides ordinary letters the volume holds Letter 190, a long refutation of Abelard that an editor ranked among the treatises, and, before the letters, a description of the site of Clairvaux.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4960,
+     "words": "was ranked by Horst among the Treatises"
+    },
+    {
+     "line": 301,
+     "words": "If you wish to know the site of Clairvaux"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Letter 190 was written on the occasion of the condemnation of Abelard's errors at the Council of Sens in 1140, according to the editorial note before it.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4961,
+     "words": "It was written on the occasion of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Recipients are named in each heading and include popes, among them Eugenius III, bishops, abbots, rulers, the clergy and people of Eastern France, and the people of Toulouse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12759,
+     "words": "To Pope Eugenius: His First Letter."
+    },
+    {
+     "line": 23875,
+     "words": "To the Clergy and People of Eastern France."
+    },
+    {
+     "line": 13387,
+     "words": "To the People of Toulouse after his return"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Bernard writes to Pope Eugenius III as to a man he had formed in the faith, calling him once his son and now his father.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12793,
+     "words": "For  I dare  not  call  you  any  longer  my  son"
+    },
+    {
+     "line": 12799,
+     "words": "one  sense  through  the  Gospel"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "On Abelard, Henry and the other disputes these are one party's letters. Their descriptions of opponents are accusations, not neutral report.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6710,
+     "words": "this son of perdition, by his scoffs"
+    },
+    {
+     "line": 13324,
+     "words": "He is an apostate"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The editorial note says Abelard complained some errors were wrongly laid to him, and owned and corrected others. Some are missing from his printed works; the editor defends Bernard.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4983,
+     "words": "there are some which he complained were wrongly attri"
+    },
+    {
+     "line": 5014,
+     "words": "are wanting in his printed"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "A footnote, quoting the editor Horst, says the crusade letter 363 also appears under other addresses, for instance in an English manuscript addressed to the English people.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23937,
+     "words": "only with a different superscription"
+    },
+    {
+     "line": 23939,
+     "words": "one inscribed To the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is an uncorrected scan of fair quality, with footnotes, running heads and page numbers mixed into the letters. Check wording against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "OCR quality: fair."
+    },
+    {
+     "line": 12790,
+     "words": "free  will,  but  of  necessity"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Bernard himself warns that letters were forged and sealed with his seal, and that Nicholas, whom a footnote calls his secretary, wrote to people in his name without his knowledge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17706,
+     "words": "many  letters  have  been  forged"
+    },
+    {
+     "line": 18506,
+     "words": "he  wrote  what  he  chose  under  my  name"
+    },
+    {
+     "line": 18470,
+     "words": "Bernard’s  secretary"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the volume's front notes and the headings and openings of the letters cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The site and work of Clairvaux",
+   "ref": "Description of the Position and Site of the Abbey",
+   "lines": [
+    298,
+    665
+   ],
+   "anchor": {
+    "line": 301,
+    "words": "If you wish to know the site of Clairvaux"
+   },
+   "speaker": "The describer, who says he has often drunk from the abbey's spring",
+   "questions": [
+    "C12.S1",
+    "C12.S3",
+    "C12.S4"
+   ],
+   "establishes": "The abbey between two hills: monks' work in woods, orchard and garden, a resting place for the sick, and a channelled river driving the workshops.",
+   "limit": "One writer's admiring picture of one house, dwelling on its land and water. It is not an account of a monk's whole day."
+  },
+  {
+   "id": "p2",
+   "label": "Against a new feast of Mary's conception",
+   "ref": "Letter 174, to the canons of Lyons",
+   "lines": [
+    3029,
+    3350
+   ],
+   "anchor": {
+    "line": 3039,
+    "words": "It is well known that among all"
+   },
+   "speaker": "Bernard, writing to the canons of Lyons",
+   "questions": [
+    "C4.S2",
+    "C6.S4"
+   ],
+   "establishes": "Bernard praises Mary as holy before birth and sinless in life, but rejects a feast of her conception as new, unsupported and not referred to Rome.",
+   "limit": "Bernard's side of a disagreement, submitted by him to Rome's judgment. The canons' reasons reach us here only through his answer."
+  },
+  {
+   "id": "p3",
+   "label": "Why Christ died: against Abelard",
+   "ref": "Letter 190, chapters 6 to 9",
+   "lines": [
+    6553,
+    7125
+   ],
+   "anchor": {
+    "line": 6558,
+    "words": "Man therefore was lawfully delivered up"
+   },
+   "speaker": "Bernard, addressing Pope Innocent II, quoting Abelard to answer him",
+   "questions": [
+    "C1.S3",
+    "C4.S2"
+   ],
+   "establishes": "Bernard holds that Christ's death frees people from the devil, pays their debt and gives them his righteousness. It does more than teach love, he argues, since infants need it too.",
+   "limit": "Polemic against Abelard. Words put in quotation marks as Abelard's come through his opponent."
+  },
+  {
+   "id": "p4",
+   "label": "Advice to a new pope",
+   "ref": "Letter 238, to Eugenius III",
+   "lines": [
+    12757,
+    13011
+   ],
+   "anchor": {
+    "line": 12768,
+    "words": "We have heard in this our country"
+   },
+   "speaker": "Bernard, writing to Eugenius III",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Bernard calls the pope's seat Peter's place, warns that it is high and unsafe, and urges service rather than lordship. He also asks him to act against the bishops of York and Winchester.",
+   "limit": "One abbot's counsel to a pope he had formed; it takes a side in a current English church dispute."
+  },
+  {
+   "id": "p5",
+   "label": "Against the preacher Henry, and after",
+   "ref": "Letters 241 and 242",
+   "lines": [
+    13217,
+    13500
+   ],
+   "anchor": {
+    "line": 13226,
+    "words": "How great are the evils"
+   },
+   "speaker": "Bernard, to the Count of S. Eloy and then to the people of Toulouse",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Bernard accuses Henry of emptying churches and denying children salvation, attacks his life, and urges Toulouse to pursue heretics and drive them out.",
+   "limit": "Hostile testimony about Henry, whose own account is not here. Its charges are Bernard's."
+  },
+  {
+   "id": "p6",
+   "label": "Call to the crusade, and protect the Jews",
+   "ref": "Letter 363",
+   "lines": [
+    23873,
+    24133
+   ],
+   "anchor": {
+    "line": 23904,
+    "words": "I write to you with respect to a matter"
+   },
+   "speaker": "Bernard, to the clergy and people of Eastern France and Bavaria",
+   "questions": [
+    "C4.S7",
+    "C9.S4",
+    "C11.S1"
+   ],
+   "establishes": "Bernard urges arms for the holy places with pardon of confessed sins, and forbids killing or expelling Jews, while saying they are justly scattered and subject.",
+   "limit": "Crusade preaching. Its protection of Jews comes with hostile theology about them, and both belong to the same passage."
+  },
+  {
+   "id": "p7",
+   "label": "Stop the monk Ralph",
+   "ref": "Letter 365, to the Archbishop of Mainz",
+   "lines": [
+    24226,
+    24352
+   ],
+   "anchor": {
+    "line": 24237,
+    "words": "I have received your esteemed letter"
+   },
+   "speaker": "Bernard, writing to Archbishop Henry",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Bernard condemns Ralph's preaching without authority and his inciting to killing Jews, and says the Church does better to win them than destroy them.",
+   "limit": "A private reply on one monk's agitation. Its hope for Jews is their conversion.",
+   "read_with": "p6"
+  }
+ ]
+}

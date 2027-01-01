@@ -1,0 +1,18 @@
+{"file":"amherst_history-of-catholic-emancipation-v1_1886.txt","sha256":"d4234d0106b2440ff6000c0c5c99f1b287adb7d6d8302e235507fd54d848711a","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":113732,"covered":0.84,"families":{"chapter":{"n":13,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":6857,"ok":true}},"contents_lines":[[255,335],[348,390]]},"sections":[
+["preface",1,"PREFACE.",134,244,750,1,"9530394f4c20"],
+["contents",1,"CONTENTS.",247,403,776,1,"fb87e425f47f"],
+["introduction",1,"INTRODUCTION.",406,2488,16454,1,"8944e096e85b"],
+["chapter1",1,"CHAPTER I. / THE ACTS OF 1 77 1 AND 1 774.",2491,3594,9199,0,"98829af9accd"],
+["chapter2",1,"CHAPTER II. / STATE OF CATHOLICS PREVIOUS TO ACT OF 1 778.",3597,4208,4956,0,"7fe9c1db71b9"],
+["chapter3",1,"CHAPTER III. / THE ACT OF 1 778.",4211,5076,6904,0,"69fe92a14ef7"],
+["chapter4",1,"CHAPTER IV. / REMARKS SUGGESTED BY THE ACT OF 1 778.",5079,5504,3510,0,"453f6028b695"],
+["chapter5",1,"CHAPTER V. / THE IRISH RELIEF ACT AND THE GORDON RIOTS.",5507,6656,9014,0,"0206bb9f4ef0"],
+["chapter6",1,"CHAPTER VI. / THE ACT OF 1791.",6659,8283,13004,0,"1a7d7fa75c84"],
+["chapter7",1,"CHAPTER VII. / THE ACT OF 179I, AND SUBSEQUENT EVENTS.",8286,9162,6790,0,"b376a572937c"],
+["chapter8",1,"CHAPTER VIII. / THE RECEPTION OF THE FRENCH CLERGY AND OF THE / ENGLISH COMMUNITIES IN ENGLAND.",9165,10475,10454,0,"7a2538f0015b"],
+["chapter9",1,"CHAPTER IX. / REV. MR. WILKS AND THE “ STAFFORDSHIRE CLERGY.”",10478,10808,2311,0,"a34c76df0327"],
+["chapter10",1,"CHAPTER X. / PROGRESS OF EMANCIPATION IN IRELAND.",10811,12024,9682,0,"0d6ed2a4f096"],
+["chapter11",1,"CHAPTER XI. / FIRST SCOTCH RELIEF ACT.",12027,12523,3954,0,"2d3c0367962a"],
+["chapter12",1,"CHAPTER XII. / THE RESIGNATION OF PITT IN l8oi — THE VETO.",12526,13364,6811,0,"c656acd96c14"],
+["chapter13",1,"CHAPTER XIII. / THE VETO QUESTION.",13367,14485,8924,0,"535a9fb24053"]
+]}

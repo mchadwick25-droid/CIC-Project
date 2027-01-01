@@ -1,0 +1,338 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t1-apologetica-lat-oehle/de-fuga-in-persecutione-flight-in-persecution",
+ "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+ "title": "On Flight in Persecution (De fuga in persecutione)",
+ "row_ids": [
+  "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853--de-fuga-in-persecutione-flight-in-persecution"
+ ],
+ "work_lines": [
+  45108,
+  47871
+ ],
+ "in_brief": "A Latin answer to Fabius on whether Christians may flee persecution. The writer says no: persecution comes by God's will. He also rejects paying money for safety and criticises clergy who flee.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Oehler's 1853 edition and the held English edition both print On Flight in Persecution among the works of Tertullian.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Quinti Septimii Florentis Tertulliani quae supersunt omnia, Tomus I"
+    },
+    {
+     "line": 1213,
+     "words": "8.  De  Fuga  in  Pers^cutione"
+    },
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 10987,
+     "words": "De Fuga in Persecutione"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to a fellow Christian, Fabius, who had asked whether one should flee in persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45114,
+     "words": "Qaaesisti proxime,  Pabi irater"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer had answered briefly at the time and now writes more fully, saying that persecutions are becoming more frequent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45117,
+     "words": "semitraotatam  materiam  abstuli  mecum  plenius"
+    },
+    {
+     "line": 45119,
+     "words": "Quanto enim frequentiores imminent persecutiones"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is an argued answer to a question, which raises objections and replies to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45185,
+     "words": "animadvertentes  ante  determinari  oportere"
+    },
+    {
+     "line": 45844,
+     "words": "Sed  quod  meum  est,  inquit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer argues that persecution comes about by God's will, as a test of his servants, and that it therefore should not be fled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45188,
+     "words": "nihil  fieri  sine  dei"
+    },
+    {
+     "line": 45837,
+     "words": "quod  bonum  est  vitari  non  oportere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "He faults those addressed for not receiving the Paraclete as guide to all truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45122,
+     "words": "paracletum non recipiendo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He argues that the Gospel saying about fleeing from city to city was limited to the apostles' mission in Judaea.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46058,
+     "words": "Adeo  intra  terminos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The English translation held here suggests about 208.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 10987,
+     "words": "[Written, say,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45114,
+     "words": "Qaaesisti proxime,  Pabi irater"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Oehler's 1853 Latin text, machine-scanned, with textual notes and commentary mixed into the pages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45090,
+     "words": "A  signiflcat  codicem  ViodoboneiisenL"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Some sentences state an objector's case in order to answer it, so a line should be read with its reply.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45844,
+     "words": "Sed  quod  meum  est,  inquit"
+    },
+    {
+     "line": 45847,
+     "words": "Hoc  mihi  prius  responde"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The English volume's table shows both Neander and Kaye placing the work in the writer's Montanist period; Kaye counts this certain.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1093,
+     "words": "De Fuga in Persecutione"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1108,
+     "words": "Montanist (certainly)"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1138,
+     "words": "De Fuga in Persecutione"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening and the closing chapter of the Latin, lines 45108-45200 and 47640-47871, and the English heading in anf04"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Is persecution from God or the devil",
+   "ref": "ch. 1",
+   "lines": [
+    45108,
+    45280
+   ],
+   "anchor": {
+    "line": 45186,
+    "words": "utrum  a  deo  obveniat,  an  adiabolo"
+   },
+   "speaker": "Tertullian, to Fabius",
+   "questions": [
+    "C14.S1",
+    "C9.S2"
+   ],
+   "establishes": "Fabius's question is taken up by first asking where persecution comes from; the writer answers that it serves to test God's servants and happens by God's will.",
+   "limit": "One writer's theology of persecution, argued to reach a strict conclusion."
+  },
+  {
+   "id": "p2",
+   "label": "Fleeing for fear of denying",
+   "ref": "ch. 5",
+   "lines": [
+    45844,
+    45918
+   ],
+   "anchor": {
+    "line": 45847,
+    "words": "certus ^es  te  negaturum"
+   },
+   "speaker": "Tertullian, to Fabius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "To one who flees so as not to deny: if you are sure you would deny, you already have; if unsure, trust you may confess. Rutilius fled often and paid, yet was seized and burned.",
+   "limit": "The first lines are the objector's. The story of Rutilius, whom the writer calls a most holy martyr, is told to prove his point."
+  },
+  {
+   "id": "p3",
+   "label": "From city to city",
+   "ref": "ch. 6",
+   "lines": [
+    45920,
+    46100
+   ],
+   "anchor": {
+    "line": 46058,
+    "words": "Adeo  intra  terminos"
+   },
+   "speaker": "Tertullian, to Fabius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The command to flee is read as given to the apostles so that the gospel would not be cut off in Judaea before it spread.",
+   "limit": "A contested reading offered by one side of the argument."
+  },
+  {
+   "id": "p4",
+   "label": "When clergy flee",
+   "ref": "ch. 11",
+   "lines": [
+    46617,
+    46803
+   ],
+   "anchor": {
+    "line": 46621,
+    "words": "diaconi  ^et  presbyteri  ^et  episcopi  fogiont"
+   },
+   "speaker": "Tertullian, to Fabius",
+   "questions": [
+    "C6.S8",
+    "C9.S2"
+   ],
+   "establishes": "The writer asks how lay people can make sense of the saying 'flee from city to city' when deacons, presbyters and bishops themselves flee, and likens them to shepherds who desert the flock.",
+   "limit": "An accusation by a sharp critic. It does not show how common such flight was."
+  },
+  {
+   "id": "p5",
+   "label": "Paying to be left alone",
+   "ref": "ch. 12",
+   "lines": [
+    46804,
+    47130
+   ],
+   "anchor": {
+    "line": 46810,
+    "words": "redemptio  gratuita  est"
+   },
+   "speaker": "Tertullian, to Fabius",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Buying freedom from persecution with money is judged the same as flight, and unworthy of one bought with Christ's blood.",
+   "limit": "The writer's verdict against a practice he wishes to stop; it shows that some did pay. The scan is rough."
+  },
+  {
+   "id": "p6",
+   "label": "Meet by night, or by three",
+   "ref": "ch. 14",
+   "lines": [
+    47766,
+    47866
+   ],
+   "anchor": {
+    "line": 47774,
+    "words": "Non  potes  discumtre  per"
+   },
+   "speaker": "Tertullian, to Fabius",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Those who fear that they cannot gather safely are told to meet at night, or as a church of three, rather than pay to protect their gatherings.",
+   "limit": "Advice from one writer in a time of danger. The page is damaged by the scan."
+  }
+ ]
+}

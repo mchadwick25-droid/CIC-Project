@@ -1,0 +1,488 @@
+{
+ "schema_version": 1,
+ "work_key": "harris-odes-and-psalms-of-solomon-harris1911/the-odes-and-psalms-of-solomon-published-from-the-syriac-ver",
+ "file": "harris_odes-and-psalms-of-solomon_harris1911.txt",
+ "title": "The Odes of Solomon and the Psalms of Solomon, translated from the Syriac by Rendel Harris",
+ "row_ids": [
+  "harris_odes-and-psalms-of-solomon_harris1911--the-odes-and-psalms-of-solomon-published-from-the-syriac"
+ ],
+ "work_lines": [
+  6569,
+  10038
+ ],
+ "in_brief": "Rendel Harris's 1911 translation, from a Syriac manuscript, of two collections: the Odes of Solomon, which he calls spiritual songs, and the older, Jewish Psalms of Solomon. The Odes' author is unknown. Their date, their purpose and whether they began as Jewish or Christian were all disputed when Harris wrote.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "This is J. Rendel Harris's second edition, revised and enlarged after the first was exhausted, with a facsimile and a new review of other scholars' work on the Odes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "I have decided not to delay the"
+    },
+    {
+     "line": 305,
+     "words": "I have added a facsimile"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The volume pairs two collections found together in one Syriac manuscript: the Odes, which Harris newly published and calls spiritual songs, and the already known Psalms of Solomon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1768,
+     "words": "a hitherto unknown version of the Psalms of Solomon"
+    },
+    {
+     "line": 1775,
+     "words": "here edited and translated from a Syriac MS. in my own"
+    },
+    {
+     "line": 6550,
+     "words": "as recur in almost every one of these Spiritual"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Harris says he has no means of knowing who first ascribed the Odes to Solomon, and no clue to their actual author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6553,
+     "words": "We have no means of knowing who it was that in the first"
+    },
+    {
+     "line": 6554,
+     "words": "nor have we any clue at"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Harris thinks most Odes come from one hand or school, but judges Ode 19 too grotesque for that hand and doubts that Ode 42 belongs with the main body.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4610,
+     "words": "Odes come from a single hand"
+    },
+    {
+     "line": 4612,
+     "words": "is far too grotesque to be by the same hand"
+    },
+    {
+     "line": 4625,
+     "words": "that this 42nd Ode belongs to the main"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Harris puts at least part of the Odes in the last quarter of the first century. He reports Dean Bernard's suggestion of 150, and his private leaning to the close of the second century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6536,
+     "words": "We have expressed our belief that in part"
+    },
+    {
+     "line": 1077,
+     "words": "Bernard suggests 1 50 A.D."
+    },
+    {
+     "line": 1079,
+     "words": "thinks this date too early, and is rather disposed to press the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Psalms of Solomon are an older, Jewish collection; Harris says they are by common consent referred to the middle of the first century B.C.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1771,
+     "words": "consent, referred to the middle of the first century B.C."
+    },
+    {
+     "line": 1794,
+     "words": "severe morality of the traditional Pharisees"
+    },
+    {
+     "line": 4683,
+     "words": "The Pharisaism of the Psalms is trans"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Harris ties the gloom of the Psalms of Solomon to what Jerusalem suffered when the Romans under Pompey invaded.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1789,
+     "words": "the hard experiences through which Jerusalem"
+    },
+    {
+     "line": 1790,
+     "words": "passed at the hands of the Romans in the Invasion of Pompey"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Harris reads the Odes as Christian, by a Gentile in a mostly Jewish Christian community. He reports Harnack's view: a Jewish psalm-book later worked over by a Christian.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6516,
+     "words": "that the writer, while not a Jew"
+    },
+    {
+     "line": 6318,
+     "words": "surely mean that he is a proselyte, in the Christian sense, from"
+    },
+    {
+     "line": 655,
+     "words": "that the Odes of Solomon are a Jewish"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Harris holds that both Syriac texts were translated from Greek. He says the Psalms' original Hebrew is lost, and raises the possibility that the Odes too were first written in Hebrew.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3817,
+     "words": "This suggests that the Syriac as well as the Coptic has a"
+    },
+    {
+     "line": 1822,
+     "words": "new Syriac version is itself"
+    },
+    {
+     "line": 1821,
+     "words": "whose original Hebrew text has altogether dis"
+    },
+    {
+     "line": 3863,
+     "words": "Were the Odes written in Greek ?"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "statement": "Harris thinks the language of Ode 8 addresses a community that had suffered together, possibly the Jewish Christians who fled to Pella, though he will not affirm it positively.",
+   "anchors": [
+    {
+     "line": 5043,
+     "words": "dressed to a community of persons who have passed through"
+    },
+    {
+     "line": 5048,
+     "words": "that the persons addressed are those"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Harris's Syriac manuscript is paper, perhaps three or four centuries old, and imperfect at both ends. It had lain on his shelves with leaves from other Syriac manuscripts, which came from the Tigris region.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1840,
+     "words": "late period : its age may be between three and"
+    },
+    {
+     "line": 1853,
+     "words": "which came from the neighbourhood of the Tigris"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Ode 1 is not in the Syriac. Harris supplies it from the Coptic book Pistis Sophia, identifying it as the missing first Ode on a supposition about order.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6578,
+     "words": "This Ode is not in our Syriac text"
+    },
+    {
+     "line": 6580,
+     "words": "with the missing first Ode of our collection, on the supposition"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Harris cites outside witnesses to the Odes: Coptic quotations in the Pistis Sophia, which he puts in the late third century, and Lactantius, who quotes Ode 19 in Latin early in the fourth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6503,
+     "words": "of the Odes which have been transcribed by the author of"
+    },
+    {
+     "line": 6500,
+     "words": "composition amongst them is attested already by Lactantius"
+    },
+    {
+     "line": 2199,
+     "words": "our collection we find the very words quoted by Lactantius"
+    },
+    {
+     "line": 2229,
+     "words": "Odes preceded the Psalms. And further, since Lactantius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan garbles some words and verse numbers, as where 'grudging' is misread. Check the page before quoting; the Syriac pages are unreadable as text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6607,
+     "words": "High and Merciful there is no g^idging"
+    },
+    {
+     "file": "harris_odes-and-psalms-of-solomon_harris1911.txt",
+     "line": 32,
+     "words": "unreadable noise and must not be used"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Harris reports Bernard's theory that the Odes are songs of, or for, newly baptized people. He takes it seriously but withholds judgment, and notes Headlam's objection.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1075,
+     "words": "newly-baptized persons, or proper to be sung over such, and"
+    },
+    {
+     "line": 1474,
+     "words": "the Dead Sea. I reserve my own judgment as to whether such"
+    },
+    {
+     "line": 1573,
+     "words": "express his own spiritual experience, but it is not of Baptism that"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Harris says critics seem agreed that the Odes are probably of Syro-Palestinian origin. He himself thinks the language of Ode 41 suits the Church in Palestine best.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 642,
+     "words": "and that they are probably of Syro-Palestinian origin"
+    },
+    {
+     "line": 5341,
+     "words": "and the Church in Palestine better than that in Asia Minor"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a settled date for the Odes: Harris's survey of critics (lines 590-1540) and his concluding remarks (lines 6495-6561)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God's fellowship, freely given to those who need him",
+   "ref": "Ode 4",
+   "lines": [
+    6676,
+    6718
+   ],
+   "anchor": {
+    "line": 6698,
+    "words": "Thou hast given us thy fellowship"
+   },
+   "speaker": "The Ode's unnamed singer, addressing God",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "The singer says God gave fellowship not from need but because people need him, gives freely, and does not take back his promises.",
+   "limit": "One hymn's praise, in Harris's translation. Its opening about the holy place is read by Harris as historical, which is his interpretation."
+  },
+  {
+   "id": "p2",
+   "label": "The Spirit speaks in the singer; living water for all",
+   "ref": "Ode 6",
+   "lines": [
+    6925,
+    6969
+   ],
+   "anchor": {
+    "line": 6928,
+    "words": "so speaks in my members the Spirit of the Lord"
+   },
+   "speaker": "The Ode's unnamed singer",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "The singer says the Lord's Spirit speaks in him like a hand on a harp, and tells of a stream that no one could restrain and that revived the thirsty.",
+   "limit": "Poetic imagery from one hymn. Harris, following Ryle and James, takes the stream as the preaching of the Gospel; that is an editor's reading."
+  },
+  {
+   "id": "p3",
+   "label": "He became like me so that I might receive him",
+   "ref": "Ode 7",
+   "lines": [
+    7059,
+    7139
+   ],
+   "anchor": {
+    "line": 7076,
+    "words": "became like me, in order that I might receive Him"
+   },
+   "speaker": "The Ode's unnamed singer",
+   "questions": [
+    "C1.S1"
+   ],
+   "establishes": "The singer rejoices that the Lord became like him so that he could learn him without trembling, and foresees hatred taken from the earth because the knowledge of the Lord has arrived.",
+   "limit": "The Ode speaks of 'the Lord' and 'the Son'; taking it as the incarnation of Christ is Harris's reading. One hymn's voice."
+  },
+  {
+   "id": "p4",
+   "label": "Known and marked before they came into being",
+   "ref": "Ode 8",
+   "lines": [
+    7166,
+    7217
+   ],
+   "anchor": {
+    "line": 7203,
+    "words": "and before they came into being I took knowledge of them"
+   },
+   "speaker": "The singer, then a voice speaking as the Lord",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "A voice speaking as the Lord says he knew his own before they existed, set his seal on their faces, set his elect by his right hand, and asks who can oppose his handiwork.",
+   "limit": "A hymn, not a set teaching on predestination. The change of speaker from singer to Lord, and back near the end, is Harris's reading."
+  },
+  {
+   "id": "p5",
+   "label": "The cup of milk and the Virgin's painless birth",
+   "ref": "Ode 19",
+   "lines": [
+    7984,
+    8005
+   ],
+   "anchor": {
+    "line": 7995,
+    "words": "opened the womb of the"
+   },
+   "speaker": "The Ode's unnamed singer",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The Ode names Father, Son and Holy Spirit in an image of milk, and says the Virgin brought forth a Son without pain and without a midwife.",
+   "limit": "Harris calls this Ode's picture of God tritheistic and puts it in the second century at the earliest. His introduction gives it to another hand; his note first links it with Ode 8's author."
+  },
+  {
+   "id": "p6",
+   "label": "The Word before the world; the singer of another race",
+   "ref": "Ode 41",
+   "lines": [
+    9139,
+    9161
+   ],
+   "anchor": {
+    "line": 9157,
+    "words": "and light dawned from the Word"
+   },
+   "speaker": "The Ode's unnamed singer, as 'we' and then 'I'",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The singer praises the Messiah as Son of the Most High, the man humbled and then exalted, known before the foundation of the world to save souls.",
+   "limit": "Praise in one hymn, in Harris's translation, not a formal statement of doctrine. Harris takes 'from another race' to mean a Gentile among Jewish Christians; Harnack explains the lines differently."
+  },
+  {
+   "id": "p7",
+   "label": "Christ goes down to death and frees the dead",
+   "ref": "Ode 42",
+   "lines": [
+    9187,
+    9236
+   ],
+   "anchor": {
+    "line": 9203,
+    "words": "Sheol saw me and was"
+   },
+   "speaker": "The singer in the opening lines, then a voice Harris takes to be Christ; the dead cry out to him",
+   "questions": [
+    "C3.S5",
+    "C1.S3"
+   ],
+   "establishes": "The speaker goes down with death to its depth, gathers a company of the living among the dead, hears their plea for release from darkness, and calls them free and his own.",
+   "limit": "Harris doubts this Ode belongs to the main body and thinks it somewhat later. It is a poetic scene, in one hymn, not a set teaching about life after death."
+  },
+  {
+   "id": "p8",
+   "label": "A prayer for the Son of David to reign",
+   "ref": "Psalms of Solomon 17 (printed as Psalm 59 (60))",
+   "lines": [
+    9918,
+    10018
+   ],
+   "anchor": {
+    "line": 9978,
+    "words": "raise up to them their king"
+   },
+   "speaker": "The psalmist, praying for Israel",
+   "questions": [],
+   "establishes": "The psalmist prays God to raise a king, David's son, to purify Jerusalem, gather a holy people and judge the nations; it calls him the Lord Messiah.",
+   "limit": "A Jewish psalm that Harris dates before Christ, not an Ode. The text breaks off, and 'Lord Messiah' stands in this Syriac version."
+  }
+ ]
+}

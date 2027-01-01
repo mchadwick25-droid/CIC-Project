@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "sahagun-historia-general-de-las-cosas-de-nueva-esp/sahagun-historia-general-de-las-cosas-de-nueva-espana-volume-2",
+ "file": "sahagun_historia-general-de-las-cosas-de-nueva-espana-t2-spa_bustamante1829.txt",
+ "title": "General History of the Things of New Spain, volume 2 (Books V to IX), Sahagún",
+ "row_ids": [
+  "sahagun_historia-general-de-las-cosas-de-nueva-espana-t2-spa_bustamante1829--sahagun-historia-general-de-las-cosas-de-nueva-espana-volume-2-bustamante"
+ ],
+ "work_lines": [
+  13,
+  20506
+ ],
+ "in_brief": "A Franciscan's account of Mexican omens, speeches and rites, astronomy, rulers and merchants, gathered from natives to help preachers and confessors. This 1829 Spanish edition holds Books V to IX, with its editor's notes and a long supplement on Moctezuma that is not Sahagún's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is Fray Bernardino de Sahagún's. A closing note to Book VI says he himself translated that book into Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10928,
+     "words": "ñola por  el  dicho  P.  Fr."
+    },
+    {
+     "line": 10929,
+     "words": "no  de  Sahagun,  después  de  treinta"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The same note says Book VI was translated into Spanish in 1577, thirty years after it was written in Mexican.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10929,
+     "words": "después  de  treinta"
+    },
+    {
+     "line": 10931,
+     "words": "mexicana,  en  este  año  de   1577."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The list of Mexico's rulers in Book VIII is carried down to the year 1560.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12014,
+     "words": "hasta  el  año  de   1560."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "Book VI was first written in Mexican (Nahuatl) and then put into Spanish. This edition prints Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10930,
+     "words": "años  que  se  escribió  en  la  lengua"
+    },
+    {
+     "line": 6,
+     "words": "Language: spa"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "This volume holds Books V to IX: omens, Mexican rhetoric and moral theology, the sun, moon and years, rulers and government, and merchants and craftsmen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "DE  LOS  AGÜEROS  Y  PRONÓSTICOS"
+    },
+    {
+     "line": 1548,
+     "words": "DE  LA  RETORICA,  FILOSOFÍA  MORAL"
+    },
+    {
+     "line": 11009,
+     "words": "DE  LA  ASTROLOGIA  NATURAL,"
+    },
+    {
+     "line": 12004,
+     "words": "DE  LOS  REYES  Y  SEÑORES,"
+    },
+    {
+     "line": 14922,
+     "words": "DE  LOS  MERCADERES   Y  OFICIALES,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The author says the omens are set down so the physician can easily understand natives who come afflicted by them. Of the appendix's separate superstitions, he tells preachers and confessors to search them out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "harta  de  esta  enfermedad;  y  porque  cuando"
+    },
+    {
+     "line": 1358,
+     "words": "Los  dientes  predicadores  y  confesores,  busquenlas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He says the native fables in Book VII are set down so that preachers and confessors may cure the people of what he calls their blindness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10959,
+     "words": "ser  engañada;  pues  á  propósito  que  sean  curados"
+    },
+    {
+     "line": 10960,
+     "words": "de  sus  cegueras,  así  por  medio  de  los  predicadores"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He traces worship of sun, moon and elements, among Greeks and Romans as among natives, partly to original sin and partly to Satan. He calls the natives easily deceived.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10950,
+     "words": "Esto  provino  en"
+    },
+    {
+     "line": 10958,
+     "words": "sas entre  esta  gente  tan  párbula,  y  tan  fácil  para"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He says natives gave the Book VII account in plain common speech; many synonyms were written down on purpose to record every word and turn of phrase.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10978,
+     "words": "los  mismos  naturales    dieron   la"
+    },
+    {
+     "line": 10990,
+     "words": "á  posta,  por   saber  y  escribir  todos  los  vocablos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Answering rivals who called these books fictions, he says no one could invent the language of Book VI, and that knowledgeable natives would confirm it as their ancestors'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1529,
+     "words": "muy  á  buena   luz,   que   lo   que   algunos    émulos   han"
+    },
+    {
+     "line": 1537,
+     "words": "fueran  preguntados,    afirmarían    que    este  lenguage  es"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Carlos María de Bustamante published it in Mexico in 1829 with his own notes and supplements.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "dala a luz con notas y suplementos Carlos Maria de Bustamante"
+    },
+    {
+     "line": 4,
+     "words": "1829 (title page, OCR line 37)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The long history of Moctezuma added to Book VIII is the editor's, not Sahagún's; his footnote says it rests mostly on Alvarado Tezozomoc's manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17674,
+     "words": "el  editor  de  la  historia  del  P.  Sahagun  en  México."
+    },
+    {
+     "line": 17697,
+     "words": "(*)  Esta  historia  redactada  en  la  mayor  parte  de  los  manuscritos  de"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Bustamante introduces Book V by calling its omens a sad picture of ignorance and error, and also blames Spanish colonial rule for keeping such beliefs alive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "para  presentar  al   mundo   el  triste  cuadro"
+    },
+    {
+     "line": 101,
+     "words": "bierno colonial   bajo   que   vivimos"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The pages mix the friar's text with the editor's footnotes and essays, and the scan is rough. Check whose voice a line is before quoting it.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "capítulos   del   quinto   libro   del  P.    Sahagun,"
+    },
+    {
+     "line": 1369,
+     "words": "Los  razonamientos   de   los   Tlamacazques"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a place of composition: prologues to Books V to VIII (lines 52-82, 1500-1545, 10942-10993, 11955-12000) and the Book VI closing note"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "how this volume's text reached Bustamante: title page, lines 13-49, and the editor's notes at lines 84-148 and 1367-1490"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the friar records omens",
+   "ref": "Prologue to Book V",
+   "lines": [
+    52,
+    82
+   ],
+   "anchor": {
+    "line": 75,
+    "words": "harta  de  esta  enfermedad;  y  porque"
+   },
+   "speaker": "Sahagún",
+   "questions": [],
+   "establishes": "Seeking hidden and future things, sometimes through the devil, is a sickness of all humanity, shared by natives; recording their omens lets the healer understand them.",
+   "limit": "A missionary's diagnosis of native practice, written for those who would correct it."
+  },
+  {
+   "id": "p2",
+   "label": "The friar defends the native speeches as genuine",
+   "ref": "Prologue to Book VI",
+   "lines": [
+    1500,
+    1542
+   ],
+   "anchor": {
+    "line": 1529,
+    "words": "muy  á  buena   luz,   que   lo   que   algunos"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He praises Mexican orators and rulers, says they have now lost everything, and rejects charges that his books are inventions.",
+   "limit": "His own defence of his work. It vouches for the speeches but does not show how each was taken down. The footnote blaming the Spaniards is the editor's."
+  },
+  {
+   "id": "p3",
+   "label": "Native confession, once in a life",
+   "ref": "Book VI, ch. 7",
+   "lines": [
+    2590,
+    2881
+   ],
+   "anchor": {
+    "line": 2593,
+    "words": "tiempo  de  su   infidelidad,  una  vez  en  la   vida"
+   },
+   "speaker": "Sahagún reporting a prayer and a speech by a native priest",
+   "questions": [],
+   "establishes": "Before Tezcatlipoca a priest prays for the penitent, urges a new life, and sets penance: service, bloodletting, a slave to sacrifice, offerings and alms.",
+   "limit": "A pre-Christian rite in the friar's wording, with words such as sin and hell. The footnotes are the editor's."
+  },
+  {
+   "id": "p4",
+   "label": "The midwife's washing and naming of a newborn",
+   "ref": "Book VI, ch. 37",
+   "lines": [
+    9356,
+    9534
+   ],
+   "anchor": {
+    "line": 9505,
+    "words": "partera  ó  sacerdotiza  que  le  bautizó"
+   },
+   "speaker": "Sahagún, reporting the midwife's words",
+   "questions": [],
+   "establishes": "The midwife gives water to the child's mouth, chest, head and body, prays it be cleansed and born anew, offers it to the gods, and names it.",
+   "limit": "A native rite the friar calls baptism, not Christian baptism. Footnotes comparing it with the Gospel are the editor's."
+  },
+  {
+   "id": "p5",
+   "label": "The author warns about the astronomy book",
+   "ref": "Note to the reader, Book VII",
+   "lines": [
+    10971,
+    10993
+   ],
+   "anchor": {
+    "line": 10990,
+    "words": "á  posta,  por   saber  y  escribir  todos"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The Spanish is plain because natives told it plainly and understood little astronomy; repeated synonyms were recorded on purpose.",
+   "limit": "The friar's judgment of his informants' knowledge. It concerns Book VII above all, though the synonyms run through the whole work."
+  },
+  {
+   "id": "p6",
+   "label": "Smallpox, conquest and the destroyed idols",
+   "ref": "Book VIII, ch. 1",
+   "lines": [
+    12170,
+    12202
+   ],
+   "anchor": {
+    "line": 12199,
+    "words": "de  señor  san  Francisco,  que  han  convertido"
+   },
+   "speaker": "Sahagún",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Smallpox killed so many that bodies were thrown into canals; then came conquest, and Franciscans and other ministers destroyed the idols and planted the faith.",
+   "limit": "A brief entry in a list of rulers, from the missionary side. That the natives were converted is the friar's own summary, given in one clause."
+  },
+  {
+   "id": "p7",
+   "label": "From Cortés's landing to the friars' arrival",
+   "ref": "Book VIII, ch. 7",
+   "lines": [
+    12724,
+    12890
+   ],
+   "anchor": {
+    "line": 12869,
+    "words": "una  pedrada   que   le  dieron   sus   mismos  vasallos"
+   },
+   "speaker": "Sahagún",
+   "questions": [],
+   "establishes": "Summarises the march, the killing at Cholula, Alvarado's massacre at a feast, the flight and fall of the city, and twelve Franciscans' arrival.",
+   "limit": "A short annal; he sends readers to Book XII. It says Moctezuma died in Spanish hands from a stone thrown by his own subjects."
+  },
+  {
+   "id": "p8",
+   "label": "Twins, the evil eye and lost teeth",
+   "ref": "Appendix to Book V, closing items",
+   "lines": [
+    1330,
+    1362
+   ],
+   "anchor": {
+    "line": 1335,
+    "words": "cían que  si  entraba  un  mellizo"
+   },
+   "speaker": "Sahagún, reporting native beliefs and judging them",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "Natives said a twin could cast the evil eye on cooking tamales. The friar says such beliefs harm the Catholic faith, and preachers and confessors should know them and preach against them.",
+   "limit": "The friar's report and verdict. He says he gives only a few of many such beliefs."
+  }
+ ]
+}

@@ -1,0 +1,502 @@
+{
+ "schema_version": 1,
+ "work_key": "remonstrants-secunda-remonstrantia-cum-contra-remo/secunda-remonstrantia-of-the-remonstrant-ministers-of-hollan",
+ "file": "remonstrants_secunda-remonstrantia-cum-contra-remonstrantia-lat_orlers1617.txt",
+ "title": "The Second Remonstrance of the Remonstrant ministers to the States of Holland (1617), in Latin",
+ "row_ids": [
+  "remonstrants_secunda-remonstrantia-cum-contra-remonstrantia-lat_orlers1617--secunda-remonstrantia-of-the-remonstrant-ministers-of"
+ ],
+ "work_lines": [
+  25,
+  942
+ ],
+ "in_brief": "The Remonstrant ministers' petition to the States of Holland in April 1617, printed in Latin from Dutch. It answers the charge that their teaching was new and turns that charge on their opponents. A hostile translator's note precedes it. The scan needs checking for exact wording.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A petition to the States of Holland and West Friesland, headed as a second Remonstrance or supplication from the ministers called Remonstrants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "LIBELLVS     SVPPLEX,"
+    },
+    {
+     "line": 312,
+     "words": "Ordinibvs,  a  Miniftris  Ecclefiarum"
+    },
+    {
+     "line": 314,
+     "words": "qui  Remmdrantes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It speaks in the name of the Remonstrant ministers as a body, the men who had laid their grievances before the States in 1610.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "Iniftri  Ecclefiamm"
+    },
+    {
+     "line": 330,
+     "words": "qui  Anno  1  6  1  o,  gravamina  fua"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The file header reports that the host catalogue names Uytenbogaert's Dutch 'Copye van seker vertooch' as the original. Heering (1919) traces the petition to a meeting of leading Remonstrants at his house.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "the host catalogue names Jan Uytenbogaert's 'Copye van seker vertooch' as the Dutch original"
+    },
+    {
+     "file": "heering_de-remonstranten-gedenkboek-nld_1919.txt",
+     "line": 5430,
+     "words": "van het jaar 1617 waren ten huize van Wtenbogaert"
+    },
+    {
+     "file": "heering_de-remonstranten-gedenkboek-nld_1919.txt",
+     "line": 5438,
+     "words": "van een nieuw vertoog of tweede remonstrantie, welke"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "It was presented in April 1617; the reply bound with it was presented in August that year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 316,
+     "words": "cantur 3  m  Aprili    Anno  1 6  i 7."
+    },
+    {
+     "line": 965,
+     "words": "Weft-Frijid in  Augujio  bujus  anni  i6ij.  In  qua  clare"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to the States of Holland and West Friesland, the writers' own highest magistrate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "Potentibusac Nobilibus DominisPD."
+    },
+    {
+     "line": 334,
+     "words": "fupremo ipforum Magiffratu"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The ministers write because opponents had persuaded some States members, and Prince Maurice, that their predestination teaching was new, hindering decrees of toleration.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 336,
+     "words": "verfarios  ipforum  Contrd-Remonftrantes  3nonnu\\lis  Illuft.  Confe£  _"
+    },
+    {
+     "line": 338,
+     "words": "Mamitio  hanc  perfuafionem  impreffifle,  (cntentiam  Remonftran-  inJufta  aC\""
+    },
+    {
+     "line": 347,
+     "words": "re,autpaulbante,  primumcfle  propofitam,  ac  proinde  Novam"
+    },
+    {
+     "line": 353,
+     "words": "impedimento  efle,  quo  minus  Decreta"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It argues one side: the Remonstrants' teaching is old, resting on Scripture and early Reformed writers, and their Contra-Remonstrant opponents bring the novelties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "dicunt  Remonftrantes  fententia"
+    },
+    {
+     "line": 793,
+     "words": "fttames10\"  °*IU  nac  occa^onQ  eo  conftringuntur ,  diverfas  Novitates  quas"
+    },
+    {
+     "line": 795,
+     "words": "Contra-Remonftrantes  docent  contra  primam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is a Latin translation from Dutch, made so that churches abroad could learn of the Dutch controversy. The translator writes in the first person.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "Ex  Belgicis  in  LatiwtmUnguamfideliter  tranjlau}ut  ex  iis  Refefmm"
+    },
+    {
+     "line": 76,
+     "words": "Ecclefa  extermAe  Centroverfiis  Belgicis  plenitcs  cognofterepfftnt»"
+    },
+    {
+     "line": 294,
+     "words": "tturum,fim  tuigratiam,  benevole  LeBor.ex  Belgicis  Latina"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Printed at Leiden by Johannes Orlers in 1617, with the Contra-Remonstrants' answer to it in the same volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "Lvgdvni-BatavorVm,"
+    },
+    {
+     "line": 81,
+     "words": "Apud  Iohaknem  OrlekSj  1617."
+    },
+    {
+     "line": 65,
+     "words": "feu  Refponfio  ad  eam  >  Reformatorum  earundem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The translator's opening note to the reader is not the Remonstrants' voice. It complains that Remonstrants, favoured by magistrates, occupy pulpits, mostly against the congregations' will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "rim  RemonfiranteSj  favore  UWagifiratuum,  eorum  maxime"
+    },
+    {
+     "line": 219,
+     "words": "invitisplerumque  Ecc/efijs,  occupant,reiiquos,  qui  fcntenti&"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The translator's note says the name Remonstrants comes from the earlier petition, which set out their view of predestination and related points in five articles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "quis  SymmyHisfiuis,  atque  infcijs  &  pr&teritis  Ecclefiis,  Re."
+    },
+    {
+     "line": 135,
+     "words": "de  Perfeverantia"
+    },
+    {
+     "line": 141,
+     "words": "aut  reijciatur.  Ab  hac  Remonfirantia  poftmodum,  diftinclio*"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The two sides dispute who is new. The Contra-Remonstrants answer that the Remonstrants proposed new doctrines never examined by a lawful church assembly.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 983,
+     "words": "&  receptum  ordinem  harum  Ecclefiarum,qua?darrii>"
+    },
+    {
+     "line": 984,
+     "words": "nova  atque  in  hifce  Ecclefijs  Reformatis  nunquam"
+    },
+    {
+     "line": 988,
+     "words": "dogmata,  quaz  in  nullo  legitimo  Eccfefiaftitico  conventu  harum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "To show its age it appeals to Melanchthon's books, Bullinger's Decades, Anastasius's Dutch guide for lay people, Snecanus and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "Phtlippi  Melantkhonis  libri,  in  quibus  fentcntia  Remonftran-  !p?au"
+    },
+    {
+     "line": 531,
+     "words": "quilibcrabinitio  Reformationis  diligentras  mhifcc  regionibus"
+    },
+    {
+     "line": 563,
+     "words": "mationis,quam  libellus  Anaftafi,]  Vefaani  Paftoris  Garderenfis  m  Ge]  ,ri"
+    },
+    {
+     "line": 645,
+     "words": "publicis  fcriptis  doeta"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan text with long s read as f and ligatures garbled. Check exact wording against the page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "long s as f throughout"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Latin closing petition ends with 'if this be done, etc.', so the final formula is cut short in this print.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 936,
+     "words": "tantibus  benignc  concedaturt  Qijod  ii  fiat,  &c."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Charges nine and eleven name 'Remonstrants' as the ones condemning or refusing. The Contra-Remonstrants' answer restates both as charges against themselves, so check the page before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 873,
+     "words": "vero  damnant fententiam  noftram  nofque  indignos"
+    },
+    {
+     "line": 894,
+     "words": "nonnulli Remonftrantes non concedunt"
+    },
+    {
+     "line": 5366,
+     "words": "Nona Novitas, quz nobis lmputatur, hasc eft, Nos condemnan"
+    },
+    {
+     "line": 6278,
+     "words": "Vndecima&  poftrema  Novitas  ,  quam  nobis  Remonftrantesi"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "a named drafter or signature: the title pages and translator's note, lines 25-300, and the petition's opening and close, lines 303-440 and 870-942"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the petition was written: its heading and close, lines 303-440 and 870-942"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why they write: the charge of novelty",
+   "ref": "Opening of the petition",
+   "lines": [
+    319,
+    431
+   ],
+   "anchor": {
+    "line": 397,
+    "words": "jpl-os  admirari"
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [],
+   "establishes": "They report opponents' accusations, a campaign of subscriptions against toleration, and refusal of congregations, then say the cry of novelty was once used against Christians.",
+   "limit": "A petitioner's account of its opponents. The motives and the plot it alleges are its own claims."
+  },
+  {
+   "id": "p2",
+   "label": "Scripture and the early church as the test",
+   "ref": "On antiquity",
+   "lines": [
+    429,
+    468
+   ],
+   "anchor": {
+    "line": 434,
+    "words": "probrare\",  quibus  pridem  tantum  negotijfuit jftttiquitateS.Scri*"
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "They ask to be shown new from Scripture or the early Fathers, and say forty years of opposing teaching cannot outweigh the antiquity of Scripture.",
+   "limit": "A challenge, not a demonstration. They appeal to the Fathers here but do not work through their writings on the disputed points."
+  },
+  {
+   "id": "p3",
+   "label": "Witnesses from the early Reformation",
+   "ref": "Precedents, in the Netherlands and abroad",
+   "lines": [
+    469,
+    688
+   ],
+   "anchor": {
+    "line": 469,
+    "words": "Phtlippi  Melantkhonis  libri,  in  quibus  fentcntia  Remonftran-  !p?au"
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "They list reformers, books, confessions and Dutch ministers as holding or leaning towards their view of predestination, or not teaching their opponents'. They claim a 1582 Haarlem synod left toleration of doubting ministers undecided.",
+   "limit": "Their own selection and reading of earlier writers, offered to win a case. The Contra-Remonstrants' answer disputes their reading of the Haarlem synod (lines 4243-4285). Names and dates are badly scanned in places."
+  },
+  {
+   "id": "p4",
+   "label": "Confession and Catechism cannot settle it",
+   "ref": "On the church's formulas",
+   "lines": [
+    706,
+    789
+   ],
+   "anchor": {
+    "line": 713,
+    "words": "Dei  Verbum  cxaminabilia"
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [
+    "C4.S4",
+    "C6.S3",
+    "C5.S1d"
+   ],
+   "establishes": "They say these human writings must be tested by God's word, that the Confession's wording can hold both views, and that Catechism teaching on baptism implies grace can be lost.",
+   "limit": "One side's reading of the formulas. The argument from the Catechism is the petitioners' own inference."
+  },
+  {
+   "id": "p5",
+   "label": "Novelties charged: predestination and grace",
+   "ref": "Charges one to seven",
+   "lines": [
+    791,
+    852
+   ],
+   "anchor": {
+    "line": 797,
+    "words": "Prima.        formationem.     1.  Gomarus3T?eftns ,  Triglanditu  alijqnc  docenz"
+   },
+   "speaker": "The Remonstrant ministers, describing their opponents",
+   "questions": [
+    "C4.S3",
+    "C4.S2",
+    "C3.S7"
+   ],
+   "establishes": "They charge named opponents with teaching that God made some for condemnation and compels sin, and that parents cannot be certain their dead baptised infants are saved.",
+   "limit": "Accusations by opponents. They must not be taken as the Contra-Remonstrants' own statement of their doctrine."
+  },
+  {
+   "id": "p6",
+   "label": "Novelties charged: subscriptions, writings, magistrates",
+   "ref": "Charges eight to eleven",
+   "lines": [
+    853,
+    898
+   ],
+   "anchor": {
+    "line": 878,
+    "words": "lica?&  indubitatas  Chriftiana:  fidei  noftra;  breviter  continetur.  10."
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [
+    "C6.S7",
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "They object to new baptismal questions, to being condemned though no synod had condemned them, to binding ministers to human writings, and to denying magistrates final oversight of church affairs.",
+   "limit": "A party's case made to magistrates. Charges nine and eleven print 'Remonstrants' where the context requires their opponents."
+  },
+  {
+   "id": "p7",
+   "label": "The request: protection and freedom to worship",
+   "ref": "Closing petition",
+   "lines": [
+    900,
+    938
+   ],
+   "anchor": {
+    "line": 926,
+    "words": "rcat  Chriftianorum  mcmbrorura Ecclefia?  in  urbc  Amftelodamcn-  t;  Vf ...  -."
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [],
+   "establishes": "They ask not to be judged by slanders. If true union under the States' decrees cannot be reached, they ask free exercise of religion, at Amsterdam and elsewhere, for their members and the Contra-Remonstrants alike.",
+   "limit": "A request only. It does not show what the States answered."
+  },
+  {
+   "id": "p8",
+   "label": "The translator's account of the quarrel",
+   "ref": "Note to the reader",
+   "lines": [
+    84,
+    300
+   ],
+   "anchor": {
+    "line": 88,
+    "words": "g^^l^g^^py  Xagitavit  jam  annos  aliquot>  benevott"
+   },
+   "speaker": "The unnamed Latin translator",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Tells the quarrel from Arminius at Leiden through the 1610 petition, the Hague conference and the toleration decree to the call for a national synod.",
+   "limit": "A narrator who sides visibly against the Remonstrants. Use it as a contemporary's account, not as neutral history."
+  }
+ ]
+}

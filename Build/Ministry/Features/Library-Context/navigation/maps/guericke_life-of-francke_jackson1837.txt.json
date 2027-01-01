@@ -1,0 +1,11 @@
+{"file":"guericke_life-of-francke_jackson1837.txt","sha256":"b084fe1e0f78012184da3a98b3673c668217fed84206c2e569ee2a16740fd2c8","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":93109,"covered":0.734,"families":{"chapter":{"n":7,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":7807,"ok":true}},"contents_lines":[[371,446],[377,422],[2640,2683],[4208,4221],[4669,4684],[4696,4724],[5643,5667]]},"sections":[
+["contents",1,"CONTENTS.",374,455,287,1,"1dd4b4ec7ae3"],
+["chapter1",1,"CHAPTER I.",458,1395,7291,0,"5a6dfb90c4a3"],
+["chapter2",1,"CHAPTER II.",1398,1866,3524,0,"18c71f050f9a"],
+["chapter3",1,"CHAPTER III.",1869,2694,6510,0,"c4a804b303bf"],
+["chapter4",1,"CHAPTER IV.",2697,4845,16473,0,"443e3a97df45"],
+["chapter5",1,"CHAPTER V.",4848,5971,8323,0,"3d152d12961d"],
+["chapter6",1,"CHAPTER VI.",5974,7769,14242,0,"96cbdba414a8"],
+["chapter7",1,"CHAPTER VII.",7772,9306,12024,0,"6b8b9a424fdd"],
+["appendix",1,"APPENDIX :",9309,12102,23375,5,"c80ffeefb1ff"]
+]}

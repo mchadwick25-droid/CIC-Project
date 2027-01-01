@@ -1,0 +1,463 @@
+{
+ "schema_version": 1,
+ "work_key": "matthew-of-edessa-chronique-with-gregory-the-pries/matthew-of-edessa-chronicle-with-the-continuation-of-gregory",
+ "file": "matthew-of-edessa_chronique-with-gregory-the-priest-fra_dulaurier1858.txt",
+ "title": "Matthew of Edessa's Chronicle, with the continuation by Gregory the Priest (French)",
+ "row_ids": [
+  "matthew-of-edessa_chronique-with-gregory-the-priest-fra_dulaurier1858--matthew-of-edessa-chronicle-french-dulaurier-1858"
+ ],
+ "work_lines": [
+  1186,
+  15724
+ ],
+ "in_brief": "Matthew, a monk born in Edessa, wrote a year by year chronicle of wars and calamities to 1136, read as God's punishment for sins. Gregory the Priest carried it to 1162. The held text is Dulaurier's French of 1858, in uncorrected scan text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The chronicler names himself Matthew of Edessa, born in that city, a monk, and later in the same preface a convent superior.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4886,
+     "words": "moi, Matthieu d'Edesse, né dans"
+    },
+    {
+     "line": 4887,
+     "words": "cette ville, et moine"
+    },
+    {
+     "line": 4917,
+     "words": "Matthieu d'Edesse, supérieur"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Dulaurier says Matthew's birth and death dates are unknown, but he lived past 1136, where his book ends. He rejects as groundless a modern Armenian historian's guess that Matthew died at Edessa in 1144.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "La date de sa naissance et"
+    },
+    {
+     "line": 477,
+     "words": "que son existence dut se prolonger"
+    },
+    {
+     "line": 479,
+     "words": "sans aucun fondement qu'un historien arménien"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The continuator calls himself Gregory, a secular priest, and tells of urging the few who stayed in K'éçoun to defend the city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14061,
+     "words": "l'humble Grégoire, prêtre séculier"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Dulaurier judges that Gregory must have been Matthew's disciple, from his like hostility to the Greeks and like judgments of events and people.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1007,
+     "words": "disciple, si l'on on juge par l'animosité extrême"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The title gives 962 to 1136, with the continuation to 1162. The first numbered entry, a famine, is dated to 952-953.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "(962-1136) avec la Continuation"
+    },
+    {
+     "line": 1192,
+     "words": "I. En l'année A01 de l'ère arménienne"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The work is a chronicle, set down year by year and dated by the Armenian era, in three parts followed by Gregory's continuation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1192,
+     "words": "de l'ère arménienne"
+    },
+    {
+     "line": 4842,
+     "words": "DEUXIÈME PARTIE."
+    },
+    {
+     "line": 10479,
+     "words": "TROISIÈME PARTIE."
+    },
+    {
+     "line": 14011,
+     "words": "CONTINUATION"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Matthew says he writes so that the memory of his nation's calamities, which he takes as God's punishment for sins, is not lost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4898,
+     "words": "nos fautes ont attirées sur les contrées chrétiennes"
+    },
+    {
+     "line": 4910,
+     "words": "voulu que le souvenir en fût perdu"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Matthew addresses his book to lovers of history who come after him, so that they can find the times and disasters of past ages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4889,
+     "words": "comme un monument pour ceux qui aiment à"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Matthew says he drew on eyewitnesses, on people who had heard accounts and on readers of histories; in the third part he adds histories he read himself and old men he questioned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4851,
+     "words": "les témoins oculaires des"
+    },
+    {
+     "line": 10608,
+     "words": "discutant ce que nos lectures"
+    },
+    {
+     "line": 10619,
+     "words": "suite les vieillards"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Dulaurier describes Matthew as a passionate enemy of the Council of Chalcedon, bitter against Greeks, Turks and the Franks, though professing two natures in Christ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 860,
+     "words": "adversaire passionné du concile de Chalcédoine"
+    },
+    {
+     "line": 872,
+     "words": "dogme des deux natures"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Dulaurier calls Matthew credulous and little learned, says he wholly confuses Bagratid chronology before the second part, and sometimes cuts short Bible quotations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 852,
+     "words": "il est crédule comme un pauvre"
+    },
+    {
+     "line": 703,
+     "words": "il brouille entièrement la"
+    },
+    {
+     "line": 722,
+     "words": "il lui arrive parfois"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "This is Dulaurier's French from the Armenian. He calls it the first translation into a European language; he had earlier published the First Crusade portion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "voit ici le jour, traduit pour la"
+    },
+    {
+     "line": 1106,
+     "words": "J avais déjà publié en 1850"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Dulaurier used three Paris manuscripts: one stops at 1081-1082, one faulty copy reaches 1111-1112, and an 1849 copy supplies the end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1066,
+     "words": "Ma version a été faite sur trois manuscrits"
+    },
+    {
+     "line": 1076,
+     "words": "comprend les 120 premiers"
+    },
+    {
+     "line": 1095,
+     "words": "Le troisième manuscrit est une copie"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Dulaurier says later authors seem to have ignored Matthew, except the fourteenth-century constable Sempad, who abridged him without naming him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 665,
+     "words": "à l'exception du connétable Sempadj"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is the archive's own scan text, not corrected. Some numbers, names and running heads are garbled, so check figures against the page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Dulaurier says Matthew names no author or book among his sources. He supposes that Matthew used Armenian books or memoirs of the time that are now lost.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 657,
+     "words": "car il ne cite ni un seul nom propre"
+    },
+    {
+     "line": 819,
+     "words": "nécessairement faire usage de livres ou de mé"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Dulaurier's preface, lines 180-1180, for where the chronicle was finished (he says Matthew later seems to have retired to K'éçoun but that the materials were gathered at Edessa)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Matthew wrote, and from whom",
+   "ref": "Opening of the Second Part",
+   "lines": [
+    4842,
+    4918
+   ],
+   "anchor": {
+    "line": 4851,
+    "words": "les témoins oculaires des"
+   },
+   "speaker": "Matthew of Edessa",
+   "questions": [
+    "C16.S1",
+    "C14.S1"
+   ],
+   "establishes": "Matthew's sources, eight years of searching, and his aim of keeping the memory of disasters that he reads as God's punishment for sins.",
+   "limit": "One monk's account of his own method and his own reading of the calamities."
+  },
+  {
+   "id": "p2",
+   "label": "Matthew resumes his work",
+   "ref": "Opening of the Third Part (ch. CLXXI)",
+   "lines": [
+    10479,
+    10709
+   ],
+   "anchor": {
+    "line": 10607,
+    "words": "consacré à notre œuvre quinzé années"
+   },
+   "speaker": "Matthew of Edessa",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He says he had stopped, then took up the work again; he gathered materials at Edessa, spent fifteen years, read histories and consulted old men.",
+   "limit": "His own description of his labour, with conventional humility. Dulaurier remarks that he never names the histories he used."
+  },
+  {
+   "id": "p3",
+   "label": "A village priest gives communion before the massacre",
+   "ref": "ch. LXXXVI",
+   "lines": [
+    5721,
+    5830
+   ],
+   "anchor": {
+    "line": 5767,
+    "words": "que Christophe survécut seul avec ses fils"
+   },
+   "speaker": "Matthew of Edessa",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Matthew tells how the priest Christopher gathered his villagers in church, gave them communion, and how they went out one by one to die.",
+   "limit": "Matthew's telling of a martyrdom, set in 1062-1063, within the story of a wider raid. He does not say here who told him. The Armenian year is misread in the scan."
+  },
+  {
+   "id": "p4",
+   "label": "Emperor Ducas presses union and King Kakig tears it up",
+   "ref": "ch. XCIII, first part",
+   "lines": [
+    6415,
+    6510
+   ],
+   "anchor": {
+    "line": 6460,
+    "words": "Nous ne pouvons rien sansKakig"
+   },
+   "speaker": "Matthew of Edessa, reporting the speakers",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "In Matthew's telling, the emperor demands Armenian conformity, a teacher drafts a union, and Kakig tears it up before him.",
+   "limit": "A hostile Armenian account of Greek aims; the speeches are as the chronicler gives them.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p5",
+   "label": "King Kakig's confession of faith",
+   "ref": "ch. XCIII, the discourse",
+   "lines": [
+    6506,
+    7139
+   ],
+   "anchor": {
+    "line": 6784,
+    "words": "deux natures, car il y a en Jésus-Christ"
+   },
+   "speaker": "Kakig II, as given by Matthew",
+   "questions": [
+    "C2.S3",
+    "C1.S2",
+    "C7.S2",
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "A long statement of Armenian belief on the Trinity and Christ's two natures, with anathemas. It defends unmixed wine and unleavened bread, keeping the Nativity on 6 January, and a five-day fast after Septuagesima.",
+   "limit": "Presented as Kakig's own text, and Dulaurier accepts it as such. That the emperor and the Greek scholars approved it is Matthew's report.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "The holy fire fails at the Sepulchre",
+   "ref": "ch. CLXX",
+   "lines": [
+    10432,
+    10478
+   ],
+   "anchor": {
+    "line": 10434,
+    "words": "sainte cité de Jérusalem. Lalumière du tombeau"
+   },
+   "speaker": "Matthew of Edessa",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Matthew says the light at Christ's tomb did not kindle on Holy Saturday, lays this to the Christians' sins, including Frankish abuses, and says it kindled on Easter Sunday after the Franks made amends.",
+   "limit": "An Armenian monk's explanation of the event, written against Frankish conduct."
+  },
+  {
+   "id": "p7",
+   "label": "The crusaders arrive",
+   "ref": "ch. CL (number lost in the scan)",
+   "lines": [
+    9574,
+    9729
+   ],
+   "anchor": {
+    "line": 9591,
+    "words": "C'est avec leurs bras que"
+   },
+   "speaker": "Matthew of Edessa",
+   "questions": [],
+   "establishes": "Matthew greets the Frankish expedition as a prophecy fulfilled and as God's arm against the Persians, then describes its march, the leaders' oath with Alexis and the taking of Nicaea.",
+   "limit": "His first welcome; elsewhere he condemns Frankish conduct. The huge numbers and the leaders' piety are as he gives them."
+  },
+  {
+   "id": "p8",
+   "label": "Gregory on the fall of Edessa, 1144",
+   "ref": "Continuation, end of ch. CCLVI and ch. CCLVII",
+   "lines": [
+    14133,
+    14245
+   ],
+   "anchor": {
+    "line": 14152,
+    "words": "protomartyr saint Étienne"
+   },
+   "speaker": "Gregory the Priest",
+   "questions": [
+    "C9.S1",
+    "C14.S1"
+   ],
+   "establishes": "Gregory describes Zangi's capture of Edessa, the crush at the citadel gate, the killing of captive Franks and an order to spare the other Christians. He explains the fall by the Edessans' sins.",
+   "limit": "The continuator's account and moral judgment, not Matthew's."
+  }
+ ]
+}

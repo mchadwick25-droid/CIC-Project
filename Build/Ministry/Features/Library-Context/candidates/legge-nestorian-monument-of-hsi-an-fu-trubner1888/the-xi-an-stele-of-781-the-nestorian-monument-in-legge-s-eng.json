@@ -1,0 +1,426 @@
+{
+ "schema_version": 1,
+ "work_key": "legge-nestorian-monument-of-hsi-an-fu-trubner1888/the-xi-an-stele-of-781-the-nestorian-monument-in-legge-s-eng",
+ "file": "legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt",
+ "title": "The Xi'an stele of 781 (the Nestorian Monument), translated by James Legge",
+ "row_ids": [
+  "legge_nestorian-monument-of-hsi-an-fu_trubner1888--xi-an-stele-in-legge-s-english"
+ ],
+ "work_lines": [
+  353,
+  3564
+ ],
+ "in_brief": "An inscription of 781 in which Christians in China set out their teaching, tell how emperors favoured them, and praise God and the throne. Legge translated it in 1888 with notes. It is their own account, and his English, not the Chinese.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The inscription's heading says it was handed down by Ching-tsing, a priest of the Ta Ts'in monastery. A Syriac line beneath, in Legge's translation, names Adam, presbyter, chorepiscopos and Papas of China.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 364,
+     "words": "Handed down by Ching-tsing, a priest of the Ta Ts'in"
+    },
+    {
+     "line": 367,
+     "words": "Adam, Presbyter and Chorepiscopos, and Papas"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The closing notices, as Legge translates them, say Yezdbuzid, presbyter and chorepiscopos of the royal city, erected the stone, and a secretary of state, Lii Hsiu-yen, wrote it out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3522,
+     "words": "my lord Yezdbuzid, Presbyter and Chorepiscopos"
+    },
+    {
+     "line": 3454,
+     "words": "Written out by Lii Hsiu-yen, Secretary of State"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The inscription gives its erection as the second year of Chien-chung, which Legge dates A.D. 781, on the seventh day of the first month, a Sunday.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3444,
+     "words": "Erected in the second year of the period Chien-chung"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "It dates itself in the days of the patriarch Hanan-Yeshu'. Legge, citing Assemani, says that patriarch died in 778, and suggests the news had not reached Ch'ang-an.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3451,
+     "words": "In the days of the Father of Fathers, my lord Hanan"
+    },
+    {
+     "line": 3472,
+     "words": "was created Patriarch of the Nestorians"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writers say they wished to engrave on a great pillar their sense of the eminent events they had related, and so add a eulogy in verse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2936,
+     "words": "Wishing to engrave on a great monumental pillar"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Legge describes three parts: a doctrinal outline with the ministers' practices, a history of imperial patronage, and verses praising God, the religion and the emperors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3873,
+     "words": "The Contents are threefold"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is the Christians' own account: it speaks of what is given to 'our' communities and of 'our' Illustrious Religion, nouns Legge supplies in brackets, and praises the emperors who favoured them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2503,
+     "words": "of our (Illustrious Religion) for the cultivation"
+    },
+    {
+     "line": 986,
+     "words": "give all they have to our"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Legge judges that it celebrates government favour in flattering, even fulsome terms, and records no increase of believers. That is his assessment of 1888.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4527,
+     "words": "There is no entry in it of the increase"
+    },
+    {
+     "line": 4529,
+     "words": "the favours shown to them"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Legge says it has no word about Christ's miracles, or anything specially bearing on his crucifixion, death, burial or resurrection. He also calls it not evangelical.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4587,
+     "words": "not a word is said about His miracles"
+    },
+    {
+     "line": 4590,
+     "words": "there is nothing at all evangelical"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The stone is written mostly in Chinese, with some Syriac. This file gives Legge's English; its header says the Chinese was lost in the scan, so the Chinese cannot be checked here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3668,
+     "words": "written mostly in Chinese characters"
+    },
+    {
+     "line": 7,
+     "words": "not in the OCR"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Legge concludes that these Christians belonged to the Nestorian Church, pointing to the Syriac names and writing and to the mention of the patriarch Hanan-Yeshu'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3961,
+     "words": "to say nothing of the Syriac"
+    },
+    {
+     "line": 3966,
+     "words": "belonged to the Nestorian Church"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Legge's 1888 book translates the inscription with footnotes and follows with his public lecture. He says he first translated it quite independently of earlier versions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "place quite independently"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Legge says workmen dug up the stone near Ch'ang-an in 1625. He supposes Christians buried it during the persecution of 845; that burial is his conjecture.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3663,
+     "words": "dates only from 1625"
+    },
+    {
+     "line": 4382,
+     "words": "I venture to suppose that it was then buried"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Legge reports that some European writers called it a Jesuit fabrication or doubted its genuineness. He defends it and says no Chinese scholar had yet called it forged.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3778,
+     "words": "it was a fabrication of the Jesuits"
+    },
+    {
+     "line": 3773,
+     "words": "scholar has yet to appear who will charge it"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "Legge's footnotes point to phrasing shaped by Chinese classics, including the Tao Teh King, and he says paragraph 2's writer evidently had Genesis chapter one in mind.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1023,
+     "words": "Compare the language of the Tao Teh King"
+    },
+    {
+     "line": 679,
+     "words": "first chapter of Genesis in his mind"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Legge's footnote says Nestorius's teaching of two persons underlies one phrase about the Messiah; his lecture says the inscription avoids that crux.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 691,
+     "words": "The peculiar dogma of"
+    },
+    {
+     "line": 4018,
+     "words": "The great crux of the Nestorian doctrine was"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the translation and colophon, lines 359-3546, and Legge's lecture, lines 3567-4400"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God, creation and the fall",
+   "ref": "I.1-3",
+   "lines": [
+    359,
+    666
+   ],
+   "anchor": {
+    "line": 370,
+    "words": "that there was One, unchangeable, true"
+   },
+   "speaker": "The inscription's writers, in Legge's English",
+   "questions": [
+    "C2.S3",
+    "C2.S7",
+    "C4.S2"
+   ],
+   "establishes": "A Three-in-One Creator made man with a sound nature; Satan's devices corrupted it, and many forms of error followed.",
+   "limit": "A compressed Chinese summary read through Legge's English. It tells of a corrupted nature and spreading error; these lines alone do not settle whether guilt was thought to be inherited."
+  },
+  {
+   "id": "p2",
+   "label": "The Messiah, his work and the books he left",
+   "ref": "I.4",
+   "lines": [
+    668,
+    873
+   ],
+   "anchor": {
+    "line": 668,
+    "words": "divided His Godhead"
+   },
+   "speaker": "The inscription's writers, in Legge's English",
+   "questions": [
+    "C1.S1",
+    "C1.S2",
+    "C4.S5",
+    "C5.S1a"
+   ],
+   "establishes": "A virgin bore the Messiah; he fulfilled the Old Law, taught, defeated the devil and ascended. He left twenty-seven books, which institute a washing by water and the spirit.",
+   "limit": "A brief summary for a public monument. Identifying the twenty-seven books as the New Testament is Legge's footnote."
+  },
+  {
+   "id": "p3",
+   "label": "How the ministers lived and worshipped",
+   "ref": "I.5-6",
+   "lines": [
+    875,
+    1006
+   ],
+   "anchor": {
+    "line": 982,
+    "words": "their work lies without themselves"
+   },
+   "speaker": "The inscription's writers, in Legge's English",
+   "questions": [
+    "C7.S3",
+    "C7.S6",
+    "C3.S5",
+    "C8.S3",
+    "C10.S3",
+    "C7.S5"
+   ],
+   "establishes": "It describes worship seven times daily for the living and dead, a weekly service, fasting, no slaves, and goods given to the communities.",
+   "limit": "A self-description of an ideal; it does not show how widely it was kept. Legge's footnote takes the weekly service as communion."
+  },
+  {
+   "id": "p4",
+   "label": "Olopun arrives and the emperor's edict",
+   "ref": "II.7-8",
+   "lines": [
+    1008,
+    1498
+   ],
+   "anchor": {
+    "line": 1237,
+    "words": "were translated in the Library"
+   },
+   "speaker": "The inscription's writers, quoting an imperial proclamation",
+   "questions": [
+    "C6.S7",
+    "C6.S9",
+    "C5.S6"
+   ],
+   "establishes": "It tells how Olopun reached Ch'ang-an in 635, his scriptures were translated, and a proclamation of 638 let the teaching spread, with a monastery built.",
+   "limit": "The Christians' account of the court's favour, with the proclamation as they give it. It is not checked here against court records."
+  },
+  {
+   "id": "p5",
+   "label": "Expansion, Buddhist attack and repair",
+   "ref": "II.10-12",
+   "lines": [
+    1633,
+    1880
+   ],
+   "anchor": {
+    "line": 1645,
+    "words": "the Buddhists, taking advan"
+   },
+   "speaker": "The inscription's writers, in Legge's English",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "It reports growth under Kao Tsung, Buddhist and official derision around 698 to 712, then repair by named priests and by Hsuan Tsung's order.",
+   "limit": "It names derision, damaged buildings and broken meshes; it reports no deaths here. This is the writers' view of their opponents. Legge's notes add the history of Empress Wu."
+  },
+  {
+   "id": "p6",
+   "label": "The priest I-sze and works of mercy",
+   "ref": "II.17",
+   "lines": [
+    2512,
+    2934
+   ],
+   "anchor": {
+    "line": 2928,
+    "words": "The hungry come and are fed"
+   },
+   "speaker": "The inscription's writers praising I-sze",
+   "questions": [
+    "C10.S4",
+    "C10.S6"
+   ],
+   "establishes": "I-sze, an official and priest, gave gifts to the communities and repaired monasteries; at his yearly gathering the hungry were fed, the sick cured and the dead buried.",
+   "limit": "Praise of one benefactor on a monument. Legge's notes conjecture he had been a Buddhist monk."
+  },
+  {
+   "id": "p7",
+   "label": "Date, patriarch and clergy named",
+   "ref": "Colophon",
+   "lines": [
+    3444,
+    3546
+   ],
+   "anchor": {
+    "line": 3522,
+    "words": "my lord Yezdbuzid, Presbyter and Chorepiscopos"
+   },
+   "speaker": "Notices added after the verses, in Legge's translation",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "It dates the stone to 781 and names a patriarch, a chief of the law and clergy with titles such as presbyter, chorepiscopos and archdeacon.",
+   "limit": "A list of names and titles; it does not explain what the offices did. Legge does not reprint the side lists."
+  }
+ ]
+}

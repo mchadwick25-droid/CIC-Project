@@ -1,0 +1,19 @@
+{"file":"ward-bernard_eve-of-catholic-emancipation-v1_1911.txt","sha256":"40f1242b6348d71c28fe398a27fd0f4195aa835ed01cbe59e9572490185ddc5b","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":118335,"covered":0.912,"families":{"chapter":{"n":15,"missing":0,"resets":0,"quality":1.0,"clean":0.93,"median_words":6100,"ok":true}},"contents_lines":[[690,846],[921,935],[6148,6167],[6720,6729],[7496,7517],[8857,13233]]},"sections":[
+["preface",1,"PREFACE.",267,837,3956,1,"d6250dd8430c"],
+["chapter1",1,"CHAPTER I. / STATE OF THE EMANCIPATION QUESTION AT THE OPENING OF / THE NINETEENTH CENTURY.",839,1745,7821,0,"141a8270c2ae"],
+["chapter2",1,"CHAPTER II. / THE RELATIONS BETWEEN DR. MILNER AND DR. POYNTER.",1748,2537,7060,0,"150303a92ea0"],
+["chapter3",1,"CHAPTER III. / THE EARLY STRUGGLES FOR EMANCIPATION.",2540,3089,4664,0,"9ad8c4d46ea9"],
+["chapter4",1,"CHAPTER .IV, / THE VETO QUESTION.",3092,4017,7718,0,"9dbfe77e0725"],
+["chapter5",1,"CHAPTER V. / RECEPTION OF THE VETO DEBATE IN IRELAND.",4020,4733,6218,0,"fe0ed1fffcac"],
+["chapter6",1,"CHAPTER VI. / THE BLANCHARDIST SCHISM.",4736,5466,6169,0,"ddccece591d1"],
+["chapter7",1,"CHAPTER VII. / THE CATHOLIC BOARD.",5469,6192,5880,0,"3a7fbc97a0a3"],
+["chapter8",1,"CHAPTER VIII. / MEETING AT THE ST. ALBANS TAVERN. THE FIFTH / RESOLUTION.",6195,6782,5222,0,"e1c9805d2950"],
+["chapter9",1,"CHAPTER IX. / DISCUSSION OF THE FIFTH RESOLUTION.",6785,7439,5564,0,"a2c393d1261d"],
+["chapter10",1,"CHAPTER X. / SEQUEL TO THE FIFTH RESOLUTION.",7442,8247,6762,0,"90cc63b15403"],
+["chapter11",1,"CHAPTER XL / CASE OF ABBfi DE TREVAUX.",8250,8892,5085,2,"ec608673dd55"],
+["chapter12",1,"CHAPTER XII. / ILLNESS AND DEATH OF BISHOP DOUGLASS.",8895,9452,4940,0,"32486cb4a631"],
+["chapter13",1,"CHAPTER XIII. / RETROSPECT.",9455,10344,7449,0,"406404af9696"],
+["chapter14",1,"CHAPTER XIV. / THE CATHOLIC COLLEGES IN ENGLAND.",10347,11033,6031,0,"5a56e9ecb5f3"],
+["chapter15",1,"CHAPTER XV. / THE COLLEGES ON THE CONTINENT.",11036,13798,21370,0,"95aee4804d15"],
+["index",1,"INDEX",13801,15270,5310,1,"b50c366c9c53"]
+]}

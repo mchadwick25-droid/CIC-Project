@@ -1,0 +1,7 @@
+{"file":"jesuit-relations_thwaites-v13-fra-eng_1896-1901.txt","sha256":"913c8e82560c379fb067037f739fc581582132fe08f8bc5789a438ea04cf55fe","extractor":"1.0","language":["fra","eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":86062,"covered":0.984,"families":{"chapter":{"n":5,"missing":0,"resets":0,"quality":0.99,"clean":0.8,"median_words":9417,"ok":true}},"contents_lines":[]},"sections":[
+["chapter1",1,"CHAP. I. / REGIT DES CHOSES PLUS MEMORABLES QUI SONT PAS- / SEES DEPUIS LE MOIS DE lUILLET lUSQUES / AU MOIS DE SEPTEMB. DRESSE",340,1462,9219,0,"ba0153ae272c"],
+["chapter2",1,"CHAP. II. / LES EXCESSIUES CRUAUTEZ DES HOMMES, & LES GRAN- / DES MISERICORDES DE DIEU SUR LA PER- / SONNE D'VN PRISONNIER DE GUERRE,",1465,3261,15282,0,"46d33930584f"],
+["chapter3",1,"CHAP. III. / SUITTE DU JOURNAL OU PRINCIPALEMENT EST DE- / CLAREE LA MALADIE DONT A ESTE AFFLIGl^E / NOSTRE PETITE MAISON, & DU BON",3264,4370,9086,0,"0db19bcd6e81"],
+["chapter4",1,"{^61 CHAP. IV. / THE HELP WE HAVE GIVEN TO THE SICK OF OUR VIL- / LAGE, AND THE PROVIDENCE OF GOD IN THE / CONVERSION OF SOME AND THE ABAN-",4373,5533,9616,2,"47dd71ec1080"],
+["chapter5",1,"CHAPITRE V. / OSSOSANE, AFFLIGE DE CONTAGION. DIUERSES COURSES / QUE NOUS Y AUONS FAITES AU TEMPS LE PLUS FAS- / CHEUX DE L'HYUER. CONTINUATION DE LA",5536,10548,41459,0,"ded5314f6909"]
+]}

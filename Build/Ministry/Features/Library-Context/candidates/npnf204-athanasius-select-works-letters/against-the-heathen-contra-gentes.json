@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/against-the-heathen-contra-gentes",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Against the Heathen (Contra Gentes)",
+ "row_ids": [
+  "npnf204_athanasius--against-the-heathen-contra-gentes"
+ ],
+ "work_lines": [
+  12061,
+  15144
+ ],
+ "in_brief": "Athanasius answers pagans who mock the cross. He traces evil and idolatry to the soul turning from God, attacks the worship of images and nature, and argues that soul and creation point to God and his Word. Addressed to Macarius, it is the first of a pair with On the Incarnation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1891 Robertson edition prints the treatise as Athanasius's, and its introduction places it, with On the Incarnation, in his earlier years.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 12081,
+     "words": "The two books belong to the earlier years"
+    },
+    {
+     "line": 880,
+     "words": "ARchibald Robertson"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor says certainty is impossible, but accepts the usual date, in or shortly before 318. He notes that the Arian controversy has left no trace in the work.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12083,
+     "words": "trace upon them"
+    },
+    {
+     "line": 12090,
+     "words": "Hence the date usually adopted"
+    },
+    {
+     "line": 9830,
+     "words": "Probable date of the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A defence of Christian faith against non-Christians: first it refutes idolatry and nature worship, then argues that the soul and creation can know God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12794,
+     "words": "first refuting the ignorance of the unbelieving"
+    },
+    {
+     "line": 14465,
+     "words": "Creation a revelation of God"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "It forms one work in two parts with On the Incarnation, which its ending leads into. The editor reports that Jerome calls them two books against the Gentiles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12075,
+     "words": "which follows it form in reality two parts"
+    },
+    {
+     "line": 12720,
+     "words": "Transition to the theme of the next treatise"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to Macarius, whom the author calls a friend and lover of Christ, one who wished to hear about the faith though able to find it in Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12751,
+     "words": "desire to hear about it, Macarius"
+    },
+    {
+     "line": 12796,
+     "words": "you yourself, friend, may be reassured"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Macarius wanted an account of the faith while the teachers' writings were not at hand. The author also answers Gentiles who scoff at the cross of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12764,
+     "words": "as we have not at present in our"
+    },
+    {
+     "line": 12768,
+     "words": "For this is what the Gentiles"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is a Christian's case against pagan religion and against dualist sectaries. Their arguments appear as he reports them, in order to refute them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12990,
+     "words": "But the sectaries, who have fallen"
+    },
+    {
+     "line": 13714,
+     "words": "philosophical reasons than these say"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The author names Scripture as sufficient and mentions works of blessed teachers. The editor also sees Origen's influence and notes Plato's dialogues as common ground with opponents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12756,
+     "words": "For although the sacred and inspired Scriptures"
+    },
+    {
+     "line": 12180,
+     "words": "It may be remarked finally that in these early"
+    },
+    {
+     "line": 12173,
+     "words": "whose dialogues"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Athanasius wrote in Greek. The volume's editor says he is fully sensitive to the fine points of Greek grammar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 926,
+     "words": "nothing in patristic Greek has been steadily resisted"
+    },
+    {
+     "line": 928,
+     "words": "seems to fade away; but generally speaking, Athanasius is fully"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "English from Nicene and Post-Nicene Fathers, series 2, volume 4, edited by Archibald Robertson. The introduction says the translation is made from the Benedictine text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 875,
+     "words": "Edited, with Prolegomena"
+    },
+    {
+     "line": 12210,
+     "words": "The translation (here as elsewhere, except where it is otherwise"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor warns that its picture of how pagan religion arose is inadequate, its physics antiquated, and some arguments plainly fallacious, though he judges the book a great one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12136,
+     "words": "inadequate view of the genesis and history of heathen"
+    },
+    {
+     "line": 12149,
+     "words": "stamp the book as a great"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The Greek word rendered Macarius may be only an adjective, the editor notes. From its use in both treatises he takes it as a name, and holds that Macarius was a Christian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16033,
+     "words": "be an adjective only, but its occurrence"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The editor sums up the argument: idolatry springs from the same cause as evil in general, humanity's departure from the Logos, its original pattern.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12104,
+     "words": "the necessity of refuting idolatry, which is deduced from the same"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor lists Latin printings first, from Vicenza in 1482, which held these two books. The first Greek edition of Athanasius came in 1601; the Benedictine edition of 1698 superseded all before it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1088,
+     "words": "Before 1601 only Latin translations"
+    },
+    {
+     "line": 1090,
+     "words": "Contained a few works only, viz. the"
+    },
+    {
+     "line": 1118,
+     "words": "The first Greek Edition"
+    },
+    {
+     "line": 1142,
+     "words": "All the above were entirely superseded by the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introduction, lines 12061-12213, and the opening and close of the treatise, lines 12742-12800 and 15099-15144"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why write: the mocked cross and sufficient Scripture",
+   "ref": "§1",
+   "lines": [
+    12734,
+    12801
+   ],
+   "anchor": {
+    "line": 12756,
+    "words": "For although the sacred and inspired Scriptures"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C5.S1d",
+    "C1.S3"
+   ],
+   "establishes": "Scripture suffices to declare the truth, though teachers' works help. Gentiles laugh at the cross, but the author calls it a healing of creation that has overthrown idolatry.",
+   "limit": "An opening statement of purpose, not a full treatment of scripture or of the cross. That idolatry was already overthrown is the author's claim."
+  },
+  {
+   "id": "p2",
+   "label": "The soul made to see God turns away",
+   "ref": "§§2-5",
+   "lines": [
+    12803,
+    12972
+   ],
+   "anchor": {
+    "line": 12858,
+    "words": "Thus then, as we have said, the Creator fashioned"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "Humanity was made in God's image to know him. Turning to the body and its pleasures, the soul misused its power to choose, and sin followed from rejecting better things.",
+   "limit": "One early work's account. It calls the Garden a figurative name used by Moses; the editor finds nothing parallel in Athanasius's later works."
+  },
+  {
+   "id": "p3",
+   "label": "Evil has no existence of its own",
+   "ref": "§§6-7",
+   "lines": [
+    12974,
+    13066
+   ],
+   "anchor": {
+    "line": 13040,
+    "words": "This conceit of theirs, then, being evidently rotten"
+   },
+   "speaker": "Athanasius, answering those who make evil a substance",
+   "questions": [
+    "C2.S7",
+    "C11.S7"
+   ],
+   "establishes": "Against Greeks and sectaries who give evil its own existence or a second god, he argues that evil was not from God; people invented it when they lost sight of the good.",
+   "limit": "The opponents' views appear here only as the author summarises them in order to refute them."
+  },
+  {
+   "id": "p4",
+   "label": "Pagan defences of images, and his reply",
+   "ref": "§§19-21",
+   "lines": [
+    13666,
+    13806
+   ],
+   "anchor": {
+    "line": 13770,
+    "words": "But as to their second and as they say profounder"
+   },
+   "speaker": "Athanasius, reporting pagan defenders before answering them",
+   "questions": [
+    "C2.S8",
+    "C11.S2"
+   ],
+   "establishes": "Some pagans said images let the deity answer, or worked like letters through which angels teach. He replies that matter, form and art cannot make God known.",
+   "limit": "The pagan arguments are summarised by an opponent. The passage concerns pagan images of gods, not Christian pictures.",
+   "read_with": "§22, on the image and God's incorporeal nature"
+  },
+  {
+   "id": "p5",
+   "label": "The soul can turn back and know God",
+   "ref": "§§33-34",
+   "lines": [
+    14357,
+    14458
+   ],
+   "anchor": {
+    "line": 14436,
+    "words": "But turn back they can"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The soul is immortal and, once cleansed of the filth of sin, beholds the Word as in a mirror; if its own teaching is clouded, it can still learn of God from creation.",
+   "limit": "An argument about what every soul can do in principle, made by one writer; it is not a report of anyone's experience."
+  },
+  {
+   "id": "p6",
+   "label": "The order of the world shows one Maker",
+   "ref": "§§38-40",
+   "lines": [
+    14611,
+    14775
+   ],
+   "anchor": {
+    "line": 14614,
+    "words": "Since then, there is everywhere not disorder but"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C2.S1",
+    "C2.S6"
+   ],
+   "establishes": "From the harmony of opposed things, like a well-run city or a tuned lyre, he infers one ruler, and names that orderer the living Word of the Father.",
+   "limit": "A philosophical argument from order, resting on the physics of its time, which the editor calls antiquated."
+  },
+  {
+   "id": "p7",
+   "label": "Scripture on idols, creation and the Word",
+   "ref": "§§45-47",
+   "lines": [
+    14956,
+    15141
+   ],
+   "anchor": {
+    "line": 15063,
+    "words": "about them to some one at hand"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S2",
+    "C11.S1",
+    "C5.S2d"
+   ],
+   "establishes": "He reads God's words at creation as spoken to the Word, faults Jews for not attending to this, and says the Son is Wisdom and Power himself, not by sharing.",
+   "limit": "One Christian reading of Genesis and the Psalms, stated against others; no Jewish voice is heard."
+  }
+ ]
+}

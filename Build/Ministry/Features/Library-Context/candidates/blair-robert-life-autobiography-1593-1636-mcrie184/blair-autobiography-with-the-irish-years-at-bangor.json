@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "blair-robert-life-autobiography-1593-1636-mcrie184/blair-autobiography-with-the-irish-years-at-bangor",
+ "file": "blair-robert_life-autobiography-1593-1636_mcrie1848.txt",
+ "title": "Robert Blair's autobiography, with his years as a minister at Bangor in Ireland",
+ "row_ids": [
+  "blair-robert_life-autobiography-1593-1636_mcrie1848--blair-autobiography-with-the-irish-years-at-bangor"
+ ],
+ "work_lines": [
+  1009,
+  5381
+ ],
+ "in_brief": "A Scottish Presbyterian minister's own life story, written in old age for his family. It tells of his ministry at Bangor, a revival, clashes with bishops and a voyage toward America, where it breaks off.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Robert Blair writes this first part in his own voice. The later supplement and continuation in the volume are by his son-in-law, William Row.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1020,
+     "words": "have occurred to me in my pilgrimage, that my wife and children"
+    },
+    {
+     "line": 5395,
+     "words": "ADDED TO THAT PART OF THE HISTORY OF MR BLAIR'S LIFE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Blair says he wrote near the end of life, his seventieth year almost ended. With the editor's birth year of 1593, that points to the early 1660s.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1016,
+     "words": "my lifetime, and dramng now near to the close of it"
+    },
+    {
+     "line": 1033,
+     "words": "Mr Blair was bom at Irvine in 1593"
+    },
+    {
+     "line": 1108,
+     "words": "though it be now sixty-three years since that"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "He writes so that his wife and children, at least, may have a memorial of how he lived; near relations and others had asked for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1020,
+     "words": "that my wife and children"
+    },
+    {
+     "line": 1025,
+     "words": "often required fi-om me by my near relations"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "His stated reasons are to record God's care and to arm his family to answer slanders that had been, or might be, cast on him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1023,
+     "words": "the calumnies and reproaches that have been"
+    },
+    {
+     "line": 1017,
+     "words": "having had experience of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a spiritual life story that at times turns into prayer. The editor thinks Blair slipped unawares into the style of Augustine's Confessions, which Blair says he read in his twenty-third year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 801,
+     "words": "into  an  imitation  of  the  style"
+    },
+    {
+     "line": 1135,
+     "words": "reading holy Augustine's Confessions"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Blair speaks as a Presbyterian who told the bishop before admission that he opposed bishops' rule and the English liturgy. His bishops and rivals are judged from that side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3354,
+     "words": "Episcopacy  and  their  Liturgy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "He speaks of the northern Irish with harsh contempt, as hardened in what he calls Popish superstition and idolatry, idleness and incivility.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3285,
+     "words": "northern Irishes remaining not only obdiu'ed in Popish superstition"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "He reports dreams, inward voices and foretellings as from God. The 1848 editor notes some garrulity of old age and superstition common to the times.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 874,
+     "words": "dence of the garrulity natural to old age"
+    },
+    {
+     "line": 4959,
+     "words": "is pleased sometimes, to his servants"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Blair writes in English with Scots words. The editor modernised the spelling but says he kept all the original words, Scots terms included.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 814,
+     "words": "we have throughout"
+    },
+    {
+     "line": 815,
+     "words": "modernized, faithfully retaining"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "M'Crie's 1848 Wodrow Society edition prints the autobiography from a Signet Library manuscript, which David Laing judged to be in Row's hand, collated with others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 821,
+     "words": "preserved in the Signet Library, Edinburgh"
+    },
+    {
+     "line": 824,
+     "words": "it is the genuine autograph of WiUiam Row"
+    },
+    {
+     "line": 832,
+     "words": "collated the Autobiography of Blair"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "M'Crie says Stevenson's 1754 printing reworded, shortened and added to Blair's text, so it is not a genuine authority, though it did not materially change the sentiments of what it gave.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "Robert Blair, printed for Andrew Stevenson"
+    },
+    {
+     "line": 694,
+     "words": "he has not materially changed the"
+    },
+    {
+     "line": 696,
+     "words": "that he has not only completely altered the phraseology"
+    },
+    {
+     "line": 700,
+     "words": "his book cannot be regarded as a"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The autobiography breaks off during the 1636 voyage. Row says sickness and then death, in 1666, kept Blair from going on.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5380,
+     "words": "THE END OF BLAIE's AUTOBIOGRAPHY."
+    },
+    {
+     "line": 5411,
+     "words": "first by sickness, and shortly thereafter by death"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Writing about his Irish ministry, he says much escapes his memory and he lacks the notes he then made, though he has sent for them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3499,
+     "words": "Many things considerable escape my memory"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "At Bangor he worked closely with neighbouring ministers such as Robert Cunningham, and records that Archbishop Ussher received him kindly despite their differences over ceremonies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3299,
+     "words": "a very godly man"
+    },
+    {
+     "line": 4246,
+     "words": "with me. I obeyed the desire, and was made welcome"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The story runs from his birth in 1593 to 1636, taking in his Bangor ministry from 1623, a spreading work of conversion in Ulster, his depositions in 1632 and 1634, and the voyage toward America.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1013,
+     "words": "HIS BIRTH TO HIS LAUREATION"
+    },
+    {
+     "line": 4394,
+     "words": "That blessed work of conversion was now spread"
+    },
+    {
+     "line": 4697,
+     "words": "proceeded to the sentence of deposition"
+    },
+    {
+     "line": 5109,
+     "words": "we received a sentence of"
+    },
+    {
+     "line": 5171,
+     "words": "CONTAINING SOME ESSAYS IN ORDER TO GET LEAVE TO PREACH"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "autobiography opening, lines 1009-1030; editor's preface, lines 145-990"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A young boy asks what he was made for",
+   "ref": "Chapter I",
+   "lines": [
+    1043,
+    1119
+   ],
+   "anchor": {
+    "line": 1045,
+    "words": "Upon a Lord's-day, being left"
+   },
+   "speaker": "Blair, looking back on his childhood",
+   "questions": [
+    "C12.S7",
+    "C8.S7",
+    "C7.S6"
+   ],
+   "establishes": "Alone one Sunday, aged about six, he asks why he was made. A sermon on drawing near to God soon answers him. He then stops playing on Sundays, though his schoolmaster told pupils to play.",
+   "limit": "An old man's memory of childhood, told as God's early teaching. M'Crie's footnotes on the page are not Blair's."
+  },
+  {
+   "id": "p2",
+   "label": "Entering the ministry at Bangor under a bishop",
+   "ref": "Chapter III",
+   "lines": [
+    3349,
+    3407
+   ],
+   "anchor": {
+    "line": 3354,
+    "words": "Episcopacy  and  their  Liturgy"
+   },
+   "speaker": "Blair; Bishop Echlin quoted by him",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "By Blair's account, Echlin offers to come in only as a presbyter when Cunningham and neighbouring ministers ordain Blair; Blair then describes weekly visiting to instruct over twelve hundred adults.",
+   "limit": "One arrangement in one diocese, told years later by the man it favoured. The editor supplies the name Echlin. Bishop Mant later doubted this account; Killen, Adair's 1866 editor, reports that and defends it."
+  },
+  {
+   "id": "p3",
+   "label": "A revival starts around the Six Mile Water",
+   "ref": "Chapter V",
+   "lines": [
+    3816,
+    3890
+   ],
+   "anchor": {
+    "line": 3842,
+    "words": "Six  Mile  Water  awakened"
+   },
+   "speaker": "Blair",
+   "questions": [
+    "C3.S1",
+    "C7.S4"
+   ],
+   "establishes": "Glendinning's preaching of terrors wakened people; other ministers then set up a monthly preaching day at Antrim that ran for years.",
+   "limit": "Blair judges Glendinning poorly learned and unsound in judgment. The long footnote quoting Andrew Stewart is another witness, added by the editor.",
+   "read_with": "The editor's footnote quoting Stewart's manuscript."
+  },
+  {
+   "id": "p4",
+   "label": "A preacher announces the day of judgment",
+   "ref": "Chapter V",
+   "lines": [
+    3891,
+    4002
+   ],
+   "anchor": {
+    "line": 3891,
+    "words": "Mr  Glendinning,  who,  at  the  first"
+   },
+   "speaker": "Blair",
+   "questions": [
+    "C3.S8",
+    "C7.S5"
+   ],
+   "establishes": "Glendinning, fasting hard, names a day of judgment and a way to be saved; Blair confronts him through a night until he admits delusion, but says he later fell into other errors and ran away.",
+   "limit": "Blair's own account of his success; he reads it as Satan's attack. The editor calls Glendinning evidently a lunatic."
+  },
+  {
+   "id": "p5",
+   "label": "Crowds, a castle-court sermon and an unplanned one",
+   "ref": "Chapter VI",
+   "lines": [
+    4394,
+    4490
+   ],
+   "anchor": {
+    "line": 4397,
+    "words": "I being at a time invited"
+   },
+   "speaker": "Blair",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Blair teaches a crowd shut out of the full church in a castle court; they receive the Lord's supper after those inside. Next day, pressed to preach unexpectedly, he credits God with each point.",
+   "limit": "The preacher's own account of an intense revival season; it shows his sense of God's help, not others' views."
+  },
+  {
+   "id": "p6",
+   "label": "Ussher and Blair on faith and ceremonies",
+   "ref": "Chapter V",
+   "lines": [
+    4230,
+    4274
+   ],
+   "anchor": {
+    "line": 4247,
+    "words": "very  affable  and  communicative"
+   },
+   "speaker": "Blair, reporting Archbishop Ussher",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "They agree that saving faith is accepting Christ as offered; on ceremonies Ussher admits they should be removed but says that cannot be done.",
+   "limit": "Ussher's words as one party remembered them, decades later. Elrington, a later professor, said the account of this visit has many false circumstances; Killen, Adair's 1866 editor, reports that and defends Blair."
+  },
+  {
+   "id": "p7",
+   "label": "A dream of his dying wife, and revelations",
+   "ref": "Chapter VII",
+   "lines": [
+    4895,
+    4975
+   ],
+   "anchor": {
+    "line": 4899,
+    "words": "was  represented  to  me  my  dying  wife"
+   },
+   "speaker": "Blair",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "In London he dreams of his wife's death and takes a Bible verse as confirming it; an inward prompting then says it is still to come. He holds God may reveal events, never against Scripture.",
+   "limit": "His personal defence; he calls revelation beyond Scripture accursed and leaves that to Papists and sectaries."
+  },
+  {
+   "id": "p8",
+   "label": "Deposed, he summons the bishop before Christ",
+   "ref": "Chapter VII",
+   "lines": [
+    5093,
+    5161
+   ],
+   "anchor": {
+    "line": 5109,
+    "words": "And  being  convened  the  third  time"
+   },
+   "speaker": "Blair; the bishop and doctor reported",
+   "questions": [
+    "C14.S6"
+   ],
+   "establishes": "Bramhall gets the reprieve recalled. On deposition Blair summons Echlin to Christ's judgment, and reports that the bishop soon sickened and blamed his conscience, which a viscountess called God's stroke.",
+   "limit": "A deposed minister's account of his judge. The bishop's sickbed words reach him at second hand, through a doctor's report. The editor supplies the name Echlin; Row's supplement says Bramhall deposed the ministers in 1634."
+  }
+ ]
+}

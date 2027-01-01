@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-england-visitation-articles-injunctions/visitation-articles-and-injunctions-vol-ii-the-marian-restor",
+ "file": "church-of-england_visitation-articles-injunctions-v2-1536-1558_frere-kennedy1910.txt",
+ "title": "Visitation articles and injunctions of Mary's reign, 1554-1557",
+ "row_ids": [
+  "church-of-england_visitation-articles-injunctions-v2-1536-1558_frere-kennedy1910--marian-visitation-articles-and-injunctions-1554-1558"
+ ],
+ "work_lines": [
+  16285,
+  21700
+ ],
+ "in_brief": "Orders and inquiry questions from Queen Mary, Bishop Bonner, Cardinal Pole and other bishops to restore Catholic worship and discipline in England, partly in Latin, printed with editors' notes in 1910. They show what was required or asked, not what parishes actually did.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Most of these documents are either injunctions, which give orders, or articles, which list questions for a bishop's visitation. Queen Mary's articles are different: they are commands to the bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16711,
+     "words": "Articles  to  be  inquired  of  in  the  general  visitation"
+    },
+    {
+     "line": 18298,
+     "words": "Injunctions  given  in  the  Visitation"
+    },
+    {
+     "line": 16401,
+     "words": "First,  that  every  bishop  and  his  officers"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Issuers include Queen Mary, Edmund Bonner of London, Cardinal Pole, and bishops Pates, White, Brooks, Goldwell and Tunstall.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16287,
+     "words": "Queen  Mary's  Articles."
+    },
+    {
+     "line": 16712,
+     "words": "Bishop  of  London,  exercised  by  him"
+    },
+    {
+     "line": 19878,
+     "words": "Pates'  Injunctions  for  Hereford  Cathedral."
+    },
+    {
+     "line": 20298,
+     "words": "Brooks'  Injunctions  for  Gloucester  Diocese."
+    },
+    {
+     "line": 21449,
+     "words": "Articles  set  forth  by   Cardinal  Pole"
+    },
+    {
+     "line": 20118,
+     "words": "White's  Articles  for  Lincoln"
+    },
+    {
+     "line": 239,
+     "words": "Goldwell's    Injunctions    for    S.    Asaph"
+    },
+    {
+     "line": 243,
+     "words": "Tunstall's   Injunctions   for    the    Dean"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Mary's articles were sent in March 1554; the others printed here run from 1554 to 1557.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16340,
+     "words": "Sent  by  the  Queen's  Majesty's  commandment,  in  the  month"
+    },
+    {
+     "line": 21437,
+     "words": "Cardinal  Pole's  Articles  for  Canterbury"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Queen's letter cites crimes, heresies, simony and disorder under Edward the Sixth and since, especially among clergy, and orders bishops to enforce articles to reform them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16345,
+     "words": "tofore  in  the  time  of  the  late  reign"
+    },
+    {
+     "line": 16353,
+     "words": "of  the  clergy,  have  been  given  to  much  insolence"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The documents are addressed to bishops and their officers, clergy, parishioners and churchwardens, or to a cathedral or university, each according to its own heading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16489,
+     "words": "5.  Item,  that  every  bishop"
+    },
+    {
+     "line": 252,
+     "words": "Pole's  Injunctions  for  Cambridge  Uni"
+    },
+    {
+     "line": 16743,
+     "words": "Whether  your  parson,  vicar"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "These are official documents of the Catholic restoration. They order heresy repressed, and the Queen's letter describes King Edward's reign as a time of heresies and disorder.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16490,
+     "words": "do  diligently  travail  for  the  repression  of  heresies"
+    },
+    {
+     "line": 16346,
+     "words": "King  Edward  the  Sixth"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The 1910 editors say the first period of Mary's reign showed toleration and waiting on the Pope, and that only her royal supremacy let her issue these articles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16313,
+     "words": "The  characteristics  of  the  first  period  of  Mary's  reign"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The editors say Bonner drew on the Reformation's own inquiries and orders, adding or changing them, and often went back to older church canons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16685,
+     "words": "Bonner  draws  upon  the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editors report that Bale attacked Bonner's first thirty-seven articles in writing, and that the articles circulated abroad in German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16677,
+     "words": "Bale's  criticism  on  the  first  thirty-seven"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The 1557 Canterbury articles are preserved by Foxe; the editors find no record of them in Pole's register or of their use.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21442,
+     "words": "THESE  articles  are  preserved  by  Foxe"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Some documents are in English, such as the Queen's, Bonner's for his diocese and Pole's of 1557. Others are in Latin, such as Pole's 1556 Canterbury articles, his Cambridge injunctions and White's for Lincoln.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19519,
+     "words": "Articuli  inquirendi  in  visitations"
+    },
+    {
+     "line": 21370,
+     "words": "aut  missis  habeant  vestes  honestas"
+    },
+    {
+     "line": 20132,
+     "words": "Articuli  de  quibus  inquisitum  est"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Frere and Kennedy's 1910 edition, volume two of a set, prints the texts with their source notes, introductions and footnotes, interleaved in the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "Edited,  with  Introduction  and  Notes"
+    },
+    {
+     "line": 16325,
+     "words": "Transc.  Cawood's  Edition"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "An order states what was required, and a visitation question asks whether something happens; neither by itself shows how parishes or clergy actually behaved.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16711,
+     "words": "Articles  to  be  inquired  of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Several of the 1556 documents come from visitations made for Cardinal Pole: the editors say Pates, White and Brooks acted as his commissioners or deputy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19888,
+     "words": "were  administered  by  him  as  Commissioner"
+    },
+    {
+     "line": 20126,
+     "words": "as  Pole's  commissioner"
+    },
+    {
+     "line": 20304,
+     "words": "deputy  for  the  Cardinal  Archbishop"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editors, writing in 1910, say recent research had shown that clergy lost their posts under Mary largely, if not entirely, because they were married, not because the Edwardian ordination service was thought defective.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16530,
+     "words": "Recent  research  has  shown  that"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The originals of White's Lincoln documents had not been traced in 1910; the editors print them from Strype, who said he copied them from Foxe's documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20127,
+     "words": "nals  of  these  articles  and  the  following"
+    },
+    {
+     "line": 20128,
+     "words": "traced.  Strype  says  that  he  copied"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where each document was drawn up: headings and editors' introductions to Mary's articles (16285-16345) and Pole's (19497-19515); only dioceses and houses visited are named there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Queen orders heresy repressed and married clergy removed",
+   "ref": "Royal Articles 1554, letter and items 1-10",
+   "lines": [
+    16333,
+    16577
+   ],
+   "anchor": {
+    "line": 16505,
+    "words": "7.  Item,  that  every  bishop  and  all  the  other"
+   },
+   "speaker": "Queen Mary to the Bishop of London",
+   "questions": [
+    "C6.S6",
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Bishops must repress heresies and unlawful books and deprive married clergy; widowers, and those who profess to abstain from their wives, may be treated more leniently after penance.",
+   "limit": "A royal order of March 1554, before the return to Rome. It states what was commanded."
+  },
+  {
+   "id": "p2",
+   "label": "Old worship, holy days and teachers restored",
+   "ref": "Royal Articles 1554, items 11-18",
+   "lines": [
+    16577,
+    16652
+   ],
+   "anchor": {
+    "line": 16579,
+    "words": "order  of  the  Church  in  the  Latin  tongue."
+   },
+   "speaker": "Queen Mary",
+   "questions": [
+    "C7.S4",
+    "C7.S6",
+    "C8.S7"
+   ],
+   "establishes": "Latin processions, Henry's holy days and fasts, old ceremonies, baptism by priest, confirmation by bishop, homilies, church attendance and Catholic schoolmasters are ordered.",
+   "limit": "A short list of commands; it does not explain the theology behind the practices."
+  },
+  {
+   "id": "p3",
+   "label": "What Londoners were asked about their clergy",
+   "ref": "Bonner's articles 1554, opening items on clergy",
+   "lines": [
+    16711,
+    16894
+   ],
+   "anchor": {
+    "line": 16730,
+    "words": "The  first  articles  are  concerning  the  clergy"
+   },
+   "speaker": "Bishop Bonner",
+   "questions": [
+    "C6.S6",
+    "C6.S8"
+   ],
+   "establishes": "Parishioners are asked about clergy who are or were married, defend clergy marriage, neglect duties or hold suspect doctrine.",
+   "limit": "Questions, not findings: they show what a bishop feared and checked, not how many clergy did these things."
+  },
+  {
+   "id": "p4",
+   "label": "The meaning of ceremonies to be explained",
+   "ref": "Bonner's injunctions 1555, item 3",
+   "lines": [
+    18346,
+    18408
+   ],
+   "anchor": {
+    "line": 18360,
+    "words": "day.  Also,  that  the  hallowed  ashes"
+   },
+   "speaker": "Bishop Bonner",
+   "questions": [
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "Priests must explain what ceremonies mean: holy bread recalls unity and communion, ashes penance, palms Christ's entry, creeping to the Cross humility, kissing it redemption, holy water Christ's blood and baptism, the Pax peace.",
+   "limit": "One bishop's account for his diocese of what these rites signify."
+  },
+  {
+   "id": "p5",
+   "label": "Sunday attendance and games",
+   "ref": "Bonner's injunctions 1555, item 21",
+   "lines": [
+    18656,
+    18681
+   ],
+   "anchor": {
+    "line": 18656,
+    "words": "21.  Item,   that  notwithstanding  the   custom"
+   },
+   "speaker": "Bishop Bonner",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Those fourteen and over must come to their parish church on Sundays and holy days, not go to alehouses, hunting, bear-baiting or games.",
+   "limit": "The order complains of a common custom among the young and others, in one diocese."
+  },
+  {
+   "id": "p6",
+   "label": "Magic, secret meetings and Easter communion",
+   "ref": "Pole's Canterbury articles 1557, items 34-43",
+   "lines": [
+    21621,
+    21662
+   ],
+   "anchor": {
+    "line": 21621,
+    "words": "34.  Item,    if  there   be   any  that  do  practice"
+   },
+   "speaker": "Cardinal Pole's inquiry",
+   "questions": [
+    "C13.S6",
+    "C6.S5",
+    "C7.S5"
+   ],
+   "establishes": "The visitors ask about magic and witchcraft, secret religious meetings, missed Easter confession and communion, and neglected fast days.",
+   "limit": "Preserved through Foxe, with no record in Pole's register; questions do not show how common any offence was."
+  },
+  {
+   "id": "p7",
+   "label": "Latin questions on laity, books and the sacrament",
+   "ref": "Pole's Canterbury articles 1556, for lay people",
+   "lines": [
+    19590,
+    19770
+   ],
+   "anchor": {
+    "line": 19592,
+    "words": "Imprimis,  an  credant  articulos  fidei"
+   },
+   "speaker": "Cardinal Pole's inquiry",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Visitors ask about lay belief, confession, absence from church, schismatic books, those who deny honour to the Sacrament and those who missed Easter communion.",
+   "limit": "A Latin checklist for visitation, interleaved with editors' footnotes in the scan."
+  }
+ ]
+}

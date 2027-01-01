@@ -1,0 +1,18 @@
+{"file":"spinka_church-and-the-russian-revolution_1927.txt","sha256":"7472e38128fa421d43533baac0c843b4ba48148ee42a36da4f9d6310f91a3ee4","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":95286,"covered":0.976,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":0.95,"clean":1.0,"median_words":8314,"ok":true}},"contents_lines":[[386,398],[3302,3324],[3337,3558],[3451,3476],[4717,4752]]},"sections":[
+["preface",1,"FOREWORD",225,323,633,1,"1fd8ffd2a796"],
+["introduction",1,"INTRODUCTION",329,373,274,1,"4043cd1d4303"],
+["contents",1,"CONTENTS",376,456,171,1,"bd97ac2d1430"],
+["chapter1",1,"CHAPTER I / THE ROOTS OF THE MATTER",459,2244,12333,0,"89f2be671460"],
+["chapter2",1,"CHAPTER II / BETWEEN THE TWO REVOLUTIONS (1905-1917)",2247,3033,5503,0,"a5353397d0ac"],
+["chapter3",1,"CHAPTER III / THE MARCH REVOLUTION (1917)",3036,3666,4169,0,"8f4a1da2eddb"],
+["chapter4",1,"CHAPTER IV / THE FIRST ALL-RUSSIAN LOCAL SOBOR OF 1917",3669,4590,6418,0,"7c75720f18a0"],
+["chapter5",1,"CHAPTER V / THE FIRST YEARS OF THE SOVIET REGIME",4593,6524,12978,0,"1da2cae543bc"],
+["chapter6",1,"CHAPTER VI / THE SOVIET ECCLESIASTICAL LEGISLATION",6527,7155,4111,0,"8d6cbf498aea"],
+["chapter7",1,"CHAPTER VII / THE FAMINE AND ITS CONSEQUENCES",7158,8406,8094,0,"4beb008ed6df"],
+["chapter8",1,"CHAPTER VIII / THE ORIGIN OF THE SCHISM",8409,10347,12005,0,"6a5de80cc78a"],
+["chapter9",1,"CHAPTER IX / THE SECOND ALL-RUSSIAN LOCAL SOBOR",10350,11627,8314,0,"401e0c7b2ee3"],
+["chapter10",1,"CHAPTER X / A HOUSE DIVIDED AGAINST ITSELF",11633,13016,9249,0,"8c3fc8847c02"],
+["chapter11",1,"CHAPTER XI / THE PRESENT SITUATION",13019,14390,8874,0,"af7cffd4d088"],
+["chapter12",1,"CHAPTER XII / CONCLUSION",14399,14535,908,0,"2e37fd233181"],
+["bibliography",1,"BIBLIOGRAPHY",14544,14888,1023,1,"bab27fb59b3d"]
+]}

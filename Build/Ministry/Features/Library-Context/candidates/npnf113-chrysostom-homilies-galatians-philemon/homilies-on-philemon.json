@@ -1,0 +1,359 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf113-chrysostom-homilies-galatians-philemon/homilies-on-philemon",
+ "file": "npnf113_chrysostom-homilies-galatians-philemon.xml",
+ "title": "Chrysostom's homilies on Paul's letter to Philemon",
+ "row_ids": [
+  "npnf113_chrysostom-homilies-galatians-philemon--homilies-on-philemon"
+ ],
+ "work_lines": [
+  52331,
+  53622
+ ],
+ "in_brief": "Three sermons and an introduction on Paul's letter about the runaway slave Onesimus. Chrysostom defends the letter's worth and draws lessons on slaves, masters and forgiveness. The last sermon argues that God is good even in punishing. The preface of 1843 could not easily date them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition attributes these homilies to John Chrysostom. Its heading calls him archbishop of Constantinople, a title that does not by itself show where each homily was preached.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52337,
+     "words": "homilies of St. John"
+    },
+    {
+     "line": 39321,
+     "words": "Those on the Epistle to Philemon"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "An introductory argument and three homilies expound Paul's letter to Philemon. Each homily goes through verses of the letter and ends with a moral exhortation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52356,
+     "words": "First, it is necessary to state the argument of the Epistle"
+    },
+    {
+     "line": 52635,
+     "words": "Moral. Considering these things, then"
+    },
+    {
+     "line": 53103,
+     "words": "Moral. These things are not written without an object"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preacher speaks to hearers that include slave owners. He counts himself in with \"we masters\" and addresses those who have servants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53103,
+     "words": "Moral. These things are not written without an object, but that we"
+    },
+    {
+     "line": 53573,
+     "words": "You who raise these questions and who have servants"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Argument answers people who called the letter superfluous, as a small request for one man. Chrysostom holds that it was needed and corrects many things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52395,
+     "words": "But because some say, that it"
+    },
+    {
+     "line": 52429,
+     "words": "But it is useful for you to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "He reads Onesimus as a slave who stole from Philemon, ran away, met the imprisoned Paul at Rome, was baptised and was sent back.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52377,
+     "words": "had a certain slave named Onesimus. This Onesimus, having"
+    },
+    {
+     "line": 52382,
+     "words": "Coming therefore to Paul at Rome"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1843 preface says these homilies cannot easily be dated, though a promise mentioned in the last one may possibly help.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39321,
+     "words": "Those on the Epistle to Philemon"
+    },
+    {
+     "line": 39323,
+     "words": "mentions in the last Homily does not seem to afford a clue to it"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The companion volume's preface says the third homily seems to refer to 1 Thessalonians homily 8, which it places at Constantinople. That homily does put off the question of God's kindness.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18754,
+     "words": "Hom. viii. on 1 Thessalonians,"
+    },
+    {
+     "line": 35818,
+     "words": "Where then, they say, is the"
+    },
+    {
+     "line": 53522,
+     "words": "I lately discoursed"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "If that link holds, the series was preached while Chrysostom presided at Constantinople, which another held edition dates 398 to 404.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18754,
+     "words": "Hom. viii. on 1 Thessalonians,"
+    },
+    {
+     "line": 752,
+     "words": "Constantinople, 398–404. (5) His exile to his death,",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The preface reports Hemsterhusius's view that these were careless, unprepared talks written down by others. It grants some ground for this, yet calls them unusually close and exact as commentary.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39324,
+     "words": "The composition of these Homilies has been remarked"
+    },
+    {
+     "line": 39327,
+     "words": "for this in the style"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The homilies are Greek works given here in English. The editor's notes quote the Greek, and the preface speaks of differences between Greek texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39339,
+     "words": "differences are, however, slight, and affect the Greek more than the"
+    },
+    {
+     "line": 52373,
+     "words": "phrase occurs again in a few lines, where it is translated"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the Oxford translation, edited by Schaff. The 1843 preface credits James Tweed, and says the new Paris text was chiefly used, with a Venice manuscript collated for Philemon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39279,
+     "words": "The Oxford Translation Edited,"
+    },
+    {
+     "line": 39332,
+     "words": "For the Translation and some"
+    },
+    {
+     "line": 39341,
+     "words": "with this has been collated for the Homilies on the Epistle to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The bracketed note on slavery printed at the end of the Argument is the modern editor Schaff's comment, signed P.S. It is not Chrysostom's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52493,
+     "words": "The views of the Fathers on Slavery and"
+    },
+    {
+     "line": 52504,
+     "words": "collected the views of St. Chrysostom on slavery"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement in the homilies themselves of where they were preached: Argument and Homilies 1-3, lines 52331-53622"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Philemon matters, and what it teaches about slaves",
+   "ref": "Argument",
+   "lines": [
+    52354,
+    52491
+   ],
+   "anchor": {
+    "line": 52436,
+    "words": "Secondly, that we ought not to abandon the race of slaves"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Lessons: do not give up on slaves; do not withdraw them from masters, lest Christianity be blamed for overturning everything. He takes Paul's words on becoming free (1 Corinthians 7:21) to mean stay a slave.",
+   "limit": "One preacher's reading of one letter. It gives his counsel on slaves, not what slaves thought or how owners acted. The bracketed note that follows is a modern editor's."
+  },
+  {
+   "id": "p2",
+   "label": "The church in the house includes the slaves",
+   "ref": "Homily 1, Philemon 1:1-3",
+   "lines": [
+    52568,
+    52633
+   ],
+   "anchor": {
+    "line": 52612,
+    "words": "For the name of the"
+   },
+   "speaker": "Chrysostom, expounding Paul's greeting",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Paul greets the slaves along with their masters, he says, and the Church knows no distinction of master and servant, only of good actions and sins.",
+   "limit": "A comment on one greeting. Read with the Argument, where he says slaves should stay in their masters' service."
+  },
+  {
+   "id": "p3",
+   "label": "Forgive others, give alms, be humble, and sins are purged",
+   "ref": "Homily 1, moral",
+   "lines": [
+    52715,
+    52801
+   ],
+   "anchor": {
+    "line": 52793,
+    "words": "For there are many ways that purify."
+   },
+   "speaker": "Chrysostom, exhorting the congregation",
+   "questions": [
+    "C4.S7",
+    "C10.S2"
+   ],
+   "establishes": "He urges forgiving injuries, and says forgiveness, alms, humility and confession purge sins and let even a grievous sinner obtain the kingdom.",
+   "limit": "Moral exhortation in one sermon, not a full account of how he relates grace and works."
+  },
+  {
+   "id": "p4",
+   "label": "Masters who force their slaves into wrong",
+   "ref": "Homily 1, moral",
+   "lines": [
+    52655,
+    52705
+   ],
+   "anchor": {
+    "line": 52696,
+    "words": "Many have thus"
+   },
+   "speaker": "Chrysostom, rebuking hearers",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He says some have forced slaves into unwanted marriage, sexual services, theft and violence, and that compelling them makes the master's guilt heavier.",
+   "limit": "A preacher's charge within an argument that people honor humans above God. It gives no cases and no numbers."
+  },
+  {
+   "id": "p5",
+   "label": "No longer a slave but a brother",
+   "ref": "Homily 2, Philemon 1:15-16",
+   "lines": [
+    53062,
+    53118
+   ],
+   "anchor": {
+    "line": 53103,
+    "words": "Moral. These things are not written without an object"
+   },
+   "speaker": "Chrysostom, expounding and applying",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Onesimus returns for ever, as slave and brother. Masters should pardon servants, not be ashamed of them, and share all things with good ones.",
+   "limit": "One preacher's reading. He calls Onesimus no longer a slave but more honourable, yet also speaks of Philemon having a slave who will stay."
+  },
+  {
+   "id": "p6",
+   "label": "God is good even in punishing: why there is a hell",
+   "ref": "Homily 3, moral",
+   "lines": [
+    53517,
+    53622
+   ],
+   "anchor": {
+    "line": 53519,
+    "words": "oftentimes I hear many talking in this way"
+   },
+   "speaker": "Chrysostom, answering hearers and a Marcionite he once spoke with",
+   "questions": [
+    "C3.S1",
+    "C3.S3",
+    "C2.S2",
+    "C11.S7"
+   ],
+   "establishes": "Against talk that God will save everyone, he argues that calling people to account is goodness, as with households and children, so God has prepared a hell.",
+   "limit": "One preacher's argument. The Marcionite's reply is reported by Chrysostom in a line or two; it is not the Marcionite's own account."
+  }
+ ]
+}

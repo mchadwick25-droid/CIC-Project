@@ -1,0 +1,368 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/festal-letter-xxxix-367-the-canon-list-and-the-books-appoint",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Athanasius's Easter letter of 367 listing the books of Scripture",
+ "row_ids": [
+  "fleet-sweep-additions-npnf204--festal-letter-xxxix-367-the-canon-list-and-the-books--voice",
+  "fleet-sweep-additions-npnf204--festal-letter-xxxix-367-the-canon-list-and-the-books"
+ ],
+ "work_lines": [
+  68714,
+  68829
+ ],
+ "in_brief": "Part of Athanasius's Easter letter, which this edition dates to 367. Worried that simple believers may read apocryphal books, he lists the Old and New Testament books, names a second group for newcomers to read, and rejects apocryphal writings as heretics' inventions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition gives this as part of the thirty-ninth Festal Letter of Athanasius, bishop of Alexandria.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68718,
+     "words": "From the thirty-ninth Letter"
+    },
+    {
+     "line": 68719,
+     "words": "Athanasius, Bishop of Alexandria, on the Paschal festival"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition assigns the letter to Easter 367, and the Index to the Festal Letters puts his canon letter in 366-7. A note in the held Cyril of Jerusalem volume dates it 373.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8444,
+     "words": "fragments of the thirty-ninth"
+    },
+    {
+     "line": 68717,
+     "words": "(For 367.) Of the particular books and their"
+    },
+    {
+     "line": 64472,
+     "words": "XXXIX. (366–7.) In this year, Easter-day"
+    },
+    {
+     "line": 64482,
+     "words": "forming a Canon of the Holy"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 8429,
+     "words": "List agrees with that of Athanasius"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 8430,
+     "words": "Festal Epistle"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a Festal Letter, one of the circulars the bishop of Alexandria sent to announce Easter. The edition gives only an extract, concerning the books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62005,
+     "words": "given rise to the custom of the announcement of Easter"
+    },
+    {
+     "line": 68719,
+     "words": "on the Paschal festival"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The writer addresses readers as brethren and asks their patience for writing, by way of reminder, about matters they already know.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68759,
+     "words": "I beseech you to bear patiently"
+    },
+    {
+     "line": 68760,
+     "words": "matters with which you are"
+    },
+    {
+     "line": 68823,
+     "words": "But the former, my brethren"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He writes because he fears some simple believers may be led to read books called apocryphal, misled by names like those of the true books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68756,
+     "words": "simple should be beguiled from their simplicity"
+    },
+    {
+     "line": 68758,
+     "words": "led astray by the similarity"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He speaks as one defending what was handed down, and calls apocryphal writings inventions of heretics, given early dates to lead the simple astray.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68770,
+     "words": "delivered to the fathers"
+    },
+    {
+     "line": 68825,
+     "words": "But they are an invention of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He models his opening on the preface of Luke's Gospel, adapting its words about others who had undertaken to set things in order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68764,
+     "words": "the pattern of Luke the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The edition says the main part of the letter survives in the original Greek. A Syriac translation also survives, beginning partway through.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68745,
+     "words": "having been preserved, with the heading of the Letter, in the original"
+    },
+    {
+     "line": 68751,
+     "words": "translation commences only at the quotation"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Section 1 is a fragment from a Coptic Life of Theodore. The editor identifies it as part of this letter, though elsewhere he says only \"probably\". The rest is known in Greek through Theodorus Balsamon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68724,
+     "words": "section is preserved in the Coptic"
+    },
+    {
+     "line": 68726,
+     "words": "appear decisive for its"
+    },
+    {
+     "line": 70570,
+     "words": "probably belonging to Letter 39"
+    },
+    {
+     "line": 68746,
+     "words": "Greek, by Theodorus Balsamon"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The Coptic Life says Theodore received the letter this fragment comes from before his death. The editor dates that death to 364 and thinks the biographer composed the speech, without doubting the fragment.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 68726,
+     "words": "contents and the context in which it is quoted"
+    },
+    {
+     "line": 68729,
+     "words": "If Theodore died in 364"
+    },
+    {
+     "line": 70572,
+     "words": "all known data forbid us to place the death of Theodore"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The translation of the Festal Letters is, for the most part, Miss Payne Smith's revision of the Oxford Library of the Fathers version. The editor's preface is dated 1891.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62176,
+     "words": "the translation of the Index"
+    },
+    {
+     "line": 62178,
+     "words": "Library of the Fathers"
+    },
+    {
+     "line": 1055,
+     "words": "Miss Payne Smith"
+    },
+    {
+     "line": 1057,
+     "words": "revised the Oxford translation of the bulk of the"
+    },
+    {
+     "line": 1065,
+     "words": "The University, Durham, 1891."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor, writing in 1891, notes that the New Testament list has all the books received in his own day.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8445,
+     "words": "Canon comprises"
+    },
+    {
+     "line": 1065,
+     "words": "The University, Durham, 1891."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor reports that Athanasius elsewhere quotes as Scripture several of the books he here sets outside the Canon, Wisdom repeatedly. So the grouping is not a full guide to his practice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8484,
+     "words": "however, he quotes several of the latter as"
+    },
+    {
+     "line": 68818,
+     "words": "there are other books besides these not"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor judges the Old Testament list the same as Melito's earlier one except in order. Yet Melito's list, as Eusebius gives it, names only Jeremiah where Athanasius adds Baruch, Lamentations and the Epistle.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8463,
+     "words": "This Canon agrees with that of Athanasius except"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25967,
+     "words": "of Prophets, Isaiah, Jeremiah"
+    },
+    {
+     "line": 68792,
+     "words": "Jeremiah with Baruch"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the letter's text and notes, lines 68714-68829"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he sets out the list",
+   "ref": "§§2-3",
+   "lines": [
+    68743,
+    68776
+   ],
+   "anchor": {
+    "line": 68771,
+    "words": "having learned from the beginning, to set before you"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C5.S1b"
+   ],
+   "establishes": "He writes against mixing apocryphal books with inspired Scripture, and presents his list as what was handed down to the fathers, urged by brethren.",
+   "limit": "His own account of the ground of the list: what was handed down, as he understands it. It is not a record of a decision."
+  },
+  {
+   "id": "p2",
+   "label": "The books of the Old and New Testaments",
+   "ref": "§§4-5",
+   "lines": [
+    68778,
+    68806
+   ],
+   "anchor": {
+    "line": 68797,
+    "words": "These are, the four Gospels, according to"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C5.S1a"
+   ],
+   "establishes": "He names twenty-two Old Testament books, with Baruch, Lamentations and the Epistle joined to Jeremiah, and a New Testament of Gospels, Acts, seven Catholic Epistles, fourteen of Paul and Revelation.",
+   "limit": "One Alexandrian bishop's list, dated 367 in this edition, as translated here. It does not show what every church then read."
+  },
+  {
+   "id": "p3",
+   "label": "Canon, books read to newcomers, and apocrypha",
+   "ref": "§§6-7",
+   "lines": [
+    68808,
+    68829
+   ],
+   "anchor": {
+    "line": 68818,
+    "words": "there are other books besides these not"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C5.S1a",
+    "C5.S1d"
+   ],
+   "establishes": "He says the listed books alone proclaim godly doctrine, and names a second group, including Esther, the Teaching of the Apostles and the Shepherd, appointed for newcomers to read.",
+   "limit": "His classification, addressed to his own readers. He condemns apocryphal books here as a class."
+  }
+ ]
+}

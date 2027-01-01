@@ -1,0 +1,16 @@
+{"file":"gsell_inscriptions-latines-de-lalgerie-tome1-proconsulaire-fra-lat_1922.txt","sha256":"8eef60ffe4bf2e41a102579e443ea48fc64292a2ba92a0f7604f31f0ffccf00c","extractor":"1.0","language":["fra","lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":390880,"covered":0.98,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":0.97,"clean":0.92,"median_words":18775,"ok":true}},"contents_lines":[[84,88],[141,152],[229,513],[243,249],[273,329],[385,518],[403,413],[424,437],[487,498],[1005,4643],[1349,1394],[1951,2033],[2503,2572],[3663,3824],[4307,4329],[4331,4371],[4420,4439],[4879,4907],[5171,5215],[6209,6249]]},"sections":[
+["preface",1,"PREFACE",78,822,6462,1,"9a7e5f80bf5d"],
+["chapter1",1,"CHAPITRE F / HIPPONE ET RÉGION DE BÔNE",825,5604,17068,2,"fbfd55a7b3bb"],
+["chapter2",1,"CHAPITRE II / CALAMA ET RÉGION DE GUELMA",5607,15964,34922,0,"cf6b831cd60b"],
+["chapter3",1,"CHAPITRE III / ZATTARA, GUELAA BOU ATFANE, HENCHIR EL HAMMAM",15967,24535,18775,0,"6dc552a0924c"],
+["chapter4",1,"CHAPITRE IV / THAGASTE ET RÉGION DE SOUK ARRHAS",24538,28751,13509,0,"83d6c34a12d2"],
+["chapter5",1,"CHAPITRE V / THAGURA, CIVITAS POPTHENSIS, NARAGGARA",28754,33336,14879,0,"b4f5199d4f8b"],
+["chapter6",1,"CHAPITRE VI / THUBURSICU NUMIDARUM",33339,52460,47593,0,"4b7a7feb6c5b"],
+["chapter7",1,"CHAPITRE VII / TIPASA",52463,53574,3537,0,"75ad6ea667b8"],
+["chapter8",1,"CHAPITRE VIII / MADAUROS",53577,77647,72348,0,"5691611e62ea"],
+["chapter9",1,"CHAPITRE IX / PAYS DES MUSULAMII",77650,82220,16694,0,"4f7af3920fe2"],
+["chapter10",1,"CHAPITRE X / THE VESTE ET ENVIRONS DE TÉBESSA",82223,98416,58409,0,"32f89156a564"],
+["chapter11",1,"CHAPITRE XI / REGION AU SUD DE TÉBESSA",98419,105024,23302,0,"89f10ded8d70"],
+["chapter12",1,"CHAPITRE XII / BORNES MILLIAIRES",105027,134222,62211,0,"563be42d8e5d"],
+["contents",1,"TABLE DES MATIÈRES.",134225,134758,1104,1,"c07815cbf542"]
+]}

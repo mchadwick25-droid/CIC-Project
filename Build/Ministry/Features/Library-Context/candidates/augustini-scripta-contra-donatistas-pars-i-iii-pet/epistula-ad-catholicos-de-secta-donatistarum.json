@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/epistula-ad-catholicos-de-secta-donatistarum",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "Letter to the Catholics on the sect of the Donatists",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--epistula-ad-catholicos-de-secta-donatistarum"
+ ],
+ "work_lines": [
+  36698,
+  41777
+ ],
+ "in_brief": "A long pastoral letter in Augustine's name to his Catholic people at Hippo, following his answer to a Donatist bishop's widely read letter. It asks where the true church is and insists that only scripture should decide. Older editors doubted it was his and later critics denied it. Petschenig and Monceaux defend it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The greeting names Augustine as bishop. The Maurist editors raised doubts, and Monceaux reports later critics who denied it was his. Petschenig (1909) and Monceaux (1922) both argue that it is.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36709,
+     "words": "Augustinus episcopus dilectissimis fratribus ad nostrae"
+    },
+    {
+     "line": 24426,
+     "words": "offensioni esse uidebantur"
+    },
+    {
+     "line": 24540,
+     "words": "ego locos aliorum Augustini operura"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 27447,
+     "words": "des critiques modernes sont partis de"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 27448,
+     "words": "Pourtant, aucune des raisons"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Monceaux places it at the end of 401: after Augustine's second book against Petilian, and before he knew Petilian's reply to the first.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 27438,
+     "words": "de 401, entre le second et le troisième livre contre Petilianus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "It was written at Hippo: the text speaks of a Donatist bishop preaching \"here at Hippo\".",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 37435,
+     "words": "quidam eorum episcopus cum hic"
+    },
+    {
+     "line": 37436,
+     "words": "apud Hipponem, sicut audiuimus, sermonem in populo faceret"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to his dearly loved brothers who belong to the care of his office, that is, Catholics in his charge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36709,
+     "words": "Augustinus episcopus dilectissimis fratribus ad nostrae"
+    },
+    {
+     "line": 36710,
+     "words": "dispensationis curam pertinentibus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Augustine had answered part of a letter by Petilian, Donatist bishop of Constantine, then received all of it. Many had it and knew much of it by heart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36715,
+     "words": "fratres, Petiliani Donatistarum"
+    },
+    {
+     "line": 36724,
+     "words": "in multorum enim manibus illam"
+    },
+    {
+     "line": 36726,
+     "words": "epistulam esse didicimus, qui etiam multa ex illa memoriter"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a pastoral letter. It is not mentioned in his Retractations. Petschenig says he does not know why; Monceaux says Augustine counted it among his letters, where Possidius lists it.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 24474,
+     "words": "pastorales uocant"
+    },
+    {
+     "line": 24520,
+     "words": "cnr uero in Retractationibus opusculi huius mentionem"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 27451,
+     "words": "gustin considérait cette lettre pastorale comme une lettre"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 27452,
+     "words": "ami Possidius la mentionne"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It argues the Catholic side: the question is which party is the church, and Augustine says it is one, called catholic because it is throughout the whole world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36757,
+     "words": "Quaestio certe inter nos uersatur ubi sit ecclesia"
+    },
+    {
+     "line": 36759,
+     "words": "maiores nostri catholicam nominarunt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "He sets aside the documents each side quotes about the other and asks that the church be sought in the scriptures both accept.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36966,
+     "words": "auferantur ergo illa de medio, quae"
+    },
+    {
+     "line": 36953,
+     "words": "haec dicit dominus"
+    },
+    {
+     "line": 36954,
+     "words": "libri dominici, quorum auctoritati utrique consentimus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The letter is in Latin; it explains the Greek word behind \"catholic\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36760,
+     "words": "secundum totum"
+    },
+    {
+     "line": 36761,
+     "words": "Graece dicitur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Petschenig's Latin text (CSEL 52, 1909), from two eleventh-century manuscripts, one at Orleans and one at Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "Vol. LII (Pars II, 1909)"
+    },
+    {
+     "line": 24547,
+     "words": "Aurelianensis 163 saec. XI, a Maurinis adhibitus"
+    },
+    {
+     "line": 24551,
+     "words": "Parisiensis 9546 saec. XI"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held text is raw scan text: critical notes run into the Latin, and some pages appear twice, so line ranges can include repeats.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    },
+    {
+     "line": 36757,
+     "words": "Quaestio certe inter nos uersatur ubi sit ecclesia"
+    },
+    {
+     "line": 37038,
+     "words": "Quaestio certe inter nos uersatur ubi sit ecclesia"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Petschenig, following the Maurist editors' note, says that Possidius lists the work, and that the fifth general council quoted words from it as from Augustine's letter to the Catholics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24536,
+     "words": "commemoratur autem, ut Maurini adnotant, a Possidio"
+    },
+    {
+     "line": 24538,
+     "words": "in concilio generali quinto"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he writes, and the question at issue",
+   "ref": "Ch. 1-2",
+   "lines": [
+    36715,
+    36778
+   ],
+   "anchor": {
+    "line": 36757,
+    "words": "Quaestio certe inter nos uersatur ubi sit ecclesia"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Petilian's letter was circulating; the dispute is where the church is, and Augustine wants the answer from Christ's words.",
+   "limit": "Augustine's framing of the dispute as a Catholic bishop."
+  },
+  {
+   "id": "p2",
+   "label": "Let scripture decide, not the accusations",
+   "ref": "Ch. 3",
+   "lines": [
+    36952,
+    37015
+   ],
+   "anchor": {
+    "line": 36952,
+    "words": "Sed, ut dicere coeperam, non audiamus"
+   },
+   "speaker": "Augustine, with imagined Donatist replies",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "He asks both sides to drop charges from other documents and seek the church in the canonical books.",
+   "limit": "A rule of argument he sets for this dispute. The Donatist replies are ones he supplies."
+  },
+  {
+   "id": "p3",
+   "label": "Others' sins do not destroy the church",
+   "ref": "Ch. 18, section 48",
+   "lines": [
+    40405,
+    40422
+   ],
+   "anchor": {
+    "line": 40412,
+    "words": "ecclesia, quae ultimo iudicio uentilata istorum omnium"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Even if charges against some were true, they concern the chaff; the church does not perish by them and will be cleansed at the last judgement.",
+   "limit": "Said in advance to anyone who would answer the letter."
+  },
+  {
+   "id": "p4",
+   "label": "Not by wonders, councils or dreams",
+   "ref": "Ch. 19, sections 49-50 and the opening of 51",
+   "lines": [
+    40444,
+    40613
+   ],
+   "anchor": {
+    "line": 40447,
+    "words": "et sic ostendat, nt non dicat"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S3",
+    "C6.S3"
+   ],
+   "establishes": "He will not accept miracles, dreams, visions or bishops' say-so as proof of the church, and applies the same rule to Catholic healings and councils.",
+   "limit": "He does not deny the Catholic wonders he mentions; he says they are not the proof.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p5",
+   "label": "When is persecution wrong",
+   "ref": "Ch. 20, sections 53-55",
+   "lines": [
+    40735,
+    40915
+   ],
+   "anchor": {
+    "line": 40735,
+    "words": "De persecutione autem uestra querela sedabitur"
+   },
+   "speaker": "Augustine, addressing the Donatists",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He argues not all persecution is blameworthy, blames Donatist violence, disowns Catholics who go beyond Christian love, and defends Catholic emperors' fines and losses of office against the schism.",
+   "limit": "One bishop's defence of state penalties on his opponents, written from the favoured side."
+  },
+  {
+   "id": "p6",
+   "label": "The same sacrament in good and bad hands",
+   "ref": "Ch. 21, sections 57-60",
+   "lines": [
+    40938,
+    41082
+   ],
+   "anchor": {
+    "line": 40973,
+    "words": "tantum distaret inter Petrum et Iudam, nihil tamen distabat"
+   },
+   "speaker": "Augustine, quoting a Donatist question to answer it",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "He says Catholics receive converts as the church in scripture does. Baptism is Christ's and the same whoever gives it, though it does not profit those who hear Christ and do not obey.",
+   "limit": "His side of the baptism quarrel. The Donatist question is given in his words."
+  }
+ ]
+}

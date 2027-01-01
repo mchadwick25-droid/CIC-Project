@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "zachariah-rhetor-chronicle-hamiltonbrooks1899/chronicle-books-iii-vi-alexandria-after-chalcedon-proterius",
+ "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
+ "title": "Zachariah's history of the church after Chalcedon (Books III-VI of the Syriac chronicle)",
+ "row_ids": [
+  "zachariah-rhetor_chronicle_hamiltonbrooks1899--iii-vi-alexandria-451-491"
+ ],
+ "work_lines": [
+  2062,
+  7285
+ ],
+ "in_brief": "These four Books shorten, in Syriac, a Greek church history by Zachariah. They follow Alexandria and other churches from the Council of Chalcedon to 491. The writer rejects Chalcedon and copies out petitions and letters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The compiler says the third Book is taken for the most part from the history of Zachariah the Rhetorician.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2041,
+     "words": "have been taken for the most part from the"
+    },
+    {
+     "line": 2066,
+     "words": "from the history of Zachariah the believer, who wrote in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Brooks identifies Zachariah as a scholar from Gaza who studied law with Severus, practised as an advocate at Constantinople, and later became bishop of Mitylene.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 347,
+     "words": "studied law in company with Severus at Alexandria"
+    },
+    {
+     "line": 362,
+     "words": "we may infer that Zachariah, a rhetor or scholastic of Gaza"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Brooks infers that Zachariah wrote this history, covering 450 to 491, at some time between 491 and 518.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "we may infer that Zachariah, a rhetor or scholastic of Gaza"
+    },
+    {
+     "line": 364,
+     "words": "Ecclesiastical History of the years 450"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Zachariah's preface addresses Eupraxius, who lives in the royal palace and serves kings, and who asked to learn what happened to the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2169,
+     "words": "Since it is acceptable unto you, and desired by you,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface says Eupraxius wished to learn what happened to the church under Marcian, and who led Alexandria, Rome, Constantinople, Antioch and Jerusalem from Chalcedon on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2171,
+     "words": "are occupied in the service of kings, to learn what"
+    },
+    {
+     "line": 2174,
+     "words": "chief priests in Alexandria, and Rome, and Constantinople,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These Books are a shortened Syriac version of Zachariah's longer Greek history. They tell events and copy out petitions, royal letters and bishops' letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7274,
+     "words": "which have been translated concisely and briefly (so to speak)"
+    },
+    {
+     "line": 3215,
+     "words": "of Timothy which he wrote to the king, which contained a"
+    },
+    {
+     "line": 403,
+     "words": "as is clear from the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The preface rejects both Nestorius and Eutyches, and says Chalcedon increased the heresy of Nestorius and filled the world with divisions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2176,
+     "words": "that Council which, ostensibly convened about the"
+    },
+    {
+     "line": 2183,
+     "words": "therefore we, anathematising"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Brooks suggests that Zachariah perhaps later conformed to the Chalcedonian faith, when he was made bishop of Mitylene.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 366,
+     "words": "forming perhaps to the Chalcedonian faith, was made bishop of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Zachariah wrote in Greek. What survives here is a Syriac version, made for Syriac readers, and Hamilton put it into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7275,
+     "words": "in contracted style, for the information of the Syriac reader,"
+    },
+    {
+     "line": 5204,
+     "words": "has been translated? from the same Greek History of Zachariah,"
+    },
+    {
+     "line": 681,
+     "words": "translation of 1. 9, bk. 2 (omitting ch. 1), and bks. 3-7 is the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the 1899 Methuen translation from British Museum manuscript 17,202. Hamilton translated Books III to VI.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Print Basis: London: Methuen & Co., 1899"
+    },
+    {
+     "line": 250,
+     "words": "In Brit. Mus. Add. MS. 17,202 there is a historical work"
+    },
+    {
+     "line": 681,
+     "words": "translation of 1. 9, bk. 2 (omitting ch. 1), and bks. 3-7 is the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Brooks says the Syriac writer abridged Zachariah and did not copy him in full, since Evagrius quotes him for a statement missing here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 402,
+     "words": "The author did not, however, incorporate"
+    },
+    {
+     "line": 403,
+     "words": "as is clear from the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Brooks finds three passages in Book III, chapter 1, nearly word for word in John of Ephesus, so judges them inserted. Certain lists and notices may also come from other sources.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 408,
+     "words": "three passages which are found in almost"
+    },
+    {
+     "line": 412,
+     "words": "To another source also may be"
+    },
+    {
+     "line": 2498,
+     "words": "1 Jo. Eph. Fr. (Anecd. Syr. ii. p. 363)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Evagrius used Zachariah's history and sometimes disputes it. He calls him partial for saying Nestorius was brought back from exile.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "evagrius-scholasticus_ecclesiastical-history_walford1846.txt",
+     "line": 2836,
+     "words": "influenced by partiality, says that Nestorius was also"
+    },
+    {
+     "file": "evagrius-scholasticus_ecclesiastical-history_walford1846.txt",
+     "line": 2837,
+     "words": "but this is disproved"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Accounts of Proterius's death conflict. Here a Roman soldier stabs him and the people burn the body. A petition from Egypt, quoted by Evagrius, blames Timothy.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3389,
+     "words": "a certain Roman was stirred to anger"
+    },
+    {
+     "file": "evagrius-scholasticus_ecclesiastical-history_walford1846.txt",
+     "line": 3753,
+     "words": "Timotheus was the guilty cause"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Brooks says the London manuscript is considerably corrupted. The later Roman manuscript, which holds extracts, gives a better text. Notes mark where the translators follow it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 690,
+     "words": "The MS. itself, however, is considerably"
+    },
+    {
+     "line": 691,
+     "words": "corrupted, and supplies a text inferior to that of"
+    },
+    {
+     "line": 256,
+     "words": "same work are contained (also anonymously) in Cod. Syr. Vat."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Chalcedon and the deposing of Dioscorus, told by an opponent",
+   "ref": "Book III, preface and ch. 1",
+   "lines": [
+    2159,
+    2512
+   ],
+   "anchor": {
+    "line": 2169,
+    "words": "Since it is acceptable unto you, and desired by you,"
+   },
+   "speaker": "Zachariah, in the Syriac abridgement, quoting Dioscorus's letter and Marcian's address",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "How a rejecting writer told the council: royal pressure, forced signatures, Dioscorus's deposition and refusal, and the king's address.",
+   "limit": "One side's account. Brooks says some passages about Theodoret here were inserted from John of Ephesus or a shared source."
+  },
+  {
+   "id": "p2",
+   "label": "Alexandrians break with Proterius",
+   "ref": "Book III, ch. 2",
+   "lines": [
+    2513,
+    2562
+   ],
+   "anchor": {
+    "line": 2542,
+    "words": "selves in the monasteries, and severed themselves from his"
+   },
+   "speaker": "Zachariah, in the Syriac abridgement",
+   "questions": [
+    "C6.S8",
+    "C9.S5"
+   ],
+   "establishes": "Priests, monks and many people withdraw into monasteries; Proterius uses governors and soldiers against them, and believers are killed.",
+   "limit": "Hostile to Proterius throughout; it calls him a betrayer and a wolf. It is not his own side's account."
+  },
+  {
+   "id": "p3",
+   "label": "Timothy is made bishop and Proterius is killed",
+   "ref": "Book IV, chs. 1-2",
+   "lines": [
+    3271,
+    3406
+   ],
+   "anchor": {
+    "line": 3389,
+    "words": "a certain Roman was stirred to anger in his"
+   },
+   "speaker": "Zachariah, in the Syriac abridgement",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "How one bishop was chosen: seizure by people and monks, a search for a third consecrator, rival churches at Easter, and Proterius's violent death.",
+   "limit": "Told by Timothy's side. The petition Evagrius quotes, from Proterius's side, tells the killing very differently."
+  },
+  {
+   "id": "p4",
+   "label": "Timothy's exile and a gentle rival bishop",
+   "ref": "Book IV, chs. 9-10",
+   "lines": [
+    3833,
+    3998
+   ],
+   "anchor": {
+    "line": 3956,
+    "words": "Let us and these Christians, each as he thinks right"
+   },
+   "speaker": "Zachariah, in the Syriac abridgement",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Timothy is dragged from a baptistery into exile; his replacement treats opponents mildly, yet the people still stay away from him.",
+   "limit": "Written by the opposing side, which calls the rival feeble yet reports his mild acts. It shows one city's divided congregations."
+  },
+  {
+   "id": "p5",
+   "label": "How to receive those who come back from the other side",
+   "ref": "Book IV, ch. 12, letter against Isaiah and Theophilus",
+   "lines": [
+    4886,
+    5032
+   ],
+   "anchor": {
+    "line": 5008,
+    "words": "And when anyone is converted let him have one year"
+   },
+   "speaker": "Timothy, bishop of Alexandria, in a letter quoted by the history",
+   "questions": [
+    "C6.S5",
+    "C7.S5"
+   ],
+   "establishes": "Timothy excommunicates two men who deny Christ's body is like ours, and sets one year of repentance for returning Chalcedonian clergy.",
+   "limit": "One bishop's ruling from exile, copied into the history. It concerns a particular quarrel, not penance in general."
+  },
+  {
+   "id": "p6",
+   "label": "Timothy returns and welcomes penitents",
+   "ref": "Book V, ch. 4",
+   "lines": [
+    5491,
+    5650
+   ],
+   "anchor": {
+    "line": 5575,
+    "words": "remitted to the members of the Proterian party the term of"
+   },
+   "speaker": "Zachariah, in the Syriac abridgement",
+   "questions": [
+    "C6.S5",
+    "C6.S8"
+   ],
+   "establishes": "Timothy rejects a Eutychian view, returns to Alexandria and eases the penance for opponents; some break from him for being too mild.",
+   "limit": "Admiring of Timothy. The Separatists' own reasons are given only briefly and by those who disagree with them."
+  },
+  {
+   "id": "p7",
+   "label": "Peter accepts Zeno's Henotikon and its text",
+   "ref": "Book V, chs. 7-8",
+   "lines": [
+    5901,
+    6222
+   ],
+   "anchor": {
+    "line": 6091,
+    "words": "Cæsar, Zeno the king, believing, victorious,"
+   },
+   "speaker": "The historian, then Emperor Zeno's decree and Peter's speech",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "An emperor's formula of union, quoted at length, and how Peter of Alexandria accepted and explained it to his people.",
+   "limit": "Peter's reading, that it condemns Chalcedon, is his own; he first hesitated because it held no express curse on the council.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p8",
+   "label": "Monks reject a union with no open curse on Chalcedon",
+   "ref": "Book VI, chs. 1-2",
+   "lines": [
+    6636,
+    6824
+   ],
+   "anchor": {
+    "line": 6659,
+    "words": "this course because there was no clear and decided anathema"
+   },
+   "speaker": "Zachariah, in the Syriac abridgement",
+   "questions": [
+    "C6.S8",
+    "C6.S3"
+   ],
+   "establishes": "Clergy and monks leave Peter's communion. Some return after he signs sermons; others complain to the emperor and reject his anathema because he shares communion with others.",
+   "limit": "An account of one church's internal quarrel, from inside the anti-Chalcedonian side."
+  }
+ ]
+}

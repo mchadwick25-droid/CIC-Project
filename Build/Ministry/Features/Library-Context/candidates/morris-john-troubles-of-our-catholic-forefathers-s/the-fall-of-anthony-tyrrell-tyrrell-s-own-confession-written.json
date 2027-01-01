@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "morris-john-troubles-of-our-catholic-forefathers-s/the-fall-of-anthony-tyrrell-tyrrell-s-own-confession-written",
+ "file": "morris-john_troubles-of-our-catholic-forefathers-ser2_1875.txt",
+ "title": "The Fall of Anthony Tyrrell: his confession, with Persons' narrative and Morris's introduction",
+ "row_ids": [
+  "morris-john_troubles-of-our-catholic-forefathers-ser2_1875--fall-of-anthony-tyrrell"
+ ],
+ "work_lines": [
+  13394,
+  23431
+ ],
+ "in_brief": "An Elizabethan priest's account of giving in, betraying fellow Catholics and repenting, quoted at length inside a narrative Morris ascribes to Father Persons and printed in 1875. It is Catholic, abridged, and about a man who changed sides repeatedly.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor Morris says most of these pages are Father Persons' narrative, which quotes Tyrrell's confession at length. It is not one unbroken text by Tyrrell.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13417,
+     "words": "The  main  staple  of  the  following  pages"
+    },
+    {
+     "line": 21354,
+     "words": "declaration  and  confession,  though  I  have  not  put"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The preface writer, whom Morris names as Persons, says the confession was fifty-six sheets, all in Tyrrell's own small handwriting, which he knew of old.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14421,
+     "words": "sheets  of  paper  written  all  with  his  own  hand"
+    },
+    {
+     "line": 13401,
+     "words": "prepared  for  the  Press  by"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The compiler says he abridged the confession, leaving out narrations that seemed over long, and summarising what he passed over.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14797,
+     "words": "though  somewhat  abridged,  by  leaving"
+    },
+    {
+     "line": 21354,
+     "words": "have  not  put  it  all"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Morris reports two contemporary copies of Persons' work at the English College in Rome, and prints from a transcript in the Public Record Office, adding original papers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13422,
+     "words": "Two  copies  exist  of  Father  Persons’  work"
+    },
+    {
+     "line": 13418,
+     "words": "illustrated  by  the  original  papers"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Tyrrell dates his arrest to 4 July 1586. The first of his letters retracting his accusations is dated 26 January 1586/7.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15066,
+     "words": "In  the  year  of  our  Lord  God,  1586,"
+    },
+    {
+     "line": 21992,
+     "words": "first  of  them  is  written  the  26th  of  January"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Morris says Persons' manuscript was written before Tyrrell's last fall was known; in December 1588 Tyrrell preached a Protestant recantation at Paul's Cross.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23246,
+     "words": "Persons’  manuscript  ends.  When  it  was"
+    },
+    {
+     "line": 23259,
+     "words": "recantation  or  abjuration  of  Anthony  Tyrrell"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The preface is addressed to the Christian reader and gives reasons that concern English Catholics, Protestants, foreign countries and later generations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14406,
+     "words": "THE  PREFACE"
+    },
+    {
+     "line": 14691,
+     "words": "A  third  reason  there  is  in  respect  of  the  Protestants"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The compiler publishes the fall to warn priests called to answer for their faith, and to clear the memory of people Tyrrell falsely accused.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14607,
+     "words": "that  are  called  to  confession  of  their  faith"
+    },
+    {
+     "line": 14784,
+     "words": "last  is  in  respect  of  them  and  their  posterity"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "A penitent's confession set inside an edifying narrative, with a preface, linking commentary, side notes, letters and a public retraction speech.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14818,
+     "words": "which  is  as  followeth  word  for"
+    },
+    {
+     "line": 21980,
+     "words": "DIVERS  LETTERS  THAT  AFTER  HIS  REPENTANCE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The frame reads the story as Catholic: Tyrrell's fall warns the weak, his accusations came from sin and government pressure, and his return shows the Catholic cause is true.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14641,
+     "words": "all  Catholics  may  easily  gather  the  truth"
+    },
+    {
+     "line": 14691,
+     "words": "A  third  reason  there  is  in  respect  of  the  Protestants"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Morris calls him four times a Catholic and three times a Protestant, and says the reader must judge from circumstances when he tells truth and when lies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13542,
+     "words": "four  times  a Catholic  and"
+    },
+    {
+     "line": 13549,
+     "words": "the  reader  must  judge  for  himself"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The confession is quoted in English. The Paul's Cross speech of January 1588 is the compiler's translation, abbreviated, from a Latin print, since he lacked Tyrrell's English copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22887,
+     "words": "translated  out  of  the  Latin  copy  printed"
+    },
+    {
+     "line": 22890,
+     "words": "had  not  his  own  English"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The preface writer says he had loved Tyrrell with sincere affection for fifteen or sixteen years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14425,
+     "words": "ever  loved  the  man  with  sincere  affection"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Morris suggests that news of Tyrrell's further relapses probably prevented Persons' work from being published.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13402,
+     "words": "Probably  the  news  of  first  one  and  then  another"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Historians disputed Tyrrell's story that Pope Gregory XIII approved a plan to kill Elizabeth. Morris says Froude tells it as true; Morris calls it false, and Tyrrell at one time withdrew it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13494,
+     "words": "is  not  less  false,  that  Gregory"
+    },
+    {
+     "line": 22994,
+     "words": "I  accused  most  falsely  that  holy  Pastor"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Morris says Tyrrell then lived many years as a Protestant minister, but in old age his brother brought him to Belgium, where he died a Catholic. Father Weston reports this from hearsay.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23386,
+     "words": "He  lived  many"
+    },
+    {
+     "line": 23406,
+     "words": "he  was  induced  by  his  brother  to  leave"
+    },
+    {
+     "line": 23419,
+     "words": "corroborates  Father  Weston"
+    },
+    {
+     "line": 9771,
+     "words": "as  I have  heard  lately"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Morris's introduction and Persons' preface, lines 13394-14808, for where the narrative was compiled"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why publish a priest's fall",
+   "ref": "Preface to the Christian Reader",
+   "lines": [
+    14406,
+    14808
+   ],
+   "anchor": {
+    "line": 14608,
+    "words": "may  learn  by  this  man’s  horrible  fault"
+   },
+   "speaker": "The compiler of the preface, named by Morris as Persons",
+   "questions": [
+    "C9.S2",
+    "C14.S6"
+   ],
+   "establishes": "A Catholic writer weighs hiding the scandal against telling it, cites scripture and early church examples of the fallen, and gives six reasons to publish.",
+   "limit": "One Catholic compiler's case, made to defend his cause and accuse the government; it is not Tyrrell's voice."
+  },
+  {
+   "id": "p2",
+   "label": "Seeing exorcisms at Denham",
+   "ref": "Chapter II",
+   "lines": [
+    15113,
+    15340
+   ],
+   "anchor": {
+    "line": 15145,
+    "words": "I did see upon  commandment  of  the  exorcist"
+   },
+   "speaker": "Tyrrell, recalling his reply to one Bell and what he says he saw",
+   "questions": [
+    "C13.S2"
+   ],
+   "establishes": "Tyrrell reports objects brought up from a possessed man and a devil speaking through a maid's tongue at exorcisms by Catholic priests.",
+   "limit": "A participant's claim within a repentant confession. Morris allows that such cases could involve deception, and says Tyrrell, examined on these exorcisms in 1602, spoke in the sense that would please his Protestant examiners."
+  },
+  {
+   "id": "p3",
+   "label": "How the fall began",
+   "ref": "Chapter III",
+   "lines": [
+    15407,
+    15737
+   ],
+   "anchor": {
+    "line": 15438,
+    "words": "I served  God  less"
+   },
+   "speaker": "Tyrrell, introduced by the compiler",
+   "questions": [
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "Tyrrell traces his yielding to delayed trial, looser living in prison, pressure from Justice Young, and taking an oath against his conscience.",
+   "limit": "His own after-the-fact explanation, written to show repentance and edited by another; it is one man's case."
+  },
+  {
+   "id": "p4",
+   "label": "Deciding to turn and give up names",
+   "ref": "Chapter V",
+   "lines": [
+    16140,
+    16300
+   ],
+   "anchor": {
+    "line": 16189,
+    "words": "And  to  begin,  the  devil"
+   },
+   "speaker": "Tyrrell, introduced by the compiler",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Tyrrell describes choosing to pose as a zealous Protestant, writing that Catholics were traitors, and seeking access to the Lord Treasurer.",
+   "limit": "A confession after the event, shaped by guilt and by the frame around it; it does not by itself prove the officials' motives.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p5",
+   "label": "Spying in the Clink",
+   "ref": "Chapter IX",
+   "lines": [
+    18665,
+    18810
+   ],
+   "anchor": {
+    "line": 18733,
+    "words": "Dissemble,  and  spare  not"
+   },
+   "speaker": "Tyrrell, introduced by the compiler; Justice Young speaks as Tyrrell reports him",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Tyrrell says Young urged him to go on hearing and saying Mass as a spy, citing Naaman, while informing on priests and Catholics.",
+   "limit": "Young's words come only as Tyrrell recalls them, in a hostile account; they are not a record of official policy."
+  },
+  {
+   "id": "p6",
+   "label": "Return among his brethren",
+   "ref": "Chapter XIV",
+   "lines": [
+    20650,
+    20754
+   ],
+   "anchor": {
+    "line": 20718,
+    "words": "I felt compunction  at  my  heart"
+   },
+   "speaker": "Tyrrell",
+   "questions": [
+    "C4.S4",
+    "C9.S2",
+    "C14.S7"
+   ],
+   "establishes": "Shown his own handwriting after long denial, he owns it, and he says the priests answered with tears, affection and readiness to help.",
+   "limit": "His own telling of one reconciliation, which was followed by further changes of side.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p7",
+   "label": "Retraction at Paul's Cross",
+   "ref": "Chapter XVII",
+   "lines": [
+    22774,
+    23244
+   ],
+   "anchor": {
+    "line": 22918,
+    "words": "pure  force  of  truth  and  conscience"
+   },
+   "speaker": "The compiler, then Tyrrell's speech in translation",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Narrates Tyrrell's return, a sermon he was meant to give, and the papers he threw to the crowd affirming his confession and naming false accusations.",
+   "limit": "The speech is translated back from a Latin print and abbreviated; the narrative is Catholic. Morris records that Tyrrell recanted again that December.",
+   "read_with": "p1"
+  }
+ ]
+}

@@ -1,0 +1,507 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-tours-history-of-the-franks-v2-dalton1927/the-history-of-the-franks-volume-ii",
+ "file": "gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+ "title": "Gregory of Tours, The History of the Franks (Dalton's English, volume II)",
+ "row_ids": [
+  "gregory-tours_history-of-the-franks-v2_dalton1927--the-history-of-the-franks-volume-ii"
+ ],
+ "work_lines": [
+  189,
+  30534
+ ],
+ "in_brief": "Gregory, bishop of Tours, wrote a church history in ten books, from the creation to his own day. He states his catholic faith at the start. This volume is Dalton's English of all ten books, with notes. A 1916 translator warns of error and prejudice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author names himself Gregory, bishop of Tours, counts himself the nineteenth bishop of that see, and says he wrote ten books of History.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "HERE BEGINS THE PREFACE OF GREGORY,"
+    },
+    {
+     "line": 22656,
+     "words": "The nineteenth bishop was myself, Gregory, the unworthy"
+    },
+    {
+     "line": 22705,
+     "words": "I have written ten books of History"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Gregory says he finished these books in the twenty-first year after his consecration, the fifth year of Pope Gregory and the thirty-first of King Guntram.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22729,
+     "words": "I completed the"
+    },
+    {
+     "line": 22756,
+     "words": "mean the twenty-first of my consecration"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Brehaut dates the epilogue to 594. The 1885 Latin edition finds Gregory's three year-reckonings confused and prefers the one by King Childebert's nineteenth year, which it places in 593–594.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "comes down to the year 591 and the epilogue was written in 594",
+     "file": "gregory-tours_history-of-the-franks-selections_brehaut1916.txt"
+    },
+    {
+     "line": 425,
+     "words": "confuse relata sunt, quia Gre",
+     "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt"
+    },
+    {
+     "line": 429,
+     "words": "Childeberti iunioris annus nonus decimus in a. 593",
+     "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt"
+    },
+    {
+     "line": 429,
+     "words": "Non dubiuin est",
+     "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The work calls itself a church history. It begins from the creation of the world and counts the years down to the author's own time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 226,
+     "words": "OF THE CHURCH HISTORY OF GEORGIUS FLORENTIUS"
+    },
+    {
+     "line": 219,
+     "words": "I should begin from the foundation of the world"
+    },
+    {
+     "line": 432,
+     "words": "reckon the whole sum of years down to our own"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Gregory says no trained scholar was recording events, good and evil, so he set out, however roughly, to hand them down to later generations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "there has been found no scholar"
+    },
+    {
+     "line": 209,
+     "words": "to hand down"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He writes for future generations. At the close, having listed all his works, he charges later bishops of Tours to keep them whole, neither destroyed, rewritten nor cut.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "to hand down"
+    },
+    {
+     "line": 22709,
+     "words": "I adjure all of you, bishops of the"
+    },
+    {
+     "line": 22714,
+     "words": "never to let these books be destroyed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Gregory opens Book I by professing the catholic faith, so that readers will not doubt where he stands, and denounces those who say the Son once did not exist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 339,
+     "words": "profession of my own belief"
+    },
+    {
+     "line": 357,
+     "words": "those who say that there was a time when He was not"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Brehaut, a 1916 translator, judges that the History is written solely from a churchman's point of view, almost a bishop's, not that of Gallo-Roman or Frank.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 462,
+     "words": "but solely from that of the churchman, almost that of the bishop",
+     "file": "gregory-tours_history-of-the-franks-selections_brehaut1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "For reckoning the years Gregory points to the chronicles of Eusebius and Jerome and the work of Orosius and Victorius, and says he follows their example.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "After what manner the years"
+    },
+    {
+     "line": 415,
+     "words": "And Orosius,* also making most diligent inquiry"
+    },
+    {
+     "line": 429,
+     "words": "Which Victorius did once again"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The original is in Latin. Brehaut says that, judged by a classical standard, Gregory commits almost every conceivable fault of grammar; Gregory himself asks pardon for grammatical faults.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 276,
+     "words": "Latin presents many problems",
+     "file": "gregory-tours_history-of-the-franks-selections_brehaut1916.txt"
+    },
+    {
+     "line": 294,
+     "words": "is guilty of almost every conceivable barbarity",
+     "file": "gregory-tours_history-of-the-franks-selections_brehaut1916.txt"
+    },
+    {
+     "line": 344,
+     "words": "But first I beg indulgence"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is O. M. Dalton's English, Oxford 1927, volume II: all ten books, with his notes, indexes and a map. The notes send readers to an Introduction elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "O. M. DALTON"
+    },
+    {
+     "line": 92,
+     "words": "CONTENTS OF VOLUME II"
+    },
+    {
+     "line": 105,
+     "words": "From 4.D. 589 to 591"
+    },
+    {
+     "line": 27884,
+     "words": "already noted in the Introduction"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Dalton translates the text of Omont and Collon. He says it follows a Corbie manuscript for the first six books and a manuscript in Brussels for the rest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27883,
+     "words": "For the first six books"
+    },
+    {
+     "line": 27885,
+     "words": "of Omont and Collon, used in the translation, follows the MS. of Corbie"
+    },
+    {
+     "line": 27886,
+     "words": "For the remaining books it follows MS. 9403"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Brehaut says the earlier part does not stand as first written: Gregory revised it and added chapters.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 431,
+     "words": "The earlier part of the work does not",
+     "file": "gregory-tours_history-of-the-franks-selections_brehaut1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The date and place of Clovis's baptism are disputed. Dalton reports Krusch's case for Tours in 507–8, but sides with those who keep Reims and 496.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23893,
+     "words": "The date and"
+    },
+    {
+     "line": 23899,
+     "words": "king was baptized not at Reims, but at the basilica of S. Martin"
+    },
+    {
+     "line": 23919,
+     "words": "that Reims must after all be retained as the place"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Brehaut warns that although Gregory mostly wrote of recent events, readers must allow largely for error and prejudice in his statements of fact.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "we must allow largely for",
+     "file": "gregory-tours_history-of-the-franks-selections_brehaut1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This file is an uncorrected scan: page headings and footnotes break into the text, and misread letters may remain. Its header says it covers Books VI to X, but all ten books are here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "NOTE ON THIS TRANSCRIPTION"
+    },
+    {
+     "line": 23,
+     "words": "OCR misreads may remain"
+    },
+    {
+     "line": 14,
+     "words": "Vol. II covers Books VI-X"
+    },
+    {
+     "line": 222,
+     "words": "[BOOK THE FIRST]"
+    },
+    {
+     "line": 7787,
+     "words": "[BOOK THE FIFTH]"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a stated place of writing: preface, lines 189-219; closing chapter X.31, lines 22650-22763; Brehaut's introduction, lines 64-560"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gregory's statement of faith",
+   "ref": "Book I, preface",
+   "lines": [
+    334,
+    411
+   ],
+   "anchor": {
+    "line": 347,
+    "words": "I have but this one thing at heart"
+   },
+   "speaker": "Gregory, in his own name",
+   "questions": [
+    "C2.S3",
+    "C1.S2",
+    "C3.S8"
+   ],
+   "establishes": "One bishop's creed: Father, Son and Spirit equal in one Godhead, the Passion in Christ's manhood, Antichrist to come, and an answer about the Son not knowing the day.",
+   "limit": "Gregory's own profession, partly aimed at those he calls heretics; it shows what he held, not what every believer in Gaul understood. The scan has moved the opening line down into the creed."
+  },
+  {
+   "id": "p2",
+   "label": "Clotild, Clovis and the king's baptism",
+   "ref": "Book II, chs. 20-22 (29-31)",
+   "lines": [
+    3260,
+    3410
+   ],
+   "anchor": {
+    "line": 3357,
+    "words": "Then the queen commanded the holy Remigius"
+   },
+   "speaker": "Gregory narrating, with speeches given to Clotild, Clovis and Remigius",
+   "questions": [
+    "C7.S1",
+    "C11.S2"
+   ],
+   "establishes": "Gregory tells how the queen argued against the old gods, Clovis called on Christ in battle, and the king and over three thousand of his army were baptised.",
+   "limit": "Gregory's shaped telling of events before his time; the speeches are in his wording. The date and place of the baptism are disputed: Dalton notes that the earliest authorities name no place."
+  },
+  {
+   "id": "p3",
+   "label": "Gregory and the king dispute with a Jew",
+   "ref": "Book VI, ch. 5",
+   "lines": [
+    11133,
+    11292
+   ],
+   "anchor": {
+    "line": 11136,
+    "words": "there came in a Jew named Priscus"
+   },
+   "speaker": "King Chilperic, Priscus and Gregory, as Gregory reports them",
+   "questions": [
+    "C11.S1",
+    "C1.S2"
+   ],
+   "establishes": "Chilperic and Gregory argue, chiefly from the Hebrew scriptures, that God has a Son who became man; Priscus objects, and Gregory says he was not persuaded.",
+   "limit": "A Christian disputant wrote the account. Priscus's replies are only what Gregory chose to report, and Gregory speaks of him with scorn."
+  },
+  {
+   "id": "p4",
+   "label": "A king orders Jews baptised",
+   "ref": "Book VI, ch. 10 (17)",
+   "lines": [
+    11907,
+    11945
+   ],
+   "anchor": {
+    "line": 11907,
+    "words": "ordered the baptism of"
+   },
+   "speaker": "Gregory narrating",
+   "questions": [
+    "C9.S5",
+    "C11.S1"
+   ],
+   "establishes": "King Chilperic ordered a number of Jews baptised and imprisoned Priscus to force belief; some of the baptised still kept their Sabbath, and a convert killed Priscus.",
+   "limit": "One king's measure in Gaul, told by Gregory. His words about those who returned to their old practice are hostile to them.",
+   "read_with": "Book VI, ch. 5, where Gregory and the king dispute with the same Priscus; and Book V, ch. 6 (11), on the earlier baptism of Jews at Clermont."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops judge Praetextatus under royal pressure",
+   "ref": "Book V, ch. 12 (18)",
+   "lines": [
+    8846,
+    9131
+   ],
+   "anchor": {
+    "line": 8893,
+    "words": "Thus he spake, but not a bishop"
+   },
+   "speaker": "Gregory as a participant, quoting the king, the accused and himself",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "When an archdeacon urges the bishops to stand by Praetextatus, they stay silent for fear of the king. Gregory reports being offered silver by the queen's messengers, and Praetextatus being misled into confessing.",
+   "limit": "Gregory's own account of a trial in which he resisted the king; his speeches and courage are told by himself. Dalton thinks it not certain that Praetextatus was wholly innocent."
+  },
+  {
+   "id": "p6",
+   "label": "Whether 'man' includes women",
+   "ref": "Book VIII, ch. 20",
+   "lines": [
+    16307,
+    16349
+   ],
+   "anchor": {
+    "line": 16335,
+    "words": "At this council there was a certain bishop"
+   },
+   "speaker": "Gregory narrating the council of Macon",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "One bishop held that women could not be included under 'man'; the others argued from Genesis and the Gospels, and he accepted their reasoning.",
+   "limit": "A short report of one bishop's opinion, which he gave up. Dalton says the question concerned the Latin word homo, and that the council never approved the idea that women had no souls."
+  },
+  {
+   "id": "p7",
+   "label": "Radegund's letter for her nuns",
+   "ref": "Book IX, ch. 42",
+   "lines": [
+    19821,
+    20002
+   ],
+   "anchor": {
+    "line": 19841,
+    "words": "Since in time past, delivered from the chains"
+   },
+   "speaker": "Radegund of Poitiers, in a letter to bishops that Gregory copies",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A woman founder tells how she set up a nunnery, adopted Caesarius's Rule, appointed an abbess and submitted to her, and asks bishops and kings to protect it.",
+   "limit": "A formal petition about one royally endowed foundation, as Gregory transmits it, read out again in a later dispute there. It tells of the house's founding and protection, not of ordinary women."
+  },
+  {
+   "id": "p8",
+   "label": "A priest doubts the resurrection",
+   "ref": "Book X, ch. 13",
+   "lines": [
+    20897,
+    21133
+   ],
+   "anchor": {
+    "line": 20897,
+    "words": "In these days arose one of our priests"
+   },
+   "speaker": "Gregory and an unnamed priest, as Gregory reports them",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The priest accepts that Christ rose but doubts that others will, asking about ashes and devoured bodies; Gregory answers from scripture that God will restore them.",
+   "limit": "Gregory wrote up both sides and reports that the priest gave way. It shows one bishop's argument, and that a priest voiced this doubt."
+  }
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "monumenta-vetera-donatistarum-migne-pl8/passio-ss-martyrum-isaac-et-maximiani-cum-epistula-macrobii",
+ "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+ "title": "The Passion of Isaac and Maximian, a letter of Macrobius",
+ "row_ids": [
+  "monumenta-vetera-donatistarum_migne-pl8--passio-ss-martyrum-isaac-et-maximiani-cum-epistula-macrobii"
+ ],
+ "work_lines": [
+  1368,
+  1932
+ ],
+ "in_brief": "A Latin letter to the Donatists of Carthage telling how two of them, Isaac and Maximian, were punished for defying the imperial drive for church unity, and how the sea returned their bodies. Its closing line names Macrobius. It urges readers toward martyrdom.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The closing line calls the work a letter of the most blessed martyr Macrobius to the people of Carthage, on the passion of Isaac and Maximian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1930,
+     "words": "Explicit (8) epistola beatissimi martyris Macrobi ad"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor's note, and Monceaux, identify this Macrobius as the Donatist bishop in Rome whom Gennadius lists.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1496,
+     "words": "Hujus auctor Macrobius Donatista"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4550,
+     "words": "C'est à celui-là qu'on attribue ordinairement la relation"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome2-fra_3e-ed1907.txt",
+     "line": 9206,
+     "words": "Macrobe, évêque donatiste de Rome"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A letter framing an account of two martyrs: their defiance, punishment and the sea returning their bodies, with comment and a closing appeal to follow them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1387,
+     "words": "has litteras feci"
+    },
+    {
+     "line": 1536,
+     "words": "funestos apices tamquam diaboli"
+    },
+    {
+     "line": 1866,
+     "words": "Sic beati martyres sepulturam"
+    },
+    {
+     "line": 1910,
+     "words": "Ad vos nunc, fratres, cuncta"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is written to the Donatist community at Carthage, addressed as brothers, among whom the two martyrs had died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1931,
+     "words": "plebem. Karthaginis de passione martyrum Isaac"
+    },
+    {
+     "line": 1384,
+     "words": "scribendi ad vos"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer calls himself an unworthy witness of Christ's witnesses, and says only one able to suffer could report such things fully.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1386,
+     "words": "testium Christi testis. indignus"
+    },
+    {
+     "line": 1413,
+     "words": "quicquam plenius aliquem referre non posse"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He writes to urge the Carthaginians on to martyrdom by the two examples, hoping that on his return he will find reason to glory in them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1919,
+     "words": "Properate graviter,"
+    },
+    {
+     "line": 1923,
+     "words": "apud vos reditus noster unde glorietur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Monceaux dates Isaac's death to 15 August 347, under the unity edict of Constans's time.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4499,
+     "words": "le 15 août 347, mort d'Isaac"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4457,
+     "words": "il s'agit ici du quatrième, celui de 347"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Monceaux thinks Macrobius wrote the letter at Rome some twenty years later, probably about 366, when Donatists were again persecuted or threatened.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4667,
+     "words": "La  Passio  a  donc  été  composée  à  Rome  par  Macrobius"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4670,
+     "words": "probablement vers 366"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4658,
+     "words": "étaient de nouveau persécutés ou menacés"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "The events are set at Carthage, which the writer says had until then been quiet while persecution raged elsewhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1484,
+     "words": "apud Carihsginem persecutionis immanitas"
+    },
+    {
+     "line": 1420,
+     "words": "geminos martyres Ecclesie Carthagine Isaac"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The heading dates the feast to 26 August, but the story puts the vigil on Saturday 18 Kalends of September, 15 August. Monceaux blames a copying error.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1381,
+     "words": "quie est 7 kal. septembris"
+    },
+    {
+     "line": 1733,
+     "words": "xvin kal. Sept. die sabbato"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4442,
+     "words": "une simple confusion, courante chez les copistes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The letter says Maximian was thrown into the sea alive with the dead Isaac. Duchesne has both die in prison, and Monceaux too thinks both were already dead.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1742,
+     "words": "jussit expelli, et vivum pa"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4345,
+     "words": "on ne peut admettre que Maximianus ait été jeté vivant"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4357,
+     "words": "ce sont deux morts"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome2-fra_3e-ed1907.txt",
+     "line": 9210,
+     "words": "moururent en prison"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Mabillon had printed part of it before; here it appears complete and corrected from a Corbie manuscript. A second, partial printing follows later in the volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1374,
+     "words": "Cujus pars edila fuerat"
+    },
+    {
+     "line": 1377,
+     "words": "ms. Corbeiensi."
+    },
+    {
+     "line": 2197,
+     "words": "FRAGMENTUM EPISTOL.E MACROBII DONATISTEE"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The letter is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1380,
+     "words": "Incipit Passio SS, Martyrum Isaac et Maximiani"
+    },
+    {
+     "line": 36,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text is Migne's reprint in volume 8, uncorrected scan text with two columns and notes mixed, so sentences are often broken across the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    },
+    {
+     "line": 79,
+     "words": "and a two-column page layout typical of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editor's note identifies Isaac and Maximian as two of the dead that the Donatist Cresconius raised against the Catholics, as Augustine records.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1499,
+     "words": "objiciohat catholicis tres alios"
+    },
+    {
+     "line": 1500,
+     "words": "llli sunt procul dubio duo isti"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "It takes the Donatist side. The devil stirs up the proconsul, the enforced unity is a sacrilege, and the traditors hand Isaac over and advise denying the dead burial.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1400,
+     "words": "diabolus iterum fremens"
+    },
+    {
+     "line": 1430,
+     "words": "proposito sacrilegæ"
+    },
+    {
+     "line": 1646,
+     "words": "Sed non deerant. traditores"
+    },
+    {
+     "line": 1739,
+     "words": "nisi 6 contra uradite"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he writes, and the peace at Carthage broken",
+   "ref": "Letter, preface and the proconsul's edict",
+   "lines": [
+    1380,
+    1500
+   ],
+   "anchor": {
+    "line": 1392,
+    "words": "et ubique hoste grassante"
+   },
+   "speaker": "Macrobius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Carthage had been quiet when the proconsul, by edict, renewed the unity pact and added that those whom Christ bids be received should be driven from all.",
+   "limit": "One Donatist's framing, with the devil as the mover. Notes and the right-hand column are mixed into the lines."
+  },
+  {
+   "id": "p2",
+   "label": "Maximian's crown in the cup, and the torn edict",
+   "ref": "Letter, Maximian",
+   "lines": [
+    1462,
+    1584
+   ],
+   "anchor": {
+    "line": 1468,
+    "words": "ecce protinus se corona de"
+   },
+   "speaker": "Macrobius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "A sign seen in a cup at table is read as a promise of martyrdom; next day Maximian tears down the edict and is seized and tortured.",
+   "limit": "A deliberate provocation praised by the writer's own side. It is not a general account of how Donatists behaved."
+  },
+  {
+   "id": "p3",
+   "label": "Isaac cries out, is beaten and dies in prison",
+   "ref": "Letter, Isaac and the sentence",
+   "lines": [
+    1546,
+    1650
+   ],
+   "anchor": {
+    "line": 1586,
+    "words": "Laniabatur 1saac"
+   },
+   "speaker": "Macrobius",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Isaac shouts at the traditors and is beaten with lead-weighted whips and rods; both are sentenced to exile, and Isaac dies in prison.",
+   "limit": "A partisan and vivid telling of torture; the number of blows and the details cannot be checked from it."
+  },
+  {
+   "id": "p4",
+   "label": "Isaac's dreams of struggle and triumph",
+   "ref": "Letter, Isaac's visions",
+   "lines": [
+    1654,
+    1727
+   ],
+   "anchor": {
+    "line": 1655,
+    "words": "videbatur sibimet cum ministris"
+   },
+   "speaker": "Macrobius, retelling what Isaac said he saw",
+   "questions": [
+    "C9.S2",
+    "C6.S7"
+   ],
+   "establishes": "Isaac dreams of fighting the emperor's servants, refusing the emperor's own order, tearing out his eye and being crowned. He then hears an old man cry woe to the world.",
+   "limit": "Visions retold to honour the dead. The columns are badly interleaved here."
+  },
+  {
+   "id": "p5",
+   "label": "The vigil at the prison and the order for the sea",
+   "ref": "Letter, after Isaac's death",
+   "lines": [
+    1695,
+    1775
+   ],
+   "anchor": {
+    "line": 1707,
+    "words": "psalmis, hymmis, canticis"
+   },
+   "speaker": "Macrobius",
+   "questions": [
+    "C9.S2",
+    "C13.S5",
+    "C12.S5"
+   ],
+   "establishes": "A crowd keeps watch day and night with psalms and hymns over the body; the proconsul orders the dead and the living thrown into the sea.",
+   "limit": "The writer blames the traditors for the order. Interleaved columns carry other parts of the letter into these lines."
+  },
+  {
+   "id": "p6",
+   "label": "The sea gives the bodies back",
+   "ref": "Letter, burial",
+   "lines": [
+    1798,
+    1873
+   ],
+   "anchor": {
+    "line": 1866,
+    "words": "Sic beati martyres sepulturam"
+   },
+   "speaker": "Macrobius",
+   "questions": [
+    "C13.S3",
+    "C12.S5"
+   ],
+   "establishes": "Soldiers sink the two weighted with jars of sand; after six days the waves bring them ashore together, where the brothers receive and bury them.",
+   "limit": "Told as a miracle by the writer. The sinking and the return are his account, unchecked by another witness here."
+  },
+  {
+   "id": "p7",
+   "label": "An appeal to follow them",
+   "ref": "Letter, closing",
+   "lines": [
+    1875,
+    1932
+   ],
+   "anchor": {
+    "line": 1919,
+    "words": "Properate graviter,"
+   },
+   "speaker": "Macrobius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "After saying the sea would not take part in the cruelty, he tells the Carthaginians the martyrs stretch out their arms and urges them to hasten to join them.",
+   "limit": "One writer's appeal to his own community; it shows what he urged, not what they did."
+  }
+ ]
+}

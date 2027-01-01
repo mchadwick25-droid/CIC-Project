@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "all-saints-bristol-pre-reformation-records-part3-b/the-pre-reformation-records-of-all-saints-church-bristol-par",
+ "file": "all-saints-bristol_pre-reformation-records-part3_burgess2004.txt",
+ "title": "All Saints' Church, Bristol, Part 3: wills, the Halleway chantry records and deeds",
+ "row_ids": [
+  "all-saints-bristol_pre-reformation-records-part3_burgess2004--the-pre-reformation-records-of-all-saints-church-bristol-part-3-wills-the-halleway-chantry-records-and-deeds-e"
+ ],
+ "work_lines": [
+  263,
+  34030
+ ],
+ "in_brief": "Wills, the accounts and rules of one chantry (an endowed priest's post for prayers), and property deeds from a Bristol parish, edited by Clive Burgess in 2004. They show what people left for prayers, the poor and the church, often through copies and shortened translations.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The third of three volumes on All Saints', it prints parishioners' wills, the records of the Halleway chantry and the parish's deeds, each with an editor's introduction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "This is the third and final volume of the project"
+    },
+    {
+     "line": 1424,
+     "words": "The first section of text prints all the wills"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Clive Burgess edited the volume. He says wills and deeds were mostly written, as they survive, by people other than the parish's appointees and scribes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "edited by Clive Burgess"
+    },
+    {
+     "line": 1432,
+     "words": "by agents other than parish"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The wills run from about 1400 to about 1550, with a few earlier and later ones; the earliest printed is dated 1261.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1418,
+     "words": "ALL SAINTS’ WILLS, c.1400"
+    },
+    {
+     "line": 1832,
+     "words": "I, Alice Halye of the parish of All Saints’"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The edition was published in 2004.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 2004"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Wills carry a note of their original language; Latin ones appear in English. The editor keeps English wills' turns of phrase but modernises the English of Joan Halleway's chantry ordinance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1777,
+     "words": "at the head of each will is a note"
+    },
+    {
+     "line": 1780,
+     "words": "keep the original ‘turn of phrase’"
+    },
+    {
+     "line": 6864,
+     "words": "following modernises the English of the original"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The editor numbered the clauses of wills, which the originals do not, and shortened some long wills. Latin deeds are translated in abbreviated and streamlined form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1749,
+     "words": "I have numbered clauses"
+    },
+    {
+     "line": 1760,
+     "words": "calendared, although some"
+    },
+    {
+     "line": 27852,
+     "words": "much of the original material is in Latin"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Most of the wills are registered copies, not originals. The editor warns that scribes may have standardised the opening words and other phrasing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1526,
+     "words": "have, to a greater or lesser degree, been filtered"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Fewer than forty wills survive over almost a century and a half, so most parishioners' wills are lost and poorer people are especially badly represented.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1470,
+     "words": "can furnish us with fewer than forty wills"
+    },
+    {
+     "line": 1472,
+     "words": "parishioners are particularly badly"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The editor reads wills as glimpses of people preparing to die, not of their whole lives; much had already been arranged, and probably agreed with their families.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1558,
+     "words": "bear in mind that wills offer"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Thomas and Joan Halleway's perpetual chantry, an endowed priest's service of prayer, was licensed in 1449 and given its ordinance in 1453, but was working by 1446-47. It was dissolved in the late 1540s.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5811,
+     "words": "was obtained in 1449"
+    },
+    {
+     "line": 5838,
+     "words": "rentals (printed in full below) reveal"
+    },
+    {
+     "line": 5728,
+     "words": "being dissolved in the late 1540s"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The parish kept the chantry's rentals and accounts apart from the churchwardens' accounts, which seldom mention it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5857,
+     "words": "the churchwardens, the chantry accounts and rentals were kept entirely"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Burgess argues that Protestant-trained historians judged late medieval church life by unsuitable standards, and he presents this archive as restoring what was destroyed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 436,
+     "words": "church has been concerned, chalk has been judged"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Across these records, people set aside money or property for priests' prayers for the dead, for the poor and for the parish church.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2627,
+     "words": "I, Alice Chestre, relict of Henry Chestre"
+    },
+    {
+     "line": 6986,
+     "words": "Also to be dealt at the said Mass in money to poor people"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Two wills, Thomas Halleway's and Joan Parnaunt's, come from the parish deeds, and the editor says their status is not quite certain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1532,
+     "words": "noted that, in one or two cases, notably Thomas Halleway"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Burgess says P.L. Strong's work ordering and translating the parish deeds is the basis of the volume's last section.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "deep obligation and gratitude to Mr P.L. Strong"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Burgess warns that the few wills from the 1550s and 1560s differ: James Dowle's shows confidence in his election and hardly mentions the parish.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1693,
+     "words": "instance, that the will of James Dowle"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "preface and introduction, lines 263-720 and 1100-1417, and the wills introduction, lines 1418-1790, for the readers the editor writes for"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Thomas Halleway's will: burial, Masses, fraternities and friars",
+   "ref": "Wills, no. 8 (1449, proved 1453)",
+   "lines": [
+    2318,
+    2394
+   ],
+   "anchor": {
+    "line": 2333,
+    "words": "I, Thomas Halleway, burgess of the town of Bristol"
+   },
+   "speaker": "Thomas Halleway, in a will whose standing the editor doubts",
+   "questions": [
+    "C3.S5",
+    "C7.S7"
+   ],
+   "establishes": "A Bristol burgess asks for burial before the Holy Cross altar, chaplains at dirge and Mass for four weeks, and gives money to fraternities, his three sons and the four orders of friars.",
+   "limit": "One wealthy townsman. The editor's note says he may not have been of sound mind near the end."
+  },
+  {
+   "id": "p2",
+   "label": "Agnes Fylour leaves a house on condition her anniversary is kept",
+   "ref": "Wills, no. 7 (1467)",
+   "lines": [
+    2197,
+    2317
+   ],
+   "anchor": {
+    "line": 2206,
+    "words": "Fylour, widow of the parish of All Hallows’"
+   },
+   "speaker": "Agnes Fylour, widow",
+   "questions": [
+    "C3.S5",
+    "C10.S4",
+    "C7.S7"
+   ],
+   "establishes": "A widow asks for chaplains at her funeral rites and three years of Masses, and ties a house to a yearly memorial with bread for the poor. It later passes to the vicar and churchwardens.",
+   "limit": "A registered will from one household. It states her wishes, not whether they were carried out."
+  },
+  {
+   "id": "p3",
+   "label": "Alice Chestre's will: a chaplain for her household and rent to the needy",
+   "ref": "Wills, Alice Chestre (1485)",
+   "lines": [
+    2619,
+    2724
+   ],
+   "anchor": {
+    "line": 2627,
+    "words": "I, Alice Chestre, relict of Henry Chestre"
+   },
+   "speaker": "Alice Chestre, widow",
+   "questions": [
+    "C3.S5",
+    "C10.S4"
+   ],
+   "establishes": "She asks for a chaplain for five years for herself, her husband, kin and all the faithful departed, leaves torches to churches, and directs a rent to the needy poor.",
+   "limit": "One wealthy widow's bequests. The giving of the rent is left to her son's discretion."
+  },
+  {
+   "id": "p4",
+   "label": "What the chantry priest must do, and who appoints him",
+   "ref": "The Halleway Composicio, 1453",
+   "lines": [
+    6818,
+    6966
+   ],
+   "anchor": {
+    "line": 6821,
+    "words": "This is the composition and ordinance of Joan Halleway"
+   },
+   "speaker": "Joan Halleway, founder",
+   "questions": [
+    "C6.S1",
+    "C3.S5",
+    "C7.S4"
+   ],
+   "establishes": "The priest is examined by the mayor, proposed by vicar and proctors, sworn yearly, attends the choir, prays for named souls and all Christians, and sings an early daily Mass.",
+   "limit": "Rules a founder set for one chantry priest, in the editor's modernised English. They state duties, not how any priest performed them."
+  },
+  {
+   "id": "p5",
+   "label": "The yearly obit: dirge, Mass, friars, money to the poor, civic officers",
+   "ref": "The Halleway Composicio, 1453",
+   "lines": [
+    6966,
+    7045
+   ],
+   "anchor": {
+    "line": 6970,
+    "words": "the obits of the said Thomas and Joan"
+   },
+   "speaker": "Joan Halleway, founder",
+   "questions": [
+    "C3.S5",
+    "C7.S7",
+    "C10.S4"
+   ],
+   "establishes": "Joan orders a memorial with twenty priests, the four orders of friars, bell ringing and fifty shillings in pennies to the poor, neediest first, with the mayor present.",
+   "limit": "A founder's instruction for her own family's memorial, with civic officers paid to attend. It does not show how ordinary parishioners were remembered.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "A year's accounts: the priest's wage, wax and lamps, the memorial",
+   "ref": "Halleway chantry accounts, 1463-64",
+   "lines": [
+    8584,
+    8920
+   ],
+   "anchor": {
+    "line": 8702,
+    "words": "In primis paid to the chantry priest for his year’s wages"
+   },
+   "speaker": "The parish proctors, in their accounts",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The proctors record the priest's year's wage, oil for the lamp before the sacrament, wax for the chantry altar, the memorial's payments to clergy and officers, and repairs.",
+   "limit": "One year's entries for one chantry. Some sums and words carry scan noise."
+  },
+  {
+   "id": "p7",
+   "label": "Money troubles: the parish pays the priest less but keeps the memorial",
+   "ref": "Editor's introduction to the Halleway accounts",
+   "lines": [
+    6412,
+    6556
+   ],
+   "anchor": {
+    "line": 6457,
+    "words": "marginalised the position of the chantry priest, the anniversary was fully"
+   },
+   "speaker": "Clive Burgess, the editor",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Burgess reads the accounts as showing the parish trimming the priest's pay in hard years, keeping the memorial and lights, repairing property and probably subsidising the chantry.",
+   "limit": "The editor's interpretation of accounts with gaps; he says calculations are impressionistic."
+  },
+  {
+   "id": "p8",
+   "label": "The Crown's certificate of the chantry before it ended",
+   "ref": "Chantry Certificate, 1548-49",
+   "lines": [
+    27357,
+    27409
+   ],
+   "anchor": {
+    "line": 27380,
+    "words": "David Dowell incumbent there, of the age of 53 years"
+   },
+   "speaker": "Crown commissioners' return",
+   "questions": [
+    "C10.S6",
+    "C10.S4"
+   ],
+   "establishes": "The return records the foundation, the incumbent aged 53 with no other living, the lands' yearly value, fifty shillings yearly to the poor, and payments to civic officers.",
+   "limit": "A government summary made for dissolution. It is a short official record, not the parish's own account."
+  }
+ ]
+}

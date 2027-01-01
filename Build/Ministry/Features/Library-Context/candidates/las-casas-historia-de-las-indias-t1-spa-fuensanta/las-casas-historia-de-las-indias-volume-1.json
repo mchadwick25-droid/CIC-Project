@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "las-casas-historia-de-las-indias-t1-spa-fuensanta/las-casas-historia-de-las-indias-volume-1",
+ "file": "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875.txt",
+ "title": "Las Casas, History of the Indies, volume 1 (Spanish, Madrid 1875)",
+ "row_ids": [
+  "las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875--las-casas-historia-de-las-indias-volume-1"
+ ],
+ "work_lines": [
+  325,
+  21142
+ ],
+ "in_brief": "The first volume of Bartolomé de las Casas's Spanish history of the Indies: the prologue and Book I as far as the fleet for Columbus's second voyage. He writes to accuse Spanish wrongs and rejects the idea that Indians are less than human. Much of it he takes from others' writings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The prologue names the author as Bartolomé de las Casas, or Casaus, a Dominican friar and bishop of Ciudad Real de Chiapa.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1702,
+     "words": "Casaus, fraile de Santo Domingo y Obispo de la"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1875 editors say he began the History in 1552, at 78, and ended it in 1561, and that the common view of a 1527 start refers to his notes.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "Empezóla en 1552"
+    },
+    {
+     "line": 98,
+     "words": "Es comun opinion, y asi lo dicen los señores"
+    },
+    {
+     "line": 103,
+     "words": "sino á los apuntes y notas"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The prologue gives 1552 as the present year. It also says he began writing of these events in 1527 and had not been able to finish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1490,
+     "words": "año de 1552, las mismas calamitosas obras"
+    },
+    {
+     "line": 1616,
+     "words": "hasta el año de 1527, que yo comencé á escribirlas"
+    },
+    {
+     "line": 1652,
+     "words": "por mis grandes peregrinaciones y ocupaciones"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "His reasons include God's honour, the good of Indian peoples, the good name of Castile's kings, the good of Spain, and freeing Spain from the error that Indians are less than human.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1499,
+     "words": "lo primero y principal por la honra"
+    },
+    {
+     "line": 1514,
+     "words": "defender la honra y fama real"
+    },
+    {
+     "line": 1543,
+     "words": "estimando destas oceanas"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "A note of November 1559 entrusts the History to the College of San Gregorio and asks that no layman read it for forty years; printing may follow if it serves the Indians and Spain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 330,
+     "words": "que á ningun seglar la den"
+    },
+    {
+     "line": 334,
+     "words": "Y pasados aquellos"
+    },
+    {
+     "line": 344,
+     "words": "Fecha por Noviembre de 1559"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It was planned as a history of nearly sixty years in six books, one for each decade. The 1875 editors say only three parts are known to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1692,
+     "words": "dél comprenderá seis partes ó seis libros"
+    },
+    {
+     "line": 191,
+     "words": "que las tres mencionadas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Las Casas writes as an accuser of Spanish wrongs who says he saw much himself over some sixty years. Where he did not see or remember well, he says he will judge what is likeliest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1481,
+     "words": "por mis ojos he visto hacer y acae"
+    },
+    {
+     "line": 1496,
+     "words": "con mayor verisimilitud"
+    },
+    {
+     "line": 1562,
+     "words": "yo reprenda y abomine las cosas muy"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He holds that the Apostolic See lawfully made Castile's kings universal sovereigns over the Indies, only for the sake of spreading the faith, while native kings and lords keep their own rule under them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1446,
+     "words": "fin, y no por otro, constituyó la Sede apostólica"
+    },
+    {
+     "line": 1448,
+     "words": "á los reyes de Castilla y Leon por príncipes sobe"
+    },
+    {
+     "line": 1450,
+     "words": "quedándose los naturales reyes y señores"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "For the argument that the crown's overlordship fits with native lordship, the prologue points to a separate treatise he had written.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1470,
+     "words": "en el tratado especial, que cerca dello"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Spanish, with some Latin sentences whose sense he says he will give briefly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1686,
+     "words": "palabras ó sentencias en latin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Fuensanta del Valle and Sancho Rayón printed it in Madrid in 1875, calling this its first publication as the author wrote it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "que hoy damos á luz por"
+    },
+    {
+     "line": 80,
+     "words": "tal y como su autor la escribió"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors report that the first two parts at the Academy of History are not in his hand but carry his marginal corrections. They printed from a modern copy, checking proofs against that manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "pues aunque no son autógrafas, tienen en las már"
+    },
+    {
+     "line": 223,
+     "words": "nos sirve para la impresión"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The editors say he drew on his own notes and on manuscripts of Columbus and his brother Bartholomew that he owned.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "D. Cristóbal Colon y de su hermano D. Bartolomé"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text copies others at length, such as a Portuguese chronicler and Columbus's own words. Check whose voice is speaking before quoting it as Las Casas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8053,
+     "words": "quiero poner aquí á la letra, sin"
+    },
+    {
+     "line": 13990,
+     "words": "Estas son palabras formales"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This volume ends with the people of Columbus's second voyage, prepared in 1493. Las Casas says he had known the Indies since about 1500, so check how he learned what he tells here.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1665,
+     "words": "porque desde cerca del año de 500 veo y ando"
+    },
+    {
+     "line": 20547,
+     "words": "ciudad de Barcelona á 28 dias del mes de Mayo de 1493"
+    },
+    {
+     "line": 20897,
+     "words": "se aparejaron en la bahía y puerto de Cáliz"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The 1875 editors report that another scholar, the author of a book on Fernando Colón, put the end of the work in 1559. They answer that the 1559 note covers only the first two parts.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "que Fr, Bartolomé acabó su «Historia» en 1559"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the prologue (lines 373-1715), the 1559 dedication note and the 1875 editors' foreword (lines 60-318)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The restriction on who may read it",
+   "ref": "Dedication note, November 1559",
+   "lines": [
+    326,
+    366
+   ],
+   "anchor": {
+    "line": 326,
+    "words": "Esta historia dejo yo Fray Bartolomé"
+   },
+   "speaker": "Las Casas",
+   "questions": [],
+   "establishes": "Las Casas left the History to the College of San Gregorio, barring laymen for forty years and leaving printing to the college afterwards.",
+   "limit": "His own instruction about this work. It does not show what the college later did."
+  },
+  {
+   "id": "p2",
+   "label": "All peoples are capable of reason and faith",
+   "ref": "Prologue",
+   "lines": [
+    1075,
+    1344
+   ],
+   "anchor": {
+    "line": 1108,
+    "words": "no hay ni nunca hubo generacion"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "He argues that no whole people is made without reason, that God has chosen some from every people, and that any people can be taught and brought to the faith.",
+   "limit": "His argument, supported by Augustine, Cicero and others as he cites them. It is a defence of the Indians, and it grants that they, like all peoples once, had many faults."
+  },
+  {
+   "id": "p3",
+   "label": "Gentle preaching to peoples who never wronged Christians",
+   "ref": "Prologue",
+   "lines": [
+    1402,
+    1472
+   ],
+   "anchor": {
+    "line": 1441,
+    "words": "suave y humilde y evangélica predicacion"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C11.S6",
+    "C9.S5"
+   ],
+   "establishes": "He sorts unbelievers into three kinds and says the Indians, who never wronged Christians, may only be drawn to the faith by loving, peaceful, gentle preaching.",
+   "limit": "He joins this to the papal grant of sovereignty to Castile's kings. It is his position on what is owed, not a report of what was done."
+  },
+  {
+   "id": "p4",
+   "label": "Why he writes and how far he vouches",
+   "ref": "Prologue",
+   "lines": [
+    1474,
+    1687
+   ],
+   "anchor": {
+    "line": 1481,
+    "words": "por mis ojos he visto hacer y acae"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He sets out what he saw, what he heard from others, his reasons for writing and his judgment of earlier writers on the Indies.",
+   "limit": "His self-presentation. His claim to be the only one able to tell these early events is his own."
+  },
+  {
+   "id": "p5",
+   "label": "Captives landed and divided at Lagos",
+   "ref": "Book I, ch. 24",
+   "lines": [
+    7930,
+    8201
+   ],
+   "anchor": {
+    "line": 8079,
+    "words": "una cosa maravillosa de ver"
+   },
+   "speaker": "Las Casas, quoting a Portuguese chronicler",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "Portuguese raiders seized people on African islands; the chronicler describes families torn apart at Lagos, and Las Casas condemns the raids, the offering to the church and the chronicler's excuses.",
+   "limit": "Much of the description is the chronicler's, copied by Las Casas. The account concerns Portuguese raids in the 1440s, not events he saw."
+  },
+  {
+   "id": "p6",
+   "label": "Columbus seizes islanders in Cuba",
+   "ref": "Book I, ch. 46",
+   "lines": [
+    13994,
+    14126
+   ],
+   "anchor": {
+    "line": 14007,
+    "words": "los hizo detener contra su voluntad"
+   },
+   "speaker": "Las Casas, quoting Columbus",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Las Casas calls Columbus's seizure of young men and then women and children a breach of natural law that would have justified the islanders in making war.",
+   "limit": "His judgment, written decades later; Columbus's reasons are quoted in order to be rejected."
+  }
+ ]
+}

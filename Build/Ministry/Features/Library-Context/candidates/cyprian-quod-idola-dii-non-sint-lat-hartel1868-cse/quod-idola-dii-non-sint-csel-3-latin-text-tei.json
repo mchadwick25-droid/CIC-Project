@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-quod-idola-dii-non-sint-lat-hartel1868-cse/quod-idola-dii-non-sint-csel-3-latin-text-tei",
+ "file": "cyprian_quod-idola-dii-non-sint-lat_hartel1868-csel3-tei.txt",
+ "title": "That Idols Are Not Gods (Latin text)",
+ "row_ids": [
+  "cyprian_quod-idola-dii-non-sint-lat_hartel1868-csel3-tei--quod-idola-dii-non-sint-csel-3-latin-text-tei-2",
+  "cyprian_quod-idola-dii-non-sint-lat_hartel1868-csel3-tei--quod-idola-dii-non-sint-csel-3-latin-text-tei"
+ ],
+ "work_lines": [
+  105,
+  718
+ ],
+ "in_brief": "A short Latin argument that the pagan gods were once kings, that there is one God, and that salvation comes through Christ. Jerome and Augustine name Cyprian as author, but scholars in the held books disagree. Much of it is compiled from Minucius Felix and Tertullian.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome, writing to Magnus, names Cyprian as author of a work called quod idola dii non sint, and praises its brevity, historical knowledge and splendid style.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+     "line": 35093,
+     "words": "AD  MAGNUM,  OKATOREM  URBIS"
+    },
+    {
+     "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+     "line": 35469,
+     "words": "eruditionis uoluntas. Cyprianus,"
+    },
+    {
+     "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+     "line": 35471,
+     "words": "quod idola dii non sint, qua breuitate"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Augustine, in On Baptism against the Donatists, quotes the lines on Ostanes, Plato and Hermes from chapter 6 as Cyprian's words against the pagans.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 18557,
+     "words": "et sanctus Cyprianus talibus aduersus eosdem ethnicos utitur"
+    },
+    {
+     "line": 340,
+     "words": "Ostanes et formam ueri Dei negat conspici posse"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Bardenhewer (1914) judges it pseudo-Cyprian: it is a compilation, and Cyprian nowhere else copies his sources this way. He allows Cyprian only if it was an unfinished set of reading notes.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1735,
+     "words": "Das  ganze  Schriftchen  ist  nur  eine  Kompilation"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1755,
+     "words": "so  wird  auf  einen  Pseudo-Cyprian  zu  erkennen  sein"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Koch (1926) argues that Cyprian's mind and pen can still be recognised in it, though it is pieced together. He is answering scholars who deny it to Cyprian, one of whom proposed Novatian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 566,
+     "words": "Demgegenüber glaube ich zeigen zu können, daß trotz"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 568,
+     "words": "Geist und Feder"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 539,
+     "words": "die Schrift Novatian zu"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Benson and Bardenhewer report that the first two parts are compiled mainly from Minucius Felix's Octavius, and the third, on Christ, from Tertullian's Apology, chapters 21 to 23.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 2435,
+     "words": "compiled  from  Minucius  20"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1737,
+     "words": "des  Minucius  Felix  (c."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The ANF editor dates it 247, and Koch places it at the very start of Cyprian's writing; both take Cyprian as author. Schanz's handbook says only that it still belongs to the third century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 46330,
+     "words": "Written a.d. 247"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 3311,
+     "words": "wird Idola ganz an den Anfang"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 26045,
+     "words": "diese Schrift aber noch dem 3. Jahrhundert angehört"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Hartel printed the title Quod idola dii non sint in place of the editors' usual De idolorum vanitate, saying Jerome confirms it as genuine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 629,
+     "words": "quae uerba titulo uulgato de idolorvm vanitate"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 631,
+     "words": "restituimurS esse genuinum eonfirmat Hieronymus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Bardenhewer reports that Pontius and the Mommsen list both lack this work, and that Jerome, about 397, first mentions it. Yet manuscripts of Cyprian probably held it by the early fourth century.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 2487,
+     "words": "Pontius  omits  it  from  the  list"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1723,
+     "words": "Diese  Abhandlung  fehlt  nicht"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1725,
+     "words": "Der  erste,  welcher  sie  erwähnt"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1730,
+     "words": "schon  zu  Anfang  des  4.  Jahrhunderts"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a short argument against pagan worship: the gods were once kings, there is one God, and salvation comes through Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Deos non esse, quos colit uulgus, hinc notum est"
+    },
+    {
+     "line": 403,
+     "words": "Vnus igitur omnium dominus Deus"
+    },
+    {
+     "line": 490,
+     "words": "Quod uero Christus sit et quomodo per ipsum nobis salus uenerit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author speaks as a Christian insider, one of those who bear the hated name and before whose words, he says, the demons give way.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 390,
+     "words": "per Deum uerum nobis statim cedunt"
+    },
+    {
+     "line": 397,
+     "words": "odium nostri nominis cogunt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The argument addresses a single reader as you, one who is pictured as thinking the gods can act for the Romans.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "Cur uero deos putas pro Romanis posse"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Deos non esse, quos colit uulgus, hinc notum est"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This file is the Leipzig machine-corrected transcription of Hartel's 1868 Vienna text (CSEL 3, part 1), under a CC BY-SA 4.0 licence. Its variant notes are not tied to the lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "printed edition: Vienna, Gerold, 1868, CSEL vol. 3 (Pars I)"
+    },
+    {
+     "line": 5,
+     "words": "Creative Commons Attribution-ShareAlike 4.0 International"
+    },
+    {
+     "line": 9,
+     "words": "keeps the variant-reading footnotes only as unaligned"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Chapters 10, 12 and 13 give a hostile Christian account of the Jews: they lost God's favour, failed to understand, and pressed for Jesus' death. These are a Christian opponent's charges, not a Jewish account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 495,
+     "words": "patrum inflati, dum diuina praecepta contemnunt"
+    },
+    {
+     "line": 587,
+     "words": "populus intellegere non potuit, delictorum meritum fuit"
+    },
+    {
+     "line": 631,
+     "words": "Syriam procurabat, traderent, crucem eius et mortem suffragiis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The transcription has slips: the held scan of the same edition reads Horum and cum where this file has Horam and cam. Check any quotation against the scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "Horam autem omnium ratio est illa"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 781,
+     "words": "Horum autem omnium ratio est illa"
+    },
+    {
+     "line": 436,
+     "words": "nec tu de homine mireris, cam in"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 898,
+     "words": "nec tu de homine mireris, cum in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Monceaux (1902), unsure that it is genuine, supposes Cyprian made these notes soon after conversion, to prove to himself and others that pagan religion was false. Friends, he thinks, later published them.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 15365,
+     "words": "Cyprien aurait donc composé le Quod idola, peu après"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 15373,
+     "words": "son usage personnel, ne devaient pas être publiées"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 14069,
+     "words": "L'authenticité du Quod idola"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Latin text, lines 105-718; the file header, lines 1-10; Bardenhewer lines 1716-1798; Koch lines 3295-3370"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The gods were once kings, honoured after death",
+   "ref": "chapters 1-3",
+   "lines": [
+    109,
+    199
+   ],
+   "anchor": {
+    "line": 109,
+    "words": "Deos non esse, quos colit uulgus"
+   },
+   "speaker": "The author, in his own voice.",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "The author argues that the gods began as kings remembered after death, and that different peoples worship different ancestors instead of one God.",
+   "limit": "A Christian case against pagan religion, largely compiled from an earlier apologist. It is not evidence of what worshippers themselves believed."
+  },
+  {
+   "id": "p2",
+   "label": "Rome did not rise through its gods",
+   "ref": "chapters 4-5",
+   "lines": [
+    202,
+    302
+   ],
+   "anchor": {
+    "line": 202,
+    "words": "Cur uero deos putas pro Romanis posse"
+   },
+   "speaker": "The author, in his own voice.",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He mocks Roman deities and argues that empires change by lot and in turn, not by merit, religious rites or auspices.",
+   "limit": "A polemic with chosen examples from Roman story. It shows how one Christian argued about empire, not a settled Christian view of history."
+  },
+  {
+   "id": "p3",
+   "label": "Spirits behind the images, and driving them out",
+   "ref": "chapters 6-7",
+   "lines": [
+    304,
+    401
+   ],
+   "anchor": {
+    "line": 348,
+    "words": "Hi ergo spiritus sub statuis adque imaginibus"
+   },
+   "speaker": "The author, in his own voice.",
+   "questions": [
+    "C13.S2",
+    "C11.S2",
+    "C11.S3"
+   ],
+   "establishes": "He says impure spirits hide in statues and afflict people with illness, that Christians drive them out by the true God, and cites pagan sages.",
+   "limit": "His own claims about exorcism, partly taken from earlier writers. The passage is no outside report that such events happened."
+  },
+  {
+   "id": "p4",
+   "label": "One God who cannot be seen or housed",
+   "ref": "chapters 8-9",
+   "lines": [
+    403,
+    488
+   ],
+   "anchor": {
+    "line": 403,
+    "words": "Vnus igitur omnium dominus Deus"
+   },
+   "speaker": "The author, in his own voice.",
+   "questions": [
+    "C2.S1",
+    "C2.S2",
+    "C2.S6"
+   ],
+   "establishes": "He argues for one ruler from kings, bees and herds; says God is beyond sight and measure, cannot be confined to a shrine, and that common speech admits him.",
+   "limit": "One writer's short argument from analogy and common speech, largely compiled from an earlier apologist. The claim that ordinary people naturally confess God is his."
+  },
+  {
+   "id": "p5",
+   "label": "Israel's loss, and the Word made man",
+   "ref": "chapters 10-11",
+   "lines": [
+    490,
+    579
+   ],
+   "anchor": {
+    "line": 543,
+    "words": "hic Deus noster, hic Christus est"
+   },
+   "speaker": "The author, in his own voice.",
+   "questions": [
+    "C1.S1",
+    "C1.S2",
+    "C11.S1"
+   ],
+   "establishes": "He says the Jews lost God's favour, God gathered new worshippers, and Christ, God's Word and Son, became man so that humans could become what Christ is.",
+   "limit": "A Christian summary with hostile claims about Jews. Hartel prints some phrases in square brackets; check the apparatus before quoting them."
+  },
+  {
+   "id": "p6",
+   "label": "Christ's two comings, death, rising and witnesses",
+   "ref": "chapters 12-15",
+   "lines": [
+    581,
+    718
+   ],
+   "anchor": {
+    "line": 643,
+    "words": "apparuit discipulis suis talis ut fuerat"
+   },
+   "speaker": "The author, in his own voice.",
+   "questions": [
+    "C1.S3",
+    "C1.S4",
+    "C11.S1"
+   ],
+   "establishes": "He tells of the missed first coming, the miracles, the handing to Pilate, a willing death, rising, forty days, ascension, and witness sealed by suffering.",
+   "limit": "A later believer's condensed retelling, not an eyewitness account. It blames Jewish teachers and leaders for pressing for the crucifixion."
+  }
+ ]
+}

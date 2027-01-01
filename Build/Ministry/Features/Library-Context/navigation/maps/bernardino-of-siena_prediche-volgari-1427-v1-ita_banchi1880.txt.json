@@ -1,0 +1,20 @@
+{"file":"bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt","sha256":"3e30b7081f723386419bf4137ed8e481e15fbe339f7a1b2372de43503634a3b6","extractor":"1.0","language":["ita"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":137131,"covered":0.935,"families":{"sermon":{"n":15,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":8935,"ok":true}},"contents_lines":[[48,94],[131,1144]]},"sections":[
+["introduction",1,"INTRODUZIONE",134,1209,7512,1,"18a1950c93d0"],
+["preface",1,"PROLOGO.",1212,1326,874,1,"bb4c5af38514"],
+["sermon1",1,"PREDICA PRIMA",1329,2544,9160,0,"2ba36814d8fc"],
+["sermon2",1,"PREDICA SECONDA",2547,3555,7772,0,"a612d090a000"],
+["sermon3",1,"PREDICA TERZA",3558,4958,10478,0,"79efcb021717"],
+["sermon4",1,"PREDICA QUARTA",4961,6231,9847,0,"794310347227"],
+["sermon5",1,"PREDICA QUINTA",6234,7078,6560,0,"9b2096388396"],
+["sermon6",1,"PREDICA SESTA",7081,8192,8257,0,"966216ddd1eb"],
+["sermon7",1,"PREDICA SETTIMA",8195,9531,10486,0,"f5eeb1e9ac3a"],
+["sermon8",1,"PREDICA OTTAVA",9534,10640,8710,0,"c67f8403e477"],
+["sermon9",1,"PREDICA NONA",10643,11731,8033,0,"f6ab957c2656"],
+["sermon10",1,"PREDICA DECIMA",11734,12986,9486,0,"08178d01a4dc"],
+["sermon11",1,"PREDICA DECIMAPRIMA",12989,13541,4108,0,"f2c8655d0553"],
+["sermon12",1,"PREDICA DECIMASECONDA",13544,14793,9505,0,"60dd1efe4a06"],
+["sermon13",1,"PREDICA DECIMATERZA",14796,15952,8289,0,"063fdfa9f35f"],
+["sermon14",1,"PREDICA DECIMAQUARTA",15955,17385,10397,0,"8c0e8d799710"],
+["sermon15",1,"PREDICA DECIMAQUINTA / Siconda, concupiscenzia carnale.",17388,18422,7083,0,"27c25ede2977"],
+["contents",1,"INDICE",18425,18563,330,1,"b0d887d140e3"]
+]}

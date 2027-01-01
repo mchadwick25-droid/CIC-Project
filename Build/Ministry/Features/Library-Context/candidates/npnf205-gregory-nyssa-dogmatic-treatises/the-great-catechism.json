@@ -1,0 +1,483 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf205-gregory-nyssa-dogmatic-treatises/the-great-catechism",
+ "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+ "title": "The Great Catechism (Catechetical Oration)",
+ "row_ids": [
+  "npnf205_gregory-nyssa-dogmatic-treatises--the-great-catechism"
+ ],
+ "work_lines": [
+  42016,
+  45702
+ ],
+ "in_brief": "A reasoned instruction for church teachers, printed as Gregory of Nyssa's. It argues for God as Word and Spirit, explains evil by free will, defends the Incarnation and ransom, and treats baptism, the eucharist, faith and a changed life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition's note says a few have doubted the work's genuineness because of some opinions in it, but that Theodoret confirms it as Gregory's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42220,
+     "words": "Its genuineness,"
+    },
+    {
+     "line": 42223,
+     "words": "Theodoret, Dial. ii. 3, contr. Eutych."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition's chronology, based on Heyns and Rupp, places it in 385. A note adds that its mention of earlier controversial works, taken as those against Eunomius, helps date it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 385,
+     "words": "Dates of Treatises, &c., Here Translated."
+    },
+    {
+     "line": 433,
+     "words": "385. The Great Catechism."
+    },
+    {
+     "line": 45424,
+     "words": "elaborate account we have already published it in other works"
+    },
+    {
+     "line": 45441,
+     "words": "suneplakemen, i.e. against Eunomius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The prologue addresses the need of the church's presiding ministers for a system of instruction, so that unbelievers may hear the faith and join.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42231,
+     "words": "The presiding ministers of the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The author says instruction must fit the hearer's prior belief: Greek, Jew, Anomoean, Manichee and followers of other heresies each need different arguments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42236,
+     "words": "The catechism must be adapted"
+    },
+    {
+     "line": 42245,
+     "words": "The method of recovery must"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The edition classes it among the apologetic works: a defence of the faith by argument, which its prolegomena call a philosophy of Christianity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 280,
+     "words": "The reasons for classing the Great Catechism as an Apologetic"
+    },
+    {
+     "line": 1220,
+     "words": "mere philosophy of Christianity in detail written"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Gregory wrote in Greek; the text held here is an English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "show that patristic Greek could rise to the level"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Volume translated by William Moore and Henry Austin Wilson, 1892; for this work the edition says it follows J. G. Krabinger's Greek text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "Translated, with prolegomena, notes, and indices"
+    },
+    {
+     "line": 6,
+     "words": "Print Basis: New York: Christian Literature Publishing Co., 1892"
+    },
+    {
+     "line": 2551,
+     "words": "Krabinger's text has been adopted"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The edition reports Krabinger's manuscripts for this oration: four of the sixteenth century and one badly damaged of the thirteenth, all at Munich.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2568,
+     "words": "Catechetical Oration. 4 mss. of 16th Cent."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The edition prints a chapter-by-chapter summary before the prologue. Its note warns that the chapter divisions, whoever made them, are far from a correct guide to the contents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42024,
+     "words": "Prologue and Chapter 1.--The belief in God rests on the art"
+    },
+    {
+     "line": 42224,
+     "words": "The division, however, of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The edition's preface judges that Gregory shows himself throughout a pupil of Origen, resting God's plan on human free will.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 281,
+     "words": "here from first to last Gregory shows himself a"
+    },
+    {
+     "line": 282,
+     "words": "plan of Revelation is made to rest on"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The author writes as a Christian teacher answering outsiders. Objections are put in their mouths in order to be refuted, so quoted objections are not his view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43579,
+     "words": "Then why,\" it is asked, \"did the Deity descend"
+    },
+    {
+     "line": 43621,
+     "words": "we should draw out the counter-statement of the truth"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The work argues against Jewish belief. It treats the ruin of the Temple and Jerusalem as proof, against the Jews, that Christ had come among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43878,
+     "words": "a sufficient mark, as against the Jews"
+    },
+    {
+     "line": 43895,
+     "words": "their Temple can be recognized"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Chapter 26 speaks of healing even the author of evil. The edition is divided: its preface doubts Gregory taught universal hope; its prolegomena say he did, while citing contrary passages elsewhere.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 44425,
+     "words": "healing even the introducer of evil himself"
+    },
+    {
+     "line": 304,
+     "words": "the doctrine of \"Eternal Hope\" in a universal sense is hardly possible"
+    },
+    {
+     "line": 1519,
+     "words": "worlds: the present and the next; and in the next the apokatastasis"
+    },
+    {
+     "line": 1528,
+     "words": "hint of this universal salvation"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "It moves from God's Word and Spirit, through free will and evil, the Incarnation and ransom, to baptism, the eucharist, faith and a changed life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42764,
+     "words": "That there is, then, a Word of God"
+    },
+    {
+     "line": 42873,
+     "words": "No growth of evil had its beginning in the Divine will"
+    },
+    {
+     "line": 44126,
+     "words": "make over to the master of the"
+    },
+    {
+     "line": 45070,
+     "words": "by having the water thrice poured on us"
+    },
+    {
+     "line": 45317,
+     "words": "the bread which is consecrated by the Word"
+    },
+    {
+     "line": 45585,
+     "words": "these cases the water is but water"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "One manuscript adds a further section after the ending. The edition leaves it out, quoting the view that a blundering copyist added it, and says none of Krabinger's manuscripts has it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45692,
+     "words": "The section beginning here, which one Cod."
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "caution",
+   "statement": "Chapter 37's account of the eucharist is debated. The editor finds it very like later transubstantiation; he reports Harnack, that the idea does not exactly correspond, and rejects Suicer's weaker reading.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 45368,
+     "words": "elements very like the later transubstantiation"
+    },
+    {
+     "line": 45387,
+     "words": "Harnack does not attempt to weaken the force"
+    },
+    {
+     "line": 45399,
+     "words": "Suicer labours, without success"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the prologue and chapter 40 of the work, the edition's note at its head, and the chronology of treatises"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Word and Spirit: three persons, one nature",
+   "ref": "Ch. 2-3",
+   "lines": [
+    42605,
+    42723
+   ],
+   "anchor": {
+    "line": 42686,
+    "words": "words the ineffable depth of this mystery"
+   },
+   "speaker": "The author of the instruction",
+   "questions": [
+    "C2.S3",
+    "C2.S4"
+   ],
+   "establishes": "Argues from human speech and breath that God's Spirit, like his Word, exists as a person with will. The three are distinct in person and one in nature, a depth beyond clear explanation.",
+   "limit": "One teacher's argument for use with Greeks and Jews. What he calls Jewish dogma and Greek error are his descriptions, not their own words.",
+   "read_with": "Prologue and ch. 1, on fitting the argument to the hearer"
+  },
+  {
+   "id": "p2",
+   "label": "Free will and where evil comes from",
+   "ref": "Ch. 5-6",
+   "lines": [
+    42762,
+    43074
+   ],
+   "anchor": {
+    "line": 42873,
+    "words": "No growth of evil had its beginning in the Divine will"
+   },
+   "speaker": "The author, partly passing on what he calls the Fathers' tradition",
+   "questions": [
+    "C2.S7",
+    "C4.S3"
+   ],
+   "establishes": "Humanity was made in God's image with free will; evil is the absence of good, not God's work; an envious created power deceived the first humans.",
+   "limit": "A theological argument answering objectors; its account of the envious angel is offered as received tradition."
+  },
+  {
+   "id": "p3",
+   "label": "Why make humanity, foreseeing suffering; death as remedy",
+   "ref": "Ch. 7-8",
+   "lines": [
+    43075,
+    43365
+   ],
+   "anchor": {
+    "line": 43116,
+    "words": "there is no evil other than wickedness"
+   },
+   "speaker": "The author, answering Manichees and others",
+   "questions": [
+    "C2.S7",
+    "C3.S2",
+    "C14.S1"
+   ],
+   "establishes": "God is not the maker of evil; death and future correction are presented as healing that restores the image, painful as surgery is.",
+   "limit": "A reasoned defence against objectors, not words of comfort to a sufferer; read with chapters 35 and 40."
+  },
+  {
+   "id": "p4",
+   "label": "Ransom: why the Deity came veiled in flesh",
+   "ref": "Ch. 21-23",
+   "lines": [
+    44038,
+    44233
+   ],
+   "anchor": {
+    "line": 44126,
+    "words": "make over to the master of the slave whatever ransom"
+   },
+   "speaker": "The author of the instruction",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Humanity sold itself to the enemy; justice required a ransom paid to him, not force. The Deity, veiled in flesh so that he would not be afraid, was accepted in exchange.",
+   "limit": "One explanation of Christ's work by one author. The editor calls a ransom paid to the devil peculiar, names others who share it, and says some gave the ransom to the Father."
+  },
+  {
+   "id": "p5",
+   "label": "The deceiver deceived, and healed",
+   "ref": "Ch. 26",
+   "lines": [
+    44343,
+    44454
+   ],
+   "anchor": {
+    "line": 44425,
+    "words": "healing even the introducer of evil himself"
+   },
+   "speaker": "The author of the instruction",
+   "questions": [
+    "C1.S3",
+    "C3.S3"
+   ],
+   "establishes": "Defends the deception of the enemy as just, and says that after long ages evil will be expelled and even its author healed.",
+   "limit": "Gregory's own argument, not settled church teaching. The edition's preface and prolegomena differ on whether he held universal restoration, and a note in one manuscript's margin warns readers here."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism: prayer, water, faith and threefold washing",
+   "ref": "Ch. 33-36",
+   "lines": [
+    44869,
+    45225
+   ],
+   "anchor": {
+    "line": 45070,
+    "words": "by having the water thrice poured on us"
+   },
+   "speaker": "The author of the instruction",
+   "questions": [
+    "C4.S5",
+    "C7.S1",
+    "C3.S2",
+    "C3.S7"
+   ],
+   "establishes": "Explains new birth by prayer, water and faith, the threefold washing as imitating Christ's three days, and fire that purifies those not so cleansed until, after long ages, their nature is restored to God.",
+   "limit": "A theological explanation, not a full service order; it does not settle practice elsewhere."
+  },
+  {
+   "id": "p7",
+   "label": "The eucharist as remedy for the body",
+   "ref": "Ch. 37",
+   "lines": [
+    45226,
+    45418
+   ],
+   "anchor": {
+    "line": 45317,
+    "words": "the bread which is consecrated by the Word of God is changed"
+   },
+   "speaker": "The author of the instruction",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Teaches that bread consecrated by the Word is changed into the Body of God the Word, and that through this flesh, from bread and wine, the believer's body shares in incorruption.",
+   "limit": "Gregory's explanation, using the physiology of his time; later terms and disputes should not be read into it."
+  },
+  {
+   "id": "p8",
+   "label": "A new birth must show in a changed life",
+   "ref": "Ch. 40",
+   "lines": [
+    45554,
+    45655
+   ],
+   "anchor": {
+    "line": 45584,
+    "words": "in these cases the water is but water"
+   },
+   "speaker": "The author of the instruction",
+   "questions": [
+    "C4.S1",
+    "C4.S5",
+    "C3.S1"
+   ],
+   "establishes": "Says baptism without change of life is empty, names greed and injustice, and warns of a fire never quenched.",
+   "limit": "An exhortation closing the instruction; its warning stands beside chapter 26 and should be read with it."
+  }
+ ]
+}

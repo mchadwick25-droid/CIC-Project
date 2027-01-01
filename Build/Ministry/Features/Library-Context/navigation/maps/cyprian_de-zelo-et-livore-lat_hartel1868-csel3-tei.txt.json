@@ -1,0 +1,20 @@
+{"file":"cyprian_de-zelo-et-livore-lat_hartel1868-csel3-tei.txt","sha256":"3658760cd51ce4d3209b2e41afb51812755dc1e469be726336309b6a8ca57386","extractor":"1.0","language":["lat"],"method":"markup","grade":"marked-up","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":3041},"sections":[
+["section1",1,"section 1",106,147,166,0,"f1755d421923"],
+["section2",1,"section 2",148,164,116,0,"d6e2493ac662"],
+["section3",1,"section 3",165,203,148,0,"ebd8d6d42814"],
+["section4",1,"section 4",204,221,125,0,"d94185a6cba8"],
+["section5",1,"section 5",222,266,206,0,"33f8df6e01ce"],
+["section6",1,"section 6",267,307,193,0,"61060047638d"],
+["section7",1,"section 7",308,343,156,0,"c7ce38e54157"],
+["section8",1,"section 8",344,360,113,0,"60170b5d044d"],
+["section9",1,"section 9",361,396,130,0,"0a808d92a831"],
+["section10",1,"section 10",397,436,167,0,"c53d7e3dc64c"],
+["section11",1,"section 11",437,477,192,0,"19da60c88aac"],
+["section12",1,"section 12",478,499,163,0,"b79e847264b7"],
+["section13",1,"section 13",500,534,140,0,"aad5b8428668"],
+["section14",1,"section 14",535,586,253,0,"ad428829b09a"],
+["section15",1,"section 15",587,632,212,0,"a99d0b1f4e4a"],
+["section16",1,"section 16",633,673,161,0,"b347c84af1c3"],
+["section17",1,"section 17",674,714,188,0,"968ab1c83d7c"],
+["section18",1,"section 18",715,748,101,0,"58b476c3c7d7"]
+]}

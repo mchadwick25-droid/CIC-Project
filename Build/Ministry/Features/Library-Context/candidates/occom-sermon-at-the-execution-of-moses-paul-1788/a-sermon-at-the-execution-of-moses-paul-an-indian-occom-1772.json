@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "occom-sermon-at-the-execution-of-moses-paul-1788/a-sermon-at-the-execution-of-moses-paul-an-indian-occom-1772",
+ "file": "occom_sermon-at-the-execution-of-moses-paul_1788.txt",
+ "title": "Samson Occom's sermon at the execution of Moses Paul (New Haven, 1772; London reprint 1788)",
+ "row_ids": [
+  "occom_sermon-at-the-execution-of-moses-paul_1788--a-sermon-at-the-execution-of-moses-paul-an-indian-occom-1772"
+ ],
+ "work_lines": [
+  19,
+  1498
+ ],
+ "in_brief": "Samson Occom, a Native minister, preaches on sin, death and God's free gift before the execution of Moses Paul, an Indian. He speaks in turn to Paul, to ministers and to his Indian kindred. This London reprint also carries a dialogue best read as imagined and a report of Samuel Kirkland's mission.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Samson Occom, a native Indian and missionary to the Indians, as the preacher of the sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "By   SAMSON     O  C  C  O  M,"
+    },
+    {
+     "line": 34,
+     "words": "A  native  Indian,  and  Miflionary  to  the  Indians"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Occom says he preaches at the desire of the condemned man, who is to be executed that day, and that he finds the task unwelcome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 316,
+     "words": "BY  the  melancholy  providence  of  God"
+    },
+    {
+     "line": 321,
+     "words": "It  is  an  unwelcome"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Love, writing in 1899 and quoting a newspaper of the week, places the sermon on 2 September 1772 in a brick meeting-house in New Haven.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7396,
+     "words": "gathered  on  the  second  of",
+     "file": "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+    },
+    {
+     "line": 7601,
+     "words": "New  Haven,  September  4.  Last  Wednesday,  Moses  Paul",
+     "file": "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Love reports that Moses Paul, turned out of a tavern in December 1771, struck Moses Cook, who died, and that Paul was sentenced to hang.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7436,
+     "words": "crime  for  which  he  was  to  be  hanged  was  committed",
+     "file": "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+    },
+    {
+     "line": 7448,
+     "words": "died  of  the  wound  last  night",
+     "file": "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The sermon speaks to a great crowd, then in turn to Moses Paul, to the ministers present and to the Indians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "great  concourfe  of  people  at  this  time"
+    },
+    {
+     "line": 1035,
+     "words": "My  poor  unhappy  brother  MOSES"
+    },
+    {
+     "line": 1237,
+     "words": "Permit  me  reverend  gentlemen"
+    },
+    {
+     "line": 1302,
+     "words": "addrefs  myfelf  to  the  Indians"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "In his preface for print, Occom hopes that common people, children, Black people and his own Indian kindred may understand his plain talk.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "think  thev  cannot  help  1  plain,  every  day"
+    },
+    {
+     "line": 121,
+     "words": "talk  ;  little  children  may  under/land  me.  And  poor  Negroes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is an execution sermon on Romans 6:23 in two parts: sin causes all human misery, and eternal life is God's free gift through Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "The  facred  words  that  I  have  chofen  to  fpeak"
+    },
+    {
+     "line": 449,
+     "words": "That  fin  is  the  caufe'of  all  the  miferies"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "It is in English. Occom says the books and weekly sermons of his day use a very high style, and he offers plain, everyday talk instead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "One  is,  that  the  books  thai"
+    },
+    {
+     "line": 116,
+     "words": "fermons  that  ate  delivered  every  fabb"
+    },
+    {
+     "line": 119,
+     "words": "help  1  plain,  every  day"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He speaks as an Indian, calling Paul bone of his bone, and says \"we\" when he describes what drunkenness has done to his kindred.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1038,
+     "words": "bone  of  my  bone,  and  flefn  of  my  flelh"
+    },
+    {
+     "line": 1311,
+     "words": "this  beaftly  and  accurfed  fin  of  drunkennefs,  that  has"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He defends the outpouring of the Spirit in the colonies as God's work against those who called it delusion and the devil's work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 515,
+     "words": "In  the  time  of  the  outpouring  of  the  Spirit"
+    },
+    {
+     "line": 518,
+     "words": "calling  it  delufion"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the London reprint of 1788 of a New Haven printing, with an advertisement signed by Rippon. Love says its preface is abridged.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "LONDON:    Reprinted,   i788"
+    },
+    {
+     "line": 95,
+     "words": "I.    R  I  P  P  O  N.",
+     "file": "occom_sermon-at-the-execution-of-moses-paul_1788.txt"
+    },
+    {
+     "line": 7690,
+     "words": "London;  Reprinted,  1788",
+     "file": "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+    },
+    {
+     "line": 7692,
+     "words": "preface  abridged",
+     "file": "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Love says Occom yielded reluctantly to demand, that the first edition appeared at New Haven on 31 October 1772, and that many editions followed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7632,
+     "words": "Occom  reluctantly  yielded.  The  first  edition  was  issued",
+     "file": "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+    },
+    {
+     "line": 7646,
+     "words": "at  least  nineteen  editions",
+     "file": "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The opening dialogue between Occom and Moses begins 'Methinks I hear', so read it as imagined. Love says the first New Haven printing lacks a \"Dialogue\".",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "WHAT,a  n'ght  muft  the  laft  have  been"
+    },
+    {
+     "line": 141,
+     "words": "Methinks  I  hear  the  convention"
+    },
+    {
+     "line": 7655,
+     "words": "without  the  \"  Dialogue''  or  sketch",
+     "file": "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The title page puts Occom's English visit in 1776 and 1777; the advertisement says 1766 and 1767. Love says the later dates are an error.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "who  was  in  England"
+    },
+    {
+     "line": 77,
+     "words": "In  1766,  and  1  -67"
+    },
+    {
+     "line": 7694,
+     "words": "Occom's  visit  to  England,  given  as  1776  and  1777",
+     "file": "love-william-deloss_samson-occom-and-the-christian-indians-of-new-england_1899.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The appendix is not Occom's sermon: it reports Samuel Kirkland's journal of religious concern among the Oneida in 1786 and 1787.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1461,
+     "words": "Mr.  Kirkland  has  fent"
+    },
+    {
+     "line": 1498,
+     "words": "has  communicated  this  to  the  Theological  Mifcellany"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The title page also announces Edwards's observations on the Mohican language, but the held file ends with the Kirkland appendix. The scan text is uncorrected.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "Observations  on  the  Language  of  the"
+    },
+    {
+     "line": 1498,
+     "words": "has  communicated  this  to  the  Theological  Mifcellany"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the introductory dialogue and advertisement, lines 75-306, and Love 1899, lines 7650-7700, for who wrote the dialogue"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "for sources beyond the scripture, Watts and Henry he quotes: sermon text, lines 313-1030"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Occom on why he let a plain sermon be printed",
+   "ref": "Preface",
+   "lines": [
+    101,
+    128
+   ],
+   "anchor": {
+    "line": 119,
+    "words": "help  1  plain,  every  day"
+   },
+   "speaker": "Occom, in his preface",
+   "questions": [],
+   "establishes": "Occom's stated reasons: plain talk for common people, children, Black people and his kindred, and curiosity about an Indian author.",
+   "limit": "His own account of his purpose in printing; the scan is badly garbled in places, and Love says this edition abridges the preface."
+  },
+  {
+   "id": "p2",
+   "label": "Death of the body and the second death in hell",
+   "ref": "The sermon, first part",
+   "lines": [
+    769,
+    863
+   ],
+   "anchor": {
+    "line": 858,
+    "words": "This  muft  be  the  unavoidable  portion"
+   },
+   "speaker": "Occom, preaching",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S7"
+   ],
+   "establishes": "He preaches hell as unending torment and says all who die in their sins go there, whatever their nation or rank.",
+   "limit": "One preacher's sermon to a mixed crowd on an execution day; it is proclamation, not a debate with other views."
+  },
+  {
+   "id": "p3",
+   "label": "Eternal life as a free gift, not earned",
+   "ref": "The sermon, second part",
+   "lines": [
+    971,
+    1031
+   ],
+   "anchor": {
+    "line": 1013,
+    "words": "It  is  of  free  grace  and  fovereign  mercy"
+   },
+   "speaker": "Occom, preaching",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He says sinners have nothing to offer God, and eternal life is given by sovereign free grace through Christ's death.",
+   "limit": "States his own teaching; it does not lay out or answer a rival account of grace.",
+   "read_with": "Lines 1111-1135, where he offers this gift to Moses Paul."
+  },
+  {
+   "id": "p4",
+   "label": "Address to Moses Paul on the day of his death",
+   "ref": "Application to the criminal",
+   "lines": [
+    1035,
+    1222
+   ],
+   "anchor": {
+    "line": 1111,
+    "words": "But  let  us  now   turn  to  a  more  pleafant"
+   },
+   "speaker": "Occom, to Moses Paul",
+   "questions": [
+    "C4.S1",
+    "C1.S3",
+    "C9.S4"
+   ],
+   "establishes": "He calls the death sentence heaven's decree carried out by man, then offers pardon through Christ, who suffered in our room, to the greatest sinners.",
+   "limit": "One preacher's words to one condemned man. He treats the sentence as just by human and divine law, citing scripture, yet allows that earthly judges may be partial or mistaken."
+  },
+  {
+   "id": "p5",
+   "label": "What Occom asks of the ministers",
+   "ref": "Application to the ministers",
+   "lines": [
+    1237,
+    1300
+   ],
+   "anchor": {
+    "line": 1248,
+    "words": "you  are  called  fhepherds,  watchmen,  overfeers,  or  bifhops"
+   },
+   "speaker": "Occom, to the ministers present",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He says God raised, qualified and authorised ministers, lists their titles, and charges them to declare God's whole counsel, fight sin, pray and preach Christ's death and resurrection.",
+   "limit": "A charge in a sermon, offered with apology. It gives one preacher's view of the office, not an account of how churches appointed these ministers."
+  },
+  {
+   "id": "p6",
+   "label": "Occom to his Indian kindred on drunkenness",
+   "ref": "Application to the Indians",
+   "lines": [
+    1302,
+    1458
+   ],
+   "anchor": {
+    "line": 1304,
+    "words": "My  poor  kindred"
+   },
+   "speaker": "Occom, to the Indians present",
+   "questions": [
+    "C12.S1",
+    "C12.S2"
+   ],
+   "establishes": "He blames drunkenness for Paul's death and for his people's poor shelter, ragged clothes, hunger and danger, and urges repentance and faith.",
+   "limit": "A preacher's warning, sharp by design, not a survey of ordinary life. He also says drinkers are cheated, and condemns men who make others drunk."
+  }
+ ]
+}

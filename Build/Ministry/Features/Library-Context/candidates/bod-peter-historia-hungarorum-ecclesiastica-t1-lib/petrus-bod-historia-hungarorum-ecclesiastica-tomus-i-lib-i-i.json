@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "bod-peter-historia-hungarorum-ecclesiastica-t1-lib/petrus-bod-historia-hungarorum-ecclesiastica-tomus-i-lib-i-i",
+ "file": "bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt",
+ "title": "Peter Bod, Church History of the Hungarians, Volume I (Books I and II)",
+ "row_ids": [
+  "bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888--historia-hungarorum-ecclesiastica"
+ ],
+ "work_lines": [
+  640,
+  26562
+ ],
+ "in_brief": "Peter Bod, a Reformed minister in Transylvania, wrote this Latin church history in the eighteenth century; it was printed at Leiden in 1888. Book II tells the Reformation in Hungary and Transylvania and quotes synods, confessions and other documents. Read it as a Protestant historian's later account.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names the author as Petrus Bod of Felső-Csernáton, a Reformed minister at M. Igen and notary of the Reformed General Synod in Transylvania.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "KEFOBMATOEUM    IN   TBANSYIVANIA    NOTABII"
+    },
+    {
+     "line": 74,
+     "words": "de  Felso-Cserndton"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1888 editor's preface says Bod was born in 1712, went to Leiden to study in 1740, and died in 1769 as a minister at M. Igen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 175,
+     "words": "anno  1712  Felso-Csernaton"
+    },
+    {
+     "line": 183,
+     "words": "M.  Igeni  anno  1769  obiit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1888 preface says Bod's manuscript of 1114 large folios was sent to a Leiden professor about 1756. Bod was therefore writing this history in the eighteenth century, long after the Reformation it describes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 255,
+     "words": "Anno  circiter  1756  Michael  Aitai"
+    },
+    {
+     "line": 256,
+     "words": "Bodi  manuscriptum  folia  1114"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The editor reports that the manuscript passed to the Leiden University Library in 1768, lay little noticed, and was found there again by the Hungarian student Károly Szalay in 1884.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "translatum  est  in  Bibliothecam  Universitatis"
+    },
+    {
+     "line": 299,
+     "words": "ipso  anno  1884"
+    },
+    {
+     "line": 300,
+     "words": "cui  nomen  Carolus  Szalay"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "This is the first volume of the Leiden printing of 1888, holding Books I and II. Its editor, Rauwenhoff, aimed to reproduce the manuscript's words, not to make a critical edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 426,
+     "words": "accuratissime redderem ipsa codicis verba"
+    },
+    {
+     "line": 426,
+     "words": "Criticam  quam  vocant"
+    },
+    {
+     "line": 417,
+     "words": "duos \nLibros  priores  iam  separatim  emittere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The editor left Bod's errors and unusual words, dropped his accent marks on ablatives and adverbs, sometimes repunctuated, and says he did not know Hungarian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 435,
+     "words": "Recessi  igitur  a  Bodi  consuetudine"
+    },
+    {
+     "line": 433,
+     "words": "Eorum   enim   et   linguae"
+    },
+    {
+     "line": 442,
+     "words": "contra   artis   grammaticae"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Bod wrote in Latin. He says he gave the documents in their own words, which made his style uneven.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 811,
+     "words": "ipsa  documentorum  verba"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a church history of the Hungarians in two books: from New Testament times to about 1500, then the Reformation in Hungary and Transylvania to the Peace of Vienna of 1606.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 851,
+     "words": "INITIO     NOVI     TeSTAMENTI"
+    },
+    {
+     "line": 8088,
+     "words": "Pacificationem  Wiennensem  usque  gestas"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Bod says that while studying far from home he longed to know the fate of his country's church. He names earlier histories, some never printed and others published.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 785,
+     "words": "Musarum  in  dissitis"
+    },
+    {
+     "line": 704,
+     "words": "labores  in  publicum  minime  prodierunt"
+    },
+    {
+     "line": 720,
+     "words": "Trajecti  ad  Rhenum  anno  1728  pubUcavit."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "He offers the work to readers eager for the church history of Hungary, to delight them with its variety and inform them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 684,
+     "words": "avidis  rerum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He says Book I grew from chronicles and writers he read in libraries, and the later books from printed books, diet articles, archives, manuscripts and other documents he judged trustworthy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 788,
+     "words": "celebriores  visitans  Bibliothecas"
+    },
+    {
+     "line": 809,
+     "words": "ex  Ubris  quibusvis  in  Hungaria"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Bod writes as a Protestant. His preface answers champions of Rome who, he says, blame every public disaster in Hungary on the Protestants' religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 778,
+     "words": "quod  non  eorum  religioni  imputent"
+    },
+    {
+     "line": 765,
+     "words": "Quam  simili  Protestantes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He is not neutral toward the anti-Trinitarians: he calls Ferenc Dávid's disgrace and death in prison a just judgment of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25017,
+     "words": "Factum  est  ita,  et  quidem  justo  Dei"
+    },
+    {
+     "line": 25020,
+     "words": "mortem  in  carcere  ex  phrenesi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The long account of Dávid's arrest and trial is a writing of the Transylvanian Unitarians that Bod inserted. Its voice is Dávid's side, not Bod's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24974,
+     "words": "Voluimus  debuimus  hic  formales"
+    },
+    {
+     "line": 24972,
+     "words": "Hucusque   scriptum   Fratrum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The text is an uncorrected scan with letter errors; in one place the elect (electi) appear as 'eiecti', the rejected. Check quotations against the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19485,
+     "words": "Cur  eiecti  perire  non"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, editor's preface and Bod's preface, lines 40-845; not found where Bod was when he wrote the text"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bod's preface: why he wrote, his sources, his aim",
+   "ref": "Proloquium",
+   "lines": [
+    640,
+    845
+   ],
+   "anchor": {
+    "line": 785,
+    "words": "Musarum  in  dissitis"
+   },
+   "speaker": "Bod in the first person; the scan prints no name over the preface",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Bod explains why he wrote, names earlier historians and his own kinds of sources, and says he meant to harm no one's good name and to favour neither side.",
+   "limit": "This is the author's statement of his own aims; it does not show how fairly he carried them out."
+  },
+  {
+   "id": "p2",
+   "label": "Eger garrison and townspeople answer a treason charge, 1562",
+   "ref": "Lib. II, cap. 3, § 12",
+   "lines": [
+    9874,
+    9979
+   ],
+   "anchor": {
+    "line": 9970,
+    "words": "Datum  Agriae  6  Februarii"
+   },
+   "speaker": "Bod introducing and closing; the soldiers and inhabitants of Eger petitioning King Ferdinand",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The petitioners deny plotting to surrender Eger, say their league was for faith, pledge obedience in outward matters, render Caesar's things to Caesar and God's to God, and submit a confession.",
+   "limit": "A self-defence addressed to the ruler. That Ferdinand pardoned them and left their religion alone is Bod's own report."
+  },
+  {
+   "id": "p3",
+   "label": "Torda diet repeats its grant of religious choice, 1563",
+   "ref": "Lib. II, cap. 3, § 9",
+   "lines": [
+    9786,
+    9796
+   ],
+   "anchor": {
+    "line": 9790,
+    "words": "Ut  quisque  eam  quam  mavult"
+   },
+   "speaker": "Bod, quoting the decree of the Transylvanian estates",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The decree lets each embrace the religion he prefers without compulsion, support his preachers and use the sacraments, and forbids either party to attack the other.",
+   "limit": "A diet's decree as Bod quotes it, speaking of two parties; it does not show how it was kept. Just before, in § 8, Bod reports Catholic religion put out of Transylvania in 1556.",
+   "read_with": "Lib. II, cap. 3, § 8, just above"
+  },
+  {
+   "id": "p4",
+   "label": "Articles of the Erdőd synod, 1545",
+   "ref": "Lib. II, cap. 11, § 6",
+   "lines": [
+    17780,
+    17951
+   ],
+   "anchor": {
+    "line": 17792,
+    "words": "Convocata  est  Synodus  Erdodinum"
+   },
+   "speaker": "Twenty-nine ministers in synod, printed by Bod from later manuscripts",
+   "questions": [
+    "C4.S1",
+    "C7.S2",
+    "C13.S5",
+    "C7.S5",
+    "C6.S4"
+   ],
+   "establishes": "The ministers confess free justification by faith, necessary good works, Christ's body and blood truly given in the Supper, no invoking of saints, retained private confession, and freedom from episcopal succession.",
+   "limit": "One synod's articles. A footnote says private confession was later removed. The closing remark on the Augsburg Confession is Bod's."
+  },
+  {
+   "id": "p5",
+   "label": "Why the elect cannot perish: the 1562 confession",
+   "ref": "Lib. II, cap. 12, § 2",
+   "lines": [
+    19463,
+    19530
+   ],
+   "anchor": {
+    "line": 19488,
+    "words": "Quia  aeterna  Dei  misericordia"
+   },
+   "speaker": "Bod quoting a confession of Péter Melius, György Czegledi and colleagues",
+   "questions": [
+    "C4.S4",
+    "C4.S3"
+   ],
+   "establishes": "The confession gives five grounds: God's unchanging election, Christ's payment, the lasting covenant with Christ the head, sworn promises, and the seals of Spirit and sacraments.",
+   "limit": "One Reformed confession's teaching, quoted by Bod against opponents of his own day. The scan reads 'eiecti' where 'electi' is meant."
+  },
+  {
+   "id": "p6",
+   "label": "Szikszó synod replaces the wafer with ordinary bread, 1567",
+   "ref": "Lib. II, cap. 11, § 19",
+   "lines": [
+    19195,
+    19226
+   ],
+   "anchor": {
+    "line": 19201,
+    "words": "hostia  orbicularis  abrogatur"
+   },
+   "speaker": "Bod narrating, then quoting the synod's proposition 24",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The synod abolished the round wafer for ordinary bread, teaching that common or unleavened bread is allowed and rejecting the wafer as tied to the Mass and idolatry.",
+   "limit": "One Reformed synod's ruling and polemic against Roman practice; it shows the order given, not what every parish did."
+  },
+  {
+   "id": "p7",
+   "label": "Ferenc Dávid tried and condemned: a Unitarian account",
+   "ref": "Lib. II, cap. 16, §§ 36-48",
+   "lines": [
+    24625,
+    25022
+   ],
+   "anchor": {
+    "line": 24665,
+    "words": "D.  Franciscus  in  carcerem  deducitur"
+   },
+   "speaker": "A Transylvanian Unitarian writing quoted by Bod; then Blandrata's letter and Bod",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "The account shows Dávid's defence over praying to Christ, oaths by accusers, his condemnation as an innovator and pressure on his ministers; what follows reports his death in prison.",
+   "limit": "Partisan on Dávid's side until the line closing the quoted writing; the later judgment on Dávid is hostile and Bod's."
+  }
+ ]
+}

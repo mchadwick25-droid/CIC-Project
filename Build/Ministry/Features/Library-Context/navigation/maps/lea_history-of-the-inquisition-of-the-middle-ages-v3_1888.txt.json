@@ -1,0 +1,14 @@
+{"file":"lea_history-of-the-inquisition-of-the-middle-ages-v3_1888.txt","sha256":"f763931f959580a4683758e15ca063b4e8a0fc6deefcd3ac515b3854f0347939","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":333370,"covered":0.83,"families":{"chapter":{"n":9,"missing":0,"resets":0,"quality":0.89,"clean":0.67,"median_words":26279,"ok":true}},"contents_lines":[[67,386],[71,406],[3906,3963],[17185,17254]]},"sections":[
+["contents",1,"CONTENTS.",62,414,1239,1,"40b68503febb"],
+["chapter1",1,"CHAPTEK I. / THE SPIRITUAL FBANOISOANS.",417,4495,37680,0,"40869bc685ee"],
+["chapter2",1,"CHAPTEE II. / GUGLIELMA AND DOLCINO.",4498,6249,16028,0,"a67cd8220402"],
+["chapter3",1,"CHAPTER IIL / THE FRATICELLL",6252,8611,22196,0,"9efa044ba3e7"],
+["chapter4",1,"CHAPTER IV. / POLITICAL HERESY UTILIZED BY THE CHURCH.",8614,11189,23875,0,"057c17f4fcd0"],
+["chapter5",1,"CHAPTEE Y. / POLITICAL HERESY UTILIZED BY THE STATE.",11192,17686,61418,2,"6e422e17078f"],
+["chapter6",1,"CHAPTEE VL / SORCERY AND OCCULT ARTS.",17689,22844,48057,0,"4f271cbf02a2"],
+["chapter7",1,"CHAPTEE VII. / WITCHCRAFT.",22847,25484,24947,0,"6e9256131303"],
+["chapter8",1,"CHAPTER VIII. / INTELLECT AND FAITH.",25487,28471,27611,0,"4d2fd6521b36"],
+["chapter9",1,"CHAPTEE IX. / CONCLUSION.",28474,30077,14913,0,"cfb0c8d20051"],
+["appendix",1,"APPENDIX.",30080,30697,5863,1,"46107fa7b69a"],
+["index",1,"INDEX.",30700,43484,49480,1,"de33c588c542"]
+]}

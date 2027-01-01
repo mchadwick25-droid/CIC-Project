@@ -1,0 +1,576 @@
+{
+ "schema_version": 1,
+ "work_key": "isidore-seville-sententiae-eccl-officiis-historia/isidore-of-seville-sententiae-de-ecclesiasticis-officiis-syn",
+ "file": "isidore-seville_sententiae-eccl-officiis-historia-gothorum-pl83-lat_migne1860.txt",
+ "title": "Isidore of Seville: Sentences, Church Offices, Synonyms, Monks' Rule, Letters and History of the Goths (Latin)",
+ "row_ids": [
+  "isidore-seville_sententiae-eccl-officiis-historia-gothorum-pl83-lat_migne1860--isidore-works-pl83"
+ ],
+ "work_lines": [
+  59006,
+  120320
+ ],
+ "in_brief": "Latin works of Isidore, bishop of Seville, in Migne's reprint: doctrine and morals, church offices, a lament and its answer, a monks' rule, letters and a history of the Goths. The scan is rough and mixed with the editor's notes. The editor, Arevalo, reports doubts about some pieces.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Braulio's list of Isidore's works, quoted by Brehaut, includes the Sentences, the Offices, the Synonyms, a monks' rule and the history of the Goths. Brehaut notes it omits the letters.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 791,
+     "words": "the _Officia_, in"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 795,
+     "words": "the _Synonyma_, in two books"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 808,
+     "words": "the _Sententiae_, in three books"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 817,
+     "words": "containing a rule for monks"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 819,
+     "words": "De Origine Gothorum"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 833,
+     "words": "Braulio’s list mentions a"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 834,
+     "words": "appear in Arevalo’s edition, and fails"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Brehaut says Isidore became bishop of Seville probably in 600 and, on a cleric Redemptus's account, died in April 636.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 695,
+     "words": "Isidore succeeded his brother Leander"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 704,
+     "words": "he died in April of 636"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The history of the Goths totals the Gothic kingdom's years from Athanaric up to the fifth year of King Suinthila.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119650,
+     "words": "usque ad quintum gloriosissimi Suintil"
+    },
+    {
+     "line": 119647,
+     "words": "rum regum temporibus ab exordio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "These are different kinds of writing: three books on doctrine and morals, two on church offices, a lament and its answer, a monks' rule, letters and a history.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 992,
+     "words": "It is a systematic treatise on"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 795,
+     "words": "the _Synonyma_, in two books"
+    },
+    {
+     "line": 96721,
+     "words": "REGULA MON ACHORUM"
+    },
+    {
+     "line": 117699,
+     "words": "HISTORIA DE REGIBUS GOTHORUM"
+    },
+    {
+     "line": 100285,
+     "words": "ISIDORI MASSONK' EPISCOPO"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Braulio says Isidore adorned the three books of Sentences with passages from Pope Gregory's Moralia; Brehaut calls them culled chiefly from that work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 809,
+     "words": "which he adorned with passages"
+    },
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 993,
+     "words": "and is culled chiefly from the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "A prologue to the Synonyms says its author lately saw a short text called Synonyms, which moved him to compose a lament, without copying its eloquence. Arevalo rejects Cajetan's denial that Isidore wrote this prologue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92345,
+     "words": "Venit nuper ad manus meas"
+    },
+    {
+     "line": 92346,
+     "words": "mo quoddam lamentum mihi"
+    },
+    {
+     "line": 92346,
+     "words": "profecto non. ejus operis"
+    },
+    {
+     "line": 92370,
+     "words": "neque prologi Venit nuper Isidorum auctorem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Braulio says the two books of Offices were addressed to Isidore's brother Fulgentius, bishop of Astigi, and explain why things are done in the church.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912.txt",
+     "line": 792,
+     "words": "addressed to his brother Fulgentius"
+    },
+    {
+     "line": 83263,
+     "words": "Felgentio episcopo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The rule speaks to monks. Its preface offers it to those unable to keep all the older fathers' demands, and sends the more ambitious to the older discipline.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96848,
+     "words": "Imprimis, fratres charissimi"
+    },
+    {
+     "line": 96831,
+     "words": "quantum placet, et arduum illum"
+    },
+    {
+     "line": 96832,
+     "words": "Qui vero tanta jussa"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The letter to Bishop Massona answers a point from his letters: why some rulings restore clergy to office after penance for sexual sin and others never do.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100302,
+     "words": "Verum qupd sequenter"
+    },
+    {
+     "line": 100310,
+     "words": "enim diversitas hoc modo distinguitur"
+    },
+    {
+     "line": 100305,
+     "words": "alibi legitur iu lapsu corporali"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "In this edition the history opens by praising Spain and later praises the Goths again. Arevalo notes that the opening praise is missing from older editions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117727,
+     "words": "pulcherrima es, o sacra"
+    },
+    {
+     "line": 117729,
+     "words": "genttumque mater Hispania"
+    },
+    {
+     "line": 117733,
+     "words": "Getice gentis. gloriosa"
+    },
+    {
+     "line": 117790,
+     "words": "Gothorum desideratur in antiquis"
+    },
+    {
+     "line": 119656,
+     "words": "recapitulatio ejusdem Isidori"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The history praises Suinthila as a living king. The older editor Perez notes that the Fourth Council of Toledo, which Isidore signed, later condemned him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119587,
+     "words": "industria , in judiciis examiuatio"
+    },
+    {
+     "line": 119616,
+     "words": "64. Hxc vivo Suintla seripta"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "Language: lat"
+    },
+    {
+     "line": 96848,
+     "words": "Imprimis, fratres charissimi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Migne's Paris reprint of 1862, volume 83 of the Latin Patrology, taken from Faustino Arevalo's Rome edition, whose title gives 1796.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publisher: Paris, Migne, 1862"
+    },
+    {
+     "line": 396,
+     "words": "ROMJE ANNO DOMINI MDCCXCVI EXCUSA"
+    },
+    {
+     "line": 399,
+     "words": "BECENSENTE FAUSTINO AREVALO"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is rough and uncorrected. Two columns, running heads and Arevalo's footnotes are mixed into Isidore's words, so check any quotation against a page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Raw, uncorrected djvu OCR"
+    },
+    {
+     "line": 59121,
+     "words": "Ibid. In 1sidorianis duo sunt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The volume holds more than these works, including a creation treatise, a chronicle, a book on famous men, and appendices with a fourth book of Sentences whose attribution is queried.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101950,
+     "words": "DE ORDINE CREATURARUM LIBER"
+    },
+    {
+     "line": 113502,
+     "words": "CHRONICON. 1022"
+    },
+    {
+     "line": 120266,
+     "words": "DE VIRIS ILLUSTRIBUS LIBER"
+    },
+    {
+     "line": 129096,
+     "words": "SENTENTIARUM LIBER QUARTUS"
+    },
+    {
+     "line": 59126,
+     "words": "Quarlus. Sententiarum liber"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Arevalo reports that Hernandez denied Isidore the monks' rule and that many denied him the letter to Duke Claudius. He also defends the Massona letter and the history, and prints all four as Isidore's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 96699,
+     "words": "argumenta viri clarissimi Petri Emmanuelis"
+    },
+    {
+     "line": 96700,
+     "words": "qui eam Isidoro abjudicandam censet"
+    },
+    {
+     "line": 100716,
+     "words": "Plerique affirmant"
+    },
+    {
+     "line": 100717,
+     "words": "Isidori fetum genuinum non"
+    },
+    {
+     "line": 100467,
+     "words": "epistola ad Massonam, ejusqu"
+    },
+    {
+     "line": 117842,
+     "words": "contra Pellizerium vindicatur"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "dates for the Sentences, Offices, Synonyms and Rule: their openings (lines 59000-59130, 83250-83300, 92154-92600, 96690-96850) and Brehaut, lines 695-1010"
+  },
+  {
+   "field": "place",
+   "looked_in": "where each was written: the same openings, and Brehaut, lines 695-870"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "what prompted the Sentences: their opening, lines 59000-59130, and Brehaut, lines 800-1010"
+  },
+  {
+   "field": "audience",
+   "looked_in": "intended readers of the Sentences and the history: lines 59000-59130 and 117600-117900"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Predestination, double and hidden",
+   "ref": "Sentences, Book II, ch. 6",
+   "lines": [
+    67570,
+    67621
+   ],
+   "anchor": {
+    "line": 67574,
+    "words": "Gemina est priedestinatio"
+   },
+   "speaker": "Isidore",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "Predestination is twofold, of the elect to rest and of the reprobate to death. No one knows his own end; even the just cannot be sure how they will finish.",
+   "limit": "One short chapter of Isidore's teaching; the editor traces one section to Gregory and defends the chapter's doctrine against Hincmar of Reims. It does not show what ordinary Christians in Spain believed."
+  },
+  {
+   "id": "p2",
+   "label": "Rulers, their duties and the church",
+   "ref": "Sentences, Book III, chs. 48-51",
+   "lines": [
+    80973,
+    81840
+   ],
+   "anchor": {
+    "line": 81687,
+    "words": "nonnunquam intra Ecclesiam"
+   },
+   "speaker": "Isidore",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Good kings are God's gift, bad ones come for the people's sin. Princes are bound by their own laws, may enforce church discipline where preaching fails, and must answer to God for the church.",
+   "limit": "A bishop's norm for rulers, not a record of conduct. It endorses royal force inside the church. The notes and columns are interleaved, so read with care."
+  },
+  {
+   "id": "p3",
+   "label": "Which books are scripture and who wrote them",
+   "ref": "Church Offices, Book I, chs. 11-12",
+   "lines": [
+    83943,
+    84497
+   ],
+   "anchor": {
+    "line": 84137,
+    "words": "De scriptoribus sacrorum librorum"
+   },
+   "speaker": "Isidore",
+   "questions": [
+    "C5.S1a",
+    "C5.S3c"
+   ],
+   "establishes": "He counts seventy-two canonical books, including Tobit, Judith, Wisdom, Sirach and Maccabees. He names traditional authors and reports doubts about who wrote Hebrews, James and some other letters.",
+   "limit": "One bishop's account, drawing on older writers; its authorship claims are tradition as he received it. It repeats a hostile story that Jews dropped Wisdom because it pointed to Christ."
+  },
+  {
+   "id": "p4",
+   "label": "The eucharist and prayer for the dead",
+   "ref": "Church Offices, Book I, ch. 18",
+   "lines": [
+    84846,
+    85228
+   ],
+   "anchor": {
+    "line": 84849,
+    "words": "Sacrificium autem , quod a Christianis"
+   },
+   "speaker": "Isidore, quoting Cyprian and Augustine",
+   "questions": [
+    "C7.S2",
+    "C3.S5"
+   ],
+   "establishes": "Christ instituted the sacrifice; consecrated bread and wine pass into the sacrament of his body; water is mixed in; offering for the faithful dead is universal, and some sins are purged by fire.",
+   "limit": "Explains practice as Isidore understood it, much in borrowed words. It also reports a view on daily reception; serious sin calls for penance first."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops: their origin, choosing and abuses",
+   "ref": "Church Offices, Book II, ch. 5",
+   "lines": [
+    87766,
+    88120
+   ],
+   "anchor": {
+    "line": 87835,
+    "words": "Quibusque decedentibus successerunt episcopl"
+   },
+   "speaker": "Isidore",
+   "questions": [
+    "C6.S1",
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "Priestly order began with Peter, and the other apostles shared his honour and power; bishops succeed them, are consecrated by several bishops, and should be chosen for merit. Favour and gifts are condemned.",
+   "limit": "A statement of rules and a complaint. The editor traces the complaint to Jerome, so it is not firsthand evidence of what Isidore saw in Spain. Long notes between the sections are the editors'."
+  },
+  {
+   "id": "p6",
+   "label": "A soul in despair and Reason's answer",
+   "ref": "Synonyms, Book I",
+   "lines": [
+    92571,
+    93100
+   ],
+   "anchor": {
+    "line": 92924,
+    "words": "quid tantum diffidis"
+   },
+   "speaker": "A suffering man and Reason, in a dramatic dialogue",
+   "questions": [
+    "C14.S8",
+    "C14.S1"
+   ],
+   "establishes": "The man says he is hemmed in by evils and longs for death. Reason urges him not to despair or murmur: sufferings pass, purify and are deserved for sin.",
+   "limit": "A crafted dialogue, not a diary. Reason ties suffering to the sufferer's own sins, which should not be offered as comfort without saying so. It is not crisis guidance."
+  },
+  {
+   "id": "p7",
+   "label": "Who may become a monk, and monks' work",
+   "ref": "Rule of Monks, chs. 4-5",
+   "lines": [
+    97061,
+    97500
+   ],
+   "anchor": {
+    "line": 97139,
+    "words": "servus am liber, juvenis an senex"
+   },
+   "speaker": "Isidore, ruling for monks",
+   "questions": [
+    "C8.S3",
+    "C10.S7"
+   ],
+   "establishes": "Slave and free rank by order of entry, since God makes no difference. One still bound in slavery is not received unless released. Monks work by hand; building and farming fall to slaves.",
+   "limit": "A rule for monasteries: it shows what was prescribed. Equality inside the house sits beside the continued use of slaves."
+  },
+  {
+   "id": "p8",
+   "label": "Gothic kings, the turn from Arianism and forced conversion",
+   "ref": "History of the Goths, Leovigild to Sisebut",
+   "lines": [
+    119155,
+    119497
+   ],
+   "anchor": {
+    "line": 119476,
+    "words": "ad fidem Christianam permovens"
+   },
+   "speaker": "Isidore as historian",
+   "questions": [
+    "C9.S5",
+    "C11.S1",
+    "C6.S7"
+   ],
+   "establishes": "Leovigild persecuted Catholics; Reccared's synod left Arianism. Sisebut compelled Jews: zeal without knowledge, Isidore says, yet he adds Paul's words that Christ is proclaimed, by pretext or truth.",
+   "limit": "A churchman's brief history favouring the Catholic kingdom. It censures Sisebut's compulsion but also praises him, and it does not give the Jews' own account."
+  }
+ ]
+}

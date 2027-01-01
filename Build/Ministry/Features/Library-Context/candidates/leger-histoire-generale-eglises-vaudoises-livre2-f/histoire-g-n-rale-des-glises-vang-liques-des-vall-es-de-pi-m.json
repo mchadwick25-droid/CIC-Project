@@ -1,0 +1,448 @@
+{
+ "schema_version": 1,
+ "work_key": "leger-histoire-generale-eglises-vaudoises-livre2-f/histoire-g-n-rale-des-glises-vang-liques-des-vall-es-de-pi-m",
+ "file": "leger_histoire-generale-eglises-vaudoises-livre2-fra_1669.txt",
+ "title": "Jean Léger, General History of the Waldensian Churches of Piedmont, Book II",
+ "row_ids": [
+  "leger_histoire-generale-eglises-vaudoises-livre2-fra_1669--histoire-generale-des-eglises-evangeliques-livre-second"
+ ],
+ "work_lines": [
+  11,
+  32879
+ ],
+ "in_brief": "A Waldensian pastor's French account of the persecutions of his Piedmont valleys up to 1664, printed in 1669. It gives the 1655 massacre, the fighting after it and the quarrels that followed, with documents. Léger is a participant and a condemned man, writing for his own side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication is signed by Jean Léger, Waldensian pastor. He says that in 1655 he had been his people's pastor for eleven years and knew each by name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "JEAN L.EGER,PaftcnrVaudois."
+    },
+    {
+     "line": 9261,
+     "words": "J en puis bien rendre témoignage puifquc j'cftois"
+    },
+    {
+     "line": 9262,
+     "words": "leur Pathrur depuis onze ans"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1669 and announces the main persecutions from the start of the Inquisition up to the year 1664.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "à régner fur les Chrétiens , julques à l’an 16(54."
+    },
+    {
+     "line": 33,
+     "words": "M. D C. LXIX."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Léger dedicates Book II to the Protestant cantons of Switzerland, whose zeal for his churches he says shines through it, and also addresses a general reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 356,
+     "words": "fentation que je leur fais du fecond Livre de cette Hilloi"
+    },
+    {
+     "line": 420,
+     "words": "HER LECTEUR,"
+    },
+    {
+     "line": 358,
+     "words": "que celle des Eglifes Vaudoifes"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "His stated aim is to make known to everyone the constancy, faithfulness and perseverance of the Valley churches, as Book I had shown their antiquity and purity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 463,
+     "words": "C’eft par ces mêmes traces que je pretens dans la Seconde"
+    },
+    {
+     "line": 465,
+     "words": "confiance, la fidelité, & la perfcverance des Eglifes des Vallées"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a history argued as a defence: narrative, official orders, petitions, a court sentence, synod resolutions and depositions, with replies to the Turin government's published account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10700,
+     "words": "faifois recevoir les dcpofitions"
+    },
+    {
+     "line": 9462,
+     "words": "le taSum ou Manitèlle que la Cour de Tliurin a"
+    },
+    {
+     "line": 23260,
+     "words": "par Semence donnée à Thunn"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Léger writes as a party. The Turin judges sentenced him to death, and he says the charge was dealings with foreign powers to make war on his prince, which he denies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "avoir fondé la Sentence de mort& confilcation de tous"
+    },
+    {
+     "line": 291,
+     "words": "uliigencet ar>cc desTotetit<ilsdema%eli^m"
+    },
+    {
+     "line": 288,
+     "words": "prétendu crime capital , fur lequel la Cour de Thurin"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He says some might call his account exaggerated from resentment. He answers that he saw part of the massacre himself and will prove the rest by formal evidence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10644,
+     "words": "jqucj'exaggere trop , les choies à"
+    },
+    {
+     "line": 10648,
+     "words": "que j'ay efté contraint d'cltrc le trille fpeélateur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "After the peace he had two sworn notaries take statements about some of the cruelties from community to community. He also says he will set engravings before the reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10695,
+     "words": "porté moy même de Communauté en Communauté"
+    },
+    {
+     "line": 10700,
+     "words": "faifois recevoir les dcpofitions"
+    },
+    {
+     "line": 10703,
+     "words": "nous vous mettrons même devant les yeux en tailles douces"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The Turin court's account differs sharply: Léger reports that its manifesto presents the violence as a light punishment for rebellion, and he contests it.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9465,
+     "words": "lut CCS pauvres V audois ( quelle atténue tant qu elle peut )"
+    },
+    {
+     "line": 9467,
+     "words": "fcul de ces prétendus crimes qu i! preuve"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Besides his own documents he points readers to earlier histories, among them Jean-Paul Perrin's abridgement printed in 1619.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 950,
+     "words": "Le fcul Abbrcgé de celle de Jm» PaW Pfrri«"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is in French, with some Latin, and quotes the Turin death sentence in Italian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: fra"
+    },
+    {
+     "line": 503,
+     "words": "Bigio cogi non debet"
+    },
+    {
+     "line": 23269,
+     "words": "nonptù toeernmti fatte di ?{eligione"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan of one Naples library copy. Long s reads as f, many words are broken, and the file header calls it a second witness for wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Internet Archive item bub_gb_Yf_DYoc9lb0C"
+    },
+    {
+     "line": 9,
+     "words": "second witness for wording until a cleaner scan is vendored"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The massacre chapter describes killing, rape and mutilation, of children too, in extreme detail.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10596,
+     "words": "I-es petits Enfans , impitoyablement arrachés des mamelles"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "This is the second of two books. The preface says the first showed the churches' antiquity and purity, and this one their constancy under persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 464,
+     "words": "Partie de cette Hiftoirc, de rendre notoire"
+    },
+    {
+     "line": 466,
+     "words": "quej’enay fait clairement voir dans la précédante"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "For the fighting after the massacre he says signed originals were lodged with Morland in London, who keeps them as proof. He adds that he saw most of these events himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16207,
+     "words": "les Originaux dcucment&authenriqucijient lignés, ont"
+    },
+    {
+     "line": 16211,
+     "words": "moy radnie tdmoin oculaire de la"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Léger attacks the Savoy historian Guichenon, whose account of the massacre he calls a tissue of falsehood. The two writers' accounts are therefore in open conflict.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10641,
+     "words": "Et que l'on ne die pas avec l'Hiftorien"
+    },
+    {
+     "line": 10643,
+     "words": "nous prouverons eu fon lieu , que tout"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and dedication, lines 11-410, for where the book was written; only the repository header gives the printer's town"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Faith is not to be planted by force",
+   "ref": "Preface to the reader",
+   "lines": [
+    469,
+    560
+   ],
+   "anchor": {
+    "line": 510,
+    "words": "procéder par remomuanccs , que par violences"
+   },
+   "speaker": "Léger, citing Lactantius and early Christian writers",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He argues that persecution is no way to plant the truth, cites Lactantius, Hilary and Athanasius, and charges the Roman church with copying pagan, Muslim and Arian violence.",
+   "limit": "A persecuted Protestant's polemic against Rome. His use of the early writers is his own reading, and the scan garbles the Latin and Greek."
+  },
+  {
+   "id": "p2",
+   "label": "Driven out in midwinter under Gastaldo's order",
+   "ref": "Ch. VIII",
+   "lines": [
+    9214,
+    9280
+   ],
+   "anchor": {
+    "line": 9262,
+    "words": "leur Pathrur depuis onze ans"
+   },
+   "speaker": "Léger",
+   "questions": [
+    "C12.S6",
+    "C9.S2"
+   ],
+   "establishes": "He tells of families leaving homes in rain and snow, and says that not one chose to keep house and goods by going to Mass.",
+   "limit": "Their own pastor's account, written to honour them. 'Not one' is his claim."
+  },
+  {
+   "id": "p3",
+   "label": "The army arrives and the killing of 24 April 1655",
+   "ref": "Ch. IX",
+   "lines": [
+    10405,
+    10688
+   ],
+   "anchor": {
+    "line": 10405,
+    "words": "CcfutdoncleSamedile 17. d'Avril"
+   },
+   "speaker": "Léger",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He narrates the army's entry from 17 April, the billeting agreed by the communities' deputies, the signal on 24 April, and the atrocities that followed.",
+   "limit": "A victim community's account, fiercely worded. He says he saw part of it. It also notes children carried off and some prisoners spared."
+  },
+  {
+   "id": "p4",
+   "label": "How the testimonies were gathered",
+   "ref": "Ch. IX",
+   "lines": [
+    10688,
+    10745
+   ],
+   "anchor": {
+    "line": 10700,
+    "words": "faifois recevoir les dcpofitions"
+   },
+   "speaker": "Léger",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "He says survivors and freed prisoners could testify, and that after the peace he had sworn notaries take formal depositions, which he kept.",
+   "limit": "His own description of his method. These lines do not let a reader check the originals."
+  },
+  {
+   "id": "p5",
+   "label": "Janavel and a few peasants defend Rorà",
+   "ref": "Ch. XI",
+   "lines": [
+    16247,
+    16522
+   ],
+   "anchor": {
+    "line": 16270,
+    "words": "contre la parole folennelle qu'il luyen avoir donnée"
+   },
+   "speaker": "Léger",
+   "questions": [
+    "C9.S4",
+    "C9.S1"
+   ],
+   "establishes": "A few armed peasants under Janavel repel attacks made despite promises. The village refuses the Mass; an army overruns it and kills families. Janavel will not abjure to save his captive wife and daughters.",
+   "limit": "A partisan war narrative that reads the defence as God's deliverance. Numbers are his."
+  },
+  {
+   "id": "p6",
+   "label": "The charge of misused relief money",
+   "ref": "Ch. XIX",
+   "lines": [
+    21645,
+    22025
+   ],
+   "anchor": {
+    "line": 21717,
+    "words": "mauvais maniement , 8c employ des cnaritables fiibventions"
+   },
+   "speaker": "Léger, quoting synod resolutions",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "He says enemies forged letters and stirred up complaints that leaders kept foreign relief money, and that the Dauphiné synod examined the accounts and approved them.",
+   "limit": "Told by one of the leaders accused. The synod's approval is given as he quotes it."
+  },
+  {
+   "id": "p7",
+   "label": "Léger condemned to death in his absence",
+   "ref": "Ch. XIX",
+   "lines": [
+    23232,
+    23326
+   ],
+   "anchor": {
+    "line": 23260,
+    "words": "par Semence donnée à Thunn"
+   },
+   "speaker": "Léger, quoting the Turin court's Italian sentence",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "The sentence declares him guilty of treason, orders death and confiscation, and lists salt, arms and foreign appeals. He says his effigy was executed and his house taken.",
+   "limit": "The court says the matter is no longer one of religion. Léger disputes the charges; his reading of the judges' motives is his own."
+  }
+ ]
+}

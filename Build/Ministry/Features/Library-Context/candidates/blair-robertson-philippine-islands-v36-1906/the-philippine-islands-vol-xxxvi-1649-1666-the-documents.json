@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "blair-robertson-philippine-islands-v36-1906/the-philippine-islands-vol-xxxvi-1649-1666-the-documents",
+ "file": "blair-robertson_philippine-islands-v36_1906.txt",
+ "title": "The Philippine Islands, volume 36: documents of 1649-1666",
+ "row_ids": [
+  "blair-robertson_philippine-islands-v36_1906--the-philippine-islands-vol-xxxvi-1649-1666-the-documents"
+ ],
+ "work_lines": [
+  45,
+  8252
+ ],
+ "in_brief": "An English collection, published in 1906, of papers from the Spanish Philippines, 1649-1666, some translated in full and some partly summarised. Friars, an archbishop, a city council and officials speak of missions, too few priests, fear and flight among Manila's Chinese, and whether bishops may inspect friar parishes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume is a dated collection of separate documents, among them letters, memorials, a funeral pamphlet, history extracts and descriptions, ending with an appendix on the law courts in 1842.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "Documents of 1649-1658"
+    },
+    {
+     "line": 100,
+     "words": "Why the friars are not subjected to episcopal visitation."
+    },
+    {
+     "line": 103,
+     "words": "Appendix: Judicial conditions in the Philippines in 1842"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The authors differ by document. They include Jesuits, Recollect historians, Manila's city council, the archbishop of Manila, a Franciscan, Governor Salcedo and unsigned writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "Royal aid for Jesuits asked by Manila cabildo."
+    },
+    {
+     "line": 81,
+     "words": "Letter from the archbishop of Manila to Felipe IV. Miguel"
+    },
+    {
+     "line": 95,
+     "words": "Description of Filipinas Islands. Bartholomé de Letona,"
+    },
+    {
+     "line": 101,
+     "words": "[Unsigned and undated; 1666?]."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The editors call the volume mainly ecclesiastical, with a number of documents from Jesuit sources or about that order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "The present volume, covering the years 1649-66, is mainly"
+    },
+    {
+     "line": 143,
+     "words": "from Jesuit sources, or treat of the affairs of that order."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The documents are given in English translation, most of them by James A. Robertson or Emma Helen Blair, with one each by Robert W. Haight and T. C. Middleton.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 467,
+     "words": "Translations: The fifth document is translated by Robert W. Haight;"
+    },
+    {
+     "line": 468,
+     "words": "the seventh, by Rev. T. C. Middleton, O.S.A.; the remainder, by James"
+    },
+    {
+     "line": 2676,
+     "words": "A. Robertson; the remainder, by Emma Helen Blair."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Some texts are shortened: the funeral pamphlet, the Recollect history and Letona's description are given partly in summary, so wording inside brackets or synopsis is the editors'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 487,
+     "words": "[This document is presented in translation and synopsis, because of the"
+    },
+    {
+     "line": 247,
+     "words": "relates to the Philippines is here presented (partly in synopsis). It"
+    },
+    {
+     "line": 2808,
+     "words": "[The following is translated and condensed from Diego de Santa"
+    },
+    {
+     "line": 309,
+     "words": "enthusiastic description of the Philippines, which we here present"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Recollect account of 1646-1660 comes from books printed later, in 1681 and 1743. The 1743 writer also argues from events of 1705 to 1708 and a statement of 1734.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2665,
+     "words": "general de los religiosos descalzos ... de San Agustin: part II, by"
+    },
+    {
+     "line": 2667,
+     "words": "E. Ayer, Chicago; and part III, by Diego de Santa Theresa (Barcelona,"
+    },
+    {
+     "line": 4037,
+     "words": "In 1705, when that subjection was attempted so"
+    },
+    {
+     "line": 3987,
+     "words": "exemption that attends them. Quite recently, in the former year 1734,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editors describe Santa Theresa's account of bishops' inspection of friar parishes as a brief for the religious orders in that quarrel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 281,
+     "words": "His account is a brief for the orders in their"
+    },
+    {
+     "line": 282,
+     "words": "controversy with the bishops over this question of visitation, and"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "The paper on why friars are not inspected by bishops is unsigned and undated. The editors date it about 1666 and think a friar apparently wrote it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "Why the friars are not subjected to episcopal visitation."
+    },
+    {
+     "line": 368,
+     "words": "visitation. Apparently written by a friar, it gives the reasons why"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editors took the texts from printed works and from manuscripts or copies, including the Ventura del Arco transcripts and archives in Seville, Madrid and Simancas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7634,
+     "words": "The following document is obtained from a MS. in the Archivo general"
+    },
+    {
+     "line": 7653,
+     "words": "The following are taken from the Ventura del Arco MSS. (Ayer library):"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Writers for the friars speak harshly of Filipinos. Santa Theresa calls Indians generally unfit for the priesthood; an unsigned paper blames unbaptised deaths partly on their \"laziness\", though its main point is too few priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4048,
+     "words": "to the priesthood; further, because the Indians are generally unfit for"
+    },
+    {
+     "line": 6565,
+     "words": "So great is the lack of the secular clergy that they cannot even"
+    },
+    {
+     "line": 6573,
+     "words": "and even the children without baptism, because of the laziness of the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The friars' defence answers efforts to make friars who served as parish priests submit to bishops' inspection, a dispute the editors call already vital in these years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "question of episcopal visitation of the regular curas is already vital,"
+    },
+    {
+     "line": 3785,
+     "words": "The attempt is made in Philipinas to subject the religious who are"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The closing appendix on the courts describes 1842, long after the volume's years, and is no witness to the seventeenth century.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6872,
+     "words": "APPENDIX: JUDICIAL CONDITION OF THE PHILIPPINES IN 1842"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "Several documents were addressed to the Spanish king, such as the Manila council's plea for more Jesuits and the archbishop's letter of 1656.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1064,
+     "words": "This city of Manila has informed your Majesty on other occasions how"
+    },
+    {
+     "line": 1550,
+     "words": "LETTER FROM THE ARCHBISHOP OF MANILA TO FELIPE IV"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Several writers complain of too few priests: the council, for the Jesuits; the archbishop, for outlying islands; the unsigned paper, of priests outside the orders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1121,
+     "words": "nearly one-half of the civilized villages are without a minister"
+    },
+    {
+     "line": 1563,
+     "words": "of gospel laborers in regions which are distant more than a hundred"
+    },
+    {
+     "line": 6565,
+     "words": "So great is the lack of the secular clergy that they cannot even"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editors' preface calls the trouble of 1662 a Chinese revolt, though its own summary describes frightened flight. The account printed here says the Chinese meant to flee, not to revolt.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "secular affairs, the most important is the Chinese revolt, of 1662;"
+    },
+    {
+     "line": 327,
+     "words": "undertake to flee from the"
+    },
+    {
+     "line": 5566,
+     "words": "determination was not to revolt, but to flee as best they could from"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Santa Theresa reports that Pope Clement XI decided in 1705 that bishops might inspect friar parishes. He argues that the ruling was defective and was never carried through.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3945,
+     "words": "his Holiness Clement XI decided (January 30, 1705) that the right"
+    },
+    {
+     "line": 4058,
+     "words": "For besides the defects of misrepresentation and"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "not claimed for the volume as a whole; contents list and preface, lines 65-437, give places only document by document"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Isabel, a Filipina beata who taught and preached",
+   "ref": "Recollect missions, chapter sixth (1646)",
+   "lines": [
+    2686,
+    2774
+   ],
+   "anchor": {
+    "line": 2694,
+    "words": "One of our Beatas, named Isabel, passed to the better life this year"
+   },
+   "speaker": "Luis de Jesús, Recollect historian",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "A Recollect history says a converted woman of Butuan province catechised, preached in public places at the friars' sending, and after her husband's death became a beata and cared for the sick poor.",
+   "limit": "A friar's admiring life of her, printed in 1681; her own words are not given. It tells of one woman."
+  },
+  {
+   "id": "p2",
+   "label": "Jesuits' work and too few priests, 1652",
+   "ref": "Manila cabildo to the king, June 20, 1652",
+   "lines": [
+    1059,
+    1180
+   ],
+   "anchor": {
+    "line": 1105,
+    "words": "the great frequency with which people of all nations go to their"
+   },
+   "speaker": "Members of the Manila city council",
+   "questions": [],
+   "establishes": "The council says many people come to the Jesuit college for confession and communion, especially in Lent, and that nearly half of Mindanao's \"civilized\" villages lack a minister.",
+   "limit": "A petition asking the king for more Jesuits, so it presses their case. It shows that people came to confess, not how confession was done."
+  },
+  {
+   "id": "p3",
+   "label": "Freeing the enslaved after the Linao revolt",
+   "ref": "Recollect missions, Santa Theresa, sections 265-267",
+   "lines": [
+    3355,
+    3425
+   ],
+   "anchor": {
+    "line": 3390,
+    "words": "of Manila. He declared in favor of the Indian slaves, and freed them"
+   },
+   "speaker": "Diego de Santa Theresa, Recollect historian",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "The account says that, despite a proclaimed pardon, many who came in were hanged and most enslaved. An official ruled them free, and a Recollect secured their release and return against owners' anger.",
+   "limit": "A Recollect history printed in 1743, praising its own order's part."
+  },
+  {
+   "id": "p4",
+   "label": "How the orders ran their parishes",
+   "ref": "Recollect missions, Santa Theresa, sections 719-721",
+   "lines": [
+    3780,
+    3872
+   ],
+   "anchor": {
+    "line": 3828,
+    "words": "appoint various of the most learned and experienced men, to whom is"
+   },
+   "speaker": "Diego de Santa Theresa, Recollect historian",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The writer says each order's own chapter appointed parish heads without the bishops, and bishops repeatedly failed to bring these friar priests under their authority.",
+   "limit": "One side in the quarrel, defending the orders' exemption; the bishops do not speak here. The writer goes on to report a papal ruling of 1705 in the bishops' favour, which the orders resisted.",
+   "read_with": "Sections 722-727, lines 3897-4110, on the rulings that followed and the writer's case against the papal one."
+  },
+  {
+   "id": "p5",
+   "label": "Few secular priests, many dying without the sacraments",
+   "ref": "Why the friars are not subjected to episcopal visitation, opening",
+   "lines": [
+    6536,
+    6600
+   ],
+   "anchor": {
+    "line": 6573,
+    "words": "and even the children without baptism, because of the laziness of the"
+   },
+   "speaker": "Unsigned writer, apparently a friar",
+   "questions": [],
+   "establishes": "The paper gives reasons the authorities may have had for not enforcing royal decrees: there were too few secular priests, while the orders kept three or four priests in each district.",
+   "limit": "An argument for the orders, with a harsh view of Filipinos; its figures are the writer's own."
+  },
+  {
+   "id": "p6",
+   "label": "The friars' reasons for refusing bishops' oversight",
+   "ref": "Why the friars are not subjected to episcopal visitation",
+   "lines": [
+    6606,
+    6870
+   ],
+   "anchor": {
+    "line": 6606,
+    "words": "The reasons that the regulars have for petitioning his Majesty to"
+   },
+   "speaker": "Unsigned writer, apparently a friar",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The writer argues that two superiors would breed conflict and laxity, that governors and bishops might misuse power, and that if the friars cannot be left as they are, secular clergy had better take over.",
+   "limit": "The orders' own case in a dispute; its fears about governors and bishops are claims, not findings."
+  },
+  {
+   "id": "p7",
+   "label": "Panic in the Chinese quarter, 1662",
+   "ref": "Events in Manila, 1662-63",
+   "lines": [
+    5578,
+    5674
+   ],
+   "anchor": {
+    "line": 5612,
+    "words": "father minister of that village (who was minister to the Chinese),"
+   },
+   "speaker": "Unsigned relation",
+   "questions": [],
+   "establishes": "Amid war fears, some thirty Chinese ran at a city gate; guards fired. Many Chinese fled, drowned or took their own lives. A Jesuit minister offered to seek their pardon. Two Spaniards were killed.",
+   "limit": "An unsigned account that praises the governor; the Chinese do not speak in their own writing here.",
+   "read_with": "Lines 5720-5960: a Dominican found killed, the return of many fugitives under pardon, and the troops then sent out with orders to behead those still in the camp."
+  }
+ ]
+}

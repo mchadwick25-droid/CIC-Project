@@ -1,0 +1,20 @@
+{"file":"international-missionary-council_jerusalem-meeting-1928-v8_1928.txt","sha256":"7dcf9abfb7a12125b3c5cf295fd45b5699b0ed877ba8860c5f7f7816b51f9068","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",1,1,754]],"evidence":{"words":63052,"covered":0.915,"families":{"chapter":{"n":16,"missing":1,"resets":0,"quality":0.97,"clean":0.88,"median_words":2797,"ok":true}},"contents_lines":[[71,378],[109,208],[241,322],[326,329],[3179,3195],[7214,7243],[9022,9040]]},"sections":[
+["contents",1,"TABLE OF CONTENTS",106,751,3563,1,"3e0cfb2e1d49"],
+["chapter2",1,"CHAPTER II / EXPECTATIONS",754,1104,2797,0,"94b69de964b6"],
+["chapter3",1,"CHAPTER III / THE NEW WORLD",1107,1492,3334,0,"b013577a773f"],
+["chapter4",1,"CHAPTER IV / A MESSAGE FROM SOUTH AFRICA",1495,1690,1398,0,"05fdb7378f24"],
+["chapter5",1,"CHAPTER V / DAYS OF VISION",1693,2219,4512,0,"ab59f6f73b8a"],
+["chapter6",1,"CHAPTER VI / THE PRESENT SITUATION IN CHINA AND ITS / SIGNIFICANCE TO THE CHRISTIAN FORCES IN / CHINA AND THROUGHOUT THE WORLD",2222,3558,10429,0,"84b3c442f654"],
+["chapter7",1,"CHAPTER VII / WHAT IS MOVING IN THE HEART OF / INDIA TO-DAY?",3561,3869,2375,0,"ed5b754b2ed6"],
+["chapter8",1,"CHAPTER VIII / WHAT IS IT IN THE GOSPEL WHICH / COMMANDS US?",3872,4368,4157,0,"db4b53dadec3"],
+["chapter9",1,"CHAPTER IX / THE POWER OF EVANGELISM",4371,5009,5080,0,"c730358ce339"],
+["chapter10",1,"CHAPTER X / PSYCHOLOGICAL CONDITIONS FOR THE / GROWTH OF FAITH",5012,5848,7022,0,"5f9d99b99c93"],
+["chapter11",1,"CHAPTER XI / THE CHRISTIAN APPROACH TO THE JEW",5851,6083,1790,0,"8e22f94afd26"],
+["chapter12",1,"CHAPTER XII / MEDICAL MISSIONARY WORK",6086,6411,2247,0,"6226f74e859b"],
+["chapter13",1,"CHAPTER ‘XIII / THE RESURRECTION",6414,6800,3237,2,"24d22717749f"],
+["chapter14",1,"CHAPTER XIV / THEE NEXT 9S ie",6803,6912,865,0,"9c7faddecb4d"],
+["chapter15",1,"CHAPTER XV / OURIDUTY TO MAKE THE PASTA / SUCCESS",6915,7154,1982,0,"e0b764b71086"],
+["chapter16",1,"CHAPTER XVI",7157,7245,661,2,"0277e691f928"],
+["chapter17",1,"CHAPTER XVII / OFFICIAL STATEMENTS OF THE COUNCIL",7248,8558,5807,0,"130c7fb82f5f"],
+["index",1,"INDEX",8561,9107,1651,1,"0a9561f6a0f0"]
+]}

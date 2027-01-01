@@ -1,0 +1,398 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf107-augustine-homilies-john-soliloquies/soliloquies-soliloquia",
+ "file": "npnf107_augustine-homilies-john-soliloquies.xml",
+ "title": "Soliloquies: Augustine's two books of dialogue with Reason",
+ "row_ids": [
+  "npnf107_augustine-homilies-john-soliloquies--soliloquies-soliloquia"
+ ],
+ "work_lines": [
+  16509,
+  16967
+ ],
+ "in_brief": "A two-book Latin dialogue in which Augustine, aged thirty-three, questions himself through a voice called Reason about knowing God and the soul, and argues that the soul is immortal. The held texts disagree on whether he wrote it before or after baptism.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is Augustine's own work. In the Confessions he recalls books written at a friend's villa, some debated with friends and some with himself alone; the Confessions' editor identifies the latter as the Soliloquies.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 13460,
+     "words": "which I disputed with my friends, and those with myself alone"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 13460,
+     "words": "That is, his two books of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The speaker A, Augustine himself, says in Book I that he is thirty-three years old.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16660,
+     "words": "being now three and thirty years of age"
+    },
+    {
+     "line": 16538,
+     "words": "by the statement of the author himself"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The held texts disagree on timing. The translator's preface puts it just after his baptism, at his friend's villa; the Confessions describes writing at the villa before he returned to Milan to be baptised.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16538,
+     "words": "They were therefore written immediately after his baptism"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 13460,
+     "words": "which I disputed with my friends, and those with myself alone"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 13678,
+     "words": "Thence, when the time had arrived at which"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1888 general preface dates the work to 387, shortly after his conversion, and calls it a specimen of his earliest philosophical writings. A companion volume's introduction also gives 387.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 416,
+     "words": "They were written by Augustin shortly after his conversion (387)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2108,
+     "words": "(387), communings with his own soul"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A dialogue in two books between Augustine (marked A) and Reason (marked R). Reason names it Soliloquies, because the two are talking with themselves alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16564,
+     "words": "suddenly some one addresses me"
+    },
+    {
+     "line": 16816,
+     "words": "which, since we are talking with ourselves alone, I wish to be called and inscribed Soliloquies"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He had long been inquiring into himself and his chief good. Reason says he must write down what he finds, though his health shrinks from writing and such thoughts need solitude, not dictation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16564,
+     "words": "had been for many days sedulously inquiring"
+    },
+    {
+     "line": 16565,
+     "words": "your health recoils from the labor of writing"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Reason tells him not to seek a crowd of readers yet: it will be enough if a few people of his own city hear these things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16566,
+     "words": "Nor care just now to invite a crowd of readers"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The stated aim is to know God and the soul, and nothing more.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16596,
+     "words": "God and the soul, that is what I desire to know"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The translator's preface judges it raw and crude, says he had not yet decided the course of his life, and finds little in it that is distinctively Christian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16538,
+     "words": "And as it is early, so it is raw"
+    },
+    {
+     "line": 16544,
+     "words": "yet undetermined as to the form and course of his future life"
+    },
+    {
+     "line": 16545,
+     "words": "distinctively Christian, either in doctrine or experience"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This is an English translation from Latin by C. C. Starbuck, who says he used older English idioms where he thought them fitting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16550,
+     "words": "avail myself, wherever requisite, of the elder idioms of our tongue"
+    },
+    {
+     "line": 416,
+     "words": "were translated for this Library by the Rev. C. C. Starbuck"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Printed in 1888 in Nicene and Post-Nicene Fathers, Series I, volume 7. The general preface says neither the Oxford nor the Clark series had included it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 416,
+     "words": "Neither the Oxford nor the Clark Series give them a place"
+    },
+    {
+     "line": 423,
+     "words": "March 23, 1888"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The translator's preface reports that Augustine's Retractations revisits some sentences: one open to a Sabellian reading, one too hostile to matter, one treating learning as recovering forgotten knowledge, as Plato does.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16547,
+     "words": "In his Retractationes he recalls a few sentences of this work"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "In a letter to Nebridius, dated 387 in the held edition, Augustine says he had shown in the Soliloquies that the soul's mortality leads to absurd conclusions.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 22190,
+     "words": "long ago in my Soliloquies to be absurd because impossible"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 22050,
+     "words": "To Nebridius Augustin Sends"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Jerome, writing to Augustine, says he has beside him copies of the Soliloquies and some commentaries on Psalms, and has not read Augustine's works carefully.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 32750,
+     "words": "Soliloquies and Commentaries on some of the Psalms"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 32747,
+     "words": "I have never read"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The translator's preface says Ambrose is the one withdrawn beyond the Alps. Book II speaks of one man near at hand and another far off, naming neither there, so check that identification.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16542,
+     "words": "Ambrose, who, however, is described as having temporarily withdrawn into some Trans-alpine seclusion"
+    },
+    {
+     "line": 16890,
+     "words": "especially when here before our eyes is he"
+    },
+    {
+     "line": 16892,
+     "words": "But that other knows indeed from old familiarity"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The 1888 general preface says King Alfred translated parts of the Soliloquies into Anglo-Saxon. It also mentions a partial translation of 1631 that its writer had not seen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 416,
+     "words": "King Alfred translated parts of the Soliloquies"
+    },
+    {
+     "line": 417,
+     "words": "a partial translation appeared in 1631"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement inside the Soliloquies of where it was written: Book I opening and ending, lines 16558-16737, and Book II ending, lines 16880-16967; the Cassiciacum setting comes from the preface (line 16538) and the Confessions"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "An opening prayer to God as Truth",
+   "ref": "Book I, 2-6",
+   "lines": [
+    16569,
+    16594
+   ],
+   "anchor": {
+    "line": 16573,
+    "words": "Thee I invoke, O God, the Truth"
+   },
+   "speaker": "Augustine, praying",
+   "questions": [
+    "C7.S3",
+    "C2.S7"
+   ],
+   "establishes": "A long prayer to God as creator, truth and light, including the claim that God does not cause evil, and asking for faith, hope and love.",
+   "limit": "One man's prayer at the start of a philosophical work, not a church's set prayer."
+  },
+  {
+   "id": "p2",
+   "label": "Faith, hope and love heal the soul to see God",
+   "ref": "Book I, 12-14",
+   "lines": [
+    16630,
+    16645
+   ],
+   "anchor": {
+    "line": 16636,
+    "words": "When therefore the mind has come to have sound eyes"
+   },
+   "speaker": "Reason, with Augustine agreeing",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Reason argues that the mind needs faith, hope and love to be healed and see God; in this life all three remain, after it love alone.",
+   "limit": "An early argument built on the likeness of eyes and sun; it is philosophical reasoning rather than preaching."
+  },
+  {
+   "id": "p3",
+   "label": "Riches, honour, a wife and food",
+   "ref": "Book I, 17-19",
+   "lines": [
+    16657,
+    16677
+   ],
+   "anchor": {
+    "line": 16662,
+    "words": "I have determined that nothing is so much to be avoided by me"
+   },
+   "speaker": "Augustine answering Reason",
+   "questions": [
+    "C10.S1",
+    "C8.S5"
+   ],
+   "establishes": "Augustine says he has ceased to want riches and honour and has resolved not to take a wife; he would accept wealth or rank only as means to wisdom.",
+   "limit": "His own resolve for himself, stated at thirty-three. His words about women are those of this moment and speaker, not a rule for all."
+  },
+  {
+   "id": "p4",
+   "label": "A confident claim tested, then tears",
+   "ref": "Book I, 25-26",
+   "lines": [
+    16706,
+    16715
+   ],
+   "anchor": {
+    "line": 16713,
+    "words": "Now I weep intolerably"
+   },
+   "speaker": "Reason, then Augustine",
+   "questions": [],
+   "establishes": "Reason recalls that in the night imagined pleasures still stirred him, less than before but not as he had supposed; Augustine weeps and entrusts his healing wholly to God.",
+   "limit": "A personal moment inside a written dialogue; it does not report events beyond what these lines say."
+  },
+  {
+   "id": "p5",
+   "label": "Truth in the soul, therefore the soul is immortal",
+   "ref": "Book II, 32-33",
+   "lines": [
+    16931,
+    16944
+   ],
+   "anchor": {
+    "line": 16940,
+    "words": "Therefore the soul is immortal"
+   },
+   "speaker": "Augustine and Reason",
+   "questions": [],
+   "establishes": "Reason concludes that since truth cannot perish and lives in the mind, the soul is immortal; Augustine asks how this holds for the untaught.",
+   "limit": "A philosophical argument that the text leaves partly open: Reason says the question about the untaught needs another volume."
+  }
+ ]
+}

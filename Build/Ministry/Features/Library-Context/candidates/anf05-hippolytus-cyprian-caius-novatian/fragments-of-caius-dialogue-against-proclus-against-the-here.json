@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/fragments-of-caius-dialogue-against-proclus-against-the-here",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Fragments of Caius, with the Muratorian Canon",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--fragments-of-caius-dialogue-against-proclus-against-the"
+ ],
+ "work_lines": [
+  59855,
+  60192
+ ],
+ "in_brief": "Three short groups printed under Caius's name: extracts from his dialogue with the Montanist Proclus, extracts from an anonymous work against Artemon's heresy, and the Muratorian fragment on which writings the church receives. The last two are only doubtfully linked to him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Eusebius reports a dialogue of Caius, a very learned man, with Proclus, held at Rome under Zephyrinus. The edition's introduction follows him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35452,
+     "words": "dialogue of Caius",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 59805,
+     "words": "mentions that a dialogue of his"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Eusebius did not name an author for the work against Artemon. The edition's note says some ascribe it to Caius; its volume elsewhere names Hippolytus; Eusebius's later editor thinks an unknown man more likely.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59813,
+     "words": "states distinctly"
+    },
+    {
+     "line": 59901,
+     "words": "fragments of an anonymous work ascribed by some to Caius"
+    },
+    {
+     "line": 699,
+     "words": "Hippolytus is the author of a work called"
+    },
+    {
+     "line": 31999,
+     "words": "wrote it; that it is more likely that a work which even to Eusebius was",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The Muratorian note says Muratori ascribed the fragment to Caius and Bunsen to Hegesippus, but there is no clue to its author. Eusebius's later editor calls the ascription to Caius wrong.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60061,
+     "words": "Muratori ascribed it to Caius, Bunsen to"
+    },
+    {
+     "line": 60062,
+     "words": "there is no clue whatever to the authorship"
+    },
+    {
+     "line": 14007,
+     "words": "wrongly ascribed to Caius by its discoverer",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The edition calls Caius a presbyter of Rome. Eusebius's later editor says this rests on a very slender foundation, since Photius, some six hundred years later, is the first to mention it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59737,
+     "words": "Caius, Presbyter of Rome."
+    },
+    {
+     "line": 13977,
+     "words": "slender foundation, as Photius lived some six hundred years after",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The introduction puts 180 to 217 beside Caius's name and places him under Zephyrinus. Eusebius's later editor puts his debate with Proclus at the beginning of the third century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 59741,
+     "words": "180–217.] During the episcopate of Zephyrinus"
+    },
+    {
+     "line": 13968,
+     "words": "at the beginning",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The note dates the writer of the Muratorian fragment to the later second century from internal evidence; the text itself calls Hermas's Pastor very recent, under bishop Pius.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60063,
+     "words": "internal evidence the writer of the fragment is believed"
+    },
+    {
+     "line": 60178,
+     "words": "moreover, did Hermas write very"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The dialogue and the anti-Artemon pieces survive as quotations in Eusebius's Church History.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59866,
+     "words": "(Preserved in Eusebius"
+    },
+    {
+     "line": 59904,
+     "words": "(In Eusebius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Muratori published the fragment in 1740 from a manuscript in Milan of the seventh or eighth century. Its beginning is lost, and editors propose several corrections to its text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60058,
+     "words": "discovered by Muratori in the Ambrosian"
+    },
+    {
+     "line": 60060,
+     "words": "This manuscript belongs to the seventh"
+    },
+    {
+     "line": 60081,
+     "words": "The text gives “numine suo ex opinione concriset,”"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The introduction says Caius wrote in Greek. The Muratorian notes quote its text in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59745,
+     "words": "He wrote in Greek"
+    },
+    {
+     "line": 60073,
+     "words": "The text is, “quibus tamen interfuit et ita posuit.”"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "A note says the sentence on Philip's daughters, though taken from Caius's dialogue, is in Proclus's words, not Caius's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59895,
+     "words": "This extract is taken from the Disputation of Caius, but the words are"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Eusebius says that in the dialogue Caius rebuked his opponents for setting forth new scriptures, and counted thirteen letters of Paul, leaving out Hebrews.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35457,
+     "words": "opponents in setting forth new Scriptures",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 35457,
+     "words": "He mentions only thirteen",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "A later editor reports a theory that Caius and Hippolytus were one person. He calls it plausible and beyond disproof, but no more than a bare hypothesis.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13990,
+     "words": "holding the same view) to assume the identity of Caius and Hippolytus",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 13999,
+     "words": "hypothesis. The two are distinguished by Eusebius",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The pieces are polemical or regulatory: they answer a Montanist leader, attack teachers who call Christ a mere man, and mark which writings the church receives.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 59863,
+     "words": "Against Proclus."
+    },
+    {
+     "line": 59930,
+     "words": "God-denying apostasy, who first affirmed that Christ"
+    },
+    {
+     "line": 60166,
+     "words": "several others which cannot be received into the Catholic Church"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The headings call the first piece a dialogue or disputation and the third a canon; the second is a set of extracts from a work against a heresy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59862,
+     "words": "Dialogue or Disputation"
+    },
+    {
+     "line": 59900,
+     "words": "II.—Against the Heresy of Artemon."
+    },
+    {
+     "line": 60055,
+     "words": "III.—Canon Muratorianus."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers English, translated by S. D. F. Salmond, with notes from the Edinburgh and American editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59729,
+     "words": "[Translated by the Rev. S. D. F."
+    },
+    {
+     "line": 59796,
+     "words": "Here follows, from the Edinburgh series"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The introduction speaks of Caius's \"supposed rejection\" of the Apocalypse. Eusebius's later editor says that common opinion rests on the Cerinthus passage, which by no means implies it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59761,
+     "words": "supposed rejection of the Apocalypse"
+    },
+    {
+     "line": 18815,
+     "words": "It is a commonly accepted opinion founded upon this passage that",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the fragments and their notes, lines 59855-60192, and the introduction, lines 59734-59852"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the introduction and fragments, lines 59734-60192, and Eusebius, Church History VI.20"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The apostles' trophies at Rome",
+   "ref": "Dialogue, fragment I",
+   "lines": [
+    59862,
+    59878
+   ],
+   "anchor": {
+    "line": 59868,
+    "words": "And I can show the"
+   },
+   "speaker": "Caius, against Proclus",
+   "questions": [
+    "C6.S2",
+    "C13.S5"
+   ],
+   "establishes": "Caius says he can show the apostles' trophies at the Vatican and on the Ostian Road, belonging to those who founded the Roman church.",
+   "limit": "A few lines quoted by Eusebius. The note reads them as burial places; the lines themselves say trophies."
+  },
+  {
+   "id": "p2",
+   "label": "Cerinthus and an earthly thousand years",
+   "ref": "Dialogue, fragment II",
+   "lines": [
+    59879,
+    59889
+   ],
+   "anchor": {
+    "line": 59881,
+    "words": "But Cerinthus, too, through revelations written"
+   },
+   "speaker": "Caius, describing Cerinthus",
+   "questions": [
+    "C3.S8",
+    "C5.S5"
+   ],
+   "establishes": "Caius attacks Cerinthus for revelations ascribed to a great apostle that promise an earthly kingdom of fleshly pleasures and a thousand years of marriage feasts.",
+   "limit": "A hostile account. Whether it shows that Caius rejected John's Apocalypse is disputed; Eusebius's later editor says it does not."
+  },
+  {
+   "id": "p3",
+   "label": "Christ called God from the beginning",
+   "ref": "Against Artemon, fragment I",
+   "lines": [
+    59900,
+    59933
+   ],
+   "anchor": {
+    "line": 59916,
+    "words": "and Miltiades, and Tatian and Clement, and many others, in all which"
+   },
+   "speaker": "An anonymous writer, answering followers of Artemon",
+   "questions": [
+    "C1.S2",
+    "C7.S4"
+   ],
+   "establishes": "The writer rejects the claim that the church's teaching changed after Victor, citing scripture, earlier writers, hymns ascribing divinity to Christ, and Victor's excommunication of Theodotus.",
+   "limit": "One side's argument from an unnamed author. The opponents' claim is known here through this reply."
+  },
+  {
+   "id": "p4",
+   "label": "Natalius, a paid bishop who returned",
+   "ref": "Against Artemon, fragment II",
+   "lines": [
+    59934,
+    59975
+   ],
+   "anchor": {
+    "line": 59957,
+    "words": "them to let himself be chosen"
+   },
+   "speaker": "An anonymous writer, telling of events in his own time",
+   "questions": [
+    "C4.S4",
+    "C10.S6",
+    "C6.S5"
+   ],
+   "establishes": "The confessor Natalius became the group's bishop for a monthly salary, then after visions and a beating by angels sought readmission in tears and was admitted with difficulty.",
+   "limit": "A story told against the group by an opponent, including a supernatural beating; it is one case."
+  },
+  {
+   "id": "p5",
+   "label": "Logic, Greek science and altered scripture copies",
+   "ref": "Against Artemon, fragment III",
+   "lines": [
+    59976,
+    60051
+   ],
+   "anchor": {
+    "line": 59995,
+    "words": "God, they study geometry, as men who are of the earth"
+   },
+   "speaker": "An anonymous writer against the same group",
+   "questions": [
+    "C11.S3",
+    "C5.S3"
+   ],
+   "establishes": "The writer charges opponents with preferring syllogisms, Euclid, Aristotle and Galen to scripture, and with making corrected copies that disagree with one another.",
+   "limit": "A polemical charge, not the opponents' own account. It does show the writer's concern for the text of scripture."
+  },
+  {
+   "id": "p6",
+   "label": "Which books the church receives",
+   "ref": "Muratorian fragment",
+   "lines": [
+    60071,
+    60189
+   ],
+   "anchor": {
+    "line": 60176,
+    "words": "We receive also the Apocalypse of John and that of"
+   },
+   "speaker": "Unknown author of the Muratorian fragment",
+   "questions": [
+    "C5.S1a",
+    "C1.S7",
+    "C5.S3c"
+   ],
+   "establishes": "It names Luke and John as third and fourth Gospels, lists Acts and Paul's letters, rejects forged and sectarian writings, receives John's and Peter's apocalypses, and wants Hermas read, but not publicly in church.",
+   "limit": "One unknown writer's list, damaged and much emended; its opening is lost. It adds that some among them will not have Peter's apocalypse read in church."
+  }
+ ]
+}

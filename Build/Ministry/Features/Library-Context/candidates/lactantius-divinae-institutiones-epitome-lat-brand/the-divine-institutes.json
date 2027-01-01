@@ -1,0 +1,557 @@
+{
+ "schema_version": 1,
+ "work_key": "lactantius-divinae-institutiones-epitome-lat-brand/the-divine-institutes",
+ "file": "lactantius_divinae-institutiones-epitome-lat_brandt-csel19.txt",
+ "title": "The Divine Institutes, by Lactantius (Latin text)",
+ "row_ids": [
+  "lactantius_divinae-institutiones-epitome-lat_brandt-csel19--the-divine-institutes"
+ ],
+ "work_lines": [
+  2863,
+  30238
+ ],
+ "in_brief": "Lactantius's seven-book Latin defence and manual of Christianity, written after persecution began, answers attacks by educated opponents. It moves from false religion and false wisdom to true religion, justice, worship and the blessed life. This scan lacks some pages, and Brandt puts disputed additions in the notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1890 edition prints this work as Lactantius's Divine Institutes. Its editor says ancient readers approved no works of Lactantius more than this, On God's Workmanship and On God's Anger.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "De uir. inlustr. 80 composito apparet"
+    },
+    {
+     "line": 197,
+     "words": "reliquisset, tamen nullis magis eomprobatus est"
+    },
+    {
+     "line": 199,
+     "words": "De opifieio dei, De ira dei inseribuntur"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Jerome's list of writers calls him a pupil of Arnobius, summoned to Nicomedia under Diocletian, where he taught rhetoric. In extreme old age he tutored Constantine's son Crispus in Gaul.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41034,
+     "words": "known also as Lactantius, a disciple of"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41035,
+     "words": "Arnobius, during the reign of"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41052,
+     "words": "tutor to Crispus Cæsar"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "He was teaching rhetoric in Bithynia when God's temple there was overthrown, and recalls a man there who resisted for two years. So he wrote at least two years into the persecution.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 31632,
+     "words": "ego cum in Bithynia oratorias litteras accitus docerem"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 31633,
+     "words": "contigissetque ut eodem tempore dei templum euerteretur"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 33613,
+     "words": "quod unus qui per biennium"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A philosopher and a judge had set out writings against the Christians in his presence. He undertook to refute not just these two but all such accusers at once.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 31679,
+     "words": "antistitem se philosophiae profitebatur"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 31805,
+     "words": "qui erat tum e numero iudieum"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 32136,
+     "words": "Hi ergo de quibus dixi cum praesente me"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 32139,
+     "words": "suseepi hoc munus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface invites everyone of either sex and any age. It aims to guide the learned to true wisdom and the unlearned to true religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 6032,
+     "words": "sexus uel aetatis ad caeleste pabulum conuocamus"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 5902,
+     "words": "et docti ad ueram sapientiam dirigantur et indocti ad ueram"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Book V says that even if it fails to win hostile readers, it will strengthen Christians whose conviction wavers, especially those with some literary education.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15895,
+     "words": "tamen confirmabimus, quorum non est stabilis"
+    },
+    {
+     "line": 15896,
+     "words": "nutant enim plurimi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A defence and manual of Christian teaching in seven books: false religion, the origin of error, false wisdom, true wisdom and religion, justice, true worship and the blessed life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15758,
+     "words": "LIBER V DE IVSTITIA"
+    },
+    {
+     "line": 16233,
+     "words": "doctrinae totius substantiam contineri"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 5805,
+     "words": "DE FALSA RELIGIONE"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 11960,
+     "words": "DE ORIGINE ERRORIS"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 17380,
+     "words": "DE FALSA SAPIENTIA"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 23686,
+     "words": "DE VERA SAPIENTIA ET RELIGIONE"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 36369,
+     "words": "DE VERO CVLTV"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 42983,
+     "words": "DE VITA BEATA"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author writes as a Christian who says he long trained young men in oratory and now turns that practice to the cause of truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 6029,
+     "words": "autem qui sacramentum uerae religionis accepimus"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 5905,
+     "words": "sed plane ad argutam malitiam iuuenes erudiebamus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He says scripture proofs cannot persuade a man who rejects scripture. So, unlike Cyprian, he answers opponents first from philosophers and historians, using reason and argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16238,
+     "words": "seripturae testimoniis, quam ille utique uanam fictam"
+    },
+    {
+     "line": 16239,
+     "words": "argumentis et ratione fuerat refellendus"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 32198,
+     "words": "historicorum, ut suis potissimum refutaretur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He cites non-Christian religious authorities as witnesses for one God, including Hermes Trismegistus and the Sibylline verses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 6970,
+     "words": "libros et quidem multos ad cognitionem"
+    },
+    {
+     "line": 3455,
+     "words": "Superest de responsis saerisque earminibus testimonia"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 2921,
+     "words": "prudentes et arbitri aequitatis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Samuel Brandt's critical text of 1890, volume 19 of the Vienna series of Latin church writers, with introduction and apparatus, held as an uncorrected scan reading.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "vol. XIX: L. Caeli Firmiani Lactanti"
+    },
+    {
+     "line": 3,
+     "words": "F. Tempsky; G. Freytag"
+    },
+    {
+     "line": 8,
+     "words": "nothing was corrected, re-spaced or retyped"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The American editor of the held English translation believes the work was begun earlier, then reused to instruct Constantine. Brandt instead judges its addresses to Constantine forged.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 456,
+     "words": "had been begun at an earlier date"
+    },
+    {
+     "line": 1453,
+     "words": "quam rationem illae appellationes habeant intellegis: falsarius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Brandt keeps the addresses to Constantine out of his text, printing the longer ones in the notes. The held English translation prints them; its note says Migne found the last one true to Lactantius's style.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2941,
+     "words": "post sopiamus im RSg locus hic"
+    },
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 1294,
+     "words": "I desire, O Emperor"
+    },
+    {
+     "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+     "line": 7069,
+     "words": "in accordance with the style and spirit of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Some manuscripts also add passages teaching a dualist doctrine. Brandt holds that one forger wrote these and the praises of Constantine, seemingly a Gallic rhetorician of the later fourth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1423,
+     "words": "et dualistieis et panegyrieis"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 3213,
+     "words": "non Lactantii, sed falsarii esse"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 3214,
+     "words": "atque utrosque unius, qui rhetor Gallicus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This scan reading lacks some printed pages, including page 1 and the page on his teaching in Bithynia. The second held scan of the same edition has both.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 9,
+     "words": "which has no page 411"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 5808,
+     "words": "Magno et excellenti ingenio uiri"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 31632,
+     "words": "ego cum in Bithynia"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the work was written: Preface in the second scan from line 5808, Book V chapters 2 and 4, Book VII ending, and Jerome's chapter 80"
+  },
+  {
+   "field": "date",
+   "looked_in": "a calendar year for the writing: the preface and Book V chapters 2, 4 and 11 in the second scan, Brandt's prolegomena on the additions, and the introductory notice to the English translation"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Religion cannot be forced",
+   "ref": "Book V, ch. 19",
+   "lines": [
+    18913,
+    19358
+   ],
+   "anchor": {
+    "line": 19033,
+    "words": "religio cogi non potest, uerbis potius"
+   },
+   "speaker": "Lactantius, addressing persecutors",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "He argues that religion cannot be compelled: Christians teach and show, and keep nobody against their will. Religion is defended by dying rather than killing, by patience and faith rather than cruelty.",
+   "limit": "A persecuted side's argument against coercion. It does not show how Christians later acted when they held power. The scan has lost some lines within the chapter.",
+   "read_with": "Book V, ch. 20, which follows."
+  },
+  {
+   "id": "p2",
+   "label": "Public shows, killing, war and exposed infants",
+   "ref": "Book VI, ch. 20",
+   "lines": [
+    23996,
+    24401
+   ],
+   "anchor": {
+    "line": 24180,
+    "words": "neque militare iusto licebit"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C9.S4",
+    "C8.S5",
+    "C12.S1"
+   ],
+   "establishes": "He rejects gladiatorial shows, soldiering and capital accusation for the just, forbids killing or exposing newborns, and condemns theatre and circus.",
+   "limit": "One teacher's rigorous rule for the just. It states what he thinks right, not what Christians of his time actually did."
+  },
+  {
+   "id": "p3",
+   "label": "Care for strangers, captives, orphans, the sick and dead",
+   "ref": "Book VI, ch. 12",
+   "lines": [
+    22220,
+    22702
+   ],
+   "anchor": {
+    "line": 22407,
+    "words": "alere pauperes ae redimere captiuos"
+   },
+   "speaker": "Lactantius, against Cicero",
+   "questions": [
+    "C10.S4",
+    "C10.S2",
+    "C12.S5"
+   ],
+   "establishes": "He urges giving without hope of return: feeding the poor, ransoming captives, defending widows and orphans, tending the sick, burying strangers. God, he adds, promises forgiveness of sins to the merciful.",
+   "limit": "Moral instruction argued against Cicero. It shows what was urged, not how much was done.",
+   "read_with": "Book VI, ch. 11, just before."
+  },
+  {
+   "id": "p4",
+   "label": "Equality before God, slaves and masters",
+   "ref": "Book V, ch. 14-15",
+   "lines": [
+    17890,
+    18272
+   ],
+   "anchor": {
+    "line": 18209,
+    "words": "habemus et dicimus spiritu fratres, religione"
+   },
+   "speaker": "Lactantius, including an imagined objector's question",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He says God made all equal, and that Christians call slaves brothers in spirit and fellow servants, while bodily conditions still differ.",
+   "limit": "A writer's claim about spiritual equality, with bodily conditions still differing; not evidence of how slaves were treated. The end of chapter 15 is missing from this scan."
+  },
+  {
+   "id": "p5",
+   "label": "Heresies and the one true church",
+   "ref": "Book IV, ch. 30",
+   "lines": [
+    15618,
+    15757
+   ],
+   "anchor": {
+    "line": 15714,
+    "words": "sola igitur catholica ecelesia est"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C6.S4",
+    "C11.S7"
+   ],
+   "establishes": "He traces sects to ambition, weak learning and false prophets, and names Phrygians, Novatians, Valentinians and Marcionites. Only the catholic church keeps true worship, he holds, marked by confession and repentance.",
+   "limit": "His own judgement on rival groups, without setting out what each taught. He promises a fuller work against them."
+  },
+  {
+   "id": "p6",
+   "label": "Turning back after falling",
+   "ref": "Book VI, ch. 24",
+   "lines": [
+    24953,
+    25321
+   ],
+   "anchor": {
+    "line": 24953,
+    "words": "Nec tamen deficiat aliquis"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He says no one who has fallen into wrongdoing need despair: God forgives the repentant who reform their life, as a father takes back children.",
+   "limit": "Exhortation about repentance before God in general terms; do not read a church's penance procedure into it."
+  },
+  {
+   "id": "p7",
+   "label": "Judgement by fire and where the dead wait",
+   "ref": "Book VII, ch. 21",
+   "lines": [
+    29051,
+    29161
+   ],
+   "anchor": {
+    "line": 29155,
+    "words": "communique custodia detinentur"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S5"
+   ],
+   "establishes": "He teaches that souls are not judged at once but held together until the judge comes. The wicked suffer unending fire in bodies that are not used up; fire also tests the just.",
+   "limit": "One writer's picture of the last things, resting on what he says the sacred writings teach, with poets cited alongside.",
+   "read_with": "Book VII, chs. 20 and 22."
+  },
+  {
+   "id": "p8",
+   "label": "How near the end is",
+   "ref": "Book VII, ch. 25",
+   "lines": [
+    29691,
+    29813
+   ],
+   "anchor": {
+    "line": 29771,
+    "words": "omnis tamen expectatio non"
+   },
+   "speaker": "Lactantius",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "He says reckonings of world history differ, but none seems to expect more than about two hundred further years; Rome's fall would show the end had come.",
+   "limit": "His report of calculations in his time, resting on his six-thousand-year scheme; not a church-wide ruling.",
+   "read_with": "Book VII, ch. 14, on the six thousand years."
+  }
+ ]
+}

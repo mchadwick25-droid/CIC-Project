@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "work_key": "aglipay-catequesis-de-la-iglesia-filipina-independ/aglipay-catequesis-de-la-iglesia-filipina-independiente-1912",
+ "file": "aglipay_catequesis-de-la-iglesia-filipina-independiente-spa_1912.txt",
+ "title": "Catechism of the Philippine Independent Church (1912)",
+ "row_ids": [
+  "aglipay_catequesis-de-la-iglesia-filipina-independiente-spa_1912--aglipay-catequesis-de-la-iglesia-filipina-independiente-1912"
+ ],
+ "work_lines": [
+  13,
+  6588
+ ],
+ "in_brief": "A Spanish catechism headed with Aglipay's name and approved by the church's bishops, with a prologue dated 1912 by a presbyter in Spain. It teaches one God, puts science above the Bible, rejects the Trinity, hell and original sin, and sets out sacraments, ministry and government. The scan is uncorrected OCR.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The catechism is headed as by Gregorio Aglipay y Labayán, Obispo Máximo of the church, and approved by its Supreme Council of Bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1350,
+     "words": "GREGORIO AGLIPAY Y LABAYAN,"
+    },
+    {
+     "line": 1353,
+     "words": "(Aprobada por el Consejo Supremo de Obispos)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The long prologue is a separate voice: José Ferrándiz, a presbyter working in Spain, writing from Madrid to the Obispo Máximo.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 332,
+     "words": "Reverendísimo Sr. Obispo Máximo de la"
+    },
+    {
+     "line": 1266,
+     "words": "laboramos en España contra la tiranía"
+    },
+    {
+     "line": 1339,
+     "words": "José Ferrándiz,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The prologue is dated Madrid, 25 May 1912; the book evidently appeared in or after that month.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1342,
+     "words": "Madrid, á 25 de Mayo de 1912."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Ferrándiz says he does not know the Philippines beyond what he learned from books and from some Spaniards who had been there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1289,
+     "words": "No conozco ese hermoso país, ni sé de su"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A question-and-answer catechism with prayers, a creed, the sacraments, rules for committees and government, clergy duties, and prayers for the dying and dead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1355,
+     "words": "Invocación antes de estudiar"
+    },
+    {
+     "line": 3250,
+     "words": "NUESTIIO CíiEDa"
+    },
+    {
+     "line": 4251,
+     "words": "Bautismo y la Cena del SeÜor ó sea la Eucaristía"
+    },
+    {
+     "line": 5157,
+     "words": "Deberes de los Apostóles"
+    },
+    {
+     "line": 6434,
+     "words": "Oración en la agonía."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The book requires that nobody be given orders without proving he knows at least this catechism, among other church books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5065,
+     "words": "cibir i ordenes quien no haya probado saber"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The stated aims of the church include restoring worship of the one God, freeing consciences from error, and forming a dignified Filipino clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6394,
+     "words": "FjNES DE LA Iglesia Filipina."
+    },
+    {
+     "line": 6405,
+     "words": "Libertar las conciencias de todo error"
+    },
+    {
+     "line": 6408,
+     "words": "formar y dignificar un"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The catechism says that where the Bible opposes a truth proven by modern science, the church follows science and allows no limit on free research.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3557,
+     "words": "encontramos algo que se"
+    },
+    {
+     "line": 3561,
+     "words": "sideración á las afirmaciones de la Biblia"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The prologue is sharply hostile to the Papacy, calling it the great enemy of all humanity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1250,
+     "words": "emigo de toda la Humanidad es el Papado"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The church says it changes beliefs as science advances, admits no dogma, and does not make its teaching binding. Its clergy, however, may not preach against the official teaching without the Supreme Council's approval.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3287,
+     "words": "Porqué cambiáis á veces de creencias"
+    },
+    {
+     "line": 3296,
+     "words": "ni más revelación que la Naturaleza. Enseñamos"
+    },
+    {
+     "line": 3308,
+     "words": "queda prohibido, que un .Apóstol"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The catechism says it supports all its teachings with Bible citations; the prologue names Darwin, Haeckel and Herschel among the authorities the church recognises.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3554,
+     "words": "tamos todo lo bueno que contiene; ya veis como"
+    },
+    {
+     "line": 1186,
+     "words": "Padres, sino á Darwin, á Haeckel, á Herschel"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The catechism refers readers to the church's own Filipino Gospel and Filipino Bible for fuller proofs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2575,
+     "words": "nas. En nuestra Biblia Filipina, se refutan"
+    },
+    {
+     "line": 2711,
+     "words": "Filipino se ven las pruebas bíblicas."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Some material is older than 1912: the committee rules printed here carry a Manila date of 7 August 1903.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6101,
+     "words": "Manila, 7 de Agosto de 1903."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "It teaches one God, calls the Trinity imaginary and unbiblical, and denies hell, demons, limbo and original sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4322,
+     "words": "los Hechos y Epístolas de los apóstoles. Esa Trinidad"
+    },
+    {
+     "line": 2751,
+     "words": "escritor de los profetas, no hay tal pecado original"
+    },
+    {
+     "line": 2713,
+     "words": "¿Hay demonios? — Nó, señor"
+    },
+    {
+     "line": 2708,
+     "words": "y es exó"
+    },
+    {
+     "line": 3252,
+     "words": "Creo en un solo Dios"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The book is written in Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3287,
+     "words": "Porqué cambiáis á veces de creencias"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The held file is an uncorrected OCR with a damaged title page; the book itself closes with an omitted note and a list of main errata.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 6552,
+     "words": "al final del párrafo que dice"
+    },
+    {
+     "line": 6559,
+     "words": "ERRATAS PRINCIPALES"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "title page and index, lines 13-330, and end of book, lines 6540-6588"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page, lines 13-60, and file header, lines 1-10"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "No hell, demons, limbo, purgatory or original sin",
+   "ref": "El Infierno y los demonios to El Purgatorio",
+   "lines": [
+    2682,
+    2779
+   ],
+   "anchor": {
+    "line": 2751,
+    "words": "escritor de los profetas, no hay tal pecado original,"
+   },
+   "speaker": "The catechism, answering its own questions",
+   "questions": [
+    "C3.S1",
+    "C3.S7",
+    "C4.S2",
+    "C13.S1",
+    "C3.S5"
+   ],
+   "establishes": "Rejects eternal fire, demons, inherited guilt, the infants' limbo and purgatory, arguing from Scripture and from God as a merciful Father.",
+   "limit": "The official teaching as this 1912 book states it; its historical claims about origins are its own arguments."
+  },
+  {
+   "id": "p2",
+   "label": "Religion and science, and tolerance of other religions",
+   "ref": "La Religión y la Ciencia",
+   "lines": [
+    3034,
+    3071
+   ],
+   "anchor": {
+    "line": 3059,
+    "words": "iProcede la intolerancia religiosa?"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C11.S5",
+    "C11.S8",
+    "C15.S2"
+   ],
+   "establishes": "Holds that religion and science agree, and that all religions are good in seeking the universal Father, apart from deceit; none may claim sole truth.",
+   "limit": "A statement of principle; it sits beside sharp attacks on Rome elsewhere in the book."
+  },
+  {
+   "id": "p3",
+   "label": "The church's creed and why its beliefs change",
+   "ref": "Nuestro Credo",
+   "lines": [
+    3250,
+    3310
+   ],
+   "anchor": {
+    "line": 3250,
+    "words": "NUESTIIO CíiEDa"
+   },
+   "speaker": "The catechism, in the church's own first person",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Confesses one intelligent, eternal Force and caring Father who rewards and punishes in this life; then says beliefs change with science and are not compulsory.",
+   "limit": "The creed of this catechism at this date. The freedom has a limit: clergy may not preach against official teaching before the Supreme Council approves."
+  },
+  {
+   "id": "p4",
+   "label": "How the church reads the Bible",
+   "ref": "La Biblia",
+   "lines": [
+    3343,
+    3564
+   ],
+   "anchor": {
+    "line": 3540,
+    "words": "Cómo considera V. la Biblia?"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C5.S3a",
+    "C5.S3c",
+    "C5.S1d",
+    "C5.S3d"
+   ],
+   "establishes": "Calls the Bible a valuable historical book with holy teaching and scientific errors; disputes Moses' authorship; accepts what is good and follows science where they clash.",
+   "limit": "A rationalist position of one church; its dates and reconstructions of Israel's history are its own claims."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism, confirmation and confession to God",
+   "ref": "Los Sacramentos",
+   "lines": [
+    4234,
+    4455
+   ],
+   "anchor": {
+    "line": 4260,
+    "words": "Bautismo ¿Cuál es el l>autismo?"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C7.S5"
+   ],
+   "establishes": "Keeps seven sacraments stripped of superstition; baptism signifies entry and new life, not washing inherited guilt, in Jesus's name; sins are confessed to God, though a sincere priest's pardon is accepted.",
+   "limit": "Its readings of Scripture and history of auricular confession are argued, not shown."
+  },
+  {
+   "id": "p6",
+   "label": "The Eucharist as a shared meal, not a sacrifice",
+   "ref": "Eucaristía",
+   "lines": [
+    4696,
+    4809
+   ],
+   "anchor": {
+    "line": 4722,
+    "words": "Cómo fué instituida la Eucaristía?"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C7.S2",
+    "C1.S3"
+   ],
+   "establishes": "Calls the bread and wine symbols of brotherhood, rejects real change into body and blood, denies that Jesus' death saves by paying for sins, and explains keeping a Mass-like form.",
+   "limit": "Official teaching; it does not show how congregations actually celebrated."
+  },
+  {
+   "id": "p7",
+   "label": "Presbyters consecrating bishops, and deaconesses",
+   "ref": "Orden",
+   "lines": [
+    4867,
+    5156
+   ],
+   "anchor": {
+    "line": 4984,
+    "words": "Son válidas las consagraciones de los primeros Obis"
+   },
+   "speaker": "The catechism",
+   "questions": [
+    "C6.S4",
+    "C6.S1",
+    "C8.S2",
+    "C6.S6"
+   ],
+   "establishes": "Defends the first bishops' consecration by presbyters, cites early church texts for bishops elected by the people, and says the church has established deaconesses, listing their duties.",
+   "limit": "The church's own defence of its orders; an outside judge of validity is not heard here."
+  },
+  {
+   "id": "p8",
+   "label": "Church government by and for the people",
+   "ref": "El Gobierno de la Iglesia Filipina",
+   "lines": [
+    6113,
+    6334
+   ],
+   "anchor": {
+    "line": 6154,
+    "words": "Del pueblo fiel."
+   },
+   "speaker": "The catechism, citing the constitutional rules",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "Says power passes from God to the people, who entrust it to elected officers; the faithful are to be consulted on lay matters and may be ordained.",
+   "limit": "A constitutional ideal. The same section keeps the priest as sole administrator, with committees only inspecting when the prelate asks."
+  }
+ ]
+}

@@ -1,0 +1,464 @@
+{
+ "schema_version": 1,
+ "work_key": "niemeyer-collectio-confessionum-lat-niemeyer1840/confessio-fidei-gallicana-1559",
+ "file": "niemeyer_collectio-confessionum-lat_niemeyer1840.txt",
+ "title": "The French (Gallican) Confession of Faith, 1559, in French and Latin",
+ "row_ids": [
+  "niemeyer_collectio-confessionum-lat_niemeyer1840--confessio-fidei-gallicana-1559"
+ ],
+ "work_lines": [
+  21122,
+  22865
+ ],
+ "in_brief": "The French Reformed churches' confession of faith, printed by Niemeyer in French with a petition to the King, then in Latin with a preface to fellow ministers. Its forty articles run from the one God to obedience owed to magistrates. Later editors differ on Calvin's share in it. The scan is often badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The French heading calls the confession the work, by common agreement, of French people who wish to live by the purity of the gospel of Jesus Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21308,
+     "words": "PinTB    DXX COMMUN    ACCORD   PAR   I.E8   FR*NCOIS"
+    },
+    {
+     "line": 21310,
+     "words": "VIOKE  SbLON  LA  PURGIE  DE  I/KUAAGILE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Niemeyer says Chandieu, a minister at Paris, persuaded that church to call a meeting, where delegates of nearly all the Reformed churches then in France set the confession in writing.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2355,
+     "words": "Ckandleu  enim  minister  reformataei  quae  Parisiis"
+    },
+    {
+     "line": 2362,
+     "words": "Legati  omnium  fere  reform»^"
+    },
+    {
+     "line": 2364,
+     "words": "Parisiorum  anno  1559.  coifTenerunt  literisque  fidei"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A French note that Niemeyer quotes says the confession was settled at the first national synod at Paris in 1559; the scan damages the month.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2374,
+     "words": "Ceste Confession de fogr des Eglises Reformees da Royanme"
+    },
+    {
+     "line": 2375,
+     "words": "premier Synod« National tena h Faris"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The volume prints a petition to the King before the French confession; the Latin heading says the confession was presented to the Royal Majesty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21142,
+     "words": "LKS VRAirCQIS QUI DESIRENT"
+    },
+    {
+     "line": 22249,
+     "words": "BDITA  ET  REGUK  MAIESTAXr  KXHIBITA"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Niemeyer says the confession was meant for Francis II, was handed to Charles IX in 1561, and was solemnly confirmed at La Rochelle in 1571.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2365,
+     "words": "consignamnt|  Frandsco  IL  tradendam."
+    },
+    {
+     "line": 2366,
+     "words": "Carolo  IX.,  qui  Franciscum  secutus  est,  anno  1561.  tradita"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The petition says the petitioners had suffered harsh executions for wishing to follow the gospel, and asks the King to examine their confession of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21151,
+     "words": "rigiear  d«s  ^necDlioat  qiie  BOBL^vons  eadarces"
+    },
+    {
+     "line": 21162,
+     "words": "Boas  voas  SDpplioDS  treshmUeaical  de  veir  et"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a confession of faith in forty numbered articles, running from the one God to obedience owed to magistrates, with Bible references noted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21314,
+     "words": "jirticle   I."
+    },
+    {
+     "line": 22107,
+     "words": "Arliclo   XL."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The volume gives the confession in French and then in Latin. Niemeyer says the Latin translation first appeared at Geneva; its title gives 1566.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2425,
+     "words": "Latina  hitioa  coniessionis  interpretatio  prodiit  demum"
+    },
+    {
+     "line": 2429,
+     "words": "An^o  Domini  MDLXYI."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Niemeyer's 1840 collection takes the French text from an edition published at Montpellier; the lines that follow, on how he treated it, are damaged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2434,
+     "words": "Eqoidem  gallicum  ex  editione,  quae  Monte-PessaL"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It speaks for French Reformed churches against the Roman church: it condemns the Papacy's assemblies because, it says, God's pure truth is banished from them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22710,
+     "words": "pislicos igitur coaveotus damnamus, quod pura Dei verila;"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The Latin preface says these churches openly agree with the English, Scottish, Swiss, Rhaetian and Genevan churches, yet do not count themselves cut off from the other churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22220,
+     "words": "Ilaque  ctsi  nos  hac  in  doclriaiie  parte"
+    },
+    {
+     "line": 22221,
+     "words": "cnm  Anglicis,  Scolicis,  Ilclveiicis  cl  Rheticis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The confession rejects old heresies about Christ and names the ideas of Servetus, which it calls devilish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22540,
+     "words": "diabolieas  Serveli  imaginntiones,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The Latin preface, from ministers in France to fellow ministers, says slanders moved them to publish it in Latin, so others would know the French churches agreed in the gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22147,
+     "words": "ptttribtts  ae  symmistia"
+    },
+    {
+     "line": 22160,
+     "words": "lui  ut  nos  subinde  novis  calumniis  oneralus"
+    },
+    {
+     "line": 22162,
+     "words": "Laliue  conversaui  iii  publicum  edere"
+    },
+    {
+     "line": 22164,
+     "words": "Gallicas  videlicet  Ccclesias"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is badly garbled in places, in French and Latin alike; the file's own header says to check every wording against the page image.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "check every wording against the page image"
+    },
+    {
+     "line": 21149,
+     "words": "Bin*  BMS  rtaioBs  gneta  i  Diea"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Later editors differ on who drafted it. Schaff names Calvin and Chandieu; Kidd says it was Chandieu's work, not Calvin's; Müller says the synod took Calvin's draft with small changes.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "schaff_gallican-confession-fra-eng_1877.txt",
+     "line": 14,
+     "words": "This  Confession  was  prepared  by  Calvin  and  his"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 36342,
+     "words": "not  Calvin's  but  the  work  of  his"
+    },
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 1771,
+     "words": "Vorlage   wurde   mit    geringen    redaktionellen"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Confession also circulated in a shorter French form of thirty-five articles. Müller says the La Rochelle synod of 1571 declared the forty-article Paris text the authentic one.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "schaff_gallican-confession-fra-eng_1877.txt",
+     "line": 26,
+     "words": "The  shorter  French  recension,  which  has  only  thirty-five"
+    },
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 1796,
+     "words": "beschlossenen   Text   für   authentisch"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Petition to the King with the French confession",
+   "ref": "Letter 'au Roy' before the confession",
+   "lines": [
+    21142,
+    21303
+   ],
+   "anchor": {
+    "line": 21151,
+    "words": "rigiear  d«s  ^necDlioat  qiie  BOBL^vons  eadarces"
+   },
+   "speaker": "French petitioners who present the confession, addressing the King",
+   "questions": [
+    "C9.S1",
+    "C9.S3"
+   ],
+   "establishes": "The petitioners describe executions, deny heresy and rebellion, ask to have their faith judged by God's word and to meet, and pray for the King.",
+   "limit": "A plea to a ruler from the persecuted side, shaped to win a hearing. Its account of persecution is theirs. The scan is heavily damaged."
+  },
+  {
+   "id": "p2",
+   "label": "Scripture, its books and the three creeds",
+   "ref": "Articles II-V, French",
+   "lines": [
+    21330,
+    21406
+   ],
+   "anchor": {
+    "line": 21370,
+    "words": "Irescerlaiae   dc    nastre  Foy"
+   },
+   "speaker": "The French churches, confessing as 'we'",
+   "questions": [
+    "C5.S1",
+    "C5.S1a",
+    "C5.S1d"
+   ],
+   "establishes": "Lists the canonical books, rests them on the Spirit's inner witness more than church consent, bars adding to them, and accepts three creeds as agreeing with Scripture.",
+   "limit": "A formal statement of belief, not a record of how members read. The scan garbles many words and some book names."
+  },
+  {
+   "id": "p3",
+   "label": "Fallen will, original sin and election",
+   "ref": "Articles IX-XII, French",
+   "lines": [
+    21500,
+    21605
+   ],
+   "anchor": {
+    "line": 21566,
+    "words": "Nm*  cro^Di  qae  de  ee((e  corniplioo"
+   },
+   "speaker": "The French churches, confessing as 'we'",
+   "questions": [
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "Holds that original sin is enough to condemn all, even children in the womb, and that God chooses some by an eternal counsel, not for their works, and leaves others under condemnation.",
+   "limit": "One church body's official doctrine, stated with Bible references rather than argued through. The scan is damaged."
+  },
+  {
+   "id": "p4",
+   "label": "Justification by faith, and good works",
+   "ref": "Articles XVIII-XXIII, French",
+   "lines": [
+    21707,
+    21834
+   ],
+   "anchor": {
+    "line": 21775,
+    "words": "11   croyoDS  qne   nous    tommca    illuroinez"
+   },
+   "speaker": "The French churches, confessing as 'we'",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "Puts righteousness in forgiveness through Christ, received by faith alone; faith is God's gift, lasts to the end in the elect, and brings good works that do not justify.",
+   "limit": "Doctrinal statement, not pastoral counsel to a doubting person. Article XXIII turns to the Law and the Prophets. Damaged scan."
+  },
+  {
+   "id": "p5",
+   "label": "Saints, purgatory, vows and indulgences rejected",
+   "ref": "Article XXIV, French",
+   "lines": [
+    21835,
+    21875
+   ],
+   "anchor": {
+    "line": 21846,
+    "words": "tenoDS  le  Por^loire  pour  one  illasion"
+   },
+   "speaker": "The French churches, confessing as 'we'",
+   "questions": [
+    "C3.S5",
+    "C4.S7",
+    "C7.S5",
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "Rejects the intercession of dead saints, purgatory, monastic vows, pilgrimages, bans on marriage and foods, the ceremonial keeping of days, private confession, indulgences and similar means of earning grace.",
+   "limit": "A polemical rejection from one side. It is not a fair account of what Catholics themselves taught about these things."
+  },
+  {
+   "id": "p6",
+   "label": "The church, its marks, ministers and discipline",
+   "ref": "Articles XXV-XXXIII, French",
+   "lines": [
+    21876,
+    22014
+   ],
+   "anchor": {
+    "line": 21954,
+    "words": "st  de  la  TrayeEglise,  noas  croyoDi"
+   },
+   "speaker": "The French churches, confessing as 'we'",
+   "questions": [
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "Defines the true church by God's word, condemns papal assemblies while keeping their baptism valid, and orders pastors, overseers and deacons, with equal pastors and elected office.",
+   "limit": "Shows the order these churches professed, not how each congregation worked. It allows for extraordinary calling when the church had collapsed."
+  },
+  {
+   "id": "p7",
+   "label": "Baptism and the Lord's Supper",
+   "ref": "Articles XXXIV-XXXVIII, French",
+   "lines": [
+    22015,
+    22091
+   ],
+   "anchor": {
+    "line": 22047,
+    "words": "qne  la  sainte  C^ne  (qui  est  le  second"
+   },
+   "speaker": "The French churches, confessing as 'we'",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Two sacraments; infants of believers are to be baptised; in the Supper Christ truly feeds believers with his body and blood, spiritually and through faith.",
+   "limit": "The Reformed view as these churches confessed it; it rejects those who refuse the outward signs. Lines are missing or damaged between the two articles on baptism and the Supper, so check the page image."
+  },
+  {
+   "id": "p8",
+   "label": "Magistrates and obedience",
+   "ref": "Articles XXXIX-XL, French",
+   "lines": [
+    22092,
+    22128
+   ],
+   "anchor": {
+    "line": 22109,
+    "words": "Nons  lcnons  doaques  qD*it  faut  obeir"
+   },
+   "speaker": "The French churches, confessing as 'we'",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "God gave rulers the sword, also against offences under the commandments' first table. Laws and taxes are owed even to unbelieving rulers, saving God's sovereignty. Rejecting authority or bringing in community of goods is condemned.",
+   "limit": "A statement of duty presented with a petition to a king. Its condition, that God's rule stays whole, is stated but not worked out here."
+  }
+ ]
+}

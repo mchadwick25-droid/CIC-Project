@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "hus-sebrane-spisy-ceske-v03-ces-erben1868/mistra-jana-husi-sebran-spisy-esk-vol-3-hus-s-shorter-czech",
+ "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt",
+ "title": "Jan Hus, Collected Czech Works, volume 3: the shorter writings (Erben, 1868)",
+ "row_ids": [
+  "hus_sebrane-spisy-ceske-v03-ces_erben1868--mistra-jana-husi-sebrane-spisy-ceske-vol-3-hus-s-shorter"
+ ],
+ "work_lines": [
+  79,
+  15110
+ ],
+ "in_brief": "Erben's 1868 Czech edition of Hus's shorter works: devotional tracts, a Song of Songs exposition, a catechism, polemic, letters and hymns. The editor accepts them as genuine except three he doubts, and closes with an account of the manuscripts. The held text is a scan with errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "This is volume three of Hus's collected Czech writings, prepared from the oldest known sources by Karel Jaromir Erben and published in Prague in 1868.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "z  NEJSTARŠÍCH  ZNÁMÝCH  PRAMENŮ"
+    },
+    {
+     "line": 85,
+     "words": "KAREL  JAROMÍR  ERBEN"
+    },
+    {
+     "line": 99,
+     "words": "NÁKLADKM  BEDŘICHA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "In his closing essay on the manuscripts and prints, Erben accepted every piece in the collection as genuine work of Hus except three, on old testimony or on content and character.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13657,
+     "words": "Spiších  českých  M.  Jana"
+    },
+    {
+     "line": 14839,
+     "words": "tři,  ježto  níže"
+    },
+    {
+     "line": 14841,
+     "words": "za   pravé  a  nepodezřelé  práce"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Erben doubts whether the tract On Faith, two sermons on Antichrist and an admonition to clergy are Hus's as they stand, or were later reworked.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14941,
+     "words": "Za  spisy  pochybné."
+    },
+    {
+     "line": 14951,
+     "words": "Napomenutí  kněžstvu"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Erben warns that a 1563 Nuremberg collection carried many other people's writings, deliberately foisted on Hus, perhaps without the publisher's knowledge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13772,
+     "words": "mnoho  věcí  cizích"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Erben says Hus's works were copied in his lifetime and most eagerly from the 1430s to 1500; after the White Mountain battle much was destroyed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13682,
+     "words": "nejvíce  přepisů"
+    },
+    {
+     "line": 13776,
+     "words": "Po  bitvě  Bělohorské"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Erben judges Hus's earlier writings unobjectionable to Catholics, some being translations or adaptations of works by holy fathers; in none of these earlier ones does Hus name himself as author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13664,
+     "words": "jsou  toliko  překlady  nebo"
+    },
+    {
+     "line": 13665,
+     "words": "Při  čemž  pozoru  hodné  jest"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Erben offers an approximate order, listing undatable pieces such as the Song exposition first, then works of 1412-1414 and thirteen letters of August 1414 to July 1415.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14849,
+     "words": "v  seznamu  následujícím  jakýs  takýs  přehled"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The works are printed in older Czech; the contents list marks the sermons on Antichrist and the admonition to clergy as translated from Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "Kázaní  dvoje  o  Antikristu"
+    },
+    {
+     "line": 156,
+     "words": "Napomenutí  kněžstvu  (z  latiny)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The volume gathers unlike kinds of writing: scriptural exposition, devotional and moral tracts, a catechism, polemic, hymns, a prayer, letters and sermons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "Knížky  proti  knězi  kuchmistrovi"
+    },
+    {
+     "line": 136,
+     "words": "Jádro  učenie  křestanského"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The pieces address different readers: the Daughter speaks to a woman who has vowed virginity; letters go to convent virgins, the people of Pilsen and those who heard him preach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4810,
+     "words": "jenž  si  jemu  panenstvie  zaslíbila"
+    },
+    {
+     "line": 11714,
+     "words": "Pannám  jistého  kláštera."
+    },
+    {
+     "line": 11768,
+     "words": "Plzeňským  1.  1413"
+    },
+    {
+     "line": 12066,
+     "words": "všem  věrným  a  milým"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "In On Six Errors, Hus says he set writings of the saints on a wall at Bethlehem because six errors could mislead many, so that people would guard against them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9275,
+     "words": "položil  sem  písmo  svatých  v  Betlémě  na  stěně"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Erben speaks up for Hus. He says any unprejudiced reader must admit Hus wished only to correct the moral corruption of his age. That is an 1868 editor's judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14871,
+     "words": "vyznati  musí  každý"
+    },
+    {
+     "line": 14872,
+     "words": "Hus  nechtěl  býti  než  opravcem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan garbles letters and accents, especially in headings and notes; check any Czech wording against the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "Zrcadlo  liřiešuíka  menší"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "A list from the first half of the sixteenth century, which Erben cites, says Hus translated the larger Mirror of a Sinful Man from Saint Augustine and enlarged it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13690,
+     "words": "polovici  věku  XVI  zaznamenal"
+    },
+    {
+     "line": 13719,
+     "words": "Augustina  přeložil  a"
+    },
+    {
+     "line": 13856,
+     "words": "že  jej  Hus  dle  sv.  Augustina"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Erben rejects two letters in the 1563 print that have Hus defend giving laypeople the cup, saying Hus's many last letters never mention the matter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14655,
+     "words": "Dva  podvržené  listy"
+    },
+    {
+     "line": 14675,
+     "words": "jich  ani  slovíčkem  o  věci  té"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Erben says Hus's clash with Prague canons and priests, which drove him from the city, passed into his later writings; these show growing agitation and bitterness, and usually give their completion date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13669,
+     "words": "sepřel  se  Hus  s  kanovníky"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "contents list, the passages read and the editor's essay (lines 105-160, 13655-13830, 14830-14960) for what prompted most individual pieces"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ and the Church read in the Song of Songs",
+   "ref": "Exposition of the Song of Songs, preface and opening verse",
+   "lines": [
+    161,
+    514
+   ],
+   "anchor": {
+    "line": 468,
+    "words": "Kapitola  prvá."
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C5.S2b",
+    "C5.S2c"
+   ],
+   "establishes": "Hus reads sacred history as Christ's wooing of a bride and gives the first verse several senses, Solomon as Christ and Pharaoh's daughter as the church.",
+   "limit": "One devotional exposition, covering only its preface and first verse. Erben thinks it was worked up more or less independently from some Latin writing."
+  },
+  {
+   "id": "p2",
+   "label": "Know yourself: the soul as image of the Trinity",
+   "ref": "The Daughter, introduction and chapter 1",
+   "lines": [
+    4798,
+    4934
+   ],
+   "anchor": {
+    "line": 4810,
+    "words": "jenž  si  jemu  panenstvie  zaslíbila"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Counsel to a vowed woman: self-knowledge leads to God; memory, reason and will in one soul picture the three persons of one God.",
+   "limit": "A devotional analogy for one reader, not a full account of the Trinity."
+  },
+  {
+   "id": "p3",
+   "label": "What the church is, and what repentance consists of",
+   "ref": "Core of Christian Teaching (catechism)",
+   "lines": [
+    11060,
+    11222
+   ],
+   "anchor": {
+    "line": 11102,
+    "words": "Cierkev  svatá  obecná  jest  sbor  všech  vyvolených"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S4",
+    "C7.S5",
+    "C3.S5"
+   ],
+   "establishes": "The church is all those chosen to salvation, with Christ its head, and includes the blessed waiting in purgatory; repentance is sorrow, confession to God and a priest when available, and satisfaction.",
+   "limit": "A short summary in brief statements. Erben cites manuscripts dated 26 June 1414; calling it Hus's catechism for schoolboys is Šembera's surmise, which Erben accepts."
+  },
+  {
+   "id": "p4",
+   "label": "Marriage honoured, virginity ranked higher",
+   "ref": "On Marriage, opening",
+   "lines": [
+    8649,
+    8829
+   ],
+   "anchor": {
+    "line": 8665,
+    "words": "a  čistota  panenská  jest  lepšie"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C8.S5",
+    "C8.S4"
+   ],
+   "establishes": "Marriage is a high estate founded by God yet full of risk; chastity and virginity are better; Hus defines it as one man with one woman, inseparably.",
+   "limit": "Hus's teaching, argued from Paul and the fathers, not evidence of how Bohemians married. Erben knew one untitled manuscript; an old list names it as Hus's."
+  },
+  {
+   "id": "p5",
+   "label": "Letter to the virgins of a convent",
+   "ref": "Letters, no. 1",
+   "lines": [
+    11710,
+    11765
+   ],
+   "anchor": {
+    "line": 11714,
+    "words": "Pannám  jistého  kláštera."
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Hus urges vowed women to keep their virginity for Christ, lists the troubles of marriage, and sends them a hymn.",
+   "limit": "Pastoral exhortation from a man to women; their own view is not heard."
+  },
+  {
+   "id": "p6",
+   "label": "Priests do not create the body of Christ",
+   "ref": "On Six Errors, chapter 1",
+   "lines": [
+    9271,
+    9367
+   ],
+   "anchor": {
+    "line": 9285,
+    "words": "oni  kolikokrát  chtie,  tělo  božie  stvořie"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Hus rejects priests' boast to create God's body; Christ, speaking through the priest, makes bread his body and wine his blood.",
+   "limit": "A polemic against a claim about priestly dignity, as Hus reports it; the priests are heard only through him."
+  },
+  {
+   "id": "p7",
+   "label": "Farewell to his hearers on the way to Constance",
+   "ref": "Letters, after 28 September 1414",
+   "lines": [
+    12063,
+    12128
+   ],
+   "anchor": {
+    "line": 12083,
+    "words": "na  cestu  bez  klejtu"
+   },
+   "speaker": "Jan Hus",
+   "questions": [],
+   "establishes": "Hus says he sets out without safe-conduct among enemies, asks for prayer to stand firm, and says they may not see him in Prague again before he dies.",
+   "limit": "Hus's own expectation at departure. One numeral of the year in the dating line is bracketed in the print."
+  },
+  {
+   "id": "p8",
+   "label": "Answer to a man who called him worse than a devil",
+   "ref": "Against the Priest Kitchen-Master, opening",
+   "lines": [
+    10472,
+    10658
+   ],
+   "anchor": {
+    "line": 10558,
+    "words": "Kacieř  jest  ten"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Answering a man who cites the pope's curse against him, Hus defends preaching wherever he is driven and defines a heretic as one who holds stubbornly to error against Scripture.",
+   "limit": "One side of a quarrel; the opponent, a priest turned kitchen-master, is heard only through Hus. The printed closing note says 1406, which Erben corrects to 1414."
+  }
+ ]
+}

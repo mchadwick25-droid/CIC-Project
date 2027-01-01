@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-29-1431/council-of-basel-acts-and-appendices-mansi-29",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-29-1431-1434-lat_welter-facsimile1904.txt",
+ "title": "The acts of the Council of Basel, with appendices (Mansi, volume 29)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-29-1431-1434-lat_welter-facsimile1904--council-of-basel-acts-and-appendices-mansi-29"
+ ],
+ "work_lines": [
+  1146,
+  135488
+ ],
+ "in_brief": "Latin acts of the Council of Basel with letters and documents in appendices. They include claims of authority over the pope, his deposition, and a decree against clergy who keep concubines. The edition calls the council partly rejected. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds the Basel council's opening record, sessions and decrees, followed by appendices of letters, statements and other documents about the council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1160,
+     "words": "INCHOATIO CONCILII BASILEENSIS"
+    },
+    {
+     "line": 1262,
+     "words": "DECRETA ET ACTA CONCILII"
+    },
+    {
+     "line": 40515,
+     "words": "VARIARUM RERUM, EPISTOLARUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page says 1431 to 1434, but the heading of the acts says the council ended in 1442, and later decrees dated 1437 and 1439 are printed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "ufque ad annum MCCCCXXXIV"
+    },
+    {
+     "line": 1157,
+     "words": "abfolutum anno MCCCCXLII"
+    },
+    {
+     "line": 17860,
+     "words": "trigefimofeptimo"
+    },
+    {
+     "line": 20540,
+     "words": "gentefimo trigefimo nono"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is Welter's 1904 facsimile of Zatta's Venice printing. The held file is uncorrected scan text with columns often mixed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Welter, a facsimile by Carl Reinecke"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Decrees speak in the name of the council. The appendices bring in other voices, such as the French clergy's advice and the Bohemians' articles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3178,
+     "words": "Sacrofancta Generalis Synodus Bafileenjs"
+    },
+    {
+     "line": 40535,
+     "words": "Gallia pro fynodo Bafileenfi factis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "A heading says the decrees are taken from authentic copies sealed with the council's lead seal, quoting an earlier editor, Peter Crabbe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1266,
+     "words": "Defumpia ex authenticis exemplaribus plumbo"
+    },
+    {
+     "line": 1289,
+     "words": "ejufdem facrofan&i Concilii firmatis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The edition's heading calls the council partly rejected, namely in what it decreed on council authority and on deposing Pope Eugene IV.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1152,
+     "words": "Sub Eugenio IY. celebratum"
+    },
+    {
+     "line": 1155,
+     "words": "depofitione Eugenii"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "A broken marginal note beside the authority decrees cites Turrecremata, speaks of a council straying into error, says Leo X rightly called this a conventicle, and calls the declaration erroneous.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3326,
+     "words": "ra deviare, &"
+    },
+    {
+     "line": 3330,
+     "words": "merifo a Leone X"
+    },
+    {
+     "line": 3338,
+     "words": "patur. Erro-que ftatus vel dignitatis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The acts say Julian, the papal legate, was occupied with rooting out the Hussite heresy in Bohemia and sent two deputies to open the council at Basel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1170,
+     "words": "neralis Ordinis predicatorum , delegati ad pre"
+    },
+    {
+     "line": 1236,
+     "words": "intra Bohemicam & circa fines ejus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Basel repeats decrees of Constance, including its statement that a general council holds power from Christ, and builds its own claim on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3281,
+     "words": "ipfa eadem Synodus duas de"
+    },
+    {
+     "line": 3306,
+     "words": "Et primo declarat , quod ipfa Synodus in Spi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The decree on Jews and converts renews the Council of Vienne's rule that Hebrew, Arabic, Greek and Chaldean be taught at certain universities.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11610,
+     "words": "precipimus conftitutionem editam in Conci"
+    },
+    {
+     "line": 11613,
+     "words": "Arabicam, Grecam, & Chaldwam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The decree against concubinary clergy was to be published in synods and chapters, and it warns lay people too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11890,
+     "words": "fancta Synodus, ut etiam in predictis Synodis"
+    },
+    {
+     "line": 11902,
+     "words": "nes laicos tam uxoratos quam folutos"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The decrees are in Latin. The volume also prints letters sent from Constantinople in Latin, dated there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11568,
+     "words": "Datum in urbe Conftantinopoli"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The second session states its aims: rooting out heresy, reforming the church in head and members, and making peace among Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3188,
+     "words": "pro herefum atque errorum extir"
+    },
+    {
+     "line": 3189,
+     "words": "morum in capite & in membris"
+    },
+    {
+     "line": 3193,
+     "words": "pacificatione, in Spiritu"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "In June 1439 the council pronounced Eugene IV rebellious, schismatic and a persistent heretic, and deposed him from the papacy. This is its own sentence in its conflict with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20183,
+     "words": "nium Papam IV. fuiffle"
+    },
+    {
+     "line": 20210,
+     "words": "ipfum ab eifdem amovet, deponit, privat"
+    },
+    {
+     "line": 20272,
+     "words": "feptimo Kalendas Julii, anno a Nativitate"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title leaves and opening of the acts, lines 120-1300; Basel is named in the acts, and no other seat was traced through the whole volume"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Basel claims a council's power, even over a pope",
+   "ref": "Session II, decrees",
+   "lines": [
+    3175,
+    3401
+   ],
+   "anchor": {
+    "line": 3306,
+    "words": "Et primo declarat , quod ipfa Synodus in Spi"
+   },
+   "speaker": "The council of Basel",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Basel repeats Constance: a lawful general council holds power from Christ, and even a pope must obey it in faith, schism and reform; it cannot be dissolved without consent.",
+   "limit": "The council's own claim, aimed even at anyone of papal rank. The edition's heading marks what it decreed on council authority as rejected."
+  },
+  {
+   "id": "p2",
+   "label": "Rules for preaching to Jews and for converts",
+   "ref": "Session XIX, decree on Jews and neophytes",
+   "lines": [
+    11523,
+    11859
+   ],
+   "anchor": {
+    "line": 11544,
+    "words": "ut omnes dicecefani quofdam"
+   },
+   "speaker": "The council of Basel",
+   "questions": [
+    "C11.S1",
+    "C11.S6"
+   ],
+   "establishes": "Jews are to be made to hear preaching and are barred from many dealings with Christians; converts keep their property and are to be helped, kept from Jewish rites and encouraged to marry born Christians.",
+   "limit": "Coercive church law of 1434 as the council ordered it, not how it was carried out. A letter from Constantinople is interleaved in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "Clergy who keep concubines",
+   "ref": "Session XX, decree on concubinaries",
+   "lines": [
+    11800,
+    11933
+   ],
+   "anchor": {
+    "line": 11889,
+    "words": "quz fequuntur in hac verba: Quicumque cle"
+   },
+   "speaker": "The council of Basel",
+   "questions": [
+    "C6.S6",
+    "C6.S8"
+   ],
+   "establishes": "Public keepers of concubines lose income for three months, then their benefices if they persist; fees taken to tolerate them are condemned; laity are warned to leave concubinage too.",
+   "limit": "A reforming law. It shows the abuse was recognised, not how widespread it was. The scan prints the decree's parts out of order."
+  },
+  {
+   "id": "p4",
+   "label": "How the daily office and Mass are to be kept",
+   "ref": "Session XXI, on worship",
+   "lines": [
+    12197,
+    12470
+   ],
+   "anchor": {
+    "line": 12204,
+    "words": "Si quis principem faculi rogaturus"
+   },
+   "speaker": "The council of Basel",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Sing the hours distinctly and unhurried, no chatting or wandering, stand at the Gloria Patri, sing the whole Creed, and ban mock bishops, masks, dances and markets in churches.",
+   "limit": "Rules mainly for cathedral and collegiate clergy. They also show the practices the council wanted stopped."
+  },
+  {
+   "id": "p5",
+   "label": "Communion in one kind or two",
+   "ref": "Session XXX, decree on the Eucharist",
+   "lines": [
+    17776,
+    17862
+   ],
+   "anchor": {
+    "line": 17818,
+    "words": "Sive autem fub una fpecie"
+   },
+   "speaker": "The council of Basel",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Those receiving but not consecrating are not bound by the Lord's command to take both kinds; the church may decide how; Christ is whole under either; lay communion in bread stands as law.",
+   "limit": "The council's own ruling, dated 1437, on a disputed point. Columns are mixed; check wording on the page."
+  },
+  {
+   "id": "p6",
+   "label": "Mary conceived without original sin",
+   "ref": "Session XXXVI, on the Conception",
+   "lines": [
+    20331,
+    20541
+   ],
+   "anchor": {
+    "line": 20438,
+    "words": "tis; do&rinam illam diflerentem"
+   },
+   "speaker": "The council of Basel",
+   "questions": [],
+   "establishes": "After hearing both sides, the council declares that Mary was never actually under original sin, forbids teaching otherwise, and renews the feast of her Conception with an indulgence.",
+   "limit": "The council's own ruling of September 1439, on a question it calls difficult. The session printed just before is dated with the papal see vacant. Scan columns are mixed."
+  }
+ ]
+}

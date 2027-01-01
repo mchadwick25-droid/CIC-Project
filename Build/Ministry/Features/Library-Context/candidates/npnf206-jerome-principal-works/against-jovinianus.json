@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf206-jerome-principal-works/against-jovinianus",
+ "file": "npnf206_jerome-principal-works.xml",
+ "title": "Against Jovinianus",
+ "row_ids": [
+  "npnf206_jerome-principal-works--against-jovinianus"
+ ],
+ "work_lines": [
+  33870,
+  39843
+ ],
+ "in_brief": "Jerome's two-book attack, dated by the edition to 393, on Jovinian's teaching that virgins and married believers, if otherwise alike, have equal merit, that those baptised in full faith cannot be overthrown, that fasting is no better than thankful eating, and that heaven has one reward. Friends at Rome thought it praised virginity too far at marriage's expense.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome writes in the first person: brethren at Rome sent him Jovinian's treatises and asked him to reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33927,
+     "words": "Very few days have elapsed since the holy brethren of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The edition says Jerome answered in 393, after synods at Rome and Milan condemned Jovinian's book about 390; Migne's editor says 393 or late 392, rejecting Baronius's 390.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 33898,
+     "words": "answered them in the present"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 16096,
+     "words": "Anno 393, aut superiore ad exitum vergente"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The edition's table of Jerome's works says he wrote against Jovinian at Bethlehem.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1865,
+     "words": "against Jovinian, Bethlehem, 393; against Vigilantius,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editor says Pammachius, Jerome's friend, brought Jovinian's book to Siricius, bishop of Rome, and that it was condemned before Jerome received it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33894,
+     "words": "Pammachius, Jerome’s friend, brought"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a two-book refutation that sets out Jovinian's propositions and answers them from Scripture and from non-Christian history and writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34067,
+     "words": "What is baneful shall be discovered"
+    },
+    {
+     "line": 34095,
+     "words": "above and taking his propositions one by one will rely chiefly on the"
+    },
+    {
+     "line": 37295,
+     "words": "Aristotle and Plutarch and our Seneca have written"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Jerome asks virgins, the continent and the married to help him with prayers, and near the end addresses the city of Rome directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34127,
+     "words": "married, to assist my efforts with their prayers"
+    },
+    {
+     "line": 39825,
+     "words": "But I will now address myself to you, great Rome,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Jerome says the Church honours marriage but ranks virginity above it, and rejects those, such as Marcion, Tatian and the Manichees, who condemn marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34035,
+     "words": "but while we honour marriage we prefer"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "An editor's note warns that there is no reason to think Jerome knew Jovinian's way of life; his charges against it are inferences from the opinions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33933,
+     "words": "imputations against"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor says little is known of Jovinian beyond these two books, so his views are met here through Jerome's reports and quotations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33882,
+     "words": "Jovinianus, concerning whom we know little more than is"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Jerome says Pammachius withdrew some copies, in vain, for the books were already circulating; the editor's note to Letter 48 says friends withheld them, thinking marriage slighted. Jerome wrote that letter in defence.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10303,
+     "words": "have induced you to withdraw from circulation some copies of my work"
+    },
+    {
+     "line": 10304,
+     "words": "against Jovinian. Your diligence, however, has been of no avail, for"
+    },
+    {
+     "line": 9253,
+     "words": "had withheld from publication"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Fremantle says Jerome treats the anti-ascetic views with violence and contempt, to the point of scorning marriage, and sees no apparent grounds for his attacks on Jovinian's character.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1406,
+     "words": "His intemperateness, which threw contempt upon"
+    },
+    {
+     "line": 1388,
+     "words": "there are no apparent grounds for the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Jerome wrote it in Latin, we conclude: the edition's notes to this work quote Latin wording behind the English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 36069,
+     "words": "Sacerdotes: that"
+    },
+    {
+     "line": 36148,
+     "words": "Non vinolentum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Fremantle's preface says G. Lewis and W. G. Martley drafted the volume's translation and added most notes, and that he revised every part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "The first draught of the translation was prepared by my"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Jerome lists Jovinian's four points: baptised virgins, widows and wives, if otherwise alike, have equal merit; the devil cannot overthrow those baptised in full faith; thankful eating equals abstinence; all keeping baptism share one reward.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34070,
+     "words": "He says that"
+    },
+    {
+     "line": 34074,
+     "words": "He endeavours to show that"
+    },
+    {
+     "line": 34078,
+     "words": "His third point is"
+    },
+    {
+     "line": 34082,
+     "words": "The fourth and last is"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Jovinian's second point is worded differently in different places: the baptised cannot be \"overthrown\" (Book I) or \"tempted\" (Book II); in the editor's summary, one baptised with Spirit and water \"cannot sin\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34075,
+     "words": "assurance of faith have been born again in baptism, cannot be"
+    },
+    {
+     "line": 37462,
+     "words": "The second proposition of Jovinianus is that the"
+    },
+    {
+     "line": 33887,
+     "words": "A person baptized with the Spirit as well as with water"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Marriage honoured, virginity preferred, and Jovinian's four claims",
+   "ref": "Against Jovinianus I.3",
+   "lines": [
+    33992,
+    34084
+   ],
+   "anchor": {
+    "line": 34070,
+    "words": "He says that"
+   },
+   "speaker": "Jerome, then quoting Jovinian",
+   "questions": [
+    "C8.S5",
+    "C4.S4"
+   ],
+   "establishes": "Jerome ranks virginity above marriage as fruit above tree, then lists Jovinian's four claims: equal merit of virgins, widows and wives; the reborn cannot be overthrown; thankful eating equals abstinence; one reward.",
+   "limit": "Jerome's report of an opponent he is attacking. The four propositions are given in the wording Jerome chose."
+  },
+  {
+   "id": "p2",
+   "label": "Marital sex and prayer",
+   "ref": "Against Jovinianus I.7",
+   "lines": [
+    34273,
+    34391
+   ],
+   "anchor": {
+    "line": 34353,
+    "words": "for a season, that ye may give yourselves unto prayer"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Reading 1 Corinthians 7, Jerome argues that it is good not to touch a woman, that intercourse hinders prayer and receiving Christ's body, and that spouses should move toward abstinence.",
+   "limit": "One ascetic reading, argued hard. Friends at Rome thought the treatise went too far, so it should not be taken as the common church view."
+  },
+  {
+   "id": "p3",
+   "label": "Second and third marriages",
+   "ref": "Against Jovinianus I.14-15",
+   "lines": [
+    34941,
+    35052
+   ],
+   "anchor": {
+    "line": 35049,
+    "words": "I do not condemn second, nor third,"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Jerome says Paul allows remarriage to widows who cannot contain, ranks it below staying single, and says twice-married persons cannot join the clergy or the widows' roll.",
+   "limit": "His interpretation in controversy. The rules on clergy and widows are stated as he reads Paul, not as a record of every church."
+  },
+  {
+   "id": "p4",
+   "label": "Married bishops and priests, and how clergy are chosen",
+   "ref": "Against Jovinianus I.34",
+   "lines": [
+    36031,
+    36129
+   ],
+   "anchor": {
+    "line": 36082,
+    "words": "That married men are elected to the priesthood, I do not deny:"
+   },
+   "speaker": "Jerome, answering Jovinian",
+   "questions": [
+    "C6.S6",
+    "C6.S1"
+   ],
+   "establishes": "Jerome says priests must be free from intercourse so as to pray, grants that married men are ordained because virgins are too few, and blames bishops who promote relatives, the wealthy or flatterers.",
+   "limit": "A partisan's picture. The complaints about choosing clergy are his own observations, offered to explain why virgins are passed over."
+  },
+  {
+   "id": "p5",
+   "label": "Can the baptised sin and be tempted?",
+   "ref": "Against Jovinianus II.1-3",
+   "lines": [
+    37462,
+    37732
+   ],
+   "anchor": {
+    "line": 37547,
+    "words": "But that we may not utterly despair and"
+   },
+   "speaker": "Jerome, answering Jovinian",
+   "questions": [
+    "C4.S4",
+    "C3.S6",
+    "C4.S5"
+   ],
+   "establishes": "Jerome argues from 1 John that baptised believers can sin, with Christ as advocate. He answers Montanus and Novatus, who denied renewal by repentance, from Hebrews 6, and cites Christ calling churches to repent.",
+   "limit": "His answer to Jovinian's second claim, built on Scripture. It does not set out a system of penance."
+  },
+  {
+   "id": "p6",
+   "label": "Why fast if all food is God's creature?",
+   "ref": "Against Jovinianus II.16-17",
+   "lines": [
+    38624,
+    38754
+   ],
+   "anchor": {
+    "line": 38699,
+    "words": "choose, may be taken as food; but as we prefer virginity to marriage,"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Jerome says food is God's good creation and may be eaten, yet prefers fasting, reads Paul's words on eating as aimed at Judaising believers, and cites the Lord's fast.",
+   "limit": "A defence of ascetic preference. He is careful to separate it from heretics who condemn foods altogether."
+  },
+  {
+   "id": "p7",
+   "label": "Many mansions: different rewards in heaven",
+   "ref": "Against Jovinianus II.28",
+   "lines": [
+    39297,
+    39357
+   ],
+   "anchor": {
+    "line": 39325,
+    "words": "in heaven, many different mansions, destined for many different"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C3.S6",
+    "C4.S1"
+   ],
+   "establishes": "Jerome holds that the many mansions are heavenly ones of different rank, awarded according to works, and compares the ranks of Israel's priests and Levites, of angels, and of imperial officials.",
+   "limit": "Jerome's answer to Jovinian's one-reward claim. It shows his view of merit, not an agreed doctrine."
+  },
+  {
+   "id": "p8",
+   "label": "The Church does not condemn marriage but subordinates it",
+   "ref": "Against Jovinianus I.40",
+   "lines": [
+    36638,
+    36664
+   ],
+   "anchor": {
+    "line": 36658,
+    "words": "Church does not condemn marriage, but makes it subordinate; nor does"
+   },
+   "speaker": "Jerome",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Jerome says Christ went to a marriage once to teach single marriage, and that the Church does not condemn or reject marriage but places it below virginity and regulates it.",
+   "limit": "A summary of his own position after much sharp language about marriage; read it with the harsher arguments earlier in the book."
+  }
+ ]
+}

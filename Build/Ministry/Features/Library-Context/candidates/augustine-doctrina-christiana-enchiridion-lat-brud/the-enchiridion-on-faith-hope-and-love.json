@@ -1,0 +1,446 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-doctrina-christiana-enchiridion-lat-brud/the-enchiridion-on-faith-hope-and-love",
+ "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+ "title": "The Enchiridion: a handbook on faith, hope and love",
+ "row_ids": [
+  "augustine_doctrina-christiana-enchiridion-lat_bruder1838--the-enchiridion-on-faith-hope-and-love"
+ ],
+ "work_lines": [
+  8974,
+  12774
+ ],
+ "in_brief": "Augustine's handbook in Latin, written at the request of Laurentius. It sets out what to believe, hope and love, guided by the creed and the Lord's Prayer. It does not claim to be a full defence against opponents. This copy is an 1838 printing with scanning errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine, reviewing his own writings, says he wrote a book on faith, hope and love, which begins with words addressed to Laurentius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13565,
+     "words": "Scripsi etiam librum de fide, spe, caritate"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13574,
+     "words": "Hic liber sic incipit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The recipient had asked for a small work of Augustine's that would not leave his hands, of the kind Greeks call an enchiridion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13565,
+     "words": "cum a me, ad"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13567,
+     "words": "quem scriptus est, postulasset"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Laurentius asked what chiefly to follow and what to avoid because of heresies, how far reason supports religion, and what is the sure foundation of the catholic faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9035,
+     "words": "C. IV. Vis enim tibi, ut scribis"
+    },
+    {
+     "line": 9043,
+     "words": "quod certum propriumque fidei catholicae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The book is addressed to Laurentius, whom Augustine calls a dearly beloved son and praises for his learning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8987,
+     "words": "dilectissime fili Laurenti"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The 1838 editor judges Laurentius surely a layman; he reports that later manuscripts give him differing Roman church or notary titles while the oldest add none.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "In recentioribus codicibus ille"
+    },
+    {
+     "line": 284,
+     "words": "Laurcntii id tantum licet definire"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Editors date it to about 421, or at least after September 420, because chapter 87 speaks of Jerome as dead.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "psit circiter annum 421."
+    },
+    {
+     "line": 11722,
+     "words": "et sanctae memoriae"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 20022,
+     "words": "It was written after the death of Jerome"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A handbook answering that God is worshipped by faith, hope and love, with the creed and the Lord's Prayer as their short expression.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9024,
+     "words": "Hic si respondero, fide, spe, caritate"
+    },
+    {
+     "line": 9114,
+     "words": "Nam ecce tibi est symbohnn et dominica"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It speaks for the catholic faith: those who deny its chief points of faith, hope and love are outside Christ's name or heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9059,
+     "words": "noniine alienus est, aut haereticus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "It refers readers to Augustine's own book On Faith and Works, and cites a written report by the presbyter Jerome about a man born with a double body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11094,
+     "words": "Ijibrum autem de hac quaestione conscripsi"
+    },
+    {
+     "line": 11723,
+     "words": "Hieronymus ') presbytcr scriptum reliquit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Written in Latin; near the start Augustine explains the Greek word for piety, theosebeia, as worship of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9001,
+     "words": "Hominis autem sapientia pietas est"
+    },
+    {
+     "line": 9012,
+     "words": "in Giaeco repeiies"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Bruder's 1838 Tauchnitz text draws on Amerbach, Erasmus, the Benedictines and other printings; he says this little work has many variant readings and glosses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 296,
+     "words": "tcxtu recognoscendo eodem modo versatus sum"
+    },
+    {
+     "line": 321,
+     "words": "Multa est lectionis diversitas"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Augustine leaves some points open, such as whether a child is bound by the sins of every ancestor since Adam. He does not dare to give a rash answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10511,
+     "words": "de peccatis aliorum parentum"
+    },
+    {
+     "line": 10535,
+     "words": "temere adfirniare non"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scanned Latin is badly garbled in places, with footnotes and bracketed glosses mixed into the text; check wording against a clean edition before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9273,
+     "words": "nisi privatio honif"
+    },
+    {
+     "line": 9104,
+     "words": "possit adstrin<i;i, non quod"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Augustine says stating what to believe, hope and love is easy, but defending it against opponents' attacks needs fuller teaching than a short handbook can hold.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9108,
+     "words": "quid sperandum, quid amandum sit"
+    },
+    {
+     "line": 9111,
+     "words": "non brevi enchiridio"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Chapters 9 to 113 treat what to believe, the faith summed up in the creed. Hope, tied to the Lord's Prayer, begins at chapter 114, and love at chapter 117.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9210,
+     "words": "quaeritur, quid credendum"
+    },
+    {
+     "line": 12543,
+     "words": "C. CXIV. Ex ista fidei confessione"
+    },
+    {
+     "line": 12549,
+     "words": "quae in oratione dominica"
+    },
+    {
+     "line": 12619,
+     "words": "C. CXVII. lam pono caritas"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's preface (lines 250-330), chapters 1-8 and 122 (lines 8987-9210, 12767-12774)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Evil as the loss of good",
+   "ref": "Chs. 11-15",
+   "lines": [
+    9253,
+    9430
+   ],
+   "anchor": {
+    "line": 9272,
+    "words": "Quid est auteni aliiid quod"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Every nature is good because God made it. Evil is the lack of good and exists only in something good. The first evil will arose from the good nature of angel and human.",
+   "limit": "A theological argument by Augustine, not a report of what ordinary believers thought."
+  },
+  {
+   "id": "p2",
+   "label": "Fallen free will, grace and faith as gift",
+   "ref": "Chs. 30-33",
+   "lines": [
+    9947,
+    10113
+   ],
+   "anchor": {
+    "line": 9952,
+    "words": "Nam libero arbitrio"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Fallen humanity cannot be restored by its own works or free will; faith is God's gift, God prepares the good will, and a mediator was needed.",
+   "limit": "Augustine's reading of Paul; good works follow grace and are not denied."
+  },
+  {
+   "id": "p3",
+   "label": "Baptism, infants and inherited sin",
+   "ref": "Chs. 42-47",
+   "lines": [
+    10411,
+    10537
+   ],
+   "anchor": {
+    "line": 10419,
+    "words": "A parvulo enim recens nato usque ad"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S2",
+    "C7.S1"
+   ],
+   "establishes": "No one, newborn or aged, is to be barred from baptism. Infants there die to original sin alone, older people also to the sins they have added.",
+   "limit": "Augustine's teaching. He thinks it likely that parents' own sins also bind their children, but gives no firm answer about more distant ancestors."
+  },
+  {
+   "id": "p4",
+   "label": "Saved through fire: faith without works, and a purging after death",
+   "ref": "Chs. 67-69",
+   "lines": [
+    11083,
+    11217
+   ],
+   "anchor": {
+    "line": 11202,
+    "words": "Tale aliquid etiam post hanc vitam fieri"
+   },
+   "speaker": "Augustine, after stating a view he rejects",
+   "questions": [
+    "C3.S5",
+    "C4.S1"
+   ],
+   "establishes": "He rejects that baptised people persisting in grave sin will be saved by fire; some purging of lesser attachments after death is, he says, not incredible.",
+   "limit": "The after-death purging is offered tentatively, as a question that may be investigated, not as settled teaching."
+  },
+  {
+   "id": "p5",
+   "label": "Almsgiving, daily prayer and forgiving others",
+   "ref": "Chs. 70-77",
+   "lines": [
+    11218,
+    11469
+   ],
+   "anchor": {
+    "line": 11236,
+    "words": "De cotidianis aiiteni brevibus levibus"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S7",
+    "C10.S2"
+   ],
+   "establishes": "Alms do not buy licence to sin; the Lord's Prayer covers daily light sins; forgiving others is the greatest alms, and alms begin with oneself.",
+   "limit": "One bishop's instruction to a reader; it sets conditions of amended life on any help from alms."
+  },
+  {
+   "id": "p6",
+   "label": "The resurrection of the body",
+   "ref": "Chs. 84-92",
+   "lines": [
+    11658,
+    11866
+   ],
+   "anchor": {
+    "line": 11658,
+    "words": "lam vero de resurrectione carnis"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "All will rise; the saints' bodies will be free of defect; God restores flesh however scattered. Unformed miscarried infants are a question he treats cautiously.",
+   "limit": "Augustine's arguments, with several details offered as questions rather than certainties."
+  },
+  {
+   "id": "p7",
+   "label": "God's will, election and who is saved",
+   "ref": "Chs. 93-103",
+   "lines": [
+    11867,
+    12284
+   ],
+   "anchor": {
+    "line": 12204,
+    "words": "Deus igitur omnipotens, sive per"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S3",
+    "C3.S7"
+   ],
+   "establishes": "God's will is never defeated, and no one is saved unless God wills it; 'God wills all to be saved' can mean people of every kind. Those with only original sin receive the mildest punishment.",
+   "limit": "Augustine's interpretation of 1 Timothy 2; he offers more than one way to read the verse."
+  },
+  {
+   "id": "p8",
+   "label": "The dead before the resurrection, and eternal punishment",
+   "ref": "Chs. 109-113",
+   "lines": [
+    12424,
+    12542
+   ],
+   "anchor": {
+    "line": 12430,
+    "words": "Neque negandum est, defunctorum"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S5",
+    "C3.S2"
+   ],
+   "establishes": "Souls wait in hidden places. Offerings and alms help some of the dead, according to their lives. Punishment of the damned has no end, though he permits the view that it is sometimes eased.",
+   "limit": "Witness to church commemoration of the dead as Augustine explains it; he notes very many who deny eternal punishment."
+  }
+ ]
+}

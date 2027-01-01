@@ -1,0 +1,377 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/defence-of-his-flight-apologia-de-fuga",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Defence of His Flight (Apologia de Fuga)",
+ "row_ids": [
+  "npnf204_athanasius--defence-of-his-flight-apologia-de-fuga",
+  "npnf204_athanasius--defence-of-his-flight-apologia-de-fuga-2"
+ ],
+ "work_lines": [
+  36351,
+  37430
+ ],
+ "in_brief": "Athanasius answers opponents who call him a coward for escaping them. He argues from scripture that fleeing persecution can be right, describes attacks on bishops and Christians, and tells how soldiers broke into his church by night. The editor dates it to around 357.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer speaks of himself as the man charged with cowardice for not surrendering. The volume gives the work to Athanasius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36461,
+     "words": "charging me with cowardice, because forsooth"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Leontius, Narcissus, George and the Arians with them were spreading reports that called him a coward for escaping when they sought him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36457,
+     "words": "I hear that Leontius"
+    },
+    {
+     "line": 36461,
+     "words": "charging me with cowardice, because forsooth"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor places it after late May 357 and Hosius's lapse, which he ties to a council perhaps as late as August, and not much after Leontius's death, in summer or by October 357.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36363,
+     "words": "late enough to satisfy the references"
+    },
+    {
+     "line": 36364,
+     "words": "and to the lapse of Hosius"
+    },
+    {
+     "line": 36383,
+     "words": "Leontius must therefore have died in the summer"
+    },
+    {
+     "line": 36385,
+     "words": "therefore, place the Apology much after"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The editor speaks of Athanasius writing from his hiding place, well informed of current events.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36387,
+     "words": "quickly Athanasius in his hiding-place was informed"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The editor says it is uncertain to whom the defence was addressed, and suggests a memorandum to be circulated as chance offered.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36436,
+     "words": "It is uncertain to whom the"
+    },
+    {
+     "line": 36438,
+     "words": "circulated wherever opportunity offered"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A defence that moves from his accusers to scripture examples of flight, then to an account of the night attack and a denunciation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36390,
+     "words": "The Apology was drawn forth by the charge of"
+    },
+    {
+     "line": 36417,
+     "words": "description (24) of the night attack on the Church"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is the accused man's own case. He calls his opponents wicked and Arians, and makes personal charges against three of them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36482,
+     "words": "that they are men of wicked minds"
+    },
+    {
+     "line": 37402,
+     "words": "Thus each surpasses the other in his own peculiar"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The held text is English. The editor's introduction quotes the Greek of a key phrase about persecution.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36411,
+     "words": "persecution as inherently devilish τὸ δὲ διώκειν"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Printed in Robertson's 1891 volume, whose preface says most historical works revise translations made for the Oxford Library of the Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 907,
+     "words": "the bulk of the historical and anti-Arian"
+    },
+    {
+     "line": 909,
+     "words": "of a revision of translations and notes comprised"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor says the church historians Socrates and Theodoret quote it largely. Socrates, also held, gives passages from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36440,
+     "words": "largely by Socrates (ii. 28, iii. 8) and by Theodoret"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 10634,
+     "words": "a few passages from which"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "An editor's note says some good witnesses leave out the bracketed words about Leontius being made a bishop through Constantius's force.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37382,
+     "words": "bracketed passage is omitted by some good witnesses"
+    },
+    {
+     "line": 37380,
+     "words": "Although the heretic Constantius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor calls it a standard text on Christian duty under persecution, and notes that Cyprian had earlier defended his own retreat.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36424,
+     "words": "duty of Christians under persecution. Athanasius was not"
+    },
+    {
+     "line": 36425,
+     "words": "his conduct in retreating"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "A note says section 6 seems to bring George to Alexandria in the Lent right after the soldiers' attack. It cites a chronicle in which his party took the churches eight months before he came.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36634,
+     "words": "appears to put the arrival of George in the Lent"
+    },
+    {
+     "line": 36638,
+     "words": "eight months before George arrived in person"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "who translated this tract in particular: introduction, lines 36360-36441, and preface, lines 890-1063"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Violence against the church in Alexandria",
+   "ref": "Sections 6-7",
+   "lines": [
+    36625,
+    36699
+   ],
+   "anchor": {
+    "line": 36632,
+    "words": "sent by them, having arrived during the season"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He reports George's arrival, soldiers attacking people at prayer, virgins and men beaten, deaths, and Egyptian and Libyan bishops banished or put to flight.",
+   "limit": "A persecuted leader's account of his opponents, with no reply from them here."
+  },
+  {
+   "id": "p2",
+   "label": "Saints who fled, and the command to flee",
+   "ref": "Sections 10-11",
+   "lines": [
+    36780,
+    36850
+   ],
+   "anchor": {
+    "line": 36838,
+    "words": "flee ye into another"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He cites Jacob, Moses, David, Elijah and Paul, the cities of refuge, and the Gospel command to flee to another city.",
+   "limit": "An argument made to defend his own flight. It selects the examples that serve it."
+  },
+  {
+   "id": "p3",
+   "label": "Christ hid until his hour",
+   "ref": "Sections 12-15",
+   "lines": [
+    36855,
+    36993
+   ],
+   "anchor": {
+    "line": 36858,
+    "words": "made man for our sakes, condescended to hide"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He argues that Christ hid and fled like us, showing he had truly become man, and gave himself up only when the appointed time came.",
+   "limit": "A theological reading of the Gospels in a personal defence."
+  },
+  {
+   "id": "p4",
+   "label": "A time to flee and a time to stay",
+   "ref": "Section 17",
+   "lines": [
+    37032,
+    37072
+   ],
+   "anchor": {
+    "line": 37048,
+    "words": "they should offer themselves up without reason"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He says offering oneself without reason is wrong, that flight could be harder than death, and that those who died in flight had a martyr's glory.",
+   "limit": "One bishop's teaching on conduct under pursuit, written while defending himself."
+  },
+  {
+   "id": "p5",
+   "label": "The rule for all who are persecuted",
+   "ref": "Section 22",
+   "lines": [
+    37233,
+    37253
+   ],
+   "anchor": {
+    "line": 37244,
+    "words": "This rule the blessed Martyrs observed"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He says Christians should flee when persecuted and not tempt the Lord, yet be ready to contend to death, as the martyrs did.",
+   "limit": "His statement of the rule. He allows that some presented themselves, and says the Spirit moved them."
+  },
+  {
+   "id": "p6",
+   "label": "Persecution is from the devil",
+   "ref": "Section 23",
+   "lines": [
+    37258,
+    37279
+   ],
+   "anchor": {
+    "line": 37267,
+    "words": "persecution is a device of the Devil"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He says neither the saints nor the Lord taught anyone to persecute: the Lord commanded flight, and persecution is the devil's device.",
+   "limit": "Said of his own pursuers, in his own defence. It should not be stretched to every use of force by church or ruler."
+  },
+  {
+   "id": "p7",
+   "label": "The night soldiers broke into the church",
+   "ref": "Sections 24-25",
+   "lines": [
+    37284,
+    37352
+   ],
+   "anchor": {
+    "line": 37298,
+    "words": "General Syrianus suddenly came upon us"
+   },
+   "speaker": "Athanasius, as an eyewitness",
+   "questions": [
+    "C9.S5",
+    "C7.S4"
+   ],
+   "establishes": "During a vigil soldiers surrounded the church. He had a psalm read with the people answering, sent people out first, and was then pulled away by monks and clergy.",
+   "limit": "A participant's account defending his own conduct. He puts the soldiers at more than five thousand."
+  }
+ ]
+}

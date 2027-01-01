@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "jessup-fifty-three-years-in-syria-v1-1910/fifty-three-years-in-syria-in-two-volumes-volume-i",
+ "file": "jessup_fifty-three-years-in-syria-v1_1910.txt",
+ "title": "Fifty-Three Years in Syria, volume I",
+ "row_ids": [
+  "jessup_fifty-three-years-in-syria-v1_1910--fifty-three-years-in-syria-in-two-volumes-volume-i"
+ ],
+ "work_lines": [
+  1000,
+  22091
+ ],
+ "in_brief": "Henry Jessup's memoir of missionary life in Syria, finished in 1910. Volume I covers the mission's pioneers, the Arabic Bible, a separate Evangelical church, the 1860 massacres and schools. He writes as a Protestant missionary and judges other churches sharply.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Henry Harris Jessup wrote it. Born in Montrose, Pennsylvania, in 1832, he landed in Beirut as a missionary on 7 February 1856.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1253,
+     "words": "ON the 7th of February, 1856, when we landed in Beirut"
+    },
+    {
+     "line": 636,
+     "words": "Henry Harris Jessup"
+    },
+    {
+     "line": 1021,
+     "words": "emigrated to Montrose in northeastern Pennsylvania"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A missionary's sketch of his own life and times, which also gives the history of the mission in Syria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 516,
+     "words": "take a sketch of my life and times"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Jessup says friends, some his children and some in official position, persuaded him to write it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 514,
+     "words": "Through the importunity of many friends"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The preface is dated Beirut, January 1910; Jessup says the writing took the past four years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 638,
+     "words": "Beirut, January"
+    },
+    {
+     "line": 518,
+     "words": "and during the past four"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "A note added to the Introduction by James S. Dennis says Jessup died in Beirut on 28 April 1910.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 483,
+     "words": "died in Beirut, April 28, 1910"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Jessup drew on a pocket diary kept since 1855 and thirty volumes of copied letters. His daughter Anna helped him sift diaries, letters, manuscripts, addresses and published articles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 531,
+     "words": "Having kept a pocket diary since 1855"
+    },
+    {
+     "line": 631,
+     "words": "her industry in sifting the enormous"
+    },
+    {
+     "line": 632,
+     "words": "diaries, letters, manuscripts, addresses and prior published"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Jessup came in 1856, so he did not see the mission's first decades. He says some details of the early missionaries' lives could no longer be obtained.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 620,
+     "words": "In writing the early history of the work in Syria"
+    },
+    {
+     "line": 624,
+     "words": "give details of all their lives"
+    },
+    {
+     "line": 1253,
+     "words": "ON the 7th of February, 1856, when we landed in Beirut"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Dennis, who wrote the Introduction, says he was Jessup's colleague in Syria for twenty-two years and calls their tie a lifelong friendship.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "this introduction regards it as one of the privileges"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Jessup writes as a Protestant missionary. He calls the Oriental churches idolatrous and their leaders hostile to the Bible, and says Islam degraded women. This colours his accounts of all of them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2576,
+     "words": "these idolatrous Oriental Churches were the great obstacle"
+    },
+    {
+     "line": 2252,
+     "words": "the Oriental hierarchies"
+    },
+    {
+     "line": 4929,
+     "words": "The wisdom of thus erecting a separate Evangelical Church"
+    },
+    {
+     "line": 12495,
+     "words": "The Mohammedan religion has destroyed the family"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Dennis expects readers among Jessup's friends, students of the East, and the Christian public interested in missions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 471,
+     "words": "students of the East, as well as of that portion"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is volume I of two, published by Revell with a 1910 copyright notice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "Copyright, 1910, by"
+    },
+    {
+     "line": 672,
+     "words": "FIRST VOLUME"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in English. It gives some Arabic documents in translation, such as Dr. Meshaka's account of the Damascus attack.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 514,
+     "words": "Through the importunity of many friends"
+    },
+    {
+     "line": 11057,
+     "words": "translated from the Arabic"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "Volume I has eighteen chapters. They cover the mission's pioneers, the Arabic Bible, the founding of a separate Evangelical church, the massacres of 1860, and schools.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 682,
+     "words": "The Seven Pioneers of Syria Mission Work"
+    },
+    {
+     "line": 684,
+     "words": "The Arabic Bible"
+    },
+    {
+     "line": 695,
+     "words": "The Massacre Summer of i860"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Jessup tells the death of Asaad es Shidiak in different ways: disease from a filthy cell, being put to death by the Maronite patriarch, and starvation by the patriarch's order.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2380,
+     "words": "He died from"
+    },
+    {
+     "line": 4888,
+     "words": "In 1829 the Maronite patriarch put to death"
+    },
+    {
+     "line": 10311,
+     "words": "who was starved to death by order of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "On the politics behind the violence of 1860 he leans on Colonel Churchill's book, \"The Maronites and the Druses,\" and sends readers to it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9284,
+     "words": "I cannot enter into the part borne by Khurshid Pasha"
+    },
+    {
+     "line": 9286,
+     "words": "I would refer the reader to Colonel Churchill's book"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pliny Fisk and the first mission work",
+   "ref": "Ch. III, sec. II",
+   "lines": [
+    2044,
+    2257
+   ],
+   "anchor": {
+    "line": 2045,
+    "words": "No name is more familiar to missionaries"
+   },
+   "speaker": "Jessup",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "Fisk's travels, Scripture distribution, the 1824 firman against it, and why Beirut became the mission's base.",
+   "limit": "Jessup's later tribute to a predecessor he never served with. He blames the firman on Rome and adds that it was never enforced with vigour."
+  },
+  {
+   "id": "p2",
+   "label": "Jonas King's reasons and Asaad es Shidiak",
+   "ref": "Ch. III, sec. III",
+   "lines": [
+    2258,
+    2386
+   ],
+   "anchor": {
+    "line": 2373,
+    "words": "Young Asaad es Shidiak corrected and polished"
+   },
+   "speaker": "Jessup, quoting the chapter headings of King's letter",
+   "questions": [
+    "C6.S4",
+    "C7.S7",
+    "C9.S5"
+   ],
+   "establishes": "King's thirteen objections to Rome, and Asaad's conversion while answering them, followed by persecution and death in confinement.",
+   "limit": "A Protestant's hostile account of a Maronite patriarch. Jessup describes Asaad's death differently in other chapters.",
+   "read_with": "Lines 4888-4890 and 10307-10312, for his other accounts of Asaad's death."
+  },
+  {
+   "id": "p3",
+   "label": "Translating the Arabic Bible",
+   "ref": "Ch. IV",
+   "lines": [
+    4004,
+    4532
+   ],
+   "anchor": {
+    "line": 4117,
+    "words": "It is plain from the above that Dr. Smith"
+   },
+   "speaker": "Jessup, quoting mission records, a committee appeal and Dr. Van Dyck",
+   "questions": [
+    "C5.S6",
+    "C5.S3b"
+   ],
+   "establishes": "How Smith, Bistany, Nasif el Yazigy, Van Dyck and the Muslim scholar Yusef el Asir made the Arabic translation, from the 1847 appeal to its completion in 1865.",
+   "limit": "A mission's own account of its work; praise of the result is the mission's and its friends' judgment."
+  },
+  {
+   "id": "p4",
+   "label": "Why a separate Evangelical church was formed",
+   "ref": "Ch. V",
+   "lines": [
+    4830,
+    4966
+   ],
+   "anchor": {
+    "line": 4835,
+    "words": "It was not the intention of the early missionary"
+   },
+   "speaker": "Jessup, quoting a mission minute of 1835",
+   "questions": [
+    "C6.S4",
+    "C11.S6"
+   ],
+   "establishes": "The missionaries first hoped to reform the old churches; persecution and members' demand led to a separate church, organised in 1848.",
+   "limit": "Jessup's defence of a disputed step. He reports the objections of a Maronite priest and of high Anglicans in order to answer them."
+  },
+  {
+   "id": "p5",
+   "label": "Tensions before the massacres of 1860",
+   "ref": "Ch. VIII",
+   "lines": [
+    9260,
+    9408
+   ],
+   "anchor": {
+    "line": 9290,
+    "words": "But in 1859 we saw clearly that a crisis"
+   },
+   "speaker": "Jessup, citing Colonel Churchill",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "Jessup's view of the causes: Maronite, Greek and Druse ties to France, Russia and England, arming on both sides, Damascus resentment at Christian gains, and Ottoman interest.",
+   "limit": "One missionary's reading of politics, partly from Churchill; the responsibility it assigns is contestable."
+  },
+  {
+   "id": "p6",
+   "label": "Opening a girls' boarding school in Beirut",
+   "ref": "Ch. IX",
+   "lines": [
+    12340,
+    12644
+   ],
+   "anchor": {
+    "line": 12505,
+    "words": "When the seminary was opened in 1861"
+   },
+   "speaker": "Jessup",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "The school for girls opened in 1861, taught English and French outside Board support, and first had only charity pupils.",
+   "limit": "Jessup's own project; his remarks on Muslim family life are polemical generalisations, not evidence of it."
+  },
+  {
+   "id": "p7",
+   "label": "Why missionaries wanted Muslims to see a different church",
+   "ref": "Ch. V",
+   "lines": [
+    4978,
+    5018
+   ],
+   "anchor": {
+    "line": 4983,
+    "words": "The chief and ultimate object of missionary work"
+   },
+   "speaker": "Jessup, giving a Muslim reply in general terms",
+   "questions": [
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "Jessup names the conversion of Muslims as the mission's chief aim, and says images in the older churches led Muslims to reject Christianity as idol worship.",
+   "limit": "A missionary's argument. The Muslim reply is his own summary, not a named person's words, and he sets it down to serve his case."
+  },
+  {
+   "id": "p8",
+   "label": "Abd el Kadir shelters Christians in Damascus, 1860",
+   "ref": "Ch. VIII",
+   "lines": [
+    11031,
+    11246
+   ],
+   "anchor": {
+    "line": 11182,
+    "words": "Abd el Kadir and his men stood between the living and the"
+   },
+   "speaker": "Jessup, quoting Dr. Meshaka's account and another unnamed narrative",
+   "questions": [
+    "C11.S4",
+    "C9.S1"
+   ],
+   "establishes": "Meshaka tells how a mob wounded him and how Muslim friends sheltered him. The emir Abd el Kadir's men rescued Christians, nearly 12,000 of whom were gathered in the castle.",
+   "limit": "Meshaka reports what he lived through. Jessup was not there; the emir's speech and the figure come from a quoted narrative full of praise."
+  }
+ ]
+}

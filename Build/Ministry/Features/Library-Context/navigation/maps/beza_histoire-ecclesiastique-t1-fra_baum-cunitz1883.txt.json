@@ -1,0 +1,23 @@
+{"file":"beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt","sha256":"622bb186ad4d5148121a5069c0dde1f6f241aa830463e02bb7dc17d0d87ac4a5","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":424396,"covered":0.989,"families":{"book":{"n":5,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":76480,"ok":true},"article":{"n":15,"missing":0,"resets":0,"quality":0.94,"clean":0.73,"median_words":94,"ok":true}},"contents_lines":[[235,253],[294,297],[481,1525],[637,725],[703,716],[758,826],[804,1328],[858,881],[921,977],[957,970],[1070,1179],[1553,1912],[1808,1933],[1961,2773],[1965,1981],[2033,2049],[2084,2505],[2718,3157],[2970,4916],[3066,3866]]},"sections":[
+["preface",1,"PREFACE.",136,595,4075,1,"6fffbd0103de"],
+["book1",1,"PREMIER LIVRE",597,4783,36732,0,"e51bb7e7b41b"],
+["book2",1,"LIVRE II",4785,12535,65707,0,"afb71d27da54"],
+["book2/article1",2,"Article i. ' . / Nous croyons & confeffons qu'il y a un feul Dieu ', qui elt une",10596,12535,16955,4,"d7a9d9f3ab26"],
+["book3",1,"LIVRE III",12538,22473,87253,0,"7d150b08f4cf"],
+["book4",1,"LIVRE IIII. / L",22476,39850,155165,0,"76825239e9b5"],
+["book4/article1",2,"Article i.",37430,37442,102,0,"23edcd0c0018"],
+["book4/article2",2,"Article ii.",37444,37475,305,0,"e7a702c8d558"],
+["book4/article3",2,"Article ni.",37477,37489,96,0,"d8087698813b"],
+["book4/article4",2,"Article un.",37491,37497,45,0,"a3b4cfb24252"],
+["book4/article5",2,"Article v.",37499,37523,147,0,"ac134f859f86"],
+["book4/article6",2,"Article vr.",37525,37532,45,0,"85f626feae5e"],
+["book4/article7",2,"Article vu.",37534,37546,110,0,"5b5ce73c3c24"],
+["book4/article8",2,"Article viii.",37548,37555,36,0,"fc1ea5a3dfab"],
+["book4/article9",2,"Article ix.",37557,37564,39,0,"30ee5c94cfd0"],
+["book4/article10",2,"Article x.",37566,37578,68,0,"bef2bffeb2fe"],
+["book4/article11",2,"Article xi.",37580,37591,93,0,"dd58ee22169a"],
+["book4/article12",2,"Article xii.",37593,37601,49,0,"836adb70a448"],
+["book4/article13",2,"Article xiii.",37603,37615,104,0,"a766cb3728a0"],
+["book4/article14",2,"Article xiiii.",37617,39850,19724,4,"c94216fab5cc"],
+["book5",1,"LIVRE V",39852,48435,74998,0,"8850c537777e"]
+]}

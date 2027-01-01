@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf213-gregory-great-ephraim-syrus-aphrahat/letter-of-columbanus-to-pope-gregory-on-the-easter-question",
+ "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+ "title": "Columbanus to Pope Gregory on the date of Easter",
+ "row_ids": [
+  "npnf213_gregory-great-ephraim-syrus-aphrahat--columbanus-letter-to-gregory"
+ ],
+ "work_lines": [
+  4172,
+  4596
+ ],
+ "in_brief": "A letter from Columbanus, printed among Gregory's letters. It defends the date of Easter kept by his Irish teachers against the reckoning used in Gaul, then asks about bishops, monks and books. The editor knows of no reply.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading gives the writer as Columbanus, not Gregory. In the salutation he calls himself a poor dove, using a form the editor thinks may be an error for Barjona.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4174,
+     "words": "From S. Columbanus to Pope Gregory"
+    },
+    {
+     "line": 4281,
+     "words": "Perhaps an error for Barjona"
+    },
+    {
+     "line": 4298,
+     "words": "poor dove in Christ, send"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The editor says the Benedictine editors added this letter to Gregory's Register. It was first printed with other writings of Columbanus by Patrick Fleming in 1667.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4174,
+     "words": "This epistle of the Irish saint Columbanus"
+    },
+    {
+     "line": 4176,
+     "words": "Benedictine editors, having been first published"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Barmby reports that the Benedictines assign the letter to 598 or 599, and so placed it at the end of Book IX. The 1899 editor of Gildas dates it between 595 and 600.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4179,
+     "words": "It is assigned by the"
+    },
+    {
+     "file": "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt",
+     "line": 23750,
+     "words": "to Pope Gregory I, written between 595 and 600"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The editor places Columbanus then at his monastery of Luxeuil in the Vosges, in Burgundy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4182,
+     "words": "At this time St. Columban was at the monastery"
+    },
+    {
+     "line": 4183,
+     "words": "founded by him at Luxovium"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The letter is addressed to the Roman pope, named as Gregory in the heading, with high praise of his rank.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4265,
+     "words": "To the holy lord, and father in Christ"
+    },
+    {
+     "line": 4174,
+     "words": "From S. Columbanus to Pope Gregory"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Columbanus writes to ask about Easter, calling it the matter of his grief, and asks for a speedy judgment to calm the storm around him and his people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4303,
+     "words": "interrogated about Easter"
+    },
+    {
+     "line": 4428,
+     "words": "disdain not to send us speedily the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a personal letter: an argument about Easter, then three further questions on church discipline and monks, then a request for Gregory's commentaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4512,
+     "words": "But let this suffice with respect to Easter"
+    },
+    {
+     "line": 4530,
+     "words": "As to a third head of enquiry"
+    },
+    {
+     "line": 4563,
+     "words": "the works on Ezekiel"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He speaks for an Irish tradition: his teachers and the Irish ancients, skilled calculators, did not accept the Easter tables of Victorius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4423,
+     "words": "For know thou that by our masters and the Irish"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He argues from Anatolius on the Easter moon, from Jerome's praise of Anatolius, and from Scripture, chiefly the law of the Passover.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4322,
+     "words": "For it is not unknown, as I believe"
+    },
+    {
+     "line": 4500,
+     "words": "he approved Anatolius, who is opposed to Victorius"
+    },
+    {
+     "line": 4483,
+     "words": "opposed to that sentence of Deuteronomy"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Columbanus says he has read Gregory's Pastoral Rule, and mentions that one Vennianus had asked Gildas about monks who leave their monasteries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4561,
+     "words": "I have read thy book containing the Pastoral Rule"
+    },
+    {
+     "line": 4535,
+     "words": "The author Vennianus enquired about these of Giltas"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The editor knows of no reply, thinks probably none was sent, and says the letter may never have arrived: Columbanus later told Boniface IV that Satan had hindered those carrying his letters to Gregory.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4206,
+     "words": "There is no extant reply from Gregory"
+    },
+    {
+     "line": 4208,
+     "words": "reached its destination"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is James Barmby's English translation with notes, in the Nicene and Post-Nicene Fathers. Barmby marks several words as obscure and offers guesses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 394,
+     "words": "Translated, with Notes and"
+    },
+    {
+     "line": 4307,
+     "words": "The meaning of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The editor quotes the letter in Latin where the sense is obscure.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4367,
+     "words": "The original here, being"
+    },
+    {
+     "line": 4369,
+     "words": "ed est solemnitas"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor judges that the argument from the seven days of the Passover appears to rest on an error about which day the count began.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4257,
+     "words": "This argument, it may be observed"
+    },
+    {
+     "line": 4258,
+     "words": "appears to be founded on an error"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The editor explains the dispute: Celtic churches kept Easter on a Sunday from the 14th to the 20th day of the moon, Gaul from the 16th to the 22nd.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4224,
+     "words": "British and Scottish"
+    },
+    {
+     "line": 4232,
+     "words": "with Bede as to the Celtic usage"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Held editors disagree on the Latin Easter canon ascribed to Anatolius: Barmby says its genuineness is doubted; the editor of Eusebius thinks it an early translation of his genuine work.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4328,
+     "words": "genuineness is doubted"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 42778,
+     "words": "But there are the best of reasons for supposing it"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A dark Easter: the argument from the moon",
+   "ref": "Ep. CXXVII, opening argument",
+   "lines": [
+    4300,
+    4407
+   ],
+   "anchor": {
+    "line": 4320,
+    "words": "What, then, dost thou say concerning Easter"
+   },
+   "speaker": "Columbanus, to Gregory",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Columbanus rejects Easter on the 21st or 22nd day of the moon, because darkness then outweighs light, and says Victorius's cycle brought this error into Gaul or confirmed an old one.",
+   "limit": "One side of a live quarrel, argued by a party to it; the reply and the other side's case are not here."
+  },
+  {
+   "id": "p2",
+   "label": "Not keeping Passover with the Jews",
+   "ref": "Ep. CXXVII, on Victorius and Victor",
+   "lines": [
+    4419,
+    4485
+   ],
+   "anchor": {
+    "line": 4431,
+    "words": "We ought not"
+   },
+   "speaker": "Columbanus, quoting an objection in order to answer it",
+   "questions": [
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "Columbanus dismisses the rule of not keeping Passover with the Jews as without Scripture, while calling the Jews reprobate and Christ crucified by them.",
+   "limit": "The hostile words about Jews are the writer's own; the rule he quotes is his opponents'."
+  },
+  {
+   "id": "p3",
+   "label": "Deference to Peter's seat, with a warning",
+   "ref": "Ep. CXXVII, end of the Easter argument",
+   "lines": [
+    4485,
+    4512
+   ],
+   "anchor": {
+    "line": 4491,
+    "words": "legitimately on the seat of the apostle"
+   },
+   "speaker": "Columbanus, to Gregory",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Columbanus grants that Gregory sits lawfully on Peter's seat, yet warns that whoever contradicts Jerome will be rejected as a heretic by the churches of the West.",
+   "limit": "One Irish monk's stance, not a statement of what the Western churches did. The editor takes them to be the Celtic churches, and finds the letter deferential but sarcastic and unwilling to submit."
+  },
+  {
+   "id": "p4",
+   "label": "Bought bishoprics, hidden sin and wandering monks",
+   "ref": "Ep. CXXVII, further questions",
+   "lines": [
+    4512,
+    4537
+   ],
+   "anchor": {
+    "line": 4513,
+    "words": "But I ask what thy judgment is about those bishops"
+   },
+   "speaker": "Columbanus, putting questions to Gregory",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Columbanus asks about communion with bishops who bought office, about men made bishops after secret adultery as deacons, and about monks who leave against their abbots' will.",
+   "limit": "These are questions, not rulings; no answer is given here. That there are 'many such' bishops in the province is the writer's report."
+  },
+  {
+   "id": "p5",
+   "label": "Asking for Gregory's books",
+   "ref": "Ep. CXXVII, closing",
+   "lines": [
+    4537,
+    4595
+   ],
+   "anchor": {
+    "line": 4563,
+    "words": "the works on Ezekiel"
+   },
+   "speaker": "Columbanus, to Gregory",
+   "questions": [],
+   "establishes": "Weak health and care of fellow pilgrims keep him from Rome. He asks for Gregory's work on Ezekiel, comments by Gregory or others on part of the Song of Songs, and an explanation of Zechariah.",
+   "limit": "One writer's circumstances and wishes, in the polite and elaborate style of the letter."
+  }
+ ]
+}

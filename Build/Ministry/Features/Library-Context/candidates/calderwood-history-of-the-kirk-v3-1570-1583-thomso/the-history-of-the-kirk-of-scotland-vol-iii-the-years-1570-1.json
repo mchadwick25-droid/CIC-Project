@@ -1,0 +1,361 @@
+{
+ "schema_version": 1,
+ "work_key": "calderwood-history-of-the-kirk-v3-1570-1583-thomso/the-history-of-the-kirk-of-scotland-vol-iii-the-years-1570-1",
+ "file": "calderwood_history-of-the-kirk-v3-1570-1583_thomson1843.txt",
+ "title": "Calderwood's History of the Kirk of Scotland, volume 3 (1570 to 1583)",
+ "row_ids": [
+  "calderwood_history-of-the-kirk-v3-1570-1583_thomson1843--the-history-of-the-kirk-of-scotland-vol-iii-the-years-1570-1583-the-as"
+ ],
+ "work_lines": [
+  1437,
+  36112
+ ],
+ "in_brief": "A year-by-year history of the Scottish Kirk from 1570 to 1583, with Assembly acts and documents copied into it. The author, David Calderwood, writes against bishops. It is printed here in Scots from a manuscript, in Thomas Thomson's 1843 edition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as David Calderwood, some time minister of Crailing, and the editor as Thomas Thomson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "MR DAVID CALDERWOOD, SOME TIME MINISTER OF CRAILING."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is volume three of the Wodrow Society printing, Edinburgh 1843, edited from the original manuscript in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "EDITED FROM THE ORIGINAL MANUSCRIPT PRESERVED IN"
+    },
+    {
+     "line": 70,
+     "words": "M.DCCC.XLIII"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The volume goes through events year by year, mixing narrative with General Assembly acts, letters and other documents copied out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1443,
+     "words": "THE TWENTIE-FIRST GENERALL"
+    },
+    {
+     "line": 23286,
+     "words": "THE SECDND CONFESSION OF FAITH SUBSCRIVED"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The narrator draws on the Assembly Register. Where it lacks the regent's questions to the Assembly, he says he copies them from John Johnston of Elphinstone's scrolls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18151,
+     "words": "the questions themselves are not extant in"
+    },
+    {
+     "line": 18153,
+     "words": "Johnstoun of Elphinston his scrolls"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The Register was damaged. The narrator reports two leaves torn out, which he blames on the bishops in 1584, so one answer is lost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20040,
+     "words": "becaus there wanteth two leaves rivvin out"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Since it speaks of leaves torn from the Register in 1584, at least that passage was written after that year.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20040,
+     "words": "becaus there wanteth two leaves rivvin out"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "A later editor cites a note that Calderwood died about January 1651.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868.txt",
+     "line": 2648,
+     "words": "Calderwood died about January 1651"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "An 1804 editor, citing Skinner, calls Calderwood's History a posthumous work, extracted from materials he wrote during his retirement in Holland.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "barlow-william_summe-and-substance-hampton-court-conference_1804.txt",
+     "line": 215,
+     "words": "Calderwood's Hiflory is a poflhumous"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The narrator writes against the bishops. He calls the 1572 arrangement a gross corruption and a human invention, and says ministers then did not hunt for a bishop's full power.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10214,
+     "words": "igrosse corruptioun of this humane inventioun"
+    },
+    {
+     "line": 1682,
+     "words": "Ministers hunted not in these times"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He reads the words about a wicked hierarchy in the 1581 Confession as a condemnation of government by bishops. That is his interpretation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23469,
+     "words": "is condemned Episcopall governement"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text is in Scots with old spelling, and it quotes some Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1502,
+     "words": "It is statut and ordeanned, that ministers and elders"
+    },
+    {
+     "line": 1613,
+     "words": "Consentientes et agentes paripcena punianturr"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The digital text has scanning errors and split words, so check any quotation against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 29036,
+     "words": "THE FORTIE-FYFT GENERALIi ASSEMBLIE"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The volume also prints the Second Book of Discipline, the Kirk's statement of its policy, a work in its own right.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24671,
+     "words": "THE SECOND BUIK OF DISCIPLINE, OR HEIDIS"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "front matter and contents, lines 1-1440; opening of the narrative, lines 1437-1700; passages cited"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "front matter and contents, lines 1-1440; opening of the narrative, lines 1437-1700; search of held texts for Calderwood"
+  },
+  {
+   "field": "place",
+   "looked_in": "front matter, lines 1-1440; held-text search for Calderwood's life"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Examining children, and obeying and praying for the king",
+   "ref": "1570 Assembly, acts 4 and 5",
+   "lines": [
+    1502,
+    1536
+   ],
+   "anchor": {
+    "line": 1502,
+    "words": "It is statut and ordeanned, that ministers and elders"
+   },
+   "speaker": "The General Assembly's acts, as the history reports them",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "In 1570 the Assembly ordered ministers and elders to examine children at nine, twelve and fourteen, and to have ministers pray publicly for the king.",
+   "limit": "An Assembly order, not evidence of how far parishes carried it out. The second act was passed while a rival party still refused the king's authority."
+  },
+  {
+   "id": "p2",
+   "label": "Knox refuses to install a bishop; the 'Tulchan bishops'",
+   "ref": "1572, the inauguration at St Andrews",
+   "lines": [
+    10173,
+    10232
+   ],
+   "anchor": {
+    "line": 10178,
+    "words": "denounced anathema to thi"
+   },
+   "speaker": "Calderwood narrating, quoting Knox",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Knox refused to inaugurate the new archbishop of St Andrews. The narrator says lords took the church livings and set up bishops who accepted the smallest share.",
+   "limit": "A presbyterian historian's account and verdict on the other side's motives. He says these bishops 'were called' Tulchan, and explains the nickname himself."
+  },
+  {
+   "id": "p3",
+   "label": "The Leith articles on archbishops and bishops",
+   "ref": "Leith conference, January 1572",
+   "lines": [
+    8444,
+    8580
+   ],
+   "anchor": {
+    "line": 8543,
+    "words": "the names and titles of archbishops and bishops"
+   },
+   "speaker": "Calderwood, then the text of the Leith articles",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The Leith articles kept the titles and dioceses of archbishops and bishops for a time, giving them no more spiritual jurisdiction than superintendents and subjecting them to the Assembly.",
+   "limit": "The narrator's framing is hostile, and the copy has a blank in the manuscript. It records what was agreed on paper, not how bishops then acted."
+  },
+  {
+   "id": "p4",
+   "label": "Andrew Melville declines to serve the regent's purpose",
+   "ref": "1574",
+   "lines": [
+    15498,
+    15540
+   ],
+   "anchor": {
+    "line": 15498,
+    "words": "Soone after that Mr Andrew Melvill returned"
+   },
+   "speaker": "Calderwood narrating",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The narrator says the regent wanted to restrain preaching and Assemblies and bring church government into line with England, and that Melville chose university teaching over court.",
+   "limit": "The regent's intentions are the narrator's reading, and he says Melville did not then know them."
+  },
+  {
+   "id": "p5",
+   "label": "The 1581 Confession rejects Roman doctrines",
+   "ref": "The second Confession of Faith",
+   "lines": [
+    23286,
+    23526
+   ],
+   "anchor": {
+    "line": 23374,
+    "words": "his absolute necessitie of baptisme"
+   },
+   "speaker": "The King's Confession, signed by the king and others; then Calderwood's comment",
+   "questions": [
+    "C3.S5",
+    "C3.S7",
+    "C7.S2",
+    "C6.S2",
+    "C4.S5"
+   ],
+   "establishes": "The signers rejected the pope's authority, purgatory and prayers for the dead, transubstantiation, a harsh judgement on infants dying unbaptised and the absolute necessity of baptism.",
+   "limit": "A polemical list of what the signers refuse, not an argued case. A royal charge soon required everyone to sign it. The closing comment on hierarchy is Calderwood's."
+  },
+  {
+   "id": "p6",
+   "label": "Edinburgh welcomes John Durie home singing Psalm 124",
+   "ref": "September 1582",
+   "lines": [
+    30168,
+    30196
+   ],
+   "anchor": {
+    "line": 30183,
+    "words": "There they beganne to sing the 124"
+   },
+   "speaker": "Calderwood narrating",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Townspeople met the returning minister and sang Psalm 124 up the street in four parts, which the narrator says most knew, ending in the church with exhortation and another psalm.",
+   "limit": "One occasion in Edinburgh at a political crisis, told by a sympathetic writer. Numbers are his."
+  },
+  {
+   "id": "p7",
+   "label": "Melville against 'absolute authority' over Christ's crown",
+   "ref": "Extraordinary Assembly, June 1582",
+   "lines": [
+    29036,
+    29052
+   ],
+   "anchor": {
+    "line": 29041,
+    "words": "of absolute authoritie, whereby men intended"
+   },
+   "speaker": "Calderwood reporting Melville's sermon",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Melville inveighed against 'absolute authority', by which, he said, men meant to pull the crown off Christ's head and wring the sceptre from his hand.",
+   "limit": "A brief summary of one sermon by a sympathetic writer; it does not explain the phrase further. It also carries a political charge against two named bishops."
+  }
+ ]
+}

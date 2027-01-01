@@ -1,0 +1,483 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/of-the-manner-in-which-the-persecutors-died",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "Of the Manner in Which the Persecutors Died",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--of-the-manner-in-which-the-persecutors-died"
+ ],
+ "work_lines": [
+  9967,
+  10778
+ ],
+ "in_brief": "A partisan Latin account, given to Lactantius, of how emperors who persecuted Christians met their ends. It tells the great persecution at length, quotes the edicts that ended it, and reads events as God's judgment.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This volume prints it among Lactantius's works, and Jerome's list of his writings includes one book 'On persecution'.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "translation has been adopted in the present edition"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41047,
+     "words": "On persecution"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Authorship has been disputed. A 1922 German handbook affirms Lactantius. It says Brandt denied this, then changed his mind, and that Silomon had since argued for a writer of Julian's time.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40364,
+     "words": "seine Ansicht aufgab und sich den Verteidigern der Echtheit zugesellte"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40365,
+     "words": "ist aber neuerdings von"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40249,
+     "words": "Wir glauben aufs entschie"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40405,
+     "words": "woraus er folgert, daß ein Zeitgenosse Julians"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "One manuscript survives, headed as a book of Lucius Cecilius to the confessor Donatus. The 1922 handbook dates it to the ninth century; Monceaux (1905), as scanned, the eleventh. Baluze first published it in 1679.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40408,
+     "words": "Einzige Handschrift ist Cod. Paris. 2627"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40266,
+     "words": "Lucii Cecilii incipit"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40411,
+     "words": "Erstausgabe von St. Baluzius"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 28640,
+     "words": "Fonds latin, n. 2627 (xie siè"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Written after peace came. The 1922 handbook weighs before October 314 against 317 or later, but certainly before Licinius's persecution. Monceaux (1905) says about the end of 314 or some following year, before 320.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9983,
+     "words": "tranquillity having been re-established throughout the Roman empire"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40392,
+     "words": "Abfassung 317 oder später anzusetzen"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40395,
+     "words": "für Abfassung vor Okt. 314 eintreten"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40398,
+     "words": "Sicher ist nur, daß die licinisehe Verfolgung noch nicht"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 28759,
+     "words": "fin de 314, soit dans l"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to Donatus, a confessor who, the author says, was tortured nine times and held in prison for six years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9975,
+     "words": "Addressed to Donatus"
+    },
+    {
+     "line": 10223,
+     "words": "Having been nine times exposed to racks"
+    },
+    {
+     "line": 10505,
+     "words": "which had been your residence for six years"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The author says he publishes the story so that distant and later readers may learn how God showed his power by destroying the persecutors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9987,
+     "words": "Of the end of those men I have thought good to publish a narrative"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a narrative of how persecuting emperors died, touching briefly on Nero to Aurelian and then telling the persecution of Diocletian's time at length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9987,
+     "words": "from the time of its first constitution"
+    },
+    {
+     "line": 10053,
+     "words": "And presently Valerian also"
+    },
+    {
+     "line": 10079,
+     "words": "that author of ill, and deviser of misery"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is openly partisan. Persecutors are beasts punished by God; the princes who ended the persecution are raised up by God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9983,
+     "words": "For God has raised up princes to rescind"
+    },
+    {
+     "line": 10111,
+     "words": "In this wild beast there dwelt a native barbarity"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The handbook calls it a hostile, one-sided work with pious tales woven in, yet on the whole truthful and an important source for Diocletian's time.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40144,
+     "words": "Auch fromme Märchen werden in die Erzählung eingewoben"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40146,
+     "words": "wahrheitsgetreu niedergeschrieben"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40348,
+     "words": "ist eine gehässige Tendenzschrift"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "place",
+   "statement": "The handbook holds that the author wrote as an eyewitness who lived in Nicomedia during the persecutions, though the book need not have been written there.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40147,
+     "words": "bloß als Zeitgenosse, sondern auch als Augenzeuge"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40148,
+     "words": "daß er während der Verfolgungen in Niko"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40259,
+     "words": "getragen, als Augenzeuge"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The author says he relates these things on the authority of well-informed persons and set them down as they happened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10736,
+     "words": "on the authority of well-informed persons"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is Latin, and the handbook quotes it in Latin. The held Latin volume of Lactantius's shorter works does not include it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40398,
+     "words": "Sicher ist nur"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40400,
+     "words": "imperia rescidevunt et humano generi providerunt"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 9,
+     "words": "It does NOT contain De mortibus persecutorum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The English translation here is Lord Hailes's, adopted for this Ante-Nicene Fathers volume, which adds bracketed notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "translation has been adopted in the present edition"
+    },
+    {
+     "line": 9973,
+     "words": "This treatise is, in fact, a most precious relic"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A note in the volume says the crucifixion date given here is hard to reconcile with Lactantius's Institutes, where manuscripts differ.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10751,
+     "words": "in reconciling Lactantius with himself"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The handbook suggests the author may also have hoped to deter Licinius, already showing signs of a changed attitude to Christians, from persecuting them.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 40094,
+     "words": "Schriftchen auch noch das Ziel, Licinius"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the book was written",
+   "ref": "Ch. 1",
+   "lines": [
+    9979,
+    9995
+   ],
+   "anchor": {
+    "line": 9987,
+    "words": "Of the end of those men I have thought good to publish a narrative"
+   },
+   "speaker": "The author, to Donatus",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "The fall of the persecutors is read as God's judgment, delayed so that it would teach later generations.",
+   "limit": "The author's own theology of history, written just after the persecution. It frames everything that follows."
+  },
+  {
+   "id": "p2",
+   "label": "Christ, the apostles, Nero, Peter and Paul",
+   "ref": "Ch. 2",
+   "lines": [
+    9996,
+    10022
+   ],
+   "anchor": {
+    "line": 10004,
+    "words": "the Apostle Peter came to Rome"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C6.S2",
+    "C9.S1"
+   ],
+   "establishes": "An early fourth-century account that Peter came to Rome under Nero, who crucified him and slew Paul.",
+   "limit": "An early fourth-century writer's brief summary of first-century events, told to open his argument; not a detailed account."
+  },
+  {
+   "id": "p3",
+   "label": "How the great persecution began",
+   "ref": "Chs. 10-13",
+   "lines": [
+    10124,
+    10182
+   ],
+   "anchor": {
+    "line": 10126,
+    "words": "they put the immortal sign on their foreheads"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The author traces it to disrupted sacrifices and Galerius's urging, then describes the razing of the Nicomedia church and the first edict.",
+   "limit": "A hostile witness to both emperors. The author says no one else attended their winter councils, so what passed there is his report."
+  },
+  {
+   "id": "p4",
+   "label": "Executions, forced sacrifice, and Donatus's endurance",
+   "ref": "Chs. 15-16",
+   "lines": [
+    10196,
+    10231
+   ],
+   "anchor": {
+    "line": 10198,
+    "words": "to be polluted by sacrificing"
+   },
+   "speaker": "The author, to Donatus",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Sacrifice was forced on all; clergy and households were executed. Enforcement differed by ruler, and Donatus is praised for enduring nine tortures.",
+   "limit": "Partisan, especially in contrasting Constantius with the others. The torture account praises the man addressed."
+  },
+  {
+   "id": "p5",
+   "label": "Galerius's edict of toleration",
+   "ref": "Chs. 34-35",
+   "lines": [
+    10480,
+    10509
+   ],
+   "anchor": {
+    "line": 10486,
+    "words": "to permit them again to be Christians"
+   },
+   "speaker": "Galerius's edict as quoted; then the author",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "The edict permits Christians to worship again and asks them to pray to their God for the emperors and the state.",
+   "limit": "The edict speaks for the emperor; the surrounding judgment on Galerius is the author's."
+  },
+  {
+   "id": "p6",
+   "label": "Constantine's dream before the Milvian bridge",
+   "ref": "Ch. 44",
+   "lines": [
+    10614,
+    10627
+   ],
+   "anchor": {
+    "line": 10620,
+    "words": "directed in a dream to cause the heavenly sign"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Constantine is told in a dream to mark the sign of Christ on his soldiers' shields, and Maxentius is defeated.",
+   "limit": "One writer's account, told by an admirer of Constantine; it reports a dream. No held Latin was available to check the sign's shape."
+  },
+  {
+   "id": "p7",
+   "label": "Licinius's prayer before battle",
+   "ref": "Chs. 46-47",
+   "lines": [
+    10648,
+    10677
+   ],
+   "anchor": {
+    "line": 10650,
+    "words": "an angel of the Lord seemed to stand before Licinius"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Licinius is told in sleep to have his army pray to the Supreme God, and he defeats Daia.",
+   "limit": "The author favours Licinius in this scene. The prayer as quoted is addressed to the 'Supreme God' and 'Holy God'."
+  },
+  {
+   "id": "p8",
+   "label": "The letter granting liberty of worship",
+   "ref": "Ch. 48",
+   "lines": [
+    10678,
+    10697
+   ],
+   "anchor": {
+    "line": 10684,
+    "words": "all others should have liberty to follow that mode of religion"
+   },
+   "speaker": "Constantine and Licinius's letter, quoted",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Christians and all others may follow their religion. Church property is to be returned without payment, and those who give it up may seek compensation from the emperors.",
+   "limit": "An imperial document quoted as issued by Licinius to a provincial governor; it states policy, not how it was carried out."
+  }
+ ]
+}

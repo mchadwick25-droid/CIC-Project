@@ -1,0 +1,396 @@
+{
+ "schema_version": 1,
+ "work_key": "augustini-scripta-contra-donatistas-pars-i-iii-pet/de-unico-baptismo-contra-petilianum",
+ "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+ "title": "On the one baptism, against Petilian",
+ "row_ids": [
+  "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910--de-unico-baptismo-contra-petilianum"
+ ],
+ "work_lines": [
+  60949,
+  62769
+ ],
+ "in_brief": "Augustine's reply, written for a friend, Constantine, to a book on baptism said to be by Petilian, Donatist bishop of Constantine. Augustine argues that baptism given outside the Catholic Church is still Christ's and must not be repeated, though it does not save while a person stays apart. He later corrected one point of history in it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it. His Retractations records that he answered a book on the one baptism which a friend brought him and asked him to answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11632,
+     "words": "Eo tempore librum de unico baptismo amicus quidam meus"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11635,
+     "words": "hunc ad me ille adtulit ac uehementer"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Petschenig reports the usual date as about 410 and says it was certainly written before the Carthage conference of 411.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 60555,
+     "words": "hoc opusculum circa annum 410"
+    },
+    {
+     "line": 60556,
+     "words": "putant; certe compositum est ante collationem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to \"brother Constantine\", who had given Augustine the Donatist book when they were together in the country.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61224,
+     "words": "Constantine frater, saepissime cogimur"
+    },
+    {
+     "line": 61233,
+     "words": "in rure simul essemus, a nescio quo Donatistarum presbytero"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The book came from a Donatist priest and was said to be by Petilian, their bishop of Constantine. Augustine gave his answer the same title.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11633,
+     "words": "a nescio quo Donatista presbytero accepit indicante"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11634,
+     "words": "Petilianus episcopus eorum Constantiniensis"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 11636,
+     "words": "librum autem etiam meum, in quo respondi, eundem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a short controversial treatise that quotes the Donatist book and answers its claims in turn.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 61237,
+     "words": "Prima illic inuidia est, quod uentilatur in publico res"
+    },
+    {
+     "line": 61270,
+     "words": "ubi sit, inquit, uerum baptisma quaeritur"
+    },
+    {
+     "line": 61268,
+     "words": "Uideamus ergo de baptismatis iteratione quid dicant"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is the Catholic reply. Augustine holds that the single consecration at baptism is Christ's, while repeating it is the Donatists' own act.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61274,
+     "words": "Christi est enim"
+    },
+    {
+     "line": 61275,
+     "words": "tua est autem unici"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He argues that true baptism held outside the church does not bring salvation, but adds to judgement while the person stays apart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61523,
+     "words": "sic nihil prodest haereticis ad"
+    },
+    {
+     "line": 61526,
+     "words": "immo et obest ad damnationem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Much of Petilian's lost book is known from the quotations inside this reply, so his words reach us as his opponent chose and set them.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 3026,
+     "words": "On peut se faire une idée nette du De unico baptismo de"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt",
+     "line": 3028,
+     "words": "nombreux qu'Augustin a insérés dans sa réfutation"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 4384,
+     "words": "unico baptismo contra Petilianum\" beträchtliche Fragmente"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Augustine says he follows a rule received from the apostles through his forebears: keep what is right even in those who are wrong. He cites Cyprian and Paul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61430,
+     "words": "Hanc itaque et nos per maiores nostros traditam nobis"
+    },
+    {
+     "line": 61416,
+     "words": "huius regulae apostolicae sectator episcopus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61193,
+     "words": "DE VNICO BAPTISMO"
+    },
+    {
+     "line": 61223,
+     "words": "Respondere diuersa sentientibus et a regula ueritatis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Petschenig's Latin text (CSEL 53, 1910). He rates an eleventh-century Orleans manuscript best: it lacks some gaps found in all the others, though it has gaps of its own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "Vol. LIII (Pars III, MDCCCCX"
+    },
+    {
+     "line": 60560,
+     "words": "praestantissimus est"
+    },
+    {
+     "line": 60562,
+     "words": "Aurelianensis 163 saec. XI"
+    },
+    {
+     "line": 60564,
+     "words": "hic liber aliquot lacunas, quae"
+    },
+    {
+     "line": 60566,
+     "words": "contra lacunae codicis 0 per"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is raw scan text with critical notes between pages. Check wording against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    },
+    {
+     "line": 61252,
+     "words": "De codicum praescriptionibus cf. Praefalio"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Augustine later corrected the order of events given here. The emperor Constantine had Felix's case heard first, by a proconsul, and only afterwards heard Caecilian's case himself and found him innocent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62527,
+     "words": "tunc Constantinus nec huic"
+    },
+    {
+     "line": 62750,
+     "words": "in ordine temporum postea consideratum aliter inuentum est"
+    },
+    {
+     "line": 62751,
+     "words": "nam prius memoratus imperator causam Felicis fecit audiri"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Petschenig's preface (file lines 60539-60620), the work's opening (lines 61193-61260) and the Retractations note (R lines 11628-11640)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why answer, and why in public",
+   "ref": "Sections 1-2",
+   "lines": [
+    61223,
+    61248
+   ],
+   "anchor": {
+    "line": 61237,
+    "words": "Prima illic inuidia est, quod uentilatur in publico res"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "A friend asked for a reply; Augustine defends arguing openly against what, he says, does harm in secret.",
+   "limit": "His own defence of public controversy, at the start of a partisan reply."
+  },
+  {
+   "id": "p2",
+   "label": "Christ's baptism, not yours to repeat",
+   "ref": "Sections 3-4",
+   "lines": [
+    61268,
+    61331
+   ],
+   "anchor": {
+    "line": 61273,
+    "words": "sacrilegus non est qui unicum baptisma"
+   },
+   "speaker": "Augustine, quoting Petilian",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "He will correct what is the schismatic's own but keep the sacrament that is Christ's, as with a Jew or heretic keeping what is true.",
+   "limit": "The central Catholic argument as Augustine puts it. His language about Jews and heretics is hostile."
+  },
+  {
+   "id": "p3",
+   "label": "True baptism outside the church that does not save",
+   "ref": "Section 8 (chapters 5-6)",
+   "lines": [
+    61509,
+    61554
+   ],
+   "anchor": {
+    "line": 61523,
+    "words": "sic nihil prodest haereticis ad"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S5",
+    "C6.S4"
+   ],
+   "establishes": "Baptism given outside the church is real, yet harms rather than saves those who hold it apart from unity.",
+   "limit": "One bishop's view. He argues by comparison with pagans who worshipped the true God unknowingly, and says that worship did not bring them salvation either."
+  },
+  {
+   "id": "p4",
+   "label": "The disciples Paul baptised at Ephesus",
+   "ref": "Section 9",
+   "lines": [
+    61556,
+    61578
+   ],
+   "anchor": {
+    "line": 61556,
+    "words": "Paulus, inquiunt, cum uenisset Epkesum"
+   },
+   "speaker": "Augustine, quoting the Donatist argument",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "He answers the appeal to Acts 19: John was no heretic, and those Paul baptised were given what they lacked, so it is no model for rebaptising heretics.",
+   "limit": "The Donatist argument appears only as Augustine states it."
+  },
+  {
+   "id": "p5",
+   "label": "Stay and bear the bad; do not separate",
+   "ref": "Sections 25-26",
+   "lines": [
+    62338,
+    62434
+   ],
+   "anchor": {
+    "line": 62338,
+    "words": "Quid igitur sibi uult tantus furor separationis"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He appeals to Paul, Cyprian and Stephen: the good part from the bad by how they live, not by leaving for other gatherings.",
+   "limit": "His case against the Donatist separation; the examples are read for that purpose."
+  },
+  {
+   "id": "p6",
+   "label": "Charges against bishops of Rome and Africa",
+   "ref": "Chapter 16, sections 27-30",
+   "lines": [
+    62436,
+    62622
+   ],
+   "anchor": {
+    "line": 62440,
+    "words": "Marcellinus et presbyteri eius Miltiades"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Petilian accused Marcellinus, Miltiades and others of surrendering books and offering incense. Augustine calls them innocent, says no proof was tried, and adds that such men, good or bad, neither crown nor condemn the church.",
+   "limit": "A denial by one side, reporting the charge through the reply. Augustine later corrected the order of events in section 28.",
+   "read_with": "Augustine's own correction, printed after the work, lines 62734-62759"
+  }
+ ]
+}

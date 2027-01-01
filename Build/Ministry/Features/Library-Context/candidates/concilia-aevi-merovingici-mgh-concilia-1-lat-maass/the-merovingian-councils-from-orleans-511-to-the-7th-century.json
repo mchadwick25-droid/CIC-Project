@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "concilia-aevi-merovingici-mgh-concilia-1-lat-maass/the-merovingian-councils-from-orleans-511-to-the-7th-century",
+ "file": "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893.txt",
+ "title": "Church councils of the Merovingian age, 511 to 695 (Maassen's edition of the Latin acts)",
+ "row_ids": [
+  "concilia-aevi-merovingici-mgh-concilia-1-lat_maassen1893--merovingian-councils"
+ ],
+ "work_lines": [
+  664,
+  17714
+ ],
+ "in_brief": "Latin records of church councils, 511 to 695, from the Frankish kingdoms, with some held under Burgundian and Gothic rule, edited by Friedrich Maassen in 1893. Bishops set rules for clergy and lay people. Some records include letters to a king or to the people. The rules show what was ordered, not what people did. The held scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers council records: numbered rules (canons) and bishops' signatures, with some letters, such as one to King Clovis and one from bishops to their people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 745,
+     "words": "I. De homicidis, adulteris et furibus"
+    },
+    {
+     "line": 731,
+     "words": "Domno suo catholicae ecclesiae filio Chlothouecho gloriosissimo"
+    },
+    {
+     "line": 11169,
+     "words": "EPISTULA EPISCOPORUM PROVINCIAE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "These are acts of bishops meeting together. At Orleans in 511 they write to the king as all the bishops he had ordered to come to the council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 731,
+     "words": "Domno suo catholicae ecclesiae filio"
+    },
+    {
+     "line": 734,
+     "words": "Quia tanta ad rehgionis cathoHcae cultum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Maassen says the councils of the Frankish kingdom in the Merovingian age begin with Orleans in 511 and end with Auxerre in 695.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "Concilia in regno Francorum aetate regum Merovingicorum habita incipiunt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Maassen also includes councils held under Burgundian and Gothic rule before those lands joined the Frankish kingdom, among them Epaone (517) and Orange (529).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 302,
+     "words": "celebrata sunt in regno Burgundico in eaque parte GaUiae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Maassen edited the texts afresh from manuscripts for the Monumenta Germaniae Historica (1893). With three or four exceptions he set aside topically arranged collections, partly because their compilers altered the wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "Concilia in regno Francorum aetate"
+    },
+    {
+     "line": 313,
+     "words": "quas dicunt systeniaticas"
+    },
+    {
+     "line": 317,
+     "words": "et demendis et addendis et mutandis verbis textum vitiaverunt"
+    },
+    {
+     "line": 318,
+     "words": "tantum aut quatuor locis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Maassen says not all councils' acts survive. Some councils are known only through writers; two at Lyon survive whole only in Surius's printed collection, and one under Bishop Sonnatius of Reims only in Flodoard's history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "Non omnium quidem huius aevi concihorum acta"
+    },
+    {
+     "line": 623,
+     "words": "sola Surii coUectione conciHorum integra"
+    },
+    {
+     "line": 625,
+     "words": "ignoramus. ConciHum sub Sonnatio episcopo Remensi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Several councils say a king summoned or ordered them: Clovis (Orleans, 511), Guntram (Macon, 583) and Chlothar (Paris, 614).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 741,
+     "words": "ex evocatione gloriosissimi regis Clothouechi"
+    },
+    {
+     "line": 12447,
+     "words": "ad iniunctionem gloriosissimi domni Guntramni regis"
+    },
+    {
+     "line": 14621,
+     "words": "ex evocationem gloriosissimi principis domni Hlotharii regis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The rules address clergy and lay people. At Macon in 585 the metropolitan bishops urged that the decisions be made known in all churches, so that each person would learn what to observe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13109,
+     "words": "Metropohtani omnes"
+    },
+    {
+     "line": 13145,
+     "words": "dictante per ora omnium nostrorum terminata fuerint, per omnes ecclesias innotiscant"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The canons show what bishops ordered or forbade, not how far people obeyed. Macon (585), for instance, complains that tithe rules had come to be widely neglected.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13292,
+     "words": "Nunc autem paulatim praevaricatores legum"
+    },
+    {
+     "line": 13294,
+     "words": "adimplere neglegunt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The acts are in Latin with irregular spelling. For Orleans 511, Maassen usually keeps the spelling of one manuscript as closest to the council's own time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 669,
+     "words": "cuius orthograpliiam ut synodi aevo proximi plerumque retinuimus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Maassen says the canons of Orange (529) were not composed by its bishops but were chapters sent from Rome. Many match Prosper's Sentences; the others follow passages of Augustine closely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4119,
+     "words": "canones vero non a patrihus concilii concepti"
+    },
+    {
+     "line": 4120,
+     "words": "ab apostolica . . sede transmissa"
+    },
+    {
+     "line": 4125,
+     "words": "ad verhum cum nonnuUis 'sententiis' S. Prosperi"
+    },
+    {
+     "line": 4126,
+     "words": "cum locis ex variis S. Augustini scriptis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Maassen notes that King Chlothar's edict of 614 confirmed several canons of the Paris council, some as they stood and some with their sense somewhat changed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14610,
+     "words": "Quae canonihus I. II. III. V. VI. VII. XV. XVII. huius concilii"
+    },
+    {
+     "line": 14611,
+     "words": "promulgato partim simpliciter, sicut in"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Not every date is firm. For the Auxerre council whose canons survive, Maassen says there is no certain information on when it met; his heading gives about 573 to about 603.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14081,
+     "words": "Haec syiiodus quando celehrata sit, certam notitiam non hahemus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is uncorrected scanned text with footnotes mixed into the pages, and some figures are misread: the Orange council of 529 appears as '629'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "Provenance note: Raw, uncorrected djvu OCR (rough)"
+    },
+    {
+     "line": 4100,
+     "words": "629. IhI. 3."
+    },
+    {
+     "line": 182,
+     "words": "Concilium Arausicanum a. 529"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The canons speak for the bishops who met. At Orleans in 511 they ask that, if the king approves their decisions, his agreement strengthen them with greater authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 737,
+     "words": "si ea quae nos statuimus etiam vestro"
+    },
+    {
+     "line": 738,
+     "words": "maiori auctoritate"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Maassen says a letter of Pope Boniface II to Caesarius of Arles confirmed Orange's acts. When, and by which pope, the chapters had been sent to Caesarius he calls unknown.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4159,
+     "words": "litteris Bonifacii"
+    },
+    {
+     "line": 4152,
+     "words": "Sed qiiando et a quo papa S. Caesarius"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Orange 529: grace, free will and predestination",
+   "ref": "Council of Orange, 529, closing definition",
+   "lines": [
+    4640,
+    4732
+   ],
+   "anchor": {
+    "line": 4640,
+    "words": "Ac sic secundum supra scriptas sanctarum scripturarum sententias"
+   },
+   "speaker": "The bishops at Orange, in their closing definition",
+   "questions": [
+    "C4.S1",
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "Free will was so weakened by the first sin that grace must come first; the baptised, with Christ's help and faithful effort, can do what salvation requires; predestination to evil is rejected with anathema.",
+   "limit": "One council in southern Gaul under Gothic rule, answering people who, it had heard, thought otherwise about grace. High-ranking laymen signed too. It is a doctrinal statement, not a report of ordinary belief.",
+   "read_with": "The preface and canons before it, from line 4232; canons 1 and 2 say Adam's sin harmed the soul as well as the body and passed to all people."
+  },
+  {
+   "id": "p2",
+   "label": "Orleans 511: letter to Clovis and church sanctuary",
+   "ref": "Council of Orleans, 511, letter and canons 1-3",
+   "lines": [
+    729,
+    882
+   ],
+   "anchor": {
+    "line": 810,
+    "words": "III. Servus qui ad ecclesia pro qualibet culpa confugerit"
+   },
+   "speaker": "The bishops at Orleans, writing to King Clovis and setting canons",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Killers, adulterers and thieves in sanctuary are handed over only after oaths sparing them punishment. A slave returns once the master swears; a master who then punishes him for that fault is excommunicated.",
+   "limit": "Rules of one council, sent to the king for his approval. They protect a fugitive from punishment; they do not free the slave, and do not show how often oaths were kept."
+  },
+  {
+   "id": "p3",
+   "label": "Epaone 517: widows as deaconesses abolished",
+   "ref": "Council of Epaone, 517, canon 21",
+   "lines": [
+    2580,
+    2583
+   ],
+   "anchor": {
+    "line": 2580,
+    "words": "XXI. Veduarum consecrationem, quas diaconas vocitant"
+   },
+   "speaker": "The bishops at Epaone, in the Burgundian kingdom",
+   "questions": [
+    "C6.S6",
+    "C8.S2"
+   ],
+   "establishes": "The council abolishes in its whole region the consecration of widows called deaconesses; such women may receive only the blessing of penance, if they seek conversion.",
+   "limit": "One regional council's ban. It implies the practice existed somewhere in the region, but does not say what these women had done.",
+   "read_with": "Orleans 533, canons 17 and 18 (line 5500), on the diaconal blessing of women."
+  },
+  {
+   "id": "p4",
+   "label": "Tours, about 567: bishops urge tithes amid danger",
+   "ref": "Letter of the bishops of the province of Tours to the people",
+   "lines": [
+    11189,
+    11319
+   ],
+   "anchor": {
+    "line": 11239,
+    "words": "Ihud vero instantissime coramonemus, ut Abrahae documenta sequentes decimas"
+   },
+   "speaker": "Four bishops of the province of Tours, writing to their people",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "Facing a threatened disaster, they urge tithes after Abraham's example, including a tenth of one's slaves or, lacking slaves, a coin for each son, to ransom captives.",
+   "limit": "Urging, not a council canon. Maassen says his manuscripts lack a stretch including the main tithe appeal, which he prints from Sirmond's edition."
+  },
+  {
+   "id": "p5",
+   "label": "Macon 583: restrictions on Jews",
+   "ref": "Council of Macon, 583, canons 13-17",
+   "lines": [
+    12654,
+    12734
+   ],
+   "anchor": {
+    "line": 12654,
+    "words": "XIII. Ne ludaei Christiauis popuhs iudices deputentur"
+   },
+   "speaker": "The bishops at Macon",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Jews may not be judges or toll collectors over Christians, or walk the streets from Maundy Thursday to Easter; Christians may not share their feasts; Christian slaves they hold may be redeemed for twelve solidi.",
+   "limit": "Hostile rules made by bishops about Jews, who do not speak here. They show what was ordered in Guntram's kingdom, not how it was enforced."
+  },
+  {
+   "id": "p6",
+   "label": "Macon 585: Sunday rest, offerings and tithes",
+   "ref": "Council of Macon, 585, canons 1-5",
+   "lines": [
+    13149,
+    13298
+   ],
+   "anchor": {
+    "line": 13151,
+    "words": "I. Videmus enim populum Christianum temerario more die Dominica"
+   },
+   "speaker": "The bishops at Macon",
+   "questions": [
+    "C7.S6",
+    "C10.S2"
+   ],
+   "establishes": "Sunday is for church and praise, without lawsuits or yoking oxen, with penalties by rank; all men and women must offer bread and wine; tithes are to help the poor and ransom captives.",
+   "limit": "Rules that complain of neglect, so they show the bishops' aim more than common practice. Canons 2 and 3 in between concern Easter and baptism."
+  },
+  {
+   "id": "p7",
+   "label": "Auxerre: New Year customs, vows at springs, lots",
+   "ref": "Council of Auxerre, canons 1-5",
+   "lines": [
+    14096,
+    14155
+   ],
+   "anchor": {
+    "line": 14149,
+    "words": "IV. Non Hcet ad soi-tiligos vel auguria respicere"
+   },
+   "speaker": "The council of Auxerre, led by its bishop Aunacharius",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "It forbids New Year 'stag' customs and 'diabolical' gifts, vows among bushes or at sacred trees and springs, and consulting sorcerers, omens and lots, including 'lots of the saints'.",
+   "limit": "A local council's prohibitions. They suggest these customs were practised among its people, but give only the clergy's view of them."
+  },
+  {
+   "id": "p8",
+   "label": "Orleans 549: how a bishop is to be chosen",
+   "ref": "Council of Orleans, 549, canons 9-11",
+   "lines": [
+    8686,
+    8762
+   ],
+   "anchor": {
+    "line": 8693,
+    "words": "X. Ut cuUi episcopatum praemiis aut conparatione hceat adipisci"
+   },
+   "speaker": "The bishops at Orleans",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A layman needs a year's preparation; no one may buy the office; a bishop is consecrated with the king's consent after election by clergy and people, and none may be forced on the unwilling.",
+   "limit": "The rule as the bishops wished it in 549. It does not show how elections actually went, or how much the king decided."
+  }
+ ]
+}

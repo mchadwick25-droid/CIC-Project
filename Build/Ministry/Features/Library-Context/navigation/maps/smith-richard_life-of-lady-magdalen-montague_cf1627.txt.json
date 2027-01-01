@@ -1,0 +1,17 @@
+{"file":"smith-richard_life-of-lady-magdalen-montague_cf1627.txt","sha256":"ad9ca2b67d17a5fa3acbdeecf88423d16c7e5c0d8fe4854c09b50324f02c1878","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",1,1,339]],"evidence":{"words":19109,"covered":0.914,"families":{"chapter":{"n":15,"missing":1,"resets":0,"quality":0.97,"clean":0.8,"median_words":1289,"ok":true}},"contents_lines":[]},"sections":[
+["chapter2",1,"CHAP. FI. / CRE most Ho. ble and Vertuous Lady",339,583,1450,0,"17c32685db76"],
+["chapter3",1,"CHAP. III. / V Hen in this manner she had spent three yeares",586,743,1096,0,"4923c57ece47"],
+["chapter4",1,"CHAP: IV. :",746,971,1509,0,"77a66f888341"],
+["chapter5",1,"CHAP. V.",972,1136,1099,0,"0cd2e7d1a446"],
+["chapter6",1,"CHAP. VI. / Fcuuse , as the most grave Doour ofthe Church S.",1137,1348,1429,0,"9e18c05f4ca9"],
+["chapter7",1,"CHAP. VII.",1349,1567,1174,0,"78b2a8ab7dd7"],
+["chapter8",1,"CHAP. VIII.",1568,1684,658,0,"6e139c9605da"],
+["chapter9",1,"CHAP. IX.",1685,1782,560,0,"d609664cc248"],
+["chapter10",1,"CHAP. X.",1783,1861,479,0,"45b19c9ee5dc"],
+["chapter11",1,"CHAP. XI.",1864,2098,1803,0,"dd6fabe57f97"],
+["chapter12",1,"CHAP. XII. / He nurse of a!l Vertue is piety & denotion towards",2099,2283,1405,0,"704e6358ce36"],
+["chapter13",1,"CHAP. XIIL. / S this holy woman had a peculiar-care to serue'& '",2286,2502,1404,0,"31cabe045b2b"],
+["chapter14",1,"CHAP. XIE.",2505,2747,1603,2,"78078810e7e7"],
+["chapter15",1,"CHAP. XV.",2748,2795,304,0,"ecedf0bb54b9"],
+["chapter16",1,"CHAP. XVI.",2796,2983,1497,0,"d48e451ac1b8"]
+]}

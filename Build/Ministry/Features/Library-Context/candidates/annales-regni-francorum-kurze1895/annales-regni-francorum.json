@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "annales-regni-francorum-kurze1895/annales-regni-francorum",
+ "file": "annales-regni-francorum_kurze1895.txt",
+ "title": "The Royal Frankish Annals, 741-829 (Latin, Kurze 1895)",
+ "row_ids": [
+  "annales-regni-francorum_kurze1895--annales-regni-francorum"
+ ],
+ "work_lines": [
+  972,
+  11840
+ ],
+ "in_brief": "Latin year-by-year annals of the Frankish kingdom from 741 to 829, by unnamed writers. Kurze places them among men close to the king. His edition also prints a later, polished revision called Einhard's. They tell of wars with the Saxons, including mass killing, from the Frankish side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a set of yearly annals of the Frankish kingdom running from 741 to 829.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "Annales Regni Francorum ab a. 741. usque ad"
+    },
+    {
+     "line": 228,
+     "words": "Post natalem Domini a. 829. finis annalium f actus est"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Kurze says the authors' names are not recorded, though it is reasonable to look for them among men close to the king.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128,
+     "words": "Auctorum nomina memoriae non sunt prodita"
+    },
+    {
+     "line": 129,
+     "words": "consentaneum est eos inter viros regi proximos"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Kurze judges that the annals seem to have been begun about 788, written in one stretch to that year, then continued yearly.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 124,
+     "words": "circiter anno 788."
+    },
+    {
+     "line": 125,
+     "words": "incepti et usque ad eum annum Uno tenore scripti"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Kurze says the first writer drew on Fredegar's continuers and earlier annals, but saw most things himself at the king's side or heard them from the king's familiars.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "subsidio fuerunt Chronici"
+    },
+    {
+     "line": 144,
+     "words": "Longe autem plurima scriptor aut ipse regem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Kurze is persuaded that Einhard took over the continuation after 795, while doubting that Einhard wrote everything to the end; he suggests another author from about 820.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 175,
+     "words": "Id quidem persuasum hdbeo"
+    },
+    {
+     "line": 202,
+     "words": "ac dubito, an in a. 820."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Kurze's 1895 edition prints the older annals and also a revised version, traditionally called Einhard's Annals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "Begni Francorum ab initio retractati sunt"
+    },
+    {
+     "line": 957,
+     "words": "Dabam Berolini d. 5. m. Oct. a. 1895."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The annals are in Latin. Kurze says the revision was made because the older style, unpolished and even barbarous, no longer satisfied educated men.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "retractandi ea videtur fuisse"
+    },
+    {
+     "line": 248,
+     "words": "genus parum politum atque adeo barbarum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "Kurze rejects the view that Einhard wrote the revision. From some name forms he infers a reviser of Saxon or Frisian stock, who cannot be identified.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 285,
+     "words": "falsa iudicanda est"
+    },
+    {
+     "line": 287,
+     "words": "nominum apparet scriptorem gentis Saxonicae"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "A continuation from 830 to 837, the first part of the Annals of Saint-Bertin, was added later and is usually treated as a separate work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 228,
+     "words": "Post natalem Domini a. 829. finis annalium f actus est"
+    },
+    {
+     "line": 229,
+     "words": "Quamquam enim postea continuatio adiecta est"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Kurze sorts many manuscripts into classes. The first rests on an old Lorsch manuscript known through Canisius's printing, with the annals to 788 and a short continuation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 290,
+     "words": "Codicum mss. haec videntur esse stemmata"
+    },
+    {
+     "line": 351,
+     "words": "codice quodam antiquo Laurissensi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The annals tell events from the Frankish king's side: he is praised as glorious, and Saxon resistance is called rebellion.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4797,
+     "words": "suprascriptus11 gloriosus rex ad Paderbrunnen"
+    },
+    {
+     "line": 4783,
+     "words": "iterum rebelies fuissentd"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Both versions give 4,500 Saxons; the revision says they were beheaded in one day at the king's order. Kurze notes that some denied all were killed, and one doubted the number.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4828,
+     "words": "usque ad quattuor milia D"
+    },
+    {
+     "line": 4700,
+     "words": "occisos esse negant"
+    },
+    {
+     "line": 4702,
+     "words": "numero mendum esse Ulmann"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In this scan the two versions, footnotes and manuscript variants run into one another, and letters are often misread. Check which version a sentence belongs to.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4825,
+     "words": "ANNALES Q. D. EINHARDI. A. 782. 783."
+    },
+    {
+     "line": 4476,
+     "words": "A.Laur. DCCLXXXII. Tunc domnus Oarolusa"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Kurze places the revision between about 831 and 840. It polished the style and added much new matter, but from about 801 it is only a copy of the older annals.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 245,
+     "words": "septimo aut octavo saeculi noni lustro"
+    },
+    {
+     "line": 253,
+     "words": "circiter ab a. 801. vero nihil nisi"
+    },
+    {
+     "line": 258,
+     "words": "ac multa nova addidit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Kurze's preface, lines 119-970"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why the annals were begun: Kurze's preface, lines 119-300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The destruction of the Irminsul",
+   "ref": "Annal 772",
+   "lines": [
+    2980,
+    3035
+   ],
+   "anchor": {
+    "line": 3020,
+    "words": "ipsum fanum destruxit"
+   },
+   "speaker": "The annalist",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The king takes Eresburg, destroys the shrine of Irminsul, carries off its gold and silver, and water in a drought is taken as God's gift.",
+   "limit": "The victor's account, from the older version. The shrine's destruction is told as the king's deed, with no Saxon witness brought in here."
+  },
+  {
+   "id": "p2",
+   "label": "Mass baptism and pledge at Paderborn",
+   "ref": "Annal 777 (both versions)",
+   "lines": [
+    3845,
+    3932
+   ],
+   "anchor": {
+    "line": 3859,
+    "words": "illorum omnem ingenuitatem"
+   },
+   "speaker": "The annalist and the later reviser",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Many Saxons are baptised and pledge their freedom and property against breaking faith with the Christian religion and the king; the reviser doubts their sincerity.",
+   "limit": "Two Frankish accounts. The charge that the promises were false is the reviser's; the older entry gives only the pledge. No Saxon speaks here."
+  },
+  {
+   "id": "p3",
+   "label": "Revolt, defeat and the killing at Verden",
+   "ref": "Annal 782 (both versions)",
+   "lines": [
+    4476,
+    4832
+   ],
+   "anchor": {
+    "line": 4683,
+    "words": "ad occidendum IIII"
+   },
+   "speaker": "The annalist and the later reviser",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The older text calls the Suntel fight a Frankish win with two envoys dead; the revision tells a heavy defeat. Widukind escapes; others held guilty are handed over and 4,500 put to death.",
+   "limit": "Frankish accounts; the revision is later. When Kurze wrote, some scholars denied that all were killed and one suspected an error in the number."
+  },
+  {
+   "id": "p4",
+   "label": "Widukind is baptised",
+   "ref": "Annal 785 (both versions)",
+   "lines": [
+    5151,
+    5240
+   ],
+   "anchor": {
+    "line": 5162,
+    "words": "ibi baptizati sunt supranominati"
+   },
+   "speaker": "The annalist and the later reviser",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The king sends hostages as surety; Widukind and Abbi come to Attigny and are baptised, and the older text counts all Saxony subdued. The reviser says the two had hesitated to trust the king.",
+   "limit": "A political submission reported by the winning side. What it says of Widukind's fears is the reviser's telling, not his own words."
+  },
+  {
+   "id": "p5",
+   "label": "The council of Frankfurt",
+   "ref": "Annal 794 (both versions)",
+   "lines": [
+    6578,
+    6705
+   ],
+   "anchor": {
+    "line": 6602,
+    "words": "pro adorandis imaginibus"
+   },
+   "speaker": "The annalist and the later reviser",
+   "questions": [
+    "C2.S8",
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Bishops and papal legates at Frankfurt condemn the teaching of Felix, and the Greek synod on the adoration of images is rejected.",
+   "limit": "Brief notices of decisions, not the arguments. Read the council's own documents for what was meant."
+  },
+  {
+   "id": "p6",
+   "label": "The attack on Pope Leo",
+   "ref": "Annal 799 (both versions)",
+   "lines": [
+    7374,
+    7485
+   ],
+   "anchor": {
+    "line": 7378,
+    "words": "captum excecaveruntb"
+   },
+   "speaker": "The annalist and the later reviser",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Romans seize Leo. The older text says he was blinded and lost his tongue; the revision hedges the blinding, 'as it seemed to some'. Charles receives him with high honour as Peter's vicar.",
+   "limit": "Reports of violence that differ in certainty. Kurze's note says he was not in fact deprived of eyes or tongue."
+  },
+  {
+   "id": "p7",
+   "label": "Leo's oath and the crowning of Charles",
+   "ref": "Annals 800-801 (both versions)",
+   "lines": [
+    7741,
+    7858
+   ],
+   "anchor": {
+    "line": 7769,
+    "words": "a Deo coronato magno et pacifico"
+   },
+   "speaker": "The annalist and the later reviser",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "With no one willing to prove the charges, the pope clears himself by oath. At Christmas he crowns the king, the people acclaim him emperor, and the pope honours him as emperors once were.",
+   "limit": "A Frankish telling, not a papal or Greek one. It reports what was done and acclaimed; it is not a statement of the pope's reasons."
+  },
+  {
+   "id": "p8",
+   "label": "A Danish king baptised, and Sebastian's relics",
+   "ref": "Annal 826",
+   "lines": [
+    11326,
+    11468
+   ],
+   "anchor": {
+    "line": 11347,
+    "words": "baptizatus est1"
+   },
+   "speaker": "The annalist",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Harald is baptised with his wife and many Danes at Mainz and given gifts and a county. Sebastian's bones, brought from Rome to Soissons, are said to work countless cures.",
+   "limit": "The annalist vouches for the cures, saying they would pass belief were it not certain that Christ can do all things."
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{"file":"uchimura_diary-of-a-japanese-convert_1895.txt","sha256":"e8be53c8ecd36f1df236017cf6f2a35fcec81fac3b841789524de8f877f16d27","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":61746,"covered":0.978,"families":{"chapter":{"n":10,"missing":0,"resets":0,"quality":0.99,"clean":0.7,"median_words":4671,"ok":true}},"contents_lines":[[210,228],[219,230]]},"sections":[
+["preface",1,"PREFACE.",161,210,379,1,"80ed1ff1860f"],
+["contents",1,"CONTENTS.",213,243,88,1,"2767e37a029b"],
+["introduction",1,"INTRODUCTION.",246,283,244,1,"90f4192ef651"],
+["chapter1",1,"CHAPTER L / HEATHENISM",286,580,2169,2,"e69e0df16ae9"],
+["chapter2",1,"CHAPTER II. / INTRODUCTION TO CHRISTIANITY.",583,981,2592,0,"6f5d01903a6d"],
+["chapter3",1,"CHAPTER III. / THE INCIPIENT CHURCH.",984,2496,10046,0,"0392012ac65f"],
+["chapter4",1,"CHAPTER IV. / A NEW CHURCH AND LAY-PREACHING.",2499,3351,6007,0,"a14ff0f2c4cb"],
+["chapter5",1,"CHAPTER V. / OUT INTO THE WORLD.— SENTIMENTAL CHRIS- / TIANITY.",3354,3965,4339,0,"0aee8d03c8d0"],
+["chapter6",1,"CHAPTER Vi. / THE FIRST IMPRESSIONS OF CHRISTENDOM.",3968,4585,4525,0,"073c4b0b6421"],
+["chapter7",1,"CHAPTER Vn. / IN CHRISTENDOM— AMONG PHILANTHROPISTS.",4588,5607,7057,0,"fec4454771f0"],
+["chapter8",1,"CHAPTER VIII. / IN CHRISTENDOM— NEW ENGLAND COLLEGE LIFE.",5610,6705,7847,0,"9eab5e84d45f"],
+["chapter9",1,"CHAPTER IX. / IN CHRISTENDOM— A DIP INTO THEOLOGY.",6708,7369,4671,0,"608886604884"],
+["chapter10",1,"CHAPTER X. / THE NET IMPRESSIONS OF CHRISTENDOM.— / RETURN HOME.",7372,9117,11107,0,"718776ba3a3f"]
+]}

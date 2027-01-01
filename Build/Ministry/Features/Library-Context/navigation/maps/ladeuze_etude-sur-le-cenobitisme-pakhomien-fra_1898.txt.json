@@ -1,0 +1,12 @@
+{"file":"ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt","sha256":"42088a11d91c8a77a0fbf56a6d07bc6d5df68b0e6b598597dd503e363c41a9f6","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":165614,"covered":0.992,"families":{"part":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":58438,"ok":true},"chapter":{"n":7,"missing":0,"resets":0,"quality":0.95,"clean":0.57,"median_words":21040,"ok":true}},"contents_lines":[[548,955],[4077,4204],[8891,9013],[13200,13202]]},"sections":[
+["part1",1,"PREMIÈRE PARTIE.",263,9072,70116,0,"d824bdc99ce5"],
+["part1/chapter1",2,"CHAPITRE I. / LES SOURCES DE l'HISTOIRE DU CENOBITISME SOUS PAKHÔMET / ET SES SUCCESSEURS.",314,7048,52076,0,"c4fe1f26b30a"],
+["part1/chapter2",2,"CHAPITRE IL / LES SOURCES DE l'HISTOIRE DU GÉNOBITISMB / SOUS SGHENOUDI.",7052,9072,17685,0,"8d95fd377758"],
+["part2",1,"SECONDE PARTIE.",9076,14090,46761,0,"61f5eea7e86e"],
+["part2/chapter1",2,"CHAPITRE I. / NAISSANCE ET ÉVOLUTION DU CÉNOBITISME SOUS PAKHÔME / ET SES SUCCESSEURS.",9161,11627,23607,0,"a8fc05266f18"],
+["part2/chapter2",2,"CHAPITRE IL",11631,12423,7153,0,"3a97dea5d6de"],
+["part2/chapter3",2,"CHAPITRE m. / CHRONOLOGIE DE LA VIE DE PAKHÔME. DE SES PREMIERS / SUCCESSEURS ET DE SCHENOUDI.",12425,14090,15212,2,"09c0f55d57d6"],
+["part3",1,"TROISIÈME PARTIE.",14094,19962,47361,0,"47d6436068fc"],
+["part3/chapter1",2,"CHAPITRE I. / RÈGLES DE S. PAKHÔME ET DE SES SUCCESSEURS.",14121,19904,47025,0,"fd77fc92e815"],
+["part3/chapter2",2,"Ghapitre II. — Règles de Schenoudi.",19906,19962,158,0,"12b40b975bb5"]
+]}

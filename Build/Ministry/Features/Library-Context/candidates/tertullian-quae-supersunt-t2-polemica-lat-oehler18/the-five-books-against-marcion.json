@@ -1,0 +1,496 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t2-polemica-lat-oehler18/the-five-books-against-marcion",
+ "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+ "title": "The Five Books Against Marcion",
+ "row_ids": [
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--the-five-books-against-marcion-2",
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--the-five-books-against-marcion",
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--the-five-books-against-marcion-3"
+ ],
+ "work_lines": [
+  2948,
+  18350
+ ],
+ "in_brief": "A long Latin work in five books answering Marcion, who taught a second god besides the Creator. It argues that there can be only one God. It is hostile to its opponent, and Book I mentions the fifteenth year of Severus as the time of writing.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The held edition prints the work among Tertullian's, with his name in the running heads.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3038,
+     "words": "48 QUINTl SEPTIMn FLORENTIS TERTULLUNI"
+    },
+    {
+     "line": 1,
+     "words": "Quinti Septimii Florentis Tertulliani quae supersunt omnia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A work in five books against Marcion, argued point by point and often addressed to Marcion himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2948,
+     "words": "ADVERSUS MARCIONEM LIBRI QDINQUE"
+    },
+    {
+     "line": 3517,
+     "words": "Marcion, in medio Ponti"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The writer says this is his third version: a fuller second one was lost before publication when a then brother, later an apostate, copied part with mistakes and published it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2980,
+     "words": "Bane quoque nondom exemplariis suffectam"
+    },
+    {
+     "line": 2981,
+     "words": "apostatae, amisi, qui forte descripserat"
+    },
+    {
+     "line": 2984,
+     "words": "mc de secundo tertius et de tertio iam hinc primus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface says the need to correct the faulty copy, and the chance of a new edition, led the writer to add something to the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2982,
+     "words": "Emendationis necessitas facta est"
+    },
+    {
+     "line": 2983,
+     "words": "aliquid adicere persuasit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Book I, chapter 15 speaks of the fifteenth year of the emperor Severus as the time of writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4070,
+     "words": "substantia vero *ad XV iamSeveri"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 897,
+     "words": "as its author himself (c. 15) tells us"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The translator's introduction reports that year as A.D. 207 or, from Pamelius, 208. It thinks it nearly certain that the later books were issued at separate times.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 709,
+     "words": "This year is assigned to the year of our Lord"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 711,
+     "words": "or 208, Pamelius"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 714,
+     "words": "certain that the other books"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 716,
+     "words": "yet issued at separate"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Besides Marcion, the writer turns to a reader and asks the reader to keep the rule of argument in mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8558,
+     "words": "Huius pacti et huius praescripti , quaeso te, lector"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer argues that there can be only one God, and answers Marcion's teaching of two: the Creator, and another, purely good god.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3121,
+     "words": "Dnos ^Ponticus deos affert"
+    },
+    {
+     "line": 3189,
+     "words": "Deus si non unus est, non est"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer counts a new prophecy as part of what he believes, and cites it on the heavenly city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8209,
+     "words": "Et qui apud fidem no"
+    },
+    {
+     "line": 8210,
+     "words": "propbetiae sermo testatur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Marcion is known here through a hostile opponent, who opens by reviling his homeland of Pontus. Quotations and summaries of Marcion are not neutral.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3055,
+     "words": "Sed nihil tam barbarum ac triste apud Pontum"
+    },
+    {
+     "line": 3056,
+     "words": "MarcioQ natus esi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The held English annotator reports Neander's view that the later part of An Answer to the Jews was taken from Book III of this work.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12517,
+     "words": "Neander thinks the work, after the quotation"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 12520,
+     "words": "what is said on the same chapter of Isaiah in the Third Book"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work held here is in Latin. The English volume also holds a translation by Dr. Holmes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2983,
+     "words": "Ita stilus iste"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 22305,
+     "words": "[Translated by Dr. Holmes.]"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The Latin is Oehler's edition, tome II, which lists the manuscripts and early editions behind its readings. The scan is uncorrected, with variant notes mixed into the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2956,
+     "words": "A ligiiificat codicem Bcriptam Viodobonentem"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The scan drops many printed pages, and the text breaks at each. Across the end of Book III and start of Book IV, for example, only the even pages 154 to 166 are here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8142,
+     "words": "154 OI^UITI SEPTmil FLOREIfTIS"
+    },
+    {
+     "line": 8196,
+     "words": "156 QUnfTI SBPTIlfn"
+    },
+    {
+     "line": 8266,
+     "words": "158 QUIKTI 8BPTIIIU"
+    },
+    {
+     "line": 8316,
+     "words": "160 QUIRTI SEPTIMII"
+    },
+    {
+     "line": 8381,
+     "words": "162 QUINTI SEPTIMTI"
+    },
+    {
+     "line": 8429,
+     "words": "164 OniNTI SBPTIMII"
+    },
+    {
+     "line": 8484,
+     "words": "166 OnniTI SEPTUin"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "A scholar reported in the introduction argues that Book V came out after Book IV and after the treatise On the Resurrection of the Flesh, to which it refers.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 728,
+     "words": "affirm that Book v. appeared apart from the rest"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 732,
+     "words": "But in his Book v. against Marcion"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The translator says the author's Montanism, with a few trivial exceptions, did not spoil this work. The annotator sees a token of it in Book I, chapter 29.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 832,
+     "words": "it did not vitiate the work against Marcion"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 22489,
+     "words": "In cap. xxix. is the token of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Book I chapter 1 (anf03 lines 22496-22606) and the introductions (anf03 lines 610-1430 and 22297-22310)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Marcion's two gods and the rule of one God",
+   "ref": "Book I, ch. 2-3",
+   "lines": [
+    3121,
+    3192
+   ],
+   "anchor": {
+    "line": 3121,
+    "words": "Dnos ^Ponticus deos affert"
+   },
+   "speaker": "The writer, reporting Marcion's teaching",
+   "questions": [
+    "C11.S7",
+    "C2.S2"
+   ],
+   "establishes": "Says Marcion posits two gods, drawn from the saying on good and bad trees and the problem of evil, and answers that God must be one.",
+   "limit": "An opponent's account of how Marcion reached his view. It is polemical and should not be read as Marcion's own words."
+  },
+  {
+   "id": "p2",
+   "label": "A god who is never angry cannot judge",
+   "ref": "Book I, ch. 26-27",
+   "lines": [
+    4825,
+    4968
+   ],
+   "anchor": {
+    "line": 4920,
+    "words": "tei boc estis, ut esse possitis"
+   },
+   "speaker": "The writer, mocking the Marcionite good god",
+   "questions": [
+    "C2.S2",
+    "C3.S1"
+   ],
+   "establishes": "Argues that a god who forbids sin but never judges or punishes does not truly oppose it, and gives no reason to fear.",
+   "limit": "An argument against Marcion's teaching. The speech about a better god without hell fire is sarcasm, not the writer's view."
+  },
+  {
+   "id": "p3",
+   "label": "Why a good God let humanity fall",
+   "ref": "Book II, ch. 5-6",
+   "lines": [
+    5435,
+    5659
+   ],
+   "anchor": {
+    "line": 5439,
+    "words": "Si deus bonus et praescius futuri"
+   },
+   "speaker": "The writer, first stating the Marcionite objection",
+   "questions": [
+    "C2.S7",
+    "C4.S3"
+   ],
+   "establishes": "States the objection that a good, foreseeing and powerful God would have stopped the fall, and answers that humanity was made with free will.",
+   "limit": "The first lines are the opponents' objection, stated to be answered. The answer is one theologian's defence of the Creator."
+  },
+  {
+   "id": "p4",
+   "label": "The heavenly Jerusalem and the thousand years",
+   "ref": "Book III, ch. 24",
+   "lines": [
+    8196,
+    8222
+   ],
+   "anchor": {
+    "line": 8212,
+    "words": "Denique ^proxime expunctum est orientali"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Holds an earthly kingdom before heaven, a thousand years in a city from heaven, and reports a city seen in the sky over Judaea.",
+   "limit": "The writer's own hope, tied to the new prophecy and to a report he had. The chapter's opening, on page 155, and the page after this passage are not in this scan."
+  },
+  {
+   "id": "p5",
+   "label": "The older gospel and the apostles' churches",
+   "ref": "Book IV, ch. 4-5",
+   "lines": [
+    8436,
+    8503
+   ],
+   "anchor": {
+    "line": 8440,
+    "words": "temporis ratio, ei praescribens auctoritatem"
+   },
+   "speaker": "The treatise's writer",
+   "questions": [
+    "C6.S4",
+    "C1.S7",
+    "C11.S7"
+   ],
+   "establishes": "Argues that what is older is truer, and that the apostles' churches have kept Luke's gospel and the others, which Marcion did not use.",
+   "limit": "One side of a dispute over gospel texts. The claims about Marcion's past and his editing are his opponent's. The scan lacks page 165, so the argument breaks between the two chapters."
+  },
+  {
+   "id": "p6",
+   "label": "Christ forbids divorce only on a condition",
+   "ref": "Book IV, ch. 34",
+   "lines": [
+    12916,
+    12944
+   ],
+   "anchor": {
+    "line": 12921,
+    "words": "enim illum condicionaliter nunc fedsse"
+   },
+   "speaker": "The writer, defending Moses and Christ together",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Argues Christ forbade divorce for the sake of marrying another, allowed separation for adultery, and agreed with Moses.",
+   "limit": "One writer's reading, shaped to show Christ does not contradict the Creator. It is argument, not a record of church practice. The scan lacks the next page, where it continues."
+  },
+  {
+   "id": "p7",
+   "label": "Abraham's bosom, a resting place for souls",
+   "ref": "Book IV, ch. 34",
+   "lines": [
+    12977,
+    13008
+   ],
+   "anchor": {
+    "line": 12987,
+    "words": "discernit Abrahae sinum pauperi"
+   },
+   "speaker": "The writer, answering Marcion",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Separates Abraham's bosom from the place of torment: a region not in heaven but higher, giving the just rest until the resurrection.",
+   "limit": "One writer's interpretation of the parable of the rich man and Lazarus, against Marcion's reading of it."
+  },
+  {
+   "id": "p8",
+   "label": "Women prophesying, and a challenge to show the gifts",
+   "ref": "Book V, ch. 8",
+   "lines": [
+    15784,
+    15853
+   ],
+   "anchor": {
+    "line": 15806,
+    "words": "dei sui dona, aliquos prophetas"
+   },
+   "speaker": "The writer, challenging Marcion",
+   "questions": [
+    "C2.S4",
+    "C8.S2"
+   ],
+   "establishes": "Says Paul silences women in church but lets them prophesy, veiled. Challenges Marcion to produce prophets, psalms, visions and interpreted tongues, and says his own side supplies them readily.",
+   "limit": "One writer reading Paul against Marcion. He asserts the gifts on his own side without describing particular cases here."
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "manichaean-texts-tuerkische-manichaica-aus-chotsch/turkish-manichaean-texts-from-chotscho-with-german-translati",
+ "file": "manichaean-texts_tuerkische-manichaica-aus-chotscho-1-in-abhandlungen-preuss-akademie-1911-deu-oui_le-coq1911.txt",
+ "title": "Turkish Manichaean texts from Chotscho, with German translation (Le Coq 1911)",
+ "row_ids": [
+  "manichaean-texts_tuerkische-manichaica-aus-chotscho-1-in-abhandlungen-preuss-akademie-1911-deu-oui_le-coq1911--turkish-manichaean-texts-from-chotscho-le-coq-1911"
+ ],
+ "work_lines": [
+  39106,
+  46585
+ ],
+ "in_brief": "Fragments of Manichaean religious writing in Turkish, found at Chotscho near Turfan and printed with A. von Le Coq's German translation. They include prayers, preaching with parables, accounts of the world's making and a grim legend. Le Coq calls his translation only an attempt.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Le Coq describes religious writings of the Manichaeans: remains of prayers, sermons explained by parables, accounts of the world's making, and a gruesome legend.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39163,
+     "words": "hören alle diese Handschriften der religiösen Literatur der Manichäer an"
+    },
+    {
+     "line": 39164,
+     "words": "es sind Reste von Gebeten"
+    },
+    {
+     "line": 39166,
+     "words": "Das Buchblatt T. II D. 176 endlich enthält eine grauen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Le Coq says the pieces came from two Turfan expeditions: some from a ruined Buddhist temple at Chotscho, the four larger manuscript remains from a vault among Manichaean ruins.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39152,
+     "words": "die sämtlich aus der buddhistischen Tempel"
+    },
+    {
+     "line": 39159,
+     "words": "wurden von meiner Expedition in einem Gewölbe des nordwestlichen Teiles"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Le Coq judges that all these manuscripts are translations, apparently from Middle Persian or Sogdian, made so literally that they are hard to render.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 39169,
+     "words": "Alle diese Manuskripte sind Übersetzungen, und zwar anscheinend"
+    },
+    {
+     "line": 39205,
+     "words": "haben unseres Erachtens den Versuch einer wörtlichen Wiedergabe so weit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The texts are in Turkish, printed here in transcription with a German translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39148,
+     "words": "Die vorliegenden türkischen Texte manichäisch-religiösen Inhalts"
+    },
+    {
+     "line": 39212,
+     "words": "Die hier gegebenen Übersetzungen machen keinen An"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Le Coq says his translations claim to be no more than an attempt. The pages are full of gaps and question marks, and the held file is a scan whose transcribed Turkish is partly garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39213,
+     "words": "spruch darauf, mehr als ein Versuch zu sein"
+    },
+    {
+     "line": 8,
+     "words": "the transcribed Turkish is partly garbled"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is Le Coq's Türkische Manichaica aus Chotscho I, presented to the Prussian Academy in October 1911 and issued in April 1912, inside the Academy's 1911 volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39134,
+     "words": "in der Sitzung der phil.-hist. Klasse aui 19. Oktober 1911"
+    },
+    {
+     "line": 39135,
+     "words": "Zum Druck verordnet am gleichen Tage, atisgegeben am 25. April 1912"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are Manichaeans' own religious writings. One leaf calls Mani light and divine, and says he trains the Elect and the Auditor by his wise knowledge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41323,
+     "words": "Kr selbst der lichte göttliche Mani"
+    },
+    {
+     "line": 41330,
+     "words": "den Auditor durch sein weises Wissen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "authorship",
+   "statement": "A colophon-like passage names one Zimtu. Le Coq takes Zimtu to be the person who made the copy, perhaps also the translation, or had it made.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43307,
+     "words": "lich der Name der Person, die die Kopie"
+    },
+    {
+     "line": 40016,
+     "words": "Ich, Zimtu (Zimtu?), ich"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "One leaf gives a date: the 522nd year, a year of the Pig, after the divine Mani went to the heaven of the gods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40052,
+     "words": "Im fihifhundertundzweiund"
+    },
+    {
+     "line": 40055,
+     "words": "zwanzigsten Jahre -Schwein«"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "Le Coq reckons that year as AD 795, probably when the book was made. He says it seems to put Mani's death in 273; Flügel had earlier argued for 274 or 275.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 43309,
+     "words": "veranlaßt hat. Das Datum entsprechend dem Jahr 795 p. Ghr."
+    },
+    {
+     "line": 43322,
+     "words": "ist, scheint nach unserem Fragment der Tod des Mani auf das Jahr 273"
+    },
+    {
+     "line": 43319,
+     "words": "Jahren 274 oder 275 stattgefunden haben muß"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "Notes added later to one leaf come from Auditors who say they recited it. They ask those who recite it after them to name or remember them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42084,
+     "words": "Auditor, habe bei der Rückkehr aus"
+    },
+    {
+     "line": 42104,
+     "words": "ehrerbietig rezitiert."
+    },
+    {
+     "line": 42155,
+     "words": "rezitieren sollte, die sollen mich zu nennen"
+    },
+    {
+     "line": 42271,
+     "words": "Welche (>l3cklichen die» rc/.iticreii sollten"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "In one creation fragment, as Le Coq reads it, the god Chormuzta cannot leave hell by his own strength. Le Coq suggests he is the Primal Man, and leaves the question to Iranian specialists.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43362,
+     "words": "augenscheinlich nicht imstande ist, aus eigener Kraft zum Himmel"
+    },
+    {
+     "line": 43404,
+     "words": "Chormuzta = Urmensch setzt: die Iranisten mögen entscheiden"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "One leaf's blessing seems tied to a prince's accession, a reading Le Coq prints with a question mark. He thinks the leaf holds the colophon of a prayer book.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 41824,
+     "words": "Regierungsantrittes (?) wegen"
+    },
+    {
+     "line": 43650,
+     "words": "Dieses Blatt scheint das Kolophon eines Gebetbuches zu enthalten"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Le Coq thinks the prince's title may date that leaf: an Arslan Tarkan, king of Ferghana, is reported around the middle of the eighth century. He leaves the matter to historians.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43651,
+     "words": "und mag uns durch den Fürstentitel eine Datierung überliefern"
+    },
+    {
+     "line": 43654,
+     "words": "nach denen dieser Fürst um die Mitte des achten Jahrhunderts"
+    },
+    {
+     "line": 43675,
+     "words": "müssen wir den Historikern und"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Le Coq thinks the great teacher of Tocharistan named on the prayer-book leaf is probably the Mudja of the Kara-Balgassun inscription.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 39216,
+     "words": "aus Tocharistan, den wir für den Mudja der Inschrift von"
+    },
+    {
+     "line": 43635,
+     "words": "ist wahrscheinlich identisch mit Schlegels Mudja"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the occasion of the pieces other than the prayer-book leaf: Le Coq's introduction, lines 39148-39232, and the colophon notes, lines 43304-43325 and 43650-43676"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the texts were first composed or translated: Le Coq's introduction, lines 39148-39232, and notes, lines 43560-43700"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A drunken man and a corpse",
+   "ref": "T. II D. 176, a legend",
+   "lines": [
+    39255,
+    39582
+   ],
+   "anchor": {
+    "line": 39297,
+    "words": "legte er sich •• Und als er infolge seines Rausches"
+   },
+   "speaker": "The narrator of a legend",
+   "questions": [],
+   "establishes": "A man the text calls righteous, drunk, takes a corpse for one of his own household and lies with it. Waking at daybreak he sees what he has done, flees in horror and washes.",
+   "limit": "One leaf from a longer legend, with words the editor could not translate. It is a story, not a report of an event."
+  },
+  {
+   "id": "p2",
+   "label": "Parables, then the suffering of beings born in bodies",
+   "ref": "T. II D. 173a, first double leaf",
+   "lines": [
+    39593,
+    39853
+   ],
+   "anchor": {
+    "line": 39669,
+    "words": "selbst durchbricht •• und so wie"
+   },
+   "speaker": "A teacher whose explanation is reported; not named in these lines",
+   "questions": [],
+   "establishes": "Likenesses of things turning on their own source, such as fire on wood and a louse on a person, lead to beings born into plants and bodies, who suffer and curse one another.",
+   "limit": "Broken and partly untranslated; the translator marks several words as doubtful and calls the part about cursing obscure to him. It is one stretch of preaching."
+  },
+  {
+   "id": "p3",
+   "label": "A plea to a gracious Father, then a dated colophon",
+   "ref": "T. II D. 173a, second leaf",
+   "lines": [
+    39856,
+    40084
+   ],
+   "anchor": {
+    "line": 39915,
+    "words": "sind wir gegangen, ungefährdet sind wir gekommen!"
+   },
+   "speaker": "A 'we' addressing a fatherly king, then a voice naming Zimtu",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The speakers long to see the Father's face, admit they have not done all he commanded, and ask mercy. When such prayers are prayed, the Great King will show his face. A dated note follows.",
+   "limit": "One prayer, in a literal translation the editor calls an attempt. He thinks the leaf probably holds the closing hymn and colophon of the book or a section. The scan is rough."
+  },
+  {
+   "id": "p4",
+   "label": "A god brought up from hell and the sky and earth made",
+   "ref": "T. II D. 173b",
+   "lines": [
+    40087,
+    40357
+   ],
+   "anchor": {
+    "line": 40194,
+    "words": "aus der Hölle aufwärts machten sie aufsteigen"
+   },
+   "speaker": "A narrator of cosmogony",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Gods raise Chormuzta out of hell, separate the five gods from him, then set about making the tenfold blue heaven, the earth and the zodiac.",
+   "limit": "One fragment in a translation the editor calls an attempt. He notes it differs from the accounts in the Fihrist and the Chuastuanift."
+  },
+  {
+   "id": "p5",
+   "label": "Food, desire and the body",
+   "ref": "T. II D. 173d",
+   "lines": [
+    40360,
+    40603
+   ],
+   "anchor": {
+    "line": 40513,
+    "words": "Jene deine Sündenlust, die von außen"
+   },
+   "speaker": "A teacher addressing 'you'",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Sinful desire, mixed into food and drink from outside, enters the body, joins the desire already there, and grows as fire grows in dry wood.",
+   "limit": "A broken leaf whose argument is only partly followed even by its editor. It is teaching, not a report of how people ate or lived."
+  },
+  {
+   "id": "p6",
+   "label": "Mani as teacher, and five ways of appearing",
+   "ref": "T. II D. 171, front",
+   "lines": [
+    41308,
+    41578
+   ],
+   "anchor": {
+    "line": 41327,
+    "words": "Bureau ist • den Klee tus"
+   },
+   "speaker": "The text of a prayer book leaf",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Mani, light and divine, trains the Elect and the Auditor by wise knowledge. Burkhans and angels then appear in five ways, each likened to a deity: gentleness, strictness, beauty, wisdom, changing form.",
+   "limit": "A damaged leaf from what Le Coq thinks was the end of a prayer book. Later hands filled its blank lines; those notes are printed separately."
+  },
+  {
+   "id": "p7",
+   "label": "Blessings on a prince, the Elect and the scribe",
+   "ref": "T. II D. 171, back",
+   "lines": [
+    41579,
+    42049
+   ],
+   "anchor": {
+    "line": 41902,
+    "words": "Von den Sünden befreit zu werden"
+   },
+   "speaker": "The writer of a colophon prayer",
+   "questions": [],
+   "establishes": "A dedication and blessing that names places and a prince. It asks honour for the Elect, freedom from sins for the Auditors, health for 'us', and souls worthy of the heaven of the gods.",
+   "limit": "A formal blessing at the end of one book, as Le Coq reads it. Names and places are damaged and partly unexplained."
+  },
+  {
+   "id": "p8",
+   "label": "Mar Amu arrives to spread the law",
+   "ref": "T. II D. 177",
+   "lines": [
+    42420,
+    42760
+   ],
+   "anchor": {
+    "line": 42586,
+    "words": "das göttliche Gesetz, will ich verbreiten, sagte er"
+   },
+   "speaker": "A story about Mar Amu, with a sorcerer's reply and thoughts",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Mar Amu, a teacher, goes about a city asking alms. He tells a sorcerer he means to settle and spread the divine law. The sorcerer privately expects him to die and be of use.",
+   "limit": "A very broken story preserved in Turkish translation. Le Coq calls Mar Amu a disciple of Mani; that does not make this an eyewitness account."
+  }
+ ]
+}

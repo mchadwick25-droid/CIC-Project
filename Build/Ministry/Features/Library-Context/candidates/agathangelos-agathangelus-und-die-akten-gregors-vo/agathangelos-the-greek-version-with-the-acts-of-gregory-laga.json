@@ -1,0 +1,510 @@
+{
+ "schema_version": 1,
+ "work_key": "agathangelos-agathangelus-und-die-akten-gregors-vo/agathangelos-the-greek-version-with-the-acts-of-gregory-laga",
+ "file": "agathangelos_agathangelus-und-die-akten-gregors-von-armenien-grc-deu_lagarde1887.txt",
+ "title": "Agathangelos in Greek, with the Acts of Gregory of Armenia (Lagarde's 1887 edition)",
+ "row_ids": [
+  "agathangelos_agathangelus-und-die-akten-gregors-von-armenien-grc-deu_lagarde1887--agathangelos-greek-version-lagarde-1887"
+ ],
+ "work_lines": [
+  129,
+  9995
+ ],
+ "in_brief": "Two Greek works in one edition: the history of Armenia's conversion under the name of Agathangelos, and a separate Life of Gregory. The history's writer tells King Tiridates that he saw the events; Duchesne and Langlois reject that claim. Its date and its first language are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints two Greek works: the history of Armenia's conversion under the name of Agathangelos, including Gregory's martyrdom, and a separate Life, conduct and martyrdom of Gregory, called his Acts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "maprbprov tod Aylov I’pmyoptov"
+    },
+    {
+     "line": 7661,
+     "words": "DIE AKTEN GREGORS VON ARMENIEN."
+    },
+    {
+     "line": 7664,
+     "words": "Btos Aal moiırela Hal maprhbptov"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The history's heading names Agathangelos. Near its end the writer, speaking as \"we\", tells King Tiridates he wrote at the king's command, having seen the deeds and heard the teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "Ipöroyos ’Ayadayıyedov"
+    },
+    {
+     "line": 7446,
+     "words": "BaoıkEwv Tiprösrs, odyypapeıv ca drojpvipara"
+    },
+    {
+     "line": 7470,
+     "words": "Yearal Eyevonsda Toy Terpaypevav Epyav"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Duchesne (1910) calls the claim to be the king's secretary a forgery and the history full of fables, yet partly resting on real facts. Langlois also rejects the eyewitness claim.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 19656,
+     "words": "le  rédacteur  prétend  être  le  propre"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 19659,
+     "words": "légendes  reposent  sur  certaines  données  topographiques"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 19678,
+     "words": "encore  assez  de  fables  et  surtout  de  bévues"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 13743,
+     "words": "ait pu dire qu’il fut témoin oculaire"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "From an error about the emperor Marcian, Duchesne argues that the surviving Greek and Armenian forms are hardly older than the late fifth century, though most is earlier. Langlois puts the rewriting early that century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 19695,
+     "words": "La  confusion  relative  à  Marcien  prouve"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 19697,
+     "words": "l'histoire  d'Agathange  remonte  à  peine  à  la  fin  du  V"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 19700,
+     "words": "connaissait  Agathange  à  peu  près  tel  qu'il  nous  est"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 13782,
+     "words": "être entreprise au commencement du cinquième"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Lagarde concludes that this Greek was translated from the Armenian, arguing from its New Testament quotations, and calls its Greek plainly the work of a barbarian.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10920,
+     "words": "Daß A° aus A? übersetzt worden ist"
+    },
+    {
+     "line": 11306,
+     "words": "Das in A° vorliegende Griechisch ist ohne alle Frage"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Lagarde also mentions some traces that seemed to him to point to a Syriac original behind the Greek, yet he counts its derivation from the Armenian as proven.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10835,
+     "words": "Ich habe einige Spuren zu finden gemeint, die auf ein syrisches Original"
+    },
+    {
+     "line": 11303,
+     "words": "halte ich durch Vorstehendes für erbracht"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Langlois holds it proven that the Armenian is the source of the Greek, but a late note in his volume reports the reverse: the surviving Armenian was translated from Greek in the seventh century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 13668,
+     "words": "démontré que le texte arménien a servi de"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 14156,
+     "words": "parvenu est une traduction faite sur une version"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Lagarde says the Greek history is known from a single Florence manuscript, Laurentiana VII 25, of the twelfth century, and that Stilting first edited it, in the Acta Sanctorum in 1762.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "schrift der Laurentiana VII 25 erhaltene Werk des Agathangelus"
+    },
+    {
+     "line": 89,
+     "words": "aus dem zwölften Jahrhunderte stammenden Urschrift"
+    },
+    {
+     "line": 84,
+     "words": "Iohannes Stilting herausgegeben"
+    },
+    {
+     "line": 10361,
+     "words": "der florentiner Handschrift"
+    },
+    {
+     "line": 10362,
+     "words": "der einzigen die bekannt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Lagarde's 1887 edition compares the Florence manuscript afresh. For the Acts it uses three Vatican manuscripts and Migne's printing among the works of Symeon Metaphrastes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "April 1885 zu Florenz"
+    },
+    {
+     "line": 7632,
+     "words": "Griechisch stehn jene Akten in J-PMignes patrologia graeca 115"
+    },
+    {
+     "line": 7637,
+     "words": "drei Handschriften des Vatican kopiert"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text: its header calls the Greek garbled, and the editor's notes on manuscript readings stand between the lines of the story. Check quotations against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the German is clean; the Greek is garbled throughout"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The history presents itself as records composed at King Tiridates' command and set down in writing so that later generations would keep what had happened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7446,
+     "words": "odyypapeıv ca drojpvipara"
+    },
+    {
+     "line": 7452,
+     "words": "napeöwnev HA TTS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The closing address is to King Tiridates, and it also looks to people of coming generations who will read the written account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7446,
+     "words": "BaoıkEwv Tiprösrs"
+    },
+    {
+     "line": 7453,
+     "words": "Ele TÜpNowv Toy"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "It is told from inside the new Christian order: Gregory and the martyrs are holy, the king is converted, and the old gods' worship is the work of demons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5877,
+     "words": "ol yap Öainoves Öpdarnopaväs"
+    },
+    {
+     "line": 5951,
+     "words": "0 68 Baoıleds Beßamdels Ey 77 mioreı"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The Acts begin with the same story of Parthian and Persian kingship, and Lagarde marked in their margin the matching paragraphs of his Agathangelos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7651,
+     "words": "ich am Rande auf die Paragraphen meines Agathangelus verwiesen"
+    },
+    {
+     "line": 7665,
+     "words": "Tnc @v Ilepo@v apync eis Hapdovs"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Harnack accepts Gutschmid's case that a connected Life of Gregory can be separated out of the history, and that this Life's account of Armenia's conversion and the years just after is trustworthy.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 9522,
+     "words": "eine  große  zusammen"
+    },
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 9525,
+     "words": "glaubwürdig  ist"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Langlois's 1867 volume, also held, prints Stilting's Greek and Latin beside a French translation of the Armenian. Langlois says he cut purely religious passages, so it is a partial aid to this damaged scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 14051,
+     "words": "prend le texte grec et la version latine"
+    },
+    {
+     "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+     "line": 14058,
+     "words": "nous avons cru devoir faire des suppressions"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Greek version was made: Lagarde's preface, lines 60-125, his commentary, lines 10340-11310, Langlois's introduction, lines 13574-14180, and Duchesne, lines 19590-19700"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for the Acts of Gregory as a separate work: Lagarde's introduction to them, lines 7615-7660, and his commentary, lines 10340-11310"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gregory refuses to honour the goddess",
+   "ref": "Agathangelos, Greek, sections 21-24",
+   "lines": [
+    987,
+    1152
+   ],
+   "anchor": {
+    "line": 1005,
+    "words": "Amoxpıdeis SE T'pnyöpros einev"
+   },
+   "speaker": "The narrator, King Tiridates and Gregory in dialogue",
+   "questions": [
+    "C9.S2",
+    "C11.S2",
+    "C9.S4"
+   ],
+   "establishes": "Told to honour the goddess Artemis, Gregory answers that God has servants obey earthly masters, as he has served the king, but he may give God's honour to no one else.",
+   "limit": "A speech set in a later Christian narrative, not a court record. It shows how the tradition pictured loyalty and its limit."
+  },
+  {
+   "id": "p2",
+   "label": "The death of Rhipsime and her companions",
+   "ref": "Agathangelos, Greek, sections 83-84",
+   "lines": [
+    3708,
+    3758
+   ],
+   "anchor": {
+    "line": 3711,
+    "words": "Eöitoov YAwoooroumom"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Officers cut out Rhipsime's tongue, burn and mutilate her as a warning to all who resist royal orders. Of seventy and more companions, thirty-two are killed seeking the bodies, then one sick woman.",
+   "limit": "A martyr story with legendary features; Duchesne singles out this episode for its improbable marvels. It shows what was honoured, not a verified count."
+  },
+  {
+   "id": "p3",
+   "label": "The stricken king asks Gregory for pardon",
+   "ref": "Agathangelos, Greek, sections 90-95",
+   "lines": [
+    3944,
+    4218
+   ],
+   "anchor": {
+    "line": 4121,
+    "words": "Tpmröpros Eon npäs adrods"
+   },
+   "speaker": "The narrator and Gregory",
+   "questions": [
+    "C14.S1",
+    "C2.S2"
+   ],
+   "establishes": "After a vision to the king's sister, Gregory is brought out; king and nobles beg pardon; he speaks of the one God they call his, and of affliction as God's loving discipline.",
+   "limit": "A miracle narrative and a sermon placed in Gregory's mouth; it reflects the tradition's teaching, not a transcript."
+  },
+  {
+   "id": "p4",
+   "label": "Temples pulled down and their wealth handed on",
+   "ref": "Agathangelos, Greek, sections 130-133",
+   "lines": [
+    5834,
+    6006
+   ],
+   "anchor": {
+    "line": 5868,
+    "words": "ÖLEWEPLGAY TOls TTWYOLS"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C9.S5",
+    "C10.S6"
+   ],
+   "establishes": "Gregory and the king break down shrines and images, give temple gold and silver to the poor or to church use, and assign temple lands to the church.",
+   "limit": "Told approvingly by the winning side. The temple clergy and worshippers do not give their own account in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "Gregory chosen and ordained at Caesarea",
+   "ref": "Agathangelos, Greek, sections 135-139",
+   "lines": [
+    6026,
+    6264
+   ],
+   "anchor": {
+    "line": 6179,
+    "words": "yivaraı obvoöos Ertoxnönwv"
+   },
+   "speaker": "The narrator, with the king's letter to Leontius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Visions move king and Gregory; the king and nobles send him to Leontius of Caesarea, where bishops in synod lay the gospel on his head and their hands on him.",
+   "limit": "One story of one leader's appointment, shaped as Armenia's founding account; the nobles' and king's part is as the narrator tells it."
+  },
+  {
+   "id": "p6",
+   "label": "Mass baptism in the Euphrates and first communion",
+   "ref": "Agathangelos, Greek, sections 148-149",
+   "lines": [
+    6619,
+    6678
+   ],
+   "anchor": {
+    "line": 6627,
+    "words": "Hol Eßantıse nAvras"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Gregory baptises the royal family and army in the river in the threefold name, with a pillar of light. They receive the eucharist, and a martyrs' feast replaces an old festival.",
+   "limit": "The numbers, more than a hundred and fifty thousand in a day and four million in seven days, and the marvels are the narrator's claims."
+  },
+  {
+   "id": "p7",
+   "label": "Schools for priests' sons and the first bishops",
+   "ref": "Agathangelos, Greek, sections 150-153",
+   "lines": [
+    6679,
+    6831
+   ],
+   "anchor": {
+    "line": 6752,
+    "words": "TOdg Ev Ev 9 obpa Ötalerrw"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C8.S7",
+    "C6.S1",
+    "C12.S3"
+   ],
+   "establishes": "Children, especially sons of the old priests, are gathered into schools with teachers and support, some taught in Syriac and some in Greek; some are later ordained bishops.",
+   "limit": "A royal policy described with approval in a later telling. What the children and their families felt reaches us only through the narrator."
+  },
+  {
+   "id": "p8",
+   "label": "The writer says how he composed the history",
+   "ref": "Agathangelos, Greek, sections 171-172",
+   "lines": [
+    7445,
+    7543
+   ],
+   "anchor": {
+    "line": 7470,
+    "words": "Yearal Eyevonsda Toy Terpaypevav"
+   },
+   "speaker": "The writer, speaking as \"we\" to King Tiridates",
+   "questions": [
+    "C16.S1",
+    "C16.S2"
+   ],
+   "establishes": "The writer says Tiridates ordered the record, that it follows Greek learning, and that it rests on what he saw and heard, not on old report.",
+   "limit": "This is the text's claim about itself. Duchesne and Langlois reject it; read it with their judgement in view."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"file":"optatus_appendix-decem-monumentorum-lat_ziwsa1893-csel26-tei.txt","sha256":"5a2a5fe818d24907774eb81261008f264c61a187f28b8e57a4b6151ff5360497","extractor":"1.0","language":["lat"],"method":"markup","grade":"marked-up","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":9286},"sections":[
+["toc",1,"Appendix decem monumentorum ueterum ad Donatistarum -historiam pertinentium.",105,117,69,0,"a46f0937e81e"],
+["MSS",1,"MSS",118,121,12,0,"7876e0e98381"],
+["chapter1",1,"chapter 1",122,708,3740,0,"3bc6ba950b09"],
+["chapter2",1,"chapter 2",709,1051,1989,0,"0455e69e3065"],
+["chapter3",1,"chapter 3",1052,1158,620,0,"325037680052"],
+["chapter4",1,"chapter 4",1159,1254,492,0,"1d6adc742a79"],
+["chapter5",1,"chapter 5",1255,1356,582,0,"0446fbcb0ff7"],
+["chapter6",1,"chapter 6",1357,1391,176,0,"27995c44b24b"],
+["chapter7",1,"chapter 7",1392,1457,360,0,"6c81a0bfe82f"],
+["chapter8",1,"chapter 8",1458,1476,91,0,"f34e3215af1a"],
+["chapter9",1,"chapter 9",1477,1528,255,0,"a6f8205dffe2"],
+["chapter10",1,"chapter 10",1529,1663,785,0,"c1d9775a90e1"]
+]}

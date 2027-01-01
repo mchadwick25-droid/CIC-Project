@@ -1,0 +1,23 @@
+{"file":"ward-wilfrid_life-and-times-of-cardinal-wiseman-v1_1897.txt","sha256":"8650769192c0711d8713a1961726a3c6ecdb25731dc4b844d9ab2590674e0004","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":193408,"covered":0.954,"families":{"chapter":{"n":18,"missing":0,"resets":0,"quality":0.99,"clean":0.94,"median_words":9487,"ok":true}},"contents_lines":[[271,331],[283,329],[14960,15017],[25274,25322]]},"sections":[
+["preface",1,"PREFACE",65,271,1243,1,"e121e7b64668"],
+["contents",1,"CONTENTS",274,347,182,1,"de53308ca127"],
+["chapter1",1,"CHAPTER T ' ' / BOYHOOD • . \\ _ : / I802-I8I8",350,1044,4693,2,"93acb652167b"],
+["chapter2",1,"CHAPTER II / EARLY IMPRESSIONS OF ROME",1047,2217,8647,0,"a67cbb659691"],
+["chapter3",1,"CHAPTER III / ORIENTAL STUDIES",2220,4080,13128,0,"a43c24b44b85"],
+["chapter4",1,"CHAPTER IV / RECTOR OF THE ENGLISH COLLEGE",4083,5273,8702,0,"7a70f61d2eb8"],
+["chapter5",1,"CHAPTER V",5276,6404,8248,0,"453fb1e48990"],
+["chapter6",1,"CHAPTER VI / THE ENGLISH * PAPISTS ' '",6407,9313,20753,0,"9b65a006f2d6"],
+["chapter7",1,"CHAPTER VII / WISEMAN IN ENGLAND",9316,11114,12869,0,"a271c54a38d0"],
+["chapter8",1,"CHAPTER VIII / LAST YEARS IN ROME",11117,12750,12581,0,"5890a0e96720"],
+["chapter9",1,"CHAPTER IX / ENGLAND AKD THE CATHOLIC MOVEMENT",12753,14048,10310,0,"ac4ee7f5aa7b"],
+["chapter10",1,"CHAPTER X / THE DONATISTS AND THE PUSEYITES",14051,15111,7534,0,"8a7cf082abfb"],
+["chapter11",1,"CHAPTER XI / PRESIDENT OF OSCOTT",15114,16246,8776,0,"9486bb019722"],
+["chapter12",1,"CHAPTER XII / TRACT NO. 90",16249,17487,9487,0,"b98008d70039"],
+["chapter13",1,"CHAPTER XIII / THE ROMEWARD MOVEMENT",17490,18563,8268,0,"1470db0bae90"],
+["chapter14",1,"CHAPTER XIV / THE GOING OUT OF '45",18566,19157,4156,0,"0d945ac8bb6c"],
+["chapter15",1,"CHAPTER XV / THE NEOPHYTES",19160,20543,10678,0,"ebefaa80b341"],
+["chapter16",1,"CHAPTER XVI / A NEW POPE AND A NEW HIERARCHY",20546,22086,11596,0,"241b46810401"],
+["chapter17",1,"CHAPTER XVII / CARDINAL ARCHBISHOP OF WESTMINSTER",22089,23723,12592,0,"183751c76232"],
+["chapter18",1,"CHAPTER XVIII / THE PAPAL AGGRESSION",23726,25190,11566,0,"9c0e250c6a76"],
+["appendix",1,"APPENDICES",25193,26335,7319,1,"5a5d34a507bf"]
+]}

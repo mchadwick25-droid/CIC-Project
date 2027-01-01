@@ -1,0 +1,21 @@
+{"file":"smith_aggrey-of-africa_1929.txt","sha256":"f0e22435bb0c6af21d7f7cd54071ed7a7ca8ebb10b7b1aac64b0af17d69fd0bf","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":104263,"covered":0.965,"families":{"chapter":{"n":16,"missing":0,"resets":0,"quality":0.97,"clean":0.88,"median_words":6550,"ok":true}},"contents_lines":[[371,427]]},"sections":[
+["preface",1,"PREFACE",208,339,662,1,"c27c93d2b990"],
+["contents",1,"CONTENTS",342,790,847,1,"f17447477321"],
+["chapter1",1,"CHAPTER I / THE MAN",793,1320,4274,0,"e66d64b5f69d"],
+["chapter2",1,"CHAPTER II / ANTECEDENTS AND BIRTH",1323,1895,4248,2,"fe75aaa05310"],
+["chapter3",1,"CHAPTER III / EARLY YEARS",1898,2600,4951,0,"43501112bf3d"],
+["chapter4",1,"CHAPTER IV / AIMING HIGHER",2603,3234,4576,0,"80ae03ee25a8"],
+["chapter5",1,"CHAPTER V / STUDENT AND PROFESSOR AT LIVINGSTONE",3237,3666,3229,0,"39e97a79a2f0"],
+["chapter6",1,"CHAPTER VI / HOME LIFE",3669,4351,5209,0,"a18d83507f4b"],
+["chapter7",1,"CHAPTER VII",4354,5284,7090,2,"258d01a8be95"],
+["chapter8",1,"CHAPTER VIII / AT COLUMBIA UNIVERSITY",5287,6014,5548,0,"7f5b7b06b53a"],
+["chapter9",1,"CHAPTER IX / BLACK AND WHITE",6017,7326,9470,0,"6ab2d829c46d"],
+["chapter10",1,"CHAPTER X / THE FIRST COMMISSION",7329,8289,7499,0,"3e0726316452"],
+["chapter11",1,"CHAPTER XI / IN SOUTH AFRICA",8292,9278,7374,0,"ce8baf1ec601"],
+["chapter12",1,"CHAPTER XII / IN AMERICA",9281,10125,6550,0,"64e8e493f00f"],
+["chapter13",1,"CHAPTER XIII / THE SECOND COMMISSION",10128,11117,7221,0,"d7a354f82fa3"],
+["chapter14",1,"CHAPTER XIV / THE GENESIS OF ACHIMOTA",11120,12161,7899,0,"e667a7655321"],
+["chapter15",1,"CHAPTER XV / TOIL AND SUCCESS",12164,13383,8979,0,"2904759f5294"],
+["chapter16",1,"CHAPTER XVI / THE HOME-GOING",13386,14250,6529,0,"b7ee481fe0db"],
+["index",1,"INDEX",14253,15082,1845,1,"cacf17c4ae90"]
+]}

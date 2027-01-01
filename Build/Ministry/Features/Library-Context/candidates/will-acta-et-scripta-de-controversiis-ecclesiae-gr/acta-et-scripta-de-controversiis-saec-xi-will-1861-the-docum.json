@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "will-acta-et-scripta-de-controversiis-ecclesiae-gr/acta-et-scripta-de-controversiis-saec-xi-will-1861-the-docum",
+ "file": "will_acta-et-scripta-de-controversiis-ecclesiae-graecae-et-latinae-saec-xi-grc-lat_1861.txt",
+ "title": "Acts and writings of the eleventh-century quarrel between the Greek and Latin churches (Will, 1861)",
+ "row_ids": [
+  "will_acta-et-scripta-de-controversiis-ecclesiae-graecae-et-latinae-saec-xi-grc-lat_1861--acta-et-scripta-de-controversiis-saec-xi-will-1861-the"
+ ],
+ "work_lines": [
+  4184,
+  24850
+ ],
+ "in_brief": "Cornelius Will's 1861 collection of the Greek and Latin documents of the quarrel of 1053 and 1054, with some later pieces. It holds both sides' letters and condemnations. Will's notes take the Latin side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Cornelius Will gathers the Greek and Latin documents of the eleventh-century quarrel between the churches: letters, a dialogue, replies, sentences of excommunication, a synod's edict and short treatises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1530,
+     "words": "l. Leonis Achridani epist."
+    },
+    {
+     "line": 1554,
+     "words": "Fragmentum disputationis adversus Graecos"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The pieces have different writers, among them Leo of Ohrid, Pope Leo IX, Cardinal Humbert, Nicetas the monk, Michael Keroularios, Peter of Antioch and Theophylact of Bulgaria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4855,
+     "words": "SERMONEM TRANSLATA"
+    },
+    {
+     "line": 16730,
+     "words": "EPISTOLA 1. AD PETRUM PATRIARCHAM ANTIOCHENUM"
+    },
+    {
+     "line": 21816,
+     "words": "BULGARORUM ARCHIEPISCOPI LIBELLUS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Who wrote the opening letter against unleavened bread is disputed. Humbert's Latin heads it with Michael and Leo of Ohrid; Will argues from a Greek manuscript that Leo wrote it alone.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4858,
+     "words": "Michael, universalis patriarcha"
+    },
+    {
+     "line": 4228,
+     "words": "In inscriptione epistolae nostrae Leo Achridanus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Will dates Leo IX's first reply to 1053 and a later letter to January 1054. The synod's edict is headed July. He places Theophylact's piece about 1070.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5269,
+     "words": "Hoe reponsum brevi, postquam literae"
+    },
+    {
+     "line": 5273,
+     "words": "consignata est mense Januario"
+    },
+    {
+     "line": 15093,
+     "words": "dominum Michaélem , mense Julio"
+    },
+    {
+     "line": 4169,
+     "words": "circiter annum 1070"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Will says the letter sent to John of Trani was above all what made the old contentions break out again.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1370,
+     "words": "Libellus ille, qui prae ceterisin causa fuit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The pieces address particular people, among them John of Trani, Michael, the emperor Constantine Monomachos and Peter of Antioch; some are public sentences or treatises.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1530,
+     "words": "l. Leonis Achridani epist."
+    },
+    {
+     "line": 1532,
+     "words": "Leonis IX epistola ad Constantinum Monomachum"
+    },
+    {
+     "line": 1543,
+     "words": "XII. Leonis IX epistola ad Petrum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is Will's 1861 edition published by Elwert at Leipzig and Marburg, with long prolegomena. He prints the Greek of the first letter for the first time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1261,
+     "words": "SUMPTIBUS N. €. ELWERTI BIBLIOPOLAE"
+    },
+    {
+     "line": 4190,
+     "words": "nunc primum typis exscribitur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The documents are in Latin or Greek. For Greek pieces Will keeps earlier Latin translations, correcting them where he thought them wrong or rough.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1398,
+     "words": "Interpretationem Latinam libellorum Graece scriptorum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The Greek of the first letter comes from a fifteenth-century Munich manuscript. Will says it differs in many places from Humbert's Latin translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4192,
+     "words": "Cod. Monac. 286"
+    },
+    {
+     "line": 4214,
+     "words": "Lectio codicis nostri multis locis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Will judges the report of the embassy under Humbert's name careful and truthful, and says that comparing the two sides shows Michael invented much.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14788,
+     "words": "diligentiam et veritatem prae se fert"
+    },
+    {
+     "line": 14790,
+     "words": "intelligemus Michaelem multa"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Will's note on the Greek synod's edict calls it full of trickery, pride and lies. His notes argue the Latin side, so weigh them apart from the documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15100,
+     "words": "Hoc decretum omnia genera doli"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Leo IX's letter quotes the forged Donation of Constantine as genuine. Will notes it was shown false only in the fifteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6160,
+     "words": "has literas spurias esse demum saeculo XV. innotuisse"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Each side accuses the other of forgery: the synod's edict says the seals on the legates' letters had been tampered with, while Humbert's report says Michael falsified their sentence.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15657,
+     "words": "quod manifesto litterarum sigilla"
+    },
+    {
+     "line": 14926,
+     "words": "Michaélem falsasse chartam legatorum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is rough: Greek and Latin columns and footnotes run together on the same lines. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15091,
+     "words": "περὶ τοῦ ῥιφέντος"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Will argues the legates set out in 1054, against scholars who put the embassy in 1053. He relies on the January 1054 date of the letter they carried.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4111,
+     "words": "capite 87 narratur (mortem Leonis noni"
+    },
+    {
+     "line": 4114,
+     "words": "Januario (a. 1054)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "By the dates Will gives, Leo IX died in April 1054. The legates laid their sentence on the altar in July, so the pope they spoke for was already dead.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4111,
+     "words": "mortem Leonis noni XIII Cal. Maj. 1054"
+    },
+    {
+     "line": 14825,
+     "words": "nuntii XVII Kal"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Will's preface and contents, lines 1250-1560; prolegomena, lines 4140-4183"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The letter against unleavened bread",
+   "ref": "Document I, Latin version",
+   "lines": [
+    4854,
+    5196
+   ],
+   "anchor": {
+    "line": 4870,
+    "words": "mystice 5 indecenter custoditis"
+   },
+   "speaker": "Leo of Ohrid; Humbert's Latin heading adds Michael",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The writer objects to unleavened bread, Sabbath customs and eating strangled animals as Jewish or pagan, and argues from the Gospels and the Greek word for bread that the Lord's bread was leavened.",
+   "limit": "A polemical letter, with scornful words about Jews, read here in an opponent's translation. The Greek text stands earlier in the volume, and Will's notes list where the Latin adds or changes words."
+  },
+  {
+   "id": "p2",
+   "label": "The first see is judged by no one",
+   "ref": "Document II, Leo IX to Michael",
+   "lines": [
+    5857,
+    6186
+   ],
+   "anchor": {
+    "line": 5898,
+    "words": "Nicaena approbante ac subsoribente"
+   },
+   "speaker": "Pope Leo IX",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Leo tells the patriarch that no mortal may judge the Roman see, and supports Rome's headship with Christ's words to Peter and a long quotation from Constantine's Donation.",
+   "limit": "The pope's own claim in a dispute. Will calls the Donation spurious, though his note defends the pope for using it."
+  },
+  {
+   "id": "p3",
+   "label": "Humbert's report of the embassy",
+   "ref": "Document VIII",
+   "lines": [
+    14765,
+    14931
+   ],
+   "anchor": {
+    "line": 14875,
+    "words": "diei sabbati chartam. excommunicationis"
+   },
+   "speaker": "The report under Humbert's name; Will thinks the legates issued it and Humbert wrote it",
+   "questions": [
+    "C15.S4"
+   ],
+   "establishes": "The report says Nicetas condemned his own tract, Michael avoided talks, and the legates laid an excommunication on the main altar of Saint Sophia before clergy and people.",
+   "limit": "One side's account, written to justify what they did. The synod's edict tells it differently."
+  },
+  {
+   "id": "p4",
+   "label": "The sentence of excommunication",
+   "ref": "Documents IX and X",
+   "lines": [
+    14962,
+    15060
+   ],
+   "anchor": {
+    "line": 14993,
+    "words": "Michaélem abusive"
+   },
+   "speaker": "Humbert, Peter of Amalfi and Frederick",
+   "questions": [
+    "C15.S4",
+    "C2.S5"
+   ],
+   "establishes": "The legates praise the emperor and city, then condemn Michael and his followers on a list of charges, including cutting the Spirit's procession from the Son out of the creed.",
+   "limit": "A sentence against named people and their followers. Its charges are the accusers' claims, not a fair account of Greek practice."
+  },
+  {
+   "id": "p5",
+   "label": "The synod's answer: beards, married priests, the Spirit",
+   "ref": "Document XI",
+   "lines": [
+    15287,
+    15600
+   ],
+   "anchor": {
+    "line": 15386,
+    "words": "improbi daemonis machinas!) sed ex Patre"
+   },
+   "speaker": "The Constantinople synod, under Michael",
+   "questions": [
+    "C2.S5",
+    "C6.S6"
+   ],
+   "establishes": "The edict defends unshaven beards and communion from married priests, rejects adding the Son to the creed, and argues the Spirit proceeds from the Father.",
+   "limit": "An official condemnation issued in the heat of the quarrel, read here partly in Latin translation."
+  },
+  {
+   "id": "p6",
+   "label": "Keroularios's version of the legates' visit",
+   "ref": "Document XIII, first letter to Peter, chapters 6-9",
+   "lines": [
+    17213,
+    17421
+   ],
+   "anchor": {
+    "line": 17240,
+    "words": "adulteratum et litteras plenas doli"
+   },
+   "speaker": "Michael Keroularios writing to Peter of Antioch",
+   "questions": [
+    "C15.S4",
+    "C6.S2"
+   ],
+   "establishes": "Michael says the legates were haughty, handed him a letter whose seal he found tampered with, and withdrew. He reports a rumour that Peter still names the pope in the diptychs.",
+   "limit": "One party's account to a fellow patriarch he wants on his side. In reply Peter denies naming the pope and corrects Michael's history.",
+   "read_with": "Peter of Antioch's reply to Michael"
+  },
+  {
+   "id": "p7",
+   "label": "Peter of Antioch urges moderation",
+   "ref": "Document XV, Peter to Michael, chapters 18-22",
+   "lines": [
+    19305,
+    19485
+   ],
+   "anchor": {
+    "line": 19466,
+    "words": "tentiam, si in adjectione symboli corrigantur"
+   },
+   "speaker": "Peter, patriarch of Antioch",
+   "questions": [
+    "C2.S5",
+    "C7.S2",
+    "C15.S4"
+   ],
+   "establishes": "Peter says Michael does well to resist the addition to the creed. If that is corrected he would ask nothing more, even about unleavened bread, and he begs Michael to bend.",
+   "limit": "One patriarch's private counsel. He still thinks the addition wrong and says he has argued against unleavened bread."
+  },
+  {
+   "id": "p8",
+   "label": "Theophylact: not many errors, one that touches the faith",
+   "ref": "Theophylact's address, chapters 1-3",
+   "lines": [
+    21819,
+    22141
+   ],
+   "anchor": {
+    "line": 21843,
+    "words": "τὸ φέρον πρὸς αὐτὸ τῆς πίστεως"
+   },
+   "speaker": "Theophylact, archbishop of Bulgaria",
+   "questions": [
+    "C2.S5",
+    "C15.S4"
+   ],
+   "establishes": "Asked to answer Latin errors, he says they are not many or able to divide the churches, except one: saying in the creed that the Spirit proceeds from the Son.",
+   "limit": "A later and milder Greek voice; Will dates it about 1070. The Latin column here is awkward, so follow the Greek."
+  }
+ ]
+}

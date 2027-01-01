@@ -1,0 +1,331 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/on-luke-x-22-in-illud-omnia-mihi-tradita-sunt",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Athanasius on Luke 10:22, 'All things were delivered to me'",
+ "row_ids": [
+  "npnf204_athanasius--on-luke-x-22-in-illud-omnia-mihi-tradita-sunt"
+ ],
+ "work_lines": [
+  20691,
+  21055
+ ],
+ "in_brief": "A short tract by Athanasius answering the Arian use of 'all things were delivered to me'. He refers the saying to the Incarnation and the restoring of humanity. The editor says it predates 342 and that Athanasius later read the verse differently.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition presents this short tract as the work of Athanasius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20711,
+     "words": "Athanasius meets this"
+    },
+    {
+     "line": 20720,
+     "words": "subsequently maintained by Athanasius"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor says it was written while Eusebius of Nicomedia was alive, as its first sentence shows, and so no later than the summer of 342.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20702,
+     "words": "during the lifetime"
+    },
+    {
+     "line": 20703,
+     "words": "not later than the summer of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor conjectures about 335, before Athanasius's first exile, but his list of writings gives 328-335 with a question mark. He finds no conclusive evidence beyond the limit of 342.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20727,
+     "words": "Beyond the fact that the tract was written before"
+    },
+    {
+     "line": 20732,
+     "words": "we may conjecturally place it about 335"
+    },
+    {
+     "line": 7293,
+     "words": "In Illud Omnia"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a memorandum or short article explaining one Gospel saying, Luke 10:22, with its parallel in Matthew 11:27.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20701,
+     "words": "This memorandum or short"
+    },
+    {
+     "line": 20708,
+     "words": "The tract is a reply to the Arian argument"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It answers those of Arius's party, who argued that if all things were delivered to the Son, there was once a time when he did not have them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20754,
+     "words": "from not perceiving this they of the sect of"
+    },
+    {
+     "line": 20756,
+     "words": "say, if all things were delivered"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues against one side and in hard words, naming Eusebius and his fellows with the sect of Arius and calling their view impiety.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20755,
+     "words": "indulge impiety against the Lord"
+    },
+    {
+     "line": 20789,
+     "words": "Vain, therefore, is the opinion of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Athanasius wrote in Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7712,
+     "words": "with all the feebleness of the Greek"
+    },
+    {
+     "line": 7714,
+     "words": "Athanasius writes with nerve and"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the English in volume 4 of the second series of Nicene and Post-Nicene Fathers, edited by Archibald Robertson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 880,
+     "words": "ARchibald Robertson"
+    },
+    {
+     "line": 895,
+     "words": "In preparing the present"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "After referring Luke's saying to the Incarnation, the tract argues from John 16:15, that all the Father has is the Son's, to show the Son's unity with the Father.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20886,
+     "words": "in John, ‘All things whatsoever"
+    },
+    {
+     "line": 20889,
+     "words": "But when He desires to declare His unity"
+    },
+    {
+     "line": 20936,
+     "words": "seeing that the Saviour said"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor says Athanasius later dropped this reading for one against Sabellians (Orations III.35), conceding nothing to the Arians. Yet III.39 quotes the saying and refers what the Son received to his flesh.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20719,
+     "words": "The interpretation of the main text"
+    },
+    {
+     "line": 20721,
+     "words": "he explains it of the Son, as safeguarding"
+    },
+    {
+     "line": 20723,
+     "words": "does not involve any concession to the Arian use"
+    },
+    {
+     "line": 52776,
+     "words": "mentions, not for His own sake, but for the flesh"
+    },
+    {
+     "line": 52780,
+     "words": "He asked then glory, yet He had said, ‘All things"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Its abrupt start and partial treatment have led some to call it a fragment. The editor answers that the conclusion is evidently complete.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20704,
+     "words": "The somewhat abrupt beginning"
+    },
+    {
+     "line": 20706,
+     "words": "led to the inference that the work is a fragment"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The opposing argument is given here in the writer's own report of what they say, followed at once by his reply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20756,
+     "words": "say, if all things were delivered"
+    },
+    {
+     "line": 20760,
+     "words": "But this point will furnish all the clearer an"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor warns that two things here differ from Athanasius's mature writing: the dramatic scene in which the Son offers to be sent, and the phrase 'three subsistences'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20809,
+     "words": "dramatic representation of the Mission of the Son"
+    },
+    {
+     "line": 21043,
+     "words": "language of Athan. himself in his later"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "editor's introduction and the tract, lines 20693-21055"
+  },
+  {
+   "field": "place",
+   "looked_in": "lines 20693-21055"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "editor's introduction, lines 20696-20733"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The argument from 'all things' and the first reply",
+   "ref": "§1",
+   "lines": [
+    20746,
+    20791
+   ],
+   "anchor": {
+    "line": 20756,
+    "words": "say, if all things were delivered"
+   },
+   "speaker": "Athanasius, stating the Arian argument and answering it",
+   "questions": [
+    "C1.S2",
+    "C2.S5"
+   ],
+   "establishes": "He reports the argument that the Son once lacked all things, and answers that the saying concerns the Incarnation, not rule over creation.",
+   "limit": "The opposing case is in his words. The editor says he later read the verse differently."
+  },
+  {
+   "id": "p2",
+   "label": "Why humanity was delivered to the incarnate Son",
+   "ref": "§2",
+   "lines": [
+    20796,
+    20868
+   ],
+   "anchor": {
+    "line": 20816,
+    "words": "then it was that, saying"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "He describes the fall's ruin and says all was delivered to the Word made man, as to a physician, to restore it, bear the judgment and abolish death.",
+   "limit": "One account within an argument about a single verse, not a full treatment of salvation. The editor notes that the scene of the Son offering to be sent stands alone in Athanasius's writings."
+  },
+  {
+   "id": "p3",
+   "label": "The threefold Holy and the undivided Triad",
+   "ref": "§6",
+   "lines": [
+    21008,
+    21055
+   ],
+   "anchor": {
+    "line": 21029,
+    "words": "But away with the folly of these haters"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He rejects a reading that ranks the three utterances of Holy as descending degrees. He says the threefold Holy shows three perfect subsistences, and the word Lord one essence.",
+   "limit": "A controversial reply; the opposing explanation is known here only from his rejection of it."
+  }
+ ]
+}

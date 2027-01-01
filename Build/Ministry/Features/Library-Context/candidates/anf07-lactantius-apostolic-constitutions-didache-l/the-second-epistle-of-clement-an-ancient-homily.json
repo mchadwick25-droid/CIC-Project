@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/the-second-epistle-of-clement-an-ancient-homily",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "The Second Epistle of Clement (an ancient homily)",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--the-second-epistle-of-clement-an-ancient-homily"
+ ],
+ "work_lines": [
+  17727,
+  18251
+ ],
+ "in_brief": "A sermon read aloud in Christian worship, long called a second letter of Clement. It urges repentance, good works and care of the body with judgment in view. Its author, date and city are not settled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The American editor follows Lightfoot: an unknown author, probably a presbyter. Bryennios, Hilgenfeld and Harnack each proposed a different Clement.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17794,
+     "words": "Bryennios stands almost alone in claiming"
+    },
+    {
+     "line": 17788,
+     "words": "the work of an unknown author"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Edinburgh notice says it is now generally regarded as falsely ascribed to Clement, though the Alexandrian manuscript, not later than the fifth century, calls it an epistle and names him.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17836,
+     "words": "falsely ascribed to Clement"
+    },
+    {
+     "line": 17836,
+     "words": "it is both styled an Epistle"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Lightfoot dated it about 120 to 140. The editor favours the first half of that century, without an exact time; Hilgenfeld's view would mean the later second century; an editor of Eusebius says mid-century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17788,
+     "words": "between a. d. 120 and 140"
+    },
+    {
+     "line": 17790,
+     "words": "there is nothing to determine the exact time of composition"
+    },
+    {
+     "line": 17790,
+     "words": "the first half of the second century as the probable period"
+    },
+    {
+     "line": 20218,
+     "words": "about the middle of the second century",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Lightfoot thought it was preached at Corinth, citing its athletic images. Harnack gave it to a third Clement, who may have lived at Rome; an editor of Eusebius also says probably Rome.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17788,
+     "words": "The allusions to the athletic games are in favour of Corinth"
+    },
+    {
+     "line": 17796,
+     "words": "he supposes, in the Shepherd of Hermas"
+    },
+    {
+     "line": 17798,
+     "words": "a third Clement may have lived at Rome"
+    },
+    {
+     "line": 20218,
+     "words": "It was probably written in Rome",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a sermon: the speaker says that after the scripture has been heard he reads an appeal so the hearers may heed what is written.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18219,
+     "words": "after the God of truth hath been heard"
+    },
+    {
+     "line": 18221,
+     "words": "I read to you an entreaty"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preacher addresses brothers and sisters and includes himself among people who once worshipped stones, wood and metal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17867,
+     "words": "worshipping stones and wood"
+    },
+    {
+     "line": 18217,
+     "words": "Wherefore, brethren and sisters"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The speaker says he is exhorting them to repent with the whole heart, so as to save themselves and the reader among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18223,
+     "words": "that ye may give heed to the things that are written"
+    },
+    {
+     "line": 18223,
+     "words": "repent with the whole heart"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preacher calls himself an utter sinner, still tempted, and speaks of being admonished by the presbyters along with his hearers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18207,
+     "words": "being an utter sinner"
+    },
+    {
+     "line": 18183,
+     "words": "while we are admonished by the presbyters"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The edition works from Greek text in two manuscripts, with a Syriac version found in 1876 as a further witness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17768,
+     "words": "contains the only complete copy of the Greek text"
+    },
+    {
+     "line": 17776,
+     "words": "a new (Syriac) source for the text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The ending was missing until Bryennios published the whole Greek text in 1875; the Alexandrian manuscript had only about three-fifths.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17768,
+     "words": "the Alexandrian manuscript contains only three-fifths"
+    },
+    {
+     "line": 17768,
+     "words": "The entire Greek text of both Epistles was given to the public by Bryennios"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The earlier part is the Edinburgh translation with added notes; the newly recovered ending was translated anew. A note at chapter 13, the first wholly new chapter, says the editor supplied the chapter headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17826,
+     "words": "The portion already translated in the Edinburgh volume"
+    },
+    {
+     "line": 18073,
+     "words": "The headings to the chapters have been supplied by the editor"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "It quotes sayings of the Lord not found in the canonical Gospels, one of which a note traces to the lost Gospel according to the Egyptians.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18049,
+     "words": "the Gospel according to the Egyptians, no longer extant"
+    },
+    {
+     "line": 17941,
+     "words": "No such conversation is recorded in Scripture"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The Edinburgh notice quotes Eusebius: a second letter of Clement exists, less notable, and he knew of no ancients who had used it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17836,
+     "words": "we know of none of the ancients that have made use of it"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The American editor judges the style poor and the arrangement confused, while quoting Lightfoot that as the earliest sermon of its kind it has great value.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17804,
+     "words": "The style of the homily is poor"
+    },
+    {
+     "line": 17820,
+     "words": "As the earliest example of its kind"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor ranks the Alexandrian manuscript most trustworthy, then usually the Syriac above Bryennios's copy. For the recovered ending he calls the Syriac very valuable for correcting that copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17780,
+     "words": "the first is most trustworthy"
+    },
+    {
+     "line": 17782,
+     "words": "correcting the obvious blunders of the Greek copy"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The preacher urges holy and righteous works. He also tells hearers to keep the flesh as God's temple, because they will be judged in the flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17973,
+     "words": "works of holiness and righteousness"
+    },
+    {
+     "line": 18015,
+     "words": "preserve the flesh as the temple of God"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Think of Christ as of God",
+   "ref": "ch. 1",
+   "lines": [
+    17849,
+    17880
+   ],
+   "anchor": {
+    "line": 17851,
+    "words": "you should think of Jesus Christ as of God"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C1.S2",
+    "C4.S1"
+   ],
+   "establishes": "The preacher asks hearers to think of Jesus as of God and judge, and to make a return for being saved from idol worship.",
+   "limit": "One preacher's exhortation; it states the claim and does not argue it."
+  },
+  {
+   "id": "p2",
+   "label": "Keep the baptism; strive for the crown",
+   "ref": "chs. 6-7",
+   "lines": [
+    17953,
+    17998
+   ],
+   "anchor": {
+    "line": 17973,
+    "words": "unless we keep our baptism holy and undefiled"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C4.S4",
+    "C4.S5"
+   ],
+   "establishes": "Hearers must keep their baptism undefiled and struggle like athletes; those who break the seal are warned with undying worm and unquenched fire.",
+   "limit": "A sermon's warning. 'Seal' meaning baptism is the editor's 'probably'."
+  },
+  {
+   "id": "p3",
+   "label": "Repent while still in this world",
+   "ref": "ch. 8",
+   "lines": [
+    17999,
+    18008
+   ],
+   "anchor": {
+    "line": 18001,
+    "words": "no further power of confessing or repenting"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C3.S5",
+    "C4.S4"
+   ],
+   "establishes": "Like clay before firing, a person can be remade only now; after leaving the world no further confession or repentance is possible.",
+   "limit": "One sermon, of the second century by the editor's dating. Its subject is a person's own repentance; it is a warning, not a full account of what follows death."
+  },
+  {
+   "id": "p4",
+   "label": "The same flesh will be judged and rewarded",
+   "ref": "ch. 9",
+   "lines": [
+    18009,
+    18024
+   ],
+   "anchor": {
+    "line": 18011,
+    "words": "this very flesh shall not be judged, nor rise again"
+   },
+   "speaker": "The preacher, answering a view he rejects",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Against anyone who says the flesh will not be judged or rise, he says people were called in the flesh and will be rewarded in it.",
+   "limit": "The rejected view appears only in the preacher's words; its holders are not named."
+  },
+  {
+   "id": "p5",
+   "label": "When deeds do not match words",
+   "ref": "ch. 13",
+   "lines": [
+    18071,
+    18100
+   ],
+   "anchor": {
+    "line": 18093,
+    "words": "For the Gentiles, when they hear from our mouth"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Outsiders admire the teaching on loving enemies, then mock when they see Christians love neither those who hate them nor even those who love them, and the Name is blasphemed.",
+   "limit": "A preacher's self-criticism of his community, not an outsider's report."
+  },
+  {
+   "id": "p6",
+   "label": "Repentance, fasting, prayer and almsgiving",
+   "ref": "ch. 16",
+   "lines": [
+    18155,
+    18174
+   ],
+   "anchor": {
+    "line": 18167,
+    "words": "Almsgiving therefore is a good thing"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "Almsgiving is ranked above fasting and prayer and said to lighten the burden of sin; yet love covers many sins and prayer from a good conscience delivers from death.",
+   "limit": "One sermon's ranking. The editor finds it seemingly contradicted by the next sentence, and reports that Lightfoot seems to suspect a corrupt text."
+  },
+  {
+   "id": "p7",
+   "label": "Go home remembering; the coming judgment",
+   "ref": "ch. 17",
+   "lines": [
+    18175,
+    18204
+   ],
+   "anchor": {
+    "line": 18183,
+    "words": "but also when we have returned home"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Hearers should heed at home too, remembering the Lord's commandments, not only while the presbyters admonish them. At Christ's appearing, unbelievers and those who denied Jesus by word or deed are punished in unquenchable fire.",
+   "limit": "This is preaching meant to move hearers; it shows one preacher's picture of judgment."
+  },
+  {
+   "id": "p8",
+   "label": "Why the good are not rewarded at once",
+   "ref": "chs. 19-20",
+   "lines": [
+    18215,
+    18251
+   ],
+   "anchor": {
+    "line": 18235,
+    "words": "we see the unrighteous having riches"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C14.S1",
+    "C7.S4"
+   ],
+   "establishes": "After the scripture reading the preacher reads his appeal; he says quick reward would turn godliness into business, so the righteous wait.",
+   "limit": "The closing lines about a spirit loaded with chains are obscure, as the notes say."
+  }
+ ]
+}

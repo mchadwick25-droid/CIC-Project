@@ -1,0 +1,23 @@
+{"file":"cunninghame-graham_brazilian-mystic-antonio-conselheiro_1920.txt","sha256":"6686061eb6915b5808ae4980910b61ac2d7c79439e2b6050cbcf40f7a921cfe2","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":68386,"covered":0.769,"families":{"chapter":{"n":19,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":2764,"ok":true}},"contents_lines":[[473,5185]]},"sections":[
+["preface",1,"PREFACE",157,435,1743,1,"d3cb06418e12"],
+["introduction",1,"INTRODUCTION",437,2568,13848,5,"4188ffe03d29"],
+["chapter1",1,"CHAPTER I",2572,3178,4006,0,"5f866e9a7917"],
+["chapter2",1,"CHAPTER II",3182,3543,2316,0,"e0a7ec58a18e"],
+["chapter3",1,"CHAPTER III",3547,3991,2989,0,"7767a923e2d0"],
+["chapter4",1,"CHAPTER IV",3995,4637,4137,0,"e32a33e489db"],
+["chapter5",1,"CHAPTER V",4641,4880,1533,0,"202be70ce7e6"],
+["chapter6",1,"CHAPTER VI",4884,5216,2220,0,"7dc679924789"],
+["chapter7",1,"CHAPTER VII",5220,5711,2953,0,"28f6c1e4c29b"],
+["chapter8",1,"CHAPTER VIII",5714,6270,3556,0,"f7d41da77de2"],
+["chapter9",1,"CHAPTER IX",6274,6592,2090,0,"25411e2d8975"],
+["chapter10",1,"CHAPTER X",6596,7126,3539,0,"3a7b7382108f"],
+["chapter11",1,"CHAPTER XI",7129,7656,3552,0,"ee568204e6b2"],
+["chapter12",1,"CHAPTER XII",7660,8026,2490,0,"511fea155a9a"],
+["chapter13",1,"CHAPTER XIII",8029,8424,2687,0,"21defe38c5a4"],
+["chapter14",1,"CHAPTER XIV",8427,8865,3036,0,"757a67f20bab"],
+["chapter15",1,"CHAPTER XV",8869,9298,2787,0,"e82399adf71f"],
+["chapter16",1,"CHAPTER XVI",9302,9687,2434,0,"a39163c6f646"],
+["chapter17",1,"CHAPTER XVII",9690,10053,2349,0,"cf8daae757e2"],
+["chapter18",1,"CHAPTER XVIII",10057,10482,2742,0,"fd024add19b1"],
+["chapter19",1,"CHAPTER XIX",10486,10759,1197,0,"2395e62b6d36"]
+]}

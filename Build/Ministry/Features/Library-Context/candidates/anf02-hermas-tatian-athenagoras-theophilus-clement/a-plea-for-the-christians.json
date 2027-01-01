@@ -1,0 +1,494 @@
+{
+ "schema_version": 1,
+ "work_key": "anf02-hermas-tatian-athenagoras-theophilus-clement/a-plea-for-the-christians",
+ "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+ "title": "Athenagoras, A Plea for the Christians",
+ "row_ids": [
+  "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--a-plea-for-the-christians"
+ ],
+ "work_lines": [
+  11404,
+  13437
+ ],
+ "in_brief": "Athenagoras, an Athenian Christian philosopher, petitions Marcus Aurelius and Commodus. He asks that Christians be judged by their deeds, answers charges of atheism, cannibalism and incest, and describes their teaching and conduct. The older notice dates it about 177, but editors disagree.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work's heading names Athenagoras the Athenian, philosopher and Christian; the older notice says he was an Athenian philosopher who had embraced Christianity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11408,
+     "words": "By Athenagoras the Athenian: Philosopher and Christian"
+    },
+    {
+     "line": 11363,
+     "words": "Athenagoras, that he was an Athenian philosopher"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The plea is addressed to the emperors Marcus Aurelius and Lucius Aurelius Commodus, praised as philosophers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11412,
+     "words": "To the Emperors Marcus Aurelius Anoninus"
+    },
+    {
+     "line": 11414,
+     "words": "more than all, philosophers."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The older notice dates the plea about 177; Goodspeed (1914) between 177 and 180. Maran, reprinted in 1872, argues for 176 and reports others who chose 166 or 168.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11366,
+     "words": "was presented to the Emperors Aurelius and Commodus"
+    },
+    {
+     "line": 15576,
+     "words": "Athenagoras, ein Athenienser, hat zwischen 177 und",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 15344,
+     "words": "Contra Labbaeus, Pagius et Dodwellus",
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt"
+    },
+    {
+     "line": 15435,
+     "words": "Sed illius ad annum 176 referendae necessitatem",
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Athenagoras says Christians are harassed, plundered and killed for their name alone, and asks for the same legal treatment as others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11451,
+     "words": "you allow us to be harassed, plundered"
+    },
+    {
+     "line": 11506,
+     "words": "we also may feel grateful to you"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He answers three charges: atheism, Thyestean feasts (eating human flesh) and incestuous intercourse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11553,
+     "words": "Three things are alleged against us: atheism, Thyestean"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a reasoned defence in the form of a petition to rulers, arguing from poets, philosophers, prophets and Christian conduct.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11453,
+     "words": "venture, therefore, to lay a statement of our case before you"
+    },
+    {
+     "line": 11810,
+     "words": "If we satisfied ourselves with advancing such"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for Christians to outsiders in power, presenting them as loyal, pious and gentle; read its picture of conduct as a defence, not a survey.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11450,
+     "words": "of all men most piously and righteously disposed towards the Deity"
+    },
+    {
+     "line": 13427,
+     "words": "that we are pious, and gentle, and temperate"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The plea was written in Greek. Otto's 1857 Greek text is held separately; this volume gives only an English version.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc",
+     "file": "athenagoras_legatio-grc_otto1857.txt"
+    },
+    {
+     "line": 11307,
+     "words": "Greek of Tatian, Theophilus, and Athenagoras"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is B. P. Pratten's English translation, in the American reprint of the Ante-Nicene Fathers, with bracketed notes added by its editor, A. Cleveland Coxe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11210,
+     "words": "[Translated by the Rev. B. P. Pratten.]"
+    },
+    {
+     "line": 189,
+     "words": "with brief prefaces and occasional notes"
+    },
+    {
+     "line": 193,
+     "words": "A. CLEVELAND COXE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The older notice finds only two early references to Athenagoras and calls Eusebius's silence remarkable. An 1890 note favours Harnack's theory that the plea had circulated under Justin's name.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11347,
+     "words": "Only two references"
+    },
+    {
+     "line": 11357,
+     "words": "is very remarkable that Eusebius should have been altogether silent"
+    },
+    {
+     "line": 24243,
+     "words": "But the explanation given by Harnack",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 24254,
+     "words": "The erasure of the name of Athenagoras",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The older notice says his only other surviving work is On the Resurrection, probably written somewhat later; Goodspeed also calls it later.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 11367,
+     "words": "but the only other production"
+    },
+    {
+     "line": 11369,
+     "words": "this work was composed somewhat later than the"
+    },
+    {
+     "line": 15579,
+     "words": "noch einen spater",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The notice thinks Philip of Side's claim that Athenagoras headed the Alexandrian school is probably wrong, and says Eusebius contradicts it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11370,
+     "words": "Philip of Side also"
+    },
+    {
+     "line": 11372,
+     "words": "but this is probably incorrect"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The bracketed notes add the editor's own polemic and moral advice, for example against Latin Eucharistic teaching; these are not Athenagoras.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12013,
+     "words": "as the Latins now teach, was unknown to Athenagoras"
+    },
+    {
+     "line": 13355,
+     "words": "book of my own, rebuking this inquity"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Goodspeed (1914) thinks it was probably written at Rome, pointing to chapter 16. Maran thinks it was offered during the emperor's eastern journey of 176, not at Rome the next year.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15577,
+     "words": "wahrscheinlich zu Rom (c. 16)",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 15437,
+     "words": "Sive enim Athenis vixerit",
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt"
+    },
+    {
+     "line": 15442,
+     "words": "Romam anno sequenti venisse",
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Goodspeed says all other manuscripts of the two works go back to one copied in 914. An 1890 note instead has the works reappear under Athenagoras's name in the eleventh century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15581,
+     "words": "Arethas-Codex, Paris. Graec. 451",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 15583,
+     "words": "Alle anderen Handschriften der beiden Schriften",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 24257,
+     "words": "first appear again under his name in the eleventh century",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "In chapter 32 a warning about a second kiss is quoted as from 'the Logos'. The translator thinks it probably comes from an apocryphal writing.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13229,
+     "words": "If any one kiss a second time"
+    },
+    {
+     "line": 13233,
+     "words": "Probably from some"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Punished for a name: the plea opens",
+   "ref": "Chs. I-II",
+   "lines": [
+    11417,
+    11546
+   ],
+   "anchor": {
+    "line": 11451,
+    "words": "you allow us to be harassed, plundered"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Athenagoras says other peoples follow their own customs freely, while Christians are persecuted for their name and should be judged by their acts like anyone else.",
+   "limit": "An advocate's account to the emperors; it shows how he described the pressure, not how many suffered or where."
+  },
+  {
+   "id": "p2",
+   "label": "One God, the Son as his Logos, the Spirit",
+   "ref": "Ch. X",
+   "lines": [
+    11838,
+    11887
+   ],
+   "anchor": {
+    "line": 11850,
+    "words": "concerning either God the Father or the Son."
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C2.S3",
+    "C2.S4"
+   ],
+   "establishes": "He confesses one uncreated God, a Son who is the Father's Logos, the Spirit as an effluence of God, and many angels as ministers.",
+   "limit": "An early defence in philosophers' terms, before the later creeds; do not read later Trinitarian definitions into it."
+  },
+  {
+   "id": "p3",
+   "label": "Love of enemies, shown by uneducated people and old women",
+   "ref": "Chs. XI-XII",
+   "lines": [
+    11892,
+    11966
+   ],
+   "anchor": {
+    "line": 11921,
+    "words": "But among us you"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C9.S3",
+    "C10.S7",
+    "C3.S1"
+   ],
+   "establishes": "He quotes the command to love and pray for persecutors, says artisans and old women show it in deeds, and gives God's judgment as the reason.",
+   "limit": "Written to persuade rulers of Christian innocence; it states an ideal he claims is practised."
+  },
+  {
+   "id": "p4",
+   "label": "Marriage for children, virginity, no second marriage",
+   "ref": "Ch. XXXIII",
+   "lines": [
+    13244,
+    13281
+   ],
+   "anchor": {
+    "line": 13248,
+    "words": "reckoning her his wife whom he has married"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "He says Christians marry to have children, that many men and women grow old unmarried, and that remarriage, even after a wife's death, is disguised adultery.",
+   "limit": "One apologist's strict statement to rulers. The editor's note in these lines, citing Hippolytus, a hostile witness, says Callistus of Rome allowed even third marriages among clergy."
+  },
+  {
+   "id": "p5",
+   "label": "No bloodshed: gladiators, abortion, exposing infants, slaves",
+   "ref": "Ch. XXXV",
+   "lines": [
+    13317,
+    13365
+   ],
+   "anchor": {
+    "line": 13324,
+    "words": "And yet we have slaves, some more and some fewer"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C8.S5",
+    "C9.S4",
+    "C8.S3",
+    "C12.S1"
+   ],
+   "establishes": "He says Christians own slaves, cannot bear to see a man put to death even justly, shun gladiatorial shows, and call abortion and exposing infants murder.",
+   "limit": "A defence against the charge of cannibalism; slaveholding comes up only because slaves would be witnesses.",
+   "read_with": "Skip the long bracketed editorial notes."
+  },
+  {
+   "id": "p6",
+   "label": "Why hope of judgment keeps them from wrong",
+   "ref": "Ch. XXXI",
+   "lines": [
+    13134,
+    13179
+   ],
+   "anchor": {
+    "line": 13168,
+    "words": "persuaded that when we are removed from the present life we shall live"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C3.S1",
+    "C3.S4"
+   ],
+   "establishes": "He says the faithful will live a heavenly life with God, others a worse one in fire, and that humans are not made to be annihilated.",
+   "limit": "His argument that such a hope makes wrongdoing unlikely; a brief statement, not a full account of judgment."
+  },
+  {
+   "id": "p7",
+   "label": "Resurrection bodies and the charge of eating flesh",
+   "ref": "Ch. XXXVI",
+   "lines": [
+    13370,
+    13417
+   ],
+   "anchor": {
+    "line": 13372,
+    "words": "Who, then, that believes in a resurrection, would make"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "He argues that those who expect bodies to rise would not eat them, and that the body will be punished along with the soul.",
+   "limit": "A short argument against the cannibalism charge; he puts the fuller discussion of resurrection off.",
+   "read_with": "His separate work On the Resurrection of the Dead, in this volume."
+  },
+  {
+   "id": "p8",
+   "label": "Prayer for the emperors and their rule",
+   "ref": "Ch. XXXVII",
+   "lines": [
+    13422,
+    13437
+   ],
+   "anchor": {
+    "line": 13429,
+    "words": "the things they ask, than those who, like us, pray for your government"
+   },
+   "speaker": "Athenagoras, to the emperors",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "He says Christians pray that the emperors' rule pass from father to son and grow, so that they may live quietly and obey.",
+   "limit": "A closing appeal to the rulers being petitioned; it shows the public stance offered to them."
+  }
+ ]
+}

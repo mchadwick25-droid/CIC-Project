@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "apology-for-lollard-doctrines-todd1842/an-apology-for-lollard-doctrines-todd-s-edition-middle-engli",
+ "file": "apology-for-lollard-doctrines_todd1842.txt",
+ "title": "An Apology for Lollard Doctrines (Todd's 1842 edition, Middle English)",
+ "row_ids": [
+  "apology-for-lollard-doctrines_todd1842--an-apology-for-lollard-doctrines-todd-s-edition-middle"
+ ],
+ "work_lines": [
+  105,
+  12637
+ ],
+ "in_brief": "A Middle English tract in which an unnamed writer answers points put to him on the pope, indulgences, preaching, the sacrament, images, charms and begging. Todd printed it in 1842 from one Dublin manuscript. He left open whether Wyclif wrote it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Todd, its 1842 editor, found no decisive reason to give the tract to Wyclif beyond its place in a manuscript among Wyclif's acknowledged writings, and no positive evidence against.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 677,
+     "words": "is no positive evidence against the supposition that the"
+    },
+    {
+     "line": 679,
+     "words": "there is no decisive reason for attributing it to him,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Todd printed it from one vellum manuscript at Trinity College, Dublin, which holds many other tracts. He calls the handwriting fourteenth or early fifteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "The manuscript is preserved in the library of Trinity"
+    },
+    {
+     "line": 121,
+     "words": "written, in the usual secretary hand of the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The title has no authority from the manuscript. Todd kept the scribe's errors and the old letters, and added punctuation, capitals and some marginal summaries and references.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1977,
+     "words": "That title is of course"
+    },
+    {
+     "line": 1839,
+     "words": "even its obvious errata have been religiously"
+    },
+    {
+     "line": 1873,
+     "words": "The marginal summaries, and references"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The text calls itself questions and answers. The author takes points put to him one by one and grants, explains or defends them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2070,
+     "words": "HERE are questiouns and ansueris putte"
+    },
+    {
+     "line": 3929,
+     "words": "An oper poynt is putt pus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Todd infers from its wording that it was delivered to an assembly of judges before whom the author had to defend his opinions.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 684,
+     "words": "appears, from several expressions, to have been delivered"
+    },
+    {
+     "line": 685,
+     "words": "to an assembly of judges, before whom the author was"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The author opens by denying any intent to speak against the general faith, and asks to be led back to the right way if he has strayed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2072,
+     "words": "First, I witnes bifor God Almi3ty"
+    },
+    {
+     "line": 2080,
+     "words": "Preying also ilke man to reduce me in to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Todd thought nothing in it need be later than Wyclif and that it came early in the movement. Some on the Camden Society's Council thought it later than Wyclif's lifetime.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1826,
+     "words": "No writer of a later date than"
+    },
+    {
+     "line": 1980,
+     "words": "some Members were of opinion that it bore internal"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The tract is in Middle English. The held scan garbles the old letter thorn, as 'f', 'p' or stray marks, so quotations need checking against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Language: enm"
+    },
+    {
+     "line": 9,
+     "words": "The Middle English text reads with thorn rendered as 'f'"
+    },
+    {
+     "line": 2087,
+     "words": ")?at ]?e pope is not ]?e vicar"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The author argues from Scripture, from church fathers such as Jerome and Augustine, and from church law, though one point he defends says church law is contrary to God's law.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2103,
+     "words": "seint Jerom ; Noght"
+    },
+    {
+     "line": 3945,
+     "words": "f e decre, and of er doctors mani, a corde"
+    },
+    {
+     "line": 5108,
+     "words": "law canoun is contrary to Goddis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "On the sacrament the author holds that the bread's substance remains after consecration and that the host is truly Christ's body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3929,
+     "words": "An oper poynt is putt pus"
+    },
+    {
+     "line": 3949,
+     "words": "fat f e sacred host is verreyli f e"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Todd's introduction summarises the points with his own judgments, for instance calling some 'well known errors of the Lollards'. Those are an 1842 editor's words, not the author's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 941,
+     "words": "errors of the Lollards"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Todd calls the work an elaborate defence of the Lollards' main tenets. If the speaker was not Wyclif himself, Todd says, he must have been one of his early followers and a well-read theologian.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 742,
+     "words": "the work is an elaborate"
+    },
+    {
+     "line": 746,
+     "words": "must have been one of his early followers"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Some argued against Wyclif as author because the Scripture quotations do not follow his version. Todd answers that works accepted as Wyclif's differ from it too.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "It has been suggested, indeed, as a circumstance in"
+    },
+    {
+     "line": 656,
+     "words": "we can draw no inference, as to"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Todd's introduction, lines 105-2060 (including the remark on dialect), and the tract's opening, lines 2070-2100"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Is the pope Christ's vicar?",
+   "ref": "Point I",
+   "lines": [
+    2070,
+    2283
+   ],
+   "anchor": {
+    "line": 2087,
+    "words": ")?at ]?e pope is not ]?e vicar of Crist nor of"
+   },
+   "speaker": "The unnamed author of the tract",
+   "questions": [
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "The author holds that a pope who fails to do Peter's office, and acts against it, is not in deed Christ's vicar; when he does it rightly, he is to be obeyed.",
+   "limit": "One author's defence of a point put to him. He ties the claim to conduct; he also grants that a lawfully ordained pope who does the office is Christ's vicar."
+  },
+  {
+   "id": "p2",
+   "label": "The sale of indulgences",
+   "ref": "Point II",
+   "lines": [
+    2284,
+    2514
+   ],
+   "anchor": {
+    "line": 2284,
+    "words": "Ofer two poyntis fat are put and askid"
+   },
+   "speaker": "The unnamed author, who first repeats the words of a church teacher he does not name",
+   "questions": [
+    "C4.S7",
+    "C10.S6"
+   ],
+   "establishes": "He repeats a teacher who says no apostle is read to have granted such indulgences. In his own words he then condemns clergy who sell pardons or sacraments for money.",
+   "limit": "One side's polemic; its stories about the court of Rome are hearsay. The author allows that indulgences may be 'sold' in a good sense, when granted justly and freely."
+  },
+  {
+   "id": "p3",
+   "label": "Every priest bound to preach; priest and bishop",
+   "ref": "Points V and VI",
+   "lines": [
+    3113,
+    3515
+   ],
+   "anchor": {
+    "line": 3210,
+    "words": "ilk prest is holdun to preche"
+   },
+   "speaker": "The unnamed author of the tract",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The author argues that each priest is bound to preach, and cites Jerome that priest and bishop were once the same.",
+   "limit": "His argument from older authorities, not a neutral history of church offices. It does not show how many priests preached."
+  },
+  {
+   "id": "p4",
+   "label": "The bread of the sacrament",
+   "ref": "Point XII",
+   "lines": [
+    3929,
+    4019
+   ],
+   "anchor": {
+    "line": 3929,
+    "words": "An oper poynt is putt pus"
+   },
+   "speaker": "The unnamed author of the tract",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He grants that bread's substance remains, first because Christ's body is itself the bread given for the world, and says the host is truly that body. He cites Paul, Ambrose, Augustine and church decrees.",
+   "limit": "One writer's guarded answer. It should not be read as a bare-symbol view, or as the view of every Lollard."
+  },
+  {
+   "id": "p5",
+   "label": "Candles, church buildings and the poor",
+   "ref": "Point XIII",
+   "lines": [
+    4020,
+    4169
+   ],
+   "anchor": {
+    "line": 4020,
+    "words": "kirks are not to be worschippid"
+   },
+   "speaker": "The unnamed author of the tract",
+   "questions": [
+    "C7.S4",
+    "C10.S4"
+   ],
+   "establishes": "He urges giving to the poor rather than multiplying candles and adornment, while allowing churches to be honoured honestly and in measure.",
+   "limit": "Advice and complaint from one author. He does not reject church buildings; he objects to excess, trading and abuses in them."
+  },
+  {
+   "id": "p6",
+   "label": "Images of the saints",
+   "ref": "Point XXIV",
+   "lines": [
+    5718,
+    5932
+   ],
+   "anchor": {
+    "line": 5718,
+    "words": "ymagis of seyntis are not to be worschipid"
+   },
+   "speaker": "The unnamed author of the tract",
+   "questions": [
+    "C7.S4",
+    "C2.S8",
+    "C13.S5"
+   ],
+   "establishes": "He lets an image serve as a book but forbids worshipping it, says many trust an image as if it were God, and quotes Clement that the living person is God's true image.",
+   "limit": "A critic's account of others' devotion. What worshippers of images believed is reported by their opponent."
+  },
+  {
+   "id": "p7",
+   "label": "Charms and words hung at the neck",
+   "ref": "Point XXVI",
+   "lines": [
+    6036,
+    6339
+   ],
+   "anchor": {
+    "line": 6036,
+    "words": "On ]?at charmis on no maner are"
+   },
+   "speaker": "The unnamed author of the tract",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "He holds charms unlawful and hanging words at the neck superstitious, and tells the sick to turn to God and to medicines God made.",
+   "limit": "Teaching against a practice; it suggests people used charms but does not measure how widely. The scan garbles some letters."
+  },
+  {
+   "id": "p8",
+   "label": "Should religious beg?",
+   "ref": "Point XXX",
+   "lines": [
+    6691,
+    6968
+   ],
+   "anchor": {
+    "line": 6769,
+    "words": "Vtterly a nedy man begging"
+   },
+   "speaker": "The unnamed author of the tract",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "He allows begging in real need but says able-bodied people, including clergy and religious, may not choose a life of begging.",
+   "limit": "A controversial argument aimed at begging religious, by an opponent. It does not measure how many begged or why."
+  }
+ ]
+}

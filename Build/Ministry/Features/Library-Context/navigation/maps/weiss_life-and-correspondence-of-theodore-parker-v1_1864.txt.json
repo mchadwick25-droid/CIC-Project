@@ -1,0 +1,17 @@
+{"file":"weiss_life-and-correspondence-of-theodore-parker-v1_1864.txt","sha256":"7dfdb4eb5f1bc932851c7147cc2c196e536a42a18e521e1f2e9c0c875b256ce6","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",5,5,2871]],"evidence":{"words":255132,"covered":0.991,"families":{"chapter":{"n":14,"missing":1,"resets":0,"quality":0.99,"clean":0.79,"median_words":16464,"ok":true}},"contents_lines":[[276,354],[745,765],[1549,1667],[3046,3048],[3066,3075],[3097,5405],[5414,5418],[8574,8588],[8991,9001],[11938,12029],[16324,16332],[19162,19202],[22377,22412],[22779,22956],[22973,22988],[23003,23014],[23337,23352],[23961,23980],[24816,24847],[24860,24867]]},"sections":[
+["preface",1,"PREFACE.",80,409,2122,1,"324a71c7a19e"],
+["chapter1",1,"CHAPTER I.",412,1240,6796,0,"95613f19156f"],
+["chapter2",1,"CHAPTER II. / Autobiography— Childhood — From Birth till the age of Eight.",1243,1785,5493,0,"fb0777276f03"],
+["chapter3",1,"CHAPTER III.",1788,2868,10109,0,"bdb407369771"],
+["chapter4",1,"CHAPTER IV.",2871,7335,38927,0,"5ed449442fd7"],
+["chapter6",1,"CHAPTER YI.",7338,9053,16464,0,"b695b9fc9a77"],
+["chapter7",1,"CHAPTER VII.",9056,11254,20407,0,"f301d613630c"],
+["chapter8",1,"CHAPTER VIII. / To Europe — France, Italy, Germany — Extracts from Journal.",11257,12480,11667,0,"4dbda78788a2"],
+["chapter9",1,"CHAPTER IX,",12483,14051,16389,0,"5d5ad01065d1"],
+["chapter10",1,"CHAPTER X.",14054,16011,18139,0,"0d775d621ead"],
+["chapter11",1,"CHAPTEH XL",16014,17867,16708,2,"4f331d599752"],
+["chapter12",1,"CHAPTER XII.",17870,20147,20365,0,"5dd472d0c10b"],
+["chapter13",1,"CHAPTER XIII.",20150,23622,32890,0,"735a857f49a4"],
+["chapter14",1,"CHAPTER XIV.",23625,25224,15156,0,"3d3656c6d027"],
+["chapter15",1,"CHAPTER XY,",25227,27694,23396,0,"707b4d62105d"]
+]}

@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "capecelatro-vita-di-s-filippo-neri-v1-with-letters/philip-neri-lettere-italian-in-capecelatro-s-documents",
+ "file": "capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889.txt",
+ "title": "Letters of Philip Neri (Italian), as printed in the appendix to Capecelatro's life of him",
+ "row_ids": [
+  "capecelatro_vita-di-s-filippo-neri-v1-with-letters-ita_1889--philip-neri-lettere-italian-in-capecelatro-s-documents"
+ ],
+ "work_lines": [
+  18668,
+  20070
+ ],
+ "in_brief": "Philip Neri's letters in Italian, dated 1556 to 1595, to followers, nuns who were his nieces, bishops and others. They give advice on prayer, obedience, sickness and leaving the world, and handle practical business. Capecelatro printed them as an appendix, following a Pisa edition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The appendix prints twenty-six numbered letters, then one more that Capecelatro marks as not among those already printed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18674,
+     "words": "A  Messer  Francesco  Vai."
+    },
+    {
+     "line": 20001,
+     "words": "Alle  Signore  Spada."
+    },
+    {
+     "line": 20029,
+     "words": "che  non  è  fra  le  stampate."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "All the letters but the one to Tiberio end with Philip Neri's name. The first speaks of scribes; for the extra letter a note says only the signature is in the saint's hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18719,
+     "words": "ho  per  mia  disgrazia  un  cancelliere"
+    },
+    {
+     "line": 18737,
+     "words": "Simone  e  Lodovico  cancellieri"
+    },
+    {
+     "line": 20064,
+     "words": "Di  questa  lettera  la  sola  sottoscrizione"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The dated letters run from 6 November 1556 to 19 May 1595. The letter to Tiberio is printed without a date.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18740,
+     "words": "Di  Roma,  alli  6  di  novembre  1556."
+    },
+    {
+     "line": 20023,
+     "words": "Roma,  il  di  19  maggio  1595."
+    },
+    {
+     "line": 19666,
+     "words": "Io  voleva  che  Germanico  si  partisse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Recipients include a spiritual son, women followers, two nieces who were nuns in Florence, Carlo Borromeo, Federigo Borromeo, other bishops and the vicereine of Sicily at Naples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18674,
+     "words": "A  Messer  Francesco  Vai."
+    },
+    {
+     "line": 18939,
+     "words": "A  Suor  Anna  Maria  Trievi,  monaca  in  Santa  Lucia."
+    },
+    {
+     "line": 18984,
+     "words": "A  san  Carlo  Borromeo."
+    },
+    {
+     "line": 19017,
+     "words": "A  Donna  Felice  Orsina  Colonna,"
+    },
+    {
+     "line": 19865,
+     "words": "Al  Cardinale  Federigo  Borromeo."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Philip writes as a spiritual father and relative. He calls himself poor, old and in poor health in one letter, and near death with no good done in a late one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18875,
+     "words": "essendo  povero  per  grazia  di  Dio,  e  vecchio  e  mal  sano"
+    },
+    {
+     "line": 19959,
+     "words": "cinandomi  alia  morte,  non  conosco  aver  fatto  bene  alcuno."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Each letter answers a particular matter, for instance a follower kept away by war, a niece's father's death, or a request to send a certain Giovan Francesco to Naples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18679,
+     "words": "Jesus  Maria.  Io  n:)n  so  se  io  mi  debba"
+    },
+    {
+     "line": 18842,
+     "words": "So  che  la  morte  della  buona  memoria  di  vostro"
+    },
+    {
+     "line": 19027,
+     "words": "di  non  poterla  servire,  col  mandargli"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The letters are in Italian, with Latin quotations from scripture and elsewhere mixed in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19224,
+     "words": "Pellcm  prò  pelle,  et  cuncla"
+    },
+    {
+     "line": 18680,
+     "words": "delle  lettere  si  usa,  Carissimo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Capecelatro says all the letters are put in this appendix, transcribed from the latest edition of the life of Philip printed in Pisa.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13084,
+     "words": "si  porranno  tutte  le  lettere  del  Santo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Capecelatro says that in the passages he quotes in his narrative he sometimes cuts a sentence or slightly changes wording. Check such quotations against the appendix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13086,
+     "words": "mi  permetto  di  troncare"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Capecelatro says Philip wrote little and, out of humility, burned what he wrote, except some letters that escaped him.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1555,
+     "words": "Ma  san  Filippo  Neri  scrisse  poco"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A footnote says the autograph of the long letter of October 1585 is kept in the Roncioniana library at Prato.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19641,
+     "words": "L'autografo  di  questa  lettera  si  conserva"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Capecelatro says Suor Maria Vittoria and Suor Anna Maria, to whom several letters go, were daughters of Philip's sister Caterina.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2731,
+     "words": "Caterina  ebbe  una  figliuola  fattasi"
+    },
+    {
+     "line": 2736,
+     "words": "fighuola  della  medesima  Caterina"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Citing Manni, Capecelatro says the name Fiora Ragni is a copyist's error for Fiora Tregui, and concludes that she must have been related to Philip by marriage ties.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16202,
+     "words": "il  Manni  assicura  che  e'  è  errore"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some letters are printed with breaks marked by dots, among them the one to Tiberio and one to Carlo Borromeo, so their sense is not complete there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19666,
+     "words": "Io  voleva  che  Germanico  si  partisse"
+    },
+    {
+     "line": 19130,
+     "words": "ed  a'  quali  bisogna  che  nelle  sue"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Letter XIV, to Carlo Borromeo, is dated 5 November 1585 here, a year after his death on 3 November 1584. The 1902 English edition dates it 3 November 1583.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19425,
+     "words": "Di  Roma,  li  5  di  novembre  1585."
+    },
+    {
+     "file": "giussano_life-of-st-charles-borromeo-v2_1884.txt",
+     "line": 9717,
+     "words": "St  Charles  died  on  the  night  of  Saturday,  the  3rd"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt",
+     "line": 15044,
+     "words": "Rome, November 3, 1583."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "which manuscripts the Pisa edition used for these letters: the appendix, lines 18668-20070, and Capecelatro's footnote at lines 13078-13092"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Calling a follower back: the cross before comfort",
+   "ref": "Letter I, to Francesco Vai",
+   "lines": [
+    18672,
+    18743
+   ],
+   "anchor": {
+    "line": 18697,
+    "words": "Ognuno  vorrebbe  stare  sul"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Philip urges a man kept away by fear of war to return, even to face martyrdom. Many want Tabor, few Calvary; a true Christian is known in trouble; he should carry the cross.",
+   "limit": "Advice to one follower about returning to Rome; he also leaves the choice to him and says there is no danger from war there."
+  },
+  {
+   "id": "p2",
+   "label": "Frequent communion and its fruit",
+   "ref": "Letter II, to Fiora Ragni",
+   "lines": [
+    18744,
+    18767
+   ],
+   "anchor": {
+    "line": 18750,
+    "words": "Ancorché  io  non  scriva  mai  a  nessuno"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He hopes she will bear fruit of humility and patience, as one who communicates often usually does.",
+   "limit": "A brief affectionate note to one woman; it is not a general rule on how often to receive."
+  },
+  {
+   "id": "p3",
+   "label": "A death in the family, confession and sickness",
+   "ref": "Letter V, to Suor Maria Vittoria",
+   "lines": [
+    18836,
+    18935
+   ],
+   "anchor": {
+    "line": 18894,
+    "words": "si  metterà  Messer"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C7.S5",
+    "C12.S5",
+    "C14.S1"
+   ],
+   "establishes": "Condolence and prayer for her dead father; trust the confessor and see Christ in him; for a sick nun, asking patience in illness is safer than asking for a cure.",
+   "limit": "Counsel to a nun under vows about her own house's confessors and superiors."
+  },
+  {
+   "id": "p4",
+   "label": "A spiritual letter on leaving self: vices, obedience and unity",
+   "ref": "Letter XIII, to Suor Anna Maria",
+   "lines": [
+    19203,
+    19394
+   ],
+   "anchor": {
+    "line": 19334,
+    "words": "Ci  vuole  la  virtù  della  grazia  di  Dio"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C7.S3",
+    "C7.S2",
+    "C13.S1"
+   ],
+   "establishes": "Self-love and avarice must be cut away with grace and others' prayers; obedience comes before felt devotion in prayer and communion; unity is what the devil most fears.",
+   "limit": "Written to a nun of fifteen years about convent life, not to lay people. In passing it calls women greedy by nature."
+  },
+  {
+   "id": "p5",
+   "label": "Vocation, riches and the judgement",
+   "ref": "Letter XV, to Suor Maria Vittoria",
+   "lines": [
+    19429,
+    19622
+   ],
+   "anchor": {
+    "line": 19490,
+    "words": "vedendo  il  Figliuolo  di  Dio"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C10.S1",
+    "C3.S1"
+   ],
+   "establishes": "Patriarchs held riches without attachment; the apostles gave all up; faithful religious will stand safe at the judgement; she should pray for hardened sinners.",
+   "limit": "Encouragement to a nun; its ranking of religious life over life in the world is Philip's counsel to her in that state."
+  },
+  {
+   "id": "p6",
+   "label": "Declining to found an Oratory at Fermo",
+   "ref": "Letter IX, to the bishop of Fermo",
+   "lines": [
+    19049,
+    19093
+   ],
+   "anchor": {
+    "line": 19061,
+    "words": "mi  è  parso  sempre  di"
+   },
+   "speaker": "Philip Neri",
+   "questions": [],
+   "establishes": "Weighing the Oratory's strength, he holds back from new foundations outside Rome. He suggests sending two priests to learn there. If the bishop still wishes, he will try to send one man to begin.",
+   "limit": "A single reply of January 1580 to one bishop's request."
+  },
+  {
+   "id": "p7",
+   "label": "Sickness accepted and meeting in heaven",
+   "ref": "Letter X, to Fiora Ragni",
+   "lines": [
+    19095,
+    19119
+   ],
+   "anchor": {
+    "line": 19103,
+    "words": "ve  ne  ringrazio.  Nella  vostra  indisposizione"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C14.S1",
+    "C3.S6"
+   ],
+   "establishes": "In illness she should conform to God's will though it keeps her from devotions; if they never meet again here, may they meet in heaven.",
+   "limit": "A short letter of comfort to one sick woman."
+  },
+  {
+   "id": "p8",
+   "label": "An indulgence and the way to love God",
+   "ref": "Letter XXIII, to Suor Anna Maria",
+   "lines": [
+    19901,
+    19928
+   ],
+   "anchor": {
+    "line": 19920,
+    "words": "All'acquisto  dell'  amor  di  Dio"
+   },
+   "speaker": "Philip Neri",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Philip arranges to seek a plenary indulgence she asked for, and says the truest, shortest road to love of God is detachment from things and self.",
+   "limit": "The indulgence part is practical business for one convent, about which day it should cover, not teaching on indulgences."
+  }
+ ]
+}

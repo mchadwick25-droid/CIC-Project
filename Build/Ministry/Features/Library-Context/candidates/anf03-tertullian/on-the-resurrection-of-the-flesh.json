@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "anf03-tertullian/on-the-resurrection-of-the-flesh",
+ "file": "anf03_tertullian.xml",
+ "title": "On the Resurrection of the Flesh",
+ "row_ids": [
+  "anf03_tertullian--on-the-resurrection-of-the-flesh"
+ ],
+ "work_lines": [
+  46585,
+  50970
+ ],
+ "in_brief": "Tertullian argues at length that the very flesh we live in will rise, against heretics who granted a future only to the soul. He ends by praising the new prophecy of the Paraclete. This is Holmes's English translation, and opponents are heard only through the author's attack.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints this as Tertullian's, translated by Dr. Holmes. Its writer refers to his own earlier books against Marcion and on the Lord's flesh.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 46609,
+     "words": "[Translated by Dr. Holmes.]"
+    },
+    {
+     "line": 46733,
+     "words": "against them: on the one only God"
+    },
+    {
+     "line": 46736,
+     "words": "our book against the four heresies"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A bracketed editor's note says to date the treatise about AD 208.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 46607,
+     "words": "is a reference to the <i>De Carne Christi.</i> Date this treatise"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The closing chapter says the Scriptures' perplexities have now been cleared away through the new prophecy from the Paraclete: the writer speaks as its adherent.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 50884,
+     "words": "allegories and parables, by the open and perspicuous"
+    },
+    {
+     "line": 50885,
+     "words": "through the new prophecy, which descends"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The writer calls it the sequel his book On the Flesh of Christ prepared for, after works against heretics on God and Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46687,
+     "words": "Hence it is that we have ourselves previously issued"
+    },
+    {
+     "line": 46738,
+     "words": "for the special purpose of opening the way"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It answers heretics who allow only the soul to rise. The writer says they stir doubts about the flesh first, so as to lead people on to a second god.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46672,
+     "words": "For instance, they"
+    },
+    {
+     "line": 46722,
+     "words": "the flesh, they gradually draw their argument"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The writer says many are uneducated, faltering or weak-minded and need to be instructed and strengthened on this doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46748,
+     "words": "Because many persons are uneducated"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A polemical treatise that argues for the flesh's dignity and power to rise, then defends the doctrine at length from Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47119,
+     "words": "Now such remarks have I wished to advance in"
+    },
+    {
+     "line": 47914,
+     "words": "We must after all this turn our attention to those"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Opponents' views come only through this hostile writer, who renames them and reports their arguments in order to defeat them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 47916,
+     "words": "held by your <i>Animalists</i> (for I will not call them"
+    },
+    {
+     "line": 50457,
+     "words": "We now come to the most usual cavil of unbelief."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "An editor's note says chapter 43 in the translation used \"Hades\", which the Latin does not; the passage as printed here reads \"lower regions\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50954,
+     "words": "This sentence reads, in the translation I am"
+    },
+    {
+     "line": 50958,
+     "words": "But the original does not say"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "An Elucidation uses chapter 37 to argue against transubstantiation. That is a later editor's controversy, not the author's subject.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 50925,
+     "words": "Note our author’s exposition."
+    },
+    {
+     "line": 50942,
+     "words": "heresy of Transubstantiation was not dogmatic"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text is in English; a closing note quotes a sentence of the Latin original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50960,
+     "words": "His words are: “Nemo enim peregrinatus a corpore"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Holmes's translation in Ante-Nicene Fathers volume 3, with editorial notes and three Elucidations after the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46609,
+     "words": "[Translated by Dr. Holmes.]"
+    },
+    {
+     "line": 50894,
+     "words": "Elucidations."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "The writer speaks of a recent event \"in this very city\", when graves were disturbed for the Odeum's foundations. A note identifies the city as Carthage.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 49280,
+     "words": "even lately in this very city"
+    },
+    {
+     "line": 49281,
+     "words": "sacrilegiously laying the foundations of the Odeum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Neander and Kaye both place it among the works Tertullian wrote as a Montanist.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1079,
+     "words": "24. De Res. Carn."
+    },
+    {
+     "line": 1129,
+     "words": "16. De Resurrectione Carnis."
+    },
+    {
+     "line": 1108,
+     "words": "II. Montanist (certainly)."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The library also holds Latin texts of this treatise: the CSEL 47 edition of 1906 and Oehler's of 1853, both as raw scan text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Content note: Contents per the volume's own Index",
+     "file": "tertullian_opera-pars3-lat_kroymann-csel47.txt"
+    },
+    {
+     "line": 9,
+     "words": "Content note: Contents per the volume's own Index",
+     "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why heretics start with the resurrection",
+   "ref": "ch. 2",
+   "lines": [
+    46656,
+    46775
+   ],
+   "anchor": {
+    "line": 46714,
+    "words": "then, under the pretence of considering"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Opponents, he says, begin with the hard question of the flesh rising and lead people from there to a second god.",
+   "limit": "His account of rivals' tactics, written to discredit them."
+  },
+  {
+   "id": "p2",
+   "label": "The flesh that shares in the soul's salvation",
+   "ref": "ch. 8",
+   "lines": [
+    47113,
+    47160
+   ],
+   "anchor": {
+    "line": 47128,
+    "words": "The flesh, indeed, is washed"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C3.S6"
+   ],
+   "establishes": "He lists washing, anointing, signing, laying on of hands and feeding on Christ's body and blood, then fasting, virginity and martyrdom.",
+   "limit": "The rites are named in passing to argue for the flesh; they are not described as a service order."
+  },
+  {
+   "id": "p3",
+   "label": "The resurrection is not past and not at death",
+   "ref": "ch. 22",
+   "lines": [
+    47908,
+    48003
+   ],
+   "anchor": {
+    "line": 47926,
+    "words": "previous to Christ’s coming, our prayers are directed"
+   },
+   "speaker": "Tertullian, against heretics",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "He places the rising at Christ's coming, after signs not yet seen, and says prayers look toward the end of the world.",
+   "limit": "A polemical reading of the Gospel signs against those who say the resurrection is already happening or follows death."
+  },
+  {
+   "id": "p4",
+   "label": "The flesh profits nothing: eating by faith",
+   "ref": "ch. 37",
+   "lines": [
+    48913,
+    48980
+   ],
+   "anchor": {
+    "line": 48932,
+    "words": "His word as the life-giving principle, because that word is"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "He reads Christ's words about eating his flesh as speaking of his life-giving word, received by hearing, understanding and faith.",
+   "limit": "It expounds John 6 to defend the resurrection. The volume's editor uses it against transubstantiation; chapter 8 speaks of the flesh feeding on Christ's body and blood.",
+   "read_with": "Read with chapter 8 (p2)."
+  },
+  {
+   "id": "p5",
+   "label": "Only martyrs go straight to Paradise",
+   "ref": "ch. 43",
+   "lines": [
+    49322,
+    49370
+   ],
+   "anchor": {
+    "line": 49340,
+    "words": "For no one, on becoming absent from"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Leaving the body does not bring anyone at once into the Lord's presence, except by martyrdom, which gains Paradise rather than the lower regions.",
+   "limit": "One writer's view of the state after death, stated briefly; check the editor's note on the wording."
+  },
+  {
+   "id": "p6",
+   "label": "Will the maimed rise maimed?",
+   "ref": "ch. 57",
+   "lines": [
+    50453,
+    50534
+   ],
+   "anchor": {
+    "line": 50482,
+    "words": "do we rise again. If God raises not men entire"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Bodies will be raised whole, without blindness, lameness or injury, and no longer able to suffer.",
+   "limit": "His answer to an objection; an argument from God's power and Paul's words."
+  },
+  {
+   "id": "p7",
+   "label": "Sex and limbs in the life to come",
+   "ref": "chs. 60-61",
+   "lines": [
+    50649,
+    50774
+   ],
+   "anchor": {
+    "line": 50750,
+    "words": "cease, the very causes of them will have passed"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The same body with its sex and limbs is kept for judgment, though eating, drinking, sexual union and childbearing end.",
+   "limit": "His reply to mockery; some remarks on women's bodies reflect his own assumptions."
+  },
+  {
+   "id": "p8",
+   "label": "The conclusion and the new prophecy",
+   "ref": "ch. 63",
+   "lines": [
+    50809,
+    50890
+   ],
+   "anchor": {
+    "line": 50883,
+    "words": "dispersed all the perplexities of the past"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S4",
+    "C3.S6"
+   ],
+   "establishes": "The whole flesh will rise; the Spirit is now poured out, and new prophecy from the Paraclete has settled disputed Scriptures.",
+   "limit": "An adherent's claim for the new prophecy, not the view of the whole church."
+  }
+ ]
+}

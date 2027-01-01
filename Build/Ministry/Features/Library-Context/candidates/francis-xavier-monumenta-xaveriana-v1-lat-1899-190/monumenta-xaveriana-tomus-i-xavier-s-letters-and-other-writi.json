@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "work_key": "francis-xavier-monumenta-xaveriana-v1-lat-1899-190/monumenta-xaveriana-tomus-i-xavier-s-letters-and-other-writi",
+ "file": "francis-xavier_monumenta-xaveriana-v1-lat_1899-1900.txt",
+ "title": "Monumenta Xaveriana, volume 1: Francis Xavier's letters and other writings",
+ "row_ids": [
+  "francis-xavier_monumenta-xaveriana-v1-lat_1899-1900--monumenta-xaveriana-tomus-i-xavier-s-letters-and-other-2",
+  "francis-xavier_monumenta-xaveriana-v1-lat_1899-1900--monumenta-xaveriana-tomus-i-xavier-s-letters-and-other"
+ ],
+ "work_lines": [
+  1485,
+  47227
+ ],
+ "in_brief": "Letters, instructions and prayers of Francis Xavier, a Jesuit missionary, in the Spanish, Portuguese and Latin forms the Madrid editors printed. The letters run from 1535 to 1552. A Life by Valignano comes first. Some letters survive only in later forms or are doubted.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints a previously unpublished Life of Xavier, then his letters in order of date, then his other writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 302,
+     "words": "in tres libros dispertimus. In primo compendiariam"
+    },
+    {
+     "line": 303,
+     "words": "S. Francisci vitam, manuscriptam et ineditam, dabimus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The letters and writings are printed as Xavier's, but some are joint: one was written by Simon Rodrigues in both their names, and one by Xavier with Goa's vicar and two Franciscans.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54919,
+     "words": "6 P. Simon Rodrigues, suo et Xaverii nomine"
+    },
+    {
+     "line": 55075,
+     "words": "68 P. Franciscus Xaverius, Goanus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editors conclude that the Life is by Alessandro Valignano, from a heading and the author's words about his office. The manuscript, which they think original, lacks his signature.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10278,
+     "words": "in qua auctor affirmat se"
+    },
+    {
+     "line": 10289,
+     "words": "documento, quod originale abs dubio videtur, Patrem Valignani subscriptionem non apposuisse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The index dates the printed letters from 25 March 1535 to late 1552. The volume was printed at Madrid in 1899-1900.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54910,
+     "words": "1 Joanni de Azpilcueta, fratri suo.. Parisiis"
+    },
+    {
+     "line": 10329,
+     "words": "Parisiis 25 Martii 1535"
+    },
+    {
+     "line": 40053,
+     "words": "E Sanciano 12 Novembris 1552"
+    },
+    {
+     "line": 5,
+     "words": "Publisher: Matriti: typis Augustini Avrial, 1899-1900"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Recipients include his brother, Ignatius of Loyola, Jesuit companions in Rome, Europe and Goa, King John III of Portugal and individual Jesuits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54910,
+     "words": "1 Joanni de Azpilcueta, fratri suo.. Parisiis"
+    },
+    {
+     "line": 54912,
+     "words": "2 PP. Ignatio de Loyola et Petro"
+    },
+    {
+     "line": 54931,
+     "words": "II Sociis Romae degentibus"
+    },
+    {
+     "line": 55091,
+     "words": "75 Joanni III, Lusitaniae regi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The editors describe letters that share affection with companions, urge them to virtue, rebuke or console those under him, and report on other religions and the Catholic faith's progress.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 235,
+     "words": "quidem familiari et conciso, nunc fraterni amoris intima sensa"
+    },
+    {
+     "line": 239,
+     "words": "et tristitias paterna dulcedine allevare conatur; modo ethnicorum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are a Jesuit missionary's own accounts, judging other religions harshly: he calls Brahmins the most perverse people in the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14936,
+     "words": "gente más peruersa del mundo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The writings are in Spanish, Portuguese and Latin, with some copies and documents in Italian. The editors' headings and notes are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14487,
+     "words": "mía bizcaina"
+    },
+    {
+     "line": 34983,
+     "words": "Huma descomsolação tem os cristãos de Japão"
+    },
+    {
+     "line": 41677,
+     "words": "CATECHISTIS E SOC. JESU PER INDIAM"
+    },
+    {
+     "line": 31862,
+     "words": "potere pigliare altro porto, arriuammo a Cangoxima"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The editors print autograph texts where they have them, and otherwise the older and more authoritative copy, with the other copies' readings in notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "edendis has servabimus regulas. Cum nobis praesto sint exempla,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Where neither an autograph nor a very old copy survives, the editors give Latin texts as found in the earlier editions of Tursellinus, Possinus or Menchaca.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 324,
+     "words": "Cum vero tam exiguus extet editarum epistolarum numerus,"
+    },
+    {
+     "line": 327,
+     "words": "epistolas latine dabimus, prout apud Tursellinum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editors say no genuine version of Xavier's writings existed in the Latin translations: translators sometimes added, cut or polished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 228,
+     "words": "nullam existere S. Francisci scriptorum germanam versionem."
+    },
+    {
+     "line": 231,
+     "words": "latinas translationes discrimen intercedit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editors judge some printed items doubtful or spurious, among them a 1547 letter to Morerisius, and several others mere summaries or parts of other letters.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 48913,
+     "words": "eam supposititiam esse. Imprimis mittitur epistola"
+    },
+    {
+     "line": 48711,
+     "words": "ex illis, v. gr. tamquam apocryphas"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "An appendix lists lost letters and writings known from mentions in surviving letters or in a history of the Jesuits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48240,
+     "words": "SCRIPTA. S. FRANCISCI XAVERII DEPERDITA"
+    },
+    {
+     "line": 48288,
+     "words": "stolas deperditas, de quibus in epistolis quae servantur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "On the editors' account, Manuel Teixeira ordered the material gathered for the Life under Valignano's direction. Valignano then polished it and told it in his own name.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 999,
+     "words": "Padre Visitador Alexandre Valignani fizesse todas as diligencias"
+    },
+    {
+     "line": 10285,
+     "words": "xeira documenta, undique collecta"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan text in which variant readings and footnotes run among the letters. Check the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14487,
+     "words": "ayunté los que entre ellos"
+    },
+    {
+     "line": 17,
+     "words": "Provenance note: Body unaltered, including its own OCR errors."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The manuscript of the Life carries a crossed-out note saying its writer finished on 13 June 1583, about thirty years after Xavier's last letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10250,
+     "words": "que acabé á los 13 de Junio del año"
+    },
+    {
+     "line": 40053,
+     "words": "E Sanciano 12 Novembris 1552"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Teaching prayers and creed on the Fishery Coast",
+   "ref": "Letter to companions in Rome, Cochin, 15 January 1544",
+   "lines": [
+    14409,
+    14795
+   ],
+   "anchor": {
+    "line": 14487,
+    "words": "ayunté los que entre ellos eran"
+   },
+   "speaker": "Francis Xavier",
+   "questions": [
+    "C7.S1",
+    "C8.S7"
+   ],
+   "establishes": "He had prayers, creed and commandments put into Malabar, drilled children and adults, baptised those who affirmed the creed, and led boys to destroy idols.",
+   "limit": "His own report to his order, on one coast. It shows what he says he did, not how hearers understood it."
+  },
+  {
+   "id": "p2",
+   "label": "Souls lost for lack of workers; scholars seeking benefices",
+   "ref": "Same letter of 15 January 1544",
+   "lines": [
+    14796,
+    14893
+   ],
+   "anchor": {
+    "line": 14800,
+    "words": "principalmente á la universidad de París, deziendo en Sorbona"
+   },
+   "speaker": "Francis Xavier",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "He says many are not made Christians for lack of workers, wishes to shout at Paris that souls go to hell through scholars' neglect, and fears study aims at church posts.",
+   "limit": "One missionary's appeal, written to move readers in Europe."
+  },
+  {
+   "id": "p3",
+   "label": "First impressions of the Japanese",
+   "ref": "Letter to companions at Goa, Kagoshima, 5 November 1549",
+   "lines": [
+    29493,
+    29685
+   ],
+   "anchor": {
+    "line": 29493,
+    "words": "12. De Japán, por la experiencia"
+   },
+   "speaker": "Francis Xavier",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He praises the Japanese as honourable and open to reason, condemns the bonzes' sexual conduct with their boy pupils, reports a revered old man unsure the soul is immortal, and hopes for many converts.",
+   "limit": "Early impressions after under three months, by his own account before he could speak the language well."
+  },
+  {
+   "id": "p4",
+   "label": "Japanese objections about evil, hell and their ancestors",
+   "ref": "Letter to companions in Europe, Cochin, 29 January 1552",
+   "lines": [
+    34504,
+    34684
+   ],
+   "anchor": {
+    "line": 34540,
+    "words": "Pareceo-lhes que isto nom podya ser"
+   },
+   "speaker": "Francis Xavier, reporting questions put to him at Yamaguchi",
+   "questions": [
+    "C2.S7",
+    "C4.S6",
+    "C3.S7",
+    "C3.S2"
+   ],
+   "establishes": "Hearers asked how a good God made devils and an endless hell, and why he left their ancestors without knowledge; he answered that God's law was written in all hearts.",
+   "limit": "Both sides are told by Xavier. The satisfaction he reports is his judgement."
+  },
+  {
+   "id": "p5",
+   "label": "Converts grieve for dead who cannot be helped",
+   "ref": "Same letter of 29 January 1552",
+   "lines": [
+    34942,
+    35000
+   ],
+   "anchor": {
+    "line": 34983,
+    "words": "Huma descomsolação tem os cristãos de Japão"
+   },
+   "speaker": "Francis Xavier",
+   "questions": [
+    "C3.S7",
+    "C3.S2",
+    "C3.S5"
+   ],
+   "establishes": "Christians in Japan wept when told that those in hell have no remedy; asked whether alms and prayers could help, he says he told them none would.",
+   "limit": "His report of his own teaching and their grief. It concerns those he says are in hell.",
+   "read_with": "Lines 21196-21201, where he says he went about Malacca at night commending the souls in purgatory."
+  },
+  {
+   "id": "p6",
+   "label": "Asking the king for preachers and the Inquisition",
+   "ref": "Letter to King John III, Amboina, 16 May 1546",
+   "lines": [
+    21763,
+    21807
+   ],
+   "anchor": {
+    "line": 21788,
+    "words": "que mande V. A. a samta Ynquizi"
+   },
+   "speaker": "Francis Xavier",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He asks for preachers and for the Inquisition, saying many in India live by the law of Moses and the Muslim sect without fear of God.",
+   "limit": "A request to a king. These lines do not show what followed."
+  },
+  {
+   "id": "p7",
+   "label": "Governors must be made to answer for conversions",
+   "ref": "Letter to King John III, Cochin, 20 January 1548",
+   "lines": [
+    23157,
+    23330
+   ],
+   "anchor": {
+    "line": 23271,
+    "words": "Hum remedio só acho para se fazerem muitos christãos"
+   },
+   "speaker": "Francis Xavier",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He proposes that the king charge the governor alone with spreading the faith, threatening loss of goods and imprisonment, and says work for God is left undone through people's jealousy of one another.",
+   "limit": "One missionary's advice to one king; he himself says he doubts it will be done."
+  },
+  {
+   "id": "p8",
+   "label": "Habitual sin, death and judgement",
+   "ref": "Lembranças for those who wish to be saved, nos. 23-25",
+   "lines": [
+    41629,
+    41676
+   ],
+   "anchor": {
+    "line": 41633,
+    "words": "23. Lembre-se todo peccador que ay muy grão differença"
+   },
+   "speaker": "Francis Xavier",
+   "questions": [
+    "C4.S1",
+    "C3.S1"
+   ],
+   "establishes": "Habitual mortal sin differs from an occasional fall and leads to hell; prayers, alms and sufferings should seek grace to break the habit, remembering death, judgement and heaven daily.",
+   "limit": "A rule of life for Christians, taken by the editors from Gonçalves's manuscript history. It is instruction, not a report of practice."
+  }
+ ]
+}

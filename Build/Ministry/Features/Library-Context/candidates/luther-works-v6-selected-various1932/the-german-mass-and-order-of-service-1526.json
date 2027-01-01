@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v6-selected-various1932/the-german-mass-and-order-of-service-1526",
+ "file": "luther_works-v6-selected_various1932.txt",
+ "title": "The German Mass and Order of Service (1526)",
+ "row_ids": [
+  "luther_works-v6-selected_various1932--german-mass"
+ ],
+ "work_lines": [
+  7704,
+  9655
+ ],
+ "in_brief": "Luther's 1526 German order of worship, with a preface saying it must not be made a law. It keeps the Latin mass, offers a German service for simple lay people, puts preaching first, asks for a plain catechism, and sketches a house gathering he could not yet begin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface to this German order of service is headed as Martin Luther's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8572,
+     "words": "MARTIN LUTHER'S PREFACE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor says Luther called on Bugenhagen and Jonas to help, and Johann Walther and Conrad Rupff assisted with the music.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7827,
+     "words": "Luther called"
+    },
+    {
+     "line": 7831,
+     "words": "who assisted him in this part of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The work is dated 1526. The editor Reed says the printed German service appeared early in 1526.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7873,
+     "words": "the press early in 1526"
+    },
+    {
+     "line": 8561,
+     "words": "THE GERMAN MASS AND ORDER OF SERVICE 1526"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editors report that the German service was tried at Wittenberg's parish church on October 29, 1525, before the printed order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8497,
+     "words": "On October 29, 1525, the twentieth Sunday"
+    },
+    {
+     "line": 7833,
+     "words": "church at Wittenberg, October 29, 1525"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Luther says he publishes it because German masses are clamoured for everywhere and differing new usages have caused complaint and offence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8582,
+     "words": "clamor for German masses and services everywhere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a preface and an order of worship, which Luther asks that no one impose as a law or use to bind consciences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8576,
+     "words": "shall not impose it as a law"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Luther says such orders are for those still to become Christians or needing strength, above all the young and simple.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8634,
+     "words": "We need such Orders for those who either must still"
+    },
+    {
+     "line": 9346,
+     "words": "primarily for the training of the young"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He does not abolish the Latin mass. The German one is for simple lay people; a third, house form he cannot yet begin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8666,
+     "words": "This service I do not wish hereby to abrogate"
+    },
+    {
+     "line": 8738,
+     "words": "But as yet I neither can nor desire to begin"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The order is in German. This volume gives it in English, translated by A. Steimle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Translation (A. Stsckub) 170"
+    },
+    {
+     "line": 7706,
+     "words": "DEUDSCHE MESSE VND ORDNUNG GOTTIS"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The musical notation of the German service is left out of this translation, though the original is sung throughout.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8519,
+     "words": "The musical notation is not given with this translation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Luther names his Latin Formula as the first of three forms of service and the German order as the second.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8663,
+     "words": "Latin, which we have published under the title"
+    },
+    {
+     "line": 8694,
+     "words": "The Second is the German Mass and Order of Service"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Steimle says this order's chief difference from the 1523 Formula is leaving out the Gloria. Reed reports Rietschel's guess that Luther thought it part of the Kyrie and took it for granted.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8511,
+     "words": "The chief difference between this Order and the Formula"
+    },
+    {
+     "line": 8033,
+     "words": "The Gloria in Excdsis is not mentioned"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Luther calls preaching and teaching God's Word the chief aim of any service, and says the German service first needs a plain, simple catechism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8898,
+     "words": "Since the chief and greatest"
+    },
+    {
+     "line": 8762,
+     "words": "First, the German Service"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Reed says Luther never meant this order to replace the Formula everywhere. He refused the Elector's wish to introduce it everywhere by authority.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8230,
+     "words": "desired to introduce it everywhere by authority"
+    },
+    {
+     "line": 8239,
+     "words": "never gave up the general type"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Reed says the Lutheran Church as a whole later rejected most of this order's peculiar features, but approved vernacular services, congregational hymns and fuller participation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8297,
+     "words": "Generally speaking, the Lutheran Church as a whole"
+    },
+    {
+     "line": 8328,
+     "words": "The judgment of the Church"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "No law, but love for the neighbour",
+   "ref": "Luther's preface",
+   "lines": [
+    8572,
+    8657
+   ],
+   "anchor": {
+    "line": 8576,
+    "words": "shall not impose it as a law"
+   },
+   "speaker": "Luther",
+   "questions": [],
+   "establishes": "Luther asks that the order be used freely, yet, so that others are not offended, that neighbouring places keep like usages.",
+   "limit": "Luther's wish for Wittenberg's order in 1526; he says others with better orders need not give theirs up."
+  },
+  {
+   "id": "p2",
+   "label": "Three kinds of service",
+   "ref": "preface",
+   "lines": [
+    8658,
+    8761
+   ],
+   "anchor": {
+    "line": 8658,
+    "words": "There are three kinds of services and masses"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S4",
+    "C12.S2"
+   ],
+   "establishes": "Latin and German public services, and a third kind in a house for earnest Christians, with a list of names, discipline and a common fund. Luther wants several languages kept for the young.",
+   "limit": "The third kind is a proposal Luther says he cannot yet start; the passage is no evidence that such gatherings existed."
+  },
+  {
+   "id": "p3",
+   "label": "Catechism in pulpit and home",
+   "ref": "preface, on teaching",
+   "lines": [
+    8762,
+    8894
+   ],
+   "anchor": {
+    "line": 8763,
+    "words": "needs an easily understood, plain, simple catechism"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Luther wants children and servants taught the Commandments, Creed and Our Father by question and answer, and has children sort Scripture texts into imagined pouches of faith and love.",
+   "limit": "A teaching plan Luther proposes; the sample answers give his theology, and it does not show how homes practised it."
+  },
+  {
+   "id": "p4",
+   "label": "The week's sermons and lessons",
+   "ref": "Concerning the Service",
+   "lines": [
+    8896,
+    8988
+   ],
+   "anchor": {
+    "line": 8898,
+    "words": "chief and greatest rim of any Service"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Preaching and teaching come first: three Sunday sermons, fixed weekday books, and school boys reading chapters in Latin and German.",
+   "limit": "Luther's statement of the arrangement at Wittenberg. He says keeping the set Epistles and Gospels helps students who will preach where that system is used."
+  },
+  {
+   "id": "p5",
+   "label": "Sunday for the laity, up to the sermon",
+   "ref": "order of service",
+   "lines": [
+    8989,
+    9104
+   ],
+   "anchor": {
+    "line": 8991,
+    "words": "We allow the vestments, altars, and candles"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Vestments, altar and candles stay for now; hymn or psalm, Kyrie, collect, sung readings, German Creed, sermon. Luther would have sermons read from a year's German collection, if there were one.",
+   "limit": "A prescribed order, with a wish for the priest to face the people left to a later time."
+  },
+  {
+   "id": "p6",
+   "label": "Lord's Prayer paraphrase and admonition",
+   "ref": "after the sermon",
+   "lines": [
+    9105,
+    9207
+   ],
+   "anchor": {
+    "line": 9105,
+    "words": "public paraphrase of the"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S3",
+    "C7.S2"
+   ],
+   "establishes": "A paraphrased Lord's Prayer and warning prepare communicants; Luther wants fixed wording for the sake of ordinary people.",
+   "limit": "A model text Luther offers, to be kept to one form in each church; not a report of what was said."
+  },
+  {
+   "id": "p7",
+   "label": "Consecration, distribution and elevation",
+   "ref": "the Office",
+   "lines": [
+    9208,
+    9304
+   ],
+   "anchor": {
+    "line": 9247,
+    "words": "We do not want to abolish the Elevation"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Words of institution, with Luther's suggestion that bread be given before the cup is blessed; German hymns; women after men; and the elevation kept as a sign of remembering Christ.",
+   "limit": "Luther's order and reasons in 1526. The editors say the elevation was dropped at Wittenberg in 1542, and that giving the bread separately did not become lasting usage."
+  },
+  {
+   "id": "p8",
+   "label": "Feasts, Lent and when to drop an order",
+   "ref": "close",
+   "lines": [
+    9362,
+    9412
+   ],
+   "anchor": {
+    "line": 9370,
+    "words": "Lent, Palm Sunday and Holy Week are continued"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "Some feasts stay Latin for lack of hymns; Lent continues without forced fasting; any abused order should be replaced.",
+   "limit": "Luther's programme for one church; customs he calls trickery are dismissed in his own polemical words."
+  }
+ ]
+}

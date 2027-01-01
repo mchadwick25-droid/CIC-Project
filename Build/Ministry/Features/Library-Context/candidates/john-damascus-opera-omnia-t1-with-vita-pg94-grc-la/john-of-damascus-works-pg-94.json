@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "john-damascus-opera-omnia-t1-with-vita-pg94-grc-la/john-of-damascus-works-pg-94",
+ "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt",
+ "title": "John of Damascus, works (Patrologia Graeca 94, volume 1)",
+ "row_ids": [
+  "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860--john-of-damascus-works-pg-94"
+ ],
+ "work_lines": [
+  38019,
+  117960
+ ],
+ "in_brief": "Writings of John of Damascus and works under his name, in Greek and Latin: logic, heresies, the orthodox faith, three orations defending images, tracts, and a dispute with a Saracen. The authorship of some pieces has been questioned. Migne reprinted an older edition in 1860. The scan's Greek is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names John of Damascus, monk and presbyter of Jerusalem, and offers both his surviving works and works circulating under his name. Not every item is thereby certainly his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "MONACHI, ET PRESBYTERI HIEROSOLYMITANL"
+    },
+    {
+     "line": 213,
+     "words": "ET EJUS NOMINE CIRCUMFERUNTUR"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A biographical notice from Fabricius, reprinted in the volume, says John seems to have died not before A.D. 756.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 617,
+     "words": "Diem obiisse videtur non ante"
+    },
+    {
+     "line": 403,
+     "words": "NOTITIA EX BIBLIOTHECA"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor dates the third oration on images under Leo the Isaurian, like the two earlier ones, and defends it as John's against Humphrey Hody, who had questioned its authorship.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 88003,
+     "words": "In tertia oratione nihil tale occurrit"
+    },
+    {
+     "line": 88004,
+     "words": "quidem alioqui sub Leode Isauro scriptam"
+    },
+    {
+     "line": 87974,
+     "words": "in dubium vertit, num tertia"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The editor conjectures that the short profession of faith and the tract against the Jacobites were written while John still lived in Damascus, before his monastic life in Palestine.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 103751,
+     "words": "opusculum istud a Joanne nostro scriptum fuisse"
+    },
+    {
+     "line": 104604,
+     "words": "quantum conjicere licet, conscripsit auctor"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The editor says John's covering letter addressed his three-part work, on logic, heresies and the orthodox faith, to Cosmas, bishop of Maiuma.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38026,
+     "words": "ad Cosmam Majume"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Opening the first oration on images, John asks the whole people of God, with the good shepherd of Christ's flock, to receive his little book kindly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88223,
+     "words": "Dehinc precor universam Dei plebem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "In the first images oration John says he thought it grievous that the Church should fear falling into idolatry, as if she did not know the true God, and have her old discipline overthrown.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88193,
+     "words": "grave calamitosumque existimavi, Ecclesiam"
+    },
+    {
+     "line": 88203,
+     "words": "veterem Kcelesiz discipli"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The volume holds logic chapters, a book on heresies, an exposition of the orthodox faith, three orations on images, tracts against Jacobites and Manichees, and a dispute with a Saracen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 275,
+     "words": "Dialectica. De Heresibus liber"
+    },
+    {
+     "line": 280,
+     "words": "Pro sacris Imaginibus Orationes tres"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "John says of the images question that his aim is not to win but to help truth that is under attack. These are a committed defender's writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88232,
+     "words": "Non vincere, sed impu"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The works were written in Greek; this edition prints them with a Latin translation beside the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "LATINE VERSA, ATQUE ANNOTATIONIBUS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is J.-P. Migne's 1860 Patrologia Graeca volume 94, the first of John's volumes, built on Michael Lequien's edition with additions from other editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "P. MICHAELIS LEQUIEWN"
+    },
+    {
+     "line": 233,
+     "words": "ACCURANTE ET DENUO RECOGNOSCENTE"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "For the disputes with a Saracen, the editor prints an old Latin translation, could not get the Greek, and recovered much of it from Theodore Abucara's dialogues.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116606,
+     "words": "ceno, quas Latine hactenus ediderunt"
+    },
+    {
+     "line": 116608,
+     "words": "magnam ejus partem expiscari mihi licuit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The editor says the logic chapters follow Porphyry and Aristotle, correcting some of their views from church authors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38072,
+     "words": "Porphyrium in quinque vocum"
+    },
+    {
+     "line": 38074,
+     "words": "Quorum tamen sententias peculiares"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor warns that the image orations quote some testimonies from books falsely titled with the names of older authors, which scholars of his day rejected, alongside many from accepted authors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88013,
+     "words": "Nonnulla quidem testimonia profert auctor"
+    },
+    {
+     "line": 88014,
+     "words": "nominibus falso inscribuntur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Library's note says the scan's Latin is readable but the Greek often garbled. The Latin is a later translation, so check wording against a good Greek text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Latin is readable"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The editor says a treatise against Constantine Copronymus under John's name is not established as his. He also reports, and rejects, Jacques de Billy's doubt about the dialogue against the Manichees.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 88006,
+     "words": "Verum non constat dissertationem"
+    },
+    {
+     "line": 110055,
+     "words": "In dubium vertit Jacobus Billius"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Using the wisdom of pagan writers",
+   "ref": "Dialectica, opening",
+   "lines": [
+    38520,
+    38645
+   ],
+   "anchor": {
+    "line": 38569,
+    "words": "apientum libros juvat consulere"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He urges searching eagerly, and says books of pagan sages may hold something useful, to be taken as a servant of truth.",
+   "limit": "An introduction to a study of logic. The Greek column is garbled; this rests on the printed Latin."
+  },
+  {
+   "id": "p2",
+   "label": "The religion of the Ishmaelites",
+   "ref": "On Heresies 101",
+   "lines": [
+    51963,
+    52345
+   ],
+   "anchor": {
+    "line": 51964,
+    "words": "Ismaelitarum superstitio"
+   },
+   "speaker": "John of Damascus, reporting and answering Muslims",
+   "questions": [
+    "C11.S4",
+    "C13.S5"
+   ],
+   "establishes": "He calls it a deceiving superstition, reports its teaching on God and Christ, and answers its charges that Christians add partners to God and worship the cross.",
+   "limit": "A hostile Christian account. What it says Muslims teach is John's report, not their own voice."
+  },
+  {
+   "id": "p3",
+   "label": "God is beyond comprehension",
+   "ref": "On the Orthodox Faith I.4",
+   "lines": [
+    53533,
+    53750
+   ],
+   "anchor": {
+    "line": 53734,
+    "words": "Infinitus igitur est Deus"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God is infinite and incomprehensible; words such as good or just show what surrounds his nature, not the nature itself.",
+   "limit": "One chapter of a doctrinal summary, read through the Latin translation."
+  },
+  {
+   "id": "p4",
+   "label": "Providence, choice and foreknowledge",
+   "ref": "On the Orthodox Faith II.29-30",
+   "lines": [
+    67218,
+    67600
+   ],
+   "anchor": {
+    "line": 67458,
+    "words": "Deus nullo modo mala vult"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "Choice is ours, God helps good acts; God foreknows everything but does not fix everything beforehand, and he permits evil without willing it.",
+   "limit": "John's summary teaching. The editor's long notes on predestination are mixed into these columns and are not John's."
+  },
+  {
+   "id": "p5",
+   "label": "Bread and wine become Christ's body and blood",
+   "ref": "On the Orthodox Faith IV.13",
+   "lines": [
+    80816,
+    81700
+   ],
+   "anchor": {
+    "line": 81566,
+    "words": "per Spiritus sancti invocationem"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "By the invocation and coming of the Holy Spirit the bread, wine and water are converted into Christ's body and blood, not two things but one. He denies that they are a figure.",
+   "limit": "John's teaching. The editor's notes beside it argue later Latin and Greek disputes and are not his."
+  },
+  {
+   "id": "p6",
+   "label": "The emperor's authority and the images",
+   "ref": "First Oration on Images, 1-3",
+   "lines": [
+    88098,
+    88240
+   ],
+   "anchor": {
+    "line": 88181,
+    "words": "multum valet regis auctori"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He says a ruler's authority easily draws subjects, since few have refused unjust commands, and he writes so the Church keeps what she received.",
+   "limit": "One side of the images controversy, addressed to the church. The first lines of the Greek are garbled."
+  },
+  {
+   "id": "p7",
+   "label": "Why matter and pictures may be honoured",
+   "ref": "First Oration on Images, 16-17",
+   "lines": [
+    89146,
+    89335
+   ],
+   "anchor": {
+    "line": 89151,
+    "words": "sed materiæ auctorem adoro"
+   },
+   "speaker": "John of Damascus",
+   "questions": [
+    "C2.S8",
+    "C13.S5"
+   ],
+   "establishes": "God once bodiless was not pictured; now seen in flesh, he may be. John honours matter that served salvation, not as God; an image serves the unlettered as a book the lettered.",
+   "limit": "A defender's argument in controversy. It sets out his case, not how ordinary people actually used images."
+  }
+ ]
+}

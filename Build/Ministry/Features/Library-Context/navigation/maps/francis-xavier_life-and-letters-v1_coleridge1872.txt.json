@@ -1,0 +1,16 @@
+{"file":"francis-xavier_life-and-letters-v1_coleridge1872.txt","sha256":"989afc8623e8f41989cc3b7c45eee4674c58234ba67e68d180eb72367a354e3d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":182488,"covered":0.774,"families":{"book":{"n":2,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":43086,"ok":true},"chapter":{"n":10,"missing":0,"resets":1,"quality":1.0,"clean":1.0,"median_words":14905,"ok":true}},"contents_lines":[[481,889],[492,1811],[499,707],[914,1541],[921,2055],[1819,2032],[18524,19556]]},"sections":[
+["preface",1,"PREFACE.",172,484,2332,1,"871dee6b9f88"],
+["contents",1,"CONTENTS",489,2061,5119,1,"61d56156d700"],
+["book1",1,"BOOK I. / FROM THE BIRTH OF FRANCIS TO HIS SAILING FOR INDIA.",2066,7432,43086,0,"fe7102cee014"],
+["book1/chapter1",2,"CHAPTER I. / Francis Xavier at the University of Paris .",2080,3883,14893,0,"d16d058b2233"],
+["book1/chapter2",2,"CHAPTER II. / Labours in Italy and Rome .",3887,4929,8333,0,"18adcbe8c173"],
+["book1/chapter3",2,"CHAPTER III. / Francis in Lisbon .",4933,7432,19842,0,"b5fb1326ec53"],
+["book2",1,"BOOK II / FROM THE SAILING OF FRANCIS TO INDIA TO HIS FIRST / VOYAGE TO THE FARTHER EAST.",7435,19742,98098,0,"c4d544edcafa"],
+["book2/chapter1",2,"CHAPTER I. / Voyage to India , and first labours at Goa .",7452,9174,13900,0,"2251d76a7e95"],
+["book2/chapter2",2,"CHAPTER II. / Francis Xavier among the Paravas .",9178,10989,14905,0,"03df6322a048"],
+["book2/chapter3",2,"CHAPTER III. / The Fishery Coast and Travancore.",10993,14487,26752,0,"2807869c6e6b"],
+["book2/chapter4",2,"CHAPTER IV. / Manaar , Jafanapatam , and Meliapor.",14491,19742,42518,0,"e4b1b8b94874"],
+["chapter1",2,"CHAPTER I. / Francis at Malacca .",19746,20596,6827,0,"dc20e29d9193"],
+["chapter2",2,"CHAPTER II. / The Moluccas .",20601,22826,18316,0,"0c7759a1728c"],
+["chapter3",2,"CHAPTER III. / Four more Months in Malacca .",22830,23840,8408,0,"2142473ff0b3"]
+]}

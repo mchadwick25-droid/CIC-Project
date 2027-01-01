@@ -1,0 +1,405 @@
+{
+ "schema_version": 1,
+ "work_key": "vita-euthymii-patriarchae-anecdoton-zur-geschichte/vita-euthymii-de-boor-1888",
+ "file": "vita-euthymii-patriarchae_anecdoton-zur-geschichte-leos-des-weisen-grc-deu_de-boor1888.txt",
+ "title": "Life of Patriarch Euthymius (Vita Euthymii), edited by C. de Boor, 1888",
+ "row_ids": [
+  "vita-euthymii-patriarchae_anecdoton-zur-geschichte-leos-des-weisen-grc-deu_de-boor1888--vita-euthymii-de-boor-1888"
+ ],
+ "work_lines": [
+  13,
+  12165
+ ],
+ "in_brief": "A fragmentary Greek Life of Patriarch Euthymius told from Euthymius's side by an unnamed author, whom the editor takes for a monk of his monastery. It is a detailed source on Leo VI's fourth marriage. The Greek in this scan is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A Greek Life of Euthymius, patriarch of Constantinople from 907 to 912, surviving in fragments. It runs from the death of Basil I into the following reigns.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "Die Handschrift, welche uns die im Folgenden abgedruckten"
+    },
+    {
+     "line": 94,
+     "words": "Fragmente einer Biographie des Euthymius"
+    },
+    {
+     "line": 4396,
+     "words": "Schilderung der Regierungen der Kaiser Leo VI und Alexander"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The author's name is lost with the opening. De Boor concludes from the author's own remark that the writer was a monk of Euthymius's Psamathia monastery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4480,
+     "words": "Der Name des Verfassers ist mit dem Anfange"
+    },
+    {
+     "line": 4489,
+     "words": "zu den Mönchen des von Euthymius gegründeten und regierten"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "De Boor argues the Life was probably not written straight after Euthymius died in 917, but in 921 at the earliest, by someone who had lived in his time.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4675,
+     "words": "nicht geschrieben, als frühester Termin lässt sich vielmehr das"
+    },
+    {
+     "line": 4620,
+     "words": "es mit einem zeitgenössischen Autor zu thun haben"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "De Boor suggests, cautiously, that the reconciliation of 921 between the followers of Nicholas and of Euthymius may have prompted the writing.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4703,
+     "words": "in eben jener Einigung den äusseren Anlass zur Abfassung"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The author writes from Euthymius's side against Patriarch Nicholas. De Boor calls the account one-sided, yet finds it measured toward opponents and keen to support its charges.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4439,
+     "words": "welche der eine der hauptsächlich Betheiligten"
+    },
+    {
+     "line": 4466,
+     "words": "dürfen wir für Unser Anekdoton trotz"
+    },
+    {
+     "line": 4759,
+     "words": "gemässigt hält sich unser Autor seinen Gegnern gegenüber"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "De Boor takes Euthymius's own accounts to be a main source. He thinks several inserted letters come from Euthymius's correspondence, perhaps kept in the monastery library.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4670,
+     "words": "Die eigenen Berichte des Euthymius"
+    },
+    {
+     "line": 4793,
+     "words": "dass derartige Einlagen Uberhaupt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "De Boor judges the conversations to be the author's own invention, weaker than the letters he inserts: in them Euthymius's opponents always argue feebly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4808,
+     "words": "keineswegs das Gleiche in den aus seiner Phantasie"
+    },
+    {
+     "line": 4810,
+     "words": "Persönlichkeiten; in diesen erscheinen die Gegner des Mönches"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "One manuscript, probably eleventh century, keeps these fragments. In 1888 it was in the Royal Library at Berlin, from a monastery library found on an island in Lake Egirdir.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "und trägt jetzt dort die Signatur Ms. Graec. Fol. 55"
+    },
+    {
+     "line": 99,
+     "words": "Prof. G. Hirschfeld auf einer im Jahre 1874"
+    },
+    {
+     "line": 139,
+     "words": "Die wohl noch dem 11. Jahrhundert"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Large parts are lost: the first eight gatherings, several inner gatherings and leaves, and the ending. The narrative jumps at these gaps.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "stellen. Es fehlen zunächst"
+    },
+    {
+     "line": 137,
+     "words": "Biographie am Ende 7 Blätter verloren"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The last words of the printed Life are not from the manuscript: de Boor says he supplied the ending of that speech from chapter 22.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4316,
+     "words": "Hiermit endigt die Handschrift. Hie Ergänzung"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The Life is in Greek. De Boor moved odd forms, especially datives used for accusatives, into the notes, and thinks an earlier copyist introduced them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "Ersetzung des Accusativs durch den"
+    },
+    {
+     "line": 186,
+     "words": "die Vorlage unserer Handschrift von einem barbarischen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "C. de Boor published the text with German introduction, notes and commentary at Berlin in 1888. In this scan the Greek is badly garbled into Latin letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "C. DE BOOE."
+    },
+    {
+     "line": 49,
+     "words": "BERLIN GEORG REIMER 1888"
+    },
+    {
+     "line": 227,
+     "words": "öqgdoiov iv roig Qgqy.ipoig"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "De Boor values it as the fullest account of the quarrel over Leo VI's fourth marriage. Until then, he says, scholars relied almost wholly on Patriarch Nicholas's letter to the pope.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4436,
+     "words": "führlichste, Schritt für Schritt"
+    },
+    {
+     "line": 4438,
+     "words": "werthvoller, als wir bisher fast ausschliesslich"
+    },
+    {
+     "line": 4441,
+     "words": "geben für gut gefunden, während hier ein Vertreter"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The Life charges Patriarch Nicholas with a treasonable letter to the rebel Andronicus Dux. De Boor admits forgery cannot be ruled out by strict proof, but thinks the charge most probably true.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8776,
+     "words": "Ein absolut zwingender Beweis"
+    },
+    {
+     "line": 8885,
+     "words": "den Verdacht einer Fälschung des"
+    },
+    {
+     "line": 9277,
+     "words": "glaube ich mit der grösstcn Wahrscheinlichkeit"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "De Boor calls the Life a party writing that passes over awkward facts: it mentions the emperor's marriage to Zoe and her crowning only in passing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8706,
+     "words": "wir es mit einer Parteischrift zu thun haben"
+    },
+    {
+     "line": 8743,
+     "words": "Der Vollzug der Ehe und die Krönung der"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "de Boor's preface and commentary on the author, lines 90-210 and 4470-4960"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The hunting accident that killed Basil I",
+   "ref": "Chapter I",
+   "lines": [
+    224,
+    318
+   ],
+   "anchor": {
+    "line": 224,
+    "words": "Ylepi riis BaaiXeiov tov avToxQaiogog"
+   },
+   "speaker": "The unnamed biographer",
+   "questions": [],
+   "establishes": "A detailed telling of the emperor's hunt, the stag that caught him by the belt and carried him off, the man who cut him free, and his death, with Leo's succession.",
+   "limit": "The biographer's narrative; de Boor calls it the fullest account of the hunt he knows. The Greek in this scan is garbled, so check wording against the printed page."
+  },
+  {
+   "id": "p2",
+   "label": "Exile of Patriarch Nicholas and the metropolitans",
+   "ref": "Chapter XIII",
+   "lines": [
+    2517,
+    2734
+   ],
+   "anchor": {
+    "line": 2517,
+    "words": "XIII. Tlegi Tilg tov naTQidoxpv"
+   },
+   "speaker": "The unnamed biographer, with speeches",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "The emperor confronts Patriarch Nicholas over refusing him the church and over alleged plotting, then has him and the metropolitans with him carried off.",
+   "limit": "Told by the opposing party. The letter behind the plotting charge may be forged, as de Boor allows, and speeches may be the author's own. The Greek here is garbled."
+  },
+  {
+   "id": "p3",
+   "label": "Euthymius refuses to proclaim Zoe in church",
+   "ref": "Chapter XVII",
+   "lines": [
+    3271,
+    3404
+   ],
+   "anchor": {
+    "line": 3295,
+    "words": "avyovocav in* ixxXr t oiag dvayogeveoO-ai"
+   },
+   "speaker": "Euthymius, the emperor, Zoe and others, as the biographer reports them",
+   "questions": [
+    "C6.S7",
+    "C8.S4"
+   ],
+   "establishes": "Euthymius says the fourth marriage was allowed as a concession, not as law, and refuses to name Zoe in church despite court and imperial pressure.",
+   "limit": "The biographer's telling, from Euthymius's side. De Boor notes that the words on the fourth marriage give the substance of the church settlement of 921, made after Euthymius died."
+  },
+  {
+   "id": "p4",
+   "label": "The deposition and beating of Euthymius",
+   "ref": "Chapters XVIII-XIX",
+   "lines": [
+    3408,
+    3740
+   ],
+   "anchor": {
+    "line": 3575,
+    "words": "XIX. Usqi Trjg tov TtaToido/pv"
+   },
+   "speaker": "The biographer; Nicholas and Euthymius speak",
+   "questions": [
+    "C14.S6"
+   ],
+   "establishes": "In a court at the Magnaura hall Nicholas accuses Euthymius, who answers back. He is stripped and beaten, two teeth are knocked out, and he is sent into exile.",
+   "limit": "A partisan account of a hostile hearing. De Boor notes that a chronicler also reports the mistreatment, with Nicholas present.",
+   "read_with": "Chapter XXII, lines 4025-4213"
+  },
+  {
+   "id": "p5",
+   "label": "The two patriarchs forgive each other",
+   "ref": "Chapter XXII",
+   "lines": [
+    4025,
+    4210
+   ],
+   "anchor": {
+    "line": 4025,
+    "words": "XXII. Tlegi rrjg rav"
+   },
+   "speaker": "Nicholas and Euthymius, as the biographer reports them",
+   "questions": [],
+   "establishes": "Nicholas visits the exiled Euthymius; each states his grievances. Later Nicholas visits Euthymius on his sickbed, and they ask and give forgiveness in tears.",
+   "limit": "The biographer's scene. De Boor thinks one could well imagine it written to clear the last bitterness between the parties after 921."
+  },
+  {
+   "id": "p6",
+   "label": "De Boor on who wrote it, when and how reliably",
+   "ref": "Commentary, on the author",
+   "lines": [
+    4471,
+    4814
+   ],
+   "anchor": {
+    "line": 4480,
+    "words": "Der Name des Verfassers ist mit dem Anfange"
+   },
+   "speaker": "C. de Boor, the editor, 1888",
+   "questions": [],
+   "establishes": "The editor's reasons for calling the author a monk of Euthymius's house and a contemporary, and his judgment of the work's fairness and art.",
+   "limit": "An 1888 scholar's judgment, partly inference from tone; not the text itself."
+  }
+ ]
+}

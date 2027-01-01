@@ -1,0 +1,339 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-rhodon",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Rhodon against Marcion's followers, fragments",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-rhodon-2",
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-rhodon"
+ ],
+ "work_lines": [
+  71796,
+  71870
+ ],
+ "in_brief": "Excerpts from a lost work against Marcion's teaching, kept by Eusebius. Rhodon reports that Marcion's followers disagreed about how many first principles there are, and recounts a conversation with the aged Apelles. He is a hostile witness: he says he laughed at Apelles for failing to prove his belief.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The fragments are from Rhodon. Eusebius says he came from Asia and had been taught by Tatian in Rome.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28922,
+     "words": "a native of Asia"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 29215,
+     "words": "he had been instructed at Rome by Tatian"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Rhodon's works are lost; the Eusebius editor says the only fragments are those Eusebius preserved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28920,
+     "words": "Rhodo’s works are"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28921,
+     "words": "no longer extant"
+    },
+    {
+     "line": 71805,
+     "words": "gives us the fragment from his work"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Eusebius says Rhodon addressed the work to Callistio, or Callistion. The Eusebius editor knows nothing about him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 29209,
+     "words": "In the same work, addressing"
+    },
+    {
+     "line": 71806,
+     "words": "against Marcion, addressed to Callistion"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 29211,
+     "words": "this Callistio we know nothing"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Editors date Rhodon himself, not this work: the American editor gives A.D. 180, Jerome's editor 186. Jerome says he flourished under Commodus and Severus.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 71799,
+     "words": "180.] This Rhodon"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40241,
+     "words": "in the reigns of Commodus and Severus"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40228,
+     "words": "Flourished 186"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are excerpts from a polemical work against Marcion's teaching: a report of his followers' disagreements over first principles, and a debate with the old Apelles.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28925,
+     "words": "one against the heresy"
+    },
+    {
+     "line": 71844,
+     "words": "For the old man Apelles entered into conversation"
+    },
+    {
+     "line": 71839,
+     "words": "recourse to rash assertion, and declared the existence of two first"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Rhodon writes as an opponent: he calls Marcion's followers a herd and Marcion the Pontic wolf, and says he laughed at Apelles for failing to prove his teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71826,
+     "words": "one of their herd, Apelles"
+    },
+    {
+     "line": 71837,
+     "words": "These men, following the Pontic wolf"
+    },
+    {
+     "line": 71868,
+     "words": "Here I burst into laughter and rebuked him"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The American editor says Jerome credited Rhodon with a work against the Montanists, more probably by Asterius Urbanus. The Eusebius editor calls Jerome's attribution baseless.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 71801,
+     "words": "by St. Jerome to have been the author"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28904,
+     "words": "work quoted by Eusebius as an anonymous work"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28916,
+     "words": "Jerome’s utterly"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The English translations differ in force: this one has Apelles say one should on no account examine one's creed; the Eusebius translation says it is not at all necessary.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71846,
+     "words": "he asserted that men should on no account examine"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 29119,
+     "words": "not at all necessary to examine one"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The Eusebius editor takes Apelles's side: he calls Rhodon the real Gnostic over against a sincere believer. This is the editor's own judgement.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 29130,
+     "words": "Rhodo, in spite of his orthodoxy"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Rhodon's teacher Tatian had prepared a book of scriptural problems. Eusebius says Rhodon promised a work giving his own solutions to them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 29217,
+     "words": "And he says that a book of Problems"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 29222,
+     "words": "Rhodo himself promises to give"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The surviving text is Greek: the American editor says Routh prints it from Eusebius, with a Latin version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71820,
+     "words": "subjoins to the Greek text"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The English is B. P. Pratten's, in Ante-Nicene Fathers volume 8. Its ellipses mark breaks between excerpts. Eusebius has linking words there; at the second he says Rhodon had stated his own opinion fully.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69915,
+     "words": "[Translated by the Rev. B. P."
+    },
+    {
+     "line": 71843,
+     "words": "those who adopt his teaching say."
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 29157,
+     "words": "6. Then, after stating fully his"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The Eusebius editor argues that the Fathers misread Marcion as a speculative thinker, and that these divisions were differences of opinion within one church, not separate sects.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28931,
+     "words": "yet they did not split up into sects"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28948,
+     "words": "Fathers entirely misunderstood Marcion"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The translator says Rhodon stayed true to the faith after his master Tatian lapsed into heresy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 69976,
+     "words": "After the lapse"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Rhodon wrote: the fragment and introduction, lines 71796-71870, and Eusebius V.13, npnf201 lines 28891-29230"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the fragment and introduction, lines 71796-71870, and Eusebius V.13, npnf201 lines 28891-29230"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Marcion's followers divided over first principles",
+   "ref": "On the divisions",
+   "lines": [
+    71822,
+    71843
+   ],
+   "anchor": {
+    "line": 71825,
+    "words": "as they do an opinion which has no consistency"
+   },
+   "speaker": "Rhodon, as quoted by Eusebius",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Rhodon says followers of Marcion disagreed: Apelles held one first principle and traced the prophecies to an opposing spirit; Potitus and Basilicus held two, like Marcion; others, led by Syneros, three natures.",
+   "limit": "A hostile outsider's description of a rival movement, preserved in extracts. It shows how one opponent saw its divisions."
+  },
+  {
+   "id": "p2",
+   "label": "A conversation with the old Apelles",
+   "ref": "Dialogue with Apelles",
+   "lines": [
+    71844,
+    71870
+   ],
+   "anchor": {
+    "line": 71857,
+    "words": "On asking him"
+   },
+   "speaker": "Rhodon, reporting Apelles's answers",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Rhodon reports Apelles saying that those who hope in the Crucified are saved if found doing good works, that the prophecies contradict themselves, and that he believes in one uncreated God without knowing how.",
+   "limit": "Apelles's views reach us here only through an opponent who mocks him. Rhodon says his own faith also teaches one first principle, but counts many of Apelles's opinions false."
+  }
+ ]
+}

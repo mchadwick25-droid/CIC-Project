@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf205-gregory-nyssa-dogmatic-treatises/on-the-soul-and-the-resurrection",
+ "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+ "title": "On the Soul and the Resurrection",
+ "row_ids": [
+  "npnf205_gregory-nyssa-dogmatic-treatises--on-the-soul-and-the-resurrection"
+ ],
+ "work_lines": [
+  37891,
+  42011
+ ],
+ "in_brief": "A dialogue in which Gregory of Nyssa, mourning Basil, puts doubts about death to his dying sister Macrina, the Teacher. She answers on the soul, the underworld, purification and resurrection, as Gregory writes it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A dialogue: the writer, in grief, puts doubts and objections about death and the soul, and his sister, called the Teacher, answers them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38089,
+     "words": "sister the Teacher was still living; and so I journeyed to her"
+    },
+    {
+     "line": 38187,
+     "words": "let the defence"
+    },
+    {
+     "line": 38188,
+     "words": "of the opposing views be undertaken by yourself"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The work is Gregory of Nyssa's writing. The editors name the Teacher as his sister Macrina and quote his Life of Macrina on this conversation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40780,
+     "words": "[1747] Gregory himself tells us, in his life of S. Macrina, that he"
+    },
+    {
+     "line": 40796,
+     "words": "she maintained such a discourse that my soul seemed to be"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The Teacher's speeches come to us here in Gregory's writing. The 1916 translator of his Life of Macrina says the dialogue \"purports to reproduce\" their conversation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "Gregory purports to reproduce this conversation",
+     "file": "gregory-nyssa_life-of-macrina_clarke1916.txt"
+    },
+    {
+     "line": 38150,
+     "words": "Whilst I was thus enlarging on the subject, the Teacher signed to me"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The dialogue opens after Basil's death: the writer goes to his sister to share his grief and finds her near death herself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38087,
+     "words": "Basil, great amongst the saints, had departed from this life to God;"
+    },
+    {
+     "line": 38094,
+     "words": "for she too was lying in a state of prostration even unto"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editors' note places Basil's death in 379 and says the dialogue was probably composed in 380; the volume's date table also gives 380.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 40782,
+     "words": "occurred in the year 379: so that this Dialogue was probably composed"
+    },
+    {
+     "line": 419,
+     "words": "380. On the Soul and the Resurrection."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The Teacher says they may not affirm whatever they please: Holy Scripture is the rule and measure of every teaching about the soul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38739,
+     "words": "we make the Holy"
+    },
+    {
+     "line": 38740,
+     "words": "Scriptures the rule and the measure of every tenet"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The Argument printed before the dialogue is a summary and not part of it; it uses words such as Purgatory in its own voice.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 37897,
+     "words": "The mind, in times of bereavement, craves a certainty gained by"
+    },
+    {
+     "line": 38067,
+     "words": "The various objections to it, to the Purgatory to follow, and to the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "An editors' note, citing Möller, says the dialogue's view of purification is not the Roman Church's doctrine of Purgatory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41396,
+     "words": "shows that the following view of Purgatory is not that taught by"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This volume gives the dialogue in English; its editors say the Greek text followed is John George Krabinger's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2549,
+     "words": "For the treatise On the Soul and the Resurrection, the Great"
+    },
+    {
+     "line": 2551,
+     "words": "Krabinger's text has been adopted."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "It is read here in the Nicene and Post-Nicene Fathers, second series, volume 5, translated by William Moore and Henry Austin Wilson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "Translated, with prolegomena, notes, and indices,"
+    },
+    {
+     "line": 107,
+     "words": "Henry Austin Wilson, M.A.,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Copies differ on the fire. Five manuscripts read \"purgatorial\" where printed editions have another word, and Krabinger dropped \"eternal\" before \"fire\" because the manuscripts and Latin versions lack it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41405,
+     "words": "Five of Krabinger's Codd. and the"
+    },
+    {
+     "line": 41412,
+     "words": "have not: Krabinger therefore has not hesitated to expunge it"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editors' introduction reads Gregory as expecting all created spirits restored, yet notes other works of his that speak of eternal punishment. The preface doubts he held a hope for all.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1509,
+     "words": "But this is equivalent to the restoration to their"
+    },
+    {
+     "line": 1530,
+     "words": "his due; repose eternal to those"
+    },
+    {
+     "line": 304,
+     "words": "in a universal sense is hardly possible"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The introduction says Gregory was charged with following Origen's errors, and that Germanus of Constantinople blamed interpolations in his text. It rejects that explanation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1415,
+     "words": "charge began to be brought against his orthodoxy"
+    },
+    {
+     "line": 1416,
+     "words": "could Germanus, the Patriarch of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The introduction sets Gregory's visit to the dying Macrina, when she argued for the resurrection, at her convent in Pontus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 807,
+     "words": "many years he revisits his sister Macrina, at her convent in Pontus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Gregory wrote the dialogue: the opening, lines 38087-38110, and the editors' note 1747"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the opening, lines 38083-38110, the editors' note 1747 and the date table, lines 388-440"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Grief for Basil, and fear of death",
+   "ref": "On the Soul and the Resurrection, opening",
+   "lines": [
+    38087,
+    38220
+   ],
+   "anchor": {
+    "line": 38087,
+    "words": "Basil, great amongst the saints, had departed"
+   },
+   "speaker": "Gregory as narrator and questioner, with the Teacher's replies",
+   "questions": [
+    "C14.S2",
+    "C14.S4",
+    "C12.S5"
+   ],
+   "establishes": "Shows grief and doubt voiced openly: fear of death, and belief that the soul lasts felt as a command rather than a conviction.",
+   "limit": "The doubt is spoken in fresh grief and, he says, without due thought. The formal case against the soul is raised at the Teacher's request, not in earnest.",
+   "read_with": "The next pages, where the Teacher answers."
+  },
+  {
+   "id": "p2",
+   "label": "Where is Hades, and will even evil spirits confess Christ?",
+   "ref": "On the Soul and the Resurrection, on the underworld",
+   "lines": [
+    39034,
+    39131
+   ],
+   "anchor": {
+    "line": 39034,
+    "words": "Where is that much-talked-of and"
+   },
+   "speaker": "The Teacher, answering Gregory",
+   "questions": [
+    "C3.S5",
+    "C3.S3",
+    "C13.S1"
+   ],
+   "establishes": "Takes Hades as passage to the unseen, not a place; reads 'under the earth' as souls freed from the body, and reports that some include evil spirits.",
+   "limit": "She will not argue with those who make Hades a real place. That evil spirits will at last confess Christ is offered as what some say, on an \"if\"."
+  },
+  {
+   "id": "p3",
+   "label": "The Rich Man and Lazarus",
+   "ref": "On the Soul and the Resurrection, on the parable",
+   "lines": [
+    39275,
+    39441
+   ],
+   "anchor": {
+    "line": 39306,
+    "words": "What then, I asked, are the fire and the gulf"
+   },
+   "speaker": "The Teacher, answering Gregory",
+   "questions": [
+    "C5.S2b",
+    "C3.S5",
+    "C3.S1"
+   ],
+   "establishes": "Reads the fire, gulf and bosom as pictures of the soul's state, fixed by choices in this life; attachment to the flesh brings torment after death.",
+   "limit": "One reading of one parable within this dialogue; the remark on graveside phantoms is guarded.",
+   "read_with": "The later pages on purifying fire, which speak of evil coming to an end."
+  },
+  {
+   "id": "p4",
+   "label": "Purifying fire, and the end of evil",
+   "ref": "On the Soul and the Resurrection, on purgation",
+   "lines": [
+    39581,
+    39711
+   ],
+   "anchor": {
+    "line": 39605,
+    "words": "He is only claiming and drawing to Himself"
+   },
+   "speaker": "The Teacher, with Gregory's questions",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S3"
+   ],
+   "establishes": "God's drawing of the soul burns away evil, painfully and in proportion to it; not from hatred. Evil must in the end cease to exist.",
+   "limit": "A speaker's reasoning in a dialogue. Gregory objects that pain lasting an age leaves little comfort, and she answers by urging a life kept free of evil."
+  },
+  {
+   "id": "p5",
+   "label": "The raised body and the last harvest",
+   "ref": "On the Soul and the Resurrection, closing pages",
+   "lines": [
+    40686,
+    40778
+   ],
+   "anchor": {
+    "line": 40738,
+    "words": "everything that is the reverse or the counterfeit of it"
+   },
+   "speaker": "The Teacher",
+   "questions": [
+    "C3.S6",
+    "C3.S2",
+    "C3.S3"
+   ],
+   "establishes": "Presents resurrection as a return to humanity's first state; those spoiled by evil are purged by fire and in time regain it.",
+   "limit": "The closing part of a long reply to objections about which body rises; read it with them.",
+   "read_with": "The objections from line 40345."
+  },
+  {
+   "id": "p6",
+   "label": "Do souls pass into other bodies?",
+   "ref": "On the Soul and the Resurrection, on transmigration",
+   "lines": [
+    39768,
+    39928
+   ],
+   "anchor": {
+    "line": 39774,
+    "words": "maintaining that a soul becomes alternately that of a man and of"
+   },
+   "speaker": "The Teacher, reporting outside thinkers in order to answer them",
+   "questions": [
+    "C3.S5",
+    "C11.S3"
+   ],
+   "establishes": "She grants that such thinkers come near the resurrection, since they expect a soul to have a body again. She rejects rebirth in animals, plants or other people: the same body returns.",
+   "limit": "The rebirth views are given as their critic states them. Her answer argues from the absurd results she sees in them."
+  }
+ ]
+}

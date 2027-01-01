@@ -1,0 +1,430 @@
+{
+ "schema_version": 1,
+ "work_key": "hilary-collectanea-antiariana-parisina-fragmenta-h/collectanea-antiariana-the-letters-of-germinius-of-sirmium-a",
+ "file": "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65.txt",
+ "title": "Letters and statements of Germinius, Valens and Ursacius kept in Hilary's dossier",
+ "row_ids": [
+  "hilary_collectanea-antiariana-parisina-fragmenta-historica-lat_feder1916-csel65--danube-homoian-bishops"
+ ],
+ "work_lines": [
+  7025,
+  14310
+ ],
+ "in_brief": "Latin documents from the quarrel over how the Son is like the Father: Germinius's creed and his defence of it, a warning sent to him by Valens, Ursacius and others, and two earlier letters by Valens and Ursacius accepting Athanasius. They survive in a collection linked to their opponent Hilary. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The pieces include a creed of Germinius, a letter to him from Valens, Ursacius, Gaius and Paulus, his written reply to others, and letters of Valens and Ursacius to Julius and Athanasius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7028,
+     "words": "I.NCIPIT EPISTULA GERMIXI EPISCOPI ADIERSU8 ARRUNOS"
+    },
+    {
+     "line": 13565,
+     "words": "Dniiiinn rcligiosissimo (ratri Ucrminio 1'alens"
+    },
+    {
+     "line": 13640,
+     "words": "INCIPIT RESCR1I1TM GKRMINI Al) RUFIANUM"
+    },
+    {
+     "line": 12648,
+     "words": "Domino bcatissimo papaii Iulio 1'alcns et Vrsacius"
+    },
+    {
+     "line": 12757,
+     "words": "Domino (ratri Athanasio"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Germinius's reply says a sore hand kept him from signing, so he had the presbyters Innocentius, Octavius and Catulus sign.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13839,
+     "words": "proptcrca quod manus"
+    },
+    {
+     "line": 13841,
+     "words": "Innocentio, Octauio ct Catulo"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The editor believes these documents come from excerpts an unknown collector made from Hilary's three books against Valens and Ursacius.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3245,
+     "words": "5. Formam, quam nunc praebent CoUcetanea"
+    },
+    {
+     "line": 3246,
+     "words": "collector quidam anonymus"
+    },
+    {
+     "line": 3248,
+     "words": "Libros tres aduersum Ualcntcm et Ursacium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Of Germinius's letter against the Arians only the creed survives, the editor notes; the letter around it is lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15242,
+     "words": "Dc Germinio episcopo Mralnnl"
+    },
+    {
+     "line": 15244,
+     "words": "Kx epistula (iorminii ad cpiscopos Arianns: symholum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Valens and three others write because of rumour about Germinius. They ask him to deny saying the Son is like the Father in everything except being unbegotten.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13574,
+     "words": "tuis tcstificatus cs tc in cadom"
+    },
+    {
+     "line": 13618,
+     "words": "2. Dignarc igitur hoc, quod quaoritur"
+    },
+    {
+     "line": 13620,
+     "words": "omnia filium patri cxcepta innatittitatc"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Germinius answers Rufianus, Palladius and others, who, he has heard, want to know what displeases Valens, Ursacius, Gaius and Paulus about his faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13643,
+     "words": "Dominis fratribus rcligiosissimis Rufiano"
+    },
+    {
+     "line": 13647,
+     "words": "1. Uitalis ti. c. militantis in officio"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The warning to Germinius comes from a gathering at Singidunum and is dated the fifteenth day before the January Kalends, in the consulship of Gratian and Dagalaifus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13576,
+     "words": "apud Singridunum coneregali"
+    },
+    {
+     "line": 13633,
+     "words": "XV. Kalendas"
+    },
+    {
+     "line": 13634,
+     "words": "Gratiano nnbilissimo ct Dagalaifo consulibus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "A narrative note after the letter to Julius says it was sent two years after the Romans condemned Photinus's heresy. The heading of the letter to Athanasius makes it later still.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12748,
+     "words": "Ilaor rpistula post bicnnium missa est"
+    },
+    {
+     "line": 12754,
+     "words": "(JUAM POST ALIQUANTUM TEMPORIS AB AQUILEIA"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editor groups this exchange with pieces written in 362, 363 and at the turn of 366 to 367.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3232,
+     "words": "annis 362, 363, 366 exeunte uel 367 ineunte seripta sunt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Germinius argues from what was handed down and from scripture that the Son is like the Father in all things except being unbegotten.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13676,
+     "words": "ct a patribus traditum accrpimus"
+    },
+    {
+     "line": 13678,
+     "words": "patri similom cxccpta innatiuitatc"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Valens and his colleagues defend the Ariminum formula: the Son is like the Father according to the scriptures, not 'according to substance' or 'in all things'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13578,
+     "words": "a fidc catholica, quae Arimini"
+    },
+    {
+     "line": 13582,
+     "words": "'-iniilcm dicimus filiuin patri scoundum soriptiiras'"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "A note in the dossier calls the Sirmium formula that Liberius called catholic a perfidy, and lists Ursacius and Valens among those who drew it up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14183,
+     "words": "Pcrfidiam autcm apud Syrmium descriptam"
+    },
+    {
+     "line": 14186,
+     "words": "Cecropius, Siluanus, Ursacius, Ualens"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "In the letter to Julius, Valens and Ursacius admit writing grave charges against Athanasius, and say all they had heard against him was false. Its heading says Valens wrote it at Rome and Ursacius signed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12644,
+     "words": "KXEMPLUM EPISTULAE, QUAM POST RENUNTIATIONEM"
+    },
+    {
+     "line": 12646,
+     "words": "UALENS PF.RSCRIPSIT ET URSACIUS SUBSCRIPSIT"
+    },
+    {
+     "line": 12654,
+     "words": "falsa nobis essc"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Liberius's letter 'Quia scio', addressed to Ursacius, Valens and Germinius, is listed by the editor among the doubtful letters.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15187,
+     "words": "ct cpistulao dubiac Pro deifico, Quia scio"
+    },
+    {
+     "line": 14196,
+     "words": "Quia scio noi BBm pacis cssc"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The documents are Latin. For the two Valens and Ursacius letters the editor also prints Athanasius's Greek version, but says both were first written in Latin.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 12662,
+     "words": "ITilllSKIA AIIO TOr PUMAIKOT"
+    },
+    {
+     "line": 12674,
+     "words": "ab aurtdribui ipwii latine mripta"
+    },
+    {
+     "line": 2777,
+     "words": "Utraque epistula latine scripta crnt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Feder's 1916 Latin edition (CSEL 65) as an uncorrected scan; numbers, names and words are often garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Alfredus Feder"
+    },
+    {
+     "line": 6,
+     "words": "the OCR of the title pages and preface is rough"
+    },
+    {
+     "line": 8,
+     "words": "scan notices and OCR errors remain as scanned"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Germinius wrote: his creed (lines 7025-7072), his rescript (lines 13640-13843) and the editor's table at lines 15240-15255"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Germinius's creed",
+   "ref": "Series A III",
+   "lines": [
+    7025,
+    7072
+   ],
+   "anchor": {
+    "line": 7032,
+    "words": "Ego Germiiiiu» cpiscopu» crcilo ct profitcor"
+   },
+   "speaker": "Germinius, in the first person",
+   "questions": [
+    "C1.S2",
+    "C2.S5"
+   ],
+   "establishes": "He confesses one God the Father and Christ as true Son of God, born before all things, like the Father in all things, including divinity, majesty, power and wisdom.",
+   "limit": "One bishop's statement, surviving without the letter around it. The heading over it is a manuscript's, and the scan is rough."
+  },
+  {
+   "id": "p2",
+   "label": "Valens and others warn Germinius",
+   "ref": "Series B V",
+   "lines": [
+    13562,
+    13636
+   ],
+   "anchor": {
+    "line": 13578,
+    "words": "a fidc catholica, quae Arimini"
+   },
+   "speaker": "Valens, Ursacius, Gaius and Paulus, writing to Germinius",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "They ask whether he stands by the Ariminum formula, want him to disown 'like in all things', and warn that otherwise a condemned teaching of Basil would return.",
+   "limit": "One side's demand in a live quarrel. It reports rumour about Germinius; key words are garbled in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "Germinius defends 'like the Father in all things'",
+   "ref": "Series B VI",
+   "lines": [
+    13640,
+    13843
+   ],
+   "anchor": {
+    "line": 13796,
+    "words": "Basilio cpiscopo tunc"
+   },
+   "speaker": "Germinius, writing to Rufianus, Palladius and others",
+   "questions": [
+    "C1.S2",
+    "C2.S5",
+    "C6.S4",
+    "C6.S7"
+   ],
+   "establishes": "He argues from scripture that the Son, born of God and not made from nothing, is like the Father in all but unbegottenness. He recalls a formula agreed after debate before Constantius.",
+   "limit": "His own account of his faith and of an earlier meeting, sent so that others would hear of it. Parts of the scan are rough."
+  },
+  {
+   "id": "p4",
+   "label": "Valens and Ursacius withdraw their charges",
+   "ref": "Series B II, letters to Julius and Athanasius",
+   "lines": [
+    12642,
+    12766
+   ],
+   "anchor": {
+    "line": 12652,
+    "words": "profitcmur apud sanctitatrm tuam prarsentibus"
+   },
+   "speaker": "Valens and Ursacius, to Julius of Rome and then Athanasius",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "To Julius they call the reports against Athanasius false, accept communion with Athanasius, condemn Arius, and promise not to answer a summons without Julius's knowledge. To Athanasius they send greeting, peace and communion.",
+   "limit": "Letters preserved by their opponents' side, which frames them as a plea for pardon. They show what was written, not why. A later narrative note sits between them."
+  },
+  {
+   "id": "p5",
+   "label": "Liberius asks Ursacius, Valens and Germinius for help",
+   "ref": "Series B VII",
+   "lines": [
+    14193,
+    14306
+   ],
+   "anchor": {
+    "line": 14247,
+    "words": "srirr uos uolo, quod fratrrm"
+   },
+   "speaker": "A letter in the name of Liberius of Rome, then in exile",
+   "questions": [],
+   "establishes": "The writer says he has broken communion with Athanasius and is at peace with these bishops. He asks them to urge Constantius to let him return to his church.",
+   "limit": "The editor lists this letter as doubtful. It is addressed to these three, not by them. The bracketed curse at its end is hostile comment, and one phrase on Athanasius's condemnation is an editorial supplement."
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "book-of-concord-symbolical-books-evangelical-luthe/the-book-of-concord-jacobs-1911-creeds-augsburg-confession-a",
+ "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+ "title": "The Book of Concord, the Lutheran confessions (Jacobs's 1911 English edition)",
+ "row_ids": [
+  "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911--book-of-concord-whole-volume"
+ ],
+ "work_lines": [
+  456,
+  47837
+ ],
+ "in_brief": "The Lutheran confessions in one English volume: three general creeds, the Augsburg Confession and its defence, Luther's Smalcald Articles and Catechisms, and the 1577 Formula of Concord. They state what these Lutherans taught and rejected. Jacobs edited it, and says most of the notes come from an earlier Latin edition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book collects Lutheran confessions: the three general creeds, the Augsburg Confession, its Apology, the Smalcald Articles, the two Catechisms and the Formula of Concord, with analyses and indexes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "THE  GENERAL  CREEDS"
+    },
+    {
+     "line": 430,
+     "words": "THE  SMALCALD  ARTICLES"
+    },
+    {
+     "line": 440,
+     "words": "THE  FORMULA  OF  CONCORD"
+    },
+    {
+     "line": 443,
+     "words": "ANALYSES  AND  INDEXES  TO  THE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The texts have different authors. Luther wrote the Smalcald Articles and the Catechisms; the Formula presents itself as the shared confession of its signers on disputed articles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15765,
+     "words": "DR.  MARTIN  LUTHER  IN  THE  YEAR"
+    },
+    {
+     "line": 18423,
+     "words": "THE  SMALL  CATECHISM  OF  DR.  MARTIN  LUTHER,"
+    },
+    {
+     "line": 25519,
+     "words": "Small  and  Large  Catechisms  of  Dr.  Luther"
+    },
+    {
+     "line": 27917,
+     "words": "That  this  is  the  doctrine,  faith  and  confession  of  us  all"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Melanchthon says the princes commanded him and some others to prepare the Apology, a reply to the confutation of the Augsburg Confession. He made additions in the press and put his name to it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3368,
+     "words": "Philip    Melanchthon    presents"
+    },
+    {
+     "line": 3401,
+     "words": "They  had,  however,  commanded  me  and  some  others"
+    },
+    {
+     "line": 3429,
+     "words": "made  some  additions"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Augsburg Confession was delivered in 1530; Luther's Smalcald Articles are headed 1537; the Formula's Epitome is signed at Bergen on 29 May 1577.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1463,
+     "words": "DIET  OF  AUGSBURG,  A.  D.   1530."
+    },
+    {
+     "line": 15765,
+     "words": "DR.  MARTIN  LUTHER  IN  THE  YEAR"
+    },
+    {
+     "line": 27925,
+     "words": "Bergen  May  29th,  1577."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The Augsburg Confession addresses Emperor Charles V. The preface to the Christian Book of Concord speaks in the name of electors, princes and deputies to its readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1478,
+     "words": "Most    Invincible    Emperor"
+    },
+    {
+     "line": 456,
+     "words": "WE,  THE  Electors,  Princes  and  Deputies"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The Augsburg Confession was offered when the Emperor called a Diet to deliberate on war against the Turk and on religious dissension, and asked the estates for their opinions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1480,
+     "words": "Inasmuch  as  Your  Imperial  Majesty  has  summoned  a  Diet"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are Lutheran statements of belief. The preface presents the Augsburg Confession as their shared symbol against Rome and other teachings they reject.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 482,
+     "words": "especially  those  involved  in  controversy"
+    },
+    {
+     "line": 468,
+     "words": "after  the  darkness  of  papistical"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Jacobs says the Apology is translated from the Latin, the Smalcald Articles from the German, the Treatise on the Pope from the Latin, and the Formula from the German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 331,
+     "words": "The  rendering  of  the  Apology  is  from  the  Latin"
+    },
+    {
+     "line": 341,
+     "words": "The  Smalcald  Articles  were  translated  from  the  German"
+    },
+    {
+     "line": 342,
+     "words": "Melanchthon's  Appendix"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Henry Eyster Jacobs's 1911 People's Edition. It replaces the older English Augsburg Confession with a new joint translation made from the Latin first edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 286,
+     "words": "The  translations  included  in  this  volume"
+    },
+    {
+     "line": 1466,
+     "words": "This  Translation  is  made  from  the  Latin  Editio  Princeps"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Jacobs says bracketed words show the chief variations from the officially received alternate language. In the Apology many such variations are given in footnotes instead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 347,
+     "words": "The  chief  variations  of  the  alternate  language"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The preface accepts only the Augsburg Confession presented in 1530. It says some used a later edition's wording to hide errors on the Lord's Supper, and that the signers never took that edition to differ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 736,
+     "words": "we  emphatically  testify,  that  we  wish  to  embrace"
+    },
+    {
+     "line": 785,
+     "words": "words.  We  indeed  never  received  the  latter  edition"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Jacobs calls the Treatise on the Pope Melanchthon's appendix to the Smalcald Articles, while its own heading says theologians assembled at Smalcald wrote it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 342,
+     "words": "Melanchthon's  Appendix"
+    },
+    {
+     "line": 17482,
+     "words": "Written  by  the  Theologians  assembled"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The preface says the Book of Concord was published because errors and long dissensions had arisen, and a godly explanation and agreement on the controversies seemed necessary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 940,
+     "words": "it  seemed  exceedingly  necessary"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The Augsburg Confession was delivered to the Emperor at the Diet of Augsburg; the Formula's Epitome is signed at Bergen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1463,
+     "words": "DIET  OF  AUGSBURG"
+    },
+    {
+     "line": 27925,
+     "words": "Bergen  May  29th,  1577."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Jacobs says most of the notes were furnished by Franke's Latin edition, published at Leipzig in 1848. They are later editors' notes, not part of the confessions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 356,
+     "words": "The  Latin  edition  of  Dr.  Fredericus  Franke"
+    },
+    {
+     "line": 358,
+     "words": "has  also  furnished  most  of  the  notes"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Original sin and justification by faith",
+   "ref": "Augsburg Confession, arts. II-IV",
+   "lines": [
+    1647,
+    1695
+   ],
+   "anchor": {
+    "line": 1687,
+    "words": "Also  they  teach,  that  men  cannot  be  Justified  before  God"
+   },
+   "speaker": "The Lutheran princes and cities (\"they teach\")",
+   "questions": [
+    "C4.S2",
+    "C4.S1"
+   ],
+   "establishes": "Everyone naturally begotten is born with sin, which is truly sin; people are not justified by works but freely for Christ's sake through faith.",
+   "limit": "A 1530 summary confession submitted to the Emperor. It states the teaching briefly; the Apology argues it."
+  },
+  {
+   "id": "p2",
+   "label": "Baptism and the Lord's Supper",
+   "ref": "Augsburg Confession, arts. IX-X",
+   "lines": [
+    1760,
+    1782
+   ],
+   "anchor": {
+    "line": 1762,
+    "words": "Of  Baptism,  they  teach,  that  it  is  necessary  to  salvation"
+   },
+   "speaker": "The Lutheran princes and cities (\"they teach\")",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C7.S2"
+   ],
+   "establishes": "Baptism is necessary to salvation and children are to be baptised; Christ's body and blood are truly present and distributed in the Supper.",
+   "limit": "Short official articles; they condemn others' views without setting out those views in the holders' words."
+  },
+  {
+   "id": "p3",
+   "label": "The Lord's Day, the Sabbath and Christian liberty",
+   "ref": "Augsburg Confession, on church power",
+   "lines": [
+    3111,
+    3181
+   ],
+   "anchor": {
+    "line": 3136,
+    "words": "Scripture  has  abrogated  the"
+   },
+   "speaker": "The Lutheran princes and cities",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Scripture has abrogated the Sabbath; the Church apparently chose the Lord's Day so people would know when to gather, not as necessary to salvation.",
+   "limit": "Lutheran argument against bishops' claims to bind consciences. The bracketed reading \"[the Apostles]\" is inserted from the German text."
+  },
+  {
+   "id": "p4",
+   "label": "Why the Pope is not head by divine right",
+   "ref": "Treatise on the Power and Primacy of the Pope",
+   "lines": [
+    17485,
+    17787
+   ],
+   "anchor": {
+    "line": 17534,
+    "words": "man  bishop  is  not  by  divine  right  above  other"
+   },
+   "speaker": "Theologians assembled at Smalcald, by its heading (1537); Jacobs calls it Melanchthon's",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The theologians deny the Pope's divine-right headship from Scripture and early church history, and read Peter as representing all the apostles.",
+   "limit": "A polemical Lutheran case against the papacy. Its history is argued for that purpose and needs checking."
+  },
+  {
+   "id": "p5",
+   "label": "Scripture as the only rule and standard",
+   "ref": "Formula of Concord, Epitome, Introduction",
+   "lines": [
+    25465,
+    25545
+   ],
+   "anchor": {
+    "line": 25470,
+    "words": "We  believe,  teach  and  confess  that  the  only  rule"
+   },
+   "speaker": "The signers of the Formula",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Scripture alone is the rule for judging doctrines and teachers; creeds and confessions are witnesses to how it was understood, not judges.",
+   "limit": "The Formula's own principle, 1577. It also calls the named creeds and confessions binding or symbolic."
+  },
+  {
+   "id": "p6",
+   "label": "God's foreknowledge and election",
+   "ref": "Formula of Concord, Epitome, ch. XI",
+   "lines": [
+    27476,
+    27680
+   ],
+   "anchor": {
+    "line": 27511,
+    "words": "4.  The  predestination  or  eternal  election  of  God,  however"
+   },
+   "speaker": "The signers of the Formula",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Foreknowledge covers all, but election concerns God's children only and is to be sought in Christ; God is not unwilling that all be saved.",
+   "limit": "One Lutheran settlement of the question. A footnote in this edition cites Calvin in defence of a rejected view."
+  }
+ ]
+}

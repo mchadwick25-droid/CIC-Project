@@ -1,0 +1,12 @@
+{"file":"arnaud_glorious-recovery-by-the-vaudois_acland1827.txt","sha256":"1da02e97a0d1e09c77e56b77ba50e6ac0b508be0b6704618b1481804b61718d5","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":76325,"covered":0.63,"families":{"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":4486,"ok":true}},"contents_lines":[[1727,3136],[4480,4509]]},"sections":[
+["preface",1,"PREFACE",184,4463,22938,5,"19428e3ef13c"],
+["contents",1,"CONTENTS.",4467,5406,4709,1,"7c4e1a81a607"],
+["chapter1",1,"CHAPTER I.",5410,6283,5330,0,"5e6ce16bf325"],
+["chapter2",1,"CHAPTER II.",6287,7861,9420,0,"aa8c34c9070c"],
+["chapter3",1,"CHAPTER III.",7865,8399,3141,0,"48dfd6974fc4"],
+["chapter4",1,"CHAPTER IV. / Containing an account of the proceedings of the main body. / NINETEENTH DAY.",8403,9097,4051,0,"1c2b703810e3"],
+["chapter5",1,"CHAPTER V.",9101,9831,4486,0,"f44b35adc3eb"],
+["chapter6",1,"CHAPTER VI.",9835,10663,4994,0,"99c62650aa62"],
+["chapter7",1,"CHAPTER VII. / Containing an account of the second attack on the Balsi.",10668,11311,3515,0,"809215229c92"],
+["chapter8",1,"CHAPTER VIII. / CunUining an uccuunt of the la«t attack on the Dali",11316,13564,13156,0,"63e9ee1f2bc2"]
+]}

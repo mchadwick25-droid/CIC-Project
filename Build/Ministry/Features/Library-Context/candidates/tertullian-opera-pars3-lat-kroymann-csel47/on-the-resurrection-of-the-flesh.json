@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars3-lat-kroymann-csel47/on-the-resurrection-of-the-flesh",
+ "file": "tertullian_opera-pars3-lat_kroymann-csel47.txt",
+ "title": "On the Resurrection of the Flesh (Latin text)",
+ "row_ids": [
+  "tertullian_opera-pars3-lat_kroymann-csel47--on-the-resurrection-of-the-flesh"
+ ],
+ "work_lines": [
+  2656,
+  7176
+ ],
+ "in_brief": "Tertullian's long Latin defence of the rising of the flesh, against heretics who grant a future only to the soul. It argues from the flesh's dignity and then from Scripture, and ends by praising the new prophecy. Its opponents are heard only through him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this as Tertullian's. Its writer says he has already written on the Lord's flesh, and against Marcion on the one God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2722,
+     "words": "uolumen  praemisimus  'de  carne  Christi'"
+    },
+    {
+     "line": 2772,
+     "words": "de  deo  quidem  unico  et  Christo  eius  aduersus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A bracketed editor's note in the held English translation dates the treatise about AD 208.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 46607,
+     "words": "Date this treatise circa a.d. 208",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "It follows his books against Marcion and On the Flesh of Christ. The fifth book against Marcion in turn refers back to a separate volume on the resurrection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2722,
+     "words": "uolumen  praemisimus  'de  carne  Christi'"
+    },
+    {
+     "line": 2772,
+     "words": "de  deo  quidem  unico  et  Christo  eius  aduersus"
+    },
+    {
+     "line": 28885,
+     "words": "Keuertamur  nunc  ad  resurrectionera,  cui  et  alias  quidem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It answers those who grant resurrection to the soul alone and despise the flesh. He says only heretics of another god deny the body salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2711,
+     "words": "dimidiam    agnoscunt   resurrectionem,    solius    scilicet   animae"
+    },
+    {
+     "line": 2714,
+     "words": "alterius    diuinitatis    haeretici"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He says many are untaught, many shaky in faith and more still simple, and that these must be instructed, guided and strengthened.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2791,
+     "words": "multi  rudes  et  plerique  sua  fide  dubii  et  simplices  piures"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A polemical treatise. It first clears the ground and defends the flesh, then argues from Scripture, which he wants to be the heretics' only ground.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2856,
+     "words": "ut  de  scripturis  solis  quaestiones  suas  sistant"
+    },
+    {
+     "line": 3717,
+     "words": "18.  Hucusque  praestructionibus  egerim"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer holds that the new prophecy from the Paraclete has cleared away the old ambiguities heretics fed on. He writes as its supporter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7163,
+     "words": "sacramenti  praedicatione  discussit  per  nouam"
+    },
+    {
+     "line": 7165,
+     "words": "tiam  de  paracleto  inundantem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "He mentions a recent disturbance of old graves \"in this city\", which the English translation's note names as Carthage. The building, an Odeum, is an early editor's reading; the manuscripts Kroymann lists read \"today\".",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5474,
+     "words": "sed  et  proxime  in  ista  ciuitate"
+    },
+    {
+     "line": 49280,
+     "words": "even lately in this very city, Carthage.",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 5488,
+     "words": "sensu  PMF  23  grates  P,  arates  F  24  odei  Gel:  hodie  PMFR\\  eo  die  R^"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Latin, printed here with the editor's critical notes on manuscript readings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2658,
+     "words": "riducia  Christianorum  resurrecfcio  mortuorum"
+    },
+    {
+     "line": 2681,
+     "words": "INCIP  DE  CARNIS  RESURRECTIONE  MPF"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Emil Kroymann's critical text in volume 47 of the Vienna series of Latin church writers, 1906.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "vol. XXXXVII: Q. Sept. Florent. Tertulliani Opera"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1906"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Kroymann's witnesses for this treatise are manuscripts and early printed editions. He says words dropped from the later copies here and there, some preserved in Mesnart's edition of 1545.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1551,
+     "words": "II.  De  carnis  resurrectione  [MPFCBR^R^)"
+    },
+    {
+     "line": 528,
+     "words": "haec  autem  uerborum  amissio  cum  eodem  modo"
+    },
+    {
+     "line": 459,
+     "words": "anno  1545  Lutetiae  impressa"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Kroymann says correctors' hands show throughout the volume's books, except perhaps two other works, and calls the manuscript basis of his text weak and deceptive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 428,
+     "words": "omnibus  passim  deprehendantur  correctorum  manus"
+    },
+    {
+     "line": 940,
+     "words": "infirma  ea  esse  et  fallacia"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with notes and line numbers mixed in, so quotations need checking against a clean page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Rival teachers are known here only as this opponent reports them, in order to refute them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2710,
+     "words": "alios   Saducaeos   praeparamur,    partiarios    sententiae   illorum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Kroymann admits moving whole phrases from where the copies agree in placing them. He does so in this treatise, for example with \"at Christ's coming\" in chapter 22.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1388,
+     "words": "quod  autem  tota  etiam  membra  ab  eo  loco,  quo  consensu"
+    },
+    {
+     "line": 3994,
+     "words": "paulo  infra  post  constitui  leguntur"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Half a resurrection, and why heretics start there",
+   "ref": "ch. 2",
+   "lines": [
+    2704,
+    2809
+   ],
+   "anchor": {
+    "line": 2756,
+    "words": "a  quaestionibus  resurrectionis"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He says opponents who grant only the soul's rising open with the flesh, because it is harder to believe, and so lead people to another god.",
+   "limit": "His account of rivals' tactics, written to discredit them."
+  },
+  {
+   "id": "p2",
+   "label": "The flesh is the hinge of salvation",
+   "ref": "ch. 8",
+   "lines": [
+    3175,
+    3220
+   ],
+   "anchor": {
+    "line": 3182,
+    "words": "scilicet    caro    abluitur,    ut   anima"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C3.S6"
+   ],
+   "establishes": "He lists washing, anointing, signing, laying on of hands and feeding on Christ's body and blood, then fasting, virginity and martyrdom, as done through the flesh.",
+   "limit": "The rites are named in passing to argue for the flesh; they are not described as a service."
+  },
+  {
+   "id": "p3",
+   "label": "The resurrection is neither past nor at death",
+   "ref": "ch. 22",
+   "lines": [
+    3979,
+    4068
+   ],
+   "anchor": {
+    "line": 3984,
+    "words": "nec  liceat  eam  ante  constitui,  uota  nostra"
+   },
+   "speaker": "Tertullian, against heretics",
+   "questions": [
+    "C3.S8",
+    "C3.S6"
+   ],
+   "establishes": "He places the rising at Christ's coming, after signs he says have not happened, and says prayers long for this age to end.",
+   "limit": "A polemical reading of Gospel signs against those who put resurrection in present knowledge or immediately after death."
+  },
+  {
+   "id": "p4",
+   "label": "\"The flesh profits nothing\"",
+   "ref": "ch. 37",
+   "lines": [
+    5083,
+    5144
+   ],
+   "anchor": {
+    "line": 5098,
+    "words": "uitae  adpetendus  et  deuorandus  auditu"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "He reads the saying by its setting: Christ called his word his flesh, to be devoured by hearing, chewed by understanding and digested by faith.",
+   "limit": "It expounds John 6 to defend the resurrection. Chapter 8 separately speaks of the flesh feeding on Christ's body and blood."
+  },
+  {
+   "id": "p5",
+   "label": "Only martyrs go straight to Paradise",
+   "ref": "ch. 43",
+   "lines": [
+    5515,
+    5582
+   ],
+   "anchor": {
+    "line": 5543,
+    "words": "nemo  enim  peregrinatus  a  corpore  statim  inmoratur"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Leaving the body does not bring anyone at once to dwell with the Lord, except by martyrdom, which lodges a person in Paradise, not the lower regions.",
+   "limit": "One writer's view of the state after death, stated briefly while expounding Paul."
+  },
+  {
+   "id": "p6",
+   "label": "Will the maimed rise maimed?",
+   "ref": "ch. 57",
+   "lines": [
+    6756,
+    6846
+   ],
+   "anchor": {
+    "line": 6774,
+    "words": "si  non  integros  deus  suscitat,  non"
+   },
+   "speaker": "Tertullian, answering an objector",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "He answers that God raises people whole, because a lost or damaged limb is a kind of death that resurrection undoes.",
+   "limit": "His reply to a mocking objection, argued from God's power and from Paul."
+  },
+  {
+   "id": "p7",
+   "label": "What limbs and sex are for afterwards",
+   "ref": "chs. 60-62",
+   "lines": [
+    6946,
+    7086
+   ],
+   "anchor": {
+    "line": 7066,
+    "words": "uacare  est  et  officia  et  emolumenta  membrorum"
+   },
+   "speaker": "Tertullian, answering opponents",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "The same body and members remain for judgment, though eating, drinking, union and childbearing cease; the risen are like angels without ceasing to be flesh.",
+   "limit": "A reply to ridicule. It carries his own assumptions, such as calling women the more sluggish sex."
+  },
+  {
+   "id": "p8",
+   "label": "Conclusion: flesh restored, and the new prophecy",
+   "ref": "ch. 63",
+   "lines": [
+    7087,
+    7173
+   ],
+   "anchor": {
+    "line": 7163,
+    "words": "sacramenti  praedicatione  discussit  per  nouam"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C3.S6",
+    "C2.S4"
+   ],
+   "establishes": "The whole flesh will rise and be joined to the spirit; God now pours out the Spirit, and new prophecy has settled disputed passages.",
+   "limit": "An adherent's claim for the new prophecy, not shown here as the view of the whole church."
+  }
+ ]
+}

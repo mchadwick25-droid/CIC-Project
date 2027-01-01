@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v10-no3-autumn-1929/fedotov-the-orthodox-church-and-her-history-1929-in-the-chri",
+ "file": "christian-east_v10-no3-autumn-1929.txt",
+ "title": "Fedotov, The Orthodox Church and Her History (1929)",
+ "row_ids": [
+  "christian-east_v10-no3-autumn-1929--fedotov-the-orthodox-church-and-her-history-1929"
+ ],
+ "work_lines": [
+  576,
+  1217
+ ],
+ "in_brief": "An essay printed in 1929 in which a Russian Orthodox writer, Fedotov, explains his Church's history to outsiders. He takes theology, the social message and spiritual life as his three subjects. He argues that a Church devoted to tradition still changes, by decline and by growth. It is an insider's interpretation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The article's by-line gives the surname only, Fedotov.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 576,
+     "words": "THE ORTHODOX CHURCH AND HER HISTORY."
+    },
+    {
+     "line": 579,
+     "words": "By: FEDOTOV."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "He is probably the G. P. Fedotov whom the same number lists among the professors at a Russian student conference in France that July.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 579,
+     "words": "By: FEDOTOV."
+    },
+    {
+     "line": 533,
+     "words": "G. P. Fedotov,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The essay appears in the Autumn 1929 number of The Christian East. The scan misreads the masthead year as 1949.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "masthead: 'Autumn 1929', read on the page image"
+    },
+    {
+     "line": 13,
+     "words": "AUTUMN 1949.]"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "His stated task is to point out facts in Orthodoxy's history that other Christians find hard to understand, and that shed light on his Church's present hour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 582,
+     "words": "task is to try to indicate some fundamental facts in"
+    },
+    {
+     "line": 585,
+     "words": "especially difficult for members of other Communions"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He speaks to non-Orthodox readers or hearers, whom he addresses as \"you foreigners\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 620,
+     "words": "You foreigners for whom it is easier perhaps"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "He calls it a paper and says \"to-day\", so it may first have been delivered as an address.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 611,
+     "words": "In this paper we shall speak"
+    },
+    {
+     "line": 673,
+     "words": "I intend to-day to dwell on three fundamental sides"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a Russian Orthodox and holds that Orthodoxy, as the true Church of Christ, is the Catholic and universal Christianity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 589,
+     "words": "From the very beginning it is necessary to point out"
+    },
+    {
+     "line": 591,
+     "words": "true Church of Christ it is the Catholic and universal Christianity"
+    },
+    {
+     "line": 618,
+     "words": "We Russians unfortunately know too little"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "He warns that Byzantine religious history is not yet written, and that statements about Orthodoxy, by outsiders and insiders, often hold half-truths or misstatements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 623,
+     "words": "The religious history of Byzantium"
+    },
+    {
+     "line": 637,
+     "words": "often contain many commonplaces, half-truths"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He writes during persecution of the Russian Church that he says still continues. What he reports of events there is a contemporary's account from 1929.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1059,
+     "words": "although this liberation was but a short"
+    },
+    {
+     "line": 1064,
+     "words": "personal testimonies"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He calls the Renewed or Living Church a revolutionary schism. Its radical members, he says, dared attack no dogma, only canonical rules, and popular religious feeling forced them to give up even those reforms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1205,
+     "words": "clearly manifested in the revolutionary schism of the"
+    },
+    {
+     "line": 1207,
+     "words": "have not dared to attack any single dogma"
+    },
+    {
+     "line": 1209,
+     "words": "But they were obliged to give up even"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He takes three sides of church life, theology, the social message and spiritual life, and describes them as in growth, revival and partly crisis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 673,
+     "words": "I intend to-day to dwell on three fundamental sides"
+    },
+    {
+     "line": 674,
+     "words": "which are nowadays in a state of growth, of revival"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He calls Orthodoxy the most traditional form of Christianity, yet holds that changes creep in, some from decline and some from growth, often side by side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "No doubt Orthodoxy is the most traditional"
+    },
+    {
+     "line": 663,
+     "words": "And yet changes are creeping in"
+    },
+    {
+     "line": 669,
+     "words": "Very often growth and decline are going on side by side"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The essay is printed in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: eng"
+    },
+    {
+     "line": 582,
+     "words": "task is to try to indicate some fundamental facts in"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text is the raw scan of the quarterly's own 1929 printing. It is mostly clean, but running heads, page numbers and stray marks interrupt the sentences.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the item's own djvu.txt is reproduced whole"
+    },
+    {
+     "line": 8,
+     "words": "Mostly clean English prose; running heads, page numbers"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the article, lines 576-1217, the file header, lines 1-10, and the Chronicle's account of the student conference, lines 529-556: whether it was first written or spoken in another language"
+  },
+  {
+   "field": "place",
+   "looked_in": "the article, lines 576-1217, and the Chronicle, lines 495-556: where it was written or delivered"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What Orthodoxy is: universal, traditional, yet still growing",
+   "ref": "pages 104-105",
+   "lines": [
+    582,
+    677
+   ],
+   "anchor": {
+    "line": 589,
+    "words": "From the very beginning it is necessary to point out"
+   },
+   "speaker": "Fedotov, in his own voice",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Fedotov argues Orthodoxy is not national but universal, includes the undivided West, guards tradition, and still changes through both decline and growth.",
+   "limit": "A Russian Orthodox apologist's account of his own Church in 1929, written for outsiders. The claim to be the true Church is his."
+  },
+  {
+   "id": "p2",
+   "label": "Byzantine theology, its break, and the Russian revival",
+   "ref": "pages 105-108",
+   "lines": [
+    678,
+    880
+   ],
+   "anchor": {
+    "line": 691,
+    "words": "Byzantium was not only a land of deep faith"
+   },
+   "speaker": "Fedotov, in his own voice",
+   "questions": [],
+   "establishes": "He traces Byzantine theology, the break under Turkish rule, Russia's long theological silence, Latin school methods, and a modern return to Greek mystical sources.",
+   "limit": "His sweeping interpretation in a few pages, without argued evidence. He himself says much in the new theology is disputable."
+  },
+  {
+   "id": "p3",
+   "label": "Social service in the Eastern Church, past and present",
+   "ref": "pages 108-109",
+   "lines": [
+    881,
+    957
+   ],
+   "anchor": {
+    "line": 883,
+    "words": "There exists an opinion, even among many Russian Orthodox"
+   },
+   "speaker": "Fedotov, in his own voice",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He rejects the view that the Church shuns social work, pointing to Byzantine hospitals and meals, Russian almsgiving, later withdrawal, and signs of revival.",
+   "limit": "A defence by an insider, giving broad examples rather than documents. He admits the present weakness of outward energy."
+  },
+  {
+   "id": "p4",
+   "label": "National churches, the emperor, and the Church after 1917",
+   "ref": "pages 109-111",
+   "lines": [
+    959,
+    1083
+   ],
+   "anchor": {
+    "line": 1011,
+    "words": "visible representative of the unity of the Orthodox world"
+   },
+   "speaker": "Fedotov, in his own voice",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He describes the emperor's great administrative and doctrinal authority in the East, changes after 1453, state control after Peter, and divisions after 1917.",
+   "limit": "One Orthodox writer's reading in 1929. His statement of what Russian church leaders now hold rests on information and testimonies he does not set out."
+  },
+  {
+   "id": "p5",
+   "label": "Holiness, ascetic life and mysticism",
+   "ref": "pages 111-113",
+   "lines": [
+    1083,
+    1184
+   ],
+   "anchor": {
+    "line": 1132,
+    "words": "does not define the special idea it implies"
+   },
+   "speaker": "Fedotov, in his own voice",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He says Orthodox spiritual life joins ascetic and mystical, distrusts longing for visions, sees contact with God as ascetic purification's end, and has a distinct mystical current.",
+   "limit": "His summary of a whole tradition, including his own explanation of why a sixteenth-century Russian mystical school was suppressed."
+  },
+  {
+   "id": "p6",
+   "label": "Liturgy, two church currents and the Living Church",
+   "ref": "page 113",
+   "lines": [
+    1185,
+    1217
+   ],
+   "anchor": {
+    "line": 1185,
+    "words": "I do not say much of the liturgical life"
+   },
+   "speaker": "Fedotov, in his own voice",
+   "questions": [],
+   "establishes": "He calls the liturgy a fundamental support, sees mystical-liturgical and social-ethical currents both true to the Church, and says tradition outlasted the Renewed Church schism.",
+   "limit": "His judgement as a member of the Church he defends against the schism, written while the events were recent."
+  }
+ ]
+}

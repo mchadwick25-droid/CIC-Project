@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "niclaes-terra-pacis-1575/terra-pacis-a-true-testification-of-the-spiritual-land-of-pe",
+ "file": "niclaes_terra-pacis_1575.txt",
+ "title": "Terra Pacis: a testimony of the spiritual Land of Peace (English, 1575)",
+ "row_ids": [
+  "niclaes-terra-pacis-1575-terra-pacis-a-true-testification-of-the-spiritual-land-of-peace-1575"
+ ],
+ "work_lines": [
+  13,
+  9036
+ ],
+ "in_brief": "An English version of a book by H.N. that pictures the spiritual life as a journey through troubled lands to a city of peace. It calls readers to submit to the Service of Love and join its people. The held text is a rough scan of black-letter print.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says the book was set forth by H.N. and newly perused and more plainly declared by him. The file header identifies him as Hendrik Niclaes, founder of the Family of Love.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "Set- foorth by HN: and by Him newly"
+    },
+    {
+     "line": 25,
+     "words": "used and more - playnly declared."
+    },
+    {
+     "line": 2,
+     "words": "Hendrik Niclaes (H. N.), founder of the Family of Love"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "The title page says it was translated out of Base-almayne. The held text is that English version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "Translated out of Base-almayne."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The source library catalogues this print as 1575. The file header says the scan shows no imprint year.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "the host catalogues the print as 1575"
+    },
+    {
+     "line": 7,
+     "words": "the OCR shows no imprint year"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is an extended allegory: the writer says he will speak in similitudes and parables, then maps lands, peoples and a city that stand for spiritual states.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "my Mouth in Similitudes"
+    },
+    {
+     "line": 311,
+     "words": "as Parables. and figure- forth"
+    },
+    {
+     "line": 2493,
+     "words": "The Names of the People, are these"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface speaks to all lovers of the truth who read or hear it. It adds that the kingdom's mystery is given to the Family of Love, not to those outside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 161,
+     "words": "bnto all louers of the Trueth"
+    },
+    {
+     "line": 328,
+     "words": "of the Kingdem *rhe Familie of the"
+    },
+    {
+     "line": 331,
+     "words": "those that are thear - without"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The preface says it was written so that those wishing to dwell in the good land under Love's obedience might be gathered into it, without missing the way.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 866,
+     "words": "to thend now that all"
+    },
+    {
+     "line": 872,
+     "words": "gathered - together into thesame"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks as one of a \"we\" who passed through many lands and were miraculously brought by the Lord into the peaceable city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 701,
+     "words": "But when we palled-thorow and"
+    },
+    {
+     "line": 712,
+     "words": "miraculouslyꝭ brought vs"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It holds that no right understanding or wisdom is found in the whole world except among the people of the Land of Peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6336,
+     "words": "Ther is likewyse vo right Pnderstanding"
+    },
+    {
+     "line": 6338,
+     "words": "but onlp in this Lande of Peace"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The writer points readers to the four books of the Glass of Righteousness and to the other writings \"published or set forth by us\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7512,
+     "words": "in the fower Bookes ofthe Glasse of"
+    },
+    {
+     "line": 7514,
+     "words": "that are published oꝛ set- fooꝛth by vs"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The margins carry many scripture references, among them references to 4 Esdras.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 963,
+     "words": "d h 4. Ed. 7a."
+    },
+    {
+     "line": 1008,
+     "words": "4. Ed 7.2."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held copy is uncorrected scan text of an early print, kept as a second witness. Its black-letter misreadings are systematic, so quotations need checking against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "SECOND WITNESS for exact wording"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The city's people are described as ideals inside the allegory: deathless, holding nothing as private property, compelled by no one. These lines are not a report of an actual settlement.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6199,
+     "words": "Foz oner them ther- is no Death"
+    },
+    {
+     "line": 5958,
+     "words": "theare is noman that claymeth"
+    },
+    {
+     "line": 5936,
+     "words": "tompell anp oneto"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The writer says that many opinionated and scripture-learned people have judged the movement's testimonies of God by their own fleshly understanding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8083,
+     "words": "manp of the opimionated oz"
+    },
+    {
+     "line": 8086,
+     "words": "arrogant Witt ofthe Flesh"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "It says that whatever worship is not submitted under the obedience of the Service of Love will be found false, and that bowing under Love is everyone's duty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7598,
+     "words": "what Godseruices socuer do"
+    },
+    {
+     "line": 7609,
+     "words": "shall all be found"
+    },
+    {
+     "line": 7721,
+     "words": "euerpones dutpe both"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and header, lines 1-60, and the closing lines 8960-9036"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the work was first written or first issued in its original language: title page and header (lines 1-60), preface (lines 159-1070) and closing lines 8960-9036"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the writer's company found the city of peace",
+   "ref": "Preface, sections 27-37",
+   "lines": [
+    643,
+    790
+   ],
+   "anchor": {
+    "line": 701,
+    "words": "But when we palled-thorow and"
+   },
+   "speaker": "The writer, speaking as \"we\"",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "After passing through many troubled lands they were brought to one city of peace; outside it and its people there is no fit place of rest, and its narrow entrance is found by few.",
+   "limit": "One group's claim for itself, put in allegory. The city is a figure within the allegory."
+  },
+  {
+   "id": "p2",
+   "label": "The traveller's first counsel, compass and cross",
+   "ref": "Chapter VIII",
+   "lines": [
+    2214,
+    2430
+   ],
+   "anchor": {
+    "line": 2319,
+    "words": "This Justrument of Victory: is the Croffs"
+   },
+   "speaker": "The writer describing the pilgrim's way",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The traveller must leave fleshly wisdom, submit to the Lord's word and Service of Love, forsake himself and bear the cross in patience to reach true life.",
+   "limit": "The sacrificial and eucharist-like words are figures within the allegory; these lines do not describe a church meal."
+  },
+  {
+   "id": "p3",
+   "label": "Many religions, each sure it is best",
+   "ref": "Chapters XX-XXI",
+   "lines": [
+    3709,
+    3997
+   ],
+   "anchor": {
+    "line": 3857,
+    "words": "assuredly, that his Geligion oz Godseruice - is the"
+   },
+   "speaker": "The writer describing the people of the land named the abomination of desolation",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "In a land named the abomination of desolation, people overthrow one another's foundations, split into religions with their own teachers, and each sect is confident its doctrine is holiest.",
+   "limit": "A hostile picture of others, drawn from outside them. The sects are described in the allegory's figures."
+  },
+  {
+   "id": "p4",
+   "label": "Life in the city: no compulsion, nothing held as one's own",
+   "ref": "Chapters XXXV-XXXVI",
+   "lines": [
+    5900,
+    6175
+   ],
+   "anchor": {
+    "line": 5958,
+    "words": "theare is noman that claymeth"
+   },
+   "speaker": "The writer describing the citizens",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "No one teaches or compels another, no one claims anything as his own, all freely use what they need, and the commandments are kept willingly.",
+   "limit": "An ideal city in an allegory. It is not evidence that members of the Family of Love actually held goods in common."
+  },
+  {
+   "id": "p5",
+   "label": "One worship only: the Service of Love",
+   "ref": "Chapters XXXVII-XXXIX",
+   "lines": [
+    6176,
+    6465
+   ],
+   "anchor": {
+    "line": 6423,
+    "words": "feuer all Geligions oz Cerem vsed"
+   },
+   "speaker": "The writer describing the citizens",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The citizens are all kings and priests, and none rules another. They do not bind themselves in \"the matrimony of men\", and they know no worship but the Service of Love.",
+   "limit": "Describes the ideal city. The scan is damaged around the line on ceremonies, so check the page image before quoting it."
+  },
+  {
+   "id": "p6",
+   "label": "Rulers and preachers must come under the Service of Love",
+   "ref": "Chapter XLIX",
+   "lines": [
+    7595,
+    7740
+   ],
+   "anchor": {
+    "line": 7647,
+    "words": "Maneftrates;* that are of God"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C6.S4",
+    "C9.S3",
+    "C3.S7"
+   ],
+   "establishes": "Teachers who will not submit are not sent by God. Godly magistrates and common people must submit, and refusers are counted a destroyed and lost heap.",
+   "limit": "The movement's own claim of authority over all others. It states a duty, not anything rulers did."
+  },
+  {
+   "id": "p7",
+   "label": "Opening the heart before the elders",
+   "ref": "Chapters LV-LVI",
+   "lines": [
+    8592,
+    8700
+   ],
+   "anchor": {
+    "line": 8664,
+    "words": "vncouered of Heart, befoze the Elders"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "One must lay open one's sins, forsake them and become like a new-born babe; paradise stands open to those open-hearted before the elders.",
+   "limit": "One movement's teaching, in figures of Adam's aprons and the tree of life."
+  },
+  {
+   "id": "p8",
+   "label": "Why the lands of deceit were mapped",
+   "ref": "Chapters LVII-LVIII",
+   "lines": [
+    8860,
+    8967
+   ],
+   "anchor": {
+    "line": 8878,
+    "words": "whp we haue marked-out all the"
+   },
+   "speaker": "The writer, closing the book",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Readers need not pass through every dreadful place; from wherever they are they may leave it and, with the elders' counsel, go on to submission and God's understanding.",
+   "limit": "The writer's closing advice to lovers of the good land, within the Family of Love's counsel."
+  }
+ ]
+}

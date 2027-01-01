@@ -1,0 +1,342 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf209-hilary-poitiers-john-damascus/homilies-on-psalms-i-liii-cxxx",
+ "file": "npnf209_hilary-poitiers-john-damascus.xml",
+ "title": "Homilies on Psalms 1, 53 and 130 (Hilary of Poitiers)",
+ "row_ids": [
+  "npnf209_hilary-poitiers-john-damascus--homilies-on-psalms-i-liii-cxxx"
+ ],
+ "work_lines": [
+  26324,
+  27451
+ ],
+ "in_brief": "Three of Hilary of Poitiers' Latin homilies on the Psalms, read in the light of Christ. They mix teaching about Christ, mystical readings and moral instruction. The volume's introducer thinks they reflect teaching to Hilary's own congregation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives three of Hilary of Poitiers' homilies on the Psalms, on Psalms 1, 53 and 130. Jerome lists commentaries on the Psalms among Hilary's works.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3411,
+     "words": "time. They are eminently adapted for selection, and the three"
+    },
+    {
+     "line": 26332,
+     "words": "Homilies on the Psalms has already been given in"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41338,
+     "words": "Commentaries on the Psalms"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Watson proposes that Hilary began the series soon after returning to Gaul and finished it only in Valentinian's time.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3366,
+     "words": "the date. On the whole, it would seem a reasonable hypothesis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Watson, the volume's introducer, says the style suggests a shorthand writer's notes of Hilary teaching his own congregation.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3278,
+     "words": "writer, so artless and conversational is the style, shew us Hilary in"
+    },
+    {
+     "line": 3279,
+     "words": "another aspect. He is imparting instruction to his own familiar"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Watson says the homilies consist mainly of teaching about Christ, mystical readings and moral teaching, and carry on no sustained argument.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3405,
+     "words": "the same abhorrence of public games and spectacles. Of these"
+    },
+    {
+     "line": 3407,
+     "words": "Homilies are mainly compact. They carry on no sustained argument"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The introduction quotes Hilary's own preface: the Psalms must be read by the Gospel, their whole purpose being teaching about Christ and our resurrection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26338,
+     "words": "Psalms must be interpreted by the light of the teaching of the"
+    },
+    {
+     "line": 26341,
+     "words": "concerning the glory and power of the coming, the Incarnation, the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Hilary wrote in Latin and, the introduction says, treats the Greek translation of the Psalms as authoritative.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26375,
+     "words": "Hilary of course regarded the Greek"
+    },
+    {
+     "line": 26382,
+     "words": "roughness could only shock, and its obscurity perplex, one who, as we"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Watson says almost all the exegesis is owed to Origen, apart from what the fourth century had since brought in.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3421,
+     "words": "; the writer to whom almost all the exegesis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Jerome is reported as calling the Psalms work a translation from Origen; elsewhere he says Hilary imitated Origen and added original matter. Watson accepts 'translation' only in a qualified sense.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3238,
+     "words": "the book of Job, as we know from Jerome and Augustine. The former"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41341,
+     "words": "work he imitated Origen, but added also some original matter"
+    },
+    {
+     "line": 3432,
+     "words": "purpose in comparison with Origen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Watson says surviving copies are probably incomplete: genuine homilies exist on only some of the Psalms.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3325,
+     "words": "It is probably due to the accidents of time that"
+    },
+    {
+     "line": 3329,
+     "words": "notation. We have, in addition to these, Homilies which are"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "These three are English specimens translated by the Rev. H. F. Stewart, in the volume dated 1898.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 482,
+     "words": "Rev. S. C. Gayford, late Scholar of Exeter. The specimens of the"
+    },
+    {
+     "line": 483,
+     "words": "Commentary on the Psalms were translated by the Rev. H. F. Stewart"
+    },
+    {
+     "line": 492,
+     "words": "July 12, 1898."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The introducer faults the commentary for showing Hilary's thought more than the Psalmists', with little interest in the Psalms' original circumstances.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26361,
+     "words": "result is a commentary much more illustrative of Hilary"
+    },
+    {
+     "line": 26364,
+     "words": "serious defects. There is, of course, little interest taken in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "Watson finds one trace of delivery, in another homily, on Psalm 14, which opens 'The Psalm which has been read'. He supposes the Psalm was recited before the homily.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3301,
+     "words": "There remains only one trace, though it is"
+    },
+    {
+     "line": 3306,
+     "words": "must assume that the Psalm to be expounded was recited"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The homily on Psalm 1 refers back to \"our former discourse\"; the volume's note takes this as proof that it first consisted of two parts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26935,
+     "words": "in our former discourse"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Hilary teaches that Christ suffered but felt no pain. Watson calls this a serious error, and notes that Hilary is not always consistent about it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27290,
+     "words": "cause pain, but because the divine Nature feels no pain"
+    },
+    {
+     "line": 7409,
+     "words": "the errors into which he fell, though few, were"
+    },
+    {
+     "line": 5976,
+     "words": "Yet Hilary himself is not always consistent"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who is speaking in a Psalm",
+   "ref": "Homily on Psalm 1, §§1-4",
+   "lines": [
+    26402,
+    26504
+   ],
+   "anchor": {
+    "line": 26402,
+    "words": "The primary condition of"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C5.S2a",
+    "C5.S2c"
+   ],
+   "establishes": "Hilary says the reader must see whose mouth speaks, and argues that Psalm 1's happy man is not the Son but a person who conforms to Him.",
+   "limit": "One preacher's way of reading; he reports that many read the Psalm as about Christ."
+  },
+  {
+   "id": "p2",
+   "label": "Life as one long prayer; the danger of public office",
+   "ref": "Homily on Psalm 1, §§10-12",
+   "lines": [
+    26606,
+    26681
+   ],
+   "anchor": {
+    "line": 26678,
+    "words": "prayer is for every devout man to make his life one long prayer by"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C7.S3",
+    "C9.S4"
+   ],
+   "establishes": "Hilary warns that judging civil cases infects even devout officials, and says meditating on the Law day and night means living it.",
+   "limit": "One bishop's counsel to hearers; it is not a rule forbidding office."
+  },
+  {
+   "id": "p3",
+   "label": "Who will be judged",
+   "ref": "Homily on Psalm 1, §§19-23",
+   "lines": [
+    26826,
+    26943
+   ],
+   "anchor": {
+    "line": 26856,
+    "words": "again does not convey sentence of annihilation upon these men"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C3.S1",
+    "C3.S4"
+   ],
+   "establishes": "Hilary says the ungodly are punished, not annihilated, and that judgment awaits those who mix belief and unbelief.",
+   "limit": "His reading of the Psalm beside John's Gospel, in a homily; it is one preacher's teaching."
+  },
+  {
+   "id": "p4",
+   "label": "The suffering of the Son of God",
+   "ref": "Homily on Psalm 53, §§12-14",
+   "lines": [
+    27277,
+    27353
+   ],
+   "anchor": {
+    "line": 27289,
+    "words": "sufferer: not that the suffering in question was not of a kind to"
+   },
+   "speaker": "Hilary",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Hilary says the Son suffered freely for human salvation, with the full force of suffering, yet the divine nature felt no pain.",
+   "limit": "Hilary's own view, stated in a homily. The volume's introducer judges his denial that Christ felt pain a serious error."
+  }
+ ]
+}

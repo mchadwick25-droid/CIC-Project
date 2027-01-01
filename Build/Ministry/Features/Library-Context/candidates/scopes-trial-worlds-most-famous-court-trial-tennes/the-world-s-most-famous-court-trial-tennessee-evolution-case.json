@@ -1,0 +1,420 @@
+{
+ "schema_version": 1,
+ "work_key": "scopes-trial-worlds-most-famous-court-trial-tennes/the-world-s-most-famous-court-trial-tennessee-evolution-case",
+ "file": "scopes-trial_worlds-most-famous-court-trial-tennessee-evolution-case-3e_1925.txt",
+ "title": "The World's Most Famous Court Trial: the Tennessee Evolution Case (1925)",
+ "row_ids": [
+  "scopes-trial_worlds-most-famous-court-trial-tennessee-evolution-case-3e_1925--the-world-s-most-famous-court-trial-tennessee-evolution-case"
+ ],
+ "work_lines": [
+  35,
+  49486
+ ],
+ "in_brief": "A 1925 report of the Dayton trial of John Scopes, with many voices: lawyers, judge, scientists and clergy. Bryan's testimony was struck from the court record and his closing address never delivered, though both are printed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A printed report of the trial: court proceedings, arguments, testimony, scientists' statements and Bryan's last speech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "A WORD-FOR-WORD REPORT OF THE FAMOUS COURT TEST OF"
+    },
+    {
+     "line": 56,
+     "words": "TESTIMONY OF NOTED SCIENTISTS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Many people speak in it. The publisher, National Book Company, says it presents the court record without editing, though some headings and subheads are its own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "While some of the headings and sub-heads are ours, we"
+    },
+    {
+     "line": 90,
+     "words": "have made no attempt at editing"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The publisher says the text comes from the day-by-day court record, and thanks the Chattanooga Times especially for the use of its transcript copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "have made no attempt at editing"
+    },
+    {
+     "line": 95,
+     "words": "especially to the Chattanooga Times for"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The trial ran from 10 to 21 July 1925 under an act that became law on 21 March 1925; this third edition carries a 1925 copyright.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "AT DAYTON, JULY 10 TO"
+    },
+    {
+     "line": 55,
+     "words": "21, 1925, INCLUDING SPEECHES"
+    },
+    {
+     "line": 551,
+     "words": "This act became the law in Ten"
+    },
+    {
+     "line": 69,
+     "words": "Copyright 1925"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The trial was held at the Rhea County Court House in Dayton, Tennessee.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "Rhea County Court House, Dayton, Tennessee"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "John Scopes was indicted under a law barring teachers in state-funded schools from teaching any theory that denied the Bible's story of man's divine creation, and teaching instead descent from lower animals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 518,
+     "words": "John T. Scopes was"
+    },
+    {
+     "line": 555,
+     "words": "This act in part reads as fol"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The sides disagree sharply. Bryan casts the case as a battle between unbelief and defenders of the Christian faith; Malone argues evolution can be reconciled with the Bible.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49412,
+     "words": "proportions of a _ battle-royal be"
+    },
+    {
+     "line": 27920,
+     "words": "that the theory of evolution is rec"
+    },
+    {
+     "line": 27924,
+     "words": "Mr. Malone—Yes."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The publisher offers the book to those who want to know what happened at Dayton.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "those who desire to know just what occurred at Dayton."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The proceedings and speeches are printed in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "A WORD-FOR-WORD REPORT OF THE FAMOUS"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The judge ordered Bryan's testimony expunged from the court record on the last day; this book still prints it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44995,
+     "words": "pleased to expunge this testimony,"
+    },
+    {
+     "line": 41482,
+     "words": "Bryan Goes on Witness Stand."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The defense asked the court to instruct the jury to convict. Darrow told the court, outside the jury's hearing, that this was no plea or admission of guilt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45071,
+     "words": "we have no witnesses to offer, no"
+    },
+    {
+     "line": 45390,
+     "words": "Darrow—My statement that"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The speech headed as Bryan's proposed address was never delivered in court. The book says he arranged its publication shortly before his death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47026,
+     "words": "address was not delivered during the trial"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the third edition, published by the National Book Company of Cincinnati.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "THIRD EDITION"
+    },
+    {
+     "line": 59,
+     "words": "NATIONAL BOOK COMPANY"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan's intake note says some pages have text cut off at the inner margin. Check exact wording against page images before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "The host record notes text cut off at the inner margin on some pages"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The judge ruled out the defense's written statements from scientists and Bible scholars. The book prints statements that were read into the record for a higher court.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45120,
+     "words": "statements which were scientific"
+    },
+    {
+     "line": 33043,
+     "words": "ments now is to make up the record"
+    },
+    {
+     "line": 33100,
+     "words": "Mr. Hays—We expect to prove by"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bryan argues that evolution cannot fit the Bible",
+   "ref": "fifth day",
+   "lines": [
+    26757,
+    26990
+   ],
+   "anchor": {
+    "line": 26843,
+    "words": "there, it does not make it harmon"
+   },
+   "speaker": "William Jennings Bryan, with a question from the judge",
+   "questions": [
+    "C15.S2"
+   ],
+   "establishes": "Bryan says scientists cannot say how life began and that even an evolution with God added back does not agree with the Bible.",
+   "limit": "One prosecutor's argument to the court, not a church statement or the view of all Christians of the day."
+  },
+  {
+   "id": "p2",
+   "label": "Malone: keep the Bible out of the science course",
+   "ref": "fifth day",
+   "lines": [
+    27534,
+    27960
+   ],
+   "anchor": {
+    "line": 27876,
+    "words": "keep it where it belongs, in the"
+   },
+   "speaker": "Dudley Field Malone, for the defense",
+   "questions": [
+    "C15.S2",
+    "C5.S3d"
+   ],
+   "establishes": "Malone argues theology and science differ, and that the Bible belongs to conscience and theology, not to a science course. He tells the judge evolution can be reconciled with the Bible's creation story.",
+   "limit": "Courtroom advocacy. It gives the defense's case, not a neutral account of either science or the churches."
+  },
+  {
+   "id": "p3",
+   "label": "Christians who accept evolution: offered testimony",
+   "ref": "seventh day",
+   "lines": [
+    33093,
+    33200
+   ],
+   "anchor": {
+    "line": 33100,
+    "words": "Mr. Hays—We expect to prove by"
+   },
+   "speaker": "Hays, reading what Rev. Walter C. Whitaker would testify",
+   "questions": [
+    "C15.S2",
+    "C5.S2b"
+   ],
+   "establishes": "Whitaker, an Episcopal rector, would say one can be a Christian and an evolutionist, and that no one has ever taken every word of the Bible literally.",
+   "limit": "A defense statement for the record, not testimony heard by the jury. It is one clergyman's view."
+  },
+  {
+   "id": "p4",
+   "label": "Darrow questions Bryan: Jonah, Joshua and the flood",
+   "ref": "seventh day",
+   "lines": [
+    41482,
+    42350
+   ],
+   "anchor": {
+    "line": 41567,
+    "words": "A—When I read that a big fish"
+   },
+   "speaker": "Darrow questioning, Bryan answering",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Bryan says the Bible should be accepted as given, some of it illustratively. He accepts Jonah, the flood and Joshua's sun, and says of the last that God may have used language people then understood.",
+   "limit": "Answers under hostile questioning, which he had agreed to face; the judge later expunged them. It is Bryan's own reading, not a doctrine of a church."
+  },
+  {
+   "id": "p5",
+   "label": "Days of creation: not twenty-four hours",
+   "ref": "seventh day",
+   "lines": [
+    44505,
+    44850
+   ],
+   "anchor": {
+    "line": 44574,
+    "words": "A—I do not think they were"
+   },
+   "speaker": "Darrow questioning, Bryan answering",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "Bryan's impression is that the creation days were periods, and that creation might have gone on for millions of years. He says God could as easily have made the earth in six days.",
+   "limit": "Shows Bryan's view under questioning; it does not show what other defenders of the statute held."
+  },
+  {
+   "id": "p6",
+   "label": "Testimony struck and a guilty verdict sought",
+   "ref": "eighth day",
+   "lines": [
+    44932,
+    45100
+   ],
+   "anchor": {
+    "line": 44995,
+    "words": "pleased to expunge this testimony,"
+   },
+   "speaker": "Judge Raulston and Darrow",
+   "questions": [],
+   "establishes": "The judge says the only issue is whether Scopes taught descent from lower animals and strikes Bryan's testimony; Darrow asks that the jury be told to convict.",
+   "limit": "Read with Darrow's later statement that this was not an admission of guilt."
+  },
+  {
+   "id": "p7",
+   "label": "Verdict and Scopes's answer",
+   "ref": "eighth day",
+   "lines": [
+    46040,
+    46170
+   ],
+   "anchor": {
+    "line": 46120,
+    "words": "Defendant J. T. Scopes—Your"
+   },
+   "speaker": "Jury foreman, the judge and John T. Scopes",
+   "questions": [],
+   "establishes": "The jury finds Scopes guilty, the judge fines him $100, and Scopes says he will keep opposing what he calls an unjust law.",
+   "limit": "The result at trial only. The bail that follows is set with the state supreme court's review in view."
+  },
+  {
+   "id": "p8",
+   "label": "Bryan's undelivered close: science and morals",
+   "ref": "supplement",
+   "lines": [
+    49320,
+    49486
+   ],
+   "anchor": {
+    "line": 49334,
+    "words": "of the whole matter. Science is a"
+   },
+   "speaker": "Bryan, in his written address",
+   "questions": [
+    "C15.S2"
+   ],
+   "establishes": "Bryan writes that science is a material force, not a teacher of morals, that it made war more terrible, and that evolution threatens Christian doctrines.",
+   "limit": "A written speech never heard by the court; Bryan's polemic for one side."
+  }
+ ]
+}

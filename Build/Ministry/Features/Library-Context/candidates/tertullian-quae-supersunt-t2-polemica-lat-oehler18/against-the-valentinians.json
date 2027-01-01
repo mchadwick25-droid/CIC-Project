@@ -1,0 +1,341 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t2-polemica-lat-oehler18/against-the-valentinians",
+ "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+ "title": "Against the Valentinians",
+ "row_ids": [
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--against-the-valentinians-2",
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--against-the-valentinians"
+ ],
+ "work_lines": [
+  21225,
+  24705
+ ],
+ "in_brief": "Tertullian's Latin exposure of the Valentinians, whom he treats as heretics. He sets out their secret system of heavenly beings with mockery, leaning on earlier writers. The held text is an 1853 edition in uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Oehler prints it as a work of Tertullian, fourth in the volume's list of contents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Tertulliani quae supersunt omnia, Tomus II"
+    },
+    {
+     "line": 119,
+     "words": "Yalentinianos"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The Valentinians guard their teaching by secrecy. Tertullian writes to lay it open, comparing it with the Eleusinian mysteries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21253,
+     "words": "disciplina non terretur"
+    },
+    {
+     "line": 21256,
+     "words": "Nam et ilia ^Eleusinia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "By its own account this little book only sets out the system, with mockery where it deserves it; full debate is put off.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21905,
+     "words": "demonstrationem solum"
+    },
+    {
+     "line": 21925,
+     "words": "cant Quamquam autem distulerim"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "It says others have already set out and refuted these teachings, naming Justin, Miltiades, Irenaeus and Proculus, whom he wishes to follow closely.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21812,
+     "words": "retuderunt, ut lustinus, philosophus et"
+    },
+    {
+     "line": 21814,
+     "words": "ut Proculus 'noster"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "A hostile outsider's account. He says he takes his bounds from the sect's chief teachers, not from the would-be leaders of its ordinary followers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21807,
+     "words": "principaUum magistro-"
+    },
+    {
+     "line": 21808,
+     "words": "non cum adfectatis ducibus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "A bracketed editorial note in the 1885 English volume says the tract may be dated anywhere not earlier than 207.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 42916,
+     "words": "tract may be assigned to any date not earlier than a.d. 207"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "That volume reports both Neander, without reserve, and Kaye, as probable, counting it among Tertullian's Montanist writings.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1089,
+     "words": "34. Adv. Valentinianos."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1143,
+     "words": "III. Montanist (probably)."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "It speaks to a reader, asking him to take this account as a skirmish before the battle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21931,
+     "words": "lusionem deputa, lector"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Written in Latin, it says it will mostly keep the Greek names of the Valentinian powers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21911,
+     "words": "de Graeco interpretalio non"
+    },
+    {
+     "line": 21917,
+     "words": "Itaque plurimum 'Graeca ponemus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The English volume's note says Tertullian takes over the first book of Irenaeus's work against the Gnostics, translation apart.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 43168,
+     "words": "Tertullian appropriates the work of Irenæus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Oehler's variant readings come from Vienna and Leiden manuscripts, marked A and B, and printed editions from Rhenanus's first onward. His notes also cite a Florence manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21230,
+     "words": "A tigniflcat librnin ViDdoboDeDsem"
+    },
+    {
+     "line": 21232,
+     "words": "LeideoseDi, maoa exaralnm"
+    },
+    {
+     "line": 21234,
+     "words": "edjtiooem principem, Beati Rbenani"
+    },
+    {
+     "line": 21263,
+     "words": "Bibl. Laurentianae XII"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Oehler's Leipzig edition of 1853, held as an uncorrected scan with notes, some quoting Greek, mixed into the text. Check any quotation against the page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening, lines 21225-21950, the close, lines 24602-24705, and the ANF introductory chronology, lines 520-1300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Secrecy, set beside the Eleusinian mysteries",
+   "ref": "Against the Valentinians 1",
+   "lines": [
+    21248,
+    21433
+   ],
+   "anchor": {
+    "line": 21256,
+    "words": "Nam et ilia ^Eleusinia"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He likens the Valentinians to the Eleusinian mysteries, with their long initiation and silence. They hide their teaching, win people before instructing them, and dodge questions; truth, he says, persuades by teaching.",
+   "limit": "A hostile description of rivals, with satire. It is not their own account of their practice."
+  },
+  {
+   "id": "p2",
+   "label": "The serpent and the dove: a defence of the simple",
+   "ref": "Against the Valentinians 2-3",
+   "lines": [
+    21435,
+    21624
+   ],
+   "anchor": {
+    "line": 21437,
+    "words": "domino utramque iungente"
+   },
+   "speaker": "Tertullian, answering the Valentinians' name for his side, the simple",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He says the Valentinians call his side merely simple, and answers that the Lord joined wisdom with simplicity, and that simplicity is able to know God.",
+   "limit": "A polemical answer to a taunt, built on his reading of scripture."
+  },
+  {
+   "id": "p3",
+   "label": "Where the school came from",
+   "ref": "Against the Valentinians 4",
+   "lines": [
+    21626,
+    21805
+   ],
+   "anchor": {
+    "line": 21632,
+    "words": "Speraverat episcopatum Valenlinus"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He says Valentinus, hoping to be bishop, broke away when a confessor was preferred; followers then changed and divided his teaching, though they still bear his name.",
+   "limit": "An opponent's story of motives, written to discredit. Do not treat it as established biography."
+  },
+  {
+   "id": "p4",
+   "label": "His sources, his method, and the place of laughter",
+   "ref": "Against the Valentinians 5-6",
+   "lines": [
+    21807,
+    21943
+   ],
+   "anchor": {
+    "line": 21812,
+    "words": "retuderunt, ut lustinus"
+   },
+   "speaker": "Tertullian",
+   "questions": [],
+   "establishes": "He names earlier writers he follows, explains how he will handle the Greek names, and says ridicule can suit vain things and even suits truth.",
+   "limit": "His own statement of method. It shows what he intends, not how accurately he reports."
+  },
+  {
+   "id": "p5",
+   "label": "Three kinds of people, and who needs good works",
+   "ref": "Against the Valentinians 29-30",
+   "lines": [
+    23852,
+    24111
+   ],
+   "anchor": {
+    "line": 24012,
+    "words": "de suffragio actus elaboremuss"
+   },
+   "speaker": "Tertullian reporting Valentinian teaching, sometimes as one they rank lower",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "As he reports it, the spiritual are saved by what they are, while others must work for salvation; so the spiritual think good works and martyrdom unnecessary for themselves.",
+   "limit": "Rivals' views told by an opponent, with irony. The charges about their conduct are his."
+  },
+  {
+   "id": "p6",
+   "label": "Many views of who Jesus was",
+   "ref": "Against the Valentinians 38-39",
+   "lines": [
+    24602,
+    24681
+   ],
+   "anchor": {
+    "line": 24608,
+    "words": "quanta diversitas scinditur"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "He lists disagreeing Valentinian accounts of the Lord Jesus as made up from various heavenly powers, and says such inventions keep multiplying among them.",
+   "limit": "A hostile summary chosen to show disunity, in a scan with notes beside it."
+  }
+ ]
+}

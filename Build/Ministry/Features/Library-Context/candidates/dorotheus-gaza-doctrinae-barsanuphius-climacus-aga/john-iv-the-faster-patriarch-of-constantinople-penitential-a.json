@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "dorotheus-gaza-doctrinae-barsanuphius-climacus-aga/john-iv-the-faster-patriarch-of-constantinople-penitential-a",
+ "file": "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88.txt",
+ "title": "John the Faster: penitential and sermons on repentance (attributed)",
+ "row_ids": [
+  "dorotheus-gaza_doctrinae-barsanuphius-climacus-agathias-grc-lat_migne-pg88--john-the-faster"
+ ],
+ "work_lines": [
+  145596,
+  153660
+ ],
+ "in_brief": "A book for hearing confessions and two sermons on repentance, printed under the name of John the Faster, patriarch of Constantinople from 586 according to the editor. How far they are his own is uncertain. They show what confessors were told to ask and how penances were set.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The notice Migne prints names John, called the Faster for his long fasts, a monk, as author of the penitential book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145606,
+     "words": "Libelli poenitentialis quem ex veteribus membranis"
+    },
+    {
+     "line": 145609,
+     "words": "Jejunator, diceretur. Anno 586"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The notice says John became patriarch of Constantinople in 586, under the emperor Maurice, and died in 596.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145609,
+     "words": "Jejunator, diceretur. Anno 586"
+    },
+    {
+     "line": 145623,
+     "words": "Obiit anno 596"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The notice says John was the first bishop of Constantinople to call himself universal, a title that Pelagius and then Gregory the Great strongly opposed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145618,
+     "words": "Primus est episcoporum CP. qui se cecumenicum"
+    },
+    {
+     "line": 145619,
+     "words": "cui glorioso titulo primum e tenebris emergenti"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The editor says it is hard to tell whether the penitential is John's text without additions, since such books were often enlarged to suit times and places.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 145645,
+     "words": "An autem sincerus sit Jejunatoris"
+    },
+    {
+     "line": 145646,
+     "words": "cum ejusmodi libris pro seculorum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editor printed the penitential from a single manuscript, judged about five hundred years old, from the Altemps library, and added his own Latin translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145639,
+     "words": "Character membrane judicabatur annorum circiter quingentorum."
+    },
+    {
+     "line": 145644,
+     "words": "Cum nullo alio codice nitamur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The first piece is an order for hearing confessions: psalms and prayers, the priest's words to the one confessing, questions to ask and penances to give.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145677,
+     "words": "CONSEQUENTIA ET ORDO ERGA EOS QUI PECCATA CONFITENTUR"
+    },
+    {
+     "line": 146041,
+     "words": "Hec iu primis confessorem oportet interrogare"
+    },
+    {
+     "line": 147495,
+     "words": "Hæc est igitur prima castigationis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The instructions are addressed to the one hearing confessions, and speak of him both questioning and fitting the penance to the person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146041,
+     "words": "Hec iu primis confessorem oportet interrogare"
+    },
+    {
+     "line": 146696,
+     "words": "amanter, el clementer differentiam, et personarum,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author measures penance by the person's disposition and strength, not only by the sin, and admits he may be judged for too much leniency.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146684,
+     "words": "pænæ euim imponuntur secundur vires"
+    },
+    {
+     "line": 147664,
+     "words": "communi omnium judice condemnandum fore"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The notice reports that the patriarch Nicholas faulted the Faster's canon for too great leniency, saying it had ruined many.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145632,
+     "words": "patriarcha, referente Harmenopulo"
+    },
+    {
+     "line": 145633,
+     "words": "cum Jrjunatoris, quod nimiam lenitatem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "A second piece, a sermon to those confessing, carries John's name. Its preface finds it hard to tell whether he wrote it or another drew it from the penitential, but accepts him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 147862,
+     "words": "An Joannes patriarcha istius sermonis"
+    },
+    {
+     "line": 147865,
+     "words": "auctor Sit nobis Joannes patriarcha."
+    },
+    {
+     "line": 149082,
+     "words": "Sermo ad eos qui peccatorum confessionem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A third piece, on penance, self-control and virginity, is reprinted from editions of Chrysostom's works, with a note that Montfaucon's edition left it out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150524,
+     "words": "DE PŒNITENTIA, ET CONTINENTIA, ET VIRGINITATE."
+    },
+    {
+     "line": 150527,
+     "words": "(Opp. S. Joannis Chrysostomi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The works are in Greek with a Latin translation. In this scan the Greek is largely garbled, so this record rests on the Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Language: grc (Greek with Latin; the Latin columns are what the OCR reads"
+    },
+    {
+     "line": 18,
+     "words": "garbled - SECOND WITNESS ONLY"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Migne reprints the notice on the penitential from a historical commentary on penance printed at Paris. The Latin of the third piece is credited to Bernard of Brescia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145602,
+     "words": "Commentarius historicus de disciplina in administratione"
+    },
+    {
+     "line": 150533,
+     "words": "faucon. Interpretatio est Beraarái Brixiani,)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected and repeats stretches, for example the preface to the confession sermon appears twice. Check wording against a page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 147844,
+     "words": "IN SERMONEM SEQUENTEM ADMONITIO."
+    },
+    {
+     "line": 149019,
+     "words": "IN SERMONEM SEQUENTEM ADMONITIO."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The editor adds fragments that later canon collectors quote from John's penitential. He notes that some of them do not fully match the wording of his manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145648,
+     "words": "Nonnulla citaniur ab Har"
+    },
+    {
+     "line": 150088,
+     "words": "nonnullorum scilicet"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the notice and the opening of the penitential, lines 145596-145865, for where the texts were written"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the notice, the openings of the three pieces and the preface to the sermon, lines 145596-145865, 147844-147866, 149077-149320 and 150497-150600"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How a confession was to be received",
+   "ref": "Penitential, order of confession",
+   "lines": [
+    145677,
+    145865
+   ],
+   "anchor": {
+    "line": 145811,
+    "words": "mario et pricipue non recipio"
+   },
+   "speaker": "The order's rubrics and the priest's words to the penitent",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The priest leads psalms and prayers, tells the penitent that God, not he himself, chiefly receives the confession and forgives through his voice, and urges the person to hide nothing.",
+   "limit": "A prescribed form in a text whose unaltered state the editor doubts. It does not show how often it was used."
+  },
+  {
+   "id": "p2",
+   "label": "What the confessor was to ask",
+   "ref": "Penitential, questions",
+   "lines": [
+    146008,
+    146183
+   ],
+   "anchor": {
+    "line": 146041,
+    "words": "Hec iu primis confessorem oportet interrogare"
+   },
+   "speaker": "The penitential's instruction to the confessor",
+   "questions": [
+    "C7.S5",
+    "C8.S6"
+   ],
+   "establishes": "The confessor asks about sexual acts, including between men, then killing, violence, theft, false oaths, sorcery, heresy and more, and answers each admission with God's forgiveness.",
+   "limit": "A checklist of sins in the judgments of its time. It guides a confessor and does not report what people confessed."
+  },
+  {
+   "id": "p3",
+   "label": "Penance fitted to the person",
+   "ref": "Penitential, on measuring penances",
+   "lines": [
+    146663,
+    146724
+   ],
+   "anchor": {
+    "line": 146684,
+    "words": "pænæ euim imponuntur secundur vires"
+   },
+   "speaker": "The penitential's author",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Penances follow the penitent's strength and will, not the sin's size, so that a heavy penalty does not crush a weak person; Chrysostom is cited.",
+   "limit": "A principle stated by one author. A patriarch later faulted the Faster's leniency, as the notice reports."
+  },
+  {
+   "id": "p4",
+   "label": "Women's confessions, contraception and abortion",
+   "ref": "Penitential, on women",
+   "lines": [
+    146724,
+    146759
+   ],
+   "anchor": {
+    "line": 146740,
+    "words": "quot puerulos occi"
+   },
+   "speaker": "The penitential's author, partly in the first person",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Confessors must ask women about magic and abortion. A drink ending childbearing is called gravest; monthly herbs expelling a conception, worse than any killing. Unless she stops, the woman is barred from communion until death.",
+   "limit": "A male confessor's rules and suspicions about women. They show what was judged and asked, not what women themselves thought."
+  },
+  {
+   "id": "p5",
+   "label": "Half penance for slaves",
+   "ref": "Penitential, on servants",
+   "lines": [
+    147461,
+    147495
+   ],
+   "anchor": {
+    "line": 147474,
+    "words": "autem el ancillas secundum divinorum canonum"
+   },
+   "speaker": "The penitential's author",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Male and female slaves bear only half the penance laid on their masters, because they are not in their own power; he cites the divine canons.",
+   "limit": "A rule about how much penance a slave bears. It takes slavery as given."
+  },
+  {
+   "id": "p6",
+   "label": "Fasting that is not enough",
+   "ref": "Sermon on penance, continence and virginity",
+   "lines": [
+    151212,
+    151262
+   ],
+   "anchor": {
+    "line": 151259,
+    "words": "servato magno virginitatis munere"
+   },
+   "speaker": "The preacher of the sermon",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "Fasting is abstaining from sins, not only food; the foolish virgins kept virginity but failed in humility, so their austerities did not save them.",
+   "limit": "A sermon whose author is uncertain, since it was also printed among Chrysostom's works. A preacher's exhortation."
+  }
+ ]
+}

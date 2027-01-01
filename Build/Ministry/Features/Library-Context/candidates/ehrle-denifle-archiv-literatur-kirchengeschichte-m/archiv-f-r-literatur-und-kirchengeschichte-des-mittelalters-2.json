@@ -1,0 +1,391 @@
+{
+ "schema_version": 1,
+ "work_key": "ehrle-denifle-archiv-literatur-kirchengeschichte-m/archiv-f-r-literatur-und-kirchengeschichte-des-mittelalters-2",
+ "file": "ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd2-deu-lat_1886.txt",
+ "title": "Archive for the Literature and Church History of the Middle Ages, volume 2 (1886)",
+ "row_ids": [
+  "ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd2-deu-lat_1886--archiv-fur-literatur-und-kirchengeschichte-des-mittelalters"
+ ],
+ "work_lines": [
+  14,
+  38290
+ ],
+ "in_brief": "A learned journal volume of 1886 edited by Denifle and Ehrle: German studies around printed documents. It gives much of Angelo of Clareno's partisan history of the Franciscan persecutions, pleas from both sides of the poverty quarrel, and records against Meister Eckhart, including the bull of 1329.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This 1886 volume is a scholarly journal of text editions and studies, holding separate articles with printed documents, chiefly Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "German studies with Latin documents"
+    },
+    {
+     "line": 10,
+     "words": "Learned journal, many subjects"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Denifle wrote on the papal register volumes, Dominican scholars' sources and Eckhart; Ehrle on the Spirituals, the background to the Council of Vienne and the Todi records.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "Die *historia septem"
+    },
+    {
+     "line": 145,
+     "words": "Zur Vorgeschichte des Concils von Vienne, von Ehrle"
+    },
+    {
+     "line": 153,
+     "words": "Meister Eckeharts lateinische Schriften"
+    },
+    {
+     "line": 181,
+     "words": "Ludwig der Bayer und die Fraticellen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The volume is dated 1886. Its documents are much older: among them a protest of 1311 against the Spirituals and records on Eckhart from 1327 and 1329.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "ZWEITER BAND. BERLIN WEIDMANNSCHE BUCHHANDLUNG. 1886."
+    },
+    {
+     "line": 20221,
+     "words": "vom 1. März 1311"
+    },
+    {
+     "line": 35586,
+     "words": "vom 27. März 1329, in welcher"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Ehrle says he prints parts of the history of seven persecutions to fill out the story in Angelo of Clareno's letter of defence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5681,
+     "words": "Zur Vervollständigung der in der epistola excusatoria"
+    },
+    {
+     "line": 5682,
+     "words": "die Mittheilung der beiden letzten"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Ehrle calls that history a partisan writing in the fullest sense. He allows exaggeration, silences and credulity in Angelo, but not knowing falsehood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6540,
+     "words": "eine Parteischrift im vollsten"
+    },
+    {
+     "line": 6552,
+     "words": "nicht aber wissentliche Ver"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Ehrle says the history's main worth lies in the fifth and sixth persecutions, which Angelo largely lived through; what happened before 1274 he knew by hearsay.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6580,
+     "words": "dass der Hauptwerth der"
+    },
+    {
+     "line": 6584,
+     "words": "Hörensagen; je ferner ihm also"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Angelo's authorship of the history was doubted by Affò, Panfilo and, in part, Tocco. Ehrle argues that Angelo wrote it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5727,
+     "words": "gelos ernstlich in Zweifel zog, war Affó"
+    },
+    {
+     "line": 14043,
+     "words": "die Autorschaft Angelos die natürlichste"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Ehrle says the history's count of persecutions rests on the Joachimite ideas of three ages and seven times, then widespread among Spirituals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6355,
+     "words": "beruht auf dem in spiritualistischen Kreisen weit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "In 1886 Ehrle knew only two manuscripts of the history's Latin original, in Florence and Rome, and one of an Italian translation, besides a very late copy reported to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6617,
+     "words": "so kenne ich bisher nur zwei"
+    },
+    {
+     "line": 6621,
+     "words": "nische Übersetzung bietet"
+    },
+    {
+     "line": 6654,
+     "words": "eine sehr junge Abschrift dieser"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Denifle says Eckhart died in 1327, before John XXII's bull of 1329 condemned twenty-eight statements, and that he had submitted to the Apostolic See.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34962,
+     "words": "Ausgang nicht mehr, er starb 1327"
+    },
+    {
+     "line": 34963,
+     "words": "Urtheile des apost. Stuhles unterworfen"
+    },
+    {
+     "line": 35586,
+     "words": "in welcher 28 Sätze Meister"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Denifle prints from the Vatican originals only the records that concern Eckhart directly, leaving out three earlier ones about Nicolaus of Strassburg.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34965,
+     "words": "Ich publieiere unten nach den Originalen"
+    },
+    {
+     "line": 34966,
+     "words": "nur jene Acten"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The editors write in German; the printed documents are largely Latin. The held file is an uncorrected scan with misread letters, so quotations need checking against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "German studies with Latin documents"
+    },
+    {
+     "line": 9,
+     "words": "with occasional umlaut and accent errors"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Despite its title, the history of the seven persecutions tells only six. Ehrle says Angelo did not bring the work to its end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6378,
+     "words": "Geschichte von sechs Verfolgungen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "At Cologne Eckhart denied ever saying, to his knowledge, that part of the soul is uncreated. Denifle holds that his memory failed him, and cites a German sermon.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35369,
+     "words": "Hier lüugnet also E."
+    },
+    {
+     "line": 35371,
+     "words": "hat ihn im Stiche gelassen"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title page and contents, lines 1-200; opening of the first article"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How far to trust Angelo's history",
+   "ref": "Ehrle, Die Spiritualen, pp. 122-124",
+   "lines": [
+    6538,
+    6640
+   ],
+   "anchor": {
+    "line": 6540,
+    "words": "eine Parteischrift im vollsten"
+   },
+   "speaker": "Franz Ehrle",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "Ehrle began with distrust, came to credit Angelo's honesty, names what he confirmed from other evidence, and ranks the parts by how near Angelo stood.",
+   "limit": "One 1886 scholar's judgement of one source. The checks he names are his own."
+  },
+  {
+   "id": "p2",
+   "label": "Bonaventure and the trial of John of Parma",
+   "ref": "Angelo's history, fourth persecution, printed pp. 283-287",
+   "lines": [
+    15855,
+    16072
+   ],
+   "anchor": {
+    "line": 15999,
+    "words": "tam inconsulte et precipitanter facere tractassent"
+   },
+   "speaker": "Angelo of Clareno",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Angelo tells that two companions of John of Parma were jailed for life. Bonaventure and the ministers tried John as suspect of heresy and meant the same for him, but relented after a cardinal's letter.",
+   "limit": "A Spiritual's account of events Ehrle counts as before Angelo's own witness, known by hearsay. It goes on to his death and reported miracles."
+  },
+  {
+   "id": "p3",
+   "label": "The Community's protest against the Spirituals",
+   "ref": "Protest of March 1311, as repeated on 4 July, printed from p. 365",
+   "lines": [
+    20219,
+    20321
+   ],
+   "anchor": {
+    "line": 20259,
+    "words": "heretice pravitatis ex causis"
+   },
+   "speaker": "The Community's spokesmen, Raimundus and Bonagratia",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The order's representatives charge that certain friars won a papal exemption by concealing that they were excommunicate, as defenders of heresy and for using Peter John Olivi's books.",
+   "limit": "One side's legal pleading. It states charges, not findings. This is the opening only; the doctrinal charges against Olivi follow."
+  },
+  {
+   "id": "p4",
+   "label": "The Spirituals' complaint of harsh superiors",
+   "ref": "Ubertino of Casale's defence, printed pp. 380-381",
+   "lines": [
+    21083,
+    21156
+   ],
+   "anchor": {
+    "line": 21149,
+    "words": "non tam prelati quam tyranni"
+   },
+   "speaker": "Ubertino of Casale for the Spirituals",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "He asks leave to keep the rule in poverty and accuses certain superiors of crushing, defaming and jailing friars who object to laxity.",
+   "limit": "A party's plea in a dispute before the pope. He says he accuses some superiors and their adherents, not the whole order."
+  },
+  {
+   "id": "p5",
+   "label": "Eckhart's public declaration at Cologne",
+   "ref": "Acts against Eckhart, 13 February 1327",
+   "lines": [
+    35252,
+    35420
+   ],
+   "anchor": {
+    "line": 35315,
+    "words": "expresse hic revoco"
+   },
+   "speaker": "Eckhart's statement, recorded by a notary",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Eckhart protests that he always abhorred error, revokes any error that may be found in what he wrote or preached, and explains two sayings charged against him.",
+   "limit": "His own words as a notary recorded them. The withdrawal is conditional on error being found. Denifle's notes in German are mixed in."
+  },
+  {
+   "id": "p6",
+   "label": "The bull condemning Eckhart's articles",
+   "ref": "In agro dominico, 27 March 1329",
+   "lines": [
+    35585,
+    35830
+   ],
+   "anchor": {
+    "line": 35785,
+    "words": "invenimus primos quindecim"
+   },
+   "speaker": "Pope John XXII",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "The pope lists twenty-eight articles, judges seventeen heretical and eleven suspect, orders action against any who defend them, and reports that Eckhart revoked them in any heretical sense before death.",
+   "limit": "A condemnation by the authority that judged him. It says he confessed to twenty-six articles; the last two were charged against him. The articles are extracts, and the scan has errors."
+  }
+ ]
+}

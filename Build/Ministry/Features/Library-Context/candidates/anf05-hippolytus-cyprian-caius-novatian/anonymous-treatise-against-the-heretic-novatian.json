@@ -1,0 +1,430 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/anonymous-treatise-against-the-heretic-novatian",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "Anonymous treatise against the heretic Novatian",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--anonymous-treatise-against-the-heretic-novatian"
+ ],
+ "work_lines": [
+  64269,
+  64956
+ ],
+ "in_brief": "An unnamed writer, called a bishop, attacks Novatian for denying hope to Christians who fell in persecution. He argues from Scripture that God receives penitents and urges confession while there is time. Author, date and place are disputed; the old introduction and Koch both judge that he was not Cyprian.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer is unnamed. The volume calls him a bishop, which the introduction infers from the opening lines.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 64320,
+     "words": "A Treatise Against the Heretic Novatian by an Anonymous Bishop."
+    },
+    {
+     "line": 64290,
+     "words": "may be concluded that the writer was a bishop"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The introduction and Koch, 1926, both judge that Cyprian did not write it, though it appears among his works.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 64292,
+     "words": "it is evident that Cyprian cannot have been the author"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 17798,
+     "words": "Cyprian kommt also in der Tat nicht als Verfasser in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Koch reports rival candidates: Sixtus II (Harnack), Cornelius (Nelke, Grabisch; Benson with reserve), or an unnamed African bishop (Monceaux and others). He leaves it open.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 17799,
+     "words": "Im übrigen aber steht alles noch offen"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 17801,
+     "words": "von Kornelius (Leo Nelke"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The introduction dates it to 254-256, and reports Ceillier's date, about 255. Monceaux, 1902, says autumn 253. Benson, 1897, reports Harnack's 257-258 but finds that conditions five or six years earlier would fit.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 64281,
+     "words": "in the early part of the reign of Valerian"
+    },
+    {
+     "line": 64301,
+     "words": "about the year 255, while Novatian was still alive"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 32308,
+     "words": "unrecognised Writing of Pope Sixtus II"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 32755,
+     "words": "there is nothing which would not fall in with the conditions of five or six years earlier"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 5110,
+     "words": "le Ad Novatianum doit donc dater de l'automne"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Against the common reading that section 6 presupposes the later persecution under Gallus, Koch argued that both trials belong to the Decian persecution.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 64282,
+     "words": "interval of peace to the Church. This much may be collected"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 18036,
+     "words": "Es können sehr wohl zwei Stöße derselben decischen Verfolgung"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The introduction says the writer is generally believed to have been African. Benson reports Harnack's case for a bishop at Rome; Koch reports that Franchi also supposed a Roman origin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 64287,
+     "words": "He is generally believed to have been an African"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 32451,
+     "words": "Our author then is a Bishop at Rome between Aug. 253"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 17987,
+     "words": "und nimmt einen römischen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The writer says he was weighing what to do about those fallen in persecution when Novatian came before him as an opponent, denying them hope of salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64326,
+     "words": "1. While I was"
+    },
+    {
+     "line": 64335,
+     "words": "by taking away the hope of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "He addresses beloved brethren, and turns directly to Novatian and to the Novatians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64341,
+     "words": "however, beloved brethren, who, although he is placed"
+    },
+    {
+     "line": 64410,
+     "words": "Hear, therefore, O Novatians"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a polemical treatise that argues from Scripture, with extended figures such as Noah's ark and dove, and ends in a call to repentance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64420,
+     "words": "which was fashioned, by the providence of God"
+    },
+    {
+     "line": 64841,
+     "words": "16. Let us then arouse ourselves"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It speaks from the side of the Church against Novatian, whom it calls a perfidious heretic; his position appears only in the writer's attack.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64340,
+     "words": "the abrupt madness of that perfidious heretic"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Koch says the charge that Novatians barred the lapsed from repentance is literally wrong: they refused only readmission to communion. He thinks the writer, like Cyprian at times, meant penance leading to readmission.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 18593,
+     "words": "c) Die Behauptung in c. 7:"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 18596,
+     "words": "die Zulassung zur Buße, sondern nur die Wiederaufnahme"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 18602,
+     "words": "Demnach wird auch bei unserem Schriftsteller der Sinn derselbe sein"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "It was written in Latin; the Latin is held in Hartel's volume of works ascribed to Cyprian.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 3022,
+     "words": "IIII. AD NOVATIANVM."
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 3025,
+     "words": "Cogitanti mihi et intolerabiliter animo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The introduction says Erasmus first published it, in 1520. Hartel's note also credits Erasmus, in 1519, but his preface withdraws this: the Deventer edition printed it first, and Erasmus largely repeated it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 64304,
+     "words": "Erasmus first published it among the known works of"
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 3053,
+     "words": "Erasmus qui a. 1519 primus edidit"
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 38962,
+     "words": "cipem dicerem erraui ; nondum uideram Dauentriensem, ex qua"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This English version is in the Ante-Nicene Fathers, with an introductory notice by Wallis and a note by the American editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64273,
+     "words": "By Dr. Wallis, editor of vol. xiii., Edinb. series."
+    },
+    {
+     "line": 64309,
+     "words": "The American editor"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The text of section 3 is damaged where the dove's first meaning, baptism, is introduced. The translator's note calls it corrupt and unintelligible; Koch calls it corrupt, with gaps.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64453,
+     "words": "This passage is altogether corrupt and unintelligible"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 18003,
+     "words": "So ist in c. 3"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Novatian and the ark that held clean and unclean",
+   "ref": "sections 1-2",
+   "lines": [
+    64326,
+    64442
+   ],
+   "anchor": {
+    "line": 64420,
+    "words": "which was fashioned, by the providence of God"
+   },
+   "speaker": "The unnamed writer, against Novatian",
+   "questions": [
+    "C6.S4",
+    "C14.S7"
+   ],
+   "establishes": "He accuses Novatian of destroying the wounded by refusing hope. The one Church, like Noah's ark, held unclean with clean; yet apostates like the raven, he says, will not be able to return.",
+   "limit": "Fierce polemic against a rival. The charges show how one opponent saw him, not what Novatian himself wrote."
+  },
+  {
+   "id": "p2",
+   "label": "The dove: baptism, and a second chance in persecution",
+   "ref": "sections 3-7",
+   "lines": [
+    64443,
+    64552
+   ],
+   "anchor": {
+    "line": 64527,
+    "words": "the first, in which they who have lapsed have fallen"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C9.S2",
+    "C6.S4"
+   ],
+   "establishes": "He says baptism is celebrated in the Church only, and that some who fell under Decius stood firm in a second trial, ready to give their lives.",
+   "limit": "An allegorical argument. The words on baptism stand in a passage the translator calls corrupt, and whether the second trial was a later persecution is disputed."
+  },
+  {
+   "id": "p3",
+   "label": "What 'whoever denies me' means",
+   "ref": "sections 8-10",
+   "lines": [
+    64553,
+    64639
+   ],
+   "anchor": {
+    "line": 64557,
+    "words": "its meaning is assuredly with respect to future"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C4.S4",
+    "C9.S2"
+   ],
+   "establishes": "He reads Christ's threat to deny deniers as concerning the last judgment, points to Peter's restoration, and cites prophets calling sinners back.",
+   "limit": "One side's answer to the Novatian use of that saying; the other reading is given only briefly."
+  },
+  {
+   "id": "p4",
+   "label": "Mercy for penitents, from the sinful woman onward",
+   "ref": "sections 11-12",
+   "lines": [
+    64640,
+    64697
+   ],
+   "anchor": {
+    "line": 64668,
+    "words": "And now blush if thou canst, Novatian"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C4.S4",
+    "C9.S2"
+   ],
+   "establishes": "He argues from the forgiven woman, Nineveh and Pharaoh that God pardons those who turn to him, so the lapsed may hope for peace.",
+   "limit": "Argument by scriptural example in a controversy; it does not set out terms or length of penance."
+  },
+  {
+   "id": "p5",
+   "label": "The charge that Novatian once taught sins could be undone",
+   "ref": "sections 13-14",
+   "lines": [
+    64698,
+    64806
+   ],
+   "anchor": {
+    "line": 64746,
+    "words": "certainly taught that these might be abolished"
+   },
+   "speaker": "The writer, to Novatian",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He claims that Novatian, before leaving the Church, taught that deliberate sins could be wiped out by later good deeds, and now refuses that hope to the fallen.",
+   "limit": "A hostile writer's report of his opponent's past teaching; these lines quote no work of Novatian."
+  },
+  {
+   "id": "p6",
+   "label": "Confess now, before the day of judgment",
+   "ref": "sections 16-18",
+   "lines": [
+    64841,
+    64956
+   ],
+   "anchor": {
+    "line": 64854,
+    "words": "in hell there is no"
+   },
+   "speaker": "The writer, to the brethren",
+   "questions": [
+    "C7.S5",
+    "C3.S1"
+   ],
+   "establishes": "He urges watchfulness and full confession while mercy is open, warning that there is no repentance in hell and that judgment favours no person.",
+   "limit": "Exhortation by one writer; it describes no rite or order of penance."
+  }
+ ]
+}

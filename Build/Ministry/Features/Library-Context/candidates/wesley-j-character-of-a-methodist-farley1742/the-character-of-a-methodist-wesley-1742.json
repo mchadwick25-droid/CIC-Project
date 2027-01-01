@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "wesley-j-character-of-a-methodist-farley1742/the-character-of-a-methodist-wesley-1742",
+ "file": "wesley-j_character-of-a-methodist_farley1742.txt",
+ "title": "The Character of a Methodist (John Wesley, 1742)",
+ "row_ids": [
+  "wesley-j_character-of-a-methodist_farley1742--the-character-of-a-methodist-wesley-1742"
+ ],
+ "work_lines": [
+  36,
+  1345
+ ],
+ "in_brief": "John Wesley's short account of what marks a Methodist, in its second edition of 1742. He says the mark is not opinions, phrases or customs but love of God and neighbour, which he calls plain old Christianity.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names John Wesley, M.A., Fellow of Lincoln College in Oxford.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "By FOHN WESLEY, M.A,"
+    },
+    {
+     "line": 47,
+     "words": "FELLOw of Lincoln College"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "This is a second edition with 1742 in roman numerals on its title page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "The Second Environ"
+    },
+    {
+     "line": 63,
+     "words": "M. D. CC. XLII"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "It was printed by Felix Farley in Bristol, at Castle-Green, and also offered for sale in London.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "Printed by Felix Farley"
+    },
+    {
+     "line": 61,
+     "words": "by Thomas Trye, near"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Wesley says many were at a loss to know what a Methodist is, and he yields to the urging of friends and enemies to give an account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "T N CE the Name"
+    },
+    {
+     "line": 204,
+     "words": "both of Friends and Enemies"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes to readers friendly and hostile, including some who, he says, perhaps hate what he is called.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 258,
+     "words": "And perhaps ſome of"
+    },
+    {
+     "line": 204,
+     "words": "both of Friends and Enemies"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A preface to the reader is followed by numbered paragraphs saying first what does not mark a Methodist (opinions, phrases, customs, one part of religion), then what does.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "Opinions of any Sort."
+    },
+    {
+     "line": 327,
+     "words": "Neither are Words or Phraſe of"
+    },
+    {
+     "line": 382,
+     "words": "by Actions, Cuſtoms or Uſages"
+    },
+    {
+     "line": 427,
+     "words": "guiſh'd by laying the -whole Streſs of"
+    },
+    {
+     "line": 490,
+     "words": "What then is the Mark?"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is an insider's self-description: Wesley says he was one of the first given the name and the person by whom the rest were supposed to be directed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "That I was able to give"
+    },
+    {
+     "line": 181,
+     "words": "2. Aud it being generally"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Wesley says the name was given as a reproach, first to three or four young men at Oxford by a student of Christ Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "themselves; but One fit upon them"
+    },
+    {
+     "line": 232,
+     "words": "It was firſt given to"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "He sets Methodists apart from Jews, Turks and unbelievers, from the Roman church on the sole rule of Scripture, and from Socinians and Arians on Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 307,
+     "words": "from Jets, Turks and Tnfidels"
+    },
+    {
+     "line": 311,
+     "words": "the Only and the ſufficient Rule"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The tract is written in English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "Neither are Words or Phraſe of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is uncorrected scan text of the Bristol second edition, with long s and many misread words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "The Second Environ"
+    },
+    {
+     "line": 59,
+     "words": "Printed by Felix Farley"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The account is a standard of what a true Methodist is, stated without exceptions. It does not show how members actually lived.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1148,
+     "words": "Theſe are the Principles and"
+    },
+    {
+     "line": 1154,
+     "words": "Marks of a true Methodiſt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file has a hymn before the title page and another, The Whole Armour of God, after the tract. Neither is part of the prose.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "In Robes of White array'd"
+    },
+    {
+     "line": 1351,
+     "words": "Whole ARMouR of GOD"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The argument is built from scripture wording; its closing appeal for unity quotes the one body, one Lord, one faith and one baptism of Ephesians.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1332,
+     "words": "Remembring, there is one Bady"
+    },
+    {
+     "line": 1338,
+     "words": "of our one Calling; One Lord"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Wesley's answer is that a Methodist is one who loves God with all his heart, and so his neighbour as himself. He calls what he teaches the plain, old Christianity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "Account?“ I anſwer; A Methodiſt is"
+    },
+    {
+     "line": 742,
+     "words": "And he accordingly loves his"
+    },
+    {
+     "line": 1226,
+     "words": "anity, The plain, Old Chriſtianity"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Wesley does not claim to have reached this standard. The title page carries the words \"Not as tho' I had already attained\", and the preface speaks of what he follows after.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "Not as tho) I had already attained."
+    },
+    {
+     "line": 261,
+     "words": "Or rather, what I follow after, if that"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the file header, the title page and the end of the text, lines 1-70 and 1280-1350"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the name arose and why he writes",
+   "ref": "To the Reader, 1-4",
+   "lines": [
+    164,
+    264
+   ],
+   "anchor": {
+    "line": 229,
+    "words": "this is not a Name which they take to"
+   },
+   "speaker": "Wesley",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Tells that the name was put on three or four young men at Oxford as a reproach, and that Wesley gives this account under pressure from friends and enemies.",
+   "limit": "Wesley's own telling of the beginnings; he offers two possible reasons for the name."
+  },
+  {
+   "id": "p2",
+   "label": "What does not mark a Methodist",
+   "ref": "paragraphs 1-4",
+   "lines": [
+    268,
+    488
+   ],
+   "anchor": {
+    "line": 297,
+    "words": "Truth totally. We believe indeed, That"
+   },
+   "speaker": "Wesley",
+   "questions": [
+    "C4.S1",
+    "C5.S1d"
+   ],
+   "establishes": "Denies that opinions, special phrases, customs or one part of religion are the mark. Holds Scripture as the only rule, and says salvation, meaning holiness of heart and life, springs from true faith alone.",
+   "limit": "A leader's statement of the movement's position, answering what others said of it. It is not a full doctrinal account."
+  },
+  {
+   "id": "p3",
+   "label": "Love of God, joy and unceasing prayer",
+   "ref": "paragraphs 5-8",
+   "lines": [
+    490,
+    735
+   ],
+   "anchor": {
+    "line": 490,
+    "words": "5. What then is the Mark? Who"
+   },
+   "speaker": "Wesley",
+   "questions": [
+    "C12.S7",
+    "C4.S4",
+    "C7.S3"
+   ],
+   "establishes": "Describes the Methodist as loving God wholly, always happy, assured by the Spirit that he is God's child, and praying at all times.",
+   "limit": "An ideal portrait in scriptural language; it says what Wesley held a Methodist to be, not what each one felt."
+  },
+  {
+   "id": "p4",
+   "label": "Love of neighbour, a pure heart and obedience",
+   "ref": "paragraphs 9-13",
+   "lines": [
+    736,
+    983
+   ],
+   "anchor": {
+    "line": 741,
+    "words": "he who loveth Gor, loves bis Brother"
+   },
+   "speaker": "Wesley",
+   "questions": [],
+   "establishes": "Says love reaches every person, enemies included, cleanses the heart, and shows itself in keeping all God's commandments.",
+   "limit": "An ideal stated without exceptions; the scan is damaged, especially around paragraph 13."
+  },
+  {
+   "id": "p5",
+   "label": "Ordinary life, the world's customs and doing good",
+   "ref": "paragraphs 14-16",
+   "lines": [
+    985,
+    1147
+   ],
+   "anchor": {
+    "line": 1102,
+    "words": "366. Laſtly, as he has Tine, he does"
+   },
+   "speaker": "Wesley",
+   "questions": [
+    "C10.S1",
+    "C10.S4",
+    "C12.S1"
+   ],
+   "establishes": "Turns work, food and recreation to God's glory; refuses laying up treasure, costly dress and diversions tending to vice; feeds and visits those in need, and labours still more for their souls.",
+   "limit": "Rules of conduct as Wesley set them out in 1742; no evidence here of how far members kept them."
+  },
+  {
+   "id": "p6",
+   "label": "Plain old Christianity and unity",
+   "ref": "paragraphs 17-18",
+   "lines": [
+    1148,
+    1345
+   ],
+   "anchor": {
+    "line": 1276,
+    "words": "of CuR1sT, But from Real Chriſtians, of"
+   },
+   "speaker": "Wesley",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Claims no mark but the common principles of Christianity, and offers fellowship to any whose heart is right, whatever their opinions or terms.",
+   "limit": "Wesley's appeal; he still draws a line between Methodists and those whose lives do not follow the gospel."
+  }
+ ]
+}

@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-quae-supersunt-t2-polemica-lat-oehler18/against-hermogenes",
+ "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+ "title": "Against Hermogenes",
+ "row_ids": [
+  "tertullian_quae-supersunt-t2-polemica-lat_oehler1853--against-hermogenes"
+ ],
+ "work_lines": [
+  18353,
+  21219
+ ],
+ "in_brief": "Tertullian's Latin answer to Hermogenes, who held that God made the world from matter that had always existed. It argues from logic and scripture that God made all things from nothing. The held text is an 1853 edition in uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Oehler prints it as a work of Tertullian, third in the volume's list of contents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Tertulliani quae supersunt omnia, Tomus II"
+    },
+    {
+     "line": 117,
+     "words": "Adversus Hermogenem 337"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Hermogenes taught that God made everything out of matter that had always existed beside him. Tertullian writes to refute this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18455,
+     "words": "conversus ad philosophos, de ecclesia in aca-"
+    },
+    {
+     "line": 18535,
+     "words": "lcriam semper deo domino"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A controversial treatise that states the opponent's arguments and answers them in turn from logic and scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18461,
+     "words": "argumentationibus coloravit"
+    },
+    {
+     "line": 18535,
+     "words": "Hanc coniecturam eius"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "It is hostile. Besides the doctrine, it attacks Hermogenes as a turbulent man, condemns his painting and faults his frequent marrying.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18382,
+     "words": "ad hodiernum homo in saeculo"
+    },
+    {
+     "line": 18385,
+     "words": "Praeterea pingit *iUicite'"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "It begins from the argument that the earlier teaching is the true one, so a teaching as new as Hermogenes's stands condemned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18377,
+     "words": "compendii gratia de postefitale"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "A bracketed editorial note in the 1885 English volume says the opening's reference to the Prescription against heretics forbids a date before 207.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 40538,
+     "words": "reference here to the De Præscript. forbids us to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The same volume reports that Neander counted it among Tertullian's Montanist writings, while Kaye listed it where nothing certain can be said.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1090,
+     "words": "35. Adv. Hermogenem."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1153,
+     "words": "IV. Works respecting which nothing certain can"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1184,
+     "words": "38. Adv. Hermogenem."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The same volume's editorial note says of Hermogenes himself only that he was probably a Carthaginian, a painter, and of a versatile and clever mind.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 40540,
+     "words": "Hermogenes, we only know that he was probably a Carthaginian"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Tertullian's treatise on the soul says he also met Hermogenes in a separate argument about where the soul comes from.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36753,
+     "words": "De solo censu animae congressus Hermogeni"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The argument rests heavily on scripture: the creation account in Genesis, the Wisdom passage of Proverbs, John's prologue and Paul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19561,
+     "words": "Dominus, inquit, condidit"
+    },
+    {
+     "line": 19836,
+     "words": "Igitur in principio deus fecit caelum"
+    },
+    {
+     "line": 19840,
+     "words": "arbitrum ^factoris invenio"
+    },
+    {
+     "line": 21192,
+     "words": "Profundum divitiarum et sophiae"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Oehler's variant readings come from a handwritten Leiden book, marked A, and from printed editions, beginning with that of Beatus Rhenanus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18361,
+     "words": "A sigoificat librani Leidensem mana exaratum"
+    },
+    {
+     "line": 18363,
+     "words": "editionem principero, Beati Rbenanif"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19842,
+     "words": "An autem de aliqua subiacenti materia facta sint omnia"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Oehler's Leipzig edition of 1853, held as an uncorrected scan with notes and variants mixed into the text. Check any quotation against the page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Leipzig: T. O. Weigel, 1853"
+    },
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the opening, lines 18353-18525, and the close, lines 21124-21219, for a named reader or group"
+  },
+  {
+   "field": "place",
+   "looked_in": "the opening, lines 18353-18525, the English translation's notes there, and the ANF introductory chronology, lines 520-1300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who Hermogenes is and how he argues",
+   "ref": "Against Hermogenes 1-2",
+   "lines": [
+    18374,
+    18525
+   ],
+   "anchor": {
+    "line": 18455,
+    "words": "conversus ad philosophos"
+   },
+   "speaker": "Tertullian, including his report of Hermogenes's argument",
+   "questions": [
+    "C11.S3",
+    "C2.S7"
+   ],
+   "establishes": "Tertullian says Hermogenes took eternal matter from the Stoics, and reports his case: God made things from matter, since evils cannot come from God's own free choice.",
+   "limit": "An opponent's account, with personal attacks. Hermogenes's own book is not what is being read here."
+  },
+  {
+   "id": "p2",
+   "label": "God always, but not always Lord or Father",
+   "ref": "Against Hermogenes 3",
+   "lines": [
+    18527,
+    18623
+   ],
+   "anchor": {
+    "line": 18561,
+    "words": "cum ''ei deUctum et fiUus non fuit"
+   },
+   "speaker": "Tertullian, answering Hermogenes",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He argues that God names the substance, while Lord, Father and Judge arise with what they relate to, and says there was a time when neither sin nor the Son existed.",
+   "limit": "A debating argument about titles, aimed at Hermogenes's claim that God was always Lord. Read the Wisdom chapter with it."
+  },
+  {
+   "id": "p3",
+   "label": "God's Wisdom as the one thing creation needed",
+   "ref": "Against Hermogenes 18",
+   "lines": [
+    19505,
+    19577
+   ],
+   "anchor": {
+    "line": 19508,
+    "words": "sophiam suam scilicet"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "If God needed any material it was his own Wisdom, which he calls Spirit, begotten within God for creating, and ties to God's Word, the only-begotten Son.",
+   "limit": "His reading of Proverbs against this opponent. It should not be read through later creeds."
+  },
+  {
+   "id": "p4",
+   "label": "He argues that scripture names no material for heaven and earth",
+   "ref": "Against Hermogenes 22",
+   "lines": [
+    19763,
+    19848
+   ],
+   "anchor": {
+    "line": 19836,
+    "words": "Adoro scripturae"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S1d",
+    "C5.S4"
+   ],
+   "establishes": "Genesis says what things were made from when there was a source; so its silence on a source for heaven and earth counts against matter. He warns Hermogenes against adding to scripture.",
+   "limit": "An argument from silence about one question of creation, not a full statement on scripture and authority."
+  },
+  {
+   "id": "p5",
+   "label": "All things made from nothing",
+   "ref": "Against Hermogenes 33-34",
+   "lines": [
+    20450,
+    20570
+   ],
+   "anchor": {
+    "line": 20452,
+    "words": "et ex materia facta non constat"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "He sums up: God certainly made all things, nothing shows he made them from matter, and the promise that all will pass to nothing supports their coming from nothing.",
+   "limit": "One writer's conclusion in controversy. Scan errors and notes break up the lines."
+  },
+  {
+   "id": "p6",
+   "label": "The world shows God's wisdom and power at work",
+   "ref": "Against Hermogenes 45",
+   "lines": [
+    21124,
+    21202
+   ],
+   "anchor": {
+    "line": 21179,
+    "words": "Atquin magis apparere coepit"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S6",
+    "C5.S4"
+   ],
+   "establishes": "Prophets and apostles name Wisdom and Word, never matter. God made the world by real exertion of his powers, and since then he is met everywhere through what he made.",
+   "limit": "The closing summary of a polemic; it ends with a jibe at Hermogenes the painter."
+  }
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "palamas-opera-omnia-pg150-grc-lat-migne1865/gregory-of-sinai-ascetic-chapters-and-tracts-on-quiet-and-pr",
+ "file": "palamas_opera-omnia-pg150-grc-lat_migne1865.txt",
+ "title": "Gregory of Sinai: chapters on the ascetic life and short tracts on quiet and prayer",
+ "row_ids": [
+  "palamas_opera-omnia-pg150-grc-lat_migne1865--gregory-of-sinai-ascetic-chapters-and-tracts-on-quiet-and"
+ ],
+ "work_lines": [
+  69105,
+  73156
+ ],
+ "in_brief": "Chapters and short tracts on monastic quiet and prayer given to Gregory of Sinai, in Greek with Latin. They teach prayer of the heart, how to sit and call on Jesus, food, psalms and the dangers of delusion.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives these chapters and short tracts on quiet and prayer to Gregory of Sinai.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 454,
+     "words": "Gregorii Sinaitz capita de ascesi"
+    },
+    {
+     "line": 60957,
+     "words": "GREGORII SINAITAE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The notice printed before the works says Gregory flourished under the emperor Andronicus Palaeologus, about the year 1330.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69161,
+     "words": "floruit sub imperio Andronici Palzologi"
+    },
+    {
+     "line": 69162,
+     "words": "circa millesimum trecentesimum tricesimum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The notice says he took the monastic tonsure on Mount Sinai, hence his name, then moved to Mount Athos, where he taught watchfulness and mental prayer to hermits and community monks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69160,
+     "words": "tonsura monachali initiatus"
+    },
+    {
+     "line": 69175,
+     "words": "talem orationem docuit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The same notice says the patriarch Callistus, Gregory's disciple, wrote a full Life of him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69182,
+     "words": "Illius vitam Callistus patriarcha"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Migne's note says these ascetic works come from the Philokalia printed at Venice in 1782, with a Latin translation newly made by Lecomte, a French parish priest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60961,
+     "words": "Venetiis 1782. Cum post absolutam impressionem"
+    },
+    {
+     "line": 60971,
+     "words": "suscepit vir doctus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The text is Greek with a Latin translation beside it; in this scan the two are mixed line by line.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 71964,
+     "words": "EN KFPAAAIOIX IE"
+    },
+    {
+     "line": 71970,
+     "words": "QUIETUDINE ET DUOBUS ORATIONIS MODIS"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The works are numbered chapters, first a series arranged by acrostic, then further chapters, followed by short tracts of practical instruction on quiet and prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69298,
+     "words": "CAPITA PER ACROSTICHIDEM"
+    },
+    {
+     "line": 71543,
+     "words": "De vitiosa mutationc"
+    },
+    {
+     "line": 71970,
+     "words": "QUIETUDINE ET DUOBUS ORATIONIS MODIS"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The tract on quiet and prayer is addressed to one Longinus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 71636,
+     "words": "o signifer Longine"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "In the instructions for hesychasts the writer answers a single reader who is seeking a rule, here on how much to eat.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72897,
+     "words": "Quid vero tibi dicam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The writer speaks as a practitioner of monastic quiet, offering advice he says he has learned partly by experience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72306,
+     "words": "utpote experientia. nonnu'la"
+    },
+    {
+     "line": 72464,
+     "words": "Hoc eiiam expertus dico"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "About every other page is missing from this scan: printed column numbers jump by four and sentences break off. Chapters 1 to 5 of the first series are among the losses.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 69304,
+     "words": "Nauciscuntur pauei"
+    },
+    {
+     "line": 72817,
+     "words": "illis ex Scriptura respon"
+    },
+    {
+     "line": 72829,
+     "words": "bitu requiritur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Greek and Latin are machine-read and often garbled; any wording must be checked against the page image before it is quoted.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 74365,
+     "words": "Cnacrconn TugssatowmicExsis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "In the tract on two modes of prayer he supports his advice from earlier monastic teachers, among them John Climacus, Barsanuphius and Isaac.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72155,
+     "words": "Joaunes Climax"
+    },
+    {
+     "line": 72160,
+     "words": "inagnus. Barsanu"
+    },
+    {
+     "line": 72209,
+     "words": "sanctus Isaac"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the notice (lines 69105-69215) and the tracts (71539-73156), for the date when the works themselves were written"
+  },
+  {
+   "field": "place",
+   "looked_in": "the tracts (lines 71539-73156), for where the works were written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The notice on Gregory's life",
+   "ref": "Notice before the works",
+   "lines": [
+    69105,
+    69215
+   ],
+   "anchor": {
+    "line": 69160,
+    "words": "tonsura monachali initiatus"
+   },
+   "speaker": "The notice printed with the works",
+   "questions": [],
+   "establishes": "The notice's account: Sinai, Athos, where only three monks practised some contemplation, his teaching of mental prayer, lavras on the borders of Macedonia, and a Life by Callistus.",
+   "limit": "This is an introductory notice, not Gregory's own words, and it praises its subject."
+  },
+  {
+   "id": "p2",
+   "label": "Christ received in baptism and then lost from sight",
+   "ref": "On quiet and prayer, to Longinus",
+   "lines": [
+    71630,
+    71774
+   ],
+   "anchor": {
+    "line": 71679,
+    "words": "Quouiain. autem infantes sumus"
+   },
+   "speaker": "Gregory of Sinai, to Longinus",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "He says the reborn do not grasp their new dignity, neglect the commandments, and must learn how to find again the Christ received in baptism and keep him.",
+   "limit": "One monastic teacher's account, written to a reader in the ascetic life. The scan lacks the pages before and after, so the opening and his answer are cut off."
+  },
+  {
+   "id": "p3",
+   "label": "Two ways into prayer of the mind",
+   "ref": "On quiet and the two modes of prayer, chapter 1",
+   "lines": [
+    71967,
+    72067
+   ],
+   "anchor": {
+    "line": 72030,
+    "words": "Duo sunt modi unionis"
+   },
+   "speaker": "Gregory of Sinai",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Prayer worked by the Spirit in the heart is entered in two ways: the warmth grows through steady calling on Jesus, or the Spirit draws the mind down into the heart.",
+   "limit": "Teaching for monks seeking quiet; it is not a description of ordinary parish prayer."
+  },
+  {
+   "id": "p4",
+   "label": "How much to sing psalms, and whom the way of prayer suits",
+   "ref": "On quiet and the two modes of prayer, from chapter 5",
+   "lines": [
+    72179,
+    72303
+   ],
+   "anchor": {
+    "line": 72180,
+    "words": "Unde ea est diversitas"
+   },
+   "speaker": "Gregory of Sinai",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Teachers differ on psalmody. He says constant prayer alone cannot be taught to all: it suits unlearned people living under obedience, not those living by their own rule, who easily err.",
+   "limit": "His judgement about monks under different rules; others he mentions advise differently. A page is missing from the scan in the middle of the passage."
+  },
+  {
+   "id": "p5",
+   "label": "How to sit and say the prayer",
+   "ref": "How the hesychast should sit for prayer",
+   "lines": [
+    72561,
+    72702
+   ],
+   "anchor": {
+    "line": 72643,
+    "words": "Sic dicebant Patres"
+   },
+   "speaker": "Gregory of Sinai",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Sit, mostly on a stool, bent down, gathering the mind into the heart, and call on the Lord Jesus. He gives two wordings, warns against changing them often, and advises using both mouth and mind.",
+   "limit": "Instruction for a solitary practitioner, with its own physical discipline; not a general rule for believers. A page is missing from the scan near the end."
+  },
+  {
+   "id": "p6",
+   "label": "Food and drink for the one living in quiet",
+   "ref": "Instructions for hesychasts",
+   "lines": [
+    72823,
+    72926
+   ],
+   "anchor": {
+    "line": 72881,
+    "words": "debet esse, non saturatus"
+   },
+   "speaker": "Gregory of Sinai",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He advises eating short of fullness, suggests a measure of bread, water and wine, a little of whatever is served, and starting again after a failure.",
+   "limit": "A suggested measure for a monk, with room for individual strength. He says abstaining from foods (the Latin says meat) helps the weak in faith more. The page before this is missing."
+  },
+  {
+   "id": "p7",
+   "label": "Telling grace from delusion",
+   "ref": "On error",
+   "lines": [
+    72929,
+    73153
+   ],
+   "anchor": {
+    "line": 73141,
+    "words": "esse opera gratie"
+   },
+   "speaker": "Gregory of Sinai",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "He warns that the devil shows false visions, especially to beginners, urges one experienced guide, and says grace is known by gentleness and humility, delusion by swelling pride and fear.",
+   "limit": "A monk's rules of discernment for those practising this prayer. Pages are missing from the scan within the passage."
+  }
+ ]
+}

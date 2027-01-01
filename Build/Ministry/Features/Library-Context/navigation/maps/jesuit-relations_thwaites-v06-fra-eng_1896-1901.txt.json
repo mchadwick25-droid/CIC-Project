@@ -1,0 +1,20 @@
+{"file":"jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt","sha256":"0a1f59a406e7b84459bdf10ad1e5e268f151d7fe2bd792eb377d70e41872ac17","extractor":"1.0","language":["fra","eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":100540,"covered":0.711,"families":{"chapter-fra":{"n":9,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":4482,"ok":true},"chapter-eng":{"n":9,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":4503,"ok":true}},"contents_lines":[]},"sections":[
+["chapter-fra1",1,"CHAPITRE I. / DES BONS DEPORTEMENS DES FRAN£OIS.",3863,3896,262,0,"03407839a4b5"],
+["chapter-eng1",1,"CHAPTER I. / ON THE GOOD CONDUCT OF THE FRENCH.",3899,4059,1201,0,"06f5fb33b00e"],
+["chapter-fra2",1,"CHAPITRE II. / DE LA CONUERSION, DU BAPTESME & DE lZHEUREUSE / MORT DE QUELQUES SAUUAGES.",4062,4096,262,0,"e5d6dffdfb9c"],
+["chapter-eng2",1,"CHAPTER II. / ON THE CONVERSION, BAPTISM, AND HAPPY DEATH / OF CERTAIN SAVAGES.",4099,5436,11229,4,"91dfcdeb6380"],
+["chapter-fra3",1,"CHAPITRE III. / DES MOYENS DE CONUERTIR LES SAUUAGES.",5439,5473,221,0,"139c965f8c79"],
+["chapter-eng3",1,"CHAPTER III. / ON THE MEANS OF CONVERTING THE SAVAGES.",5476,5850,3004,0,"893935a564b4"],
+["chapter-fra4",1,"CHAPITRE IV. / DE LA CREANCE, DES SUPERSTITIONS, & DES ERREURS / DES SAUUAGES MONTAGNAIS.",5853,5886,255,0,"219ece461b0a"],
+["chapter-eng4",1,"CHAPTER IV. / ON THE BELIEF, SUPERSTITIONS, AND ERRORS OF THE / MONTAGNAIS SAVAGES.",5889,8688,22713,4,"f8a11b1c76f4"],
+["chapter-fra5",1,"CHAPITRE V. / DES CHOSES BONNES QUI SE TROUUENT DANS LES / SAUUAGES.",8691,8724,235,0,"70afd6367d5f"],
+["chapter-eng5",1,"CHAPTER V. / ON THE GOOD THINGS WHICH ARE FOUND AMONG THE / SAVAGES.",8727,9174,3646,0,"6bcc2c1d8c94"],
+["chapter-fra6",1,"CHAPITRE VI. / DE LEURS VICES & DE LEURS IMPERFECTIONS.",9177,9210,265,0,"387cbd7e54ed"],
+["chapter-eng6",1,"CHAPTER VI. / ON THEIR VICES AND THEIR IMPERFECTIONS.",9213,10262,8626,4,"f9402db5b2aa"],
+["chapter-fra7",1,"CHAPITRE VII. / DES VIANDES & AUTRES METS DONT MANGENT LES SAU- / UAGES, DE LEUR ASSAISONNEMENT, & / DE LEURS BOISSONS.",10265,10308,212,0,"342fdfd1d3da"],
+["chapter-eng7",1,"CHAPTER VII. / ON THE MEATS AND OTHER DISHES WHICH THE SAV- / AGES EAT, THEIR SEASONING, AND / THEIR DRINKS.",10311,10587,1960,0,"4d7e29b24f8d"],
+["chapter-fra8",1,"CHAPITRE VIII. / DE LEURS FESTINS.",10590,10623,262,0,"3b17715664c2"],
+["chapter-eng8",1,"CHAPTER VIII. / ON THEIR FEASTS.",10626,11234,4821,0,"c2583825c2e3"],
+["chapter-fra9",1,"CHAPITRE IX. / DE LEUR CHASSE & DE LEUR PESCHERIE.",11237,11270,275,0,"fb1627bfb35e"],
+["chapter-eng9",1,"CHAPTER IX. / ON THEIR HUNTING AND FISHING.",11273,12703,12049,4,"d5b122f4da67"]
+]}

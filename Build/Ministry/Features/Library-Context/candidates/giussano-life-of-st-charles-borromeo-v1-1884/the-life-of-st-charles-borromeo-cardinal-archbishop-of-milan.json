@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "giussano-life-of-st-charles-borromeo-v1-1884/the-life-of-st-charles-borromeo-cardinal-archbishop-of-milan",
+ "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt",
+ "title": "Giussano, Life of St. Charles Borromeo, volume I (Books I-IV)",
+ "row_ids": [
+  "giussano_life-of-st-charles-borromeo-v1_1884--life-of-st-charles-borromeo-vol-i-2",
+  "giussano_life-of-st-charles-borromeo-v1_1884--life-of-st-charles-borromeo-vol-i"
+ ],
+ "work_lines": [
+  233,
+  20213
+ ],
+ "in_brief": "An admiring Life of Charles Borromeo by Giussano, a priest who served him, first published in 1610. This 1884 English volume runs from his birth to the end of the Milan plague. Its footnotes and Manning's preface are later additions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A Life of Charles Borromeo, archbishop of Milan. This first volume holds Books I to IV, from his birth in 1538 to the end of the Milan plague.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2570,
+     "words": "This was Charles Borromeo, who was born October 2"
+    },
+    {
+     "line": 1504,
+     "words": "MILAN VISITED BT THE PLAGUE"
+    },
+    {
+     "line": 19958,
+     "words": "PUBLIC  THANKSGIVING  TO  GOD"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A note in the 1884 edition says Giussano, born in Milan, studied medicine, then joined Borromeo's household and became a priest and Oblate of St. Ambrose.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1271,
+     "words": "vanni Pietro Giussano, its author, was born in Milan"
+    },
+    {
+     "line": 1277,
+     "words": "He was received by the Saint into his household"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "In the Italian original Giussano says he knew Borromeo from youth, received holy orders from him and served him until his death.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "lo conobbi fin da gio",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    },
+    {
+     "line": 184,
+     "words": "cevere V abito clericale e gli ordini sacri di sua mano",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Giussano says he used Bascapè's Latin history, the canonisation depositions of over six hundred witnesses, and the Acts of the Church of Milan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "Carlo Bascapè vescovo di Novara",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    },
+    {
+     "line": 216,
+     "words": "ornata istoria latina",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    },
+    {
+     "line": 243,
+     "words": "le deposizioni di più di seicento testimoni",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    },
+    {
+     "line": 248,
+     "words": "ho trascorso tutto il volume intitolato",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Giussano says the Oblates of St. Ambrose and several prelates urged him to write it in Italian, and that Cardinal Baronius pressed him too.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "dalla veneranda congregazione degli Oblati",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    },
+    {
+     "line": 201,
+     "words": "cardinale Cesare Baronie",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1884 edition says this Life was first published in 1610, after Borromeo's death in 1584.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1270,
+     "words": "This life was first published in the year 1610"
+    },
+    {
+     "line": 248,
+     "words": "He died in 1584"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Giussano says Baronius told him to write in a plain style for ordinary readers, since the Life could serve everyone, bishops above all.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "stile comune e facile alla capacità",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    },
+    {
+     "line": 294,
+     "words": "ma principalmente ai",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    },
+    {
+     "line": 284,
+     "words": "ronìe, che appresso al mondo",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is an insider's admiring Life. It calls Borromeo a saint, reports a miraculous light at his birth, and Giussano gives his own witness to his preaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2672,
+     "words": "birth of the saint was heralded by a miraculous appear"
+    },
+    {
+     "line": 9970,
+     "words": "I myself can bear wit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Giussano wrote in Italian. This is an English version issued with a preface by Cardinal Manning; the Italian original is held separately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "The Oblates of St. Charles in the Diocese of West"
+    },
+    {
+     "line": 195,
+     "words": "JFrom t$e Italian of"
+    },
+    {
+     "line": 150,
+     "words": "a scrivere in lingua italiana",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The footnotes are not all Giussano's: the 1884 edition says they are selected from Oltrocchi's additions in a Latin version published at Milan in 1751.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1283,
+     "words": "Mediolanensium. The notes are selected from the"
+    },
+    {
+     "line": 1285,
+     "words": "thassar Oltrocchi of the oblates of St. Charles"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The 1884 chronology says Giussano is evidently wrong in making Borromeo sixteen when he entered university; it gives fourteen, citing Borromeo's own letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1642,
+     "words": "Giussano makes Charles sixteen years of age when he entered the"
+    },
+    {
+     "line": 1580,
+     "words": "At the age of fourteen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The preface is Cardinal Manning's 1884 reading of Borromeo and of church history, not part of Giussano's text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "The Oblates of St. Charles in the Diocese of West"
+    },
+    {
+     "line": 204,
+     "words": "HENRY EDWARD CARDINAL MANNING"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The 1884 editor says the episode of Dom Bartholomew of the Martyrs, pages 38 to 47, is not in Giussano; it was taken from other modern books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20206,
+     "words": "The episode of Dom Bartholomew of the Martyrs"
+    },
+    {
+     "line": 20207,
+     "words": "is taken by permission from the Life of St."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The held file disagrees with itself on Giussano's birth. The 1884 note says 1553; the library header says 1548.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1272,
+     "words": "in the year 1553"
+    },
+    {
+     "line": 2,
+     "words": "John Peter Giussano, 1548-1623"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The English can differ from the Italian. Both have four sentenced to death, but the English calls the man sent to the galleys \"the fourth prisoner\"; the Italian, \"the other prisoner\", not condemned.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12625,
+     "words": "fourth prisoner was sentenced to the galleys"
+    },
+    {
+     "line": 10331,
+     "words": "furono tutti quattro sen",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    },
+    {
+     "line": 10357,
+     "words": "tro prigione non si condannò a morte",
+     "file": "giussano_vita-di-s-carlo-borromeo-ita_1855.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The state of the Milan diocese before Borromeo",
+   "ref": "Book II, ch. 1",
+   "lines": [
+    5286,
+    5460
+   ],
+   "anchor": {
+    "line": 5339,
+    "words": "lives and manners of the"
+   },
+   "speaker": "Giussano",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He describes clergy living openly in concubinage and neglecting their benefices, priests ignorant of confession, people unable to say the Lord's Prayer, and churches used for markets and dances.",
+   "limit": "A retrospective picture by an admirer, written to show how great the reform was. It is not a neutral survey of the diocese."
+  },
+  {
+   "id": "p2",
+   "label": "Books, teachers and travellers watched for heresy",
+   "ref": "Book II, ch. 6",
+   "lines": [
+    6938,
+    7019
+   ],
+   "anchor": {
+    "line": 6959,
+    "words": "certain censors to examine books"
+   },
+   "speaker": "Giussano, on Borromeo's measures",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Borromeo funds the Inquisitor, appoints censors, forbids unlicensed printing, sets up congregations of the Holy Office and Index, has carriers of banned books brought before him and requires teachers to profess their faith.",
+   "limit": "Reported with full approval from the enforcing side. The people watched or stopped do not speak here."
+  },
+  {
+   "id": "p3",
+   "label": "Visiting the diocese in person",
+   "ref": "Book II, ch. 8",
+   "lines": [
+    7481,
+    7615
+   ],
+   "anchor": {
+    "line": 7516,
+    "words": "He cherished with great care the schools of Christian"
+   },
+   "speaker": "Giussano",
+   "questions": [],
+   "establishes": "He shows Borromeo visiting his diocese, examining the schools of Christian doctrine, walking mountain paths, lodging in priests' houses and eating the poorest food.",
+   "limit": "An admiring summary of habits, not a record of particular visits. The claim of two full visitations a year is Giussano's."
+  },
+  {
+   "id": "p4",
+   "label": "Those who tried to kill him are executed despite his pleas",
+   "ref": "Book II, ch. 26",
+   "lines": [
+    12533,
+    12634
+   ],
+   "anchor": {
+    "line": 12590,
+    "words": "felt great compassion for them and"
+   },
+   "speaker": "Giussano, reporting Borromeo's petitions and the pope's refusals",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Borromeo asks the pope to stop the inquiry and to show mercy. Death sentences follow. His plea wins a less guilty prisoner confinement in a monastery instead of the galleys.",
+   "limit": "One case, not a general view on the death penalty. The English makes the man sent to the galleys one of the four condemned; the Italian speaks of another prisoner, not condemned to death."
+  },
+  {
+   "id": "p5",
+   "label": "Feeding the poor in the dearth of 1570",
+   "ref": "Book II, ch. 28",
+   "lines": [
+    12869,
+    12923
+   ],
+   "anchor": {
+    "line": 12895,
+    "words": "relieved as many as thres thou"
+   },
+   "speaker": "Giussano",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Borromeo gives food at his own house, to as many as three thousand a day for months, begs from the rich and travels to stir up giving. The governor and others join.",
+   "limit": "Giussano's figures and his statement that no one died of want are not checked here. The scan misspells the number word."
+  },
+  {
+   "id": "p6",
+   "label": "Borromeo's appeal to religious to serve the plague-stricken",
+   "ref": "Book IV, ch. 6",
+   "lines": [
+    17896,
+    18222
+   ],
+   "anchor": {
+    "line": 17943,
+    "words": "that it is no ordinary calamity which we"
+   },
+   "speaker": "Borromeo's address, given in substance by Giussano from Bascapè",
+   "questions": [
+    "C12.S4",
+    "C10.S4"
+   ],
+   "establishes": "Borromeo pleads for the sick who die without sacraments, says dying in this service would be glorious, urges caution, and says the pope frees volunteers from superiors' refusal. Twenty-eight offer at once.",
+   "limit": "A reported speech, not a transcript. Its reasoning that plague is God's chastisement belongs to the address. It asks religious priests, not everyone.",
+   "read_with": "The lay volunteers who followed (file lines 18257-18335)"
+  }
+ ]
+}

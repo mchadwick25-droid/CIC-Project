@@ -1,0 +1,23 @@
+{"file":"synod-of-thurles_decreta-synodi-plenariae-hiberniae-lat_1851.txt","sha256":"0d6acc2faa6aba97a9e25f3655f26810c2783dc509037bf402c75b9bae7b5fee","extractor":"1.0","language":["lat"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":15644,"covered":0.755,"families":{"heading":{"n":20,"missing":3,"resets":0,"quality":1.0,"clean":1.0,"median_words":567,"ok":true}},"contents_lines":[[101,180],[967,996],[1199,1231],[1255,1291],[1304,1317],[1575,1643],[1875,1916],[1944,2022],[2029,2043],[2133,2153],[2177,2248],[2456,2481],[2501,2522]]},"sections":[
+["de-aperienda-synodo",1,"DE APERIENDA SYNODO.",503,538,169,0,"d53b917244f4"],
+["de-modo-uiuendi",1,"DE MODO VIVENDI.",541,579,211,0,"f924ac9bd1d3"],
+["de-prieiudicio-non-afferendo",1,"DE PRiEJUDICIO NON AFFERENDO.",582,599,66,0,"c9494fb8f984"],
+["de-officialibus",1,"DE OFFICIALIBUS.",602,615,48,0,"6dbcb05165c1"],
+["de-iudicibus-caussarum-personalium-in",1,"DE JUDICIBUS CAUSSARUM PERSONALIUM IN SYNODO / OCCURRENTIUM.",618,636,60,0,"037b8e3e02ff"],
+["de-non-discedendo",1,"DE NON DISCEDENDO.",639,646,47,0,"234fb14ef9b9"],
+["de-fide-catholica",1,"DE FIDE CATHOLICA.",649,767,567,0,"f2bf96d8aa50"],
+["professio-fidei-iuxta-formam-pii",1,"PROFESSIO FIDEI, JUXTA FORMAM PII IV.",770,1023,1243,0,"09cc310b5a61"],
+["de-sacramentis",1,"DE SACRAMENTIS.",1026,1170,687,0,"eace160e658f"],
+["de-confirmatione",1,"DE CONFIRMATIONE.",1173,1456,1152,0,"9ff21eba7b91"],
+["de-extrema-unctione",1,"DE EXTREMA UNCTIONE.",1459,1472,55,0,"5f0696da9ce7"],
+["de-matrimonio",1,"DE MATRIMONIO.",1475,1556,372,0,"6cbf3f2f4035"],
+["de-uita-et-honestate-clericorum",1,"DE VITA ET HONESTATE CLERICORUM.",1559,1780,1062,0,"23ced50cfa19"],
+["de-parochis",1,"DE PAROCHIS.",1783,2016,1089,0,"b53dd3c5925a"],
+["de-coadiutoribus-parochorum",1,"DE COADJUTORIBUS PAROCHORUM.",2019,2292,1213,0,"df0a5aa7d228"],
+["de-archiuis-constituendis",1,"DE ARCHIVIS CONSTITUENDIS.",2295,2432,665,0,"2dbc2b216968"],
+["de-collegiis-regina",1,"DE COLLEGIIS REGINA.",2435,2517,386,0,"3b23984f4133"],
+["de-scholis-nationalibus",1,"DE SCHOLIS NATIONALIBUS.",2520,2698,841,0,"c2a95f2e85ad"],
+["de-dissentionibus-inter-uiros-ecclesiasticos",1,"DE DISSENTIONIBUS INTER VIROS ECCLESIASTICOS / EVITANDIS.",2701,3107,1799,0,"3c76d59987ed"],
+["modus-in-ipsa-benedictione-ser",1,"MODUS IN IPSA BENEDICTIONE SER- / VANDUS.",3110,3120,79,0,"e691d583adb4"],
+["appendix",1,"APPENDIX.",3123,3494,1724,1,"85c45eac885f"]
+]}

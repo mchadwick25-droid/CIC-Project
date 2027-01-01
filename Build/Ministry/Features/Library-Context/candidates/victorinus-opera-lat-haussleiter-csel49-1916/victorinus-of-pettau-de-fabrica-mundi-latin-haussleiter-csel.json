@@ -1,0 +1,271 @@
+{
+ "schema_version": 1,
+ "work_key": "victorinus-opera-lat-haussleiter-csel49-1916/victorinus-of-pettau-de-fabrica-mundi-latin-haussleiter-csel",
+ "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+ "title": "Victorinus of Pettau, On the Making of the World (Latin)",
+ "row_ids": [
+  "victorinus_opera-lat_haussleiter-csel49-1916--de-fabrica-mundi-lat"
+ ],
+ "work_lines": [
+  3764,
+  4076
+ ],
+ "in_brief": "A short Latin reflection on the seven days of creation, printed by Haussleiter from one manuscript that names Victorinus. It ties the fourth, sixth and seventh days to fasting, expects Christ to reign in a seventh millennium, and sets events of Christ's life against creation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The manuscript names Victorinus, and Haussleiter holds that its style, argument and millennial views show he is Victorinus of Petau.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 897,
+     "words": "cuius auctorem nostrum Victorinum fuisse"
+    },
+    {
+     "line": 902,
+     "words": "genere loquendi et ipso argumento sententiisque chiliasticis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Haussleiter thinks it was written before the Apocalypse commentary, because the commentary's Latin is purer and uses fewer Greek words.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1049,
+     "words": "tractatus autem ante commentarium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a meditation on the week of creation, which the writer calls the queen of all weeks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3774,
+     "words": "principii loco de hac septimana"
+    },
+    {
+     "line": 3776,
+     "words": "omnium septimanarum regina, meditabor"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Haussleiter says its original setting is uncertain and doubts that it was one of the sermons preached to the people.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 903,
+     "words": "qui tractatus quo in contextu olim lectus sit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer holds that the true sabbath is the seventh thousand years, when Christ will reign with his chosen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3921,
+     "words": "uerum illud sabbatum est septimum miliarium, in quo Christus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He speaks of current fasting practice, and wants the Friday fast extended so that 'we' do not seem to keep the Sabbath with the Jews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3868,
+     "words": "hac die solemus superponere"
+    },
+    {
+     "line": 3870,
+     "words": "ad panem exeamus. et parasceue superpositio fiat"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "It is in Latin. Haussleiter finds its Latin obscure in places, which he says confirms Jerome's remark that Victorinus knew Greek better.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1054,
+     "words": "torinum non aeque latine ut graece nouisse"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Haussleiter reports that one Lambeth manuscript remains the only source; Cave first printed it in 1688 and thought it an excerpt from a commentary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 941,
+     "words": "historia literaria (Londini 1688)"
+    },
+    {
+     "line": 948,
+     "words": "decerptum' ratus"
+    },
+    {
+     "line": 950,
+     "words": "hunc diem unus fons"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Haussleiter emends difficult places by conjecture and says others remain unsolved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1056,
+     "words": "nonnullos locos nodosos coniectura emendare studui"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Haussleiter says Victorinus draws no distinction between the pre-existent Christ and the Holy Spirit, and that his theology predates Nicaea.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 910,
+     "words": "nullum discrimen statuisseinterChristumpraeexistentem"
+    },
+    {
+     "line": 912,
+     "words": "accedunt alia, quae theologiam eius ante tempora"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Scholars differ on the age of this part of the Lambeth manuscript. Haussleiter, following Holder, gives the tenth or eleventh century; Zangemeister and Schenkl gave the ninth.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 969,
+     "words": "fol. 1—80 saec. X— XI"
+    },
+    {
+     "line": 983,
+     "words": "Hac in re sequor iudicium et auctoritatem"
+    },
+    {
+     "line": 987,
+     "words": "ipse quoque priorem partem saec. IX assignauit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the whole treatise, lines 3764-4066, and Haussleiter's remarks, lines 890-910 and 935-1060"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the whole treatise, lines 3764-4066, and Haussleiter's remarks, lines 890-910 and 935-1060"
+  },
+  {
+   "field": "place",
+   "looked_in": "the whole treatise, lines 3764-4066, and Haussleiter's remarks, lines 935-1060"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Fasting on the fourth, sixth and seventh days",
+   "ref": "Sections on days four to seven",
+   "lines": [
+    3812,
+    3887
+   ],
+   "anchor": {
+    "line": 3868,
+    "words": "hac die solemus superponere"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C7.S5",
+    "C7.S6",
+    "C5.S4"
+   ],
+   "establishes": "He links the fourth-day observance to Christ's arrest and the sixth to the passion, and describes extended fasting around the Sabbath before the Lord's day bread.",
+   "limit": "One writer's account of practice as he knows it. Some words here are supplied by modern editors, including part of the fourth-day sentence."
+  },
+  {
+   "id": "p2",
+   "label": "The Sabbath broken and the true sabbath to come",
+   "ref": "Sections on Sabbath and millennium",
+   "lines": [
+    3868,
+    3922
+   ],
+   "anchor": {
+    "line": 3916,
+    "words": "miliario annorum obseruaretur. quamobrem septem diebus"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C7.S6",
+    "C3.S8",
+    "C5.S4",
+    "C5.S2d"
+   ],
+   "establishes": "He argues from Moses, Joshua and the Maccabees that the Sabbath was broken, and reads the seven days as seven thousand years ending in Christ's reign.",
+   "limit": "His argument, set against Jewish Sabbath observance; its reading of scripture and its millennial hope are his."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's life set against the days of creation",
+   "ref": "Sections on Christ and the twelve hours",
+   "lines": [
+    4005,
+    4066
+   ],
+   "anchor": {
+    "line": 4010,
+    "words": "ea die Gabrihel"
+   },
+   "speaker": "The writer",
+   "questions": [
+    "C1.S6",
+    "C1.S2",
+    "C13.S4"
+   ],
+   "establishes": "He matches Gabriel's message, the birth, death and rising to days of creation and the fall, lists Christ's human acts and works of lordship, and counts twelve angels each for day and night.",
+   "limit": "A symbolic scheme by one writer, not evidence for calendar dates. The text has been emended in places."
+  }
+ ]
+}

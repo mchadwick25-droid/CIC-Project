@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/on-the-jewish-meats-de-cibis-judaicis",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "On the Jewish Meats (Novatian's letter on the food laws)",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--on-the-jewish-meats-de-cibis-judaicis"
+ ],
+ "work_lines": [
+  63716,
+  64216
+ ],
+ "in_brief": "A letter from an absent minister, assigned to Novatian, to fellow believers. It argues that Jewish food laws were spiritual lessons about human vices, ended by Christ. It then warns that this freedom allows no luxury and no food offered to idols.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Edinburgh translator says some first gave it to Tertullian or Cyprian, but it is now assigned to Novatian on Jerome's testimony. Jerome lists a work of his on the food of the Jews.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60407,
+     "words": "at first also attributed by some to"
+    },
+    {
+     "line": 60408,
+     "words": "but now assigned to Novatian on the testimony of"
+    },
+    {
+     "line": 40894,
+     "words": "On the food of the Jews",
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator dates it to the Decian persecution, about 250. Harnack (1904) holds that Novatian wrote it as a schismatic bishop, so after spring 251, probably driven out by a later persecution.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60409,
+     "words": "It was written during the time of the Decian persecution"
+    },
+    {
+     "line": 22505,
+     "words": "von  Novatian  als  schismatischem",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 22520,
+     "words": "Also  nach  dem  Frühjahr  251",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 22522,
+     "words": "Ob  diese  Verfolgung  die  des  Gallus",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The writer addresses \"most holy brethren\" from whom he is absent, who have written to him, and whom he praises for holding and teaching the Gospel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63732,
+     "words": "Although, most holy brethren, the day in which I"
+    },
+    {
+     "line": 63743,
+     "words": "you by reason of"
+    },
+    {
+     "line": 63754,
+     "words": "already prepared. For you, who not only hold the Gospel pure"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The writer speaks as one with a charge and a ministerial office that require him to write letters to these people while away from them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63746,
+     "words": "duty which I owe, and the charge I have undertaken"
+    },
+    {
+     "line": 63747,
+     "words": "ministerial office imposed upon me"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says two earlier letters dealt with circumcision and the Sabbath, and this one now deals with Jewish food rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63770,
+     "words": "I have fully shown, as I believe, in two former letters"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues against Jewish practice from outside it, calling Jews perverse and blind about their own law. Their side is given only as the writer states it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63769,
+     "words": "perverse are the Jews, and remote from the understanding of their law"
+    },
+    {
+     "line": 63774,
+     "words": "and their ever increasing"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a letter arguing that Jewish food laws were spiritual lessons ended by Christ. It then warns against luxury and food offered to idols, and closes in praise of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63775,
+     "words": "blindness is confuted in this present epistle"
+    },
+    {
+     "line": 64064,
+     "words": "that all those things are returned to their original blessedness"
+    },
+    {
+     "line": 64135,
+     "words": "But from the fact that liberty of meats is granted"
+    },
+    {
+     "line": 64193,
+     "words": "But it must be very greatly guarded against"
+    },
+    {
+     "line": 64210,
+     "words": "Christ, His Son, our Lord, to whom be praise"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The argument starts from Paul's saying that the law is spiritual, and draws later on further sayings of the apostle and of Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63800,
+     "words": "of that passage, “that the law is spiritual;”"
+    },
+    {
+     "line": 64092,
+     "words": "Christ: “My meat is to do the will of Him that sent me"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The translator says Novatian also wrote the Roman clergy's letter to Cyprian printed as Epistle 30, and that Cyprian himself says so.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60411,
+     "words": "Novatian was the author of the"
+    },
+    {
+     "line": 60414,
+     "words": "the Roman clergy to Cyprian. So Cyprian himself states."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The translator warns that facts about Novatian's quarrel with the bishop of Rome come only from his enemies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60361,
+     "words": "facts of the controversy and much of our information in"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The chapter summaries headed \"Argument\" speak of Novatian in the third person, so they read as an editor's, not the letter's. The first places the letter in the Decian persecution, as does the translator's notice.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 63727,
+     "words": "Novatian, a Roman Presbyter, During His"
+    },
+    {
+     "line": 63728,
+     "words": "Retirement at the Time of the Decian Persecution"
+    },
+    {
+     "line": 60409,
+     "words": "It was written during the time of the Decian persecution"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The translator's notes quote Latin words behind the English, which points to a Latin original.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 63736,
+     "words": "“Liberiorem,” translated, according to a plausible"
+    },
+    {
+     "line": 63973,
+     "words": "“Enervem,” but more probably “informem.”"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Robert Ernest Wallis's English translation in Ante-Nicene Fathers volume 5. A note calls one sentence of it very unintelligible.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60250,
+     "words": "[Translated by the Rev. Robert Ernest"
+    },
+    {
+     "line": 63847,
+     "words": "This sentence is very unintelligible"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Harnack (1904) says it came down under Tertullian's name. Fausset (1909) knows one manuscript, at St Petersburg, under that name. A 1922 handbook, in a damaged scan, also describes a fifteenth-century one in Paris.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22500,
+     "words": "Unter  Tertullians  Namen  haben  sich  De  trinitate",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 801,
+     "words": "exists  in  one   MS  in  the  Imperial  Library",
+     "file": "novatian_de-trinitate-lat_fausset1909.txt"
+    },
+    {
+     "line": 37517,
+     "words": "Sainte-Genevieve in Paris",
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt"
+    },
+    {
+     "line": 37526,
+     "words": "du De Cibis et des",
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the introductory notice to Novatian, lines 60254-60422, and the letter with its notes, lines 63716-64216"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he writes: absence, their letters, Jews and heretics",
+   "ref": "ch. 1",
+   "lines": [
+    63726,
+    63781
+   ],
+   "anchor": {
+    "line": 63740,
+    "words": "a corresponding interest. For nothing"
+   },
+   "speaker": "Novatian (so the edition assigns it), writing in his own voice",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "An absent minister tells his people to reject heretics' slanders and Jewish \"fables\", and says Jews think that by their food rules they alone are holy.",
+   "limit": "A polemical opening by one side; it shows what this writer told his own people about Jews, not what Jews held."
+  },
+  {
+   "id": "p2",
+   "label": "The law is spiritual; all creatures were made good",
+   "ref": "ch. 2",
+   "lines": [
+    63785,
+    63889
+   ],
+   "anchor": {
+    "line": 63799,
+    "words": "Therefore, first of all, we must avail ourselves"
+   },
+   "speaker": "Novatian (so the edition assigns it), writing in his own voice",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S4"
+   ],
+   "establishes": "The writer reads the food law spiritually, argues that calling creatures unclean would blame their Maker, and tells of first humans eating only fruit.",
+   "limit": "One writer's argument against Jewish food practice. Its account of early diet serves that argument."
+  },
+  {
+   "id": "p3",
+   "label": "Unclean animals as pictures of human vices",
+   "ref": "ch. 3",
+   "lines": [
+    63893,
+    63995
+   ],
+   "anchor": {
+    "line": 63938,
+    "words": "What, then, is the case? In the animals"
+   },
+   "speaker": "Novatian (so the edition assigns it), writing in his own voice",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S2d"
+   ],
+   "establishes": "Forbidden animals picture human vices; chewing the cud and split hoofs picture taking in God's commands and walking rightly. The animals themselves are clean, being made by God.",
+   "limit": "One author's figurative reading. It ranks believers above Jews, heretics and Gentiles in sharp terms."
+  },
+  {
+   "id": "p7",
+   "label": "A second reason for the food laws: teaching restraint",
+   "ref": "ch. 4",
+   "lines": [
+    63999,
+    64029
+   ],
+   "anchor": {
+    "line": 64007,
+    "words": "unclean, not as being condemned in themselves"
+   },
+   "speaker": "Novatian (so the edition assigns it), writing in his own voice",
+   "questions": [
+    "C5.S2d",
+    "C11.S1"
+   ],
+   "establishes": "Foods were also withheld, he says, to curb the people's intemperance and keep them serving one God, since they had preferred Egypt's meats to manna.",
+   "limit": "A Christian writer's hostile explanation of Israel's law; it does not show how Jews understood it."
+  },
+  {
+   "id": "p4",
+   "label": "Christ ends the food rules; true food is faith",
+   "ref": "ch. 5",
+   "lines": [
+    64033,
+    64125
+   ],
+   "anchor": {
+    "line": 64041,
+    "words": "had been prohibited by the law. But now Christ"
+   },
+   "speaker": "Novatian (so the edition assigns it), writing in his own voice",
+   "questions": [
+    "C5.S2a",
+    "C5.S2d",
+    "C11.S1"
+   ],
+   "establishes": "Since Christ came, all foods are clean again; God is served by faith and virtue, not food, and returning to the old observances brings no righteousness.",
+   "limit": "A theological case from Paul's sayings, aimed against Jewish observance."
+  },
+  {
+   "id": "p5",
+   "label": "Freedom in food is no licence for luxury",
+   "ref": "ch. 6",
+   "lines": [
+    64129,
+    64185
+   ],
+   "anchor": {
+    "line": 64135,
+    "words": "But from the fact that liberty of meats is granted"
+   },
+   "speaker": "Novatian (so the edition assigns it), writing in his own voice",
+   "questions": [
+    "C12.S1",
+    "C7.S5"
+   ],
+   "establishes": "Liberty comes with frugality; the writer attacks some called Christians who drink wine early while still fasting.",
+   "limit": "A rebuke in sharp, general terms. It shows a complaint, not how common the habit was."
+  },
+  {
+   "id": "p6",
+   "label": "Food offered to idols is forbidden",
+   "ref": "ch. 7",
+   "lines": [
+    64189,
+    64211
+   ],
+   "anchor": {
+    "line": 64193,
+    "words": "But it must be very greatly guarded against"
+   },
+   "speaker": "Novatian (so the edition assigns it), writing in his own voice",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Every creature is clean, but food offered to idols belongs to the idol, and eating it makes one the idol's table companion.",
+   "limit": "This writer's rule for his readers; it does not show how they behaved."
+  }
+ ]
+}

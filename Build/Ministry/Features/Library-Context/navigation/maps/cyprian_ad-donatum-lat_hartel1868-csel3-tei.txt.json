@@ -1,0 +1,18 @@
+{"file":"cyprian_ad-donatum-lat_hartel1868-csel3-tei.txt","sha256":"cc49643ec27b230ce415a8f164eb74d5d6ffcfa53c84bca2ae0da3a5ce4c5102","extractor":"1.0","language":["lat"],"method":"markup","grade":"marked-up","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":2861},"sections":[
+["section1",1,"section 1",109,150,158,0,"43cb7d748745"],
+["section2",1,"section 2",151,193,107,0,"4ce8f0517cb8"],
+["section3",1,"section 3",194,217,178,0,"9feb11763d32"],
+["section4",1,"section 4",218,287,221,0,"5737a1973f72"],
+["section5",1,"section 5",288,338,220,0,"698680d685d6"],
+["section6",1,"section 6",339,354,106,0,"5a2afdc6b7b9"],
+["section7",1,"section 7",355,392,162,0,"3f5c290993e9"],
+["section8",1,"section 8",393,446,260,0,"13fa9a37107e"],
+["section9",1,"section 9",447,479,132,0,"18f3ccc6f2f0"],
+["section10",1,"section 10",480,527,258,0,"6bf843f3c0dd"],
+["section11",1,"section 11",528,574,221,0,"0437e9dc6d81"],
+["section12",1,"section 12",575,615,191,0,"c31f83d12ac1"],
+["section13",1,"section 13",616,630,104,0,"1e2a9e816af5"],
+["section14",1,"section 14",631,667,180,0,"0e4c9b161397"],
+["section15",1,"section 15",668,702,150,0,"04ba8df6fa15"],
+["section16",1,"section 16",703,734,99,0,"4dad83d64304"]
+]}

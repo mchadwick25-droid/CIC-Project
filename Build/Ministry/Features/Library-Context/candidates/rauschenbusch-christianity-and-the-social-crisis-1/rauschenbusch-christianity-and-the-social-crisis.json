@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "rauschenbusch-christianity-and-the-social-crisis-1/rauschenbusch-christianity-and-the-social-crisis",
+ "file": "rauschenbusch_christianity-and-the-social-crisis_1911.txt",
+ "title": "Rauschenbusch, Christianity and the Social Crisis",
+ "row_ids": [
+  "rauschenbusch_christianity-and-the-social-crisis_1911--rauschenbusch-christianity-and-the-social-crisis"
+ ],
+ "work_lines": [
+  196,
+  16071
+ ],
+ "in_brief": "A 1907 book by Walter Rauschenbusch, a former New York pastor turned church historian. It argues that Christianity's purpose was to transform society into the kingdom of God, asks why the Church failed to do so, and says what Christians should do now.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as Walter Rauschenbusch, professor of church history in Rochester Theological Seminary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "WALTER RAUSCHENBUSCH"
+    },
+    {
+     "line": 37,
+     "words": "PROFESSOR OF CHURCH HISTORY IN ROCHESTER"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It was copyrighted and first published in 1907; this printing is dated 1911 and lists reprints up to November 1911.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55,
+     "words": "Published March, 1907"
+    },
+    {
+     "line": 58,
+     "words": "November, 191 1."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He says he wrote to discharge a debt: for eleven years he was pastor among working people on New York's West Side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "I have written this book to discharge a debt"
+    },
+    {
+     "line": 363,
+     "words": "eleven years I was pastor among the working people"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He calls the question pressing for all intelligent people who see religion's power, above all religious leaders, and appeals to the educated reason and moral insight of modern Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "most  of  all  for  the  religious  leaders"
+    },
+    {
+     "line": 8551,
+     "words": "educated reason and the"
+    },
+    {
+     "line": 8552,
+     "words": "moral insight of modern Christian men"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It argues from history to the present: prophets, Jesus, the early church, why reconstruction never happened, the crisis, the Church's stake, and what to do.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "Its first chapters are historical"
+    },
+    {
+     "line": 311,
+     "words": "The fifth chapter sets forth the conditions"
+    },
+    {
+     "line": 324,
+     "words": "The last chapter suggests what contributions"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "His thesis is that Christianity's essential purpose was to turn human society into the kingdom of God by regenerating and reconstituting all human relations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 296,
+     "words": "essential purpose of Christianity was to transform"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He urges Christianity to form a working alliance with the rising working class, to equalise social opportunity and power gradually.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15762,
+     "words": "into a working alliance with this rising class"
+    },
+    {
+     "line": 15763,
+     "words": "by a gradual equali"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "In his chapter on early Christianity he acknowledges a great debt, for the sections that follow, to Harnack's Expansion of Christianity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4547,
+     "words": "I am greatly indebted to Harnack"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1975,
+     "words": "Those who read only Eng"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This copy is a scan of a 1911 Macmillan printing; the scan has OCR errors and carries library matter.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "THE MACMILLAN COMPANY"
+    },
+    {
+     "line": 55,
+     "words": "Set up and electrotyped"
+    },
+    {
+     "line": 17,
+     "words": "The  University  of  Connecticut"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "He warns that in covering so much history and so many questions, error and incompleteness are certain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "error and incompleteness"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "His history is shaped by his argument: he holds that alien influences later paralysed Christianity's power to reconstruct society. Read that as his judgment.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13120,
+     "words": "paralyzed by alien"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "His 'present crisis' is the industrial America of his own day; statements about 'now' and 'our country' describe the years around 1907.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "The social revolution has been slow in reaching"
+    },
+    {
+     "line": 55,
+     "words": "Published March, 1907"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He says the Old Testament was never his professional specialty, and that his chapter on the Hebrew prophets lays no claim to authority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1941,
+     "words": "the  Old  Testament  has  never"
+    },
+    {
+     "line": 1942,
+     "words": "the  foregoing  discussion  lays  no"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He denies that Jesus was a social reformer of the modern type. He says Jesus dealt with social questions only so far as they were moral questions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2073,
+     "words": "Jesus  was  not  a  social  reformer  of  the  modern"
+    },
+    {
+     "line": 2080,
+     "words": "only  in  so  far  as  the  social  questions  are  moral  questions"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He says Christianity should help society evolve from its present individualism to 'a higher form of communism'. He calls the family, school and church communistic, and the State essentially so.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15749,
+     "words": "present  temporary  stage  of  individualism  to  a  higher  form  of"
+    },
+    {
+     "line": 15734,
+     "words": "stitutions  in  modem  life"
+    },
+    {
+     "line": 15742,
+     "words": "The  State,  too,  is  essentially  communistic"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he wrote and what the book argues",
+   "ref": "Introduction",
+   "lines": [
+    198,
+    372
+   ],
+   "anchor": {
+    "line": 296,
+    "words": "essential purpose of Christianity was to transform"
+   },
+   "speaker": "Walter Rauschenbusch",
+   "questions": [],
+   "establishes": "He sets out the social crisis, the Church's weight in it, the plan of the chapters, and his debt to the working people he served as pastor.",
+   "limit": "The author's own programme, stated before the evidence is given."
+  },
+  {
+   "id": "p2",
+   "label": "Jesus: religion that cannot be uncoupled from social life",
+   "ref": "Ch. II, pp. 47-49",
+   "lines": [
+    2073,
+    2138
+   ],
+   "anchor": {
+    "line": 2130,
+    "words": "Whoever uncouples the religious and the"
+   },
+   "speaker": "Walter Rauschenbusch",
+   "questions": [
+    "C1.S1"
+   ],
+   "establishes": "He says Jesus was no social reformer of the modern type; the heart of his life was knowing God as Father. That life with God must flow into all social relations and institutions.",
+   "limit": "An interpretation of Jesus by a 1907 advocate of social Christianity, not a neutral account."
+  },
+  {
+   "id": "p3",
+   "label": "Jesus on the danger of wealth, and Luke's sharper edge",
+   "ref": "Ch. II, pp. 74-82",
+   "lines": [
+    3083,
+    3402
+   ],
+   "anchor": {
+    "line": 3083,
+    "words": "Like all the greatest spiritual teachers"
+   },
+   "speaker": "Walter Rauschenbusch",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He argues that pursuing wealth endangers the soul and divides people, reads the rich young man's story that way, and defends Luke's sharper sayings on wealth as true to Jesus.",
+   "limit": "His own side of a critical dispute. He reports that many critics doubt Luke here and trace the sayings to a biased source."
+  },
+  {
+   "id": "p4",
+   "label": "The sharing at Jerusalem: generosity, not strict communism",
+   "ref": "Ch. III, pp. 120-123",
+   "lines": [
+    4829,
+    4957
+   ],
+   "anchor": {
+    "line": 4912,
+    "words": "it was always generosity, and not communism"
+   },
+   "speaker": "Walter Rauschenbusch",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "He holds that the Jerusalem sharing was voluntary common consumption with no common production, and that blaming later poverty on it alone is hasty.",
+   "limit": "A historian's reading of Acts, with Luke treated as an edifying writer at some distance from events."
+  },
+  {
+   "id": "p5",
+   "label": "Why the Church did not rebuild society: the question and two answers",
+   "ref": "Ch. IV, pp. 143-148",
+   "lines": [
+    5684,
+    5874
+   ],
+   "anchor": {
+    "line": 5783,
+    "words": "Why,  then,  has  it  not  reconstituted"
+   },
+   "speaker": "Walter Rauschenbusch",
+   "questions": [],
+   "establishes": "He traces the Church's rise to power, then asks why it did not remake society. Some say it was impossible, others that it was done. He grants Christianity's great good but still sees failure.",
+   "limit": "A sweeping summary that sets up his argument; his own explanation follows in the rest of the chapter."
+  },
+  {
+   "id": "p6",
+   "label": "Ascetic giving and private property",
+   "ref": "Ch. IV, pp. 167-169",
+   "lines": [
+    6597,
+    6690
+   ],
+   "anchor": {
+    "line": 6610,
+    "words": "ascetic distrust of property"
+   },
+   "speaker": "Walter Rauschenbusch",
+   "questions": [
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "He argues that giving under the ascetic ideal was amazingly generous, but aimed at disciplining the giver's soul and winning merit; almsgiving served as penance more than as a cure for poverty.",
+   "limit": "A broad, critical judgment on ascetic and monastic Christianity, naming the Church Fathers of the fourth and fifth centuries, by a writer with a reforming aim."
+  },
+  {
+   "id": "p7",
+   "label": "The pulpit and public questions",
+   "ref": "Ch. VII, pp. 357-363",
+   "lines": [
+    13641,
+    13880
+   ],
+   "anchor": {
+    "line": 13845,
+    "words": "A minister has no business"
+   },
+   "speaker": "Walter Rauschenbusch",
+   "questions": [
+    "C9.S6",
+    "C15.S5"
+   ],
+   "establishes": "He says ministers should teach on public morality with care and knowledge, will likely side with the poor in most issues, should not be a party's mouthpiece, and may rarely have to back one.",
+   "limit": "Counsel to Protestant ministers in the America of 1907; one writer's view."
+  },
+  {
+   "id": "p8",
+   "label": "Hope without Utopia",
+   "ref": "Ch. VII, pp. 420-422",
+   "lines": [
+    15990,
+    16070
+   ],
+   "anchor": {
+    "line": 15990,
+    "words": "In asking for faith"
+   },
+   "speaker": "Walter Rauschenbusch",
+   "questions": [],
+   "establishes": "He denies that any social order will be perfect, yet urges steady pursuit of the kingdom of God as worth every step.",
+   "limit": "A closing exhortation of hope, partly speculative about the century ahead."
+  }
+ ]
+}

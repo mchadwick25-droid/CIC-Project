@@ -1,0 +1,18 @@
+{"file":"kriebel_schwenkfelders-in-pennsylvania_1904.txt","sha256":"fd5a0c949a18aac5a3f3f3ba450abd82fe0a638874421a21a0d829fcc1d88d68","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":66061,"covered":0.948,"families":{"chapter":{"n":13,"missing":0,"resets":0,"quality":0.98,"clean":0.92,"median_words":5156,"ok":true}},"contents_lines":[[210,257],[342,480],[346,508],[2190,2371],[2274,2292],[3530,3562],[4586,4618],[5296,5357],[8359,8390],[8429,8506],[8650,8674]]},"sections":[
+["preface",1,"PREFACE.",107,245,632,1,"3867b997fb2d"],
+["contents",1,"Contents.",248,492,449,1,"abfeae0ee7a8"],
+["chapter1",1,"CHAPTER I.",495,1060,4454,0,"cc55761dae48"],
+["chapter2",1,"CHAPTER II. / The Schwenkfei^ders Before Their Migration to",1063,1424,2508,0,"bc18e866b35c"],
+["chapter3",1,"CHAPTER III.",1427,1756,2601,0,"34922de44b72"],
+["chapter4",1,"CHAPTER IV. / The Settlement in Pennsylvania.",1759,2624,5357,0,"70e6769488b5"],
+["chapter5",1,"CHAPTER V. / Efforts at Church Organization, 1734-1782.",2627,3365,4471,0,"05dbf125761c"],
+["chapter6",1,"CHAPTER VI. / The Adoption of the Constitution of 1782.",3368,3722,2534,0,"ee720d85613b"],
+["chapter7",1,"CHAPTER VII.",3725,4619,6716,0,"d07a291f43ff"],
+["chapter8",1,"CHAPTER VIII.",4622,5256,5056,0,"f87d72448390"],
+["chapter9",1,"CHAPTER IX.",5259,6186,5256,0,"72a44d42008c"],
+["chapter10",1,"CHAPTER X. / The Schwenkfelders as Citizens.",6189,6957,5897,0,"fb4d7926037e"],
+["chapter11",1,"CHAPTER XL / The Private Life of the Schwenkfelders.",6960,7777,5718,2,"70345afe55db"],
+["chapter12",1,"CHAPTER XII. / Bibliographical Notes.",7780,8678,5585,0,"2ac8e435127e"],
+["chapter13",1,"CHAPTER XIII.",8681,9573,6464,0,"0992eeda3457"],
+["index",1,"INDEX.",9576,10464,2217,1,"0617e1420ae8"]
+]}

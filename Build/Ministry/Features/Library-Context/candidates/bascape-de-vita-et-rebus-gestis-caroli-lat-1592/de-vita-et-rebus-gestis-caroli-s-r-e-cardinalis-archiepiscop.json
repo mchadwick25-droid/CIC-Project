@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "bascape-de-vita-et-rebus-gestis-caroli-lat-1592/de-vita-et-rebus-gestis-caroli-s-r-e-cardinalis-archiepiscop",
+ "file": "bascape_de-vita-et-rebus-gestis-caroli-lat_1592.txt",
+ "title": "Bascapè's Latin Life of Cardinal Charles Borromeo, Archbishop of Milan, in seven books (1592)",
+ "row_ids": [
+  "bascape_de-vita-et-rebus-gestis-caroli-lat_1592--de-vita-et-rebus-gestis-caroli-2",
+  "bascape_de-vita-et-rebus-gestis-caroli-lat_1592--de-vita-et-rebus-gestis-caroli"
+ ],
+ "work_lines": [
+  31,
+  17826
+ ],
+ "in_brief": "Carlo Bascapè, a religious superior who saw some of these events, wrote this admiring Latin Life and dedicated it to the Duke of Bavaria in 1592. It tells the archbishop's reforms, conflicts, plague care and death, then his habits. The held scan is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names the author as Carlo Bascapè (Carolus a Basilicapetri), superior general of the Clerics Regular of St Paul.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "CAROLO A BASIL ICAPETRI PRAEPOS. GENERAL."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Bascapè writes partly as a witness: as a deacon he followed Borromeo to the plague enclosure of St Gregory and saw its misery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6331,
+     "words": "Vidi equidcm"
+    },
+    {
+     "line": 6332,
+     "words": "mifcrrima , cum Carolum ad fancti Grcgorij"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bascapè's dedication is dated at Milan, 25 January 1592. A papal brief of 30 May 1592 then speaks of the work as about to be published.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "Mediolani. 2 5 .Ian."
+    },
+    {
+     "line": 17746,
+     "words": "quod opus nunc cum approbationc"
+    },
+    {
+     "line": 17810,
+     "words": "die xxx. Maij M. D. XCII."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The book is dedicated to Wilhelm, Count Palatine of the Rhine and Duke of Bavaria, whom Bascapè praises as a friend of Borromeo and of the Catholic faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "GVLIELMO COMITI"
+    },
+    {
+     "line": 72,
+     "words": "PALATINO RHENI, VTRIVSQVE"
+    },
+    {
+     "line": 110,
+     "words": "mutuavoluntatcobferuaftiplurimum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Bascapè says he had promised by letter to send the duke this Life, moved by the authority, or rather command, of very eminent men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "bui,quodnbiampliflimorum virorumau&"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes to praise a holy life so that readers, above all priests, may be stirred to imitate it, for God's glory and the good of the devout.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 445,
+     "words": "animiexcitcnturadimitationcm"
+    },
+    {
+     "line": 453,
+     "words": "qu« Dci iaccrdotibus in primis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A Latin Life in seven books. It tells the history from birth to death, then describes Borromeo's character and conduct separately, as the preface plans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 510,
+     "words": "fedpaulolatius, tumabcius"
+    },
+    {
+     "line": 12611,
+     "words": "VLTAfuntexCarolifadtis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Bascapè says he will blame no one insultingly, will excuse where he can, and leaves out some names, even in public matters, for their descendants' or families' sake.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 522,
+     "words": "tumeliofe improbcmj excufcm vero"
+    },
+    {
+     "line": 526,
+     "words": "rire,quorum poftcris,familixuc hoc forc gratius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The damaged preface appears to say that he drew very many things from the archives of the Milan church. The sentence is too garbled to read in full.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 488,
+     "words": "Mcdiolancnfis tabulatiis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The book carries an approval by Michael Eiselin, a Jesuit and dean of theology at Ingolstadt, who commends it above all to bishops as a mirror of virtues.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 412,
+     "words": "cgo A /1 c h a e l"
+    },
+    {
+     "line": 415,
+     "words": "ina/ma AcadcmU Jngo/ftadiana."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Clement VIII's brief forbids printing the Life in Latin or Italian without Bascapè's leave for seven years, and says Bascapè himself intends an Italian version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17750,
+     "words": "timeat, nein Italicam linguam opus corrupte"
+    },
+    {
+     "line": 17762,
+     "words": "xcdis,etiam ex parte tantum, latina , vel I talica lingua"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan text of the 1592 print. Long s reads as f, words run together and margin notes intrude, so any quotation needs checking against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND WITNESS, not yet quotable."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the 1592 print from the press of David Sartorius. The place of printing is not legible on the scanned title page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "David Sartorius' press; the place of printing is not legible"
+    },
+    {
+     "line": 60,
+     "words": "DAVIDIS SARTORII"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "He was also at the deathbed. He says that he and others at Borromeo's side closed the dead man's eyes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12316,
+     "words": "clauIimus,quoniamcramus a latcrc"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, dedication, approval and papal brief, lines 31-135, 400-420 and 17720-17826, for the place of printing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The author's preface: aim, sources and what he leaves out",
+   "ref": "Book I, preface",
+   "lines": [
+    431,
+    545
+   ],
+   "anchor": {
+    "line": 519,
+    "words": "pctcnda fit. deinde cum a veritate"
+   },
+   "speaker": "Bascapè in his own voice",
+   "questions": [],
+   "establishes": "He states his aim of moving readers to imitation, his intention to tell the truth, his reticence about names, and his plan for the work.",
+   "limit": "An author's own promises about his method, not proof that he kept them. The middle of the preface is badly damaged in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Reforming a church: why a bishop meets resistance",
+   "ref": "Book II, opening chapters",
+   "lines": [
+    2090,
+    2345
+   ],
+   "anchor": {
+    "line": 2099,
+    "words": "fcmpcr impcdire"
+   },
+   "speaker": "Bascapè narrating; a letter of Borromeo is reported",
+   "questions": [],
+   "establishes": "Bascapè sets out quarrels with magistrates over the bishop's jurisdiction and armed officers, clergy appeals, and resistance to enclosing nuns; critics called Borromeo too severe.",
+   "limit": "A partisan of Borromeo tells both sides' quarrel. Here the magistrates' and critics' case comes only through him."
+  },
+  {
+   "id": "p3",
+   "label": "The shot fired at Borromeo during evening prayer",
+   "ref": "Book II, on the Humiliati",
+   "lines": [
+    3604,
+    3724
+   ],
+   "anchor": {
+    "line": 3692,
+    "words": "dimidia circiterhora poft noftisinitium"
+   },
+   "speaker": "Bascapè narrating",
+   "questions": [],
+   "establishes": "Members of the Humiliati, angry at reform, plot against Borromeo; one, Farina, fires on him at evening prayer in October 1569. Bascapè reports only a slight mark.",
+   "limit": "Told by a devoted biographer. The account's sense of God's protection is his; the scan is rough on names and figures."
+  },
+  {
+   "id": "p4",
+   "label": "Plague in Milan and care for the people cut off",
+   "ref": "Book IV, opening",
+   "lines": [
+    6193,
+    6380
+   ],
+   "anchor": {
+    "line": 6331,
+    "words": "Vidi equidcm"
+   },
+   "speaker": "Bascapè narrating, partly as an eyewitness",
+   "questions": [
+    "C12.S4",
+    "C10.S4"
+   ],
+   "establishes": "Plague reaches Milan in 1576; the sick are shut in the St Gregory enclosure without food or sacraments; Borromeo visits, sends goods, begs alms and seeks priests.",
+   "limit": "Admiring account of one city's epidemic. It shows what Borromeo is said to have done, not the whole civic response."
+  },
+  {
+   "id": "p5",
+   "label": "Carnival shows, games and dances, and what Borromeo put in their place",
+   "ref": "Book II, ch. 14",
+   "lines": [
+    4304,
+    4364
+   ],
+   "anchor": {
+    "line": 4308,
+    "words": "ludis,choreis,commcflationibus"
+   },
+   "speaker": "Bascapè narrating",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Bascapè deplores public shows, games, dances and feasting before Lent. In 1571, with a Turkish war threatening, Borromeo set long services, processions and a general communion against them, and drew a very large crowd.",
+   "limit": "A critic's picture of the festivities, by Borromeo's admirer. The crowd's size and motives are his report of one year in Milan."
+  },
+  {
+   "id": "p6",
+   "label": "How Borromeo came to preach, and what he preached from",
+   "ref": "Book VII, chapter 24",
+   "lines": [
+    14999,
+    15150
+   ],
+   "anchor": {
+    "line": 14999,
+    "words": "Concionandi munus, quod prxcipuumEpifcopief-"
+   },
+   "speaker": "Bascapè, adding his own experience of hearing him",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Borromeo overcame difficulty in speaking, preached each feast day, drew on Scripture, especially the prophets, and on Luis of Granada, and urged other bishops to preach.",
+   "limit": "A friendly witness's description of one archbishop. It does not show how ordinary parish priests preached."
+  },
+  {
+   "id": "p7",
+   "label": "Training clergy and choosing men for church posts",
+   "ref": "Book VII, chapters on colleges, clergy studies and benefices",
+   "lines": [
+    15752,
+    16065
+   ],
+   "anchor": {
+    "line": 15889,
+    "words": "chos ad audicndum conuenirc"
+   },
+   "speaker": "Bascapè narrating",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He describes colleges for clerics, with ages and fees, monthly clergy meetings, and how Borromeo gave church posts: by merit, without favour or canvassing, and one to each man unless need required otherwise.",
+   "limit": "One archbishop's practice, praised by his biographer. The passage gives no independent measure of the results."
+  },
+  {
+   "id": "p8",
+   "label": "Burial, public mourning and early veneration",
+   "ref": "Book VI, chapter 9",
+   "lines": [
+    12320,
+    12576
+   ],
+   "anchor": {
+    "line": 12563,
+    "words": "anguftiis implorant : muiti votafaciunt"
+   },
+   "speaker": "Bascapè narrating",
+   "questions": [
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "Crowds came to the body and funeral; afterwards people kept his picture, visited the tomb, sought his help and made vows; some critics attacked him after death.",
+   "limit": "Reports of devotion and of benefits received are Bascapè's, written some years after the death; they record belief, not proof."
+  }
+ ]
+}

@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf113-chrysostom-homilies-galatians-philemon/homilies-on-ephesians",
+ "file": "npnf113_chrysostom-homilies-galatians-philemon.xml",
+ "title": "John Chrysostom's homilies on Ephesians",
+ "row_ids": [
+  "npnf113_chrysostom-homilies-galatians-philemon--homilies-on-ephesians"
+ ],
+ "work_lines": [
+  5994,
+  18704
+ ],
+ "in_brief": "John Chrysostom preaches through Ephesians in twenty-four homilies, turning from the text to moral appeals, including one on a live church split. The volume's preface argues for Antioch before 392, though it reports that some placed them in Constantinople.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives these homilies as John Chrysostom's, under the title he later held, archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6000,
+     "words": "Homilies of St."
+    },
+    {
+     "line": 6003,
+     "words": "archbishop of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The series is an opening Argument and twenty-four homilies on the letter, expounding it in order and then turning to moral exhortation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6017,
+     "words": "The Argument."
+    },
+    {
+     "line": 18079,
+     "words": "Ephesians vi. 14–17"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The volume's preface argues they were preached at Antioch: Antioch's saints, nearby mountain monasteries and a church division fit that city.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 677,
+     "words": "Yet there are strong reasons for"
+    },
+    {
+     "line": 684,
+     "words": "A schism too is alluded"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The preface also reports that some critics placed them in the Constantinople episcopate, and grants that a passage in Homily XI fits his troubles there.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 671,
+     "words": "The Homilies on the Epistle to"
+    },
+    {
+     "line": 675,
+     "words": "There is a passage too in Homily XI."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The preface dates them before 392, when Evagrius, last bishop of one side in the schism, died. A note on Homily XI ends the schism then, though his party continued twenty years longer.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 700,
+     "words": "Since Evagrius, the last Bishop"
+    },
+    {
+     "line": 12061,
+     "words": "terminated A.D. 392, on the death of Evagrius"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "In Homily XI the preacher offers to retire from his office if hearers suspect him, and speaks of being lawfully made and consecrated. This wording bears on where he was preaching.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12197,
+     "words": "If then thou hast these suspicions concerning me"
+    },
+    {
+     "line": 12199,
+     "words": "But if I have been lawfully made"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He preaches to a congregation that includes women, and says his warnings on division are meant for the governed as well as the governors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12014,
+     "words": "These remarks I am addressing not to the governors"
+    },
+    {
+     "line": 12132,
+     "words": "Speak, ye women, that are"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Homily XI answers a live split: some people are angry with the preacher and are leaving for another body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12159,
+     "words": "I would that every one of those who with"
+    },
+    {
+     "line": 12194,
+     "words": "are present, but of those who are deserting from us"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He presents Paul as writing from Rome, a prisoner, and entrusting his deepest teaching to Ephesians already well instructed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6048,
+     "words": "great pains and trouble in writing"
+    },
+    {
+     "line": 6058,
+     "words": "He wrote the Epistle from Rome,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Of the drawing away from the church he says that this is generally a failing of women. This is his generalisation, not evidence about who left.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12132,
+     "words": "Speak, ye women, that are"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The English of the Ephesians homilies is by William John Copeland in the Oxford series, revised with added notes by Gross Alexander.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 643,
+     "words": "The Oxford Translations Revised,"
+    },
+    {
+     "line": 706,
+     "words": "with the latter, by the Rev. William John Copeland"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Bracketed notes signed G.A. are the American reviser's; some dispute Chrysostom's exegesis. They are not part of the sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6290,
+     "words": "Semi-Pelagian or"
+    },
+    {
+     "line": 6292,
+     "words": "Chrysostom’s exposition of this passage"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The notes quote the Greek wording behind the sermons, so this English is a translation from Greek.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12055,
+     "words": "χειροτονίας. At this time there were two"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the volume preface, lines 655-709, and the title pages, lines 620-650, for how the sermons were taken down and passed on"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Coming to communion, and how often",
+   "ref": "Homily III on Ephesians, moral",
+   "lines": [
+    7561,
+    7703
+   ],
+   "anchor": {
+    "line": 7561,
+    "words": "I observe many partaking of"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "He faults those who commune only by the season or not at all while present, asks for a clean soul instead, and describes who is sent out before the offering.",
+   "limit": "A preacher's rebuke of habits he says he sees, not proof of how every church acted. The American editor thinks the deacon's call is corrupt in the text."
+  },
+  {
+   "id": "p2",
+   "label": "Division in the church and his own office",
+   "ref": "Homily XI on Ephesians 4:4-16, moral",
+   "lines": [
+    11999,
+    12220
+   ],
+   "anchor": {
+    "line": 12007,
+    "words": "Nothing will so avail to divide the Church"
+   },
+   "speaker": "Chrysostom, also voicing what hearers and Greeks say",
+   "questions": [
+    "C6.S1",
+    "C6.S8",
+    "C14.S7"
+   ],
+   "establishes": "He calls love of power the great divider, holds schism no less evil than heresy, says teachers advise rather than lord it, and offers to retire for unity.",
+   "limit": "One preacher in a quarrel in which he is a party; the other side is heard only through him. Where it was preached is disputed."
+  },
+  {
+   "id": "p3",
+   "label": "Wives, submit; husbands, love",
+   "ref": "Homily XX on Ephesians 5:22-25",
+   "lines": [
+    15785,
+    15858
+   ],
+   "anchor": {
+    "line": 15833,
+    "words": "Wouldest thou have thy wife obedient"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S2",
+    "C8.S4"
+   ],
+   "establishes": "He gives the husband authority and the wife submission, and tells the husband to love to the point of death and never bind his wife by fear.",
+   "limit": "His teaching to hearers on an ideal marriage, not evidence of how marriages went."
+  },
+  {
+   "id": "p4",
+   "label": "No blows, and the wife as learner",
+   "ref": "Homily XX on Ephesians 5:22-33",
+   "lines": [
+    16393,
+    16443
+   ],
+   "anchor": {
+    "line": 16409,
+    "words": "Neither, however, let the"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S2",
+    "C8.S4",
+    "C8.S8"
+   ],
+   "establishes": "He tells the husband never to lift his hand or insult his wife, while calling her less perfect and lacking wisdom, to be taught and directed.",
+   "limit": "The ban on violence and the low view of the wife stand together here; quoting one alone would mislead."
+  },
+  {
+   "id": "p5",
+   "label": "Bringing up children",
+   "ref": "Homily XXI on Ephesians 6:1-4",
+   "lines": [
+    16834,
+    16875
+   ],
+   "anchor": {
+    "line": 16838,
+    "words": "If from the very first he is taught"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He urges parents to put Scripture and character before worldly learning and riches, and says children heading into the world need this even more than monks.",
+   "limit": "A preacher's counsel, speaking chiefly of sons."
+  },
+  {
+   "id": "p6",
+   "label": "Slaves told to obey",
+   "ref": "Homily XXII on Ephesians 6:5-8",
+   "lines": [
+    17096,
+    17202
+   ],
+   "anchor": {
+    "line": 17102,
+    "words": "Slavery is nothing but a"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He calls the slave a brother and slavery only a name and temporary, yet tells slaves to obey with fear and good will for Christ's sake.",
+   "limit": "A preacher's exposition of Paul's words to slaves; it does not record how slaves heard it."
+  },
+  {
+   "id": "p7",
+   "label": "Masters, and where slavery came from",
+   "ref": "Homily XXII on Ephesians 6:9",
+   "lines": [
+    17218,
+    17312
+   ],
+   "anchor": {
+    "line": 17276,
+    "words": "Slavery is the fruit of covetousness"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He tells masters not to threaten, says God judges wrongs to a servant without distinction, and traces slavery to sin, covetousness and war.",
+   "limit": "His account of slavery's origin; in these lines he asks masters for kindness and for their slaves' instruction."
+  },
+  {
+   "id": "p8",
+   "label": "The devil's wiles",
+   "ref": "Homily XXII on Ephesians 6:10-13",
+   "lines": [
+    17356,
+    17455
+   ],
+   "anchor": {
+    "line": 17368,
+    "words": "The Devil never proposes to us sins in"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "He describes the devil as an enemy who deceives by disguising sins, stresses that this enemy can be overcome, and reads \"world\" as wicked practices.",
+   "limit": "Exhortation on the armour passage; it is not a full account of his teaching on demons."
+  }
+ ]
+}

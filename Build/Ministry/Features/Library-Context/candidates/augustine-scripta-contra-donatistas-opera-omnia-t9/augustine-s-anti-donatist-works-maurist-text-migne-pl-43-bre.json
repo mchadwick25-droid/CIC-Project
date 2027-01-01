@@ -1,0 +1,494 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-scripta-contra-donatistas-opera-omnia-t9/augustine-s-anti-donatist-works-maurist-text-migne-pl-43-bre",
+ "file": "augustine_scripta-contra-donatistas-opera-omnia-t9-lat_migne-pl43.txt",
+ "title": "Five works of Augustine against the Donatists, from the Carthage conference to Gaudentius (Maurist Latin text, Migne PL 43)",
+ "row_ids": [
+  "augustine_scripta-contra-donatistas-opera-omnia-t9-lat_migne-pl43--augustine-s-anti-donatist-works-maurist-text-migne-pl-43"
+ ],
+ "work_lines": [
+  40427,
+  49610
+ ],
+ "in_brief": "Five Latin works by Augustine against the Donatists: a summary of the Carthage conference of 411, a book to Donatists, a sermon and a recorded meeting at Caesarea, and a reply to Gaudentius. All come from the Catholic side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These five works are Augustine's. The volume titles them under his name, and in a reprinted retrospect he says he wrote the summary of the conference.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40454,
+     "words": "S. AURELII AUGUSTINI"
+    },
+    {
+     "line": 40437,
+     "words": "breviter commemoravi qure gesta sint"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The five are a summary of a conference, a book addressed to Donatists, a sermon, a record of a meeting with a Donatist bishop, and a two-book refutation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "Breviculus Collationis cum Donatislis. 613"
+    },
+    {
+     "line": 185,
+     "words": "Sermo ad Cssareensls Ecclesiae plebem Emerito praesente habitus. 689"
+    },
+    {
+     "line": 189,
+     "words": "Contra Gaudentium Douatistarum episcopum libri II. 707"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Augustine says he summarised the Carthage conference because its very long acts tire readers. Numbers in his summary let them find each point in the acts.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40440,
+     "words": "quoniam fatigant illa nimia prolixitate lectorem"
+    },
+    {
+     "line": 40439,
+     "words": "consuitis numeris, quos rebus singulis annotavi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Augustine says he wrote a book to the Donatists after the conference, so that their bishops would lead them no further astray. The editors' summary specifies Donatist laity.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42959,
+     "words": "ne ab eis seducerentur ulterius"
+    },
+    {
+     "line": 42987,
+     "words": "Ipsos Donat ianx |>ariis laicos monet"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Maurist notes date the summary to late 411 and Against Gaudentius to about 420. For the later book, one scanned note reads 413; another allows that Augustine mentions it in 412.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 40519,
+     "words": "scriptus sub finem anni 41 h"
+    },
+    {
+     "line": 43043,
+     "words": "Scriptus anuo 413."
+    },
+    {
+     "line": 42968,
+     "words": "anno 412 scribens ait"
+    },
+    {
+     "line": 46634,
+     "words": "circiter annum Christi -420"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The meeting record dates itself 20 September, in the consulship of Honorius (twelfth time) and Theodosius (eighth). The Maurist footnote gives the year as 416; Petschenig's later edition gives 418.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 46037,
+     "words": "Honorio duodecimum , et Theodosio octavum consulibus"
+    },
+    {
+     "line": 46038,
+     "words": "duodecimo calendas oclobris"
+    },
+    {
+     "line": 46065,
+     "words": "Christi anno 416."
+    },
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 60750,
+     "words": "Anno  418  a.  d.  XII  Kal.  Octobres  Emeritus"
+    },
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 60812,
+     "words": "Consnles  a.  418  erant"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "The sermon and the meeting took place in church at Caesarea with Emeritus, the Donatist bishop, present. At the meeting Augustine says Emeritus had arrived two days earlier.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46039,
+     "words": "Casare® in ecclesia Majori"
+    },
+    {
+     "line": 46054,
+     "words": "die nudiustertiana frater noster Emeritus"
+    },
+    {
+     "line": 45535,
+     "words": "Mox ut ingressus est istam ecclesiam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "All five come from the Catholic side. Augustine, a party to the dispute, chooses which Donatist words to summarise or quote. In the meeting record a notary takes down a few words from Emeritus.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 46046,
+     "words": "Augustinus episcopus Ecclesi® catholica! dixit"
+    },
+    {
+     "line": 46670,
+     "words": "scripta ejus opitulante Domino"
+    },
+    {
+     "line": 46180,
+     "words": "dixit notario qui exci"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "Book I of Against Gaudentius quotes his letters to Dulcitius piece by piece, with a reply after each piece. Book II answers the response Gaudentius then sent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46672,
+     "words": "Nam prius verba ejus ponam, deinde nostra subjungant"
+    },
+    {
+     "line": 48896,
+     "words": "Accepi, Gaudenti , respon"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Augustine says Gaudentius, Donatist bishop of Thamugadi, threatened to burn himself in his church with followers, and answered the tribune Dulcitius, charged with enforcing the unity laws, in two letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46661,
+     "words": "quibusdam sibi adjunctis perditis incendere"
+    },
+    {
+     "line": 46666,
+     "words": "duas rescripsit epistolas"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The Maurists say they lacked manuscripts for the summary. The sermon, meeting record and Against Gaudentius were missing from French manuscripts; they corrected these from older printed editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40513,
+     "words": "destituentibus nos hic codicibus"
+    },
+    {
+     "line": 45578,
+     "words": "nuseriptia desideraaltir, sed hic rursum antiquarum editionum collatione emendantur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the Latin of the Maurist edition as reprinted by Migne in Patrologia Latina volume 43. The held file is an uncorrected scan, where columns and notes can run together.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Series Latina, Vol. 43"
+    },
+    {
+     "line": 8,
+     "words": "scan notices, library stamps and OCR errors remain as scanned"
+    },
+    {
+     "line": 9,
+     "words": "two-column page can interleave columns and notes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 40468,
+     "words": "Cum Catholici episcopi et partis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "A later critical edition, Petschenig's, is also held and contains all five works. It titles the book to the Donatists Against the Party of Donatus after the Proceedings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 13,
+     "words": "Breviculus collationis cum Donatistis, Contra"
+    },
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 66508,
+     "words": "CONTRA  PARTEM  DONATI"
+    },
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 15,
+     "words": "ecclesiae plebem, Gesta cum Emerito, Contra"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The conference verdict was itself disputed. Augustine reports, and rejects, Donatist charges that the judge was bribed and that they lost to power, not truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42999,
+     "words": "mio fuisse corruptum"
+    },
+    {
+     "line": 46136,
+     "words": "nos Cognitoris emisse sententiam"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Petschenig knew one manuscript of the sermon and meeting record, thirteenth-century, and one of Against Gaudentius, twelfth-century. The latter lacks a large part of Book I, from chapter 20 to chapter 36.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 60764,
+     "words": "unus,  quem  ipse  indagaui,  Gratianopolitanus  152"
+    },
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 60831,
+     "words": "Huius  operis  unus  superest  codex"
+    },
+    {
+     "file": "augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt",
+     "line": 60836,
+     "words": "pars  libri  primi  a  cap.  20"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Wheat and tares: a church with good and bad in it",
+   "ref": "Summary of the conference, third day, chs. 9-10",
+   "lines": [
+    41648,
+    41920
+   ],
+   "anchor": {
+    "line": 41703,
+    "words": "maius in Ecclesia nunc sic esse permixtos"
+   },
+   "speaker": "Augustine, summarising the Catholic and Donatist exchange",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Catholics argue the church now holds bad members, to be disciplined yet often borne for peace, and will be pure only later. Donatists reply that the world in the parable is not the church.",
+   "limit": "A Catholic participant's compression of a heated debate; he chooses what to report from each side. The scan is rough."
+  },
+  {
+   "id": "p2",
+   "label": "Appeal to Donatists to stop following their bishops",
+   "ref": "To the Donatists after the Conference, chs. 1-2",
+   "lines": [
+    42987,
+    43096
+   ],
+   "anchor": {
+    "line": 42994,
+    "words": "seducimini ab episcopis vestris"
+   },
+   "speaker": "Augustine, addressing Donatists",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He says their bishops were answered at Carthage, dismisses the charge that the judge was bribed, and argues from Scripture that the church was to spread from Jerusalem to all nations.",
+   "limit": "A victor's appeal written to win over the other side. It reports Donatist claims in order to answer them."
+  },
+  {
+   "id": "p3",
+   "label": "Who persecutes whom, and why suffering alone proves nothing",
+   "ref": "To the Donatists after the Conference, ch. 17",
+   "lines": [
+    43865,
+    43965
+   ],
+   "anchor": {
+    "line": 43888,
+    "words": "ut sine effusione sanguinis"
+   },
+   "speaker": "Augustine, addressing Donatists",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He says Catholics do to Donatists what they boast Donatus did to Caecilian. He approves mild legal penalties without bloodshed, lists violence by Donatist clergy and Circumcellions, and says suffering alone does not show righteousness.",
+   "limit": "One bishop's defence of imperial laws against his opponents. The violence he lists is his side's account."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism received in schism is kept, not repeated",
+   "ref": "Sermon to the people of Caesarea, sects. 2-3",
+   "lines": [
+    45604,
+    45720
+   ],
+   "anchor": {
+    "line": 45617,
+    "words": "Non ergo sic illos suscipimus"
+   },
+   "speaker": "Augustine, preaching with Emeritus present",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Those returning are received as changed, not as they were. Their baptism and faith are Christ's and are kept, like a soldier's mark that belongs to the emperor. Without love they do not profit.",
+   "limit": "A sermon argument, preached to win a Donatist bishop and to explain how Donatists were received. It states the Catholic position only."
+  },
+  {
+   "id": "p5",
+   "label": "No salvation outside, and pursuing Emeritus as care",
+   "ref": "Sermon to the people of Caesarea, sects. 6-8",
+   "lines": [
+    45848,
+    45972
+   ],
+   "anchor": {
+    "line": 45858,
+    "words": "Extra Ecclesiam catholicam totum poiest"
+   },
+   "speaker": "Augustine, preaching with Emeritus present",
+   "questions": [
+    "C6.S4",
+    "C9.S5"
+   ],
+   "establishes": "He says outside the Catholic church one may have sacraments and faith but not salvation, turns the story of Caecilian against Donatist complaints of persecution, and calls such pursuit of Emeritus a glorious persecution.",
+   "limit": "Preached to the church at Caesarea about a man who was there. It is persuasion, not a statement of what Donatists accepted."
+  },
+  {
+   "id": "p6",
+   "label": "Emeritus is pressed to speak and then stays silent",
+   "ref": "The meeting with Emeritus, sects. 3-4",
+   "lines": [
+    46151,
+    46214
+   ],
+   "anchor": {
+    "line": 46177,
+    "words": "Ut boc dicerem , quod requiris."
+   },
+   "speaker": "Augustine and Emeritus, as recorded",
+   "questions": [],
+   "establishes": "Emeritus says the conference acts show whether he was beaten by truth or by power, then stays silent. Augustine asks for the acts to be read yearly and introduces the Catholic bishops' pre-conference letter.",
+   "limit": "A record made at a Catholic gathering in a Catholic church. Augustine, his opponent, gives his own reading of the silence."
+  },
+  {
+   "id": "p7",
+   "label": "Can people be compelled toward truth?",
+   "ref": "Against Gaudentius, Book I, ch. 25",
+   "lines": [
+    47667,
+    47710
+   ],
+   "anchor": {
+    "line": 47668,
+    "words": "invitos ad veritatem non esse cogendos"
+   },
+   "speaker": "Augustine, answering Gaudentius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He answers that compulsion can make people willing, citing the Ninevites under their king and the parable's command to compel guests to come in, whose roads he reads as heresies and hedges as schisms.",
+   "limit": "Augustine's reading of these texts in one dispute, in defence of pressure by rulers on Donatists."
+  },
+  {
+   "id": "p8",
+   "label": "Self-chosen death is not martyrdom",
+   "ref": "Against Gaudentius, Book I, chs. 26-29",
+   "lines": [
+    47710,
+    47912
+   ],
+   "anchor": {
+    "line": 47721,
+    "words": "Ista circumcellionum est insania, non martyrum gloria"
+   },
+   "speaker": "Augustine, quoting Gaudentius and answering him",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Gaudentius's words claim the sufferings of Christ's servants and martyrs for his side. Augustine replies that killing oneself by cliff, water or fire is not martyrdom, and describes the Circumcellions.",
+   "limit": "A hostile description of the opposing movement. Gaudentius's letter is read here in the pieces Augustine sets out before each reply."
+  }
+ ]
+}

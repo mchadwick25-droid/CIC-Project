@@ -1,0 +1,473 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-julii-tomus-3-lat-grc-palme1868/leontius-life-of-stephen-the-sabaite-latin-of-boschius-acta",
+ "file": "acta-sanctorum_julii-tomus-3-lat-grc_palme1868.txt",
+ "title": "Leontius, Life of Stephen the Sabaite (Latin of Boschius, Acta Sanctorum)",
+ "row_ids": [
+  "acta-sanctorum_julii-tomus-3-lat-grc_palme1868--leontius-life-of-stephen-the-sabaite-latin"
+ ],
+ "work_lines": [
+  105583,
+  119719
+ ],
+ "in_brief": "Leontius, a disciple from Damascus, tells the life of Stephen, a solitary of the Great Laura of Saint Sabas in Palestine: prayer, miracles, counsel and death. The beginning is lost. Peter vanden Bosch made this Latin version from a Greek manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Life is by Leontius, a disciple of Stephen. He says he left Damascus for Jerusalem and entered the Great Laura of Saint Sabas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105585,
+     "words": "AUCTORE LEONTIO SANCTI DISCIPULO."
+    },
+    {
+     "line": 114009,
+     "words": "Relicta civitate patria, felicissima Damasco"
+    },
+    {
+     "line": 114011,
+     "words": "in Maximam sancti Patris nostri Sabm Lauram"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "Leontius says he first wrote what he gathered from trustworthy men, then what he saw and heard himself in the last four years of Stephen's life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113888,
+     "words": "Et haec quidem omnia, sicut a viris fide dignis"
+    },
+    {
+     "line": 113891,
+     "words": "vidi, et hisce auribus audivi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A disciple's life of a holy monk: chapters of miracles, foreknowledge, teaching and death, told to commend Stephen; it ends by asking Stephen to pray for the writer and his fellows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110960,
+     "words": "Varia S. Stephani miracula."
+    },
+    {
+     "line": 117890,
+     "words": "Sanctus Stephanus, in cujus gratiam hsec scribo"
+    },
+    {
+     "line": 119687,
+     "words": "inveniamur, Deum tuum interpellare"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Leontius speaks to hearers or readers as a group, saying what he is about to tell them and hoping it will profit those who read it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110964,
+     "words": "ea retulit mihi, quae jam vobis"
+    },
+    {
+     "line": 110969,
+     "words": "in eorum utilitatem, quibus haec legere contigerit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Bollandist editor places the writing after the Sabaite monks were killed, which he dates 796, and after Patriarch Elias died: about the early ninth century, exact year unknown.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 105354,
+     "words": "Quo determinate anno scripserit, nescitur"
+    },
+    {
+     "line": 105394,
+     "words": "Leontium scripsisse quidem post martyrium Sabaitarum"
+    },
+    {
+     "line": 105400,
+     "words": "quod contigerit sub initium"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The beginning is lost. The Life was copied in 1662 from a Paris manuscript of Chancellor Seguier, which the editor calls more than six hundred years old.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105583,
+     "words": "VITA ACEPHALA"
+    },
+    {
+     "line": 105164,
+     "words": "descripsimus anno mdclxii ex probatissimo annorum plus quam sexcentorum codice"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The editor says the lost part covered Stephen's birth, childhood, entry into the Laura and early offices; what survives starts around his withdrawal into solitude.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105201,
+     "words": "tradidit Auctor de Sancti natalibus"
+    },
+    {
+     "line": 105229,
+     "words": "Jam vero nostrum fragmentum incipit a deliberatione Sancti"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The Life was copied from a Greek manuscript and is printed here with a Latin translation. In this scan the Greek is badly read and cannot be used; the Latin is readable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105589,
+     "words": "Ex veteri Ms. Grceco Petri Seguierii"
+    },
+    {
+     "line": 8,
+     "words": "the Greek is read as Latin letters and cannot be used"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Peter vanden Bosch (Boschius) made the Latin from the Greek for the Acta Sanctorum, with notes by Papebroch and others; this is Palmé's 1867-1868 reprint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105551,
+     "words": "Vitam e Grxca Latinam fecit"
+    },
+    {
+     "line": 105546,
+     "words": "Annotata ad hanc Vitam nobis reliquit Papebrochius"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1867 and 1868"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The Life says Stephen came to the Great Laura aged ten with his paternal uncle. The editor identifies that uncle as John of Damascus, though the name is not given at this point.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 119192,
+     "words": "decennis vero ad Maximam Lauram nostram cum patruo suo accessit"
+    },
+    {
+     "line": 104646,
+     "words": "Fuit itaque S. Stephanus S. Joannis Damasceni fratris filius"
+    },
+    {
+     "line": 104686,
+     "words": "Laudatus Leontius nomen patrui supra non adjungit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Leontius says Stephen's disciple Theoctistus was among the Laura fathers killed by barbarians, whose history a father Stephen wrote.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118800,
+     "words": "est enim e numero Patrum in maxima sancti Patris nostri Sabae Laura"
+    },
+    {
+     "line": 118803,
+     "words": "pater Stephanus, Laurae nostrae decus ingens"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The Life dates Stephen's burial to 2 April, year of the world 6286, and then sums up his life as sixty-nine years. The editor converts the year to 794.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 119179,
+     "words": "Sepultus vero est Aprilis mensis secunda die"
+    },
+    {
+     "line": 119190,
+     "words": "vixit enim solidas annorum sexaginta novem"
+    },
+    {
+     "line": 104918,
+     "words": "si annos octo adjunxeris, habebis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor rates Leontius highly trustworthy because he names people, places and times. That is the editor's judgement of a disciple writing in praise of his master.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 105340,
+     "words": "plenissimam ipsum fidem mereri"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor holds this Leontius to be a different man from Leontius, abbot of a Saint Sabas monastery in Rome, who wrote a Life of Gregory of Agrigentum.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 105440,
+     "words": "scr iptoris identitatem prima saltem fronte"
+    },
+    {
+     "line": 105533,
+     "words": "Leontii presbyteri et Idegumeni monasterii S. Sabas Romanas urbis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor distinguishes this Stephen from another Sabaite Stephen, a poet, who outlived him and seems to be the author of the Acts of the monks killed at Saint Sabas.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 104562,
+     "words": "Poetae cognomentum, quod ipsi"
+    },
+    {
+     "line": 104565,
+     "words": "nostri protractam, cum videatur idem esse"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Leontius says the physician Thomas, then a deacon, has now taken up the government of the see of Jerusalem, so he is writing in that patriarch's time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115453,
+     "words": "Erat tum diaconus, qui modo"
+    },
+    {
+     "line": 108889,
+     "words": "Hierosolymitanae Ecclesim throno"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the editor's commentary, lines 105150-105580; the openings of chapters X and XIV, lines 113875-113900 and 117866-117900; the epilogue, lines 119477-119712"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Stephen asks God to hold back his gifts",
+   "ref": "ch. I, nn. 9-11",
+   "lines": [
+    105990,
+    106133
+   ],
+   "anchor": {
+    "line": 106106,
+    "words": "sed cohibe fluctus gratiae super hominem tuae"
+   },
+   "speaker": "Leontius narrating, with Stephen's prayer",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Offering the Eucharist, the new priest sees himself and the chapel filled with light, is afraid, and prays to receive such gifts only as needed, chiefly at the offering.",
+   "limit": "A disciple's account of his master's inner experience, told as a saint's life; it shows how such experience was described and guarded, not how common it was."
+  },
+  {
+   "id": "p2",
+   "label": "Should a monk go to Persia for the patriarch?",
+   "ref": "ch. II, nn. 19-23",
+   "lines": [
+    106763,
+    107076
+   ],
+   "anchor": {
+    "line": 106801,
+    "words": "et hic in solitudine, et monasteriis nostris nos contineamus"
+   },
+   "speaker": "Stephen and the monk Christophorus, as Leontius tells it",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "With Patriarch Elias imprisoned in Persia on an Arab commander's order, Stephen urges prayer and fasting rather than petitioning hostile rulers; Christophorus goes, and dies there.",
+   "limit": "Told so that Stephen's foretelling comes true. It is one monk's counsel in one case, not a general teaching on dealing with Muslim rulers."
+  },
+  {
+   "id": "p3",
+   "label": "A man who schemes to become patriarch",
+   "ref": "ch. V, nn. 44-49",
+   "lines": [
+    108861,
+    109240
+   ],
+   "anchor": {
+    "line": 108887,
+    "words": "ut pulso per me"
+   },
+   "speaker": "Leontius narrating, with Theodore and Stephen speaking",
+   "questions": [
+    "C6.S8",
+    "C6.S1"
+   ],
+   "establishes": "Theodore wants Elias's throne; Stephen rebukes the ambition yet foretells a short success. Theodore wins over the Arab official with gifts, drives Elias out, then falls.",
+   "limit": "A hostile portrait of a rival, told as prophecy fulfilled. It shows how this circle judged ambition for office; it is not an even account of the dispute."
+  },
+  {
+   "id": "p4",
+   "label": "A healing that leads a Muslim to Christ",
+   "ref": "ch. IX, nn. 99-102",
+   "lines": [
+    112767,
+    113046
+   ],
+   "anchor": {
+    "line": 112934,
+    "words": "Dehinc porro Christianus sum"
+   },
+   "speaker": "An Egyptian's story, passed on to Leontius by an Alexandrian monk-priest",
+   "questions": [
+    "C11.S4",
+    "C2.S6"
+   ],
+   "establishes": "The sick narrator is healed as Stephen offers the Eucharist; his Muslim companion declares for Christ, receives blessed oil and, though later denounced to the authorities, escapes harm and torture.",
+   "limit": "A second-hand miracle story with polemical words about Arab religion. It shows how Christians told of a conversion from Islam, not how often one happened."
+  },
+  {
+   "id": "p5",
+   "label": "Leontius's despair and how he was helped",
+   "ref": "ch. X, nn. 116-123",
+   "lines": [
+    114009,
+    114457
+   ],
+   "anchor": {
+    "line": 114177,
+    "words": "dor illico me, satana suggerente, invadit"
+   },
+   "speaker": "Leontius about himself, with Stephen's counsel",
+   "questions": [
+    "C14.S8",
+    "C13.S1",
+    "C7.S5"
+   ],
+   "establishes": "Tormented for nearly two years by blasphemous and obscene thoughts and urges to kill himself, Leontius is led by Stephen to speak them out, and is relieved after Stephen's night of prayer.",
+   "limit": "One disciple's own account, explaining the thoughts as demonic attack; it goes on to say they soon returned in another form. It includes self-harm urges and is no guide to care for such distress today."
+  },
+  {
+   "id": "p6",
+   "label": "Stephen on attentive prayer and psalm-singing",
+   "ref": "ch. XIII, nn. 159-160",
+   "lines": [
+    117260,
+    117301
+   ],
+   "anchor": {
+    "line": 117283,
+    "words": "noli solis verbis inter orandum"
+   },
+   "speaker": "Stephen, as Leontius reports him",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He tells a disciple not to heap up words or count psalms, but to keep a collected mind and rise in thought past the heavens and angelic orders to worship with awe before God's throne.",
+   "limit": "Advice from a solitary to a monk under his care, not a rule for lay people or for a whole church."
+  },
+  {
+   "id": "p7",
+   "label": "Stephen's mercy, reconciling and welcome",
+   "ref": "epilogue, nn. 185-188",
+   "lines": [
+    119477,
+    119692
+   ],
+   "anchor": {
+    "line": 119658,
+    "words": "non Christianos dumtaxat, verum etiam Agarenos"
+   },
+   "speaker": "Leontius in praise of Stephen",
+   "questions": [
+    "C10.S4",
+    "C11.S4"
+   ],
+   "establishes": "Leontius says Stephen suffered with the sick and grieving, reconciled enemies, despised no one, and set good food before visiting Muslims as well as Christians.",
+   "limit": "A closing eulogy that sums up virtues in set terms. It states the ideal held up, through an admirer's eyes."
+  },
+  {
+   "id": "p8",
+   "label": "Stephen's last days, death and burial",
+   "ref": "ch. XV, nn. 180-183",
+   "lines": [
+    118925,
+    119186
+   ],
+   "anchor": {
+    "line": 119137,
+    "words": "ad Dominum, fili, proficiscor"
+   },
+   "speaker": "Leontius narrating, with other disciples' reports",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Stephen foretells his last Eucharist, falls ill, speaks with visitors his disciple cannot see, prays while monks gather, and is buried among the fathers and abbots of the Laura.",
+   "limit": "An eyewitness disciple's account shaped as a holy death; the unseen visitors, taken to be angels, are reported through a fellow disciple."
+  }
+ ]
+}

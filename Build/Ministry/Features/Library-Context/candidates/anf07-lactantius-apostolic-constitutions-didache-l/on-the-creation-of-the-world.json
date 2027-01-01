@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "anf07-lactantius-apostolic-constitutions-didache-l/on-the-creation-of-the-world",
+ "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
+ "title": "On the Creation of the World",
+ "row_ids": [
+  "anf07_lactantius-apostolic-constitutions-didache-liturgies--on-the-creation-of-the-world"
+ ],
+ "work_lines": [
+  11415,
+  11530
+ ],
+ "in_brief": "A short Latin meditation by Victorinus of Pettau on the days of creation and the number seven. He links them to Christ's life, to fast days and to a coming thousand-year Sabbath.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This piece is given to Victorinus, a martyr and bishop of Pettau. The one Lambeth manuscript the Latin editor describes also titles it Victorinus's treatise.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11421,
+     "words": "A fragment by the martyr"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 1016,
+     "words": "VICTORINI I)E FABRICA MUNDI"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 897,
+     "words": "cuius auctorem nostrum Victorinum fuisse"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The date rests on the author's life. The volume's note puts him late in the third century and his death in 304. Haussleiter calls the year uncertain but 304 likely; another editor, probably about 303.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11421,
+     "words": "who flourished towards the end of the third century"
+    },
+    {
+     "line": 11421,
+     "words": "He died in the persecution"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 331,
+     "words": "martyrio coronatum esse certum est; incertum autem"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 337,
+     "words": "Martii a. 304. eodeni anno Victorinum quoque"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1353,
+     "words": "Victorinus fell a martyr in the Diocletian persecution, probably about"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "His see was Petau in Pannonia, not Poitiers in Gaul, according to the volume's note.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11421,
+     "words": "His See must not be confounded with the Gallic Poictiers"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a short meditation on the six days of creation and the number seven, linking them to Christ's life, fasting days and the end of history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11423,
+     "words": "concerning the creation of this world"
+    },
+    {
+     "line": 11455,
+     "words": "seventh millenary of years"
+    },
+    {
+     "line": 11519,
+     "words": "that on the same day Christ was born"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "What kind of whole it was is unsure. The volume calls it a fragment, Cave thought it an extract from a commentary, and Haussleiter doubts it was a sermon.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11421,
+     "words": "A fragment by the martyr"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 948,
+     "words": "uel in Apocalypsin decerptum"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 904,
+     "words": "neque enim uerisimile est eum serraonibus coram"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Haussleiter reports that one Lambeth manuscript remained the only source. This part he dates to the tenth or eleventh century, others to the ninth. William Cave first edited it in 1688.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 950,
+     "words": "Codex ille Lambethanus quoniam ad hunc diem unus fons"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 942,
+     "words": "Lambethano edidit et Victorino Petauionensi uindicauit"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 969,
+     "words": "fol.  1—80  saec.  X— XI"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "It was written in Latin. Jerome says Victorinus knew Latin less well than Greek, so his works are noble in thought but inferior in style.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 3767,
+     "words": "fabrica mundi istius, in quo clausi teneraur"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 177,
+     "words": "non aeque latine ut graece nouerat"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40946,
+     "words": "familiar with Latin and Greek"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The English here is by Robert Ernest Wallis in this Ante-Nicene Fathers volume; the Latin is held in Haussleiter's 1916 edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11411,
+     "words": "translated by the rev."
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 3764,
+     "words": "TRACTATVS DE FABRICA MVNDL"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer speaks as one of a fasting church, using 'we' for its station days, its thanksgiving on the Lord's day and its rejection of Jewish Sabbath observance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11437,
+     "words": "we make either a station to God"
+    },
+    {
+     "line": 11437,
+     "words": "lest we should appear"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "For the seventh day, the English says 'the former day'. The Latin says 'this day': the fast is prolonged on Saturday, and Friday's also.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11437,
+     "words": "On the former day we are accustomed to fast rigorously"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 3868,
+     "words": "hac die solemus"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 3870,
+     "words": "et parasceue superpositio fiat"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Where the English has Christ put to the breast and circumcised, the Latin speaks of being turned into milk and blood, in a series with flesh.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11517,
+     "words": "that on the same day He was put to the breast"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 4014,
+     "words": "ea die in lacte esse conuersum"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 4015,
+     "words": "ea die in sanguine"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "It builds on Genesis and draws on Psalms, Isaiah, the Gospels and Revelation to find sets of four, seven and twelve.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11423,
+     "words": "which he wrote about its creation, and which is called Genesis"
+    },
+    {
+     "line": 11479,
+     "words": "Behold the seven horns of the Lamb"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The English has the writer say he set forth Christ's humanity to the Jews. In Haussleiter's Latin it is Christ who showed them his humanity, by hunger, thirst, walking and sleep.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11519,
+     "words": "I have also set forth His humanity to the Jews"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 4022,
+     "words": "quoque  humanitatem  suam  etiam  his  modis  ostendit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Haussleiter counts Victorinus a believer in Christ's thousand-year reign. Jerome too lists him among those who held that the Lord will reign in the flesh with the saints.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 909,
+     "words": "eum  chiliastam  fuisse"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 39884,
+     "words": "Victorinus of Petau and"
+    },
+    {
+     "line": 11459,
+     "words": "when Christ with His elect shall reign"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Haussleiter says Victorinus drew no line between the pre-existent Christ and the Holy Spirit, and that other points show his theology arose before the Council of Nicaea.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 910,
+     "words": "eumque  nullum  discrimen"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 912,
+     "words": "theologiam  eius  ante  tempora"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Haussleiter thinks this piece was written before Victorinus's commentary on the Apocalypse, because the commentary's Latin is purer and freer of Greek words.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 1049,
+     "words": "tractatus autem ante commentarium"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 1051,
+     "words": "sermo purior atque"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the text, lines 11423-11530; the volume's footnote at 11421; Haussleiter's prolegomena near lines 895-960"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the text and footnote, lines 11415-11530; Haussleiter's prolegomena on the tractate, lines 895-960"
+  },
+  {
+   "field": "date",
+   "looked_in": "a calendar date for this piece itself, apart from the author's life: the text and footnote, lines 11415-11530; Haussleiter's prolegomena, lines 895-1058"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why this church fasts on the fourth, sixth and seventh days",
+   "ref": "'Now is manifested' to the battle on the Sabbath",
+   "lines": [
+    11429,
+    11446
+   ],
+   "anchor": {
+    "line": 11437,
+    "words": "And let the"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C7.S5",
+    "C7.S6",
+    "C11.S1"
+   ],
+   "establishes": "The writer ties fasting to Christ's arrest and passion, prolongs it until the Lord's day, and rejects seeming to keep Sabbath with Jews.",
+   "limit": "One church writer's account of practice. The English garbles the seventh-day sentence; check the Latin. His words on Jews are polemic.",
+   "read_with": "Haussleiter's Latin, lines 3814-3881."
+  },
+  {
+   "id": "p2",
+   "label": "The broken Sabbath and the seventh thousand years",
+   "ref": "From the sixth Psalm to the true Sabbath",
+   "lines": [
+    11447,
+    11462
+   ],
+   "anchor": {
+    "line": 11455,
+    "words": "seventh millenary of years"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C3.S8",
+    "C5.S2"
+   ],
+   "establishes": "Joshua, Mattathias and others are said to have broken the Sabbath, pointing to a true one: a seventh thousand years when Christ reigns with his elect.",
+   "limit": "One writer's reading by number and type. The claim about Isaiah breaking the Sabbath is his report of Matthew; check it against the Gospel."
+  },
+  {
+   "id": "p3",
+   "label": "Christ remakes Adam on the days of creation",
+   "ref": "'Now, therefore' to the twenty-four elders",
+   "lines": [
+    11517,
+    11530
+   ],
+   "anchor": {
+    "line": 11517,
+    "words": "on the same day on which the dragon seduced"
+   },
+   "speaker": "Victorinus",
+   "questions": [
+    "C5.S4",
+    "C13.S4"
+   ],
+   "establishes": "Events of Christ's life are matched to the days of creation and Adam's fall; twelve angels of the day and twelve of the night are the elders before God's throne.",
+   "limit": "A symbolic scheme, not a calendar proof. The English of several stages differs from the Latin."
+  }
+ ]
+}

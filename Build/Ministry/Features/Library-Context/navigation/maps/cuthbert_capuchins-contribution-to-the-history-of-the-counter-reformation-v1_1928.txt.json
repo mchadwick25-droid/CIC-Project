@@ -1,0 +1,14 @@
+{"file":"cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v1_1928.txt","sha256":"faa3dd8479ea7ad6b0f8a7698a69539cc0c384e88cc298532a770b131c326f73","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":95280,"covered":0.99,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":0.97,"clean":1.0,"median_words":64941,"ok":true},"chapter":{"n":8,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":10869,"ok":true}},"contents_lines":[[231,252],[358,372]]},"sections":[
+["preface",1,"PREFACE",141,222,562,1,"5b84843ce3d7"],
+["contents",1,"CONTENTS",225,387,244,1,"697d26180467"],
+["part1",1,"PART 1 / ORIGIN AND EARLY DEVELOPMENT OF THE / CAPUCHIN REFORM",390,8298,64941,0,"43412bd758c3"],
+["part1/chapter1",2,"CHAPTER I / THE CALL OF FRA MATTEO",397,2088,14525,0,"4223f8f755db"],
+["part1/chapter2",2,"CHAPTER II / FIRST DAYS OF THE REFORM",2091,3850,14171,0,"a78514fcfd2c"],
+["part1/chapter3",2,"CHAPTER III / A STRUGGLE FOR FREEDOM",3853,5754,15784,0,"6302fda38b11"],
+["part1/chapter4",2,"CHAPTER IV / THE APOSTASY OF FRA BERNARDINO OCHINO",5757,7141,10869,0,"49ff7b23bab1"],
+["part1/chapter5",2,"CHAPTER V / RECOVERY AND GROWTH",7144,8298,9582,0,"b4de11bb44ea"],
+["part2",1,"PART II / THE CAPUCHINS SPREAD ABROAD",8301,11957,29379,0,"2a469a8642e2"],
+["part2/chapter6",2,"CHAPTER VI / FRA FELICE",8305,9431,9434,0,"1d1652cd3cba"],
+["part2/chapter7",2,"CHAPTER VII / THE CAPUCHINS CROSS THE ALPS",9434,10610,9610,0,"66e05ea9819c"],
+["part2/chapter8",2,"CHAPTER VIII / AN ADVENTURE INTO POLITICS",10613,11957,10329,0,"17be420a6ce3"]
+]}

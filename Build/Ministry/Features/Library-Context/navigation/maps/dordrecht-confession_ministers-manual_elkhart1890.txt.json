@@ -1,0 +1,22 @@
+{"file":"dordrecht-confession_ministers-manual_elkhart1890.txt","sha256":"7d30c0a185ed3431aa35514dc507017fe303bfa00ffd2f572099df1ee205298b","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":23832,"covered":0.968,"families":{"article":{"n":18,"missing":0,"resets":0,"quality":0.96,"clean":1.0,"median_words":259,"ok":true}},"contents_lines":[[3119,3166],[3125,3140],[3948,3957]]},"sections":[
+["preface",1,"PREFACE.",118,185,388,1,"e5b69dc7bc48"],
+["article1",1,"ARTICLE I. / CONCERNING GOD AND THE CREATION OF / THINGS.",188,245,401,0,"1c45d26d839c"],
+["article2",1,"ARTICLE II. / THE FALL OF MAN.",247,282,242,0,"b793a2a30e39"],
+["article3",1,"AKTICLE III. / THE RESTORATION OF MAN THROUGH THE / PROMISE OF THE COMING OF CHRIST.",284,316,213,0,"c3fd9e96b02f"],
+["article4",1,"ARTICLE IV. / THE ADVENT OF CHRIST INTO THIS WORLD, / AND THE REASON OF His COMING.",318,409,601,0,"0a551eaed363"],
+["article5",1,"ARTICLE V. / THE LAW OF CHRIST, WHICH is THE HOLY / GOSPEL, OR THE NEW TESTAMENT.",411,453,262,0,"02f4549034ba"],
+["article6",1,"ARTICLE vi. / REPENTANCE AND AMENDMENT OF LIFE.",456,494,251,0,"a055398d3863"],
+["article7",1,"ARTICLE VII. — HOLY BAPTISM.",496,517,154,0,"bd78499bf05d"],
+["article8",1,"ARTICLE VIII. / THE CHURCH or CHRIST.",519,554,259,0,"b9a467717337"],
+["article9",1,"ARTICLE IX. / THE OFFICE OF Tp;AgHEi$' AND MINISTERS — / .-'MALE AND FE>T\\LF- IN THE CHURCH.",556,677,819,0,"3bcf734390c9"],
+["article10",1,"ARTICLE X. / THE LORD'S SUPPER.",679,712,229,0,"cf73d84d1f3d"],
+["article11",1,"ARTICLE XI. / THE WASHING or THE SAINT'S FEET.",714,729,123,0,"02ef63e49704"],
+["article12",1,"ARTICLE XII. / MATRIMONY.",731,774,265,0,"ee5af9e4520f"],
+["article13",1,"ARTICLE XIII. / THE OFFICE OF CIVIL GOVERNMENT.",776,807,227,0,"0529f09f7a6c"],
+["article14",1,"AKTICLE XIV. / DEFENSE BY FORCE.",809,851,268,0,"6f8063adef04"],
+["article15",1,"ARTICLE XV. / THE SWEARING OF OATHS.",853,878,178,0,"dc925f294f95"],
+["article16",1,"ARTICLE XVI. / EXCOMMUNICATION OR EXPULSION FROM THE / CHURCH.",880,934,340,0,"b8f69570f5dc"],
+["article17",1,"ARTICLE XVII. / THE SHUNNING OF THOSE WHO ARE / EXPELLED.",936,989,333,0,"b2d673f8cda7"],
+["article18",1,"ARTICLE XVIII. / THE RESURRECTION OF THE DEAD AND THE / LAST JUDGMENT.",991,4064,17898,4,"ab7759a8ad2c"],
+["contents",1,"CONTENTS.",4067,4146,222,1,"028cde9bb68a"]
+]}

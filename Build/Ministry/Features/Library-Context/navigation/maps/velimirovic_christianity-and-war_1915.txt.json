@@ -1,0 +1,12 @@
+{"file":"velimirovic_christianity-and-war_1915.txt","sha256":"047b9f03f4aada0b604dbc213e1e46ef2f122259f99b85956af2c6707afb3c86","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["n",1,1,103]],"evidence":{"words":9209,"covered":0.951,"families":{"bare-roman":{"n":10,"missing":1,"resets":0,"quality":0.86,"clean":0.9,"median_words":882,"ok":true}},"contents_lines":[]},"sections":[
+["n2",1,"II",103,167,495,0,"123559fba116"],
+["n3",1,"Ill",170,257,712,0,"4ede6b9e02b0"],
+["n4",1,"IV",260,382,908,0,"6c7b5503861d"],
+["n5",1,"V",385,442,439,0,"48b98cd8eb93"],
+["n6",1,"VI",445,528,688,0,"20fc06812e22"],
+["n7",1,"VII",531,671,1148,0,"26104faa0aae"],
+["n8",1,"VIII",673,795,919,0,"9bb41b543def"],
+["n9",1,"IX",797,912,882,0,"6226263288e7"],
+["n10",1,"X",915,1129,1228,0,"c13bef5f8962"],
+["n11",1,"XI",1131,1316,1342,0,"dd4f43b57070"]
+]}

@@ -1,0 +1,391 @@
+{
+ "schema_version": 1,
+ "work_key": "bavinck-magnalia-dei-nld-1909/magnalia-dei-onderwijzing-in-de-christelijke-religie-naar-ge",
+ "file": "bavinck_magnalia-dei-nld_1909.txt",
+ "title": "Magnalia Dei (the great works of God): instruction in the Christian religion, by Herman Bavinck",
+ "row_ids": [
+  "bavinck_magnalia-dei-nld_1909--magnalia-dei-onderwijzing-in-de-christelijke-religie-naar"
+ ],
+ "work_lines": [
+  66,
+  27333
+ ],
+ "in_brief": "A Dutch handbook of Reformed teaching by Herman Bavinck, professor at Amsterdam, for ordinary church members, especially the young. Its preface is dated 1907 and the held print 1909. It moves from God as the highest good to the church and eternal life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Dr. H. Bavinck, professor at Amsterdam, as author, and the preface is signed H. Bavinck.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "Dr.  H.  BAVINCK"
+    },
+    {
+     "line": 77,
+     "words": "Hoosleeraar  te  Amsterdam"
+    },
+    {
+     "line": 212,
+     "words": "H.  BAVINCK."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is signed at Amsterdam in May 1907. The title page of the held print, published at Kampen by J. H. Kok, is dated 1909.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "Amsterdam,  Mei  1907."
+    },
+    {
+     "line": 87,
+     "words": "KAMPEN  —  J.  H.  KOK  —  1909."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The book is written in Dutch, in an older spelling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "wensch ik in een boekwerk van bescheiden omvang eene eenvoudige verklaring te geven"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Bavinck calls it a simple explanation, in modest size, of the Christian faith as the Reformed churches of all lands and times have confessed it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "eene  eenvoudige  verklaring  te  geven  van  het"
+    },
+    {
+     "line": 95,
+     "words": "gelijk  het  door  de  Gereformeerde  Kerken  van  alle  landen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The title comes from Acts 2:11. For Bavinck Christian faith is no scientific theory or philosophy, but the confession of God's great works, completed only in the future.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "De  naam  is  aan  Hand."
+    },
+    {
+     "line": 110,
+     "words": "De  inhoud  van  het  Christelijk  geloof  is  geen  weten"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says the fathers' works, such as Marck's Merg and Brakel's Redelijke Godsdienst, no longer speak to the younger generation. A work giving the old truth in a present-day form is urgently needed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "Hoeveel  goeds  Frankens  Kern,  Marcks  Merg  en  Brakels"
+    },
+    {
+     "line": 160,
+     "words": "arbeid  der  vaderen  treden  kan"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "He praises Kuyper's many works, especially on the Catechism, but says a work of modest size and price for the broad circles of the people was still lacking.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 169,
+     "words": "Kuyper  door  zijne  vele  werken"
+    },
+    {
+     "line": 171,
+     "words": "Maar  toch  ontbreekt  er  nog  altijd  een  werk"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "He writes not for scholars but for ordinary church members preparing for the Lord's Supper or still interested afterwards, especially young men and women at work or in further schooling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "Als  lezers  van  dit  werk  stel  ik  mij  niet  de  mannen  van  studie  voor"
+    },
+    {
+     "line": 190,
+     "words": "jonge  mannen  en  vrouwen,  die  dikwerf"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The work runs in numbered sections, from the highest good through Scripture, God, sin, Christ and salvation to the church and eternal life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 220,
+     "words": "1.     Het  hoogste  goed."
+    },
+    {
+     "line": 24696,
+     "words": "De  gemeente  van  Christus."
+    },
+    {
+     "line": 26151,
+     "words": "Het  Eeuwige  Leven."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held file is the 1909 Kampen print as unaltered optical scan text. Its header calls the scan clean, but some letters are misread, so check quotations against the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 225,
+     "words": "dat God liet iioogste goed"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Its accounts of Roman Catholic and other churches' teaching come from a Reformed author arguing against them; they are not those churches' own statements.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5304,
+     "words": "Ten  eerste  heeft  de  katholieke  kerk  de  traditie"
+    },
+    {
+     "line": 95,
+     "words": "gelijk  het  door  de  Gereformeerde  Kerken"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "He has in mind young people who would gladly believe but find it extremely hard, because of their surroundings and the objections they hear against Christianity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "velen  onder  hen,  die  nog  wel  gaarne  willen  gelooven"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "relationship",
+   "looked_in": "title pages and preface, lines 1-215, for how this book relates to Bavinck's other writings"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "file header, title pages and preface, lines 1-215, for earlier or later printings"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God alone as the human heart's highest good",
+   "ref": "§1 (Het hoogste goed), closing pages",
+   "lines": [
+    483,
+    522
+   ],
+   "anchor": {
+    "line": 483,
+    "words": "Zoo  blijft  het  bij  het  woord  van  Augustinus"
+   },
+   "speaker": "Bavinck, citing Augustine and Pascal",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Bavinck holds that the human heart is made for God and finds no rest elsewhere; people seek and flee him at once, and science cannot explain this contradiction.",
+   "limit": "A Dutch Reformed theologian's teaching for lay readers in 1907-1909. His Augustine and Pascal are his own report of them."
+  },
+  {
+   "id": "p2",
+   "label": "Why the church confesses, and how confessions stand under Scripture",
+   "ref": "§8 (Schrift en Belijdenis)",
+   "lines": [
+    5136,
+    5189
+   ],
+   "anchor": {
+    "line": 5136,
+    "words": "Zoodra  de  gemeente  echter"
+   },
+   "speaker": "Bavinck; the Remonstrants' objection is reported to be answered",
+   "questions": [
+    "C6.S3",
+    "C5.S1d"
+   ],
+   "establishes": "Bavinck says errors drive the church to meet in synods and state what it believes; confessions guard Scripture, which stays the only rule of faith by which they may be tested and revised.",
+   "limit": "The Reformed case for written confessions. The Remonstrant objection appears only as Bavinck reports it."
+  },
+  {
+   "id": "p3",
+   "label": "How long were the days of creation",
+   "ref": "§11 (Schepping en Voorzienigheid)",
+   "lines": [
+    7669,
+    7745
+   ],
+   "anchor": {
+    "line": 7669,
+    "words": "Het  gansche  scheppingswerk  is  volgens"
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "He keeps a six-day creation week but says Scripture itself points to days unlike ours, at least the first three, and recalls that Augustine and others read them differently.",
+   "limit": "One theologian's reading of Genesis in 1907-1909. He says himself that opinions on these days have always differed widely."
+  },
+  {
+   "id": "p4",
+   "label": "Original sin and human solidarity",
+   "ref": "§13 (Zonde en Dood)",
+   "lines": [
+    11316,
+    11498
+   ],
+   "anchor": {
+    "line": 11316,
+    "words": "In  de  leer  der  erfzonde"
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "He defines original sin as inherited guilt and inherited corruption from Adam, defends it from the solidarity seen in human life, and sets Adam beside Christ.",
+   "limit": "A Reformed defence of the doctrine against objectors, argued from Scripture and from human solidarity."
+  },
+  {
+   "id": "p5",
+   "label": "The comfort of justification by faith alone",
+   "ref": "§21 (De Rechtvaardigmaking), end",
+   "lines": [
+    22405,
+    22466
+   ],
+   "anchor": {
+    "line": 22407,
+    "words": "voor  den  Christen  eene  rijke  vertroosting."
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "He argues that pardon and certainty of salvation rest on God's grace in Christ, not the believer's holiness; good works are fruit of faith, never its ground.",
+   "limit": "Reformed teaching for lay readers. He says thousands of Christians, outside the Roman church as well as in it, miss this comfort and turn to church, priest and penance; that is his judgement of them."
+  },
+  {
+   "id": "p6",
+   "label": "Elders, deacons, bishops and the rise of the papacy",
+   "ref": "§23 (De gemeente van Christus)",
+   "lines": [
+    25895,
+    26001
+   ],
+   "anchor": {
+    "line": 25905,
+    "words": "Maar  deze  gansche,  eenvoudige"
+   },
+   "speaker": "Bavinck",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "In his account, elder and bishop first named the same office; from the early second century some congregations set the bishop above the elders, leading to the papacy; Calvin restored elders and deacons.",
+   "limit": "A Presbyterian-Reformed reading of early church history, argued for that form of government, not a neutral history."
+  },
+  {
+   "id": "p7",
+   "label": "Where the dead go; against purgatory and second chances",
+   "ref": "§24 (Het Eeuwige Leven)",
+   "lines": [
+    26742,
+    26882
+   ],
+   "anchor": {
+    "line": 26742,
+    "words": "Toch,  a!  hebben  de  geloovigen"
+   },
+   "speaker": "Bavinck, reporting Roman and evolutionist views to reject them",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He rejects purgatory and any preaching or development after death, and holds that believers' souls are taken at once to Christ in heaven.",
+   "limit": "The views of Rome and of others are summarised by their opponent; 'this earth is the only place of conversion' is Bavinck's Reformed position."
+  },
+  {
+   "id": "p8",
+   "label": "The last judgment, hell, and no universal restoration",
+   "ref": "§24 (Het Eeuwige Leven)",
+   "lines": [
+    27191,
+    27255
+   ],
+   "anchor": {
+    "line": 27191,
+    "words": "Want  dit  oordeel  brengt  eene  volkomene"
+   },
+   "speaker": "Bavinck; the hopes of universal salvation or annihilation are stated to be refused",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S3",
+    "C3.S4",
+    "C3.S7"
+   ],
+   "establishes": "He teaches an eternal separation and a real hell with degrees of punishment, rejects salvation of all, even devils, and final annihilation, and says Gentiles who sinned against conscience, without Moses' law, perish too.",
+   "limit": "One Reformed theologian's teaching with proof texts; the rejected views are given only in his brief summary."
+  }
+ ]
+}

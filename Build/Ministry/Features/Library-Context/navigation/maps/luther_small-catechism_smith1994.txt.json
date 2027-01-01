@@ -1,0 +1,8 @@
+{"file":"luther_small-catechism_smith1994.txt","sha256":"d129e4902bf7a8b5189d5fc19226a549f5b854f001ec7f9f1d51793738f858be","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":4417,"covered":0.783,"families":{"article":{"n":3,"missing":0,"resets":0,"quality":0.85,"clean":1.0,"median_words":167,"ok":true},"appendix":{"n":3,"missing":0,"resets":0,"quality":0.85,"clean":1.0,"median_words":284,"ok":true}},"contents_lines":[]},"sections":[
+["article1",1,"The First Article",174,190,152,0,"154362a54c47"],
+["article2",1,"The Second Article",192,211,183,0,"e26ae5d70b2b"],
+["article3",1,"The Third Article",213,687,3122,0,"29623d033e5f"],
+["article3/appendix1",2,"Appendix I",543,581,334,0,"e905304cfbd1"],
+["article3/appendix2",2,"Appendix II",583,613,234,0,"b01fae435c29"],
+["article3/appendix3",2,"Appendix III",615,687,235,0,"da916ed338e8"]
+]}

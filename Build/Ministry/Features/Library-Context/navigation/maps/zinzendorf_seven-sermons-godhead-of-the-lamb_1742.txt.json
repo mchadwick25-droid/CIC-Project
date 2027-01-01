@@ -1,0 +1,9 @@
+{"file":"zinzendorf_seven-sermons-godhead-of-the-lamb_1742.txt","sha256":"cbc3c3e35c817388429f734fb5de03d2348062fb09bc37bda881933f7cd50ec8","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":17585,"covered":0.995,"families":{"sermon":{"n":7,"missing":0,"resets":0,"quality":0.91,"clean":1.0,"median_words":2362,"ok":true}},"contents_lines":[]},"sections":[
+["sermon1",1,"SERMON I.",75,459,2287,0,"fd0e90e6c685"],
+["sermon2",1,"SERMON II. |",462,839,2437,0,"eca2c19612c8"],
+["sermon3",1,"SERMON III.",842,1219,1966,0,"74cd782c3528"],
+["sermon4",1,"SERMON IV.",1222,1598,2133,0,"258c4eed916c"],
+["sermon5",1,"SERMON V.",1601,2020,2500,0,"2c24673b3d7d"],
+["sermon6",1,"SERMON VI.",2023,2437,2541,0,"15fdc2fefb77"],
+["sermon7",1,"SERMON VII.",2440,3063,3633,0,"1e496f8fc672"]
+]}

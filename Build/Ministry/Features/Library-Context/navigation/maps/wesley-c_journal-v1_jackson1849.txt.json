@@ -1,0 +1,14 @@
+{"file":"wesley-c_journal-v1_jackson1849.txt","sha256":"6fd8e6a456166cbba6475f4aa5c6c9c64adb6d12f9dee864305c988da5f633ad","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":203978,"covered":0.928,"families":{"part":{"n":10,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":17852,"ok":true}},"contents_lines":[[2354,2429],[2366,2406]]},"sections":[
+["introduction",1,"INTRODUCTION.",80,2354,14378,1,"e57c10e0ab82"],
+["contents",1,"CONTENTS.",2357,2437,194,1,"b9360a50dd66"],
+["part1",1,"PART I. / FROM MARCH 9tH, 1736, WHEN HE ARRIVED IN GEORGIA, / TO DECEMBER 2d, 1736, WHEN HE RETURNED TO ENG¬ / LAND.",2440,5426,23077,0,"9fdfce40a366"],
+["part2",1,"PART II. / FROM DECEMBER 3l>, 1730, WHEN HE LANDED IN ENGLAND, / TO MAY 31ST, 1733, WHEN HE RECEIVED THE CHRISTIAN / SALVATION.",5429,7874,17678,0,"b61ee84bd9e2"],
+["part3",1,"PART III. / FROM JUNE 1ST, 17311, WHEN UE BEGAN TO INCULCATE TILE / DOCTRINE OF PRESENT SALVATION BY FAITH, TO THE / END OF THE YEAR.",7877,10173,16737,0,"54a3985280e0"],
+["part4",1,"PART IV. / FROM JANUARY 2n, 1739, TO NOV EM HER GtII, 1739.",10176,13283,22604,0,"9c8f990f7e95"],
+["part5",1,"PART V. / FROM MARCH 14tII, 1/40, TO DECEMBER SlST, 1740.*",13286,17261,28781,0,"dec8b57341c3"],
+["part6",1,"PART VI. / FROM APRIL 3D, 1 741, TO SEPTEMBER 22d, 1741.*",17264,19334,15103,0,"946394e148f6"],
+["part7",1,"PART VII. / FROM JANUARY 2d, 1743, TO DECEMBER 31 ST, 1743.*",19337,21705,16954,0,"715a0fc638e7"],
+["part8",1,"PART VIII. / FROM JANUARY 1ST, 1744, TO DECEMBER 30tH, 1744.",21708,24428,19239,0,"c3e7db03fc87"],
+["part9",1,"PART IX. / FROM JANUARY 4tU, 1745, TO DECEMBER 31ST, 174G.",24431,27120,17852,0,"35f2c36e6e19"],
+["part10",1,"PART X. / FROM JANUARY 1ST, 1747, TO DECEMBER 28TH, 1747.",27123,28722,11235,0,"26e7d02e2d55"]
+]}

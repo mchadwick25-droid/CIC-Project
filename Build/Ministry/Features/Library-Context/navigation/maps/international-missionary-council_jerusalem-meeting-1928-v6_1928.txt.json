@@ -1,0 +1,17 @@
+{"file":"international-missionary-council_jerusalem-meeting-1928-v6_1928.txt","sha256":"62a231cee055a05816f119daae46cfc75b40ac9b346f1f11c8efc044c318077d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":89483,"covered":0.924,"families":{"part":{"n":3,"missing":0,"resets":0,"quality":0.85,"clean":1.0,"median_words":39364,"ok":true},"chapter":{"n":10,"missing":0,"resets":0,"quality":0.97,"clean":1.0,"median_words":5370,"ok":true}},"contents_lines":[[135,359],[317,385],[505,1440],[910,920],[965,992],[3864,4297],[3981,4003],[8715,8743],[8755,8787],[8797,8800],[9764,9769],[10180,10183],[11289,11305],[12211,12225],[12595,12605]]},"sections":[
+["contents",1,"TABLE OF CONTENTS",185,333,412,1,"3636b62f371f"],
+["part1",1,"PART I]: THE CouNCIL’s DISCUSSION",336,11081,72099,0,"4bcf425fc30a"],
+["part1/chapter1",2,"CHAPTER I / CHRISTIANITY AND RURAL / CIVILIZATION",482,1569,8017,0,"970c1ce84adf"],
+["part1/chapter2",2,"CHAPTER II / EXAMPLES OF THE WORK OF CHRISTIAN / MISSIONS IN RURAL AREAS!",1572,3853,15347,0,"77e5290c3229"],
+["part1/chapter3",2,"CHAPTER III / FACTORS OF A PROGRAM FOR RURAL / MISSIONS",3856,4326,2965,0,"264b4b92b420"],
+["part1/chapter4",2,"CHAPTER IV ?",4329,8679,28697,0,"8a59ae4ae13a"],
+["part1/chapter5",2,"CHAPTER V / INQUIRIES REGARDING THE CHRISTIAN / CHURCH VIN RURAL \\CHINA",8682,8863,1136,0,"57cb03ad5c28"],
+["part1/chapter6",2,"CHAPTER VI / RURAL INDIA AND THE CHRISTIAN / CHURCH",8866,10454,10995,0,"c9e629db0387"],
+["part1/chapter7",2,"CHAPTER VII / RURAL ASIA: A SUMMARY STATEMENT",10457,11081,4059,0,"8a5ac5530dca"],
+["part2",1,"Part Two / THE COUNCIL’S DISCUSSION",11084,12031,6629,0,"af8bb415eee4"],
+["part2/chapter8",2,"CHAPTER VIII / RURAL NEEDS",11185,11372,1086,0,"2855d100104d"],
+["part2/chapter9",2,"CHAPTER IX / SUMMARY OF THE COUNCIL’S / DISCUSSION",11375,12031,5199,0,"dc69247adbba"],
+["part3",1,"Part Three / THE COUNCIL'S STATEMENT",12034,12679,3969,0,"e539fe0dc3df"],
+["part3/chapter10",2,"CHAPTER X / THE CHRISTIAN MISSION IN RELATION / TO RURAL PROBLEMS IN ASIA / AND AFRICA",12084,12679,3798,0,"cc568b0c60bd"],
+["index",1,"INDEX",12682,14731,5929,1,"8696ea44097e"]
+]}

@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "severus-of-antioch-select-letters-book6-part1-broo/the-sixth-book-of-the-select-letters-of-severus-of-antioch",
+ "file": "severus-of-antioch_select-letters-book6-part1_brooks1903.txt",
+ "title": "The Sixth Book of the Select Letters of Severus of Antioch, Part I",
+ "row_ids": [
+  "severus-of-antioch_select-letters-book6-part1_brooks1903--the-sixth-book-of-the-select-letters-of-severus-of-antioch"
+ ],
+ "work_lines": [
+  544,
+  8672
+ ],
+ "in_brief": "Letters of Severus, patriarch of Antioch, on bishops, clergy and ordination, in Brooks's 1903 English from a Syriac version. They show one party's leader deciding cases and defending himself. Read his accounts of opponents as his own side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are letters of Severus, patriarch of Antioch. A short preface says they are arranged by their main subject, though most also touch on other matters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 616,
+     "words": "taken from the letters of the holy Severus"
+    },
+    {
+     "line": 547,
+     "words": "but that most of them also contain or set forth matter"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This part of the translation holds letters on bishops, clergy and ordination, then a second section of three letters on bishops' precedence, false claimants and proper ordination.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 619,
+     "words": "I. First section'-^; about bishops and clergymen and"
+    },
+    {
+     "line": 7604,
+     "words": "II. Second section.' About his ordination before"
+    },
+    {
+     "line": 532,
+     "words": "To the orthodox at Emesa"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The letters go to many kinds of reader, among them bishops, clergy, monks and lay officials.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 623,
+     "words": "I. To Constantine the bishop."
+    },
+    {
+     "line": 475,
+     "words": "39 To the clergy and notables of Apamea"
+    },
+    {
+     "line": 411,
+     "words": "29 To the monks of the monastery of Isaac"
+    },
+    {
+     "line": 2757,
+     "words": "Of the same to Misael the cJiauiberlain"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The letters' headings place them before Severus was bishop, during his time as bishop, or after his banishment. Brooks's margins date them between 508 and 538, some only within wide limits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 934,
+     "words": "508-11. 2. Of the sa77te to Solon"
+    },
+    {
+     "line": 2888,
+     "words": "[From those during episcopacy"
+    },
+    {
+     "line": 5179,
+     "words": "archimandrites and the rest. {From those after"
+    },
+    {
+     "line": 6880,
+     "words": "60. Of the same to Phot ins and Andrezv the presbyters 519-38."
+    },
+    {
+     "line": 7448,
+     "words": "i^Fi^om those 537."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Many letters answer cases put to Severus. Clergy and people of Rhosus ask for a bishop; two heads of monasteries ask whether they rightly received a convert.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2862,
+     "words": "presented a petition to us in which they beg"
+    },
+    {
+     "line": 6920,
+     "words": "knowledge of my meanness, and learn whether you"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Brooks says Severus fled Antioch on 29 September 518, after an order for his expulsion, and lived mostly hidden in Egypt, still recognised as patriarch by his own party.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "518 the influence of Vitalian procured from the new"
+    },
+    {
+     "line": 200,
+     "words": "who on Sept. 29 fled from Antioch"
+    },
+    {
+     "line": 201,
+     "words": "of his life lived for the most part in hiding in Egypt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The letters give Severus's side of a church quarrel. In one he calls it silly and drunken to accept the Council of Chalcedon even only as a rejection of Nestorius and Eutyches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 686,
+     "words": "not as a definition of faith, but as a rejection of"
+    },
+    {
+     "line": 690,
+     "words": "which offend you are rejected.\" But I said"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Brooks infers that the collection already existed in Greek and that Athanasius translated it into Syriac. The English here is made from that Syriac.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 275,
+     "words": "only, and that he therefore found the collection existing"
+    },
+    {
+     "line": 3,
+     "words": "in the Syriac Version of Athanasius of Nisibis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Brooks reports that the presbyter Athanasius of Nisibis made this Syriac version in 669, at the urging of two bishops, noting each letter's place in the original collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "A.S. 980 (669) by the presbyter Athanasius of Nisibis"
+    },
+    {
+     "line": 283,
+     "words": "to each letter a note is appended stating the place"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Brooks reckons Severus's letters once numbered at least 3759. This Syriac selection, called the sixth book of select letters, holds only 123.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 255,
+     "words": "3759- Of these the version of Athanasius comprises"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Brooks says Severus's works are almost entirely lost in Greek. At least two other Syriac versions of the letters existed, surviving only in isolated letters and fragments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 243,
+     "words": "Of the voluminous works of Severus, almost entirely"
+    },
+    {
+     "line": 298,
+     "words": "Besides the version of Athanasius at least two other"
+    },
+    {
+     "line": 313,
+     "words": "versions survive only in isolated letters"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is E. W. Brooks's English translation of 1903, Part I of volume II. His notes cite the Old Testament by the Greek version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 327,
+     "words": "In my notes the references to the O.T. are to the"
+    },
+    {
+     "line": 6,
+     "words": "Print Basis: Text and Translation Society"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Brooks always renders three theological terms by \"essence\", \"substance\" and \"person\", keeping \"substance\" and \"person\" apart. So \"three substances\" in letter I.1 follows his fixed usage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 333,
+     "words": "theological terms I have invariably translated"
+    },
+    {
+     "line": 334,
+     "words": "by \" essence,\""
+    },
+    {
+     "line": 738,
+     "words": "not confound the three substances"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is a raw scan reading that may contain misreadings. Quotations need checking by eye.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "NOTE ON THIS TRANSCRIPTION: the source is a raw OCR"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Brooks doubts whether a long stretch of letter I.56, to bishop Proclus, belongs to that letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6463,
+     "words": "Whether the following to p. 1 70, 1. 4, belongs to this letter"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Refusing a compromise on the Council of Chalcedon",
+   "ref": "I.1",
+   "lines": [
+    623,
+    920
+   ],
+   "anchor": {
+    "line": 669,
+    "words": "Claudiupolis also tried to do when he came here"
+   },
+   "speaker": "Severus, reporting John of Claudiopolis's proposal and his own replies, to bishop Constantine",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "A proposal, put by John on the king's order, to accept Chalcedon only as a rejection of two errors, and Severus's refusal. He also defends his own side's ordinations.",
+   "limit": "Severus's own account of an argument he says he had. Parts of the letter are lost, marked by dots."
+  },
+  {
+   "id": "p2",
+   "label": "Debt, loans and putting off requests for ordination",
+   "ref": "I.17",
+   "lines": [
+    2757,
+    2853
+   ],
+   "anchor": {
+    "line": 2784,
+    "words": "But, when I had had experience of the distressful state"
+   },
+   "speaker": "Severus, to the chamberlain Misael",
+   "questions": [
+    "C10.S6",
+    "C10.S5"
+   ],
+   "establishes": "Severus says his church's debts made him seek lenders and speak of interest as if it were lawful. To people seeking ordinations he now pleads lack of money rather than the strict divine commandments.",
+   "limit": "One patriarch defending himself to an official, about his own church at Antioch."
+  },
+  {
+   "id": "p3",
+   "label": "A bishop's money, presents and disorder",
+   "ref": "I.22",
+   "lines": [
+    3175,
+    3355
+   ],
+   "anchor": {
+    "line": 3279,
+    "words": "we ourselves assigned to him from here a sum of"
+   },
+   "speaker": "Severus, to the fathers; he also quotes Musonius's letter",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Severus accuses bishop Musonius of avarice and disorder, says he was convicted of lending at interest, and quotes him urging gifts to win people over.",
+   "limit": "One side of a quarrel. The accused man's words appear only as Severus chose to quote them."
+  },
+  {
+   "id": "p4",
+   "label": "Must a married bishop with children risk as much?",
+   "ref": "I.56",
+   "lines": [
+    6439,
+    6545
+   ],
+   "anchor": {
+    "line": 6494,
+    "words": "The bishop ought to be the husband of one wife"
+   },
+   "speaker": "Severus, to bishop Proclus",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Severus argues from Paul that married men with children could be bishops, and that family ties do not excuse a shepherd in hard times.",
+   "limit": "Brooks doubts that most of this belongs to letter 56, and the text breaks off just as Severus introduces a quotation from Dionysius of Alexandria."
+  },
+  {
+   "id": "p5",
+   "label": "Receiving converts without a second baptism or ordination",
+   "ref": "I.60",
+   "lines": [
+    6880,
+    7099
+   ],
+   "anchor": {
+    "line": 7021,
+    "words": "because we would explain that healing is not applied"
+   },
+   "speaker": "Severus, to the archimandrites Photius and Andrew",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Severus says converts from the Nestorians and Diphysites are not baptised or ordained again, but condemn the heresy in writing and do penance. Other heresies, he says, call for baptism and ordination, or chrism.",
+   "limit": "His ruling on a deacon's case put to him, resting on canons and on archbishop Timothy of Alexandria. The labels for opponents are his. The letter continues beyond these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Only the ordained may offer the one sacrifice",
+   "ref": "II.1",
+   "lines": [
+    7604,
+    7753
+   ],
+   "anchor": {
+    "line": 7677,
+    "words": "minister in the new covenant - do not ofier any new"
+   },
+   "speaker": "Severus, writing to the patricians before he was a bishop",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Severus denies that unordained men among his people offer the eucharist, and says priests offer no new sacrifice but celebrate the memory of Christ's one offering.",
+   "limit": "A defence against a report that the king had believed. It states one writer's view of the rite."
+  },
+  {
+   "id": "p7",
+   "label": "A bishop made by one man alone",
+   "ref": "II.3",
+   "lines": [
+    7909,
+    8156
+   ],
+   "anchor": {
+    "line": 8066,
+    "words": "ordination of a bishop must not be performed"
+   },
+   "speaker": "Severus, to the orthodox at Emesa",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Severus attacks Gregory and Isaiah as false bishops. A bishop, he holds, is ordained by all the province's bishops, or at least three with the others' written consent. Presbyters, he adds, once appointed Alexandria's bishop.",
+   "limit": "A hostile account of two men he rejects as bishops, drawn from reports. The canon he discusses under the name of Simon the Cananaean he says never prevailed in the churches."
+  },
+  {
+   "id": "p8",
+   "label": "Leniency to deposed bishops in persecution",
+   "ref": "I.53",
+   "lines": [
+    5867,
+    6270
+   ],
+   "anchor": {
+    "line": 5959,
+    "words": "of persecution more particularly invites us to be more"
+   },
+   "speaker": "Severus, to bishops of the Antioch see then in Alexandria",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Severus approves their lenient ruling on one deposed bishop, applies it to another (title, but not their cities), and argues synods may show mercy, above all in persecution.",
+   "limit": "His reading of canons and of Cyril's example, applied to particular cases. Damaged places in the text are marked by dots."
+  }
+ ]
+}

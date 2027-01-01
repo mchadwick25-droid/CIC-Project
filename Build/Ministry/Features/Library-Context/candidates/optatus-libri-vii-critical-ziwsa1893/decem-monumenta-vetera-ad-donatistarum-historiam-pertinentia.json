@@ -1,0 +1,530 @@
+{
+ "schema_version": 1,
+ "work_key": "optatus-libri-vii-critical-ziwsa1893/decem-monumenta-vetera-ad-donatistarum-historiam-pertinentia",
+ "file": "optatus_libri-vii-critical_ziwsa1893.txt",
+ "title": "Ten old documents on the history of the Donatists (Ziwsa's appendix to Optatus)",
+ "row_ids": [
+  "optatus_libri-vii-critical_ziwsa1893--decem-monumenta-vetera-ad-donatistarum-historiam-pertinentia"
+ ],
+ "work_lines": [
+  13206,
+  15285
+ ],
+ "in_brief": "Ten Latin court records and letters on the African quarrel over Caecilian, printed by Ziwsa after Optatus's seven books from one manuscript. Optatus offers records like these against the Donatists. The text is damaged in places, and its soundness was disputed when Ziwsa wrote.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Ziwsa's appendix gathers ten documents: two court records, six letters of Constantine, a council's letter to Silvester of Rome, and a prefects' letter to an official.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13214,
+     "words": "1. Gesta apud Zenophilum. 11. Acta purgationis Felicis episcopi"
+    },
+    {
+     "line": 13218,
+     "words": "Vn. Epistula Constantini ad Celsum uicarium Africae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The documents are by different hands. They include court minutes, letters in Constantine's name, a letter from bishops gathered at Arles and one from praetorian prefects.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14790,
+     "words": "Constantinus Augustus episcopis catholicia carissimis fratribus"
+    },
+    {
+     "line": 14684,
+     "words": "communi copalo caritatis"
+    },
+    {
+     "line": 15057,
+     "words": "Petronius Annianus et Inliauus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Optatus says he added records at the end of his books to support his account. Ziwsa says one manuscript keeps examples, though the ten do not in every part belong with Optatus's work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3078,
+     "words": "plenitudinem rerum in uouissima paiie istorum libellorum"
+    },
+    {
+     "line": 605,
+     "words": "libris suis appendicis instar addita esse profitetur"
+    },
+    {
+     "line": 608,
+     "words": "testimoniorum exempla quaedam in uno codice Colbertiuo"
+    },
+    {
+     "line": 610,
+     "words": "sunt decem numero raonumenta, quae licet non omni"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Optatus says he appended the record of the Cirta bishops' meeting. That record is not among Ziwsa's ten titles; the 1917 translator supplies it from Augustine.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3078,
+     "words": "plenitudinem rerum in uouissima paiie istorum libellorum"
+    },
+    {
+     "line": 7231,
+     "words": "This document seems to have been joined in the Appendix",
+     "file": "optatus_against-the-donatists.txt"
+    },
+    {
+     "line": 7235,
+     "words": "I give a translation of the document as it is to be found",
+     "file": "optatus_against-the-donatists.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Ziwsa took these documents from one eleventh-century manuscript, Paris 1711, from Cormery. The 1917 translator says the Arles letter also survives, in slightly different form, in old canon collections from Gaul.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 831,
+     "words": "Codei Parisinua nr. 17H membranaceus"
+    },
+    {
+     "line": 838,
+     "words": "depromptus est es monasterio s. Pauli Cormari"
+    },
+    {
+     "line": 848,
+     "words": "eicipiunt uero inde a fol. 17"
+    },
+    {
+     "file": "optatus_against-the-donatists.txt",
+     "line": 7104,
+     "words": "in the collection of Canons of Merovingian Gaul"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is Ziwsa's 1893 Latin edition (CSEL 26), with the documents set apart as an appendix. The main file is uncorrected scan text; a separate machine-corrected transcription is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 638,
+     "words": "sed altera insuper causa commotns decem illa"
+    },
+    {
+     "line": 36,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    },
+    {
+     "file": "optatus_appendix-decem-monumentorum-lat_ziwsa1893-csel26-tei.txt",
+     "line": 8,
+     "words": "machine-corrected transcription"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "In 1893 Ziwsa reported many errors, especially in the two court records, and sure traces of interpolation and transposition. Whether there was deliberate falsification he called still undecided.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 640,
+     "words": "inprimia .Gesta apud Zenophilum"
+    },
+    {
+     "line": 643,
+     "words": "interpolationum et transpositionum uestigia adeo certa"
+    },
+    {
+     "line": 645,
+     "words": "quae lis quoniam adhuc sub iudice est"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Ziwsa reports that Duchesne had lately tried to defend both the good faith of Optatus, which Seeck had attacked, and certain documents whose soundness had been doubted.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 634,
+     "words": "a Seeekio perealsam et doeumentorum quomndam integritatem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The text is imperfect. The inquiry before Zenophilus breaks off as a new witness is asked his name, and the translator says much of Felix's vindication is missing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 704,
+     "words": "Item inducto et adplicito Ianuario subdiacono",
+     "file": "optatus_appendix-decem-monumentorum-lat_ziwsa1893-csel26-tei.txt"
+    },
+    {
+     "line": 5471,
+     "words": "of which unfortunately a large part is missing",
+     "file": "optatus_against-the-donatists.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The 1917 translator dates the ten documents from 314 to 330. The court record before Zenophilus also reads out a city record from the persecution under Diocletian.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5471,
+     "words": "The date is a.d. 314",
+     "file": "optatus_against-the-donatists.txt"
+    },
+    {
+     "line": 7193,
+     "words": "APPENDIX X. RESCRIPTUM CONSTANTINI",
+     "file": "optatus_against-the-donatists.txt"
+    },
+    {
+     "line": 7195,
+     "words": "SIBI LOCUM VEL DOMUM EIS DENT. A.D. 330",
+     "file": "optatus_against-the-donatists.txt"
+    },
+    {
+     "line": 13318,
+     "words": "Dioctetiano VIU et Maximiano Vn consulibua",
+     "file": "optatus_libri-vii-critical_ziwsa1893.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The records and letters concern the African church quarrel over Caecilian, bishop of Carthage, and charges that certain bishops had handed over scriptures or church goods in persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14514,
+     "words": "ad urhem Romam tam Caecilianns CarthaginenaiB"
+    },
+    {
+     "line": 13230,
+     "words": "gesta, nbi constat traditorem SUnaunm"
+    },
+    {
+     "line": 14491,
+     "words": "Felicem antem relegiosmn"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Each piece has its own readers: a court's record, or letters addressed to Aelafius, Celsus, Silvester of Rome, Catholic bishops, Donatist bishops, Numidian bishops, or Africa's Catholic people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14508,
+     "words": "Constantinus Augustns Aelaflo"
+    },
+    {
+     "line": 14655,
+     "words": "DUectissimo papae Silnestro"
+    },
+    {
+     "line": 15077,
+     "words": "Constantinns Angustus nninersis episcopis per Africam et plebi"
+    },
+    {
+     "line": 14932,
+     "words": "Constantinu)! Augnstus episcopis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Optatus, writing against the Donatists, offers records like these as proof of his account. Here letters by Purpurius, Fortis and Sabinus appear as evidence read out in the inquiry about Silvanus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3077,
+     "words": "quas dubitantibus profetTe poterimus"
+    },
+    {
+     "line": 13500,
+     "words": "legimus epistulas episcoporum factas a Forte"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The documents are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13214,
+     "words": "1. Gesta apud Zenophilum. 11. Acta purgationis Felicis episcopi"
+    },
+    {
+     "line": 12,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The 1917 English volume prints these same ten documents, in a partly different order, and adds six more pieces, among them the Cirta record and further imperial papers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5467,
+     "words": "APPENDIX I. ACTA PURGATIONIS FELICIS",
+     "file": "optatus_against-the-donatists.txt"
+    },
+    {
+     "line": 7228,
+     "words": "APPENDIX XI. ACTA CONCILII CIRTENSIS",
+     "file": "optatus_against-the-donatists.txt"
+    },
+    {
+     "line": 7366,
+     "words": "APPENDIX XVI. A.D. 312 OR 313",
+     "file": "optatus_against-the-donatists.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The 1917 translator reports objections to two of Constantine's letters, to Aelafius and to the Catholic bishops. He holds the first genuine; the second, he allows, a church secretary may have touched up.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "optatus_against-the-donatists.txt",
+     "line": 7095,
+     "words": "as to the authenticity of the letter there is no room for genuine doubt"
+    },
+    {
+     "file": "optatus_against-the-donatists.txt",
+     "line": 7126,
+     "words": "have been brought against the authenticity of this letter"
+    },
+    {
+     "file": "optatus_against-the-donatists.txt",
+     "line": 7130,
+     "words": "this letter may perhaps have been touched up by an ecclesiastical secretary"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the ten were gathered into one dossier: Ziwsa's preface on the manuscript and the appendix, lines 600-660 and 830-960"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for when the ten were gathered into one dossier: Ziwsa's preface, lines 478-660, and Optatus I.14, lines 3060-3085"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Cirta church searched in the persecution",
+   "ref": "Appendix I, Gesta apud Zenophilum",
+   "lines": [
+    13316,
+    13495
+   ],
+   "anchor": {
+    "line": 13319,
+    "words": "ex actis Mnnati Fellcis flAminis perpetui"
+   },
+   "speaker": "A city record of Cirta, read out in Zenophilus's court",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Officials demand the scriptures; church vessels, lamps and clothing are listed; the bishop and clergy are pressed for books, and several are produced.",
+   "limit": "One city's search, known here through a later court reading. The scan is rough; check figures and names against the other transcription."
+  },
+  {
+   "id": "p2",
+   "label": "Bishops' letters urging that a quarrel stay private",
+   "ref": "Appendix I, Gesta apud Zenophilum",
+   "lines": [
+    13497,
+    13744
+   ],
+   "anchor": {
+    "line": 13537,
+    "words": "quod omnes nos episcopi, presbyteri,"
+   },
+   "speaker": "Deacon Nundinarius's charge and letters of Purpurius, Fortis and Sabinus, read in court",
+   "questions": [
+    "C14.S6",
+    "C6.S8"
+   ],
+   "establishes": "Nundinarius alleges theft and bought office; bishops' letters press for a quiet reconciliation; Zenophilus then finds it established that Silvanus handed over.",
+   "limit": "An accuser's case and the letters he produced, within one inquiry. The allegations are his; the finding is the court's."
+  },
+  {
+   "id": "p3",
+   "label": "Witnesses on how Silvanus became bishop",
+   "ref": "Appendix I, Gesta apud Zenophilum",
+   "lines": [
+    13742,
+    14049
+   ],
+   "anchor": {
+    "line": 13870,
+    "words": "Nundinarins dixit: quaudo factus est episcopua,"
+   },
+   "speaker": "Zenophilus questioning two Victors, Saturninus, Nundinarius, Castus and Crescentianus",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Witnesses tell of a disputed election, a payment for ordination as presbyter, and money from Lucilla that the people did not receive.",
+   "limit": "Testimony about one see, in a hearing against Silvanus. The judge declares Nundinarius's charges shown true partway through; the record breaks off before any closing sentence."
+  },
+  {
+   "id": "p4",
+   "label": "A letter about Felix is found to be falsified",
+   "ref": "Appendix II, Acta purgationis Felicis",
+   "lines": [
+    14329,
+    14505
+   ],
+   "anchor": {
+    "line": 14432,
+    "words": "Ingentins dixit: errani, Imic epistotae ego addidi"
+   },
+   "speaker": "Proconsul Aelianus, Ingentius, the former magistrate Caecilianus and counsel in court",
+   "questions": [],
+   "establishes": "Ingentius, hung up for questioning and threatened with torture, admits adding to a magistrate's letter. The proconsul declares Felix clear, since nobody could prove he surrendered or burned scriptures.",
+   "limit": "A Roman court's finding on one charge against one bishop; it does not settle the wider dispute. This Caecilianus is a former town magistrate, not the bishop of Carthage."
+  },
+  {
+   "id": "p5",
+   "label": "The Council of Arles reports its rulings to Silvester",
+   "ref": "Appendix IV, council letter",
+   "lines": [
+    14655,
+    14786
+   ],
+   "anchor": {
+    "line": 14738,
+    "words": "censemus ergo pascha domini per orhem totnm"
+   },
+   "speaker": "Bishops gathered at Arles, writing to Silvester of Rome",
+   "questions": [
+    "C6.S3",
+    "C7.S6",
+    "C9.S4",
+    "C6.S2"
+   ],
+   "establishes": "The bishops wish Silvester had joined them and ask him to publish their rulings: one Easter day; exclusion for those throwing down arms in peace; no rebaptism for heretics baptised in the Trinity.",
+   "limit": "One western council's rulings as this manuscript gives them; another form survives in Gaul. The ruling on arms is very brief, and these words alone do not settle its sense."
+  },
+  {
+   "id": "p6",
+   "label": "Constantine on the Donatist appeal to him",
+   "ref": "Appendix V, Constantine to the Catholic bishops",
+   "lines": [
+    14790,
+    14928
+   ],
+   "anchor": {
+    "line": 14851,
+    "words": "qni ipse indicinra Cbristi expecto"
+   },
+   "speaker": "Constantine, writing to Catholic bishops",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "He calls the bishops' judgement as binding as the Lord's own, condemns the appeal to him, and orders the appellants brought to his court.",
+   "limit": "An emperor's letter from one side of the dispute. The translator notes objections to its authenticity and defends its substance."
+  },
+  {
+   "id": "p7",
+   "label": "Constantine tells Catholics to endure without retaliation",
+   "ref": "Appendix IX, Constantine to African bishops and people",
+   "lines": [
+    15077,
+    15127
+   ],
+   "anchor": {
+    "line": 15114,
+    "words": "nihil ex reoiproco reponatur iniuriae"
+   },
+   "speaker": "Constantine, writing to Africa's Catholic bishops and people",
+   "questions": [
+    "C9.S3",
+    "C9.S5"
+   ],
+   "establishes": "His efforts for unity having failed, he asks patience, forbids returning injury, leaves vengeance to God, and says what they suffer will count with God as martyrdom.",
+   "limit": "An imperial instruction at one stage of the quarrel. It shows what was ordered, not how people behaved."
+  },
+  {
+   "id": "p8",
+   "label": "A seized basilica and a new one at public cost",
+   "ref": "Appendix X, Constantine to Numidian bishops",
+   "lines": [
+    15131,
+    15285
+   ],
+   "anchor": {
+    "line": 15239,
+    "words": "nos tamen imitatores patienttae dei snmmi"
+   },
+   "speaker": "Constantine, writing to named bishops of Numidia",
+   "questions": [
+    "C10.S6",
+    "C9.S3"
+   ],
+   "establishes": "Heretics or schismatics, he writes, seized a basilica he had ordered built at Constantina and will not return it. He grants treasury property and building funds instead, and frees lower clergy from civic duties.",
+   "limit": "One case in one Numidian city, told in the emperor's terms about opponents he calls heretics."
+  }
+ ]
+}

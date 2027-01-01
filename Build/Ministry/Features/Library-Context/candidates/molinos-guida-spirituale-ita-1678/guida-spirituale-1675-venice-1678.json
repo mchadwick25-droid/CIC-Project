@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "molinos-guida-spirituale-ita-1678/guida-spirituale-1675-venice-1678",
+ "file": "molinos_guida-spirituale-ita_1678.txt",
+ "title": "Spiritual Guide by Miguel de Molinos, with his treatise on daily communion (Venice 1678)",
+ "row_ids": [
+  "molinos_guida-spirituale-ita_1678--guida-spirituale-1675-venice-1678"
+ ],
+ "work_lines": [
+  42,
+  13457
+ ],
+ "in_brief": "Molinos's Italian guide to inward prayer, printed at Venice in 1678 with approbations and a short treatise on daily communion. It teaches the move from meditation to contemplation under a director. Bossuet, a hostile witness, reports the author's later condemnation at Rome.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as Doctor Michele de Molinos, priest, and says a short treatise on daily communion by him is added.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "MICHELE DI MOLINOS"
+    },
+    {
+     "line": 89,
+     "words": "Aggiuntemi vn breue Trattato"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "A practical guide to the inward way: an introduction and three books on dryness and temptation, on the spiritual director and penance, and on contemplation and self-annihilation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10945,
+     "words": "Delle tenebre , aridità , e tentationi"
+    },
+    {
+     "line": 11030,
+     "words": "Del Padre Spirituale"
+    },
+    {
+     "line": 11102,
+     "words": "LIBRO TERZO."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The author says years of guiding many souls taught him that they need the obstacles to perfect contemplation removed, and that directors need instruction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1116,
+     "words": "efper lenza di molti anni"
+    },
+    {
+     "line": 1150,
+     "words": "la feconda, ifiruire i Direttori"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The author says the book is not for every sort of person, only those with mortified senses and passions, already advanced in prayer and called by God to the inward way.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1053,
+     "words": "quello libro non iftruifce ogni forte"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The author says he relied more on what God inspired in him than on reading. Mystical knowledge, he says, is received, not read, and he aims to teach plain truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 975,
+     "words": "ma dì efpcrien%a"
+    },
+    {
+     "line": 1062,
+     "words": "Hò procurato, cheto flile"
+    },
+    {
+     "line": 1141,
+     "words": "quanto la fpeculatiua Unione"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "An opening note by Giovanni di Santa Maria, who first brought the book out, says he asked the author for the text without success and obtained it through the author's spiritual director.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 283,
+     "words": "tentai reiterate volte appreffo"
+    },
+    {
+     "line": 285,
+     "words": "lo procurai col mezjtjo del"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The author appeals to earlier writers, among them Dionysius, Augustine, Gregory, Bernard, Thomas Aquinas, Bonaventure and Teresa.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1038,
+     "words": "San Gregorio y San"
+    },
+    {
+     "line": 1027,
+     "words": "Quindi auuerù SantaTereJa"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is a Venice printing of 1678 by Gio. Giacomo Hertz; a Padua licence of December 1676 allowed him to reprint a Rome edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "IN VENETIA , M DC LXXVIII"
+    },
+    {
+     "line": 880,
+     "words": "ftampatoin Roma l'anno"
+    },
+    {
+     "line": 887,
+     "words": "DaUi i2.Decembre 1676"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The 1688 English translator, who worked from a Venice printing, says the book was first printed at Rome in 1675 with approbations.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "molinos_spiritual-guide_1688.txt",
+     "line": 96,
+     "words": "Hand then had it Pritited: at Rome in"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Approbations by members of religious orders, among them a Jesuit, several dated Rome 1675, are printed in front. They find the book sound and useful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 479,
+     "words": "HO veduto, e Ietto"
+    },
+    {
+     "line": 527,
+     "words": "a' 14. di Maggio 1675"
+    },
+    {
+     "line": 675,
+     "words": "della Compagnia, di G te"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The held text is Italian. The added communion treatise is described as composed in Spanish and put into Italian at another's request.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1179,
+     "words": "PROEMIO. AVVERTIMENTO I."
+    },
+    {
+     "line": 11311,
+     "words": "compoflo in lingua Spagnuola"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Papers printed in Bossuet's hostile book of 1697 say Molinos was imprisoned by the Roman Inquisition in 1685, admitted his errors, and was sentenced to perpetual prison in 1687.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bossuet_instruction-sur-les-etats-d-oraison-fra_1697.txt",
+     "line": 21887,
+     "words": "prifons du faint Office le i8. Juillet 1685"
+    },
+    {
+     "file": "bossuet_instruction-sur-les-etats-d-oraison-fra_1697.txt",
+     "line": 21893,
+     "words": "condanné à la prifon"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This is an uncorrected scan of old Italian printing: long s often reads as f, and some lines, including parts of the front matter, are garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "5 inquieto Mondo darr"
+    },
+    {
+     "line": 457,
+     "words": "Giovanni di Santa Ai"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "At the end of the third book the text submits everything to the correction of the holy Roman Catholic Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10879,
+     "words": "Il tutto fottopohgó"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Inquisition decree of 28 August 1687, as Bossuet prints it in French, condemns propositions of Molinos and forbids all his books, in any language. The approbations here are earlier.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bossuet_instruction-sur-les-etats-d-oraison-fra_1697.txt",
+     "line": 21993,
+     "words": "défend & condanne tous"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Venice printer's dedication says the work came from Spain to Italy, and then from the presses of Rome to new publication in Venice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "dalle Spagne in Italia"
+    },
+    {
+     "line": 149,
+     "words": "da' torchi di Roma"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "title page, publisher's dedication, opening notes and approbations, lines 40-1180, for the language the Guide itself was first written in"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page, opening notes and approbations, lines 40-930, for where the author wrote"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Whom the book is for and why",
+   "ref": "The author to the reader",
+   "lines": [
+    930,
+    1178
+   ],
+   "anchor": {
+    "line": 1053,
+    "words": "quello libro non iftruifce ogni forte"
+   },
+   "speaker": "Molinos",
+   "questions": [],
+   "establishes": "He says the book rests on experience, is meant only for people already called to the inward way, and aims to remove what hinders contemplation.",
+   "limit": "His own statement of purpose; it does not show how the book was actually used."
+  },
+  {
+   "id": "p2",
+   "label": "Meditation and contemplation",
+   "ref": "Proemio, first and second notices",
+   "lines": [
+    1179,
+    1571
+   ],
+   "anchor": {
+    "line": 1183,
+    "words": "AVVERTIMENTO I."
+   },
+   "speaker": "Molinos",
+   "questions": [
+    "C2.S6",
+    "C7.S3"
+   ],
+   "establishes": "Two ways lead to God, meditation with reasoning and images, and contemplation by pure faith; when contemplation is reached, reasoning should stop.",
+   "limit": "His teaching, supported by authorities he quotes; it is a position in a dispute, not a neutral account."
+  },
+  {
+   "id": "p3",
+   "label": "Acquired and infused contemplation, and the signs of the call",
+   "ref": "Proemio, third notice",
+   "lines": [
+    1572,
+    1770
+   ],
+   "anchor": {
+    "line": 1572,
+    "words": "AVVERTIMENTO III."
+   },
+   "speaker": "Molinos",
+   "questions": [
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "He lists signs of a call to contemplation, and says none should take that step on their own motion without an expert director, or, lacking one, guidance from a book.",
+   "limit": "His criteria, partly taken from Teresa and others; infused contemplation he treats as God's free gift."
+  },
+  {
+   "id": "p4",
+   "label": "Keeping the heart at peace in trouble",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    1843,
+    1960
+   ],
+   "anchor": {
+    "line": 1860,
+    "words": "Eui fapere,che l'anima"
+   },
+   "speaker": "Molinos, addressing the soul",
+   "questions": [
+    "C7.S3",
+    "C14.S8"
+   ],
+   "establishes": "The reader is told to keep the heart quiet through temptation and trouble by turning inward in prayer and recollection before God.",
+   "limit": "Devotional counsel for the person in prayer; it is not advice about illness."
+  },
+  {
+   "id": "p5",
+   "label": "Dryness in prayer is no reason to give up",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    2353,
+    2540
+   ],
+   "anchor": {
+    "line": 2406,
+    "words": "Sappi che fi vale il Signore del velo"
+   },
+   "speaker": "Molinos, addressing the soul",
+   "questions": [
+    "C14.S2",
+    "C7.S3"
+   ],
+   "establishes": "He says God uses dry prayer to purify, and lists fruits that show God is at work although nothing is felt.",
+   "limit": "His interpretation of dryness for people already praying regularly, not a general answer about unanswered requests."
+  },
+  {
+   "id": "p6",
+   "label": "Penance, the body and the director",
+   "ref": "Book II, chs. 15-16",
+   "lines": [
+    6773,
+    7068
+   ],
+   "anchor": {
+    "line": 6782,
+    "words": "Da fapere che H ritrouano"
+   },
+   "speaker": "Molinos",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Harsh self-chosen penances can breed bitterness and pride; bodily penance should be moderated under a director, and inward mortification matters more.",
+   "limit": "He calls bodily penance good when moderated; these lines do not reject it."
+  },
+  {
+   "id": "p7",
+   "label": "What he means by annihilation",
+   "ref": "Book III, ch. 19",
+   "lines": [
+    10270,
+    10411
+   ],
+   "anchor": {
+    "line": 10271,
+    "words": "Della vera, e perfetta annichilatione"
+   },
+   "speaker": "Molinos",
+   "questions": [],
+   "establishes": "Annihilation rests on low esteem of self and high esteem of God, leading to conformity with God's will, the dying of one's own willing, and at last transformation in God.",
+   "limit": "His own account of a central term; later judgments of the term are not in these lines."
+  },
+  {
+   "id": "p8",
+   "label": "Whether the faithful may be kept from daily communion",
+   "ref": "Treatise on daily communion, the author's notice and ch. 1 (opening)",
+   "lines": [
+    11527,
+    11750
+   ],
+   "anchor": {
+    "line": 11603,
+    "words": "C O M M V N IO N E"
+   },
+   "speaker": "Molinos",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He argues from the Council of Trent that only mortal sin should bar someone who asks. Yet his notice prefers obeying the spiritual father to communicating daily by one's own judgment.",
+   "limit": "His own argument for one side of a dispute about practice; it does not show how often people in fact received."
+  }
+ ]
+}

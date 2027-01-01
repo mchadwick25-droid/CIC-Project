@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf103-augustine-holy-trinity-doctrinal-moral-tre/against-lying-contra-mendacium",
+ "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+ "title": "Augustine, Against Lying (to Consentius)",
+ "row_ids": [
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--against-lying-contra-mendacium",
+  "npnf103_augustine-holy-trinity-doctrinal-moral-treatises--against-lying-contra-mendacium-2"
+ ],
+ "work_lines": [
+  38834,
+  40655
+ ],
+ "in_brief": "Augustine's answer to Consentius on whether Catholics may pose as Priscillianists to uncover them. He says no: it is never right to lie, least of all in religion. He tests hard cases and Bible stories, and admits that one case, a gravely sick man, moves him deeply.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading quotes Augustine's Retractations, where he says he wrote a book against lying and names its occasion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38852,
+     "words": "From the Retractations"
+    },
+    {
+     "line": 38860,
+     "words": "also I wrote a Book against Lying, the occasion"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A note on the Retractations extract dates it to 420.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38856,
+     "words": "i.e. A.D. 420, the work mentioned just before"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "As Augustine recalls it, some Catholics thought they should pretend to be Priscillianists to get into their hiding places; he wrote to forbid this.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38861,
+     "words": "In order to discover the Priscillianist"
+    },
+    {
+     "line": 38866,
+     "words": "In prohibition of which thing, I composed this book"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to Consentius, whom Augustine calls brother; he answers writings that Leonas brought, after a year's delay.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38873,
+     "words": "my dearest brother Consentius"
+    },
+    {
+     "line": 38875,
+     "words": "the year has measured out its course"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a long written reply arguing against lying, above all in religion. It lays out three steps for refuting scriptural defences of lying.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39926,
+     "words": "why this seems to me a tripartite method of disputing"
+    },
+    {
+     "line": 39934,
+     "words": "in doctrine of religion there must in no"
+    },
+    {
+     "line": 40644,
+     "words": "in divine religion it is at no"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is written against the Priscillianists as heretics; Augustine says that they, more than other heretics, make lying to hide their belief a teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38934,
+     "words": "For they alone, or at least they in the greatest degree"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "What these pages report of Priscillianist teaching comes from their opponents, drawing partly on what Consentius had gathered; it is not the group speaking.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38925,
+     "words": "for, as thyself hast shown, this is the sentiment of the"
+    },
+    {
+     "line": 39884,
+     "words": "who hast laid open the hiding-places of the Priscillianists"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Augustine answers writings Consentius sent, and discusses 'the Pound', a book by the bishop Dictinius that offers precedents for lying. Dictinius, he notes, is held to have been a Catholic, corrected of the Priscillianist error.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39074,
+     "words": "those writings in preference which thou hast sent me to read"
+    },
+    {
+     "line": 39096,
+     "words": "then speaking of Dictinius"
+    },
+    {
+     "line": 39082,
+     "words": "already perceived to be a Priscillianist; he begins with"
+    },
+    {
+     "line": 39085,
+     "words": "because Dictinius is accounted to have been a Catholic"
+    },
+    {
+     "line": 40358,
+     "words": "are set down as precedents of lying"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Many sentences voice objections, often introduced by 'thou wilt say', which Augustine then answers; these are not his own views.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39307,
+     "words": "we more easily penetrate their concealment if we pretend"
+    },
+    {
+     "line": 39313,
+     "words": "They needed not at that time to have inquisition"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "He says the case of telling a dying man his son lives moves him exceedingly, though he still concludes that it is never right to lie.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40396,
+     "words": "I am moved by these objections"
+    },
+    {
+     "line": 40465,
+     "words": "is therefore not true, that it is sometimes right to lie"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is Latin: it carries the Latin title Contra Mendacium and the Latin opening words are given.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38842,
+     "words": "[Contra Mendacium.]"
+    },
+    {
+     "line": 38867,
+     "words": "Multa mihi legenda misisti"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the English of the Rev. H. Browne; the volume preface says the moral treatises were first translated for the Oxford Library of the Fathers, 1847.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38844,
+     "words": "Translated by the Rev. H. Browne"
+    },
+    {
+     "line": 512,
+     "words": "first translated for the Oxford Library of the Fathers"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "A note says this is the work Augustine refers to in chapter 18 of the Enchiridion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38859,
+     "words": "This is the work referred to in the Enchiridion"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "This is his second book on the subject. In the Retractations he contrasts them: this one attacks lying openly, while the earlier On Lying largely discusses the question for and against.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37013,
+     "words": "another book, under this title"
+    },
+    {
+     "line": 37020,
+     "words": "throughout the one is an open assault upon lying"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the heading with the Retractations extract, lines 38834-38874, and the closing section, lines 40605-40655"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "You cannot hunt down lies by lying",
+   "ref": "Sections 1-2",
+   "lines": [
+    38872,
+    38953
+   ],
+   "anchor": {
+    "line": 38886,
+    "words": "But I am not persuaded that it is right to unearth"
+   },
+   "speaker": "Augustine to Consentius",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He praises Consentius's zeal but rejects the plan: the aim is to teach or expose heretics truthfully, and imitating their lying strengthens their case.",
+   "limit": "Advice from one bishop on one proposed tactic; what Consentius himself wrote is seen only through this reply."
+  },
+  {
+   "id": "p2",
+   "label": "Lying would take away the martyrs",
+   "ref": "Section 3",
+   "lines": [
+    38954,
+    39003
+   ],
+   "anchor": {
+    "line": 38954,
+    "words": "Which sentence dishonoreth the holy Martyrs"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "If one may deny the faith with the mouth while keeping it in the heart, martyrs should have lied to persecutors; he holds they rightly confessed openly.",
+   "limit": "A theological appeal to the martyrs' example, not a record of how people in persecution behaved."
+  },
+  {
+   "id": "p3",
+   "label": "How hidden heretics have been found without lies",
+   "ref": "Sections 11-12",
+   "lines": [
+    39269,
+    39332
+   ],
+   "anchor": {
+    "line": 39285,
+    "words": "when they repent and are converted, point them out"
+   },
+   "speaker": "Augustine, answering an imagined objection",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Priscillianists were exposed before this tactic; repentant members can point others out, and written and preached refutation can win them; Christ gave no leave for disguise.",
+   "limit": "A churchman's account that assumes heretics should be uncovered and corrected; the objector's words are voiced by the author."
+  },
+  {
+   "id": "p4",
+   "label": "Lot, David and the lesser sin",
+   "ref": "Sections 19-22",
+   "lines": [
+    39549,
+    39740
+   ],
+   "anchor": {
+    "line": 39589,
+    "words": "I have two daughters which have not known man"
+   },
+   "speaker": "Augustine, weighing a defence of Lot that he voices",
+   "questions": [
+    "C5.S7a"
+   ],
+   "establishes": "Lot's offer of his daughters is not to be imitated: fear may have disturbed a just man, as anger did David when he swore rashly. One may not sin to stop another's greater sin.",
+   "limit": "The long defence of Lot in section 22 is put as what someone might say. Augustine declines to argue out its comparison with a master's right over slaves.",
+   "read_with": "the lines before and after, to tell the objection from the answer"
+  },
+  {
+   "id": "p5",
+   "label": "Silence, figures and prophetic acts are not lies",
+   "ref": "Sections 23-24",
+   "lines": [
+    39741,
+    39880
+   ],
+   "anchor": {
+    "line": 39778,
+    "words": "is not then a lie, when by silence a true thing is kept back"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Keeping quiet differs from stating a falsehood; Abraham withheld, and Jacob's disguise is read as a figure signifying Christ and the Church.",
+   "limit": "A figurative reading used to defend the patriarchs; it is his way of reading, set out inside an argument."
+  },
+  {
+   "id": "p6",
+   "label": "The midwives and Rahab",
+   "ref": "Sections 32-34",
+   "lines": [
+    40189,
+    40355
+   ],
+   "anchor": {
+    "line": 40197,
+    "words": "not because they lied, but because they were merciful"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "God rewarded their mercy and forgave the deceit; Rahab's hospitality is to be imitated but not her lie, and God could have protected the spies without it.",
+   "limit": "His answer to a standard scriptural case; 'thou wilt say' marks the objections."
+  },
+  {
+   "id": "p7",
+   "label": "The sick man who asks whether his son lives",
+   "ref": "Sections 36-37",
+   "lines": [
+    40373,
+    40468
+   ],
+   "anchor": {
+    "line": 40381,
+    "words": "man in peril of his life with a grievous disease"
+   },
+   "speaker": "Augustine, speaking of himself",
+   "questions": [],
+   "establishes": "He admits human feeling often overcomes him here, yet refuses the lie, out of love for truth and for fear that once one is allowed, lies will grow even to perjury.",
+   "limit": "A personal admission inside an argument; the verdict is his own, and he presents it as hard."
+  },
+  {
+   "id": "p8",
+   "label": "May one lie to get a person baptized?",
+   "ref": "Sections 40-41",
+   "lines": [
+    40541,
+    40655
+   ],
+   "anchor": {
+    "line": 40543,
+    "words": "But sometimes a peril to eternal salvation itself"
+   },
+   "speaker": "Augustine",
+   "questions": [],
+   "establishes": "Even to bring someone to baptism one may not lie, any more than commit lewdness; lies should be avoided or confessed with repentance, never taught.",
+   "limit": "A limiting case in an argument; it shows the reach of his rule, not any actual incident."
+  }
+ ]
+}

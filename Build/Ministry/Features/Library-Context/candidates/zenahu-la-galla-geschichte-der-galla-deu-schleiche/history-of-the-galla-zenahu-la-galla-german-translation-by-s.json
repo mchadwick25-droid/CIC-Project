@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "zenahu-la-galla-geschichte-der-galla-deu-schleiche/history-of-the-galla-zenahu-la-galla-german-translation-by-s",
+ "file": "zenahu-la-galla_geschichte-der-galla-deu_schleicher1893.txt",
+ "title": "History of the Galla (Zenahu la-Galla), in Schleicher's German (1893)",
+ "row_ids": [
+  "zenahu-la-galla_geschichte-der-galla-deu_schleicher1893--history-of-the-galla-zenahu-la-galla-ger"
+ ],
+ "work_lines": [
+  309,
+  2803
+ ],
+ "in_brief": "A short Ethiopian account of the Galla: their clans, leaders, campaigns and customs, written by a monk from the side they attacked, in Schleicher's free German of 1893. Schleicher calls the text shortened and often corrupt; Guidi, in 1907, doubted the shortening and saw some reason to name Bahrey as author.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Listing kinds of monks, the text names the writer of this chronicle as one persuaded to become a monk during schooling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2259,
+     "words": "wie der Schreiber dieser"
+    },
+    {
+     "line": 2256,
+     "words": "Mönche von Kind an, wenn"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Guidi, in 1907, thought there was some reason to name Bahrey, a churchman of Sarsa Dengel's time, as author, because the closing words name him.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+     "line": 9023,
+     "words": "opellam  suam,  cuius  postrema  verba"
+    },
+    {
+     "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+     "line": 19035,
+     "words": "de  loi»!;s  jours  !   Ainsi   a    dit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A note near the end dates the writing by the rule of Mul'ata, son of Bifole, over the Galla: three years in, by Schleicher's German; his seventh year, by Guidi's French.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2158,
+     "words": "Seit diese Chronik geschrieben"
+    },
+    {
+     "line": 2160,
+     "words": "dem Amtsantritte des Mul’ata"
+    },
+    {
+     "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+     "line": 18866,
+     "words": "année  du  gouvernement  deMul'atâ,  fils  de  Bifolë"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Schleicher takes 'His Majesty' to be King Sarsa Dengel, reigning until 1596. Guidi says the author lived under that king and wrote as the sixteenth century ended.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1882,
+     "words": "Dengel, welcher fast bis zum Schluss der Chronik (bis 1596) regierte"
+    },
+    {
+     "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+     "line": 9022,
+     "words": "hic  régnante  Sarsa  Dengel  et  exeunte  saeculo  xvi  conscripsit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says he writes to make known the number of the Galla tribes, their killing and what he calls their brutal nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "Ich beginne die «Geschichte"
+    },
+    {
+     "line": 338,
+     "words": "(daraus) die Zahl ihrer Stämme"
+    },
+    {
+     "line": 340,
+     "words": "die viehische Rohheit ihres"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "This is an Abyssinian view of an enemy. It ends by saying no one has found a foe so bent on harm, or a king so bent on good.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2796,
+     "words": "Und Keiner hat einen Feind"
+    },
+    {
+     "line": 2798,
+     "words": "drauf aus ist, Böses zu thun"
+    },
+    {
+     "line": 2801,
+     "words": "drauf aus wäre, Gates zu thun"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The narrative explains some Christian defeats by God's judgment, saying the Christians' guilt was not yet full or had been completed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1779,
+     "words": "fen), und bis dahin war die"
+    },
+    {
+     "line": 1609,
+     "words": "siegt wurde, weil die Schuld"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Near the end it sets out rival explanations of Galla victories: God's permission or command, or a society where few fight. It leaves the judgment to the wise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2240,
+     "words": "dere gibt es, welche gesagt"
+    },
+    {
+     "line": 2471,
+     "words": "zu Grunde. Diejenigen aber,"
+    },
+    {
+     "line": 2498,
+     "words": "der ersteren Partei oder der"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Schleicher describes it as giving Galla genealogies, a chronicle of leaders and campaigns, their form of government, customs and some language.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "Dagegen liefert uns die Zenähü la-Gaällä ein Stamm- und"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Schleicher prints the Ethiopic text, changing only spelling, and says he translated it freely into German so that others could use it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 203,
+     "words": "Den äthiopischen Text habe ich bis auf die Orthographie"
+    },
+    {
+     "line": 205,
+     "words": "offenbare Nachlässigkeiten der Schreiber vorliegen; desto freier"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "A. W. Schleicher's edition with German translation appeared in Berlin in 1893. Guidi's later French translation of the same work, published in 1907, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "A, W. SCHLEICHER"
+    },
+    {
+     "line": 150,
+     "words": "VERLAG VON THEOD. FRÖHLICH"
+    },
+    {
+     "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+     "line": 4,
+     "words": "Publication Date: 1907"
+    },
+    {
+     "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+     "line": 9041,
+     "words": "A.  W.  Schleicher,  Geschichte  der  Galla"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Schleicher worked from British Museum manuscript Oriental 534. Guidi knew a second copy, in Vienna, and thought it was probably copied from the London one.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "1) Oriental 534 des Katalogs der Bibliothek"
+    },
+    {
+     "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+     "line": 8981,
+     "words": "publici  iuris  fecit  A.  W.  Schleicher  ad  fidem  codicis"
+    },
+    {
+     "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+     "line": 8985,
+     "words": "cordat  ut  eius  exemplum  esse  credi  possit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Schleicher says the manuscript gives the history much shortened, with marked and unmarked gaps. Guidi found this far from clear, and saw no sign in the manuscripts of such gaps.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "Dass diese «Geschichte der Galla» hier nur stark verkürzt"
+    },
+    {
+     "line": 354,
+     "words": "bringen für gut befunden hat. An mehreren Stellen jedoch"
+    },
+    {
+     "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+     "line": 9015,
+     "words": "quem  nunc  habemus  epitomeiu  esse  ut  mavult  Schleicher,  parum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Schleicher warns that the text is often corrupt and mutilated, and so in places cannot be understood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "Motivirung bedarf. Ist auch der Text oft verderbt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The German says the Galla came from the East. Schleicher's note says the text reads 'West' and calls that a slip; Guidi's French keeps 'West'.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "Die Galla kamen von Osten"
+    },
+    {
+     "line": 434,
+     "words": "Der Text sagt «Westen»"
+    },
+    {
+     "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+     "line": 18407,
+     "words": "Chapitre  I.  L'auteur  du  livre  dit  :  Les  Galla  sont  sortis  de"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The writer defends his subject by pointing to earlier histories: of Muhammad and the caliphs, and George son of Amid on Persian kings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 386,
+     "words": "sehen, wie die Geschichte"
+    },
+    {
+     "line": 390,
+     "words": "haben, und wie Georg"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "opening, lines 309-412, and closing discussion, lines 2176-2502"
+  },
+  {
+   "field": "place",
+   "looked_in": "preface, lines 160-223, and opening, lines 309-412"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why write about an enemy people",
+   "ref": "Opening of the history",
+   "lines": [
+    309,
+    412
+   ],
+   "anchor": {
+    "line": 343,
+    "words": "Sollte Jemand mir sagen"
+   },
+   "speaker": "The chronicler",
+   "questions": [],
+   "establishes": "States his purpose and answers an objector who asks why one should record the deeds of the godless.",
+   "limit": "His own framing of a hostile subject; the printed German is a free translation, with Ethiopic text interleaved."
+  },
+  {
+   "id": "p2",
+   "label": "The king's campaign and the baptism of three peoples",
+   "ref": "Late in the history, on the king's campaigns",
+   "lines": [
+    1931,
+    2015
+   ],
+   "anchor": {
+    "line": 1995,
+    "words": "Ursache von des Königs"
+   },
+   "speaker": "The chronicler",
+   "questions": [],
+   "establishes": "Says the king, failing to find the Galla, turned to fight Satan for souls. Enarya, Gomar and a third people, garbled in this scan, were told to become Christians and were baptised.",
+   "limit": "A brief court-friendly report; it shows nothing of how those peoples themselves received baptism.",
+   "read_with": "Guidi's French in the Sarsa Dengel volume, lines 18822-18846, which names the third people Boša."
+  },
+  {
+   "id": "p3",
+   "label": "Why the Galla keep defeating us",
+   "ref": "Near the end of the history",
+   "lines": [
+    2176,
+    2502
+   ],
+   "anchor": {
+    "line": 2240,
+    "words": "dere gibt es, welche gesagt"
+   },
+   "speaker": "The chronicler, reporting learned debate",
+   "questions": [
+    "C9.S4",
+    "C14.S1"
+   ],
+   "establishes": "Reports a dispute: God allows defeat for sins or commands it; or nine of ten classes, monks and clergy among them, stay out of battle.",
+   "limit": "One writer's account of his society and of others' opinions; he leaves the choice between the explanations to the wise."
+  },
+  {
+   "id": "p4",
+   "label": "Life of the Galla age classes",
+   "ref": "Closing section",
+   "lines": [
+    2596,
+    2803
+   ],
+   "anchor": {
+    "line": 2601,
+    "words": "Alle unverheirateten Galla"
+   },
+   "speaker": "The chronicler",
+   "questions": [],
+   "establishes": "Describes unmarried men's common houses, duties and herding, and ends with a prayer that God protect his servant.",
+   "limit": "An outsider's and enemy's description, in a text often corrupt; not a Galla voice. Guidi's French takes the servant in the closing prayer to be the king."
+  }
+ ]
+}

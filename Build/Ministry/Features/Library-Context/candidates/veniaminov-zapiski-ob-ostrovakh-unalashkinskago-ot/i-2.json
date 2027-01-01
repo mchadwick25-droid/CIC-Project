@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "veniaminov-zapiski-ob-ostrovakh-unalashkinskago-ot/i-2",
+ "file": "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch2-rus_1840.txt",
+ "title": "Veniaminov, Notes on the Islands of the Unalaska District, Part Two",
+ "row_ids": [
+  "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch2-rus_1840--i"
+ ],
+ "work_lines": [
+  13,
+  19132
+ ],
+ "in_brief": "The second part of Veniaminov's 1840 Russian account of the Unalaska district, on the Aleut people and on animals and hunting. He praises the Aleuts as Christians, yet ranks them below more schooled peoples. He sets out why he thinks the Aleut population fell, Russian violence among the causes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names I. Veniaminov as compiler; the scan of the name is damaged.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "СОСТАВЛЕННЫЯ"
+    },
+    {
+     "line": 83,
+     "words": "И. Вешаминовь.ми5"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1840, with a censor's permission of 29 May 1840. Part One's preface is signed in Saint Petersburg on 6 December; the scan misreads its year as 1859.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "29 Мая 1840 года"
+    },
+    {
+     "file": "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840.txt",
+     "line": 236,
+     "words": "Декабря 6 дня 1859 года"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is the Saint Petersburg printing of 1840, at the Russian-American Company's expense. The held text is a scan with misread letters and figures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "Издано иждивенел Россёйоско"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: fair"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The part has three sections: remarks on the inhabitants, a continuation on numbers, daily life, language, traditions and songs, and remarks on animals and hunting methods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19043,
+     "words": "Замьъчашя о жителях"
+    },
+    {
+     "line": 19058,
+     "words": "родолжене замъчашй о жителях"
+    },
+    {
+     "line": 19092,
+     "words": "ОТДЪЛЕНЕ ТРЕЕ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The preface to Part One planned this second, ethnographic part.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145,
+     "words": "вторая /7нографическая",
+     "file": "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface to Part One offers his dear compatriots the results of ten years' observation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "я считаю себя",
+     "file": "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840.txt"
+    },
+    {
+     "line": 131,
+     "words": "передать любезнымь, соотаичамъ",
+     "file": "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The preface to Part One says there was as yet no full description of the Aleutian islands, only brief and not always accurate sketches.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "По се время не имфемь мы еще",
+     "file": "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840.txt"
+    },
+    {
+     "line": 97,
+     "words": "только кратве очерки тамошняго края",
+     "file": "veniaminov_zapiski-ob-ostrovakh-unalashkinskago-otdela-ch1-rus_1840.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as a churchman who served the district: he lists himself among the priests who came to the colonies, and tells how villagers gathered to hear him preach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7132,
+     "words": "году въ Уналашку Т. Венгаминовъ, въ 1824"
+    },
+    {
+     "line": 6576,
+     "words": "собственным: опытомъ"
+    },
+    {
+     "line": 6602,
+     "words": "вниман!емъ слушали мои"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He praises the Aleuts as exemplary Christians, yet judges their breed still at a low stage, far below enlightened peoples, though improvable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6495,
+     "words": "Алеуты по всей справедливости могутъ"
+    },
+    {
+     "line": 894,
+     "words": "хочу сказаль, что. самая порода Алеутовъ"
+    },
+    {
+     "line": 895,
+     "words": "находится еще на низкой. степени"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Besides his own observation he draws on earlier writers, among them Sarychev and Davydov, for population and killings, and on what Aleuts told.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7840,
+     "words": "Г. Сарычевь въ путешестви своемъ"
+    },
+    {
+     "line": 8802,
+     "words": "какъ говорить Г. Давымовъ"
+    },
+    {
+     "line": 8128,
+     "words": "Причины уменшен!я, по мнфнпо"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "He says he translated the Gospel and Catechism into Aleut, and that the Atka priest Yakov Netsvetov, revising them, added explanations for the Atka people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7135,
+     "words": "Атху Таковъ Непвътовъ"
+    },
+    {
+     "line": 7181,
+     "words": "онъ, пересматривая мои"
+    },
+    {
+     "line": 7182,
+     "words": "реводы `Евангемя и Катихизиса"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in Russian, in the old spelling, with Aleut words cited.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 141,
+     "words": "Яители здьшнихь острововъ"
+    },
+    {
+     "line": 143,
+     "words": "сами себя называютъ"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "He says he had neither means nor opportunity to learn exactly why the Aleut population fell, and offers only what could be found out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8167,
+     "words": "Но не'имъя ни средетвъ"
+    },
+    {
+     "line": 8169,
+     "words": "именно и боле уменшились"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He says the Aleuts left shamanism without any compulsion, yet allows that the first Russian hunters urged baptism on them less from Christian zeal than for their own profit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6505,
+     "words": "и оставлено безъ всякаго принуждения."
+    },
+    {
+     "line": 6845,
+     "words": "Конечно и тогда не Христ!анское усер"
+    },
+    {
+     "line": 6847,
+     "words": "сколько собственная выгода Русскихъ за"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "He gathered the Aleuts' rules and opinions almost a hundred years after they met Russians, and asks whether these are truly their own, since most resemble Christian rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6454,
+     "words": "мною почти чрезь столе со времени ознаком"
+    },
+    {
+     "line": 6456,
+     "words": "часть изъ нихъ имбють сходство съ правилами"
+    },
+    {
+     "line": 6457,
+     "words": "Хриспанской вБ5ры: то точно ли это ихъ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He divides the Aleut decline into three periods: wars among themselves before the Russians, Russian violence and oppression after 1760, and later the needs of spreading and supporting other colonies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8185,
+     "words": "уты, уменшились отъ междоусобй, по при"
+    },
+    {
+     "line": 8186,
+     "words": "быти Русскихъ отъ насилй и притъеневшя,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the notes were written: title page and opening of Part Two, lines 75-130, and the closing lines, 19000-19040"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Old Aleut precepts for the young",
+   "ref": "Section One, remarks on faith",
+   "lines": [
+    6129,
+    6333
+   ],
+   "anchor": {
+    "line": 6149,
+    "words": "1) Старики говорили, что надобно"
+   },
+   "speaker": "Veniaminov, setting out Aleut teachings",
+   "questions": [],
+   "establishes": "He calls chastity and bodily purity the chief moral teaching. Elders also taught honour for parents and the old, care for the poor, hospitality and careful speech, and praised bravery and vengeance for slain kin.",
+   "limit": "Precepts collected almost a century after Russian contact; he himself asks whether all were the Aleuts' own, as many resemble Christian rules. See lines 6453-6460."
+  },
+  {
+   "id": "p2",
+   "label": "How the Aleuts took up Christianity",
+   "ref": "Section One, their present faith",
+   "lines": [
+    6487,
+    6610
+   ],
+   "anchor": {
+    "line": 6496,
+    "words": "быть названы примбрвыми Христанами"
+   },
+   "speaker": "Veniaminov",
+   "questions": [
+    "C9.S5",
+    "C7.S4"
+   ],
+   "establishes": "He says they left shamanism without any compulsion, that Makary used no force in 1795, and that they stood attentively at services though understanding little of the reading.",
+   "limit": "A resident churchman's judgement of his own flock. The claim of no compulsion is his, made about this people."
+  },
+  {
+   "id": "p3",
+   "label": "Why the Aleuts accepted so readily",
+   "ref": "Section One, their present faith",
+   "lines": [
+    6613,
+    6777
+   ],
+   "anchor": {
+    "line": 6699,
+    "words": "чинъ, заставивишхъ"
+   },
+   "speaker": "Veniaminov",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He weighs a vague old faith, fear of or wish to please Russians, and release from fur tribute, finds them weak, and puts the main reason in Aleut character.",
+   "limit": "His own argument. He concedes each motive could push people toward the new religion, but not make them devout."
+  },
+  {
+   "id": "p4",
+   "label": "First baptisms and the Kodiak mission",
+   "ref": "History of the American church",
+   "lines": [
+    6788,
+    7058
+   ],
+   "anchor": {
+    "line": 6792,
+    "words": "первыми проповЪдниками"
+   },
+   "speaker": "Veniaminov",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Russian hunters were the first baptisers, more for profit than from zeal, he says; a mission came after Shelikhov's request; Yuvenaly was killed; Makary baptised the Aleuts of the district in 1795.",
+   "limit": "A history written decades later, with a story of Yuvenaly's death reported from those he says told it. Scanned dates should be checked."
+  },
+  {
+   "id": "p5",
+   "label": "The district's church before and after a resident priest",
+   "ref": "The Unalaska church",
+   "lines": [
+    7219,
+    7370
+   ],
+   "anchor": {
+    "line": 7256,
+    "words": "Въ разсуждеши учен!я въры"
+   },
+   "speaker": "Veniaminov",
+   "questions": [
+    "C7.S1",
+    "C5.S6b",
+    "C10.S6"
+   ],
+   "establishes": "Until 1824 there was no resident priest, so lay baptism and common prayer carried the faith. Later came a church, chapels, island contributions and Aleut translations that many read.",
+   "limit": "One district as its churchman reports it. Some scanned years are plainly wrong and should be checked against page images."
+  },
+  {
+   "id": "p6",
+   "label": "Why the Aleuts died: the years of Russian violence",
+   "ref": "Section Two, causes of decline, second period",
+   "lines": [
+    8326,
+    8812
+   ],
+   "anchor": {
+    "line": 8752,
+    "words": "былиг необходимы"
+   },
+   "speaker": "Veniaminov, naming traders and citing Berkh, Davydov and Sarychev",
+   "questions": [],
+   "establishes": "He records massacres by Solovyev and others, accepts Davydov's count of Solovyev's victims, and finds Sarychev's five thousand killed probable, even too moderate. He partly excuses the first Russians, but hardly those who followed.",
+   "limit": "His totals rest on earlier writers and on what he was told; Berkh gave far lower figures. The scanned numbers need checking. He partly excuses the earliest violence, a judgement to weigh."
+  },
+  {
+   "id": "p7",
+   "label": "What enlightenment should and should not do",
+   "ref": "Section Two, view on enlightenment",
+   "lines": [
+    14255,
+    14345
+   ],
+   "anchor": {
+    "line": 14320,
+    "words": "надобно стараться вывесть"
+   },
+   "speaker": "Veniaminov",
+   "questions": [],
+   "establishes": "He argues that bringing people out of ignorance must not strip them of their good qualities or happiness. He calls the Aleuts an example of its benefit, yet says good customs were lost.",
+   "limit": "He speaks of 'savages' and takes it that they should be enlightened; this is a churchman's programme, not an Aleut view."
+  },
+  {
+   "id": "p8",
+   "label": "Changes he credits to the faith",
+   "ref": "Section Two, view on enlightenment",
+   "lines": [
+    14481,
+    14606
+   ],
+   "anchor": {
+    "line": 14555,
+    "words": "Алеуты, въ прежнемъ состоян!и"
+   },
+   "speaker": "Veniaminov",
+   "questions": [
+    "C8.S3",
+    "C10.S2"
+   ],
+   "establishes": "He says patience and sharing took Christian meaning, killing slaves to serve the dead stopped, and old feuds with their neighbours ceased.",
+   "limit": "A favourable summing up by the man who ministered there; it follows a list of harms he also saw, lines 14342-14464."
+  }
+ ]
+}

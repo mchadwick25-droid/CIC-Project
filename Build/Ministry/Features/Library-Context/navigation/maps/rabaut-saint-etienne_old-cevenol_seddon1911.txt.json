@@ -1,0 +1,20 @@
+{"file":"rabaut-saint-etienne_old-cevenol_seddon1911.txt","sha256":"9b1cf326e62677919b6e599ddc9615df2539940be325eedc45eac2a9c9bb2852","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":30942,"covered":0.985,"families":{"chapter":{"n":17,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":1595,"ok":true}},"contents_lines":[]},"sections":[
+["preface",1,"PREFACE",77,140,431,1,"a472c2d0bd46"],
+["chapter1",1,"CHAPTER I.",142,321,1562,0,"43a05f1743bf"],
+["chapter2",1,"CHAPTER II.",324,388,552,0,"d612d6e671ae"],
+["chapter3",1,"CHAPTER III.",391,668,2370,0,"2d62ec58e6a7"],
+["chapter4",1,"CHAPTER IV.",671,869,1629,0,"24b07646e0d1"],
+["chapter5",1,"CHAPTER V.",872,1128,2192,0,"49c65f02c360"],
+["chapter6",1,"CHAPTER VI.",1131,1336,1743,0,"71d666fcddb3"],
+["chapter7",1,"CHAPTER VII.",1339,1474,1084,0,"8d04dc0e2d96"],
+["chapter8",1,"CHAPTER VIII.",1477,1595,1003,0,"dfec58e429ed"],
+["chapter9",1,"CHAPTER IX.",1598,1880,2400,0,"2e71d4d0fa2c"],
+["chapter10",1,"CHAPTER X.",1883,2144,2144,0,"e82fadfa6813"],
+["chapter11",1,"CHAPTER XI.",2147,2296,1322,0,"916b7e18ee69"],
+["chapter12",1,"CHAPTER XII.",2299,2706,3525,0,"7970ddf9bc9b"],
+["chapter13",1,"CHAPTER XIII.",2709,2781,608,0,"bdc110befab0"],
+["chapter14",1,"CHAPTER XIV.",2784,2872,732,0,"2adafa36fbdc"],
+["chapter15",1,"CHAPTER XV.",2875,2928,438,0,"5e09d20a1a29"],
+["chapter16",1,"CHAPTER XVI.",2931,3415,4096,0,"102b55e0efe7"],
+["chapter17",1,"CHAPTER XVII.",3418,3806,3064,0,"4034f9f4e5a2"]
+]}

@@ -1,0 +1,468 @@
+{
+ "schema_version": 1,
+ "work_key": "cloud-of-unknowing-book-of-contemplation-underhill/the-cloud-of-unknowing-modern-spelling-from-harley-674-ed-ev",
+ "file": "cloud-of-unknowing_book-of-contemplation_underhill1912.txt",
+ "title": "The Cloud of Unknowing, in modern spelling, edited by Evelyn Underhill",
+ "row_ids": [
+  "cloud-of-unknowing_book-of-contemplation_underhill1912--the-cloud-of-unknowing-modern-spelling-from-harley-674-ed-evelyn-underhill"
+ ],
+ "work_lines": [
+  1389,
+  9587
+ ],
+ "in_brief": "An unnamed English teacher shows a young disciple a way of prayer that reaches God by love rather than thought. He limits who should read it. Editors place it in the fourteenth century and disagree about who wrote it. This 1912 text is in modern spelling.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is unnamed. Underhill says nothing is known of him beyond what seems clear from his writings: a cloistered monk devoted to contemplation.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 355,
+     "words": "Nothing is known of him; beyond"
+    },
+    {
+     "line": 357,
+     "words": "writings, that he was a cloistered"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "McCann, editing in 1924, calls the authorship unsolved and pictures a university man turned country rector; he reports another scholar's view of a secular priest.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 323,
+     "words": "the problem of the authorship",
+     "file": "cloud-of-unknowing_cloud-and-other-treatises_mccann1924.txt"
+    },
+    {
+     "line": 387,
+     "words": "not a religious at all, but a secular priest",
+     "file": "cloud-of-unknowing_cloud-and-other-treatises_mccann1924.txt"
+    },
+    {
+     "line": 507,
+     "words": "became incumbent",
+     "file": "cloud-of-unknowing_cloud-and-other-treatises_mccann1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Underhill says the attempt to identify the author with Walter Hilton has completely failed. McCann agrees it has won no acceptance, but calls it not without plausibility.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "The attempt to identify this"
+    },
+    {
+     "line": 407,
+     "words": "has completely failed"
+    },
+    {
+     "line": 330,
+     "words": "The first attribution, though not",
+     "file": "cloud-of-unknowing_cloud-and-other-treatises_mccann1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "McCann places the Cloud somewhere about the middle of the fourteenth century.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "Cloud of Unknowing was written in",
+     "file": "cloud-of-unknowing_cloud-and-other-treatises_mccann1924.txt"
+    },
+    {
+     "line": 211,
+     "words": "England somewhere about the middle",
+     "file": "cloud-of-unknowing_cloud-and-other-treatises_mccann1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a book of guidance on contemplative prayer in seventy-five chapters, opened by a prayer, a prologue and an address to a friend.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1507,
+     "words": "This book is distinguished in"
+    },
+    {
+     "line": 2421,
+     "words": "GHOSTLY FRIEND IN GOD"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The author writes to a 'ghostly friend in God' who is moving into a solitary form of life; words put in the disciple's mouth give his age as twenty-four.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2421,
+     "words": "GHOSTLY FRIEND IN GOD"
+    },
+    {
+     "line": 2881,
+     "words": "have unto this day, now of four and"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He forbids the book to be passed on except to one whom its holder judges set on following Christ to the highest contemplative living, and asks that it be read whole.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1421,
+     "words": "neither thou read it, nor write it"
+    },
+    {
+     "line": 1450,
+     "words": "thee, for to take him time to read it"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The author writes because he believes God has led his reader step by step from the common life of Christians toward a solitary life, with a perfect state still ahead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2447,
+     "words": "boisterous beholding, four degrees"
+    },
+    {
+     "line": 2502,
+     "words": "hath privily pulled thee to the third"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Underhill says he took the frame of his thought from Dionysius the Areopagite and his psychology from Richard of St Victor, without merely copying them.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 439,
+     "words": "mystical genius, of strongly marked"
+    },
+    {
+     "line": 442,
+     "words": "his philosophy from Dionysius the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It holds that God may be reached in this life by love but not by knowing, and that during this work even thoughts of God's kindness go under a cloud of forgetting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3185,
+     "words": "He may well be loved, but not thought"
+    },
+    {
+     "line": 3585,
+     "words": "why, love may reach to God in this"
+    },
+    {
+     "line": 3193,
+     "words": "cast down and covered with a cloud of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The treatise was written in English of the fourteenth century; this edition is not in the original wording but in Underhill's modern spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "in modern spelling from Harley 674"
+    },
+    {
+     "line": 1273,
+     "words": "has therefore been modernised"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Underhill based her 1912 text on Harleian 674, collated with other British Museum manuscripts, and aimed it at general readers, replacing most obsolete words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1156,
+     "words": "shortened form. The present edition"
+    },
+    {
+     "line": 1269,
+     "words": "for the general reader and lover of"
+    },
+    {
+     "line": 1279,
+     "words": "tion, obsolete words have been"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Underhill lists six manuscripts in the British Museum and says the Benedictine Augustine Baker, who died in 1641, used the book much and wrote a long exposition of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1144,
+     "words": "Six manuscripts of the Cloud are in"
+    },
+    {
+     "line": 1176,
+     "words": "celebrated Benedictine ascetic"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "She attributes to the same hand four short letters and tracts, among them the Epistle of Privy Counsel; some critics, she notes, have disputed this.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "number. They are, first, The Cloud of"
+    },
+    {
+     "line": 423,
+     "words": "critics have even disputed the claim"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The author himself warns that some matters are left hanging and explained only later, so reading one part alone may easily lead into error.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1452,
+     "words": "For peradventure there is some matter"
+    },
+    {
+     "line": 1459,
+     "words": "adventure he might lightly be led into"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Underhill says the book had been printed only once before, by Henry Collins in 1871, from an unknown manuscript that differs widely from the British Museum copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1189,
+     "words": "once been printed: in 1871, by the Rev."
+    },
+    {
+     "line": 1203,
+     "words": "was made is unknown to us. It differs"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Underhill's introduction, lines 273-1300, for where in England the book was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who may read the book, and how",
+   "ref": "Prologue",
+   "lines": [
+    1408,
+    1506
+   ],
+   "anchor": {
+    "line": 1421,
+    "words": "neither thou read it, nor write it"
+   },
+   "speaker": "The author, charging whoever holds the book",
+   "questions": [],
+   "establishes": "He does not want chatterers or the merely curious, learned or not, to see it, allows it to some active people with inward stirrings, and insists it be read all through.",
+   "limit": "The author's own limits on his readers. They show whom he had in view, not who actually read it."
+  },
+  {
+   "id": "p2",
+   "label": "Short stirrings of the will, and what 'darkness' means",
+   "ref": "Chapter 4",
+   "lines": [
+    2683,
+    3051
+   ],
+   "anchor": {
+    "line": 3041,
+    "words": "For when I say darkness, I mean a"
+   },
+   "speaker": "The author, answering a question put in the disciple's voice",
+   "questions": [
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "The work is a sudden stirring of the will to God; it cannot be got by wit or imagination; the cloud means a lack of knowing, not weather.",
+   "limit": "One teacher instructing a disciple in a specialised practice. It is not advice for every Christian's prayers."
+  },
+  {
+   "id": "p3",
+   "label": "God cannot be thought, only loved",
+   "ref": "Chapters 6-7",
+   "lines": [
+    3153,
+    3366
+   ],
+   "anchor": {
+    "line": 3185,
+    "words": "He may well be loved, but not thought"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C2.S6",
+    "C7.S3"
+   ],
+   "establishes": "God can be held by love but not by thought; even holy meditations are put down during this work; a single word like God or Love serves.",
+   "limit": "He requires long meditation on sin, the Passion and God's goodness first. The setting aside belongs to this one work."
+  },
+  {
+   "id": "p4",
+   "label": "Families and friends complain of contemplatives",
+   "ref": "Chapters 18-19",
+   "lines": [
+    4496,
+    4648
+   ],
+   "anchor": {
+    "line": 4526,
+    "words": "all their next friends"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "When someone leaves outward business for contemplative life, kin and friends protest, as Martha did; he grants that many have fallen, and asks that the complainers be excused for their ignorance.",
+   "limit": "One writer defending a calling. The complaints are reported from his side."
+  },
+  {
+   "id": "p5",
+   "label": "The work is God's free gift",
+   "ref": "Chapter 34",
+   "lines": [
+    5731,
+    5881
+   ],
+   "anchor": {
+    "line": 5746,
+    "words": "is the work of only God, specially"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "No method brings a soul to this work. God gives it without any desert, neither for innocence nor withheld for sin, and the ability to receive it comes only with the gift.",
+   "limit": "It speaks of the grace for contemplation, not of how sinners are saved."
+  },
+  {
+   "id": "p6",
+   "label": "Sweet sensations in prayer and what to make of them",
+   "ref": "Chapters 48-49",
+   "lines": [
+    7016,
+    7200
+   ],
+   "anchor": {
+    "line": 7165,
+    "words": "Such a good will is the substance"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Body and spirit both serve God. Sweetness rising from within need not be suspected; sounds and sweetness coming suddenly from outside should be. The substance of perfection is a good will.",
+   "limit": "He sends the reader to another writer for telling good from evil experiences, advising only that they not be fully trusted until the Spirit or a discreet father confirms them."
+  },
+  {
+   "id": "p7",
+   "label": "Against learned pride that leaves Church teaching",
+   "ref": "Chapter 56",
+   "lines": [
+    7824,
+    7883
+   ],
+   "anchor": {
+    "line": 7830,
+    "words": "the common doctrine and counsel of Holy"
+   },
+   "speaker": "The author",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Those who trust their own learning over the common doctrine of Holy Church end, he says, by blaspheming sacraments and saints; he calls such heretics Antichrist's disciples.",
+   "limit": "Hostile language about unnamed opponents, including charges about their private lives that are not evidence of anyone's conduct."
+  },
+  {
+   "id": "p8",
+   "label": "How to tell whether God is calling you",
+   "ref": "Chapters 74-75",
+   "lines": [
+    9353,
+    9584
+   ],
+   "anchor": {
+    "line": 9551,
+    "words": "token without error, that he is called"
+   },
+   "speaker": "The author",
+   "questions": [],
+   "establishes": "The reader may leave this way for another without blame; signs of a call are a cleansed conscience, constant return to the practice, and greater longing after it is withdrawn.",
+   "limit": "Tests for one particular calling, to be used with counsel. Liking the book is not a sign, he says."
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "coppe-fiery-flying-roll-with-second-fiery-flying-r/coppe-a-fiery-flying-roll-with-the-second-roll-1649",
+ "file": "coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649.txt",
+ "title": "Abiezer Coppe, A Fiery Flying Roll, with the second roll (1649)",
+ "row_ids": [
+  "coppe_fiery-flying-roll-with-second-fiery-flying-roule_1649--coppe-a-fiery-flying-roll-with-the-second-roll-1649"
+ ],
+ "work_lines": [
+  12,
+  2470
+ ],
+ "in_brief": "A prophetic tract of 1649, catalogued as Abiezer Coppe's, warning the rich and powerful that God will level them into community, though not by the sword. The writer speaks in God's voice and tells of his own provocative acts. The scan is badly damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page and preface use the name 'Auxilium Patris'. The Library's file takes the name Abiezer Coppe from the host library's record.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "Ee,wbicbu. T(r AUXILIKM r ATRIS ^3"
+    },
+    {
+     "line": 1265,
+     "words": "P^AUXILIUM PATRIS"
+    },
+    {
+     "line": 2,
+     "words": "the author's name is the host record's"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1649, and the second roll tells of a meeting on 30 September 1649 as recent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "inthe beginning of that notable day"
+    },
+    {
+     "line": 1477,
+     "words": "laft Lords day Septem. 30. 1^49"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The title page says it was printed in London, and the writer says he proclaimed the day of the Lord through London and Southwark.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "Imprinted at Jlo/;;to;?"
+    },
+    {
+     "line": 1720,
+     "words": "proclaiming the day of the Lord throughout Lpndott"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface says that during four days and nights of visions he was told to write to London. A roll was thrust into his mouth; he ate it and brought it forth as this work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "for the fpace of foiirc daycs"
+    },
+    {
+     "line": 214,
+     "words": "h'svft?cn ^^ \"P ^^ LcrJcrJ^ * to LcHdon^x.\\\\2iX. great City, write,"
+    },
+    {
+     "line": 219,
+     "words": "it wasfnatchtoucofmyhand, & the R.0II"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The first roll addresses the great ones of the earth; the second is addressed to all inhabitants of the earth, especially the rich.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1235,
+     "words": "All the Inhabitants of the earthy"
+    },
+    {
+     "line": 414,
+     "words": "A word from the Lord to all the Great Ones"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a prophetic warning tract that speaks as 'Thus saith the Lord', mixed with the writer's own stories of what he did.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 925,
+     "words": "Be filent, O sllflcOi"
+    },
+    {
+     "line": 1477,
+     "words": "met X him in open field"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer claims that God, the 'universal Love', dwells in his own body, and often speaks in God's voice and his own without a clear break.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1179,
+     "words": "who d wcll.th in the form-e oC"
+    },
+    {
+     "line": 636,
+     "words": "Eternail God, who am Vniverfall Love"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He announces God as the great Leveller who will bring equality and community, but says this will not come by sword, and refuses to fight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 633,
+     "words": "confound it into parity"
+    },
+    {
+     "line": 663,
+     "words": "fcornt to fight for any iMng"
+    },
+    {
+     "line": 680,
+     "words": "not by fwcrd"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He describes shocking acts on purpose, such as eating with Gypsies and embracing them, and says God uses 'base things' to confound respectable holiness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1818,
+     "words": "Ichofebafe things when I fate downe"
+    },
+    {
+     "line": 1893,
+     "words": "confounded by bafe things"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The writer presents himself in the line of biblical prophets, naming Ezekiel and Hosea, who acted strange signs in public.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1629,
+     "words": "feems to be"
+    },
+    {
+     "line": 1633,
+     "words": "that I am hisbrother"
+    },
+    {
+     "line": 1655,
+     "words": "who went in to a whore"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text comes from a 1973 photographic facsimile, by the Rota at Exeter, of the British Museum copy of the 1649 print.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "published by The Rota at the University of Exeter in 1973"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "A second roll is printed with the first. The library also holds that second roll from a different scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "which the Library also holds from another scan"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "It is seventeenth-century English. The held scan is very damaged in places, so wording must be checked against page images before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR fair to poor"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "He declares that sin is finished and ended. He says he can, if he wills, kiss ladies and love his neighbour's wife as himself without sin, but that the strict 'Precisian' dare not.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "is fioiihcd and ended"
+    },
+    {
+     "line": 792,
+     "words": "7 Th^itnnnesndtrsn'greriion' is finifli:, its a mecre riddle,"
+    },
+    {
+     "line": 1831,
+     "words": "love my neigh"
+    },
+    {
+     "line": 1835,
+     "words": "do but blow"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "file header and title pages, lines 1-62 and 1229-1285"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The preface's vision and command to write",
+   "ref": "Preface",
+   "lines": [
+    63,
+    234
+   ],
+   "anchor": {
+    "line": 199,
+    "words": "for the fpace of foiirc daycs"
+   },
+   "speaker": "The writer, in the first person",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He tells of losing all, hearing thunder, seeing light, sinking into hell and glory, and receiving visions for four days, ending in a command to write.",
+   "limit": "One man's own account of an extreme experience, given to support his message. The scan is badly damaged here."
+  },
+  {
+   "id": "p2",
+   "label": "God the Leveller, not by sword",
+   "ref": "First roll, ch. 1",
+   "lines": [
+    445,
+    696
+   ],
+   "anchor": {
+    "line": 663,
+    "words": "fcornt to fight for any iMng"
+   },
+   "speaker": "The writer, speaking for God",
+   "questions": [
+    "C10.S1",
+    "C9.S4"
+   ],
+   "establishes": "He warns the powerful that God will level honour and riches into equality and community, and says it will happen by God's Spirit, not by sword.",
+   "limit": "A prophetic threat from a 1649 radical; it is not a programme of action and not representative of churches of the time."
+  },
+  {
+   "id": "p3",
+   "label": "Bow to beggars and free prisoners",
+   "ref": "First roll, ch. 2",
+   "lines": [
+    699,
+    911
+   ],
+   "anchor": {
+    "line": 714,
+    "words": "G^xe more, I riy,oy;n them"
+   },
+   "speaker": "The writer, speaking for God",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He commands the great to treat beggars and prisoners as their own flesh, release them and take them in; later he defends a holy kind of swearing.",
+   "limit": "One writer's demand in prophetic voice. The chapter mixes care for the poor with deliberately provocative claims."
+  },
+  {
+   "id": "p4",
+   "label": "The cries of the poor and the shot Levellers",
+   "ref": "First roll, chs. 3-4",
+   "lines": [
+    918,
+    1105
+   ],
+   "anchor": {
+    "line": 1027,
+    "words": "fiuPidreds of pcore wretches dyed with' hungerl"
+   },
+   "speaker": "The writer, speaking for God",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "God is said to hear cries against tithes and taxes, to call executed Levellers martyrs if sincere, and to condemn feasting while the poor starve.",
+   "limit": "A polemic against England's rulers in 1649. The figure of a hundred dead of hunger is something he says he heard."
+  },
+  {
+   "id": "p5",
+   "label": "Street preaching and attack on gathered churches",
+   "ref": "First roll, chs. 5-6",
+   "lines": [
+    1106,
+    1228
+   ],
+   "anchor": {
+    "line": 1204,
+    "words": "The Dcvill (in you J roared out,"
+   },
+   "speaker": "The writer, partly speaking for God",
+   "questions": [],
+   "establishes": "He tells of twelve or thirteen days proclaiming in London streets, giving money to beggars, and being mobbed when he spoke to a congregation, which he denounces.",
+   "limit": "His own account of disputed events. It does not give the congregation's side."
+  },
+  {
+   "id": "p6",
+   "label": "Giving all to a poor deformed man",
+   "ref": "Second roll, ch. 3",
+   "lines": [
+    1467,
+    1610
+   ],
+   "anchor": {
+    "line": 1477,
+    "words": "met X him in open field"
+   },
+   "speaker": "The writer, telling his own story",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "He tells how he met a poor deformed man, was urged inwardly to give little, and rode off. Feeling judged, he gave all his money, then bowed to him seven times.",
+   "limit": "A first-person story told as both history and allegory. It shows his ideal of giving, not a church rule."
+  },
+  {
+   "id": "p7",
+   "label": "Base things confound holy things",
+   "ref": "Second roll, ch. 5",
+   "lines": [
+    1696,
+    1965
+   ],
+   "anchor": {
+    "line": 1818,
+    "words": "Ichofebafe things when I fate downe"
+   },
+   "speaker": "The writer, partly speaking for God",
+   "questions": [],
+   "establishes": "He recounts embracing outcasts and argues from David's dancing that God chooses despised things to overturn respectable religion, including family duties and ordinances.",
+   "limit": "Deliberately shocking rhetoric, including sexual language and a claim to be free of sin. It should not be read as typical of any church."
+  },
+  {
+   "id": "p8",
+   "label": "True communion: all things common",
+   "ref": "Second roll, chs. 7-8",
+   "lines": [
+    2111,
+    2465
+   ],
+   "anchor": {
+    "line": 2313,
+    "words": "The true Communion amongft men"
+   },
+   "speaker": "The writer, with an imagined 'harlot' religion answering",
+   "questions": [
+    "C10.S3",
+    "C7.S2"
+   ],
+   "establishes": "He says true communion is having all things in common and breaking bread with the hungry, and mocks the sacraments of Presbyterians, Independents and others.",
+   "limit": "Much of this is a dialogue; some lines voice the religion he attacks. It is his own radical view."
+  }
+ ]
+}

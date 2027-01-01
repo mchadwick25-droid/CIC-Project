@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "mirk-instructions-for-parish-priests-enm-peacock18/instructions-for-parish-priests-ed-edward-peacock-eets-os-31",
+ "file": "mirk_instructions-for-parish-priests-enm_peacock1868.txt",
+ "title": "John Mirk's Instructions for Parish Priests, a handbook in English verse",
+ "row_ids": [
+  "mirk_instructions-for-parish-priests-enm_peacock1868--instructions-for-parish-priests-ed-edward-peacock-eets-os-31"
+ ],
+ "work_lines": [
+  2650,
+  8742
+ ],
+ "in_brief": "A rhymed English handbook by John Mirk, a canon of Lilleshall, telling parish priests of modest learning how to live, what to teach, and how to give the sacraments and hear confessions. A closing note says it was translated from Latin. It states what ought to happen.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The closing Latin note names the translator as brother John Mirk, a canon regular of the monastery of Lilleshall.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8740,
+     "words": "regularem Monasterij de Lylleshul"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "The same note calls the work the tract named Pars Oculi, turned from Latin into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8738,
+     "words": "qui dicitur pars oculi de latino in"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Peacock had not found the Latin original. He rejects two suggestions: John de Burgo's Pupilla Oculi, and the Manuale Sacerdotis of Johannes Miraeus, prior of Lilleshall, which he calls an independent work.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2466,
+     "words": "we cannot at present put our hands upon"
+    },
+    {
+     "line": 2447,
+     "words": "it is a versified translation of John De Burgo"
+    },
+    {
+     "line": 2464,
+     "words": "quite an independent work"
+    },
+    {
+     "line": 2454,
+     "words": "The Manuale Sacerdotis of Johannes Miraeus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Peacock judged the manuscript copy he printed to be written no later than 1450, perhaps a little earlier, in language somewhat older than the copy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2400,
+     "words": "not later than the year"
+    },
+    {
+     "line": 2401,
+     "words": "but the language is of a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It speaks to the parish priest who is not a great scholar, and at the end says it was made for those without books of their own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2684,
+     "words": "^ef thow be not grete clerk"
+    },
+    {
+     "line": 8720,
+     "words": "pat haue no bokes of here owne"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "It opens by complaining that priests are blind in God's law and, for lack of learning, lead people into sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2670,
+     "words": "So fareu prestes now by dawe"
+    },
+    {
+     "line": 2679,
+     "words": "aUe ys for defawte of lore"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a practical manual in rhyming English verse: how a priest should live, what to teach, how to give the sacraments and how to hear confessions.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2691,
+     "words": "How thow schalt thy paresche preche"
+    },
+    {
+     "line": 4888,
+     "words": "NOw y praye j^e take gode hede"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The verse is in Middle English, with Latin headings and Latin forms of words for rites such as absolution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2661,
+     "words": "Propter presbiteriim parochialem instruendum"
+    },
+    {
+     "line": 8018,
+     "words": "absoluo te ab hijs -peccatis michi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The voice is a canon regular teaching parish clergy what the church requires of them and their people. It tells what ought to happen, not what did.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2893,
+     "words": "thow moste also preche"
+    },
+    {
+     "line": 8740,
+     "words": "regularem Monasterij de Lylleshul"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Edward Peacock's edition for the Early English Text Society prints British Museum Cotton Claudius A. II, noting readings of interest from two Bodleian manuscripts in the Douce collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2399,
+     "words": "from which the present imprint is made"
+    },
+    {
+     "line": 2403,
+     "words": "late Mr. Deuce's collections in the Bodleian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Peacock says Mirk also wrote the Festial, a book of English sermons for the feasts of the year, copied in the same manuscript volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2437,
+     "words": "Mirk was the author of another book"
+    },
+    {
+     "line": 2439,
+     "words": "A copy is preserved in the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The service of excommunication is not from the base manuscript: the edition supplies the whole of it from Douce 103.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4564,
+     "words": "The whole of this Sekvice fok Excommunication is supplied"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This uncorrected scan mixes Peacock's modern side notes and footnotes into the verse and misreads old letters. Do not quote side notes as Mirk.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2704,
+     "words": "lead the blind"
+    },
+    {
+     "line": 9,
+     "words": "readable with misread letters"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Peacock's 1867 preface praises the book as remarkably free of superstition. That is his own judgment as a Victorian editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2486,
+     "words": "should be so free from"
+    },
+    {
+     "line": 2646,
+     "words": "September 9, 1867."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year of composition: Peacock preface, lines 2393-2647; opening, lines 2661-2700; closing lines and colophon, lines 8700-8742"
+  },
+  {
+   "field": "place",
+   "looked_in": "where it was written, beyond the author's house: Peacock preface, lines 2393-2647; colophon, lines 8730-8742"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ignorant priests, and how a priest should live",
+   "ref": "Opening, verses 1-68 and what follows",
+   "lines": [
+    2661,
+    2905
+   ],
+   "anchor": {
+    "line": 2670,
+    "words": "So fareu prestes now by dawe"
+   },
+   "speaker": "Mirk to the parish priest",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Priests who lack learning lead people into sin. A priest must be chaste, truthful and mild, avoid taverns, trade, sports and fine clothes, give hospitality and read the psalter.",
+   "limit": "A standard set for priests, with a general complaint about them. It does not measure how many fell short."
+  },
+  {
+   "id": "p2",
+   "label": "Baptism in danger, by midwife or parents",
+   "ref": "On women with child and baptism",
+   "lines": [
+    2906,
+    3082
+   ],
+   "anchor": {
+    "line": 2924,
+    "words": "And teche the mydewyf neuer the latere"
+   },
+   "speaker": "Mirk to the parish priest",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Midwives are to baptise a child in danger, even half born, with the right words in English or Latin; if no one else can, a parent may.",
+   "limit": "Instruction, including a direction to cut open a dead mother to save the child. It shows the rule taught, not particular births."
+  },
+  {
+   "id": "p3",
+   "label": "Easter communion, the real presence and church behaviour",
+   "ref": "On the sacrament of the altar",
+   "lines": [
+    3361,
+    3608
+   ],
+   "anchor": {
+    "line": 3378,
+    "words": "Hyt ys goddes body"
+   },
+   "speaker": "Mirk, giving words for the priest to teach",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Adults confess and receive at Easter, believing the bread is Christ's body; the cup given them holds only wine and water. In church they kneel, stop chatter and greet the raised host.",
+   "limit": "What the priest was to teach, with promised benefits of seeing the host. Not evidence of how parishioners actually behaved."
+  },
+  {
+   "id": "p4",
+   "label": "Witchcraft, usury and vows between spouses",
+   "ref": "On witchcraft, usury and vows",
+   "lines": [
+    3718,
+    3805
+   ],
+   "anchor": {
+    "line": 3741,
+    "words": "Vsure and okere J^at beth al on"
+   },
+   "speaker": "Mirk to the parish priest",
+   "questions": [
+    "C13.S6",
+    "C10.S5"
+   ],
+   "establishes": "Charms for healing are called the devil's deceit. Lending for gain and raising prices for credit are grave sin. Neither spouse may vow penance, chastity or most pilgrimages without the other.",
+   "limit": "Brief prohibitions for preaching. They do not show how common these practices were or how offenders were treated."
+  },
+  {
+   "id": "p5",
+   "label": "The great sentence of excommunication",
+   "ref": "The service supplied from Douce 103",
+   "lines": [
+    4564,
+    4878
+   ],
+   "anchor": {
+    "line": 4570,
+    "words": "The gret sentence I write her^"
+   },
+   "speaker": "The service text the priest is to pronounce",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Two or three times a year the priest curses offenders, among them heretics, usurers, false witnesses and those who withhold tithes, with bell and candle, until they amend.",
+   "limit": "Supplied by the editor from another manuscript. It is a set formula; it does not show anyone actually excommunicated."
+  },
+  {
+   "id": "p6",
+   "label": "How to hear confession",
+   "ref": "De modo audiendi confessionem",
+   "lines": [
+    4886,
+    5320
+   ],
+   "anchor": {
+    "line": 4935,
+    "words": "when any mon I-schryue wole be"
+   },
+   "speaker": "Mirk to the priest as confessor",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The penitent confesses to their own parish priest unless there is cause to go elsewhere. The priest hides his eyes, does not look at a woman's face, and gently encourages.",
+   "limit": "A model of how confession should go. The exceptions listed, including a priest's own misconduct, are rules, not reported cases."
+  },
+  {
+   "id": "p7",
+   "label": "Fitting penance to the sorrow and the person",
+   "ref": "On giving penance",
+   "lines": [
+    7515,
+    7605
+   ],
+   "anchor": {
+    "line": 7534,
+    "words": "A-bregge hys penauwce"
+   },
+   "speaker": "Mirk to the priest as confessor",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Ease penance for the truly sorry; give what the person will actually do. Shield a wife from her husband noticing. A light penance leading to purgatory beats one so heavy it leads to hell.",
+   "limit": "One manual's advice on discretion to confessors. It does not show what penances priests actually gave."
+  },
+  {
+   "id": "p8",
+   "label": "Questions and prayer for the dying",
+   "ref": "Extreme unction",
+   "lines": [
+    8055,
+    8184
+   ],
+   "anchor": {
+    "line": 8116,
+    "words": "dyest in crysten fay"
+   },
+   "speaker": "Mirk to the priest, with words for the sick person",
+   "questions": [
+    "C7.S7",
+    "C4.S1"
+   ],
+   "establishes": "Anointing is for those near death. The sick are asked whether they die in the faith, repent, and trust Christ's Passion to save them and no other way.",
+   "limit": "A bedside script for priests. It shows what a dying person was asked to affirm, not what any person felt."
+  }
+ ]
+}

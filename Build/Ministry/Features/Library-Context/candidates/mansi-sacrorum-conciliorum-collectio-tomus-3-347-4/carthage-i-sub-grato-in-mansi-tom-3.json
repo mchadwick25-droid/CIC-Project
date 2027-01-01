@@ -1,0 +1,364 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-3-347-4/carthage-i-sub-grato-in-mansi-tom-3",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt",
+ "title": "The first Council of Carthage under Bishop Gratus (in Mansi, volume 3)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--carthage-i-sub-grato-in-mansi-tom-3"
+ ],
+ "work_lines": [
+  14703,
+  16291
+ ],
+ "in_brief": "A record of the African bishops who met at Carthage under Gratus, probably in the late 340s. After thanking God that the Donatist split had ended, they set fourteen rules on rebaptism, martyrs and church discipline. Mansi prints it twice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Bishops from several African provinces, meeting at Carthage with Gratus, bishop of Carthage. Gratus and other named bishops propose rules and the assembly answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15743,
+     "words": "Orr Gratusepifcopus * Carthaginis in"
+    },
+    {
+     "line": 15745,
+     "words": "qui ex diverfis provinciis Africanis ad"
+    },
+    {
+     "line": 15998,
+     "words": "Privatus epifcopus * Begefelitanus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor Binius places the council about 348 or 349, after the council of Sardica and before the emperor Constans died.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15494,
+     "words": "Anno nimirum pontificatus ipiius"
+    },
+    {
+     "line": 15496,
+     "words": "Hanc fynodum poft Ae ea concilium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Hefele, a nineteenth-century historian, dates the synod between 345 and 348.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 11692,
+     "words": "now held a Synod at Carthage, between 345"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Gratus opens by thanking God for ending the schism and for prompting the emperor to seek unity and send Paul and Macarius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15753,
+     "words": "Gratias Deo omnipotenti & Chrifto Jefu"
+    },
+    {
+     "line": 15756,
+     "words": "qui imperavit religiofifflimo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The printed text names the emperor Constantine. An editor's note reports Baronius's view that Constans should be read.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15756,
+     "words": "qui imperavit religiofifflimo"
+    },
+    {
+     "line": 15518,
+     "words": "Religi ofiffimo Conflantino imperator"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The council speaks for the Catholic side of the African split. It treats the Donatist schism as ended and calls rebaptism unlawful.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15754,
+     "words": "gui dedit malis 7 fchifmatis finem"
+    },
+    {
+     "line": 15857,
+     "words": "Inlicitam enim efile fancimus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The editor Binius, citing Optatus, relates force behind the unity Gratus praises: soldiers killed some Circumcellions and drove off others with Donatist clergy, and Donatus of Carthage was banished.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15356,
+     "words": "a Silveftro comite milites armatos poftularent"
+    },
+    {
+     "line": 15361,
+     "words": "quofdam occiderent, ceteros autem fere omnes"
+    },
+    {
+     "line": 15362,
+     "words": "Hac occafione Donatus"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 11676,
+     "words": "violent and severe measures, that the tempora Macariana"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A record of church rules, set out under fourteen headings, each proposed by a bishop and answered or approved, ending with penalties for those who break them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16215,
+     "words": "XIV. Ut laici contemptores canonum"
+    },
+    {
+     "line": 16219,
+     "words": "Gratus epifcopus dixit: Juxta ftatuta"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Gratus recalls a like ruling at the council of Sardica: no one should take over a person belonging to another bishop's people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16044,
+     "words": "cuftodit: nam & memini"
+    },
+    {
+     "line": 16045,
+     "words": "concilio Sardicenfi fimiliter ftatutum, ut"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Mansi prints the text twice. The second form is one Lucas Holstenius corrected from an old Vatican copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15648,
+     "words": "Arthagineafe fub Grato epifcopo concilium"
+    },
+    {
+     "line": 15670,
+     "words": "A Luca Holftenio corre"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The acts are printed in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15743,
+     "words": "Orr Gratusepifcopus * Carthaginis in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The rules are meant to bind both lay people and clergy, with separate penalties for each.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16278,
+     "words": "Si quis vero ftatuta fupergreflus"
+    },
+    {
+     "line": 16280,
+     "words": "ft laicus eft, communione; fi clericus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The volume also quotes a Donatist account of the martyr Marculus. It calls Paul and Macarius two beasts and accuses Macarius of open cruelty in Numidia.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14795,
+     "words": "qui ex bis duabus beftiis ( Paulo"
+    },
+    {
+     "line": 14799,
+     "words": "apertam crudelitatis barbariem"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gratus opens: thanks for unity, and the council's task",
+   "ref": "Preface (Holstenius's text)",
+   "lines": [
+    15743,
+    15815
+   ],
+   "anchor": {
+    "line": 15753,
+    "words": "Gratias Deo omnipotenti & Chrifto Jefu"
+   },
+   "speaker": "Gratus, bishop of Carthage, addressing the council",
+   "questions": [
+    "C9.S3",
+    "C9.S5"
+   ],
+   "establishes": "Gratus thanks God for ending the schism and for moving the emperor to seek unity and send envoys. He asks the bishops to keep the law firm without being harsh in a time of unity.",
+   "limit": "The Catholic side's own view, in a bishop's opening speech. The scan interleaves columns, and part of the second rule falls inside these lines.",
+   "read_with": "Lines 14703-14810, where a Donatist account describes Macarius's mission as cruelty."
+  },
+  {
+   "id": "p2",
+   "label": "No second baptism after baptism in the Trinity",
+   "ref": "Canon I (Holstenius's text)",
+   "lines": [
+    15779,
+    15860
+   ],
+   "anchor": {
+    "line": 15824,
+    "words": "primum titulum rebaptizationis"
+   },
+   "speaker": "Gratus asks; all the bishops answer",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Asked whether one baptised with a confession of the Trinity may be dipped again, the bishops answer that rebaptism is forbidden and foreign to sound faith and discipline.",
+   "limit": "One African council's ruling, aimed at a local quarrel. Columns are interleaved, so lines from the preface and the second rule sit among these."
+  },
+  {
+   "id": "p3",
+   "label": "Who may be honoured as a martyr",
+   "ref": "Canon II (Holstenius's text)",
+   "lines": [
+    15793,
+    15836
+   ],
+   "anchor": {
+    "line": 15793,
+    "words": "Martyrum dignitatem ne"
+   },
+   "speaker": "Gratus proposes; the bishops agree",
+   "questions": [
+    "C13.S5",
+    "C9.S2"
+   ],
+   "establishes": "No one may call martyrs those given burial only out of mercy, such as people who threw themselves down in frenzy; insulting the martyrs also brings penalties.",
+   "limit": "A ruling on whom to honour, not a description of how often such deaths happened. The Latin is involved and the columns are interleaved.",
+   "read_with": "The editor Binius, lines 15555-15580, reads it against Donatist suicides."
+  },
+  {
+   "id": "p4",
+   "label": "Clergy and vowed women not to share a house with outsiders",
+   "ref": "Canon III (Holstenius's text)",
+   "lines": [
+    15839,
+    15951
+   ],
+   "anchor": {
+    "line": 15839,
+    "words": "III. Ut clerici, vel fanétimoniales famine"
+   },
+   "speaker": "Gratus proposes; the bishops agree",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Clergy and consecrated men or women should not live with outside men or women, to remove suspicion; lay offenders lose communion and clergy lose rank.",
+   "limit": "A disciplinary rule from one council. It states what was forbidden, not how people lived. Other columns intrude in the scan."
+  },
+  {
+   "id": "p5",
+   "label": "Clergy not to lend at interest",
+   "ref": "Canon XIII (Holstenius's text)",
+   "lines": [
+    16157,
+    16213
+   ],
+   "anchor": {
+    "line": 16157,
+    "words": "XIII. Ut non liceat clericis feenerare"
+   },
+   "speaker": "Abundantius of Hadrumetum proposes; Gratus and the bishops answer",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Abundantius asks the council to confirm his own council's ruling that clergy may not lend at interest. Gratus answers that scripture is plain, and what is blamed in lay people is worse in clergy.",
+   "limit": "A rule for African clergy at one council; it says nothing about how common lending was. Lines from the tenth rule are mixed in."
+  },
+  {
+   "id": "p6",
+   "label": "How accused or insolent clergy are judged",
+   "ref": "Canon XI (Holstenius's text)",
+   "lines": [
+    16175,
+    16235
+   ],
+   "anchor": {
+    "line": 16179,
+    "words": "Elpidophorus 3 Cuiccalitanus"
+   },
+   "speaker": "Bishop Elpidophorus proposes; Gratus and the bishops answer",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "A cleric insolent to a senior, or with a case to answer, is heard: a deacon by three neighbouring bishops, a presbyter by six, a bishop by twelve.",
+   "limit": "A procedure as enacted, without cases showing it used. The scan sets other columns among these lines."
+  }
+ ]
+}

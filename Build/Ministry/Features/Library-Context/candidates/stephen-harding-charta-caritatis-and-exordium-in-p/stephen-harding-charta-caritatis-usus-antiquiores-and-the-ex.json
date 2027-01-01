@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "stephen-harding-charta-caritatis-and-exordium-in-p/stephen-harding-charta-caritatis-usus-antiquiores-and-the-ex",
+ "file": "stephen-harding_charta-caritatis-and-exordium-in-pl166-lat_migne1894.txt",
+ "title": "Early Cîteaux texts under Stephen Harding: Bible note, Charter of Charity, customs and founding story",
+ "row_ids": [
+  "stephen-harding_charta-caritatis-and-exordium-in-pl166-lat_migne1894--stephen-harding-charta-caritatis-usus-antiquiores-and-the-exordi"
+ ],
+ "work_lines": [
+  98816,
+  109864
+ ],
+ "in_brief": "Latin founding texts of Cîteaux, printed in 1894 under Abbot Stephen's name: his note on correcting the Bible, the Charter of Charity linking the abbeys, the early customs and the founders' account of leaving Molesme. Not all are his alone, and dates are partly uncertain.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The section gathers a later historical notice, Stephen's note on Bible readings, a sermon, the Charter of Charity, the Cistercian customs (Usus) and a history of the founding (Exordium).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98825,
+     "words": "NOTITIA HISTORICA"
+    },
+    {
+     "line": 99794,
+     "words": "CENSURA DE ALIQUOT LOCIS BIBLIORUM"
+    },
+    {
+     "line": 99976,
+     "words": "CHARTA CHARITATIS"
+    },
+    {
+     "line": 100363,
+     "words": "USUS ANTIQUIORES"
+    },
+    {
+     "line": 109213,
+     "words": "EXORDIUM COENOBII ET ORDINIS CISTERCIENSIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The note on Bible readings speaks in Stephen's own name, as abbot of the New Monastery, to present and future servants of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99803,
+     "words": "Frater STEPHANUS. Novi monasterii abbas"
+    },
+    {
+     "line": 99806,
+     "words": "presentibus et futuris servis Dei salutem"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The edition's preface thinks Stephen the chief author of the Charter but not the only one, since all the abbots and monks agreed it together.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 99962,
+     "words": "precipuurmn quidem iliius fuisse auctorem, non tamen unicum"
+    },
+    {
+     "line": 99963,
+     "words": "eadem constitutio consensu ac deliberatione communi omnium abbatum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The edition says nothing certain is known about who wrote or compiled the book of customs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100409,
+     "words": "De auctore vero seu couscriptore nihil certum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The founding history speaks as 'we Cistercians, the first founders of this church'. Its preface says the order's founders wrote it, at that time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109219,
+     "words": "Nos Cistereienses primi hujus ecclesie funda"
+    },
+    {
+     "line": 109194,
+     "words": "ab iisdem, a quibus ipse ordo conditus est"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The edition says the Charter's year of writing is unknown, but that Pope Calixtus II certainly confirmed it in 1119.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99966,
+     "words": "non consiel quo praecise anno conscripta sit"
+    },
+    {
+     "line": 99967,
+     "words": "simo decimo nono ab eodem summo pontifice Calixto lI fuisse confirmatam"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The edition gives the customs no sure year. It judges them likely compiled with the Charter or soon after, and says additions were made over time for celebrating certain feasts.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 100405,
+     "words": "antiquitatem illi potius quam certum aliquem annum asseremus"
+    },
+    {
+     "line": 100405,
+     "words": "Verosimilius tamen est eum, aut simul cum"
+    },
+    {
+     "line": 100381,
+     "words": "quarundam festivitatum celebratione"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "This scan dates the papal confirmation 1109 in the historical notice but 1119 in the Charter's preface. Check the page image before quoting either year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99653,
+     "words": "Incarnationis Dominiee anno 1109"
+    },
+    {
+     "line": 99966,
+     "words": "centesimo decimo nono ab eodem summo pontifice Calixto"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The Charter's opening says it was made so that monks of abbeys scattered in body might stay joined in spirit and keep future peace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99985,
+     "words": "mutua pacis futurum pracaventes"
+    },
+    {
+     "line": 99987,
+     "words": "monachi eorum per abbatias in diversis mundipartibus corporibusdivisi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The customs were imposed on each monastery of the order, so that all would be bound by the same ways and rites, the edition says.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100375,
+     "words": "concinnatum singulis monasteriis, iisdem. moribus"
+    },
+    {
+     "line": 100376,
+     "words": "ac ritibus inter se colligandis, tmperarunt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The founding history gives the founders' own side: they left Molesme because the Rule of Benedict they had vowed was not being kept there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109353,
+     "words": "de transgressione Re"
+    },
+    {
+     "line": 109357,
+     "words": "servaturos promisisse, eamque minime"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The texts are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99992,
+     "words": "INCIPIT CHARTA. CHARITATIS"
+    },
+    {
+     "line": 109219,
+     "words": "Nos Cistereienses primi hujus ecclesie funda"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Migne's Patrologia Latina, volume 166 (1894 printing), takes the Charter, customs and founding history from the Nomasticon Cisterciense, printed at Paris in 1664.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1894 (title page)"
+    },
+    {
+     "line": 99979,
+     "words": "Nomaslicon Cisterc. Paris. 1664"
+    },
+    {
+     "line": 100367,
+     "words": "Nomasticon Gisterciense seu antiquiores ordinis Cisterciensis consuetudines"
+    },
+    {
+     "line": 109187,
+     "words": "(Nomasticon Cisterciense.)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Under 'Letters of Saint Stephen' two letters, to King Louis and Pope Honorius, appear only as headings that send the reader to Bernard of Clairvaux's letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99907,
+     "words": "SANCTI STEPHANI EPISTOLAE"
+    },
+    {
+     "line": 99917,
+     "words": "Exsiat inter epistolas S.Bernardi"
+    },
+    {
+     "line": 99927,
+     "words": "Est epistola S. Bernardi quadragesima nona"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is in two columns and often mixes them, with footnotes running into the text. Read each quotation against the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair: two columns"
+    },
+    {
+     "line": 99803,
+     "words": "D libro invenimus, scripsimus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The edition says Stephen's note on the Bible stands in a Bible manuscript at Cîteaux that he had copied, whose closing words date its completion to 1109.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99857,
+     "words": "Cisterciense monasterium, cujus abbas secundus"
+    },
+    {
+     "line": 99859,
+     "words": "Anno 1109 ab. incarnatione"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Stephen corrects the Bible text with help from Jewish scholars",
+   "ref": "Censura de aliquot locis bibliorum",
+   "lines": [
+    99794,
+    99848
+   ],
+   "anchor": {
+    "line": 99836,
+    "words": "Judsos quosdam in sua Scripturaperitos"
+   },
+   "speaker": "Stephen, abbot of the New Monastery",
+   "questions": [
+    "C5.S3a",
+    "C5.S3b",
+    "C5.S2d"
+   ],
+   "establishes": "Stephen reports copies of the Bible that disagreed, questioning of Jewish experts in the common tongue, and erasure of passages their texts lacked, which he asks readers not to put back.",
+   "limit": "One abbot's account of one copying project. It concerns added parts and verses in Old Testament books, not the whole text. Columns are mixed in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "The Charter joins the abbeys under one Rule read one way",
+   "ref": "Charta caritatis, prologue and ch. 1",
+   "lines": [
+    99976,
+    100050
+   ],
+   "anchor": {
+    "line": 100026,
+    "words": "Regulam beali"
+   },
+   "speaker": "Stephen and his brothers, as the legislating house",
+   "questions": [],
+   "establishes": "The mother house claims no material dues from daughter houses, keeps care of their souls, and requires the Rule, customs and service books to be the same everywhere.",
+   "limit": "A law for one order's houses. It shows what was required, not how it was kept.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "General chapter, correction of abbots and help for poor houses",
+   "ref": "Charta caritatis, ch. 3",
+   "lines": [
+    100136,
+    100212
+   ],
+   "anchor": {
+    "line": 100147,
+    "words": "omnes-abbates de nostro ordine singulis annis"
+   },
+   "speaker": "The order's constitution",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "All abbots meet yearly at Cîteaux, amend observance, correct faulty abbots, settle disputes, and every abbot is to help a house that falls into unbearable poverty.",
+   "limit": "A rule about abbots' meetings, not a record of one. Only abbots may bring a charge against an abbot there."
+  },
+  {
+   "id": "p4",
+   "label": "Electing, resigning and removing abbots",
+   "ref": "Charta caritatis, ch. 4-5",
+   "lines": [
+    100214,
+    100351
+   ],
+   "anchor": {
+    "line": 100276,
+    "words": "contemptor sancte Regulae"
+   },
+   "speaker": "The order's constitution",
+   "questions": [
+    "C6.S1",
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Abbots are elected; a negligent or rule-breaking abbot is warned up to four times, then removed by other abbots; even the abbot of Cîteaux can be corrected.",
+   "limit": "Written procedure for abbots, not evidence that it was used. The end of the passage is broken by scan columns and footnotes."
+  },
+  {
+   "id": "p5",
+   "label": "The founders reject dues, revenues and comforts",
+   "ref": "Exordium, ch. 15",
+   "lines": [
+    109637,
+    109739
+   ],
+   "anchor": {
+    "line": 109652,
+    "words": "veterem hominem,novum se induisse"
+   },
+   "speaker": "The first Cistercians, writing of themselves",
+   "questions": [
+    "C10.S2",
+    "C10.S6",
+    "C10.S7",
+    "C12.S2"
+   ],
+   "establishes": "They renounce churches, tithes, ovens, mills, villages and serfs as unmonastic, yet accept lay brothers, hired workers, remote lands and mills for their own use only.",
+   "limit": "The founders' own statement of intent. It does not show how later houses lived."
+  },
+  {
+   "id": "p6",
+   "label": "Plain furnishings, few recruits, then sudden growth",
+   "ref": "Exordium, ch. 16-18",
+   "lines": [
+    109741,
+    109864
+   ],
+   "anchor": {
+    "line": 109746,
+    "words": "quis illis diebus illuc ad eos imitandos veniret"
+   },
+   "speaker": "The first Cistercians, writing of themselves",
+   "questions": [
+    "C12.S6",
+    "C7.S4"
+   ],
+   "establishes": "Newcomers were rare because the life seemed harsh. Gold and silver crosses were barred for painted wood. Then thirty entered at once, and within eight years twelve abbeys had been founded.",
+   "limit": "A founders' story that reads the growth as God's mercy. A later part of ch. 17 is interrupted by a footnote and page break in the scan."
+  },
+  {
+   "id": "p7",
+   "label": "How a novice is received and professed",
+   "ref": "Usus antiquiores, ch. 103 (as numbered here)",
+   "lines": [
+    107744,
+    107881
+   ],
+   "anchor": {
+    "line": 107747,
+    "words": "Monachus quis fieri volens"
+   },
+   "speaker": "The order's customary",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "A candidate hears the order's harshness, serves a year's probation, then makes a written profession at the altar. A married man needs proof that his wife, vowing chastity, has released him.",
+   "limit": "Prescribed ritual for men becoming monks. It does not describe any particular person."
+  },
+  {
+   "id": "p8",
+   "label": "Daily manual labour",
+   "ref": "Usus antiquiores, ch. 75",
+   "lines": [
+    105344,
+    105460
+   ],
+   "anchor": {
+    "line": 105347,
+    "words": "Finito eapitulo"
+   },
+   "speaker": "The order's customary",
+   "questions": [
+    "C12.S1",
+    "C12.S3"
+   ],
+   "establishes": "After chapter the monks go out to work under the prior, in near silence with few signs, no reading during work, and a pause to sing the hours.",
+   "limit": "A rule for behaviour at work, not a record of a day. The scan garbles parts of the page."
+  }
+ ]
+}

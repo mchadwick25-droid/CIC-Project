@@ -1,0 +1,325 @@
+{
+ "schema_version": 1,
+ "work_key": "beissel-mystical-proverbs-and-millers-letter-to-fr/peter-miller-s-letter-to-benjamin-franklin-1771",
+ "file": "beissel_mystical-proverbs-and-millers-letter-to-franklin_sachse1912.txt",
+ "title": "Peter Miller's letter to Benjamin Franklin, 1771",
+ "row_ids": [
+  "beissel_mystical-proverbs-and-millers-letter-to-franklin_sachse1912--peter-miller-s-letter-to-benjamin-franklin-1771"
+ ],
+ "work_lines": [
+  112,
+  210
+ ],
+ "in_brief": "A letter of 12 June 1771 from Peter Miller of Ephrata to Benjamin Franklin, sent with a collection of writings and Beissel's music book. Miller does not claim that the collection gives Beissel's teaching word for word, and reports how the community stood after Beissel's death.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is signed by Peter Miller. Sachse says the manuscript it belongs to is in Miller's handwriting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "Peter Miller."
+    },
+    {
+     "line": 90,
+     "words": "in the handwriting of Prior Jabez"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It is dated at Ephrata, Pennsylvania, 12 June 1771.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "EPHRATA In Sir"
+    },
+    {
+     "line": 207,
+     "words": "Peter Miller. P. S."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Benjamin Franklin, in reply to a letter from him that Miller was slow to answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "To Benjamin Franklin Esquire"
+    },
+    {
+     "line": 114,
+     "words": "Being prevented by many interruptions"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Miller sends Franklin a collection of writings, leaving him free to burn, publish or alter them. He adds the Father's music book, which he says holds most of the pieces the Father composed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "you hereby a collection"
+    },
+    {
+     "line": 125,
+     "words": "I offer the whole to your"
+    },
+    {
+     "line": 146,
+     "words": "The Present, which I have added"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a covering letter for a gift of writings and music, with news of how the community stood after the Father's death, and greetings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "I send you hereby a collection"
+    },
+    {
+     "line": 192,
+     "words": "I have your kind Greeting communicated"
+    },
+    {
+     "line": 184,
+     "words": "As concerning our Oeconomy"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Sachse says Miller succeeded Conrad Beissel, called Father Friedsam, as prior or superintendent of the Ephrata community.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "Peter Miller) who had succeeded Father"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Miller writes as a member who honoured Beissel: the decorated music book, he says, shows \"what a great Regard we had for our Superior\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "by the Imbellishment thereof it will appear"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Miller does not claim the collection gives Beissel's tenets word for word, though he is sure Beissel would have owned them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "I do not pretend"
+    },
+    {
+     "line": 121,
+     "words": "if the Father was alive"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The letter is in Miller's own English; he says he is a foreigner to the idiom of the language and asks pardon for defects.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "Foreigner to the Idiotism of the Language"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Miller mentions long friendship with Franklin's wife and family, and says he let Christopher Marshall read the writings and copy them for friends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "I hope, the whole will be"
+    },
+    {
+     "line": 135,
+     "words": "gave Mr. Christ: Marshal"
+    },
+    {
+     "line": 142,
+     "words": "and even to copy of for his Friends"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Sachse thinks the American Philosophical Society once owned the manuscript. John E. Roller, he reports, got it from a dealer in England and gave it to the Pennsylvania-German Society in 1910.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "retiring President of the Society"
+    },
+    {
+     "line": 86,
+     "words": "dealer in England, which he now"
+    },
+    {
+     "line": 103,
+     "words": "the president of the society, and the book was undoubtedly"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is Sachse's 1912 printing for the Pennsylvania-German Society, where the letter stands inside Sachse's account of the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "BY JULIUS F. SACHSE"
+    },
+    {
+     "line": 107,
+     "words": "consists of a letter to"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Sachse says two pages of the letter are reprinted. His wording leaves open whether that is all of it, though the printed text runs from the address to the signature.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "consists of a letter to"
+    },
+    {
+     "line": 207,
+     "words": "Peter Miller."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Miller says Beissel himself would never publish any tenets and protested against others, whose doing so, he says, increased division in the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "for he himself would never"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "In 1912 Sachse reports no trace, in the American Philosophical Society's archives, of the music book Miller sent with the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "No trace of this book is now to be found"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The collection sent to Franklin and how far to trust it",
+   "ref": "Opening of the letter",
+   "lines": [
+    112,
+    144
+   ],
+   "anchor": {
+    "line": 114,
+    "words": "Being prevented by many interruptions"
+   },
+   "speaker": "Peter Miller",
+   "questions": [],
+   "establishes": "Miller does not claim the collection gives Beissel's teaching word for word, but is sure Beissel would own it. Beissel, he says, never would publish tenets. Franklin may burn, publish or alter it.",
+   "limit": "Miller's own account to one reader. It speaks of the whole collection he sent, of which Sachse's edition prints only parts."
+  },
+  {
+   "id": "p2",
+   "label": "Beissel's music book and way of composing",
+   "ref": "Middle of the letter",
+   "lines": [
+    146,
+    182
+   ],
+   "anchor": {
+    "line": 146,
+    "words": "The Present, which I have added"
+   },
+   "speaker": "Peter Miller",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Miller says Beissel composed without human instruction, suspending his reasoning and following his pen. His singing school occupied the single members for years and drew in family brethren, whose affection for their families suffered.",
+   "limit": "A disciple's admiring account; its praise of the music's perfection is his judgment."
+  },
+  {
+   "id": "p3",
+   "label": "The community after Beissel's death",
+   "ref": "End of the letter",
+   "lines": [
+    184,
+    210
+   ],
+   "anchor": {
+    "line": 184,
+    "words": "As concerning our Oeconomy"
+   },
+   "speaker": "Peter Miller",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Miller reports a severe shock at the Father's death, a congregation still standing, no successors to the monastic life, and 12 brethren and 26 women he calls Ladies.",
+   "limit": "A count and outlook for June 1771 only, from the community's prior as Sachse names him."
+  }
+ ]
+}

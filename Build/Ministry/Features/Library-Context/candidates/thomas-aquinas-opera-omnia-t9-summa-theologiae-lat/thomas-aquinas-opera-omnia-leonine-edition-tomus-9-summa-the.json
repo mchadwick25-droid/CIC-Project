@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-aquinas-opera-omnia-t9-summa-theologiae-lat/thomas-aquinas-opera-omnia-leonine-edition-tomus-9-summa-the",
+ "file": "thomas-aquinas_opera-omnia-t9-summa-theologiae-lat_leonine1897.txt",
+ "title": "Summa theologiae, second half of the Second Part, questions 57 to 122: justice and the virtues joined to it (with Cajetan's commentary)",
+ "row_ids": [
+  "thomas-aquinas_opera-omnia-t9-summa-theologiae-lat_leonine1897--thomas-aquinas-opera-omnia-leonine-edition-tomus-9-summa-theolog"
+ ],
+ "work_lines": [
+  25,
+  91224
+ ],
+ "in_brief": "Thomas Aquinas's Latin questions on justice and the duties around it, printed in 1897 with Cardinal Cajetan's later commentary. They treat killing, theft, lending, prayer, tithes and obedience. Each article opens with arguments Thomas answers, so read his reply.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the text as the work of Thomas Aquinas of the Order of Preachers, with commentaries by Thomas de Vio Cajetan, a cardinal of the same order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "THOMAE  AQUINATIS"
+    },
+    {
+     "line": 60,
+     "words": "THOMAE  DE  YIO  CAIETANI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This volume holds questions 57 to 122, on justice and related duties, among them killing, theft, lending, prayer, tithes and obedience, argued article by article.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "QUAESTIONE  LVII   AD   QUAESTIONEM    CXXII"
+    },
+    {
+     "line": 15616,
+     "words": "UTRUM  SIT  LICITUM  OCCIDERE  HOMINES  PECCATORES"
+    },
+    {
+     "line": 19863,
+     "words": "UTRUM  LICEAT  ALICUI  FURARI  PROPTER  NECESSITATEM"
+    },
+    {
+     "line": 30377,
+     "words": "UTRUM  ACCIPERE  USURAM  PRO  PECUNIA  MUTUATA"
+    },
+    {
+     "line": 36955,
+     "words": "UTRUM  SIT  CONVENIENS  ORARE"
+    },
+    {
+     "line": 42608,
+     "words": "DARE  DECIMAS  EX  NECESSITATE  PRAECEPTI"
+    },
+    {
+     "line": 72599,
+     "words": "SAECULARIBUS  POTESTATIBUS  OBEDIRE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "An article opens with arguments Thomas means to answer. His own view comes after 'Respondeo dicendum' and in the numbered answers. Quoting an opening 'it seems' as his teaching reverses him.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15624,
+     "words": "non  sit  licitum  occidere"
+    },
+    {
+     "line": 15688,
+     "words": "Respondeo  dicendum  quod,  sicut  dictum  est"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Blocks headed 'Commentaria Cardinalis Caietani' are Cajetan's commentary, not Thomas's words. It sometimes argues against other theologians, such as Scotus on the death penalty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15789,
+     "words": "Commentaria  Cardinalis  Caietani"
+    },
+    {
+     "line": 15820,
+     "words": "dubium  occurrit  ex  Scoto"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Thomas's part is older than his death, which a chronological table in the 1735 Acta Sanctorum puts in 1274. No year for writing these questions was fixed here.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "acta-sanctorum_martii-tomus-1-lat_1735.txt",
+     "line": 9489,
+     "words": "An.  1 274  S.  Thomas  Aquinas"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Cajetan's preface to this half of the Second Part, printed in volume 8, dedicates the commentary to Pope Leo X and says he composed it in the preceding years.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t8-summa-theologiae-lat_leonine1895.txt",
+     "line": 4920,
+     "words": "tua,  Leo  Decime  Pontifex"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t8-summa-theologiae-lat_leonine1895.txt",
+     "line": 4969,
+     "words": "proximis  annis  in  Secundam  Secundae"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The prologue to the whole work, printed in volume 4 of this edition, says Thomas means to set out Christian teaching in a way suited to the instruction of beginners.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 870,
+     "words": "gruit  ad  eruditionem  incipientium."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The same prologue says beginners were hindered by others' writings: too many useless questions, teaching out of proper order, and repetition that bred weariness and confusion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 874,
+     "words": "plurimum  impediri :  partim  quidem  propter"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Thomas grounds duties in both natural reason and church authority: tithes are owed partly by natural law and partly by the Church's appointment, which could set another share.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42869,
+     "words": "partim  quidem  ex  iure  naturali"
+    },
+    {
+     "line": 42870,
+     "words": "partim  etiam  ex  institutione  Ecclesiae"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is in Latin: Thomas's articles, Cajetan's commentary and the editors' preface.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "Voluminis  pag.  xxviii  lectorem  monuimus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is volume 9 of the Leonine edition, printed at Rome by the press of the Propaganda Fide in 1897. Its title page says the text was checked against Vatican manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "AD  CODICES  MANUSCRIPTOS  VATICANOS  EXACTA"
+    },
+    {
+     "line": 72,
+     "words": "PROPAGANDA  FIDE MDCCCXCVII"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editors say every manuscript of this work shares errors pointing to one early copy. Beside the Vatican manuscripts they used one from Turin up to question 91, then ones from Arras and Vendôme.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "propter  multitudinem  communium"
+    },
+    {
+     "line": 87,
+     "words": "Taurinensem  Universitatis"
+    },
+    {
+     "line": 96,
+     "words": "Post  Qu.  xci  huius  noni  voluminis  liber  Taurinensis"
+    },
+    {
+     "line": 98,
+     "words": "Atrebatensem  (Arras  84)  et  Vindocinensem"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "The title pages and editors' preface (lines 25-300) and the volume's end (lines 91100-91252); no place of writing for Thomas's text was found."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "May sinners be put to death?",
+   "ref": "Summa theologiae II-II, q. 64, art. 2",
+   "lines": [
+    15616,
+    15788
+   ],
+   "anchor": {
+    "line": 15702,
+    "words": "laudabiliter  et  salubriter"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Thomas holds a dangerous and corrupting offender may rightly be killed to protect the common good, as a diseased limb is cut off, so long as the good are not endangered.",
+   "limit": "This article argues that such killing can be lawful; who may carry it out is taken up in the next. The claim that a sinner falls from human dignity is Thomas's reasoning.",
+   "read_with": "Article 3 follows (from line 15928)."
+  },
+  {
+   "id": "p2",
+   "label": "Is it theft to take in dire need?",
+   "ref": "Summa theologiae II-II, q. 66, art. 7",
+   "lines": [
+    19863,
+    19982
+   ],
+   "anchor": {
+    "line": 19909,
+    "words": "in  necessitate  sunt  omnia"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Surplus is owed to the poor by natural law. In urgent and evident need with no other help, taking another's goods, openly or secretly, is not theft.",
+   "limit": "The permission is limited to urgent need. Cajetan's commentary after it stresses that limit."
+  },
+  {
+   "id": "p3",
+   "label": "Is lending at interest sinful?",
+   "ref": "Summa theologiae II-II, q. 78, art. 1",
+   "lines": [
+    30377,
+    30636
+   ],
+   "anchor": {
+    "line": 30440,
+    "words": "venditur  id  quod  non  est"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Taking interest on money lent is unjust in itself, since it sells what does not exist: money is used up in exchange. Human law tolerates it for the sake of utility.",
+   "limit": "A theologian's argument and its answers to objections, including Jewish lending; it repeats a charge of Jewish greed. It is not evidence of how lending was practised."
+  },
+  {
+   "id": "p4",
+   "label": "Why pray if God does not change?",
+   "ref": "Summa theologiae II-II, q. 83, art. 2",
+   "lines": [
+    36955,
+    37098
+   ],
+   "anchor": {
+    "line": 37064,
+    "words": "oramus  ut  divinam  dispositionem"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Prayer does not change what God has decided; it obtains what God has arranged to give through prayers, as other human acts are causes within providence.",
+   "limit": "A theologian's reply to three ancient errors. It is not evidence of how people prayed."
+  },
+  {
+   "id": "p5",
+   "label": "Do the saints in heaven pray for us?",
+   "ref": "Summa theologiae II-II, q. 83, art. 11",
+   "lines": [
+    38731,
+    38870
+   ],
+   "anchor": {
+    "line": 38785,
+    "words": "tunto  mugis  orunt  pro  viutoribus"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "The saints in heaven pray for the living, the more so as their charity is greater; Thomas follows Jerome against Vigilantius and defends calling on lesser saints too.",
+   "limit": "Theological defence of the practice, machine-read with errors. It is not evidence of how widely the saints were invoked."
+  },
+  {
+   "id": "p6",
+   "label": "Must Christians obey secular rulers?",
+   "ref": "Summa theologiae II-II, q. 104, art. 6",
+   "lines": [
+    72599,
+    72747
+   ],
+   "anchor": {
+    "line": 72681,
+    "words": "iustitiae  principium  et  causa"
+   },
+   "speaker": "Thomas Aquinas, in his reply and answers; the opening objections are positions he answers.",
+   "questions": [
+    "C9.S3",
+    "C8.S3"
+   ],
+   "establishes": "Faith does not remove the duty to obey secular rulers, nor free slaves from bodily service. Where rule is usurped or commands unjust, subjects need not obey, except to avoid scandal or danger.",
+   "limit": "A general principle stated briefly in one article, not a worked-out teaching on resisting rulers."
+  },
+  {
+   "id": "p7",
+   "label": "Cajetan: no war to take unbelievers' lands",
+   "ref": "Cajetan on Summa theologiae II-II, q. 66, art. 8",
+   "lines": [
+    20173,
+    20256
+   ],
+   "anchor": {
+    "line": 20229,
+    "words": "legitimi  domini  sunt"
+   },
+   "speaker": "Cardinal Cajetan, commenting on Thomas's article; not Thomas.",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Pagans never under Roman rule, where Christ's name was never known, are rightful lords; no king, emperor or Roman Church may war on them for land. Preachers should go instead.",
+   "limit": "Cajetan's own view, limited to such pagans. In the same commentary he allows laws against unbelievers living under Christian princes, and war on those holding lands that were Christian."
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "stojanovic-stari-srpski-zapisi-i-natpisi-knj2-srp/stojanovi-ii-1903",
+ "file": "stojanovic_stari-srpski-zapisi-i-natpisi-knj2-srp-chu_beograd1903.txt",
+ "title": "Stojanović, Old Serbian Notes and Inscriptions, book II (1903)",
+ "row_ids": [
+  "stojanovic_stari-srpski-zapisi-i-natpisi-knj2-srp-chu_beograd1903--stojanovic-stari-srpski-zapisi-2"
+ ],
+ "work_lines": [
+  21,
+  27658
+ ],
+ "in_brief": "A 1903 collection by Ljubomir Stojanović of notes and inscriptions written by many hands: dated ones from 1701 to 1868 and many undated ones. He marks how reliable each printed text is. The held scan is badly garbled, so check page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Ljubomir Stojanović collected and arranged the work. The records themselves are by many hands, such as scribes, donors and readers, not by him.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 27668,
+     "words": "Скуппо пх и средпо Љуб."
+    },
+    {
+     "line": 256,
+     "words": "заппси иа рукописнма од."
+    },
+    {
+     "line": 258,
+     "words": "приложио, превезао, читао итд"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated May 1903 in Belgrade, and the title page reads 1903.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "маја 1903 у Београду"
+    },
+    {
+     "line": 27669,
+     "words": "Стојаповић. Књ. II. Београд, 1903"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "This second book holds notes and inscriptions: the rest of those dated and written at the time, 1701 to 1868, and the larger part of the undated ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "Ова друга књига"
+    },
+    {
+     "line": 249,
+     "words": "савремене датнране запнсе"
+    },
+    {
+     "line": 250,
+     "words": "већн део од друге груие"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The editor says the remaining records, including later copies, and the registers will go into a third book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "Остатак ове групе"
+    },
+    {
+     "line": 252,
+     "words": "ући ће у трећу књпгу"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Undated records are sorted by kind: scribes' own notes, notes on who bought or gave books, notes of other events, and church inscriptions. A fifth kind, grave inscriptions, is left outside this book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 255,
+     "words": "Радп лакшег прегледа"
+    },
+    {
+     "line": 258,
+     "words": "приложио, превезао, читао итд"
+    },
+    {
+     "line": 260,
+     "words": "то је све ушло у ову књигу"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Entries carry notes on where the text was found, such as a manuscript or wall, and often a printed source or the person who copied it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 763,
+     "words": "Исписао г. Ј. Радонић"
+    },
+    {
+     "line": 2930,
+     "words": "Запис на зиду у маи. Морачи"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "An asterisk marks entries published for the first time, or first in full: 881 of 2639. An underline marks those compared again with the original: 967.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "јевн ових записа п натппса обележенн звездицом"
+    },
+    {
+     "line": 266,
+     "words": "881, од 2639"
+    },
+    {
+     "line": 270,
+     "words": "пма више од једне трећине"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "A square-bracketed entry number means the editor judged the text not accurately published. He counts 250 such entries in this book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 271,
+     "words": "редпи бројеви у угластнм заградама"
+    },
+    {
+     "line": 275,
+     "words": "десетпна (250)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Inside a text, round brackets mark what the writer left out or shortened; square brackets mark damaged text that is guessed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 277,
+     "words": "у обичнпм заградама"
+    },
+    {
+     "line": 286,
+     "words": "тексг сасвпм плп од честп"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The editor writes in Serbian. Many of the records are in Church Slavonic, alone or mixed with the writers' own Serbian speech.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "Ова друга књига"
+    },
+    {
+     "line": 2932,
+     "words": "Да јест ведомо васем отцем и братијам"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held copy is a raw scan. The older lettering is badly misread in places, so wording and names must be checked against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7455,
+     "words": "ii сл не мллнма ст$домл"
+    },
+    {
+     "line": 33,
+     "words": "СТАРИ СРПСНИ ЗАПИСИ И НАШСН"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Undated scribes' notes are grouped by century, one group being 16th to 17th. Some other undated entries carry only the editor's estimate, such as perhaps 18th century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23542,
+     "words": "XVI — XVII век."
+    },
+    {
+     "line": 26628,
+     "words": "Заппс можда XYHI века"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Stojanović writes as a compiler arranging others' records for easier survey, and he grades how far each earlier printing can be trusted.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 255,
+     "words": "Радп лакшег прегледа"
+    },
+    {
+     "line": 272,
+     "words": "означавају да записи очевндно нису тачно"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editor says the great majority of the undated notes on who owned, bought or gave books are from the 17th and 18th centuries, and few are older.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24351,
+     "words": "Велика већина ових заниса је нз XVII и XVIII века"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the preface (lines 245-300) and title pages (lines 21-60)"
+  },
+  {
+   "field": "place",
+   "looked_in": "preface, lines 245-300; places of writing differ from record to record"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "what prompted this second book: the preface (lines 245-300) and title pages (lines 21-60)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The editor's preface: plan and marks",
+   "ref": "Preface (Предговор), pp. VII-VIII",
+   "lines": [
+    245,
+    300
+   ],
+   "anchor": {
+    "line": 262,
+    "words": "Као што је речено у предговору"
+   },
+   "speaker": "Ljubomir Stojanović, editor, in 1903",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "What the book contains, how undated records are sorted, and the signs for first publication, rechecking, unreliable printing and damaged text.",
+   "limit": "An editor's own account of his method in 1903. It does not vouch for any single record, and the scan of it is imperfect."
+  },
+  {
+   "id": "p2",
+   "label": "Service books sent home from Moscow, 1715",
+   "ref": "no. 2291",
+   "lines": [
+    2932,
+    2945
+   ],
+   "anchor": {
+    "line": 2942,
+    "words": "мптронолпт Скендерпје"
+   },
+   "speaker": "A note in the name of Danilo, metropolitan of Skenderija and the Littoral",
+   "questions": [
+    "C12.S3",
+    "C10.S6"
+   ],
+   "establishes": "A bishop in Moscow says he gave an abbot and a priest-monk twelve monthly service books for their monastery, in memory of his parents.",
+   "limit": "One gift as the donor records it, printed from a note in a service book. The monastery's name is unclear in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "War, famine and deadly disease, 1737-1739",
+   "ref": "no. 2727, with no. 2728",
+   "lines": [
+    7454,
+    7482
+   ],
+   "anchor": {
+    "line": 7459,
+    "words": "да мнозн санокнну"
+   },
+   "speaker": "A note-writer; Sofronije Jovanović, archimandrite, signs at the close",
+   "questions": [
+    "C12.S4",
+    "C14.S1"
+   ],
+   "establishes": "A contemporary note tells of the Germans' campaign, then cattle plague, famine and a deadly disease, which it calls God's punishment, and Belgrade's surrender.",
+   "limit": "One writer's account in a Gospel book. The scan is badly garbled, so names, figures and wording need the page image."
+  },
+  {
+   "id": "p4",
+   "label": "A paid service book and a scribe asks pardon",
+   "ref": "nos. 4256-4257, undated 16th-17th century",
+   "lines": [
+    23710,
+    23732
+   ],
+   "anchor": {
+    "line": 23710,
+    "words": "Сиа кнпга напнса се Герасимомн монахом"
+   },
+   "speaker": "A note naming the scribe Gerasim, a monk, and a note by the scribe Peter",
+   "questions": [
+    "C3.S5",
+    "C10.S6"
+   ],
+   "establishes": "A donor pays for a service book for the lasting memory of dead relatives and for his and his wife's health; another scribe asks readers to forgive and correct his errors and to bless him.",
+   "limit": "Two notes only, undated beyond the editor's century range. The scan garbles some names."
+  },
+  {
+   "id": "p5",
+   "label": "Curses guarding books for their churches",
+   "ref": "nos. 4314-4322, undated",
+   "lines": [
+    24361,
+    24423
+   ],
+   "anchor": {
+    "line": 24361,
+    "words": "4314 Gkin iiauiinipMK"
+   },
+   "speaker": "Various unnamed and named writers of ownership notes",
+   "questions": [],
+   "establishes": "Ownership notes tying books to churches and monasteries, several of which call a curse on whoever removes them.",
+   "limit": "Short formulas from several books; the editor puts most notes of this kind in the 17th and 18th centuries. They show a custom of writing such warnings, not how often books were taken."
+  },
+  {
+   "id": "p6",
+   "label": "Women who gave to monasteries, 18th century",
+   "ref": "nos. 4590-4592",
+   "lines": [
+    26535,
+    26567
+   ],
+   "anchor": {
+    "line": 26558,
+    "words": "*4592 Ирнложи честнан монахнни"
+   },
+   "speaker": "Notes about three women, mostly in the third person",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Notes of an old woman and two nuns connected with monasteries, including a nun's gift for the lasting memory of herself and her family.",
+   "limit": "Brief memorial notes, dated by the editor to the 18th century; they are not extended writing by women, and the scan is imperfect."
+  }
+ ]
+}

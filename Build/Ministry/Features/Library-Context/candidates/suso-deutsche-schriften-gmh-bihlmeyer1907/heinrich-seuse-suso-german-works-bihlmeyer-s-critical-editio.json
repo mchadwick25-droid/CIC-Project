@@ -1,0 +1,467 @@
+{
+ "schema_version": 1,
+ "work_key": "suso-deutsche-schriften-gmh-bihlmeyer1907/heinrich-seuse-suso-german-works-bihlmeyer-s-critical-editio",
+ "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt",
+ "title": "Heinrich Seuse (Suso), German works, edited by Karl Bihlmeyer (1907)",
+ "row_ids": [
+  "suso_deutsche-schriften-gmh_bihlmeyer1907--heinrich-seuse-suso-german-works-bihlmeyer-s-critical"
+ ],
+ "work_lines": [
+  205,
+  40379
+ ],
+ "in_brief": "Bihlmeyer's 1907 edition of Suso's German writings in the original language. It prints the Life, two Little Books of spiritual teaching, two letter collections, sermons and a Little Book of Love. Elsbeth Stagel's notes lie behind the Life, and Bihlmeyer leaves Suso's authorship of some shorter pieces open.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints Suso's Life, the Little Books of Eternal Wisdom and of Truth, two letter collections, sermons and a Little Book of Love, with Bihlmeyer's introduction and notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 386,
+     "words": "Büchleins der ewigen Weisheit"
+    },
+    {
+     "line": 393,
+     "words": "Handschriften der Predigten. Das Minnebüchlein"
+    },
+    {
+     "line": 31907,
+     "words": "Das grosse Briefbuch"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Bihlmeyer describes the 'Exemplar' as the collection Suso himself edited, holding four main writings: the Life, the two Little Books and the Little Book of Letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1089,
+     "words": "Mdtrhandschriften des sog. Exemplars"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Bihlmeyer holds that the idea and core of the Life go back to Elsbeth Stagel. He says Suso later revised and enlarged it, to an extent that can no longer be fixed in detail.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8398,
+     "words": "und der Kern seiner Biographie zurück"
+    },
+    {
+     "line": 8409,
+     "words": "lange vor seinem Tode überarbeitete"
+    },
+    {
+     "line": 8794,
+     "words": "der Umfang der Bearbeitung und Ergänzung nicht mehr"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Bihlmeyer puts Suso's birth about 1295, where others say about 1300, and his death in 1366, correcting an older 1365.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4977,
+     "words": "schwanken zwischen 1295"
+    },
+    {
+     "line": 5018,
+     "words": "1365 (richtiger 1366)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Bihlmeyer dates the finished collection, with the Life in its present form, to 1362 or 1362-63, in Suso's last years, which he places at Ulm.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8777,
+     "words": "auf 1362 besw. 1362/3"
+    },
+    {
+     "line": 8780,
+     "words": "eigene Hund die definitive Form"
+    },
+    {
+     "line": 8605,
+     "words": "Seuse in Ulm (ca. 1348"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Bihlmeyer dates the Little Book of Truth to 1326-27, before the Little Book of Eternal Wisdom (about 1327-28). He rejects Preger's view that it was written only after 1335.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6429,
+     "words": "Li den Jahren 1326 und"
+    },
+    {
+     "line": 14011,
+     "words": "aber anfangs 1327 fertig"
+    },
+    {
+     "line": 6433,
+     "words": "endetem 40. Jahre"
+    },
+    {
+     "line": 6436,
+     "words": "ist nicht stichhaltig"
+    },
+    {
+     "line": 6474,
+     "words": "dem letzteren"
+    },
+    {
+     "line": 7148,
+     "words": "Damit haben wir 7iun ein Mittel"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Bihlmeyer reads the Little Book of Truth as aimed first at Beghards and Brothers of the Free Spirit, defending Eckhart without naming him. He rejects Preger's view that it presents Eckhart's own teaching.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6503,
+     "words": "Begharden und Brüder des Jreien"
+    },
+    {
+     "line": 6528,
+     "words": "in Schutz, indem er"
+    },
+    {
+     "line": 6532,
+     "words": "Kckharts Lehre vor"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Bihlmeyer calls the Little Book of Eternal Wisdom a plain devotional book for simple people still shedding faults, probably chiefly nuns, Suso's spiritual daughters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7161,
+     "words": "bestimmt für , einfältige Menschen"
+    },
+    {
+     "line": 7163,
+     "words": "in erster Linie Nonnen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Bihlmeyer says Suso's letters served pastoral care, continuing in writing what he had begun by word with his spiritual daughters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7909,
+     "words": "ganz in den Dienst der Seelsorge gestellt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Bihlmeyer holds that Stagel's fuller collection of about twenty-seven letters survives beside Suso's cut selection of eleven; Preger had argued it could not have survived.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7916,
+     "words": "ungefähr 27 Kummern"
+    },
+    {
+     "line": 3496,
+     "words": "eine heftige Kontroverse"
+    },
+    {
+     "line": 3509,
+     "words": "Si<igelsche Sammlung gar nicht erhalten"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Bihlmeyer leaves Suso's authorship open for the Little Book of Love, two of the four sermons and letter XXVIII, the 'Testament of Love'.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7501,
+     "words": "herrührt, ist schwer zu sagen"
+    },
+    {
+     "line": 8195,
+     "words": "die Frage in suspenso zu lassen"
+    },
+    {
+     "line": 261,
+     "words": "begründete Zweifel bestehen"
+    },
+    {
+     "line": 8001,
+     "words": "non liquet bewenden"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The German works survive in very many scattered manuscripts. Where their origin can be traced, most come from women's convents, especially Dominican, in southern Germany and Switzerland.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1075,
+     "words": "in sehr zahlreichen und"
+    },
+    {
+     "line": 1077,
+     "words": "stammen die meisten derselben mis Nonnen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Bihlmeyer calls this the first complete edition of the original text; Denifle's earlier one gave only a modern German version and stayed incomplete.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "nur eine neu hoch dentsctie"
+    },
+    {
+     "line": 217,
+     "words": "vollständige Ansgabe des Urtextes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The base manuscript for the four main writings, copied in the second half of the fourteenth century, is in the Alemannic dialect of German with only slight Alsatian colouring.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1116,
+     "words": "Dialekt alemannisch"
+    },
+    {
+     "line": 1114,
+     "words": "zweiten Hälfte des 14. Jh."
+    },
+    {
+     "line": 1129,
+     "words": "beste Hs. des Exemplars"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Bihlmeyer says the Life's visions should be judged with care: Suso's psyche, asceticism and illness shaped them, yet that does not make them untrue.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6010,
+     "words": "manchen wohl auch pathologischen"
+    },
+    {
+     "line": 6023,
+     "words": "durch die übermässige Askese"
+    },
+    {
+     "line": 6059,
+     "words": "Untcahr werden aber diese"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Elsbeth Stagel, a Dominican at Toss who knew Latin, became Suso's spiritual daughter, collected his letters and helped complete his books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8305,
+     "words": "Dominikanerin Elsbeth Stagel"
+    },
+    {
+     "line": 8395,
+     "words": "verständnisvolle Gehilfin Seuses"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the Life was written down",
+   "ref": "Life, opening prologue (pages 7-8)",
+   "lines": [
+    10634,
+    10688
+   ],
+   "anchor": {
+    "line": 10634,
+    "words": "Es waz ein brediger in tiitsciiem lande"
+   },
+   "speaker": "The book's narrator",
+   "questions": [
+    "C16.S1",
+    "C8.S1"
+   ],
+   "establishes": "In the original German: a woman secretly wrote what he told her; he burnt part; a message from God stopped him burning the rest; after her death he added teaching.",
+   "limit": "The book's own account of itself; the OCR has letter errors, so quotations need the page images."
+  },
+  {
+   "id": "p2",
+   "label": "Doubt, sadness and fear of damnation",
+   "ref": "Life, chapter XXI",
+   "lines": [
+    13658,
+    13742
+   ],
+   "anchor": {
+    "line": 13662,
+    "words": "waren drü inrü liden"
+   },
+   "speaker": "The narrator",
+   "questions": [
+    "C4.S4",
+    "C14.S4",
+    "C14.S8"
+   ],
+   "establishes": "Three inner sufferings: doubts about faith, inordinate sadness and fear of certain damnation, the last ended by Master Eckhart.",
+   "limit": "One friar's retrospective, devotional account of his own trials, not teaching about despair for everyone; check readings against page images."
+  },
+  {
+   "id": "p3",
+   "label": "The companion who called him poisoner",
+   "ref": "Life, chapter XXV",
+   "lines": [
+    14326,
+    14544
+   ],
+   "anchor": {
+    "line": 14376,
+    "words": "dem hat der orden bevoln giftaeklii"
+   },
+   "speaker": "The narrator, quoting a companion and a crowd",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "A companion's false story of well poisoning, with Jews said to have paid, brought a crowd to hunt him.",
+   "limit": "The charge against Jews is inside the companion's lie; the edition's footnote on the persecutions is Bihlmeyer's, not Suso's."
+  },
+  {
+   "id": "p4",
+   "label": "Elsbeth Stagel and her request",
+   "ref": "Life, chapter XXXIII",
+   "lines": [
+    15436,
+    15618
+   ],
+   "anchor": {
+    "line": 15443,
+    "words": "du hiess Elsbet Staglin"
+   },
+   "speaker": "The narrator, with letters between the two",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A Töss nun who wrote a book about her holy sisters asked him for high teaching. He steered her to first steps, and she asked to be taught like a schoolchild.",
+   "limit": "Her letters reach us inside a book he revised, in a chapter that praises her. The footnotes on her life and family are Bihlmeyer's."
+  },
+  {
+   "id": "p5",
+   "label": "Christ's presence in the sacrament",
+   "ref": "Eternal Wisdom, chapter XXIII",
+   "lines": [
+    25735,
+    25922
+   ],
+   "anchor": {
+    "line": 25803,
+    "words": "als warlich ich bin in"
+   },
+   "speaker": "Dialogue between Eternal Wisdom and the servant",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Wisdom answers that he is truly present, body and soul, under the small form of bread, to be believed rather than searched out.",
+   "limit": "A devotional dialogue giving the author's teaching in Wisdom's voice; it is not a report of debate or practice elsewhere."
+  },
+  {
+   "id": "p6",
+   "label": "The disciple and the Nameless Wild",
+   "ref": "Little Book of Truth, chapter VI",
+   "lines": [
+    29162,
+    29300
+   ],
+   "anchor": {
+    "line": 29176,
+    "words": "ich heisse da naniolos wilde"
+   },
+   "speaker": "A disciple answering a figure called the nameless Wild",
+   "questions": [],
+   "establishes": "The disciple rejects a 'free' life that drops all distinction and order. He answers the Wild's appeal to an unnamed high master, and says God's being is not a stone's being.",
+   "limit": "The Wild's words are the position being answered, not the author's. Bihlmeyer's note, not the text, names the master as Eckhart. The passage is dense and speculative."
+  },
+  {
+   "id": "p7",
+   "label": "Comfort for a dying daughter",
+   "ref": "Little Book of Letters, letter VI",
+   "lines": [
+    30601,
+    30742
+   ],
+   "anchor": {
+    "line": 30724,
+    "words": "Do dise trostliche brief der sterbenden tohter"
+   },
+   "speaker": "Suso, writing to a dying spiritual daughter",
+   "questions": [],
+   "establishes": "He urges a spiritual daughter troubled by death to hold firm in faith, trust God's mercy and accept death or life from him. The narrator says she then made a holy end.",
+   "limit": "One letter to one person, with a narrator's ending that reports its effect."
+  }
+ ]
+}

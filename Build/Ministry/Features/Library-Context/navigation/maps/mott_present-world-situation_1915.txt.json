@@ -1,0 +1,17 @@
+{"file":"mott_present-world-situation_1915.txt","sha256":"35492bf29a9bbe995e338bb481105cd8f9ecd4119a4ee0cfbf75291b0198f1df","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":44376,"covered":0.937,"families":{"bare-roman":{"n":8,"missing":0,"resets":0,"quality":0.9,"clean":0.88,"median_words":4837,"ok":true},"heading":{"n":6,"missing":2,"resets":0,"quality":1.0,"clean":1.0,"median_words":4249,"ok":true}},"contents_lines":[[179,217]]},"sections":[
+["the-present-orld-situation-iohn",2,"THE PRESENT / ORLD SITUATION / .JOHN R. MOTT",12,218,674,0,"8d1838a02348"],
+["n1",1,"I / THE PRESENT WORLD SITUATION",221,633,2517,0,"93cef9ae829c"],
+["n1/ness-of-the-non-christian",2,"NESS OF THE NON-CHRISTIAN / WORLD",632,633,5,0,"4789e16bb588"],
+["n2",1,"II / THE OPENNESS AND RESPONSIVE / NESS OF THE NON-CHRISTIAN / WORLD",636,1722,6738,0,"11c70e1ff593"],
+["n2/the-need-for-statesmanship-in",2,"THE NEED FOR STATESMANSHIP IN / CHRISTIAN MISSIONS",1721,1722,7,0,"9184b417a689"],
+["n3",1,"Ill / THE NEED FOR STATESMANSHIP IN / CHRISTIAN MISSIONS",1725,2773,6326,0,"93e91c0cba2a"],
+["n4",1,"IV / THE UNCHRISTIAN ASPECTS OF THE / IMPACT OF OUR WESTERN / CIVILIZATION",2776,3582,4837,0,"33bf6dc3d2e0"],
+["n4/how-the-impact-of-our",2,"HOW THE IMPACT OF OUR WEST / ERN CIVILIZATION MAY BE / CHRISTIANIZED",3580,3582,11,0,"bc9a63e1c53e"],
+["n5",1,"V / HOW THE IMPACT OF OUR WEST- / EEN CIVILIZATION MAY BE / CHRISTIANIZED",3585,4283,4248,0,"bfbd5dc94170"],
+["n5/operation-and-unity-on-the",2,"OPERATION AND UNITY ON / THE PART OF CHRISTIAN / FORCES",4278,4283,10,0,"46aa09b1ca1d"],
+["n6",1,"VI / HOW TO ENSURE CLOSER CO / OPERATION AND UNITY ON / THE PART OF CHRISTIAN",4286,4926,3942,0,"3243c6e09c40"],
+["n6/operation-in-the-mission-field",2,"OPERATION IN THE MISSION / FIELD",4925,4926,5,0,"64bb0cb407b6"],
+["n7",1,"VII / PRESENT POSSIBILITIES OF CO / OPERATION IN THE MISSION / FIELD",4929,5734,4935,0,"50cc8830d103"],
+["n8",1,"VIII / WHERE TO PLACE THE CHIEF / EMPHASIS IN THE MISSIONARY / ENTERPRISE",5737,7012,8032,0,"86bce765b10b"],
+["index",1,"INDEX",7015,7866,2126,1,"17c1b661444f"]
+]}

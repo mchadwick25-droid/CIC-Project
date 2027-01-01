@@ -1,0 +1,22 @@
+{"file":"nurikhan_life-and-times-of-abbot-mechitar_mcquillan1915.txt","sha256":"2ce1afb06684243e7c3a5ffaf3d86e437f6da3250dc2f9a76c3298e8858a3f84","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",17,18,13332]],"evidence":{"words":129064,"covered":0.92,"families":{"chapter":{"n":18,"missing":2,"resets":0,"quality":0.99,"clean":1.0,"median_words":4854,"ok":true}},"contents_lines":[[1118,1131],[1422,1440],[3676,3692],[5409,5411],[10272,10292],[11125,11140],[14831,14847],[18738,18804],[18753,18802]]},"sections":[
+["introduction",1,"INTRODUCTION.",795,1734,6255,1,"425ecb9b8e84"],
+["chapter1",1,"CHAPTER I.",1737,2266,3873,0,"5a6ed8c0a3d7"],
+["chapter2",1,"CHAPTER II. / Mechitar aspires after perfection.",2269,3666,10129,0,"80ba2fc89f55"],
+["chapter3",1,"CHAPTER III.",3669,4309,4854,0,"6c370a3383d3"],
+["chapter4",1,"CHAPTER IV. / Mechitar works at founding a Congregation.",4312,4870,4111,0,"782492518d99"],
+["chapter5",1,"CHAPTER V.",4873,5402,3914,0,"c09b0edce775"],
+["chapter6",1,"CHAPTER VI.",5405,6210,5795,0,"e2c648146fed"],
+["chapter7",1,"CHAPTER VII. / The Mechitarian Community at Modon.",6213,6980,4989,0,"434d288abaf4"],
+["chapter8",1,"CHAPTER VIII.",6983,7233,1641,0,"6c187df14610"],
+["chapter9",1,"CHAPTER IX.",7236,8591,9771,0,"a0bf67ff8003"],
+["chapter10",1,"CHAPTER X. / The Mechitarian Community of Modon in the missions.",8594,9053,3175,0,"6a4dc02299cd"],
+["chapter11",1,"CHAPTER XI.",9056,9364,2036,0,"abdf967d2409"],
+["chapter12",1,"CHAPTER XII.",9367,10305,6159,0,"fb4abda15ea6"],
+["chapter13",1,"CHAPTER XIII.",10308,10651,2249,0,"2c2465bec372"],
+["chapter14",1,"CHAPTER XIV / Abbot Mechitar in Rome.",10654,11481,5688,0,"5b088d5b1092"],
+["chapter15",1,"CHAPTER XV. / The Question of the Communicaf/o in divinis.",11484,13329,13149,0,"9028ef2b3805"],
+["chapter16",1,"CHAPTER XVI. / Abbot Mechitar's disciples.",13332,15373,14260,0,"ec7582b543bf"],
+["chapter19",1,"CHAPTER XIX. / The New Monastery of St. Lazarus.",15376,15901,3521,0,"7a168e18ccee"],
+["chapter20",1,"CHAPTER XX.",15904,18742,19476,0,"fc623a593067"],
+["index",1,"INDEX.",18745,18828,352,1,"7d97e721d4ca"]
+]}

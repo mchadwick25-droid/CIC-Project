@@ -1,0 +1,315 @@
+{
+ "schema_version": 1,
+ "work_key": "anf05-hippolytus-cyprian-caius-novatian/on-jealousy-and-envy-de-zelo-et-livore",
+ "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+ "title": "On Jealousy and Envy",
+ "row_ids": [
+  "anf05_hippolytus-cyprian-caius-novatian--on-jealousy-and-envy-de-zelo-et-livore"
+ ],
+ "work_lines": [
+  48783,
+  49304
+ ],
+ "in_brief": "A treatise of Cyprian warning Christians against jealousy and envy. It traces envy to the devil, gives examples from scripture, makes it a root of heresy and schism, and calls the envious to love those they hated. It is moral exhortation, read here in English with an editor's notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints this as Treatise X among Cyprian's treatises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48788,
+     "words": "On Jealousy and Envy."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Pontius's Life of Cyprian asks who else would have restrained the ill blood of envy with a wholesome remedy. The edition's note reads this as pointing to this treatise.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 27896,
+     "words": "to restrain the ill blood arising from the envenomed malignity of envy"
+    },
+    {
+     "line": 48791,
+     "words": "his Life of Cyprian: “Who was there to restrain the ill"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Held texts disagree. The American edition's note assigns it to A.D. 256. Harnack (1904) says 256, leaving the first half of 257 open. Koch (1926) argues for late 251 or 252.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 48786,
+     "words": "[This is numbered xii. in Oxford trans., and is assigned to"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20675,
+     "words": "verwandte.  Es  ist  ebenfalls  auf  das  J.  256  zu  setzen"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7336,
+     "words": "Die Schrift wird also in der zweiten Hälfte des"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It speaks to \"beloved brethren\" who have renounced the devil and calls on them as people who died and rose in baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49065,
+     "words": "do you return to the devil, whom you had renounced?"
+    },
+    {
+     "line": 49167,
+     "words": "Let us, then, who in baptism"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says some think envy a slight wrong, so it goes unguarded and becomes a hidden mischief. This is the reason he gives for warning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48804,
+     "words": "in the eyes of some people to be a slight and petty wrong"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a pastoral exhortation in the first and second person, building its case from scripture and ending with remedies and a call to love those once hated.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 48893,
+     "words": "hence the abominable fratricides"
+    },
+    {
+     "line": 49220,
+     "words": "16. The mind must be strengthened, beloved"
+    },
+    {
+     "line": 49270,
+     "words": "those whom you previously had hated"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer treats envy as a root of heresies and schisms, arising when bishops are envied or a man complains he was not ordained instead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48953,
+     "words": "men plunge into heresies"
+    },
+    {
+     "line": 48955,
+     "words": "a man complains that he himself was not rather ordained"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "It says the Jews perished because they chose to envy Christ rather than believe him. This is the writer's polemical judgement, not a historical finding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48920,
+     "words": "Did not the"
+    },
+    {
+     "line": 48921,
+     "words": "Jews perish for this reason"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Bracketed remarks and footnotes, such as those on music and art or on Novatian and Arius, are the edition's, not Cyprian's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48834,
+     "words": "[The nude in art, the music of the opera"
+    },
+    {
+     "line": 48957,
+     "words": "[The sin of Novatian and Arius."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text read here is English. The edition's note gives \"livor\" as the original word where it discusses a translation choice, so the original is Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 49256,
+     "words": "The Oxford translator gives"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The edition's notes report differing readings, for example that many codices omit the word for \"wound\" in the chapter on hidden wounds.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49011,
+     "words": "Erasmus and others give this reading."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the Ante-Nicene Fathers English of Cyprian, translated by Ernest Wallis, who says the general form of Migne's text has been followed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27378,
+     "words": "[Translated by the Rev. Ernest Wallis,"
+    },
+    {
+     "line": 27621,
+     "words": "For a similar reason, the general form of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The writer traces envy to the devil, who he says fell through jealousy of man made in God's image and robbed man of immortality.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48872,
+     "words": "when he beheld man made in the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the treatise and its notes, lines 48783-49304"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "the treatise's footnotes, lines 48783-49304"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The devil's attacks and envy's beginning",
+   "ref": "chs. 1-4",
+   "lines": [
+    48802,
+    48891
+   ],
+   "anchor": {
+    "line": 48869,
+    "words": "beginnings of the world, the devil was the first"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "Cyprian describes the devil as an ever-watchful besieger who tempts through sight, hearing and gain, and says envy of man made him fall and destroy.",
+   "limit": "Moral exhortation by one bishop. It gives his picture of temptation, not an account of anyone's experience."
+  },
+  {
+   "id": "p2",
+   "label": "Envy from Cain to divided churches",
+   "ref": "chs. 5-6",
+   "lines": [
+    48892,
+    48961
+   ],
+   "anchor": {
+    "line": 48954,
+    "words": "and schisms when priests are disparaged"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C6.S8",
+    "C11.S1"
+   ],
+   "establishes": "Cyprian traces envy through Cain, Esau, Joseph's brothers, Saul and the Jews, then says envy of bishops and the unordained man's grievance breed heresy and schism.",
+   "limit": "A preacher's examples and a hostile judgement on the Jews. The remarks on schism are one side's explanation of why people break away."
+  },
+  {
+   "id": "p3",
+   "label": "Christian name without Christ's way; charity above martyrdom",
+   "ref": "chs. 12-13",
+   "lines": [
+    49091,
+    49142
+   ],
+   "anchor": {
+    "line": 49096,
+    "words": "why does he who falsely asserts himself to be a Christian"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [
+    "C14.S5",
+    "C4.S1"
+   ],
+   "establishes": "Cyprian calls it mockery to bear Christ's name without walking in his way, and cites Paul that faith, alms and even martyrdom avail nothing without charity.",
+   "limit": "Exhortation aimed at jealousy among Christians. It states what Cyprian taught, not how his congregation behaved."
+  },
+  {
+   "id": "p4",
+   "label": "Remedies for envy and the crowns of peace",
+   "ref": "chs. 16-18",
+   "lines": [
+    49220,
+    49302
+   ],
+   "anchor": {
+    "line": 49231,
+    "words": "time of persecution: peace"
+   },
+   "speaker": "The treatise's writer, Cyprian",
+   "questions": [],
+   "establishes": "Cyprian prescribes scripture reading, the Lord's thoughts, constant prayer and persevering labour, says peace has its crowns too, and tells the envious to love those they hated.",
+   "limit": "Pastoral advice; it does not show how far anyone followed it."
+  }
+ ]
+}

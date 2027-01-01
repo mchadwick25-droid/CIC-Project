@@ -1,0 +1,455 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf105-augustine-anti-pelagian-writings/on-the-merits-and-forgiveness-of-sins-and-on-the-baptism-of",
+ "file": "npnf105_augustine-anti-pelagian-writings.xml",
+ "title": "On the Merits and Forgiveness of Sins, and on the Baptism of Infants",
+ "row_ids": [
+  "npnf105_augustine-anti-pelagian-writings--on-the-merits-and-forgiveness-of-sins-and-on-the-baptism-of"
+ ],
+ "work_lines": [
+  2146,
+  4994
+ ],
+ "in_brief": "Augustine's three books to Marcellinus, dated 412 in the printed heading, against those who denied that Adam's sin passes to his descendants. He argues that infants are baptized for forgiveness, discusses whether anyone can live without sin, and answers arguments he found in Pelagius's notes on Paul.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine's later review of his works says he wrote three books under the title On the Merits and Forgiveness of Sins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2167,
+     "words": "wrote first of all three books, under the title"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The printed heading and Holmes's preface date the work to 412. Warfield's introduction puts the first two books in 412 and says the third, a later supplement, took some time to finish.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2186,
+     "words": "Addressed to Marcellinus,"
+    },
+    {
+     "line": 1984,
+     "words": "libri tres, scripti anno Christi 412"
+    },
+    {
+     "line": 1016,
+     "words": "consisting of two books, and written in 412"
+    },
+    {
+     "line": 1032,
+     "words": "He was some time in completing this letter"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The work is addressed to Augustine's friend Marcellinus, who had put written questions to him. Warfield's note identifies Marcellinus as a tribune and notary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2201,
+     "words": "my dearest Marcellinus"
+    },
+    {
+     "line": 2203,
+     "words": "tribune and notary"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says opposition to the new teaching had been confined to sermons and talk until questions came to him from Carthage, needing written answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2166,
+     "words": "confined to sermons and conversations"
+    },
+    {
+     "line": 2166,
+     "words": "at Carthage, to which I was to send them back answers in writing"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The third book was added after Augustine read Pelagius's short notes on Paul's letters and found there an argument he had not yet answered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4627,
+     "words": "I have read some writings by Pelagius"
+    },
+    {
+     "line": 4633,
+     "words": "I have not refuted this argument in my lengthy treatise"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Two books of argument are joined by a third which, Augustine says, is really a letter but is counted with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2170,
+     "words": "which is really a letter, but reckoned amongst the books"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is one side of a dispute. Augustine writes to refute those who deny that Adam's sin passes to descendants and, in some cases, that infants are baptized for forgiveness.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2166,
+     "words": "compelled me to write against the new heresy of Pelagius"
+    },
+    {
+     "line": 4625,
+     "words": "nothing of his sin has passed to his posterity by natural transmission"
+    },
+    {
+     "line": 2596,
+     "words": "not for the remission of sin"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Augustine later says he hoped reserve would win his opponents back, so he named none, except Pelagius, with praise, in the third book. Once confirmed in heresy, he adds, Pelagius defended the refuted statements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2170,
+     "words": "I thought it right not to mention any of their names"
+    },
+    {
+     "line": 2171,
+     "words": "he defended them with most persistent animosity"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Augustine says Caelestius, whom he calls a disciple of Pelagius, had already been excommunicated for similar opinions by a council at Carthage that Augustine did not attend.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2171,
+     "words": "a disciple of his, had already been excommunicated"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "To show the teaching is old, Augustine copies from Cyprian's letter on infant baptism and quotes Jerome, while denying that controversialists' opinions carry the authority of scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4760,
+     "words": "On the Baptism of Little Children"
+    },
+    {
+     "line": 4783,
+     "words": "the holy Jerome, who is in our own day renowned"
+    },
+    {
+     "line": 4844,
+     "words": "as if we might rely upon the opinions of every disputant"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Augustine refuses a firm answer on whether souls are passed down from parents, saying scripture gives little clear testimony on it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4894,
+     "words": "with no hasty assertion"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work has a Latin title, and Holmes says his translation was made from the Benedictine edition of Augustine's works; we take Latin as its original language.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1984,
+     "words": "De peccatorum meritis et remissione"
+    },
+    {
+     "line": 2089,
+     "words": "made from the (Antwerp) Benedictine edition"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Peter Holmes's translation as revised for the 1887 American volume with Benjamin Warfield's introduction. Contents mark only other treatises as Wallis's work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 670,
+     "words": "the others by Dr. Holmes"
+    },
+    {
+     "line": 514,
+     "words": "THE TRANSLATION REVISED"
+    },
+    {
+     "line": 702,
+     "words": "September, 1887"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The American preface warns that unbracketed footnotes may come from the Edinburgh translators, the Benedictine editor or the American reviser.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 686,
+     "words": "unsafe to hold the Edinburgh translators too closely responsible"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The second book asks whether a person can live without sin: Augustine grants that it is possible by God's grace and free will, but believes nobody does.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3636,
+     "words": "I should allow the possibility"
+    },
+    {
+     "line": 3664,
+     "words": "I believe there is not"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Augustine later marked one line in Book II for more careful study. It says some people, at the last day, will be spared the actual suffering of death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2172,
+     "words": "passage of my second book I used these words"
+    },
+    {
+     "line": 2175,
+     "words": "reserving the passage for a more careful consideration"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Unbaptized infants: the mildest condemnation",
+   "ref": "Book I, ch. 21",
+   "lines": [
+    2551,
+    2579
+   ],
+   "anchor": {
+    "line": 2558,
+    "words": "involved in the mildest condemnation of all"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S7",
+    "C4.S2"
+   ],
+   "establishes": "Augustine holds that infants who die unbaptized are condemned, though most lightly, because of the sin that comes from Adam.",
+   "limit": "His own position in a controversy, argued from Romans and Genesis. It does not show that all Christians of the time agreed."
+  },
+  {
+   "id": "p2",
+   "label": "Why infants are not baptized merely to enter the kingdom",
+   "ref": "Book I, ch. 23-24",
+   "lines": [
+    2589,
+    2627
+   ],
+   "anchor": {
+    "line": 2596,
+    "words": "not for the remission of sin"
+   },
+   "speaker": "Augustine, first stating an opposing view in his own words",
+   "questions": [
+    "C4.S2",
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Some held that infant baptism gives the kingdom but not forgiveness. Augustine answers that Christ came for sinners, so baptism heals original sin in infants.",
+   "limit": "The opposing view reaches us as Augustine summarizes it. His answer is argument, not a record of what was taught everywhere."
+  },
+  {
+   "id": "p3",
+   "label": "Carthage calls baptism 'salvation' and the Eucharist 'life'",
+   "ref": "Book I, ch. 34",
+   "lines": [
+    2779,
+    2808
+   ],
+   "anchor": {
+    "line": 2783,
+    "words": "baptism is nothing else than"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C4.S5"
+   ],
+   "establishes": "Augustine reports how Christians of Carthage named the two sacraments, and argues that infants need both baptism and the Lord's body and blood.",
+   "limit": "The naming is his report of local usage. The apostolic origin he gives it is his own supposition."
+  },
+  {
+   "id": "p4",
+   "label": "Exorcism and renunciation at an infant's baptism",
+   "ref": "Book I, ch. 63",
+   "lines": [
+    3388,
+    3397
+   ],
+   "anchor": {
+    "line": 3392,
+    "words": "What does my exorcism work in that babe"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S1",
+    "C4.S2"
+   ],
+   "establishes": "The baptism rite Augustine knows includes an exorcism, and a sponsor who renounces the devil and professes belief, including forgiveness of sins, for the infant.",
+   "limit": "Augustine's description of a rite, used to argue his case. It does not show how every church baptized."
+  },
+  {
+   "id": "p5",
+   "label": "Desire that remains after baptism, and the Lord's Prayer",
+   "ref": "Book II, ch. 4",
+   "lines": [
+    3538,
+    3575
+   ],
+   "anchor": {
+    "line": 3542,
+    "words": "is born with infants"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S2",
+    "C4.S1",
+    "C7.S3"
+   ],
+   "establishes": "Baptism removes the guilt of inborn desire but leaves the struggle. Sins of consent are healed by repentance, works of mercy and prayer for forgiveness.",
+   "limit": "One bishop's theological account, shaped by the dispute over sinlessness."
+  },
+  {
+   "id": "p6",
+   "label": "Can anyone live without sin?",
+   "ref": "Book II, ch. 6-8",
+   "lines": [
+    3616,
+    3690
+   ],
+   "anchor": {
+    "line": 3636,
+    "words": "I should allow the possibility"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Augustine grants that a sinless life is possible by God's grace and human free will, but believes no one actually lives it.",
+   "limit": "His answer at the time of writing, to two of four questions he sets out. The work goes on to the other two.",
+   "read_with": "Book II, ch. 26 and 34, for the other two questions"
+  },
+  {
+   "id": "p7",
+   "label": "The objections Pelagius set down",
+   "ref": "Book III, ch. 2-6",
+   "lines": [
+    4638,
+    4701
+   ],
+   "anchor": {
+    "line": 4640,
+    "words": "But they who deny the transmission of sin"
+   },
+   "speaker": "Augustine, quoting Pelagius, who reports what others argue",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Arguments against inherited sin, including that it would be unjust to charge one person with another's sin, as Augustine found them in Pelagius's notes.",
+   "limit": "Augustine says here that Pelagius put these in others' mouths and may not hold them; his later review says Pelagius came to defend them. Augustine's replies are interwoven.",
+   "read_with": "Book III, ch. 1"
+  },
+  {
+   "id": "p8",
+   "label": "Cyprian as witness that infants are baptized for forgiveness",
+   "ref": "Book III, ch. 10-11",
+   "lines": [
+    4749,
+    4777
+   ],
+   "anchor": {
+    "line": 4760,
+    "words": "On the Baptism of Little Children"
+   },
+   "speaker": "Augustine, quoting a letter of Cyprian",
+   "questions": [
+    "C4.S2",
+    "C7.S1"
+   ],
+   "establishes": "Cyprian reports a council refusing to delay infant baptism to the eighth day. He says a newborn has no sin except the contagion of death from Adam. Augustine reads this as original sin.",
+   "limit": "Cyprian reaches us in Augustine's extracts. The question before that council was timing; Augustine says inherited guilt was not then defined, because nobody disputed it. That explanation is his."
+  }
+ ]
+}

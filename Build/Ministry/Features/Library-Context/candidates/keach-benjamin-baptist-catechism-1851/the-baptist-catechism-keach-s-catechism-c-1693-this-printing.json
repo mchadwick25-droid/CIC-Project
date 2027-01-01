@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "keach-benjamin-baptist-catechism-1851/the-baptist-catechism-keach-s-catechism-c-1693-this-printing",
+ "file": "keach-benjamin_baptist-catechism_1851.txt",
+ "title": "The Baptist Catechism, called Keach's Catechism (1851 printing)",
+ "row_ids": [
+  "keach-benjamin_baptist-catechism_1851--the-baptist-catechism-keach-s-catechism-c-1693-this-printing"
+ ],
+ "work_lines": [
+  12,
+  1441
+ ],
+ "in_brief": "A Baptist question-and-answer catechism for family instruction, close to the Assembly's Shorter Catechism but teaching believers' baptism by immersion. This is an 1851 American printing. Whether Benjamin Keach wrote it is disputed between the held texts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A catechism in 113 numbered questions and answers, followed by the Lord's Prayer, the Ten Commandments, Gospel commandments and short verses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "Who is the first and best of"
+    },
+    {
+     "line": 1254,
+     "words": "What does the conclusion of"
+    },
+    {
+     "line": 1274,
+     "words": "THE LORD'S PRAYER."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Authorship is disputed. The 1851 publishers say Benjamin Keach prepared it. McGlothlin, writing in 1911, says the English Baptist Assembly issued it and that calling it Keach's is an error.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "The present Catechism was prepared by Benjamin"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 19521,
+     "words": "under the authority of the English Baptist Assembly about 1694"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 19524,
+     "words": "sometimes erroneously called Keach's"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "McGlothlin dates the issue of The Baptist Catechism to about 1694.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 19522,
+     "words": "of the English Baptist Assembly about 1694"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The publishers say it follows the Baptist Confession of Faith of 1677, reprinted in 1689 with the approval of more than a hundred congregations in England and Wales.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "In the year 1677, a Confession of Faith"
+    },
+    {
+     "line": 64,
+     "words": "sion of Faith was reprinted in the year 1689"
+    },
+    {
+     "line": 66,
+     "words": "above an hundred congregations"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The preface says this account of Christian principles agrees in most things with the Shorter Catechism of the Assembly, which the writers' families had commonly used.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "shorter Catechism of the Assembly. And this we were the rather"
+    },
+    {
+     "line": 84,
+     "words": "commonly made use of that Catechism"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The writers say they wished to show near agreement with many other Christians. They were the readier to follow the Assembly's catechism because their families used it, which would make memorising easier.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76,
+     "words": "Having a desire to show our near Agreement with many other"
+    },
+    {
+     "line": 84,
+     "words": "commonly made use of that Catechism"
+    },
+    {
+     "line": 86,
+     "words": "easily committed to memory."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The preface offers it for the instruction of the writers' own families.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "for the instruction of our families"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "McGlothlin says the Philadelphia Association adopted the catechism in 1742, and that it was the earliest and most widely used among American Baptists.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 19520,
+     "words": "The earliest and most widely used"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 19523,
+     "words": "by the Philadelphia Association in 1742."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This printing is from the American Baptist Publication Society, Philadelphia, 1851. It says it follows, with few exceptions, John Rippon's London edition of 1794; the scan reads 'Bippon'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "AMERICAN BAPTIST PUBLICATION SOCIETY,"
+    },
+    {
+     "line": 91,
+     "words": "under the superintendence of Rev. John Bippon"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The catechism is in plain English, as short questions with set answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "Who is the first and best of"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "It teaches as Baptists: only those who actually profess repentance and faith are baptized, not the infants of believers, and by dipping the whole body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1073,
+     "words": "The infants of such as are"
+    },
+    {
+     "line": 1089,
+     "words": "or dipping the whole"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is uncorrected. Even the title page reads 'Reach's Catechism', so wording should be checked against a page image before it is quoted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "REACH'S CATECHISM:"
+    },
+    {
+     "line": 7,
+     "words": "no OCR error corrected, nothing retyped."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The title page's date of 3 July 1689 belongs to the Confession of Faith that the catechism follows. It is not given as the date of the catechism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "AGREEABLY TO THE CONFESSION OF FAITH, PUT FORTH BY UPWARDS"
+    },
+    {
+     "line": 39,
+     "words": "GREAT BRITAIN, JULY 3, 1689,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the publishers' note and preface, lines 60-100, for where the catechism was first issued"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The preface to the reader",
+   "ref": "To the Reader",
+   "lines": [
+    74,
+    87
+   ],
+   "anchor": {
+    "line": 77,
+    "words": "we some years since put"
+   },
+   "speaker": "The issuers, writing as 'we'",
+   "questions": [],
+   "establishes": "The issuers recall a confession close to the Assembly and Savoy confessions, and offer this catechism for family instruction, modelled on the familiar Shorter Catechism.",
+   "limit": "The preface speaks as 'we' and is unsigned in these lines. The 1851 publishers present it with the catechism as Keach's work, a point McGlothlin disputes."
+  },
+  {
+   "id": "p2",
+   "label": "God, Scripture and who may read it",
+   "ref": "Questions 1-6",
+   "lines": [
+    108,
+    160
+   ],
+   "anchor": {
+    "line": 134,
+    "words": "A. The holy scriptures of the Old and"
+   },
+   "speaker": "Catechism question and set answer",
+   "questions": [
+    "C5.S1d",
+    "C5.S6b"
+   ],
+   "establishes": "Scripture of both Testaments is the word of God and the only certain rule of faith and obedience, and all people are commanded to read, hear and understand it.",
+   "limit": "Set answers for instruction; they state doctrine and do not show who in fact owned or read a Bible."
+  },
+  {
+   "id": "p3",
+   "label": "The fall, original sin and election",
+   "ref": "Questions 16-23",
+   "lines": [
+    237,
+    312
+   ],
+   "anchor": {
+    "line": 267,
+    "words": "all mankind, descending from"
+   },
+   "speaker": "Catechism question and set answer",
+   "questions": [
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "All mankind sinned in Adam and share his guilt and corruption; they are liable to death and the pains of hell; God from eternity elected some to life through a Redeemer.",
+   "limit": "One Baptist confessional tradition's teaching, stated without argument."
+  },
+  {
+   "id": "p4",
+   "label": "How redemption is received",
+   "ref": "Questions 32-39",
+   "lines": [
+    398,
+    474
+   ],
+   "anchor": {
+    "line": 439,
+    "words": "Justification is an act of God's free"
+   },
+   "speaker": "Catechism question and set answer",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "The Spirit works faith in effectual calling; justification is by Christ's imputed righteousness received by faith alone; its benefits include assurance and perseverance to the end.",
+   "limit": "Short answers to be memorised, not pastoral discussion."
+  },
+  {
+   "id": "p5",
+   "label": "Death and the judgment",
+   "ref": "Questions 40-43",
+   "lines": [
+    475,
+    519
+   ],
+   "anchor": {
+    "line": 480,
+    "words": "The souls of believers are at their"
+   },
+   "speaker": "Catechism question and set answer",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S5"
+   ],
+   "establishes": "Believers' souls pass at death straight into glory; the souls of the wicked are cast into hell; at the judgment the wicked are sentenced to torments for ever.",
+   "limit": "Doctrinal statement of this catechism, not evidence of how it was preached."
+  },
+  {
+   "id": "p6",
+   "label": "The Christian Sabbath",
+   "ref": "Questions 62-67",
+   "lines": [
+    706,
+    781
+   ],
+   "anchor": {
+    "line": 748,
+    "words": "The Sabbath is to be sanctified by"
+   },
+   "speaker": "Catechism question and set answer",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The weekly Sabbath is the first day since Christ's resurrection, to be kept by rest from even lawful work and recreation and by public and private worship, except necessity and mercy.",
+   "limit": "The rule as taught, not evidence of how families kept the day."
+  },
+  {
+   "id": "p7",
+   "label": "Baptism and the church",
+   "ref": "Questions 96-100",
+   "lines": [
+    1049,
+    1107
+   ],
+   "anchor": {
+    "line": 1051,
+    "words": "Baptism is an ordinance of the"
+   },
+   "speaker": "Catechism question and set answer",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptism signs union with Christ and remission of sins; only professing believers receive it, by immersion; the baptized should join an orderly church.",
+   "limit": "A Baptist statement against infant baptism and sprinkling or pouring; it dismisses other ways as 'the tradition of men'."
+  },
+  {
+   "id": "p8",
+   "label": "The Lord's Supper",
+   "ref": "Questions 101-103",
+   "lines": [
+    1108,
+    1146
+   ],
+   "anchor": {
+    "line": 1110,
+    "words": "A. The Lord's Supper is an ordinance"
+   },
+   "speaker": "Catechism question and set answer",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Bread and wine show Christ's death; worthy receivers share his body and blood by faith, not bodily; only those baptized on their own profession should receive, after self-examination.",
+   "limit": "The catechism's own position, not a record of practice."
+  }
+ ]
+}

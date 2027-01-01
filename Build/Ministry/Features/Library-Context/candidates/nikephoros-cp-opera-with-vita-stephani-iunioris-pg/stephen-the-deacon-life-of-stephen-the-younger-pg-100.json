@@ -1,0 +1,435 @@
+{
+ "schema_version": 1,
+ "work_key": "nikephoros-cp-opera-with-vita-stephani-iunioris-pg/stephen-the-deacon-life-of-stephen-the-younger-pg-100",
+ "file": "nikephoros-cp_opera-with-vita-stephani-iunioris-pg100-grc-lat_migne1860.txt",
+ "title": "Stephen the Deacon, Life of Stephen the Younger, monk and martyr",
+ "row_ids": [
+  "nikephoros-cp_opera-with-vita-stephani-iunioris-pg100-grc-lat_migne1860--stephen-the-deacon-life-of-stephen-the-younger-pg-100"
+ ],
+ "work_lines": [
+  88628,
+  97845
+ ],
+ "in_brief": "A deacon of Constantinople tells the life and killing of the monk Stephen, who resisted the emperor Constantine V over sacred images. He writes forty-two years after the death, from witnesses. It is a saint's Life that praises its hero and condemns his opponents.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title names the author as Stephen, a deacon of the church of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88637,
+     "words": "AUCTORE STEPHANO, DIACONO ECCLESIE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The author says that up to the day of writing forty-two years have passed since Stephen died a martyr.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88777,
+     "words": "quauquam a quo beatissimus"
+    },
+    {
+     "line": 88779,
+     "words": "ad hodiernum diem, annus quadragesimus secundus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A library note reprinted here says the author wrote in the year 808, and that Stephen was killed in 766 under Constantine V.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 88570,
+     "words": "an. Christi 808 scripsit Vitam"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The author says he gathered the account from Stephen's relatives, acquaintances, companions and disciples, and also from people close to the emperor who were still alive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97614,
+     "words": "te sunt istius mei minimi operis"
+    },
+    {
+     "line": 97617,
+     "words": "que etiam a tyranni symmyslis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says Epiphanius, successor to Stephen's hill, cave and way of life, urged him to write. He also feared that time would bury the story.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97619,
+     "words": "Pater, illius collis, speluncæ"
+    },
+    {
+     "line": 97622,
+     "words": "opus aggrediendum mez vilitati auctor"
+    },
+    {
+     "line": 88774,
+     "words": "ne diuturna prætermissione"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The author addresses an orthodox gathering that has tasted the Christian way of wisdom, and asks them to listen with true faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88964,
+     "words": "Tu vero, o sacer orthodoxoram eœtus"
+    },
+    {
+     "line": 88966,
+     "words": "animose properate cum vera fide"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a saint's Life and martyrdom: it opens with the duty of keeping the memory of the saints, tells miracles, and ends by praying to the martyr.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88634,
+     "words": "MONACHI ET MARTYRIS"
+    },
+    {
+     "line": 88680,
+     "words": "communicare sanciorum"
+    },
+    {
+     "line": 97238,
+     "words": "mandare miracula, quæ post ejus mortem"
+    },
+    {
+     "line": 97628,
+     "words": "Quid vero ad te loquar"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author venerates Stephen and sides wholly with the defenders of images. He calls Constantine V impious and a tyrant, and his party heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88669,
+     "words": "martyrium 8ubiit sub"
+    },
+    {
+     "line": 88670,
+     "words": "impio Iconocausta imperatore Constantino"
+    },
+    {
+     "line": 97459,
+     "words": "Quibus ira incensus tyrannus"
+    },
+    {
+     "line": 97796,
+     "words": "expulsor illorum qui in heresi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The Benedictine editors say the author took some turns of phrase and whole sentences from Cyril's Life of Euthymius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88602,
+     "words": "istins Vitz auctorem nonnullos loquendi modos"
+    },
+    {
+     "line": 88603,
+     "words": "Vita sancti Euthymii a Cyrillo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors say Metaphrastes drew his own Life from this one, and that they checked this text against four manuscripts, one of them with its middle missing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88590,
+     "words": "Verum ea quam tradimus"
+    },
+    {
+     "line": 88591,
+     "words": "nos illam cum quatuor mss."
+    },
+    {
+     "line": 88593,
+     "words": "ultimus media parte mutilus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is printed in Greek, with a Latin version by the Benedictine monk Jacques Loppin beside it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88637,
+     "words": "INTERPRETE DOMNO JACOBO"
+    },
+    {
+     "line": 88571,
+     "words": "quam Grece et Latine"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's 1860 volume, reprinting the Greek collection of Montfaucon and Loppin with their preface and notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1860"
+    },
+    {
+     "line": 232,
+     "words": "ex Bernardi de Montefalconis et Jacobi Lopini"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The Life says Stephen died on 28 November, in the fifty-third year of his age. The editors note that one manuscript lacks the word \"third\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97216,
+     "words": "Porro sauctus Dei mariyr Stephanus obiit"
+    },
+    {
+     "line": 97224,
+     "words": "Regius Codex non habet"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected and in two columns. The Latin is mostly readable but the Greek is often garbled, so check quotations against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Latin is readable, the Greek often garbled"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title, editors' preface and prologue, lines 88500-88990; closing address, lines 97614-97845 (nothing there states where the author wrote)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: why the author writes and how long after",
+   "ref": "Prologue",
+   "lines": [
+    88628,
+    88970
+   ],
+   "anchor": {
+    "line": 88778,
+    "words": "beatissimus Pater noster Stephanus sacram mortem"
+   },
+   "speaker": "Stephen the Deacon",
+   "questions": [
+    "C16.S1",
+    "C16.S2"
+   ],
+   "establishes": "Forty-two years after the death, he says he went about collecting stories from truthful people and Stephen's disciples before they were lost.",
+   "limit": "His own claim about his sources, inside a humble prologue of a kind written to honour a saint."
+  },
+  {
+   "id": "p2",
+   "label": "Germanus's message to Leo III on images",
+   "ref": "Patriarch Germanus and the emperor",
+   "lines": [
+    89751,
+    89975
+   ],
+   "anchor": {
+    "line": 89819,
+    "words": "mandat : (Imperator"
+   },
+   "speaker": "The patriarch Germanus, as Stephen reports him",
+   "questions": [
+    "C2.S8",
+    "C6.S7",
+    "C7.S8"
+   ],
+   "establishes": "Germanus argues that images were made from the ascension onward, naming the carved image of Christ set up by a woman he healed, the Edessa image and Luke's painting, and vows to die for them.",
+   "limit": "A message set down decades later by a defender of images; its stories of early images are his claims, not established history."
+  },
+  {
+   "id": "p3",
+   "label": "Women pull down the man removing Christ's image",
+   "ref": "Germanus deposed; the image above the palace courts",
+   "lines": [
+    89977,
+    90003
+   ],
+   "anchor": {
+    "line": 89982,
+    "words": "sanctam et Dominicam Christi Dei"
+   },
+   "speaker": "Stephen the Deacon",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He says women threw from a ladder the officer removing Christ's image, killing him, attacked the new patriarch with stones, and were then put to death.",
+   "limit": "Told as martyrdom by a partisan; the women's violence is reported with approval."
+  },
+  {
+   "id": "p4",
+   "label": "An oath against images and monks",
+   "ref": "Constantine V's oath",
+   "lines": [
+    91874,
+    92003
+   ],
+   "anchor": {
+    "line": 91928,
+    "words": "sanctam imaginem se non adoraturos"
+   },
+   "speaker": "Stephen the Deacon",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "He says the emperor made his subjects swear on the eucharist, cross and gospels to call images idols, refuse communion from monks and stone them.",
+   "limit": "A hostile account of an imperial order; no official text of the oath is given here."
+  },
+  {
+   "id": "p5",
+   "label": "Stephen rejects the council as not ecumenical",
+   "ref": "Debate before the bishops",
+   "lines": [
+    94384,
+    94565
+   ],
+   "anchor": {
+    "line": 94534,
+    "words": "Quanam etiam ratione vestram synodum"
+   },
+   "speaker": "Stephen the Younger, as the author reports him",
+   "questions": [
+    "C6.S3",
+    "C6.S2",
+    "C6.S5"
+   ],
+   "establishes": "Stephen says the image-breakers' council cannot be ecumenical: neither the pope of Rome, without whom a canon bars settling church matters, nor the patriarchs of Alexandria, Antioch or Jerusalem approved it.",
+   "limit": "Debate speeches as shaped by the hagiographer; they give his side's test of a council."
+  },
+  {
+   "id": "p6",
+   "label": "The coin trampled before the emperor",
+   "ref": "Stephen before Constantine V",
+   "lines": [
+    95639,
+    95747
+   ],
+   "anchor": {
+    "line": 95698,
+    "words": "sacram cucullam immissa, nummum extulit"
+   },
+   "speaker": "Stephen the Younger and the emperor, as the author reports them",
+   "questions": [
+    "C2.S8",
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "Stephen says Christians honour the person shown, not the material; then treads on a coin bearing the emperor's image to show what dishonouring an image means.",
+   "limit": "A set-piece exchange written by Stephen's admirer; the emperor's words are not independently recorded."
+  },
+  {
+   "id": "p7",
+   "label": "Mutilated monks and a prison made a monastery",
+   "ref": "The praetorium prison",
+   "lines": [
+    95748,
+    95902
+   ],
+   "anchor": {
+    "line": 95761,
+    "words": "monachorum instiluti viros, ad trecentos quadraginla duos"
+   },
+   "speaker": "Stephen the Deacon",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He says Stephen found 342 monks held, many maimed for refusing to sign against images, and that the prison came to keep monastic rule.",
+   "limit": "A hagiographer's figure and description; the number cannot be checked from this text."
+  },
+  {
+   "id": "p8",
+   "label": "The killing of Stephen and his hidden remains",
+   "ref": "Death, the pit and the relics",
+   "lines": [
+    96940,
+    97297
+   ],
+   "anchor": {
+    "line": 97216,
+    "words": "Porro sauctus Dei mariyr Stephanus obiit"
+   },
+   "speaker": "Stephen the Deacon",
+   "questions": [
+    "C9.S5",
+    "C13.S5"
+   ],
+   "establishes": "He says Stephen was killed by a blow to the head, dragged through the streets and thrown into a pit for pagans and the condemned; a man named Theodore secretly saved remains of the head.",
+   "limit": "A violent martyrdom narrative told by an admirer, followed by wonders; read the details as his account."
+  }
+ ]
+}

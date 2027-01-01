@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "hus-korespondence-a-dokumenty-lat-ces-novotny1920/m-jana-husi-korespondence-a-dokumenty-critical-edition-of-hu",
+ "file": "hus_korespondence-a-dokumenty-lat-ces_novotny1920.txt",
+ "title": "Jan Hus: Letters and Documents (Novotný's edition)",
+ "row_ids": [
+  "hus_korespondence-a-dokumenty-lat-ces_novotny1920--m-jana-husi-korespondence-a-dokumenty-critical-edition-of"
+ ],
+ "work_lines": [
+  55,
+  26224
+ ],
+ "in_brief": "Václav Novotný's 1920 edition of letters by and to Jan Hus, with related documents. The texts are in Latin and Czech, with his Czech introduction, headings and notes. No letter survives in Hus's own handwriting, so the edition works from copies and early prints.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "uncertainty",
+   "statement": "Not every attribution is firm. Novotný defends Hus as author of no. 6, which Sedlák gave to Stanislav of Znojmo, and says no. 7 rests only on a very late witness.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 646,
+     "words": "jest  dosvědčeno  jen  svědectvím  velmi  pozdním"
+    },
+    {
+     "line": 650,
+     "words": "prohlásil  autorem  Stanislava  ze  Znojma"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Novotný says the collection holds letters Hus wrote and letters written to him, and also traces lost letters known from replies or other evidence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 456,
+     "words": "r  e  s  p  o  n  d  e  n  c  e"
+    },
+    {
+     "line": 461,
+     "words": "zjistiti  také  listy  ztracené"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Václav Novotný published the volume at Prague in 1920; his introduction is dated October 1918. Dated pieces include one of March 1402 and prison letters of 1415.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "VÁCLAV  NOVOTNÝ"
+    },
+    {
+     "line": 58,
+     "words": "V  PRAZE  1920."
+    },
+    {
+     "line": 2866,
+     "words": "Pi-aze-na  Smíchově"
+    },
+    {
+     "line": 2939,
+     "words": "V  Praze  1402,  Mart.  14."
+    },
+    {
+     "line": 20496,
+     "words": "V  Kostnici,  v  žaláři"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Novotný presents the book as a new edition of the first part of Palacký's Documenta of 1869, with a partly changed programme.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 454,
+     "words": "Přítomná  kniha  chce  býti  novým  vydáním"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It gathers letters and public statements in one chronological series, with documents closely tied to Hus; others that help explain them go into appendices.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 477,
+     "words": "oddílu  vzadu  jakožto  přílohy"
+    },
+    {
+     "line": 515,
+     "words": "jednotnou  chronologickou  řadu"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Novotný says not one of Hus's letters survives in his own handwriting: there are only copies, often copies of copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "Ani  jediný  z  listů  Husových  není  zachován"
+    },
+    {
+     "line": 319,
+     "words": "opisy,  namnoze  opisy  opisů"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "He judges the Bohemian Museum manuscript the most important source for the letters, and dates it to the 1440s, against Palacký's date of 1417.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "rukopis  knihovny  Musea  království  Českého"
+    },
+    {
+     "line": 117,
+     "words": "rukopis  pochází  spíše  ze  čtyřicátých"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Novotný says four Czech prison letters were first printed about 1495 in a Jena Passional, and a Wittenberg collection with Luther's preface followed in 1537.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2561,
+     "words": "žalářní  v  Passionále  Jenském  asi  r.  1495"
+    },
+    {
+     "line": 2584,
+     "words": "Lutheri  praefatio.  Vitembergae"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Novotný says many of Hus's letters were meant for the public, with few purely private ones apart from those from prison.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 552,
+     "words": "určeny  pro  veřejnost"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Novotný says there can hardly be dispute that the letters Hus sent from exile were read aloud at Bethlehem chapel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 676,
+     "words": "bývaly  v  Betlémě  předčítány"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The letters and documents are printed in Latin and Czech, each under a Czech summary and notes by the editor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2891,
+     "words": "Salus  a  domino  Ihesu  Christo"
+    },
+    {
+     "line": 2873,
+     "words": "M.  Jan  Hus  kterémusi  příteli"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "He leaves out some pieces, including a defence of the Kutná Hora decree he rejects as Hus's, and Hus's polemics on the synod of 1413, which he ties to treatises such as De ecclesia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2499,
+     "words": "obrana  dekretu  Kutnohorského"
+    },
+    {
+     "line": 533,
+     "words": "Polemické  projevy  Husovy  k  synodě"
+    },
+    {
+     "line": 536,
+     "words": "v  nerozlučné  souvislosti  s  Husovými  traktáty  De  ecclesia"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Each piece has its own occasion; the editor heads it with a short Czech statement of its content, its sources and a date.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9945,
+     "words": "Odvolání  M.  Jana  Husí  od  soudu"
+    },
+    {
+     "line": 9947,
+     "words": "[1412,  Oct.  18.]"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Not every text speaks plainly for Hus. The collection prints others' writings, such as Prague parish priests' complaint about his preaching, and a mock letter from King Wenceslas that Hus wrote as a style exercise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21862,
+     "words": "Faráři  Pražští  žalují  arcibiskupu"
+    },
+    {
+     "line": 2992,
+     "words": "M.  Jan  Hus  skládá  slohové  cvičení"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected: footnote marks and variant notes run through the Latin and Czech lines. Check every quotation against the printed page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Body unaltered, including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "language",
+   "statement": "Some letters to Prague kept only in Latin may be translations. Novotný thinks nos. 55, 69, 70 and 72 were first written in Czech, and says other cases cannot be settled.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 726,
+     "words": "69,  70,  72  lze  míti  za  to,  že  původně  psány  byly  česky"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the edition treats the text of the letters",
+   "ref": "Introduction",
+   "lines": [
+    300,
+    395
+   ],
+   "anchor": {
+    "line": 318,
+    "words": "Ani  jediný  z  listů  Husových  není  zachován"
+   },
+   "speaker": "Václav Novotný, in Czech",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "He says no letter survives in Hus's hand, explains that he tries to recover the likely wording from copies, admits this involves judgment, and says why he records variant readings.",
+   "limit": "The editor's account of his own method, dated 1918. He grants that recovering the wording always leaves something subjective."
+  },
+  {
+   "id": "p2",
+   "label": "Advice to a friend who has become a judge",
+   "ref": "No. 1",
+   "lines": [
+    2871,
+    2932
+   ],
+   "anchor": {
+    "line": 2897,
+    "words": "Hábe  iustissimum  iudicem  pre  oculis"
+   },
+   "speaker": "Hus, to a friend",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He tells the friend to keep the most just Judge before his eyes, refuse bribes, show no partiality between rich and poor, and not seek even a wicked man's death for gain.",
+   "limit": "One letter of personal counsel; the editor thinks it belongs to Hus's earlier years. It states no general teaching on capital punishment."
+  },
+  {
+   "id": "p3",
+   "label": "To virgins living together",
+   "ref": "No. 10",
+   "lines": [
+    4292,
+    4369
+   ],
+   "anchor": {
+    "line": 4351,
+    "words": "Protož  militké  panny"
+   },
+   "speaker": "Hus, in Czech",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He calls them brides of Christ, ranks virginity far above widowhood and marriage, describes the troubles of marriage, and urges them to guard virginity, humility and frequent communion.",
+   "limit": "Pastoral exhortation to one group of virgins. It shows his view, not their own experience."
+  },
+  {
+   "id": "p4",
+   "label": "The church as the number of the predestined",
+   "ref": "No. 36",
+   "lines": [
+    8789,
+    8956
+   ],
+   "anchor": {
+    "line": 8809,
+    "words": "que  est  predestinatorum  nu"
+   },
+   "speaker": "Hus, replying to a priest",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He calls Christ the one foundation and the rock, says the church built on it is the number of the predestined, and that hell's gates will not finally prevail against it.",
+   "limit": "A private reply of about 1412 that the editor accepts as Hus's on grounds of content and manuscript."
+  },
+  {
+   "id": "p5",
+   "label": "Appeal from the pope to Christ",
+   "ref": "No. 46",
+   "lines": [
+    9943,
+    10226
+   ],
+   "anchor": {
+    "line": 9972,
+    "words": "Quia  deus  omnipotens"
+   },
+   "speaker": "Hus, in his own name",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "Against an excommunication he calls unjust, after the curia would not hear his advocates, he gives his reasons for not appearing at Rome and appeals to Christ as judge.",
+   "limit": "His own legal and religious case, dated 18 October 1412 by the editor. The other side's account is not in this text."
+  },
+  {
+   "id": "p6",
+   "label": "Do not resist the chalice for the laity",
+   "ref": "No. 141",
+   "lines": [
+    19195,
+    19255
+   ],
+   "anchor": {
+    "line": 19217,
+    "words": "Dilectissime"
+   },
+   "speaker": "Hus, from prison, to the preacher Gallus",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He says Christ instituted the cup, only custom stands against it, the council has condemned it, and asks the preacher to stop attacking Jacobellus lest the faithful split.",
+   "limit": "One letter of June 1415. It shows where Hus stood then, not how the practice later developed."
+  },
+  {
+   "id": "p7",
+   "label": "Why he cannot accept a form of recantation",
+   "ref": "No. 136",
+   "lines": [
+    18467,
+    18564
+   ],
+   "anchor": {
+    "line": 18517,
+    "words": "Xon  aiideo  mé  iiixta  tenorem"
+   },
+   "speaker": "Hus, to an unnamed well-wisher",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He refuses, saying he would condemn many truths, commit perjury by abjuring errors he had not held, and scandalise those who heard him preach; he rests on his appeal to Christ.",
+   "limit": "His answer to one proposed formula. The form itself is in no. 135, just before.",
+   "read_with": "No. 135"
+  },
+  {
+   "id": "p8",
+   "label": "From prison to the faithful Czechs",
+   "ref": "No. 153",
+   "lines": [
+    20488,
+    20770
+   ],
+   "anchor": {
+    "line": 20541,
+    "words": "Mistr  Jan  Hus,  v  naději"
+   },
+   "speaker": "Hus, in Czech",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He says the council condemned Czech books it had neither heard nor seen, describes its disorder, says he was told to recant, and that they overcame him by no Scripture or reasoning.",
+   "limit": "A prisoner's account of his own hearing, written expecting death. It is one side of the proceedings."
+  }
+ ]
+}

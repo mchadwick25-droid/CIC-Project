@@ -1,0 +1,17 @@
+{"file":"wilberforce-reginald_life-of-samuel-wilberforce-v2_1881.txt","sha256":"370e5704160ca7d90f705ddc17fa0ec17366513f4d5910fa68182201dd9a486c","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":165420,"covered":0.982,"families":{"chapter":{"n":13,"missing":0,"resets":0,"quality":1.0,"clean":0.92,"median_words":12875,"ok":true}},"contents_lines":[[266,282],[451,675],[484,698],[1574,1583],[3389,3408],[4809,4813],[6402,6422],[7649,7664],[11236,11261],[15500,15531],[16324,16328]]},"sections":[
+["preface",1,"PREFACE.",78,447,1276,1,"124c0edfd641"],
+["contents",1,"CONTENTS.",449,705,1554,1,"0ec6f5101bb0"],
+["chapter1",1,"CHAPTER I.",707,1858,9285,0,"d33e0fe2ed95"],
+["chapter2",1,"CHAPTER II. / 1 LIVES OF THE ARCHBISHOPS OF CANTERBURY '—MEETING AS TO GREAT EX- / HIBITION— * THE DIGNITY OF LABOUR' — THE FIRST MISSION IN THE / DIOCESE— ACCOUNT OF MISSION AT BANBURY — THE GORHAM JUDGMENT —",1861,3653,14406,0,"497449e93903"],
+["chapter3",1,"CHAPTER III.",3656,5635,16972,0,"ec95e0b00003"],
+["chapter4",1,"CHAPTER IV.",5638,7367,13728,0,"83fbc02f247b"],
+["chapter5",1,"CHAPTER V.",7370,10459,25105,0,"ff00acf75a49"],
+["chapter6",1,"CHAPTER VI.",10462,12164,13585,0,"19cba57ae614"],
+["chapter7",1,"CHAPTER VII.",12167,13473,11078,0,"55bb8322c0d0"],
+["chapter8",1,"CHAPTER VIII.",13476,14171,5390,0,"8196b8cf0343"],
+["chapter9",1,"CHAPTER IX.",14174,15173,7971,0,"f0a3af10ba46"],
+["chapter10",1,"CHAPTER X.",15176,16759,12402,0,"f186d44b5d9d"],
+["chapter11",1,"CHAPTER XL",16762,18471,13348,2,"7a335acfcbb3"],
+["chapter12",1,"CHAPTER XII.",18474,19357,6990,0,"5bcae1b0263d"],
+["chapter13",1,"CHAPTER XIII.",19360,21016,12218,0,"7515ed9b8c35"]
+]}

@@ -1,0 +1,19 @@
+{"file":"marty_etudes-sur-l-islam-en-cote-d-ivoire-fra_1922.txt","sha256":"f3eaa013a1ecf9e1b018d5bb3ff8c64b3d09eacd25541515ee7a67b5e50e1393","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":143381,"covered":0.983,"families":{"book":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":0.67,"median_words":10628,"ok":true},"chapter":{"n":13,"missing":0,"resets":0,"quality":0.98,"clean":0.92,"median_words":5433,"ok":true}},"contents_lines":[[11015,11166],[19852,20196],[19880,19908],[19888,19946],[19916,19928],[19950,20078],[19975,20019],[20086,20122]]},"sections":[
+["book1",1,"LIVRE PREMIER / LA RÉGION CÔTIÈRE",274,1434,9034,0,"dc81cb7f81bf"],
+["book1/chapter1",2,"CHAPITRE PREMIER / L'IMPRESSIONNABILITÉ RELIGIEUSE DES POPULATIONS / MARITIMES ET LACUNAIRES",279,754,3786,0,"eb463e5e1fd8"],
+["book1/chapter2",2,"CHAPITRE II / TRACES D'ISLAM",757,1434,5243,0,"418a3a4b8b50"],
+["book2",1,"LIVRE II / LA ZONE SYLVESTRE",1437,3040,12223,0,"1580731ffcdd"],
+["book2/chapter1",2,"CHAPITRE PREMIER / LA PHYSIONOMIE MORALE DES TRIBUS DE LA FORET",1442,1875,3192,0,"64a98957c92f"],
+["book2/chapter2",2,"CHAPITRE 11 / TRACES D'ISLAM",1878,2698,6378,2,"c19a5de15dfd"],
+["book2/chapter3",2,"CHAPITRE III / COMMERÇANTS ET MARABOUTS MAURES",2701,3040,2648,0,"f392db5ea29d"],
+["book3",1,"LIVRE m / LA SAVANE SOUDANAISE",3043,19870,119697,2,"2bd177310888"],
+["book3/chapter1",2,"CHAPITRE PREMIER / GROUPEMENTS ET INDIVIDUALITÉS ISLAMIQUES",3048,10103,52400,4,"d921c9c01792"],
+["book3/chapter2",2,"CHAPITRE II / MOSQUÉES, SANCTUAIRES ET LIEUX DE PRIÈRE",10106,10904,5619,0,"aeddf5402636"],
+["book3/chapter3",2,"CHAPITRE III / L'ENSEIGNEMENT ISLAMIQUE (i)",10907,11542,4477,0,"957b75f7a0a0"],
+["book3/chapter4",2,"CHAPITRE IV / DOCTRINE, OBLIGATIONS LÉGALES / ET PRATIQUES CULTUELLES (i)",11545,12824,8965,0,"b5c81ded9e9a"],
+["book3/chapter5",2,"CHAPITRE V / INFLUENCE DE L'ISLAM DANS LE DOMAINE JURIDIQUE (i)",12827,14322,10902,0,"ecf94a34fb41"],
+["book3/chapter6",2,"CHAPITRE VI / INFLUENCE DE L'ISLAM DANS LE DOMAINE SOCIAL (i)",14325,16401,15682,0,"7c3020841ec0"],
+["book3/chapter7",2,"CHAPITRE VII / INFLUENCE DE L'ISLAM DANS LE DOMAINE ÉCONOMIQUE (i)",16404,17059,5014,0,"8647a145bed8"],
+["book3/chapter8",2,"CHAPITRE VIII / SURVIVANCES DU PASSÉ",17062,19870,16633,0,"5c1f4b735e91"],
+["contents",1,"TABLE DES MATIERES",19873,20199,1014,1,"bb00674b4c70"]
+]}

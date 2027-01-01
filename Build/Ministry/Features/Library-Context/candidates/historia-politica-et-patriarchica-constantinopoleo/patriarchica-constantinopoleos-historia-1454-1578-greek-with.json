@@ -1,0 +1,427 @@
+{
+ "schema_version": 1,
+ "work_key": "historia-politica-et-patriarchica-constantinopoleo/patriarchica-constantinopoleos-historia-1454-1578-greek-with",
+ "file": "historia-politica-et-patriarchica-constantinopoleos_grc-lat_bekker1849.txt",
+ "title": "A history of the patriarchs of Constantinople under Ottoman rule",
+ "row_ids": [
+  "historia-politica-et-patriarchica-constantinopoleos_grc-lat_bekker1849--patriarchica-constantinopoleos-historia-1454-1578-greek-with"
+ ],
+ "work_lines": [
+  4690,
+  12264
+ ],
+ "in_brief": "A chronicle of the patriarchs of Constantinople after the Ottoman conquest, in common Greek with Martin Crusius's Latin below, dated April 1577 and made for him. It tells of elections, quarrels, money paid to sultans and praise for Jeremias II.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "A Greek footnote to the title says a writer from the Peloponnese put this account into common speech for Martin Crusius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4717,
+     "words": "τοῦ Πελοποννησιαχοῦ κυρῷ Μαρτίνῳ τῷ Koovoíg"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writer's name is badly scanned in that footnote. The surname appears to read Malaxos, probably with the first name Manuel.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4717,
+     "words": "MAAAROT. τοῦ Πελοποννησιαχοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The footnote dates the writer's version to April 1577, though the title says the history runs to 1578.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4718,
+     "words": "ἐν ἔτεε αφοζ’ μηνὶ ἀπριλίῳ"
+    },
+    {
+     "line": 4694,
+     "words": "usque ad 1578 annum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a chronicle of the patriarchs of Constantinople after Mehmed took the city, including who first paid the sultan's fees and tribute and who raised them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4714,
+     "words": "πρῶτον αὐτῷ δέδωχε, xai τίς τὴν αὔξησιν"
+    },
+    {
+     "line": 4721,
+     "words": "tempore quo Turcicus rex Mechemeta"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The footnote names Martin Crusius as the man for whom the account was put into common Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4717,
+     "words": "κυρῷ Μαρτίνῳ τῷ Koovoíg"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The Greek is in the common spoken style. The Latin printed under it is by Martin Crusius, professor at Tubingen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4695,
+     "words": "E VULGARI LINGUA GRAECA IN LATINAM"
+    },
+    {
+     "line": 4716,
+     "words": "ἐμειεγλωττίσϑησαν εἰς χοιγὴν"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is Bekker's 1849 Bonn printing. Its notes give some readings from a Paris manuscript and some additions by Crusius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Bonn: Impensis Ed. Weberi, 1849"
+    },
+    {
+     "line": 5021,
+     "words": "P. i. e. codex Parisiensis"
+    },
+    {
+     "line": 9881,
+     "words": "addit Crusius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The opening year in the title is unsure in this scan: the Latin reads 1451, while the Greek numeral appears to be 1454. The narrative opens with the capture of the city in 1453.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4694,
+     "words": "a 1451 usque ad 1578"
+    },
+    {
+     "line": 4689,
+     "words": "ἀπὸ τοῦ avyd ἕως τοῦ ἀφοη"
+    },
+    {
+     "line": 4721,
+     "words": "tempore quo Turcicus rex Mechemeta"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The chronicler praises Jeremias II, the patriarch still in office as he writes, as a learned, just and reforming pastor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11905,
+     "words": "dies noctesque versatus est et nunc etiam"
+    },
+    {
+     "line": 11752,
+     "words": "divino quodam zelo motus emendationem ecclesiae"
+    },
+    {
+     "line": 11572,
+     "words": "pontificem iustum, vitae inculpatae"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The chronicler writes against simony as a devilish vice, and against the Latin-backed Arsenius who took the see of Monemvasia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11758,
+     "words": "nefario et diabolico Simoniae vitio"
+    },
+    {
+     "line": 8695,
+     "words": "occupavit sedem eius, ope"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The chronicle sets documents into its story, among them a confession of faith said to have been given to the sultan and a dated synod sentence with bishops' signatures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5033,
+     "words": "numero quaestionum eius capita viginti"
+    },
+    {
+     "line": 11050,
+     "words": "actum anno septies millesimo"
+    },
+    {
+     "line": 11102,
+     "words": "Ego Paisius archiepiscopus. Achridarum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The same volume prints a companion political history. A note added by Theodosius Zygomalas says he copied it out for Crusius in 1578, correcting it as best he could.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4676,
+     "words": "Additum a D. Theodosio Zygomala"
+    },
+    {
+     "line": 4677,
+     "words": "Martino Crusio descripsi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In the story of how the churches were saved, the vizier suggests the claim that the city surrendered, and the aged witnesses are told beforehand to say what the patriarch had instructed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9686,
+     "words": "consuluit is pàtriarchae, accederet in senatum"
+    },
+    {
+     "line": 9945,
+     "words": "confirmans eos ut dicant ea pro testimonio"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The work holds two accounts of 1453. Its narrative speaks of citizens killed when the city was stormed; a later story has witnesses testify that it surrendered after heavy fighting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4955,
+     "words": "qui ibi habitaverant, in expugnatione"
+    },
+    {
+     "line": 10068,
+     "words": "subiectione et deditione"
+    },
+    {
+     "line": 10087,
+     "words": "ingentem Romanorum stragem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Crusius's notes credit Theodosius Zygomalas with explaining some of the Greek wording to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6747,
+     "words": "interpretatur mihi Theodosius (Zygomalas)"
+    },
+    {
+     "line": 6929,
+     "words": "hae, ait Theodosius, sunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title and footnote (lines 4690-4718), opening (4720-4800) and ending (11900-12264) for a reason why the account was asked for"
+  },
+  {
+   "field": "place",
+   "looked_in": "title, footnote and opening, lines 4690-4800"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The sultan asks for a patriarch and Gennadios is chosen",
+   "ref": "Opening, Gennadius Scholarius",
+   "lines": [
+    4700,
+    4980
+   ],
+   "anchor": {
+    "line": 4721,
+    "words": "tempore quo Turcicus rex Mechemeta"
+   },
+   "speaker": "The chronicler, reporting the sultan and the clergy",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "How this chronicle says the first patriarch under Ottoman rule was elected by a synod, consecrated and given his staff by the sultan.",
+   "limit": "Written over a century later for a Tubingen professor. It says the sultan let a patriarch be chosen out of cunning, to draw scattered Christians into the city, not from love of religion."
+  },
+  {
+   "id": "p2",
+   "label": "A confession of faith written for the sultan",
+   "ref": "Gennadius's chapters, 1-6",
+   "lines": [
+    4986,
+    5325
+   ],
+   "anchor": {
+    "line": 5317,
+    "words": "sic nos credimus unum in tribus personis deum"
+   },
+   "speaker": "Gennadios, as quoted by the chronicler",
+   "questions": [
+    "C2.S3",
+    "C11.S4"
+   ],
+   "establishes": "How God as one in three persons, and the coming of the Word in Jesus, are set out for a Muslim ruler.",
+   "limit": "A text the chronicle attributes to Gennadios, here in Crusius's Latin under the Greek. These lines give only the first chapters."
+  },
+  {
+   "id": "p3",
+   "label": "How payment to the sultan for the office began",
+   "ref": "Symeon of Trebizond",
+   "lines": [
+    6169,
+    6388
+   ],
+   "anchor": {
+    "line": 6195,
+    "words": "sunt, Scholarius"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "The chronicle's account that the first four patriarchs paid nothing, and that a faction's money and a false charge brought in a payment of a thousand gold pieces.",
+   "limit": "One chronicler's moral account of a church quarrel. It blames the leading men of Trebizond and the clergy they won over with gifts, and reports the sultan laughing at Christian envy."
+  },
+  {
+   "id": "p4",
+   "label": "Witnesses save the churches of Constantinople from demolition",
+   "ref": "Jeremias I restored",
+   "lines": [
+    9588,
+    10239
+   ],
+   "anchor": {
+    "line": 9593,
+    "words": "proinde legem exhibuerunt"
+   },
+   "speaker": "The chronicler, with speeches of the patriarch, officials and aged witnesses",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "A story that churches stayed standing under Ottoman rule because the patriarch won a hearing that the city had surrendered, with gifts and two aged Muslim witnesses.",
+   "limit": "The text itself says gifts were given, the vizier suggested the argument and the witnesses were coached. Their account is testimony inside a story, not proof of what happened in 1453."
+  },
+  {
+   "id": "p5",
+   "label": "Jeremias II abolishes payment for ordinations",
+   "ref": "Jeremias II's reform",
+   "lines": [
+    11727,
+    11902
+   ],
+   "anchor": {
+    "line": 11758,
+    "words": "nefario et diabolico Simoniae vitio"
+   },
+   "speaker": "The chronicler, citing canons, Basil and Zonaras",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "A synod under Jeremias II forbidding money for ordination, including the customary entry gift, with penalty of removal.",
+   "limit": "An admirer's account of the reigning patriarch. It says the practice was rooted out, which is an admirer's claim made soon after."
+  },
+  {
+   "id": "p6",
+   "label": "A patriarch accused of having been circumcised",
+   "ref": "Dionysius",
+   "lines": [
+    6620,
+    6813
+   ],
+   "anchor": {
+    "line": 6705,
+    "words": "accusatores patriarchae"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "A patriarch accused by some of his own clergy denies it on oath, shows his body to synod and people, and is cleared. He refuses his accusers pardon, then resigns to a monastery despite pleas.",
+   "limit": "One story as this chronicle tells it, strongly on the accused man's side."
+  },
+  {
+   "id": "p7",
+   "label": "A synod chooses and installs Jeremias II",
+   "ref": "Jeremias II",
+   "lines": [
+    11518,
+    11712
+   ],
+   "anchor": {
+    "line": 11571,
+    "words": "metropolitam Larissae, D. Hieremiam"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "How one patriarch was chosen by bishops and clergy, proclaimed, enthroned with acclamation, and then confirmed by the sultan after paying two thousand gold pieces.",
+   "limit": "The ceremony for this one election, told by an admirer of the man chosen."
+  }
+ ]
+}

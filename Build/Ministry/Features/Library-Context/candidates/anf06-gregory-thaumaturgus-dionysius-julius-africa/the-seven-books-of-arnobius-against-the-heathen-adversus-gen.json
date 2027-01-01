@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "anf06-gregory-thaumaturgus-dionysius-julius-africa/the-seven-books-of-arnobius-against-the-heathen-adversus-gen",
+ "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+ "title": "Arnobius, Against the Pagans (seven books)",
+ "row_ids": [
+  "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius--the-seven-books-of-arnobius-against-the-heathen-adversus"
+ ],
+ "work_lines": [
+  39468,
+  54822
+ ],
+ "in_brief": "Seven Latin books by Arnobius, who taught rhetoric at Sicca in Africa and became a Christian. He answers the charge that Christians have driven the gods away and brought disaster, and defends his faith by attacking pagan religion. He teaches that souls can perish, a point to use with care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jerome says Arnobius taught rhetoric with great success at Sicca in Africa under Diocletian, and wrote books Against the nations.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41023,
+     "words": "successful teacher of rhetoric at Sicca"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41024,
+     "words": "Diocletian, and wrote volumes"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Jerome's Chronicle says visions led Arnobius to faith and, the bishop not yet receiving him, he wrote these books. The translator thinks that pledge story hardly credible.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39074,
+     "words": "was led by visions to the"
+    },
+    {
+     "line": 39102,
+     "words": "even less credible"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The author writes that Christians have existed for almost three hundred years, \"something less or more\", and elsewhere gives Rome's age as 1,050 years or not much less.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39891,
+     "words": "It is almost three hundred years"
+    },
+    {
+     "line": 45474,
+     "words": "It reckons ten"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator assigns the books to the late third and early fourth century, linking book four's burned writings to the edict of 303. He says the Chronicle's date, 326, is mistaken.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39188,
+     "words": "of these books <i>adversus Gentes</i> to the end"
+    },
+    {
+     "line": 39078,
+     "words": "mistake, for Arnobius is put some twenty-three years later"
+    },
+    {
+     "line": 39168,
+     "words": "a striking testimony to the terms of the imperial edict issued in the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The author sets out to refute the charge that since Christians appeared, the gods have been driven away and many miseries have struck the human race.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39492,
+     "words": "that from the"
+    },
+    {
+     "line": 39499,
+     "words": "to oppose public prejudice, and to refute"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The argument is addressed to people who worship the traditional gods. He speaks to them as \"you\" and answers objections he puts in their mouths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40720,
+     "words": "And yet, O ye who laugh"
+    },
+    {
+     "line": 40758,
+     "words": "42. You worship, says my"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The translator calls it an answer to pagan taunts that turns their charges back on them: it defends Christianity by attacking paganism, not as a systematic exposition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39279,
+     "words": "he retorts upon them the charges"
+    },
+    {
+     "line": 39283,
+     "words": "attacking heathenism"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author speaks as a convert: not long before, he had worshipped images and anointed stones; now he holds Christ to be God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40657,
+     "words": "39. But lately, O blindness,"
+    },
+    {
+     "line": 40681,
+     "words": "Is Christ, then, not to be regarded by us as God?"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He teaches that souls are of a middle nature: they can perish if they do not know God, and gain unending life only as God's gift.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42707,
+     "words": "may on the one hand perish if they have not"
+    },
+    {
+     "line": 43524,
+     "words": "32. Since these things are"
+    },
+    {
+     "line": 43525,
+     "words": "so, and we have been taught by the greatest teacher that souls are set"
+    },
+    {
+     "line": 45023,
+     "words": "None but the Almighty God can preserve"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The translator says books four to six rest on Clement of Alexandria and Cicero, with whole sentences taken unchanged from Clement and hardly any mention of either.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39348,
+     "words": "The fourth, fifth, and sixth books are based on these two"
+    },
+    {
+     "line": 39349,
+     "words": "whole sentences are taken unchanged"
+    },
+    {
+     "line": 39352,
+     "words": "Yet the only reference made to"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The translator judges Arnobius wholly ignorant of the Jews and Old Testament, but well acquainted with Christ's life. The series' introductory notice calls him, on the whole, a well-informed disciple.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39306,
+     "words": "was in a state of perfect ignorance"
+    },
+    {
+     "line": 39312,
+     "words": "He was evidently well acquainted with the life of"
+    },
+    {
+     "line": 39037,
+     "words": "seems a well-informed disciple"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Jerome calls Lactantius a disciple of Arnobius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 41034,
+     "words": "known also as Lactantius, a disciple of"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Latin. The translator says it has solecisms and barbarisms, and that Arnobius imitated the style of Varro and Lucretius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39259,
+     "words": "Solecisms and barbarisms are"
+    },
+    {
+     "line": 39261,
+     "words": "Arnobius writes pure Latin"
+    },
+    {
+     "line": 39266,
+     "words": "Varro and Lucretius that he imitated their style"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This English is by Hamilton Bryce and Hugh Campbell, in the Ante-Nicene Fathers. It aims at a close rendering of the manuscript as then known, notes every conjecture adopted, and uses four editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38984,
+     "words": "Bryce, LL.D., and Hugh Campbell"
+    },
+    {
+     "line": 39451,
+     "words": "a close translation founded on the"
+    },
+    {
+     "line": 39451,
+     "words": "A conjectural reading has in no"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The introduction knows two manuscripts, one a copy of the other. The Paris one, ninth or tenth century, places Minucius Felix's Octavius after book seven as if an eighth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39370,
+     "words": "Of these, the one in Brussels"
+    },
+    {
+     "line": 39374,
+     "words": "immediately after the seventh book"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The translator thinks the work, book seven above all, was never fully revised. Two earlier editors supposed paragraphs missing at its end; his note sees no reason to think so.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39283,
+     "words": "the work was not revised as a whole"
+    },
+    {
+     "line": 54709,
+     "words": "Ursinus and Heraldus supposed"
+    },
+    {
+     "line": 54717,
+     "words": "but there is not the slightest reason to suppose that he actually left"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Are Christians to blame for disasters and war?",
+   "ref": "Book I, chs. 1-6",
+   "lines": [
+    39480,
+    39756
+   ],
+   "anchor": {
+    "line": 39738,
+    "words": "For since we, a numerous band of men"
+   },
+   "speaker": "Arnobius, quoting the charge of his opponents",
+   "questions": [
+    "C9.S1",
+    "C9.S4"
+   ],
+   "establishes": "The charge that Christians brought on calamities, his answer that these are old, and his claim that Christ's teaching, to shed one's own blood rather than another's, has lessened war's savagery.",
+   "limit": "One apologist's polemic. The effect he claims for Christian teaching is his argument, not a measured fact."
+  },
+  {
+   "id": "p2",
+   "label": "Why worship a man who was crucified?",
+   "ref": "Book I, chs. 37-41",
+   "lines": [
+    40553,
+    40754
+   ],
+   "anchor": {
+    "line": 40690,
+    "words": "40. But He died nailed to"
+   },
+   "speaker": "Arnobius, answering pagan objections",
+   "questions": [
+    "C1.S2",
+    "C6.S9",
+    "C11.S2"
+   ],
+   "establishes": "His defence of worshipping Christ: pagans honour gods born as men and violently killed; death by violence does not disgrace a teaching; he himself once worshipped images.",
+   "limit": "Argument shaped for pagans. Chapter 38 grants their premise for the sake of argument, so it is not his full view of Christ.",
+   "read_with": "Book I, ch. 42, where he says Christ is God in reality"
+  },
+  {
+   "id": "p3",
+   "label": "Christ's miracles and the witnesses to them",
+   "ref": "Book I, chs. 46-58",
+   "lines": [
+    40904,
+    41382
+   ],
+   "anchor": {
+    "line": 41252,
+    "words": "54. But you do not believe"
+   },
+   "speaker": "Arnobius, with brief objections from opponents",
+   "questions": [
+    "C13.S3",
+    "C1.S4",
+    "C1.S5",
+    "C5.S3a"
+   ],
+   "establishes": "How one apologist argues from miracles done by a word, appearances after burial, eyewitness transmission, and the plain style of the Christian writers.",
+   "limit": "One apologist's defence to pagans. The translator notes that chapter 46's one word heard as many languages is not in the New Testament. Chapter 56 grants that fuller written records would have been tampered with."
+  },
+  {
+   "id": "p4",
+   "label": "Hell, fire and the death of souls",
+   "ref": "Book II, ch. 14",
+   "lines": [
+    42661,
+    42738
+   ],
+   "anchor": {
+    "line": 42662,
+    "words": "us when we speak of hell,"
+   },
+   "speaker": "Arnobius",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S4"
+   ],
+   "establishes": "He says Christians speak of unquenchable fire, and that souls not knowing God are consumed in long torment and annihilated, which he calls man's real death.",
+   "limit": "One author's teaching about the soul, argued against Plato and others. It is not evidence of what churches generally taught."
+  },
+  {
+   "id": "p5",
+   "label": "Those before Christ, free choice, and the one way",
+   "ref": "Book II, chs. 63-66",
+   "lines": [
+    45056,
+    45265
+   ],
+   "anchor": {
+    "line": 45090,
+    "words": "64. But, my opponents"
+   },
+   "speaker": "Arnobius, answering opponents' questions",
+   "questions": [
+    "C4.S6",
+    "C3.S7",
+    "C4.S3",
+    "C11.S5"
+   ],
+   "establishes": "He says divine compassion reached those before Christ, the invitation is open to all, God compels no one, and only Christ gives souls salvation.",
+   "limit": "Short replies to objections. He declines to say how or when the earlier generations were helped."
+  },
+  {
+   "id": "p6",
+   "label": "Why does God let you be persecuted?",
+   "ref": "Book II, chs. 76-77",
+   "lines": [
+    45658,
+    45719
+   ],
+   "anchor": {
+    "line": 45698,
+    "words": "77. Therefore that"
+   },
+   "speaker": "Arnobius, answering an opponent's question",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "The reply that no help was promised for the life of the body, and that persecution frees the soul from its prison.",
+   "limit": "One apologist's answer under threat. It does not show how believers in general bore persecution."
+  },
+  {
+   "id": "p7",
+   "label": "Burned writings, broken meetings and prayer for rulers",
+   "ref": "Book IV, ch. 36",
+   "lines": [
+    48654,
+    48712
+   ],
+   "anchor": {
+    "line": 48677,
+    "words": "writings deserved to be given to the flames?"
+   },
+   "speaker": "Arnobius",
+   "questions": [
+    "C9.S1",
+    "C9.S3",
+    "C3.S5"
+   ],
+   "establishes": "He protests burned writings and broken-up meetings, and describes prayer there for all in authority, friends and enemies, the living and the dead.",
+   "limit": "A defender's brief description of Christian prayer, offered as protest. It does not give the words used. A note says it is generally taken to refer to Diocletian's persecution."
+  },
+  {
+   "id": "p8",
+   "label": "No temples, statues, altars or sacrifices",
+   "ref": "Book VI, chs. 1-4",
+   "lines": [
+    50857,
+    51066
+   ],
+   "anchor": {
+    "line": 50863,
+    "words": "For you are here in the habit of"
+   },
+   "speaker": "Arnobius, answering the charge of impiety",
+   "questions": [
+    "C7.S4",
+    "C2.S8"
+   ],
+   "establishes": "He accepts that Christians build no temples or altars and set up no images, even for the supreme God, and argues that true gods need none and hear prayer everywhere.",
+   "limit": "His explanation to pagans in this work's time and setting. It does not show that Christians had no meeting places."
+  }
+ ]
+}

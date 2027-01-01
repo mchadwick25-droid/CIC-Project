@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-utrecht-acta-et-decreta-secundae-synodi/acta-et-decreta-secundae-synodi-provinciae-ultrajectensis-17",
+ "file": "church-of-utrecht_acta-et-decreta-secundae-synodi-lat_1764.txt",
+ "title": "Acts and decrees of the second Provincial Synod of Utrecht (1763)",
+ "row_ids": [
+  "church-of-utrecht_acta-et-decreta-secundae-synodi-lat_1764--acta-et-decreta-secundae-synodi-provinciae-ultrajectensis"
+ ],
+ "work_lines": [
+  21,
+  13728
+ ],
+ "in_brief": "Latin acts of the 1763 provincial synod of Utrecht, with an editor's short history of that church in front. The synod states its doctrine, condemns certain writings, rules on the sacraments and writes to Pope Clement XIII. It is the Utrecht church's own side of its dispute with Rome.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book holds the acts of a provincial synod of Utrecht held in September 1763: the calling letter, speeches, decrees on doctrine and on the seven sacraments, signatures and a letter to Clement XIII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1230,
+     "words": "ACTORUM ET DECRETORUM"
+    },
+    {
+     "line": 12794,
+     "words": "PARS TERTIA."
+    },
+    {
+     "line": 12796,
+     "words": "circa feptem Ecclefiae Sacramenta"
+    },
+    {
+     "line": 13420,
+     "words": "Subfcriptiones Patrum fanclce Synodi."
+    },
+    {
+     "line": 1396,
+     "words": "EPISTOLA CON VOCATORIA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts speak for the synod: Archbishop Petrus Joannes Meindaerts, the bishops of Haarlem and Deventer, chapter canons and delegated parish priests, who sign them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13422,
+     "words": "Ego Petrus-Jo annes , Archiepifcopus"
+    },
+    {
+     "line": 13426,
+     "words": "Ego Joannes , Epifcopus Harlemenfis"
+    },
+    {
+     "line": 13457,
+     "words": "Ego Francifcus de Haan"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The opening short history of the church of Utrecht was put together by the editor, not voted by the synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "AB EDITORE CONCINNATA."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The archbishop's letter of 10 August 1763 called the synod for 13 September 1763. The title page of this printing is dated 1764.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1503,
+     "words": "Datum Ultrajedi die 10 Augulli"
+    },
+    {
+     "line": 1493,
+     "words": "Rogamus igitur vos , ut ad indida comitia die decimo tertio menfis"
+    },
+    {
+     "line": 61,
+     "words": "M. D C C. L X I V."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The title page says the synod met in the chapel of the parish church of St Gertrude at Utrecht.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "Sancta Gertrudis , Ultrajecli , celebrata:"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The calling letter invites the suffragan bishops, the chapter and the archpriests with their delegates. The closing letter is addressed to Pope Clement XIII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1482,
+     "words": "placuit nobis ad Illuftriflimos SutTraganeos"
+    },
+    {
+     "line": 13518,
+     "words": "AD SUMMUM PONTIFICEM."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The synod's prosecutor asks it to judge errors in a resident foreigner's book, in Jesuit writings by Hardouin, Berruyer and Pichon, and in lax moralists. A later decree condemns Hardouin and Berruyer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3072,
+     "words": "madverfionem provocant cujufdam alienigenae"
+    },
+    {
+     "line": 3074,
+     "words": "Harduini ac Berruycriie Jefuitarum"
+    },
+    {
+     "line": 9545,
+     "words": "Quibus expolitis damnat fancta Synodus Harduini"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The book gives the Utrecht church's own side. It professes attachment to the Catholic Church and the Holy See, while the editor's history blames Jesuits and the Roman court for the breach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "Ex quo in Belgium irrepferant anno M. D. XCII. fubdoli illi"
+    },
+    {
+     "line": 13564,
+     "words": "cui adhxfimus femperque adhaerebimus , quam tuemur"
+    },
+    {
+     "line": 922,
+     "words": "Sed nec verbum quidem i Curia Romana refponfum."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor's history says the chapter elected an archbishop without Rome's answer, and that Varlet, bishop of Babylon, consecrated him on 15 October 1724.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 922,
+     "words": "Sed nec verbum quidem i Curia Romana refponfum."
+    },
+    {
+     "line": 936,
+     "words": "tandem confecratus cfidic 15 Oftobris an. M. D CC. XXIV."
+    },
+    {
+     "line": 958,
+     "words": "Variet , Epifcopo Babylonienfi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The synod adopts Bossuet's Exposition of Catholic doctrine and inserts a statement of doctrine that the Utrecht chapter had sent to Benedict XIV in October 1744.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2152,
+     "words": "non incongruum exiftimavimus"
+    },
+    {
+     "line": 2224,
+     "words": "menfe O&obri 1744"
+    },
+    {
+     "line": 2227,
+     "words": "Hanc ultimam ex omnibus Expofitionem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The acts and the editor's history are in Latin. Propositions from the condemned French book are printed in French beside a Latin version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5785,
+     "words": "On ne peut proitver"
+    },
+    {
+     "line": 1411,
+     "words": "UM muneris fitnoftri"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is a Utrecht printing of 1764. The file is uncorrected OCR: long s reads as f, and margin notes and page furniture run into the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "M. D C C. L X I V."
+    },
+    {
+     "line": 1411,
+     "words": "UM muneris fitnoftri"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The corrections page at the end lists printing errors to be read differently, so wording in the body should be checked against it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13620,
+     "words": "CORRIGENDA, X* A G. i. lin. 26. lege"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Committee reports printed before the decrees are not the whole synod's words. A note says smaller committees wrote them, and they were included to explain the doctrine each decree states.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3541,
+     "words": "Etfi relationes Deputatorum non ab univerfa Synodo"
+    },
+    {
+     "line": 3542,
+     "words": "Congregationibus elaborata"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The synod upholds teaching on effective grace and unearned predestination that it traces to Augustine and Thomas Aquinas, and rejects the charge that popes formally condemned it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3755,
+     "words": "do£trinam de gratia per fe"
+    },
+    {
+     "line": 3764,
+     "words": "Deteftatur facer Conventus falfas criminationes"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Although at odds with Rome, the synod declares that nothing can justify breaking unity with Peter's chair, and calls the separated Greeks schismatics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4574,
+     "words": "quae ipfi adhxrent , nullam efie jujlam"
+    },
+    {
+     "line": 4582,
+     "words": "efle vere & proprie fchif"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "name of the editor of the Brevis historia: title page and heading, lines 13-90; end of the history, lines 1000-1227"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "title pages, lines 13-60; corrections and end, lines 13600-13728"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The archbishop calls the synod",
+   "ref": "Calling letter, 10 August 1763",
+   "lines": [
+    1396,
+    1515
+   ],
+   "anchor": {
+    "line": 1411,
+    "words": "UM muneris fitnoftri"
+   },
+   "speaker": "Archbishop Meindaerts",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Why a provincial synod is called: to keep the faith, correct abuses, answer accusations and publicly show reverence for the Church's ranks and above all the Pope.",
+   "limit": "One archbishop's letter of invitation, giving his church's stated aims, not the synod's decisions."
+  },
+  {
+   "id": "p2",
+   "label": "The editor on the 1702 suspension of Codde and the breach",
+   "ref": "Brevis historia, IV",
+   "lines": [
+    466,
+    794
+   ],
+   "anchor": {
+    "line": 530,
+    "words": "fub nomine Summi Pontificis datum die 1 3 Maii"
+   },
+   "speaker": "the unnamed editor",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The editor's account of the papal brief of 1702 suspending Archbishop Codde, the Utrecht clergy's objections, and the start of a split among Dutch Catholics.",
+   "limit": "A partisan account from the Utrecht side, written decades later. It is not the synod's decree, and Rome's claims reach the reader through his report, which argues against them.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "Electing and consecrating an archbishop without Rome",
+   "ref": "Brevis historia, VII",
+   "lines": [
+    908,
+    997
+   ],
+   "anchor": {
+    "line": 927,
+    "words": "Decretum I Capitulo eft ut"
+   },
+   "speaker": "the unnamed editor",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "How, on the editor's telling, the Utrecht chapter elected Steenoven after unanswered letters to Rome, and Varlet consecrated him in 1724, with later successors and suffragans.",
+   "limit": "The editor's defence of the church's own acts; Rome's view of them appears here only as he reports it.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p4",
+   "label": "The synod on the primacy of Peter and the Pope",
+   "ref": "Part Two, Decree III",
+   "lines": [
+    5731,
+    5780
+   ],
+   "anchor": {
+    "line": 5754,
+    "words": "Hunc primatum Romani Pontificis"
+   },
+   "speaker": "the synod",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The synod declares that the Bishop of Rome, as Peter's successor, holds by divine right a primacy of church power and authority, not of honour only, as visible ministerial head.",
+   "limit": "This is the Utrecht synod of 1763 speaking. These lines say what the primacy is; they are not Rome's own definition of it."
+  },
+  {
+   "id": "p5",
+   "label": "The synod on the Fathers and the infallible Church",
+   "ref": "Part Two, Decree IV",
+   "lines": [
+    6566,
+    6605
+   ],
+   "anchor": {
+    "line": 6588,
+    "words": "Non minus infallibilem efle Ecclefiam"
+   },
+   "speaker": "the synod",
+   "questions": [
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "The synod teaches that what the Fathers agree on is to be held, and that the Church is infallible in what the body of pastors proposes, even when dispersed.",
+   "limit": "The synod's doctrinal position, set against propositions in the condemned book. The condemned propositions that follow are not included."
+  },
+  {
+   "id": "p6",
+   "label": "Marriages with non-Catholics",
+   "ref": "Part Three, Matrimony",
+   "lines": [
+    13170,
+    13212
+   ],
+   "anchor": {
+    "line": 13176,
+    "words": "Declarat hasc fanfta Synodus fe"
+   },
+   "speaker": "the synod",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "The synod holds non-Catholic and mixed marriages under Dutch law valid, at least as contracts, without the Tridentine form. Mixed ones are still unlawful, a very grave wrong needing the Catholic partner to do penance.",
+   "limit": "A ruling for this province under Dutch law. The synod goes on to attach Benedict XIV's 1741 declaration, which is a separate voice."
+  },
+  {
+   "id": "p7",
+   "label": "The letter to Clement XIII",
+   "ref": "Letter of the synod to the Pope",
+   "lines": [
+    13502,
+    13612
+   ],
+   "anchor": {
+    "line": 13547,
+    "words": "Dignetur Sanctitas Vestra"
+   },
+   "speaker": "the synod",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The synod asks the Pope to receive and confirm its acts, pledging lasting adherence to his authority, and asks for his blessing and signs of goodwill.",
+   "limit": "A petition. It shows what Utrecht asked of Rome, not how Rome answered."
+  }
+ ]
+}

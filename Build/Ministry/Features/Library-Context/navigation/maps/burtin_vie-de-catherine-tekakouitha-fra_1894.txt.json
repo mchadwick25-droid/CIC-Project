@@ -1,0 +1,15 @@
+{"file":"burtin_vie-de-catherine-tekakouitha-fra_1894.txt","sha256":"a683fcfd1c9bb20731fe1ee48743c174e1ba77eeb31030c4fcb35d80dab62276","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":18102,"covered":0.906,"families":{"chapter":{"n":10,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":1208,"ok":true}},"contents_lines":[[2764,2841]]},"sections":[
+["preface",1,"PRÉFACE",150,290,803,1,"c2beaba078df"],
+["chapter1",1,"CHAPITRE PREMIER",293,362,510,0,"3573bf6c6ea1"],
+["chapter2",1,"CHAPITRE DEUXIEME",365,444,537,0,"bd37e9043de0"],
+["chapter3",1,"CHAPITRE TROISIEME",447,554,794,0,"ffa2bf9708db"],
+["chapter4",1,"CHAPITRE QUATRIEME",557,751,1413,0,"2908cc0e69df"],
+["chapter5",1,"CHAPITRE CINQUIEME",754,1089,2288,0,"e01ffe49d83b"],
+["chapter6",1,"CHAPITRE SIXIEME",1092,1259,1174,0,"39122fc2f53c"],
+["chapter7",1,"CHAPITRE SEPTIEME",1262,1541,2071,0,"e87005443aea"],
+["chapter8",1,"CHAPITRE HUITIÈME",1544,1710,1208,0,"29692ec14d53"],
+["chapter9",1,"CHAPITRE NEUVIEME",1713,1912,1413,0,"4f57d456a027"],
+["chapter10",1,"CHAPITRE DIXIEME",1915,2739,4998,0,"fa1e17f37092"],
+["errata",1,"ERRATA",2742,2754,51,1,"54795502c44c"],
+["contents",1,"TABLE DES MATIÈRES",2757,2872,508,1,"c251b196c96b"]
+]}

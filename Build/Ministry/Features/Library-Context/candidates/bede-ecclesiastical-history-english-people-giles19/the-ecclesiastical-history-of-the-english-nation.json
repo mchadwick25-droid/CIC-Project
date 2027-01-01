@@ -1,0 +1,446 @@
+{
+ "schema_version": 1,
+ "work_key": "bede-ecclesiastical-history-english-people-giles19/the-ecclesiastical-history-of-the-english-nation",
+ "file": "bede_ecclesiastical-history-english-people_giles1903.txt",
+ "title": "Bede's Ecclesiastical History of the English Nation",
+ "row_ids": [
+  "bede_ecclesiastical-history-english-people_giles1903--the-ecclesiastical-history-of-the-english-nation"
+ ],
+ "work_lines": [
+  111,
+  15577
+ ],
+ "in_brief": "Bede, a priest of Wearmouth and Jarrow, tells the church history of the English in five books, ending with Britain as it stood in 731. He names his informants. He writes from the Roman side of the Easter dispute. This is an English translation, revised in 1903.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Bede names himself as priest of the monastery of Wearmouth and Jarrow, given there for education at seven, who spent his life studying Scripture, teaching and writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15419,
+     "words": "Bede,  the  servant  of  God,  and  priest"
+    },
+    {
+     "line": 15422,
+     "words": "was  given,  at  seven  years  of  age"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Bede's survey of the present state of Britain is dated 731, and his closing note counts his writings up to his fifty-ninth year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15192,
+     "words": "year  of  the  incarnation  of  our  Lord,  in  whose  reign"
+    },
+    {
+     "line": 15434,
+     "words": "fifty-ninth  year  of  my  age"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The 1903 editor holds that the sentence on a Saracen attack on France, in the year 729 entry, refers to 732 and must have been added after the rest was written.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15107,
+     "words": "plague  of  Saracens"
+    },
+    {
+     "line": 16048,
+     "words": "the  passage  must  have  been  added  after"
+    },
+    {
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt",
+     "line": 10756,
+     "words": "connected  with  the  mention  of  the  Saracen  defeat"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface addresses King Ceolwulf, who had asked for the history and is sent it to be copied, and also speaks to those who will hear or read it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "To  the  most  glorious  king  Ceolwulph"
+    },
+    {
+     "line": 122,
+     "words": "I  now  send  it  again  to  be  transcribed"
+    },
+    {
+     "line": 241,
+     "words": "all  men  who  shall  hear  or  read"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Bede says history teaches by example, good to imitate and evil to shun, and that Abbot Albinus above all encouraged him to undertake the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "if  history  relates  good  things  of  good"
+    },
+    {
+     "line": 190,
+     "words": "I  was  chiefly  encouraged  to  undertake  this"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A church history of the English nation in five books, beginning with Britain and its Roman past, with letters copied into it and accounts of miracles and visions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15532,
+     "words": "The  Ecclesiastical  History  of  our  Island  and"
+    },
+    {
+     "line": 258,
+     "words": "Of  the  Situation  of  Britain  and  Ireland"
+    },
+    {
+     "line": 2870,
+     "words": "The  letter  was  as  follows"
+    },
+    {
+     "line": 13066,
+     "words": "a  memorable  miracle,  and  like  to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Bede names his informants: Albinus of Canterbury, papal letters Nothelm found at Rome, bishops and monks in the other kingdoms, and for Northumbria countless witnesses and his own knowledge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "My  principal  authority  and  aid"
+    },
+    {
+     "line": 168,
+     "words": "found  there  some  epistles"
+    },
+    {
+     "line": 222,
+     "words": "testimony  of  innumerable  witnesses"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Bede asks readers not to blame him for any untruth, since he set down sincerely what he could gather from common report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "not  delivered  according"
+    },
+    {
+     "line": 238,
+     "words": "gather  from  common  report"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Bede writes from the side that keeps Roman Easter: he calls Finan an opposer of the truth and the Britons who refused Augustine a perfidious nation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7885,
+     "words": "professed  opposer  of  the  truth"
+    },
+    {
+     "line": 3684,
+     "words": "that  perfidious  nation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Bede's history was written in Latin; the held 1896 Plummer edition gives the Latin text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt",
+     "line": 9,
+     "words": "Bede's Ecclesiastical History in Latin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the 1903 Temple Classics English text: Giles's 1840 translation, a revision of Stevens's of 1723, revised and annotated by L. Cecil Jane. The held file is scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15650,
+     "words": "being  published  in  1840,  as  a  revised  version"
+    },
+    {
+     "line": 15581,
+     "words": "has  been  edited  by  Mr.  L.  Cecil  Jane"
+    },
+    {
+     "line": 26,
+     "words": "raw OCR (djvu) text layer"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Plummer in 1896 reports a manuscript probably of about 737, and says the common source of it and another cannot be far from Bede's own copy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt",
+     "line": 6692,
+     "words": "probably  about  the  year  737"
+    },
+    {
+     "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt",
+     "line": 6881,
+     "words": "cannot  be  very  far  removed  from"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "For the time before the English received the faith, Bede says he gathered from earlier writings. The 1903 editor names Orosius, Eutropius and, for the coming of the Angles, Gildas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "have we collected the"
+    },
+    {
+     "line": 15669,
+     "words": "such  writers  as  Orosius"
+    },
+    {
+     "line": 15784,
+     "words": "In  this  account  Bede  follows"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The 1903 editor's notes correct Bede in places: he moves the date of Caesar's coming to 55 B.C. and finds much confusion in the chapter on Marcus Antoninus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15694,
+     "words": "The  date  should  be  B.C.  55"
+    },
+    {
+     "line": 15727,
+     "words": "there is much con"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bede says where his information came from",
+   "ref": "Preface",
+   "lines": [
+    115,
+    252
+   ],
+   "anchor": {
+    "line": 150,
+    "words": "from  what  authors  I  chiefly  learned"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "Bede names informants, written sources and oral report for several English kingdoms, and says he had some Northumbrian matters from his own knowledge.",
+   "limit": "His own account of his method. It does not by itself test any particular story that follows."
+  },
+  {
+   "id": "p2",
+   "label": "Gregory: keep the temples, destroy the idols",
+   "ref": "Book I, ch. 30",
+   "lines": [
+    2862,
+    2939
+   ],
+   "anchor": {
+    "line": 2881,
+    "words": "that  the  temples  of  the  idols"
+   },
+   "speaker": "Pope Gregory, in a letter to Abbot Mellitus, as copied by Bede",
+   "questions": [
+    "C11.S2",
+    "C9.S5"
+   ],
+   "establishes": "Gregory directs that idols be destroyed but well-built temples reused, and sacrificial feasting turned into feasting on dedication days and martyrs' days.",
+   "limit": "One pope's instruction in 601 for the English mission. It does not show how far it was carried out."
+  },
+  {
+   "id": "p3",
+   "label": "Augustine meets the British bishops",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    3558,
+    3728
+   ],
+   "anchor": {
+    "line": 3660,
+    "words": "keep  Easter  at"
+   },
+   "speaker": "Bede, reporting Augustine, the British and an anchorite",
+   "questions": [
+    "C7.S6",
+    "C6.S4"
+   ],
+   "establishes": "Augustine asks the Britons for Roman Easter, Roman baptism and joint preaching; they refuse, and Bede reads a later slaughter of British monks as judgment.",
+   "limit": "Bede is on Augustine's side and gives several details only as report. What the Britons say here comes through his telling."
+  },
+  {
+   "id": "p4",
+   "label": "Edwin's council and the sparrow",
+   "ref": "Book II, ch. 13",
+   "lines": [
+    4877,
+    4988
+   ],
+   "anchor": {
+    "line": 4918,
+    "words": "to  the  swift  flight  of  a  sparrow"
+   },
+   "speaker": "Bede, with speeches given to Coifi and an unnamed counsellor",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Northumbrian counsellors weigh the new teaching, one likening life to a sparrow's flight through a hall. The chief priest profanes the temple with a spear and has his companions burn it.",
+   "limit": "Speeches as Bede tells them about a century later, from a Christian view of the old worship.",
+   "read_with": "Book II, ch. 9-12"
+  },
+  {
+   "id": "p5",
+   "label": "Aidan's way of life",
+   "ref": "Book III, ch. 5",
+   "lines": [
+    5912,
+    6003
+   ],
+   "anchor": {
+    "line": 5959,
+    "words": "ransoming  such  as  had  been  wrong"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C10.S4",
+    "C8.S3",
+    "C6.S1"
+   ],
+   "establishes": "Bede praises Aidan for giving to the poor, going on foot, reading Scripture with companions, and ransoming people wrongfully sold, some of whom became priests. A council of the Scots chose him as bishop.",
+   "limit": "A portrait held up against the slackness of Bede's own day; it concerns one bishop and his companions."
+  },
+  {
+   "id": "p6",
+   "label": "The Easter dispute decided at Streaneshalch",
+   "ref": "Book III, ch. 25",
+   "lines": [
+    7857,
+    8219
+   ],
+   "anchor": {
+    "line": 7961,
+    "words": "this  controversy  should  be  decided"
+   },
+   "speaker": "Bede, with speeches by King Oswy, Colman and Wilfrid",
+   "questions": [
+    "C7.S6",
+    "C6.S2"
+   ],
+   "establishes": "Colman appeals to John and Columba, Wilfrid to Peter and the universal church; the king sides with Peter's keys.",
+   "limit": "Speeches as Bede presents them, and he favours Wilfrid's side. Wilfrid's charges against the other party are his own.",
+   "read_with": "Book III, ch. 26"
+  },
+  {
+   "id": "p7",
+   "label": "Caedmon turns Scripture into English verse",
+   "ref": "Book IV, ch. 24",
+   "lines": [
+    11135,
+    11297
+   ],
+   "anchor": {
+    "line": 11177,
+    "words": "Sing  the  beginning  of  created  beings"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C5.S6a"
+   ],
+   "establishes": "Caedmon, a brother in Hilda's monastery, received Scripture as others expounded it to him, kept it in mind and made English songs of the Bible story.",
+   "limit": "One remembered case, told as a gift from God. It shows learning by hearing, not how common that was."
+  },
+  {
+   "id": "p8",
+   "label": "A Northumbrian's vision of the places of the dead",
+   "ref": "Book V, ch. 12",
+   "lines": [
+    13061,
+    13346
+   ],
+   "anchor": {
+    "line": 13248,
+    "words": "but  many  are  relieved  before  the  day"
+   },
+   "speaker": "Bede, giving the man's account as passed on by the monk Hemgils",
+   "questions": [
+    "C3.S5",
+    "C3.S1"
+   ],
+   "establishes": "The vision shows a place of punishment whose souls are later freed, the mouth of hell, and a bright waiting place; prayers, alms, fasting and masses free many early.",
+   "limit": "One man's vision, received by Bede through a monk Hemgils. It is a story told for piety, not a doctrinal definition."
+  }
+ ]
+}

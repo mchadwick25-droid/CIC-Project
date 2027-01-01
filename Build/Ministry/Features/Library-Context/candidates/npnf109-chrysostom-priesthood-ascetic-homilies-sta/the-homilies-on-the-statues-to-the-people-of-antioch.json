@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf109-chrysostom-priesthood-ascetic-homilies-sta/the-homilies-on-the-statues-to-the-people-of-antioch",
+ "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+ "title": "The Homilies on the Statues, to the people of Antioch",
+ "row_ids": [
+  "npnf109_chrysostom-priesthood-ascetic-homilies-statutes--the-homilies-on-the-statues-to-the-people-of-antioch"
+ ],
+ "work_lines": [
+  22288,
+  37445
+ ],
+ "in_brief": "Twenty-one sermons preached at Antioch by Chrysostom, then a presbyter. After a riot in which the emperor's statues were overthrown, he consoles a frightened city, urges reform, above all giving up oaths, and ends by reporting Bishop Flavian's success in winning the emperor's pardon.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The headings of the first two sermons say they were preached in the Old Church of Antioch while Chrysostom was a presbyter. The volume gives all twenty-one as his.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23196,
+     "words": "This Homily was delivered in the Old Church"
+    },
+    {
+     "line": 24414,
+     "words": "Spoken in Antioch in the Old Church"
+    },
+    {
+     "line": 1262,
+     "words": "These are his twenty-one"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Benedictine preface and Schaff place the sermons in 387; the preface reports that Baronius, Petavius and Valesius assigned them to 388.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22389,
+     "words": "either to the year 388, or rather 387"
+    },
+    {
+     "line": 1264,
+     "words": "They were preached during Lent 387"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface says that during unrest over heavy taxation a crowd threw down the statues of Theodosius and his late wife Flacilla, and punishment was feared.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22339,
+     "words": "But the cause of this great sedition was"
+    },
+    {
+     "line": 22364,
+     "words": "At length they threw down the Statues of the Emperor"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He addresses the people of a city in terror, where many had fled and others feared to go out because of arrests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24485,
+     "words": "Nothing is sweeter than one"
+    },
+    {
+     "line": 24522,
+     "words": "the forum has"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "One sermon greets country people who had come into the city; the editor's note says it seems they spoke Syriac, not Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35256,
+     "words": "to us in language"
+    },
+    {
+     "line": 35256,
+     "words": "they spoke not the Greek, but the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are sermons shaped by the news of each day; the preface says Chrysostom delivered them almost always without preparation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22327,
+     "words": "his style to circumstances as they arose"
+    },
+    {
+     "line": 22328,
+     "words": "delivered on the spur of the occasion these Homilies"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Schaff says the first sermon was preached shortly before the riot and is not about it, though the second looks back to it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1268,
+     "words": "The first sermon was preached shortly"
+    },
+    {
+     "line": 1269,
+     "words": "before the sedition and has nothing to do with it"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "The printed order is disputed: the preface sets out Tillemont's rearrangement and dating of the sermons and says it agrees in many things but differs in others.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22522,
+     "words": "Tillemont endeavour to restore with the utmost accuracy"
+    },
+    {
+     "line": 22524,
+     "words": "in many things, we are compelled to differ from him in others"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The preacher reads the danger as God's punishment: a few committed the crime, but the city had let blasphemers go uncorrected.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24675,
+     "words": "Behold, the crime was that of a few, but the blame"
+    },
+    {
+     "line": 24696,
+     "words": "listlessness! You overlooked the insult that was done unto"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The account of Flavian's audience with the emperor is secondhand: Chrysostom says he learned it from someone inside the palace, and reports the speeches at length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36907,
+     "words": "I learnt from one of those"
+    },
+    {
+     "line": 36906,
+     "words": "of the conference which took"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "These are English translations of Greek sermons: the editor's notes discuss the Greek words throughout, and one contrasts Greek with what seems to be rural Syriac.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 35256,
+     "words": "spoke not the Greek, but the"
+    },
+    {
+     "line": 24364,
+     "words": "implies a kind intention"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The title page gives the Oxford translation and notes, revised by W. R. W. Stephens, within volume 9 of the Nicene and Post-Nicene Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22302,
+     "words": "the oxford translation and notes"
+    },
+    {
+     "line": 22305,
+     "words": "rev. w. r. w. stephens"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Schaff says of Chrysostom's sermons generally that he published some himself, but most were taken down by shorthand writers. This does not say how these particular ones were recorded.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1768,
+     "words": "He published some of his sermons himself, but most"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He keeps returning to one demand, that his hearers stop swearing oaths; the preface notes this in sermon after sermon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22701,
+     "words": "he again speaks as usual against oaths"
+    },
+    {
+     "line": 22715,
+     "words": "concludes by exhorting to avoid oaths"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Other writers told of these events too. An editor's note says Theodoret names the monk whose words Chrysostom reports as Macedonius, and adds that he spoke through an interpreter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22377,
+     "words": "Dismissing the narrative of Sozomen and"
+    },
+    {
+     "line": 34267,
+     "words": "The name of this monk was Macedonius"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Correct the blasphemers, even with blows",
+   "ref": "Homily I, sections 32-33",
+   "lines": [
+    24329,
+    24407
+   ],
+   "anchor": {
+    "line": 24335,
+    "words": "should it be necessary to inflict blows"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He asks hearers to rebuke those who blaspheme in the streets, to strike them if need be, and to see this care as saving the city.",
+   "limit": "A presbyter's exhortation to private Christians, which he recalls in the second sermon. The preface itself calls it unsuited to modern usage."
+  },
+  {
+   "id": "p2",
+   "label": "What real fasting is",
+   "ref": "Homily III, sections 11-12",
+   "lines": [
+    25747,
+    25800
+   ],
+   "anchor": {
+    "line": 25756,
+    "words": "For let not the mouth only fast"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He teaches that fasting means leaving sin: pity for the poor, reconciliation, and restraint of eyes, ears and tongue.",
+   "limit": "His Lenten teaching; it shows what he asked for, not how the city kept the fast."
+  },
+  {
+   "id": "p3",
+   "label": "The court sits",
+   "ref": "Homily XIII, sections 2-4",
+   "lines": [
+    31841,
+    31961
+   ],
+   "anchor": {
+    "line": 31882,
+    "words": "mother, and a sister of a certain person"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He describes what he saw at the trials after the riot: silent crowds, armed soldiers, the scourging heard outside, and noble women grovelling at the door.",
+   "limit": "An eyewitness sermon, shaped to lead hearers to think of Christ's judgment."
+  },
+  {
+   "id": "p4",
+   "label": "The monks come down",
+   "ref": "Homily XVII, sections 3-6",
+   "lines": [
+    34228,
+    34386
+   ],
+   "anchor": {
+    "line": 34242,
+    "words": "then the monks who dwelt on the mountain-tops"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He reports that mountain monks came unasked, pleaded for the accused, and induced the judges to leave the sentence to the emperor, while the pagan philosophers had fled.",
+   "limit": "Praise from their admirer, set against pagan philosophers. The monks' words are reported in the sermon."
+  },
+  {
+   "id": "p5",
+   "label": "Country clergy who plough",
+   "ref": "Homily XIX, sections 2-4",
+   "lines": [
+    35253,
+    35367
+   ],
+   "anchor": {
+    "line": 35272,
+    "words": "the labouring oxen, and guiding the plough"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C12.S2",
+    "C12.S3"
+   ],
+   "establishes": "He welcomes rural Christians of another language whose leaders both plough and preach, and holds their simple life and faith above city habits and pagan learning.",
+   "limit": "An idealized picture used to shame city hearers and pagans. The note says the language seems to be Syriac."
+  },
+  {
+   "id": "p6",
+   "label": "Lent, Communion and grudges",
+   "ref": "Homily XX, sections 1-2",
+   "lines": [
+    35882,
+    35943
+   ],
+   "anchor": {
+    "line": 35929,
+    "words": "For as it is not to be imagined"
+   },
+   "speaker": "Chrysostom, preaching",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "He says fasting without amendment is useless, and that someone who keeps a grudge cannot enjoy holy Communion, any more than a fornicator or blasphemer can partake.",
+   "limit": "A preacher's rule for his hearers near the end of Lent. It does not show who was actually turned away."
+  },
+  {
+   "id": "p7",
+   "label": "Why scripture came late: creation teaches",
+   "ref": "Homily IX, sections 3-5",
+   "lines": [
+    29547,
+    29664
+   ],
+   "anchor": {
+    "line": 29586,
+    "words": "desirous of instructing the nature of man, not by letters"
+   },
+   "speaker": "Chrysostom, preaching, answering objectors",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He answers that God first taught through creation, which the poor, the illiterate and every nation can read, unlike a book.",
+   "limit": "Part of a longer argument about the delay of scripture, which he also calls most useful and necessary."
+  },
+  {
+   "id": "p8",
+   "label": "Flavian asks pardon; the emperor answers",
+   "ref": "Homily XXI, sections 17-18",
+   "lines": [
+    37294,
+    37366
+   ],
+   "anchor": {
+    "line": 37342,
+    "words": "having been made a servant for us"
+   },
+   "speaker": "Chrysostom, reporting Bishop Flavian and Emperor Theodosius",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "In the report, Flavian urges forgiveness from Christ's teaching, and Theodosius says that since the crucified Lord forgave, he too should forgive.",
+   "limit": "A secondhand account in a sermon that praises bishop and emperor. The speeches reach us through Chrysostom and his palace informant."
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{"file":"labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt","sha256":"76e19153fc613640c13be1712f505cc6b25eb43e170de3aea64f786653d0019f","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":121353,"covered":0.917,"families":{"chapter":{"n":12,"missing":0,"resets":0,"quality":1.0,"clean":0.92,"median_words":9081,"ok":true}},"contents_lines":[[494,715],[1190,1243],[1247,1560],[2342,2355],[2487,2765],[3195,3621],[3767,3823],[3912,4192],[4204,4210],[4662,4716],[6444,7622],[6759,7169],[7625,7635],[7696,7700],[7941,8356],[9714,9728],[10222,10451],[10695,10893],[11874,12710],[13035,13761]]},"sections":[
+["preface",1,"PRÉFACE",438,862,1871,1,"485ee6f9c443"],
+["chapter1",1,"CHAPITRE PREMIER / LES ORIGINES DU CHRISTIANISME EN PERSE",868,1719,4779,0,"c6bb54e81d2c"],
+["chapter2",1,"CHAPITRE II / L'ORGANISATION DE L'ÉGLISE DE PERSE / AU COMMENCEMENT DU IV* SIÈCLE",1725,3099,8585,0,"2aba363cdc8f"],
+["chapter3",1,"CHAPITRE III / LA PERSÉCUTION DE SAPOR I (339/40-379)",3105,5166,12745,0,"40bfaad7f880"],
+["chapter4",1,"CHAPITRE IV / LA RÉORGANISATION DE L'ÉGLISE DE PERSE",5178,6303,6547,0,"c455b01c9713"],
+["chapter5",1,"CHAPITRE V / LES PERSÉCUTIONS DU CINQUIÈME SIÈCLE",6318,7720,9081,0,"8f30e55ccf6c"],
+["chapter6",1,"CHAPITRE VI / LE TRIOMPHE DE LA DOCTRINE NESTORIENNE",7726,9464,10685,0,"cab98723d1d9"],
+["chapter7",1,"CHAPITRE VII / LA RÉFORME DU VI* SIÈCLE",9473,11836,14633,0,"9822100b699c"],
+["chapter8",1,"CHAPITRE VIIT / CHOSRAU II ET LES CHRÉTIENS",11842,13962,12379,0,"c9799f2b9420"],
+["chapter9",1,"CHAPITRE IX / LE DÉVELOPPEMENT DE LA THÉOLOGIE NESTORIENNE",13974,16174,12368,0,"936b9798649a"],
+["chapter10",1,"CHAPITRE X / LES ÉCOLES NESTORIENNES",16177,16865,4294,0,"c1097f845404"],
+["chapter11",1,"CHAPITRE XI / L'INSTITUTION MONASTIQUE",16871,18085,7333,0,"2d1164d89bbb"],
+["chapter12",1,"CHAPITRE XII / LE DROIT CANONIQUE DE L'ÉGLISE DE PERSE",18091,19522,7877,0,"a3b1a8fec721"],
+["index",1,"INDEX",19528,22632,7210,1,"e3cdac2e45a8"]
+]}

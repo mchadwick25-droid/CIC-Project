@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-24-lat/mansi-xxiv-the-second-council-of-lyon-1274",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-24-lat_welter-facsimile1903.txt",
+ "title": "The Second Council of Lyon, 1274: sessions, decrees and letters (Mansi, volume 24)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-24-lat_welter-facsimile1903--mansi-xxiv-the-second-council-of-lyon-1274"
+ ],
+ "work_lines": [
+  3730,
+  12527
+ ],
+ "in_brief": "Mansi prints chiefly Latin material on Gregory X's council at Lyon: letters, an account of the sessions, constitutions, Greek submissions, proposals by Humbert of Romans and editors' notes. Its concerns are aid for the Holy Land, union with the Greeks and reform.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The entry gathers a historical summary, Gregory X's letters, Greek imperial and church letters, an account of sessions, constitutions, extracts from Humbert, and Mansi's notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3733,
+     "words": "HISTORIA EJUSDEM CONCIZ"
+    },
+    {
+     "line": 6552,
+     "words": "LITTER# MICHAELIS PALHOLOGIIMPERATORIS"
+    },
+    {
+     "line": 7545,
+     "words": "A GREGORIO PAPA DECIMO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The session account says Gregory named three causes for the council: help for the Holy Land, union with the Greeks and reform of morals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6216,
+     "words": "lium, & fuper quibus, {cilicet fuper fubfidio"
+    },
+    {
+     "line": 6217,
+     "words": "fuper unione Grecorum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Gregory's summons, in the copy printed, addresses the patriarch of Jerusalem, bishops, abbots and other church leaders of that province, for two years ahead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3897,
+     "words": "patriarche Hierofolymitano, © epifcopis"
+    },
+    {
+     "line": 3891,
+     "words": "Qua convocat ad concilium poft duos annos"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Mansi's note dates the six sessions to 7 and 18 May, 7 June, and 6, 16 and 17 July 1274.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12301,
+     "words": "Coepit nonis maii"
+    },
+    {
+     "line": 12303,
+     "words": "ejufdem menfis habita. Succeffit feffio tertia"
+    },
+    {
+     "line": 12304,
+     "words": "die VII. junii; die VI. julii quarta"
+    },
+    {
+     "line": 12351,
+     "words": "die XVII. ejufdem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Mansi reports differing counts of those attending; he prefers about 500 bishops, 60 or 70 abbots and 1000 lesser prelates over much larger figures.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12337,
+     "words": "Bertini Epifcopos 1570"
+    },
+    {
+     "line": 12388,
+     "words": "rum pars tenet de Epifcopis quingentis"
+    },
+    {
+     "line": 12340,
+     "words": "interfuiffe aflerunt Epifcopos 500"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "The constitutions are headed as enacted by Pope Gregory X in the council of Lyon. His opening letter says they were issued in the council and afterwards.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7545,
+     "words": "A GREGORIO PAPA DECIMO"
+    },
+    {
+     "line": 7546,
+     "words": "IN CONCILIO LUGDUNENSI"
+    },
+    {
+     "line": 7555,
+     "words": "conftitutiones nuper in genera"
+    },
+    {
+     "line": 7558,
+     "words": "li concilio Lugdunenfi & poft"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "An editor's note says Emperor Michael Palaeologus did not attend in person, though many asserted it; he acted through envoys.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9821,
+     "words": "Nterfuiffe concilio Palzologum"
+    },
+    {
+     "line": 9825,
+     "words": "Nam per nuiicios tantum fuos interfuiffe"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The session account says the emperor's envoy professed the Roman faith, saying Michael had told him in person he could swear it for him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6462,
+     "words": "logotheta, dicens fe viva voce a dito"
+    },
+    {
+     "line": 6465,
+     "words": "profeflus eft publice fdem Romanz"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Mansi's note says Innocent V later observed that the envoy who renounced the schism had shown no mandate. The session account has the envoy claim the emperor's spoken order.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12452,
+     "words": "Logotetam, qui pro Imperatore legatus"
+    },
+    {
+     "line": 12459,
+     "words": "non oftendit"
+    },
+    {
+     "line": 6462,
+     "words": "logotheta, dicens fe viva voce a dito"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The historical summary reports from Greek writers that the Greeks were admitted on conditions: the pope named at Mass, appeals to Rome allowed, and Roman primacy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3795,
+     "words": "Addunt Greci {criptores Georgius Pachyme"
+    },
+    {
+     "line": 3799,
+     "words": "Grecis f{ummi Romani pontificis in Sacris"
+    },
+    {
+     "line": 3822,
+     "words": "Tertia, ut fummo Romano ponti"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Alongside Roman voices, a letter from Greek metropolitans accepts Roman primacy and says their patriarch has not agreed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7097,
+     "words": "LITTERA PRZHLATORUM"
+    },
+    {
+     "line": 7226,
+     "words": "& pluries nos przlati correximus ipfum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The entry gives extracts, taken from Mabillon's papers, from a book by Humbert of Romans, former master of the Dominicans, on matters for the council to treat.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10086,
+     "words": "Quem fecit venerabilis vir"
+    },
+    {
+     "line": 10088,
+     "words": "v. ordinis Predicatorum"
+    },
+    {
+     "line": 10094,
+     "words": "Ex febedis Mabillonii"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The material is chiefly Latin; the emperor's letter is printed with Greek beside the Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6550,
+     "words": "MIXAHA TOT NAAAIOAOLOT"
+    },
+    {
+     "line": 6556,
+     "words": "SanGifimeo & beatifine primo & fummo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Mansi's note says the rule for papal elections was soon suspended by Adrian V and John XXI, then renewed by Celestine V.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12443,
+     "words": "Cardinalibus fervanda fuerant"
+    },
+    {
+     "line": 12445,
+     "words": "a Celeftino V. innovatam rediifle"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is volume 24 of Mansi's collection, a Venice printing by Antonio Zatta, reproduced in facsimile for H. Welter in 1903.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "APUD ANTONIUM ZATTA"
+    },
+    {
+     "line": 85,
+     "words": "H. WELTER, Eprreur"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is uncorrected: two columns, margin notes and Greek are interleaved, so one constitution's sentences break into another's. Check page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7630,
+     "words": "principio, non duabus fpirationibus"
+    },
+    {
+     "line": 7627,
+     "words": "guli fingulis tantummodo fervientibus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the session account, lines 6040-6547, for who kept the record"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The opening sessions and the three causes",
+   "ref": "Account of sessions, first and second",
+   "lines": [
+    6048,
+    6257
+   ],
+   "anchor": {
+    "line": 6214,
+    "words": "narrandéo motum & votum animi"
+   },
+   "speaker": "The session account, recording the council",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Fasting, liturgy and Gregory's sermon open the council; he states three causes; a tithe of church income for six years is obtained for the Holy Land.",
+   "limit": "A formal record that tells of ceremony and decisions more than of argument. Columns and page headings interrupt."
+  },
+  {
+   "id": "p2",
+   "label": "The Greek envoys and the creed",
+   "ref": "Account of sessions, up to the fourth",
+   "lines": [
+    6230,
+    6439
+   ],
+   "anchor": {
+    "line": 6418,
+    "words": "fidem, & recognofcendo pri"
+   },
+   "speaker": "The session account, recording the council",
+   "questions": [
+    "C6.S2",
+    "C2.S5"
+   ],
+   "establishes": "Greek envoys are received; creed is sung in Latin and Greek with the Son's part in the Spirit's procession; the pope announces their free obedience.",
+   "limit": "The Roman side's account of union; it does not show what Greek churches at home accepted.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p3",
+   "label": "Election dispute and a rebuke to prelates",
+   "ref": "Account of sessions, to the close",
+   "lines": [
+    6440,
+    6547
+   ],
+   "anchor": {
+    "line": 6443,
+    "words": "Romani pontificis, per quam orta eft diffenfio"
+   },
+   "speaker": "The session account, recording the council",
+   "questions": [
+    "C6.S8",
+    "C6.S3"
+   ],
+   "establishes": "Cardinals resist the new election rule, and the pope gets the prelates to set their seals to it. Later he says prelates are bringing the world down and warns them to correct their lives.",
+   "limit": "A record of what was said and done; the pope's charge, as recorded, is a general one."
+  },
+  {
+   "id": "p4",
+   "label": "Greek metropolitans accept Roman primacy",
+   "ref": "Letter of the Greek prelates",
+   "lines": [
+    7097,
+    7265
+   ],
+   "anchor": {
+    "line": 7263,
+    "words": "& ipfum dejicere, & patriarchali"
+   },
+   "speaker": "Greek metropolitans, writing to Gregory",
+   "questions": [
+    "C6.S2",
+    "C6.S7"
+   ],
+   "establishes": "The prelates say the emperor's diligence brought them to agreement, the patriarch holds out, and they will depose and replace him if he stays so.",
+   "limit": "Signed by those who consented, under an emperor pressing union; opponents' reasons are barely given."
+  },
+  {
+   "id": "p5",
+   "label": "The Spirit from the Father and the Son",
+   "ref": "Constitution I",
+   "lines": [
+    7567,
+    7670
+   ],
+   "anchor": {
+    "line": 7647,
+    "words": "nes qui negare pre{umpferint"
+   },
+   "speaker": "Gregory X with the council",
+   "questions": [
+    "C2.S5",
+    "C2.S3"
+   ],
+   "establishes": "The Spirit proceeds eternally from Father and Son as from one source by one breathing; denying it, or saying two sources, is condemned.",
+   "limit": "The Latin definition, not the Greek view. Lines of the next constitution are mixed in."
+  },
+  {
+   "id": "p6",
+   "label": "Locking the cardinals in to elect a pope",
+   "ref": "Constitution II",
+   "lines": [
+    7577,
+    7765
+   ],
+   "anchor": {
+    "line": 7678,
+    "words": "ecclefie Romanz prolixa vaca"
+   },
+   "speaker": "Gregory X with the council",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "Cardinals wait ten days, then live enclosed in one room without outside contact; food is cut if they delay, and revenues are withheld.",
+   "limit": "A rule for electing popes only, answering the harm of long vacancies; it shows what was ordered, not how later elections went."
+  },
+  {
+   "id": "p7",
+   "label": "Usurers expelled and denied burial",
+   "ref": "Constitutions XXVI-XXVII",
+   "lines": [
+    9144,
+    9228
+   ],
+   "anchor": {
+    "line": 9157,
+    "words": "penerali conftitutione fancimus"
+   },
+   "speaker": "Gregory X with the council",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "No community or person may house foreigners who lend openly at interest; they must go within three months. Open usurers get no church burial, absolution or valid will until restitution is made or secured.",
+   "limit": "Law on open usurers; it does not show how far it was enforced."
+  },
+  {
+   "id": "p8",
+   "label": "Humbert answers those against fighting Saracens",
+   "ref": "Humbert extracts, part one, ch. 11",
+   "lines": [
+    10466,
+    10526
+   ],
+   "anchor": {
+    "line": 10469,
+    "words": "Dicunt igitur primi quod non licet"
+   },
+   "speaker": "Humbert of Romans",
+   "questions": [
+    "C9.S4",
+    "C11.S4"
+   ],
+   "establishes": "Objectors said the example of Christ and the apostles rules out shedding Saracen blood; Humbert answers that the church, now strong, may defend itself, by the lay arm only.",
+   "limit": "One Dominican's advice for the council, hostile to Saracens; the objection is reported in order to be refuted."
+  }
+ ]
+}

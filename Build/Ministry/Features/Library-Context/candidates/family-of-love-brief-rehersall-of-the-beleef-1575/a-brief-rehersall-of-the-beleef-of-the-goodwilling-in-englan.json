@@ -1,0 +1,336 @@
+{
+ "schema_version": 1,
+ "work_key": "family-of-love-brief-rehersall-of-the-beleef-1575/a-brief-rehersall-of-the-beleef-of-the-goodwilling-in-englan",
+ "file": "family-of-love_brief-rehersall-of-the-beleef_1575.txt",
+ "title": "A short statement of belief by the English Family of Love (1575)",
+ "row_ids": [
+  "family-of-love-brief-rehersall-of-the-beleef-1575-a-brief-rehersall-of-the-beleef-of-the-goodwilling-in-englan"
+ ],
+ "work_lines": [
+  10,
+  404
+ ],
+ "in_brief": "A 1575 English pamphlet in which the Family of Love answers accusers. It professes the Apostles' Creed, says the group uses the Church of England's sacraments, protests obedience to the Queen, and hopes for just treatment and release from its troubles. The held scan is damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The pamphlet speaks as \"we\", a group confession on behalf of those in England who are named the Family of Love.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "glande / which are named, the"
+    },
+    {
+     "line": 402,
+     "words": "Let everyone consider and"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives the year 1575; the scan of the date line is damaged.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20,
+     "words": "ourth AN u o. 15735."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writers say slanderous people who had not yet talked with them about the charges defamed them, stirred up rulers against some of them, and brought them to great trouble and expense.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "See as wee are"
+    },
+    {
+     "line": 55,
+     "words": "t as-pet communed with vs of"
+    },
+    {
+     "line": 65,
+     "words": "so haue mooued : with such their"
+    },
+    {
+     "line": 71,
+     "words": "thꝛough to great Trouble and Char"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface greets all \"goodwilling\" people, and aims to answer magistrates, both spiritual and temporal, and reasonable people who are doubtful about their cause.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "to all Goodwillinge which"
+    },
+    {
+     "line": 99,
+     "words": "ter answering and satissping of all"
+    },
+    {
+     "line": 101,
+     "words": "all / and of such as are"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a short statement of the group's belief and religion, offered in self-defence, and it includes the wording of the Apostles' Creed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "extract 02 shozt Note, both of the"
+    },
+    {
+     "line": 149,
+     "words": "wee belecue in the lining God"
+    },
+    {
+     "line": 288,
+     "words": "follovveth the Consession"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is the accused group's own defence: they say they have always obeyed the Queen's laws in church and state and have not been justly shown to break them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "blame, aceuse, detect, oꝛ burden vs"
+    },
+    {
+     "line": 78,
+     "words": "of Gouernement in Causes Tem"
+    },
+    {
+     "line": 81,
+     "words": "Subiectes to doo) to line and"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "They deny holding any belief beyond what God's prophets required from the law, on which the apostles built and which the community of saints confesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "Firsi-of-all, wee acknowledg ande."
+    },
+    {
+     "line": 139,
+     "words": "not of anye other Beleef / then than"
+    },
+    {
+     "line": 145,
+     "words": "as thesame is also taught g confesse"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "They say they use no other ceremonies, laws or sacraments of baptism and the Lord's Supper than those ministered in the Church of England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 333,
+     "words": "singe any other Ceremonics/Laws"
+    },
+    {
+     "line": 336,
+     "words": "are ministred in p Church of Enzo"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The text rests on the Creed, the Old and New Testaments, and teaching by holy Fathers that agrees with them; what does not agree they do not hold necessary to salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "new Testament, of oꝛ concerning the"
+    },
+    {
+     "line": 269,
+     "words": "the Minde of psame (being set-fourth"
+    },
+    {
+     "line": 276,
+     "words": "wee not foz anp-thing necessaric"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The pamphlet is in sixteenth-century English.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "to all Goodwillinge which"
+    },
+    {
+     "line": 87,
+     "words": "lie tryed therin / by the Voyee of th"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is scan output from a black-letter print. The left margin is often cut off and words are misread, so exact wording needs checking against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11,
+     "words": "ef Rehersall of"
+    },
+    {
+     "line": 47,
+     "words": "See as wee are"
+    },
+    {
+     "line": 213,
+     "words": "FE — 8 likewise ; thitht"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The statement is shaped to clear the group before rulers. It should not by itself be taken as a full account of what members taught among themselves.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "asion ; mooued and v2ged f to the"
+    },
+    {
+     "line": 391,
+     "words": "iectlike and peaceablie vnder our Pz"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The writers close by hoping their cause will be justly considered, so that they are released from their present bondage, trouble and great charges, which they call undeserved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "ces Lawes ) that our Cause shall"
+    },
+    {
+     "line": 396,
+     "words": "turbation / and great Charges, whi"
+    },
+    {
+     "line": 398,
+     "words": "without iust cause of our part des"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, lines 10-30, and the close, lines 385-406, for a place of printing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Family answers its accusers",
+   "ref": "Preface",
+   "lines": [
+    37,
+    115
+   ],
+   "anchor": {
+    "line": 47,
+    "words": "See as wee are"
+   },
+   "speaker": "The English Family of Love, speaking as \"we\"",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "They complain of false reports and of trouble and charges, protest loyalty to the Queen's government, ask to be judged by those who know them, and announce a short statement of belief.",
+   "limit": "Their own account of their treatment and conduct. Line beginnings are lost, so some details of what was done to them are unclear."
+  },
+  {
+   "id": "p2",
+   "label": "The Creed, Christ, and who belongs to the church",
+   "ref": "Confession of belief",
+   "lines": [
+    130,
+    246
+   ],
+   "anchor": {
+    "line": 149,
+    "words": "wee belecue in the lining God"
+   },
+   "speaker": "The English Family of Love, confessing its belief",
+   "questions": [
+    "C2.S3",
+    "C6.S4"
+   ],
+   "establishes": "They recite the Creed and expand on Father, Son and Spirit, then say only the anointed, who take up the cross and follow Christ, are true Christians in whom his Spirit dwells.",
+   "limit": "A public profession by one group. The scan breaks several sentences, above all on the Spirit and the church, so read exact wording from page images."
+  },
+  {
+   "id": "p3",
+   "label": "Love, the Church of England's sacraments, and obedience",
+   "ref": "Confession of religion",
+   "lines": [
+    288,
+    404
+   ],
+   "anchor": {
+    "line": 329,
+    "words": "Pꝛopheates and Apostles of Chrilg"
+   },
+   "speaker": "The English Family of Love, describing its religion",
+   "questions": [
+    "C4.S1",
+    "C9.S3"
+   ],
+   "establishes": "God's love moves them to love him and neighbour; they use only the Church of England's sacraments, obey Queen and magistrates, pay tribute, deal justly, and ask relief from their troubles.",
+   "limit": "A plea to authorities stating the group's intentions and conduct in its own favour. It does not show how others saw their practice."
+  }
+ ]
+}

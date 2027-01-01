@@ -1,0 +1,19 @@
+{"file":"fliedner-life_life-of-pastor-fliedner-of-kaiserswerth_winkworth1867.txt","sha256":"b4d659f91b632979006f1cd3bc1086fe7a97c8edb29d2ff72b0f39e14257abfa","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":54507,"covered":0.897,"families":{"chapter":{"n":15,"missing":0,"resets":0,"quality":1.0,"clean":0.67,"median_words":2129,"ok":true}},"contents_lines":[[808,855],[831,855]]},"sections":[
+["contents",1,"CONTENTS.",797,872,189,1,"fda1ff068d5d"],
+["chapter1",1,"CHAPTER I. / WHAT FLIEDNER's EARLY HOME WAS LIKE.",876,1164,2190,0,"7c07a0671574"],
+["chapter2",1,"CHAPTER II.",1168,1448,2107,2,"1dd5120cf7f2"],
+["chapter3",1,"CHAPTER III. / FLIEDNER IN THE SCHOOL OF LIFE AND SUFFERING.",1452,1843,2908,0,"48faa0aaa420"],
+["chapter4",1,"CHAPTER IV.",1847,2077,1694,2,"93154cd9a7e3"],
+["chapter5",1,"CHAPTER V.",2081,2578,3715,2,"c469d45d9c6d"],
+["chapter6",1,"CHAPTER VI. / THE ORIGIN OF THE EVANGELICAL CHARITABLE / ASSOCIATIONS OF KAISERSWERTH. 1 833 — 1 842.",2582,2727,1067,0,"ffe116189276"],
+["chapter7",1,"CHAPTER VII. / THE FOUNDATION OF THE FIRST DEACONESS HOUSE, / AND OF THE HOSPITAL AT KAISERSWERTH, IN",2731,3232,3733,0,"1a29312bdcfd"],
+["chapter8",1,"CHAPTER VIII. / THE EDUCATIONAL INSTITUTIONS OF KAISERSWERTH.",3236,3526,2152,0,"e7441080217a"],
+["chapter9",1,"CHAPTER IX.",3530,4087,3917,2,"66d93635670d"],
+["chapter10",1,"CHAPTER X. / FLIEDNER'S LABOURS ABROAD.",4091,4304,1481,0,"c631880a2a35"],
+["chapter11",1,"CHAPTER XI. / THREE YEARS OF TRAVELLING, 1849 — 1851.",4308,4801,3741,0,"f3f9d4b7c30a"],
+["chapter12",1,"CHAPTER XII. / THE DEACONESS MISSION IN THE EAST.",4805,4998,1365,0,"4f57e4b7820c"],
+["chapter13",1,"CHAPTER XIII.",5002,5272,1979,2,"852f054768fe"],
+["chapter14",1,"CHAPTER XIV.",5276,5424,1127,0,"7ac905d28271"],
+["chapter15",1,"CHAPTER XV. / THE LAST YEARS OF SUFFERING AND TOIL.",5428,8030,15726,0,"471afd95c28d"],
+["index",1,"INDEX.",8034,8294,411,1,"0437bfd557ae"]
+]}

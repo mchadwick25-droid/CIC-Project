@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "georgirenes-present-state-samos-nicaria-patmos-ath/a-description-of-the-present-state-of-samos-nicaria-patmos-a",
+ "file": "georgirenes_present-state-samos-nicaria-patmos-athos_denton1678.txt",
+ "title": "A Description of the Present State of Samos, Nicaria, Patmos and Mount Athos",
+ "row_ids": [
+  "georgirenes_present-state-samos-nicaria-patmos-athos_denton1678--a-description-of-the-present-state-of-samos-nicaria-patmos-2",
+  "georgirenes_present-state-samos-nicaria-patmos-athos_denton1678--a-description-of-the-present-state-of-samos-nicaria-patmos"
+ ],
+ "work_lines": [
+  70,
+  4898
+ ],
+ "in_brief": "Joseph Georgirenes, a Greek archbishop of Samos then in London, describes three islands and Mount Athos under Turkish rule, including clergy, rites, monks and daily life. It was printed in English in 1678 from his vulgar Greek. The preface is not his, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author as Joseph Georgirenes, Archbishop of Samos, then living in London.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "By Jofeph Geor^irems"
+    },
+    {
+     "line": 79,
+     "words": "Arch-Mlhop of S a m o s"
+    },
+    {
+     "line": 80,
+     "words": "Now living in Londott"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The text says Georgirenes, of the island of Milos, was consecrated in October 1666, sat five years, then, wearied by Turkish injuries, retired to the Grotto of the Apocalypse on Patmos.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2144,
+     "words": "After him came Jofefh Georgirene"
+    },
+    {
+     "line": 2146,
+     "words": "Confecrated, October j. 1666"
+    },
+    {
+     "line": 2152,
+     "words": "Holy Grotto of the Apocalypje"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "A list of archbishops says Joseph wrote this history in vulgar Greek. The title page says it was translated by one who knew the author in Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2043,
+     "words": "who writ this Hiftory in vulgar Onek"
+    },
+    {
+     "line": 132,
+     "words": "TrdnJUted by $ne that knew the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The book was licensed on 14 July 1677 and printed in London with the date 1678.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "Jufy 14. 1677"
+    },
+    {
+     "line": 105,
+     "words": "It the A^el in St. PmPs Chnrc6-yard. 1 67S"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "This is the London printing by W. G., sold by Moses Pitt. The description is given in English, so its wording belongs to the translator.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "inted by W. g. and fold by Mofes Pitt"
+    },
+    {
+     "line": 133,
+     "words": "Author in Conftantinoplc"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In his dedication he says people of honour and curiosity urged him to describe the Ionian coasts and Aegean islands and the present condition of the Greeks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 265,
+     "words": "perfops of honour , and of"
+    },
+    {
+     "line": 266,
+     "words": "have importuned me to"
+    },
+    {
+     "line": 269,
+     "words": "to declare the prefent Condi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The book is dedicated to James, Duke of York, and presented to English readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "DUKE of York; &c"
+    },
+    {
+     "line": 636,
+     "words": "To the Reader."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It describes Samos, Nicaria, Patmos and Mount Athos: places, ruins, government, taxes, church customs, monasteries and daily life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 807,
+     "words": "intent to^ive an ?tccount of its"
+    },
+    {
+     "line": 813,
+     "words": "to a lurvey of its condition in thefe"
+    },
+    {
+     "line": 2738,
+     "words": "Befides it acquaints us in great part"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He writes as a Greek churchman under Ottoman rule. The dedication calls the Greeks objects of pity under the cruel tyranny of the Hagarenes, meaning their Muslim rulers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 270,
+     "words": "tion of thofe great objedls of Pity"
+    },
+    {
+     "line": 272,
+     "words": "under thp cruel Tyranny of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The address To the Reader is not the archbishop's: it speaks of the reverend Author and compares the Greek Church with Rome from a standpoint it shares with its readers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 686,
+     "words": "which the reverend Author hath in"
+    },
+    {
+     "line": 654,
+     "words": "things voherein rve differ from the Ro"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The address to the reader says the author lived in all these places, writes only what he saw or received from constant local tradition, and so is better relied on than strangers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 743,
+     "words": "liv*d , ana pyrites nothing , hut vphat"
+    },
+    {
+     "line": 746,
+     "words": "that as to matters of fad , he may he"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "On Patmos he allows that the life of John under Prochorus's name may be later than Prochorus, but thinks it very improbable that its contents are all invented.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3442,
+     "words": "later years than Prochoru"
+    },
+    {
+     "line": 3446,
+     "words": "the whole contents of that Book"
+    },
+    {
+     "line": 3449,
+     "words": "invention and fancy, is very impro"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is badly garbled in places, repeats some pages and misreads letters and figures. Check page images before quoting words or numbers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2043,
+     "words": "7* J^Pp^ (who writ this Hi"
+    },
+    {
+     "line": 4143,
+     "words": "I o. TcHfimeno$k has but 80 Monks"
+    },
+    {
+     "line": 4185,
+     "words": "I o. Tcufimemtt^ has but 80 Monks"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The title page identifies the translator only as one who knew the author in Constantinople. The library catalogue, as reported in the file's header, names Henry Denton.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "TrdnJUted by $ne that knew the"
+    },
+    {
+     "line": 2,
+     "words": "the host's catalogue record names Henry Denton"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Greek Church as the English preface presents it",
+   "ref": "To the Reader",
+   "lines": [
+    418,
+    694
+   ],
+   "anchor": {
+    "line": 658,
+    "words": "in the Sacrament of the Eucharift"
+   },
+   "speaker": "The anonymous writer of the address To the Reader",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The preface praises the Greek Church's steadfastness under Turkish rule and lists ways its Eucharist differs from Rome: no elevation or procession, standing, both kinds for all.",
+   "limit": "An English preface with a point to make against Roman claims, not the archbishop's own voice. Pages are repeated and garbled here."
+  },
+  {
+   "id": "p2",
+   "label": "How an archbishop was installed and paid, and who held Samos",
+   "ref": "Samos: the archbishop's installation, revenues and succession",
+   "lines": [
+    1981,
+    2160
+   ],
+   "anchor": {
+    "line": 1981,
+    "words": "When a new Arch-Biihop comes"
+   },
+   "speaker": "The author, in the translator's English",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "A new archbishop shows the sultan's patent to the judge, is enthroned in the cathedral, and lives on dues from priests, laity, ordinations and marriage licences; several predecessors were removed or punished.",
+   "limit": "One island's arrangements as its former archbishop reports them, his own time there included."
+  },
+  {
+   "id": "p3",
+   "label": "Who may be made a priest",
+   "ref": "Samos: the parish clergy and ordination",
+   "lines": [
+    2171,
+    2280
+   ],
+   "anchor": {
+    "line": 2217,
+    "words": "A Marry'd Man, that would take"
+   },
+   "speaker": "The author, in the translator's English",
+   "questions": [
+    "C6.S1",
+    "C6.S6"
+   ],
+   "establishes": "Parish priests may marry before ordination, on conditions; a married priest becomes bishop only if widowed or parted and made a monk; the congregation must reveal anything barring a candidate.",
+   "limit": "Rules as he states them for the Greek Church. They do not show how strictly they were applied."
+  },
+  {
+   "id": "p4",
+   "label": "A parish priest's duties and confession",
+   "ref": "Samos: Sunday sacrament, confession, the sick and childbirth",
+   "lines": [
+    2282,
+    2410
+   ],
+   "anchor": {
+    "line": 2282,
+    "words": "The Papas is obliged to Read"
+   },
+   "speaker": "The author, in the translator's English",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "The priest celebrates on Sundays and holy days; households bring loaves; confession is mostly left to licensed monks of Saint Basil, who may not demand money; priests pray with the sick and women in childbirth.",
+   "limit": "The archbishop's account of practice and rule on his island; laypeople's own views are not given."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism and marriage",
+   "ref": "Samos: baptism and the crowning of bride and groom",
+   "lines": [
+    2411,
+    2532
+   ],
+   "anchor": {
+    "line": 2411,
+    "words": "The Children ordinarily are not"
+   },
+   "speaker": "The author, in the translator's English",
+   "questions": [
+    "C7.S1",
+    "C7.S7"
+   ],
+   "establishes": "Children are usually baptised after forty days or later, sooner if weak; public baptism has exorcism, anointing and three immersions; couples need a licence and are crowned with garlands.",
+   "limit": "A description of customary rites in seventeenth-century Samos, in translated wording."
+  },
+  {
+   "id": "p6",
+   "label": "Communion for the sick, burial and remembering the dead",
+   "ref": "Samos: reserved bread, funerals, memorials and parish feasts",
+   "lines": [
+    2534,
+    2719
+   ],
+   "anchor": {
+    "line": 2553,
+    "words": "This Bread is laid up till the"
+   },
+   "speaker": "The author, in the translator's English",
+   "questions": [
+    "C7.S7",
+    "C12.S5"
+   ],
+   "establishes": "Bread consecrated on Maundy Thursday is kept for the sick; the dead are washed, clothed and buried with prayers, then commemorated at set intervals, the first time with food shared in church.",
+   "limit": "Customs as described for Samos; the story he gives of the memorial food's origin is tradition."
+  },
+  {
+   "id": "p7",
+   "label": "Poverty and freedom on Nicaria",
+   "ref": "Nicaria: houses, food, visiting and the Turks",
+   "lines": [
+    3028,
+    3345
+   ],
+   "anchor": {
+    "line": 3036,
+    "words": "Bed in the Ifland, the Ground is"
+   },
+   "speaker": "The author, in the translator's English",
+   "questions": [
+    "C12.S1",
+    "C12.S2"
+   ],
+   "establishes": "Islanders sleep on the ground, grind and bake at each meal and share with strangers; because they are poor, he says, Turkish officials and pirates leave them alone, though they pay tribute.",
+   "limit": "An outsider to the island, its archbishop, reporting with some amusement and admiration."
+  },
+  {
+   "id": "p8",
+   "label": "Becoming a monk on Mount Athos and the rule",
+   "ref": "Mount Athos: admission, rules, food and discipline",
+   "lines": [
+    4620,
+    4871
+   ],
+   "anchor": {
+    "line": 4620,
+    "words": "They that enter into this profef"
+   },
+   "speaker": "The author, in the translator's English",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "After six months' trial a novice vows, is tonsured and clothed; the rules require obedience, common property, set hours of prayer, no private eating and no meat.",
+   "limit": "A churchman's account of the rule as observed; it does not show individual monks' lives or lapses."
+  }
+ ]
+}

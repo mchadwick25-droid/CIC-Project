@@ -1,0 +1,16 @@
+{"file":"dodds_pilgrimage-of-grace-1536-1537-v1_1915.txt","sha256":"fe7ef32fdad52564f37637850b06abb22f9921ac9fd22a06692f70eb974b55f5","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",7,7,6158]],"evidence":{"words":182980,"covered":0.992,"families":{"chapter":{"n":13,"missing":1,"resets":0,"quality":0.98,"clean":1.0,"median_words":14156,"ok":true}},"contents_lines":[]},"sections":[
+["contents",1,"CONTENTS",127,313,1184,1,"f862a27d0e1f"],
+["chapter1",1,"CHAPTEE I / THE TURNING-POINT",316,978,5731,0,"5d962a15461a"],
+["chapter2",1,"CHAPTER II / PLOTS AND TOKENS",981,1642,6117,0,"679f090a1dc4"],
+["chapter3",1,"CHAPTEE III / AFFINITY AND CONFEDERACY",1645,3442,15980,0,"4d215fe2fa45"],
+["chapter4",1,"CHAPTER IV / FACTS AND RUMOURS",3445,4740,11808,0,"a9e79830b4f2"],
+["chapter5",1,"CHAPTER V / THE RISING IN LINCOLNSHIRE",4743,6155,13257,0,"f70f35372bc4"],
+["chapter6",1,"CHAPTER VI / THE FAILURE OF LINCOLNSHIRE",6158,8653,24048,0,"e15a3abbb752"],
+["chapter8",1,"CHAPTER VIII / THE PILGRIMS' ADVANCE",8656,9883,11559,0,"ca21358b853f"],
+["chapter9",1,"CHAPTER IX / THE EXTENT OF THE INSURRECTION",9886,11661,16165,0,"49a3f646a87f"],
+["chapter10",1,"CHAPTER X / THE MUSTERS AT PONTEFRACT",11664,12398,6685,0,"ef0a04e48efc"],
+["chapter11",1,"CHAPTER XI / THE FIRST APPOINTMENT AT DONCASTER",12401,14070,15056,0,"ffcee4e48df3"],
+["chapter12",1,"CHAPTER XII / THE FIRST WEEKS OF THE TRUCE",14073,15938,18090,0,"68e95e46304d"],
+["chapter13",1,"CHAPTER XIII / THE COUNCIL AT YORK",15941,17673,15130,0,"12d44501841e"],
+["chapter14",1,"CHAPTER XIV / THE COUNCIL AT PONTEFRACT",17676,20259,21937,0,"8ae3755c251b"]
+]}

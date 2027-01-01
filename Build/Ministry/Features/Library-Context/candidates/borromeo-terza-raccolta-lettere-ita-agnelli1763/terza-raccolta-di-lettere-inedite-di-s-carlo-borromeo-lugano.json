@@ -1,0 +1,379 @@
+{
+ "schema_version": 1,
+ "work_key": "borromeo-terza-raccolta-lettere-ita-agnelli1763/terza-raccolta-di-lettere-inedite-di-s-carlo-borromeo-lugano",
+ "file": "borromeo_terza-raccolta-lettere-ita_agnelli1763.txt",
+ "title": "Third collection of unpublished letters of Saint Carlo Borromeo (Lugano, 1763)",
+ "row_ids": [
+  "borromeo_terza-raccolta-lettere-ita_agnelli1763--terza-raccolta-lettere-1763"
+ ],
+ "work_lines": [
+  11,
+  8601
+ ],
+ "in_brief": "Italian letters by and to Carlo Borromeo, archbishop of Milan, about his seminary, the Milan Jesuits and church government. The Lugano printer chose them in 1763 as evidence against the Society of Jesus and added hostile notes. An index at the end summarises all three collections.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume holds letters of Carlo Borromeo, archbishop of Milan, together with letters to him from correspondents such as Nicolo Ormaneto and Cesare Speciano in Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 667,
+     "words": "A Monfignor Ormanetto Protonotaro"
+    },
+    {
+     "line": 1068,
+     "words": "Al Cardinale Borromeo , JMilam"
+    },
+    {
+     "line": 2775,
+     "words": "Cefare Spettano ^ da Roma"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The printer Giovanni Battista Agnelli issued it at Lugano in 1763, dedicated to Francesco d'Almada e Mendonca, and cites the two earlier collections rather than reprinting them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "edited and dedicated by the printer Giovanni Battista Agnelli to Francesco d'Almada"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1763"
+    },
+    {
+     "line": 482,
+     "words": "citare a* fuol^ luoghi quelle delle due"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The dedication presents the letters, with the two earlier collections, as irrefutable testimony to the deplorable state of the Jesuits already in Borromeo's time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "forma irrefragabile monumento dello"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "It is a selection made to argue against the Society. The printer wants readers to use it to judge the case then being heard against the Jesuits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 274,
+     "words": "Sono tali Religiofl accufati da^"
+    },
+    {
+     "line": 344,
+     "words": "che per la loro irrefragabilità"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The printer says he added learned notes suited to the circumstances of his day, so readers can draw the conclusions he intends. The notes are not Borromeo's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 488,
+     "words": "corredare anche quefta Raccolta dì note"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are business letters about seminary and diocesan affairs, followed by a chronological index summarising the letters of all three collections.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 484,
+     "words": "quefta un Indice Cronologico degli"
+    },
+    {
+     "line": 677,
+     "words": "rio di Milano, il fcopo del quale"
+    },
+    {
+     "line": 7789,
+     "words": "INDICE UNIVERSALE"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The letters arise from practical disputes, such as seminary students being drawn to the Jesuits, who confessed them, and the Jesuits' conduct during plague.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 675,
+     "words": "M I trovo già qoaldie meli in travaglio"
+    },
+    {
+     "line": 2802,
+     "words": "H Ormai fon così fianco di fperare"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Letter headings run from the 1560s to 1581, and the volume points to a letter of 1584 in an earlier collection. The first heading reads 1565 in this scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 509,
+     "words": "1565. ^6. Febùrajo ,"
+    },
+    {
+     "line": 7774,
+     "words": "1584. nella prima. Raccolta"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Borromeo's own letters here are addressed to particular people, such as his agents in Rome and a Jesuit provincial, about matters he wanted acted on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 667,
+     "words": "A Monfignor Ormanetto Protonotaro"
+    },
+    {
+     "line": 2003,
+     "words": "N On mi pare di dover dar avifo a V. R."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The letters are in Italian; some notes quote Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: ita"
+    },
+    {
+     "line": 6996,
+     "words": "Titius in Germania"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The scan reads long s as f and breaks many words and figures. Check numbers, names and dates against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 675,
+     "words": "M I trovo già qoaldie meli in travaglio"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The dedication says the new collection of unpublished letters was brought together through patrons and friends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69,
+     "words": "Padroni ed Amici unita una Nuova"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The printer reports that the Jesuit Berthier in Paris asked whether the letters already published were authentic and matched the manuscripts. He calls their authenticity beyond question and vouches for this third collection too.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 426,
+     "words": "autentiche e< conformi agli Originali mar"
+    },
+    {
+     "line": 444,
+     "words": "delle dette Lèttere è irrefra"
+    },
+    {
+     "line": 451,
+     "words": "fi guarentifce il Pubblico"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The volume dates Borromeo's plague letter to the Genoa provincial 13 November 1575. The held English Life of Borromeo puts the plague's arrival in Milan in 1576, so the printed year is doubtful.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2001,
+     "words": "1575. 13. Nouéìnbre"
+    },
+    {
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt",
+     "line": 16402,
+     "words": "MILAN  VISITED  BY  THE  PLAGUE."
+    },
+    {
+     "file": "giussano_life-of-st-charles-borromeo-v1_1884.txt",
+     "line": 16621,
+     "words": "This  occurred  on  August  12,  1576."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A seminary losing its students",
+   "ref": "Borromeo to Ormaneto, 17 May 1570",
+   "lines": [
+    665,
+    1062
+   ],
+   "anchor": {
+    "line": 675,
+    "words": "M I trovo già qoaldie meli in travaglio"
+   },
+   "speaker": "Carlo Borromeo",
+   "questions": [],
+   "establishes": "His seminary should raise clergy for a diocese short of able priests, but students taught and confessed by Jesuits are drawn into religious orders, above all the Society. He considers putting secular priests in charge.",
+   "limit": "The archbishop's worry about one seminary, not a judgment on all Jesuits. Numbers are damaged in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Who may absolve reserved sins",
+   "ref": "Borromeo, 17 February 1574",
+   "lines": [
+    1964,
+    1999
+   ],
+   "anchor": {
+    "line": 1966,
+    "words": "H O caro > che il P. Generale"
+   },
+   "speaker": "Carlo Borromeo, writing to Rome",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He objects that some Jesuit confessors at San Fedele claim they may absolve reserved cases without him, which harms his government. He is glad their General agrees, and wants no penance for one father.",
+   "limit": "One bishop defending his authority over confession in his diocese. The confessors' claim, and the General's agreement with him, are known here only from his letter."
+  },
+  {
+   "id": "p3",
+   "label": "Priests for the plague-stricken",
+   "ref": "Borromeo to the Jesuit provincial at Genoa, 13 November, printed as 1575",
+   "lines": [
+    2001,
+    2110
+   ],
+   "anchor": {
+    "line": 2003,
+    "words": "N On mi pare di dover dar avifo a V. R."
+   },
+   "speaker": "Carlo Borromeo",
+   "questions": [
+    "C12.S4",
+    "C10.S4"
+   ],
+   "establishes": "He asks for more priests to give the sacraments during the plague, says a death in this work should not count as loss, and plans to divide the seminary to protect study.",
+   "limit": "His request and argument, not what the Jesuits then did. The volume prints 1575, but the held Lives of Borromeo date the plague's outbreak in Milan to summer 1576, so the year is doubtful."
+  },
+  {
+   "id": "p4",
+   "label": "Jesuit houses that stopped hearing confessions",
+   "ref": "Borromeo to Adorno and to Speciano, 30 October 1577",
+   "lines": [
+    2800,
+    2903
+   ],
+   "anchor": {
+    "line": 2802,
+    "words": "H Ormai fon così fianco di fperare"
+   },
+   "speaker": "Carlo Borromeo",
+   "questions": [
+    "C12.S4",
+    "C6.S8"
+   ],
+   "establishes": "He complains that fear of losing members keeps the Jesuits at Brera from hearing confessions and giving communion for over a year and delays the studies, scandalising the city.",
+   "limit": "Borromeo's side of an open quarrel, strongly worded; in this passage the Jesuits' reasons appear only as he reports them.",
+   "read_with": "Speciano's reply of November 1577, about lines 2932 to 2966, and Adorno's own defence of the Brera fathers, about lines 2970 to 3110."
+  },
+  {
+   "id": "p5",
+   "label": "Surplice and stole in the confessional",
+   "ref": "Borromeo to Speciano, 1580",
+   "lines": [
+    6062,
+    6146
+   ],
+   "anchor": {
+    "line": 6066,
+    "words": "P Oferitea . Ho parlato inanzi alìaJ"
+   },
+   "speaker": "Carlo Borromeo",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He reports that Jesuits put off a provincial decree to wear surplice and stole when hearing confessions, so he forbade them to hear confessions until they complied.",
+   "limit": "A dispute over one local rule, from Borromeo's side. The notes printed within these lines, praising the Saint and calling the Jesuits stubborn and ungrateful, are the 1763 editor's, not his.",
+   "read_with": "Giliero's letter from Milan of 3 October 1580, about lines 6727 to 6775, reporting the fathers beginning to hear confessions in surplices."
+  },
+  {
+   "id": "p6",
+   "label": "An English Jesuit appeals over usury",
+   "ref": "Borromeo to Speciano, 11 December 1580",
+   "lines": [
+    6915,
+    6958
+   ],
+   "anchor": {
+    "line": 6917,
+    "words": "E Stato qui a trovarmi un Padre Gafparò"
+   },
+   "speaker": "Carlo Borromeo",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "An English Jesuit goes to Rome without leave, appealing against conclusions of some fathers of his order that he says contradict Catholic teaching, especially on usury. Borromeo asks Speciano to help him reach the Pope.",
+   "limit": "It does not give the argument on either side. The printed note explaining the contract in dispute is the editor's."
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "doctrina-christiana-manila-1593-tgl-spa-wolf1947/doctrina-christiana-en-lengua-espanola-y-tagala-manila-1593",
+ "file": "doctrina-christiana_manila-1593-tgl-spa_wolf1947.txt",
+ "title": "Christian Doctrine in Spanish and Tagalog (Manila, 1593)",
+ "row_ids": [
+  "doctrina-christiana_manila-1593-tgl-spa_wolf1947--doctrina-christiana-manila-1593"
+ ],
+ "work_lines": [
+  1717,
+  2906
+ ],
+ "in_brief": "A short teaching book printed at Manila in 1593: basic prayers, lists of belief and duty, a confession and a question-and-answer catechism, in Spanish and in Tagalog. Friars of the religious orders corrected it. Edwin Wolf's 1947 essay, printed with it, argues how its Tagalog text arose.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names no author. It says the book was corrected by the religious of the orders and printed with licence at San Gabriel, of the Dominican order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1718,
+     "words": "Doctrina Christiana, en"
+    },
+    {
+     "line": 1719,
+     "words": "lengua española ytagala, cor"
+    },
+    {
+     "line": 1723,
+     "words": "En Manila. 1593"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Wolf believed the Tagalog rested on a Talavera-Plasencia-Oliver text that two Dominicans, Domingo de Nieva and Juan de San Pedro Martyr, edited further.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1439,
+     "words": "A text in Tagalog was available, based on the Talavera-Plasencia-Oliver"
+    },
+    {
+     "line": 1440,
+     "words": "model, which had circulated freely, and this, we believe, was further"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title page dates it 1593. Wolf cites the Governor's letter of 20 June 1593, sending the king a Tagalog and a Chinese Doctrina already printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "From Manila on June 20, 1593, the Governor of the"
+    },
+    {
+     "line": 1723,
+     "words": "En Manila. 1593"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "It was printed at Manila, each page from a hand-carved wood block, Wolf says.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 175,
+     "words": "The volume is printed throughout by the xylographic method, that is to"
+    },
+    {
+     "line": 1723,
+     "words": "En Manila. 1593"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Governor wrote that he licensed it because of great need, hoping for benefit in the conversion and instruction of both the Tagalog and Chinese peoples.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 273,
+     "words": "because of the existing great need, granted a license for the"
+    },
+    {
+     "line": 277,
+     "words": "benefits will result in the conversion and instruction of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Wolf says such books guided people just converted or about to be, and that missionaries were using them to teach the unbaptized.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "contains the basic elements of the religion"
+    },
+    {
+     "line": 226,
+     "words": "which the missionaries were trying to spread among the unbaptized"
+    },
+    {
+     "line": 238,
+     "words": "just been, or were about to be, converted"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a catechism book: syllables and alphabet, prayers, articles of faith, commandments, sacraments, sins, works of mercy, a confession and questions with answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1783,
+     "words": "El paternoster"
+    },
+    {
+     "line": 2301,
+     "words": "Los sacramentos de la san"
+    },
+    {
+     "line": 2527,
+     "words": "Las preguntas en Romãce"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The pieces are given in Spanish and then in Tagalog, in roman letters and in the old Tagalog characters, which this transcription shows as capital letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1719,
+     "words": "lengua española ytagala, cor"
+    },
+    {
+     "line": 19,
+     "words": "[Transcriber's note: The Old-Tagalog characters used in this book are"
+    },
+    {
+     "line": 1776,
+     "words": "El abc. en legua tagala"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The book gives the friars' teaching to converts. It is not evidence of what Tagalog Christians themselves thought or made of it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1720,
+     "words": "regida por los Religiosos de las"
+    },
+    {
+     "line": 225,
+     "words": "contains the basic elements of the religion"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Wolf reports that a church synod called by Bishop Salazar in 1582 approved Juan de Plasencia's Tagalog translation of the Doctrina, quoting a chronicler's account.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 947,
+     "words": "the description of the Synod called by Bishop Salazar in 1582"
+    },
+    {
+     "line": 968,
+     "words": "the Doctrina Christiana, which Father Fr. Juan de Plasencia"
+    },
+    {
+     "line": 969,
+     "words": "had translated into the Tagalog language, was approved"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Wolf says no copy was recorded as seen after 1785 until the present one surfaced in Paris in 1946; its earlier history is unknown.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "that time no example is recorded as having been seen by bibliographer"
+    },
+    {
+     "line": 124,
+     "words": "there, and confirmed the unbelievable"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The file is a Project Gutenberg transcription of the Library of Congress facsimile of 1947, which includes Wolf's introductory essay.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Library of Congress, Washington"
+    },
+    {
+     "line": 7,
+     "words": "Source: Project Gutenberg eBook #16119"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In this transcription the Spanish list announces seven sacraments but gives no sixth; the Tagalog list gives the order of priests as sixth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2301,
+     "words": "Los sacramentos de la san"
+    },
+    {
+     "line": 2307,
+     "words": "El quinto extrema uncion. El"
+    },
+    {
+     "line": 2321,
+     "words": "ycanim ang orden nang saçerdo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Wolf thinks this Doctrina or its Chinese companion was the first book printed in the Philippines, and a 1581 printing unlikely. A history printed in 1611 gives first place to a 1602 book.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1612,
+     "words": "we know that in the first half of the year 1593 two Doctrinas were"
+    },
+    {
+     "line": 1613,
+     "words": "although we have no way of telling which"
+    },
+    {
+     "line": 403,
+     "words": "1602, which was the first book that was printed there of"
+    },
+    {
+     "line": 1610,
+     "words": "we have the possibility, but not a likely one, that"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Catechism: God, Christ, death and judgement",
+   "ref": "Las preguntas (Spanish)",
+   "lines": [
+    2527,
+    2617
+   ],
+   "anchor": {
+    "line": 2558,
+    "words": "R. para podermorir en rescate"
+   },
+   "speaker": "The catechism's set questions and answers",
+   "questions": [
+    "C2.S3",
+    "C1.S3",
+    "C3.S1",
+    "C3.S2",
+    "C3.S6"
+   ],
+   "establishes": "Teaches one God in three persons, the Son made man to die as ransom for sins, the soul's survival of death, bodies raised for judgement, and endless heaven or hell.",
+   "limit": "Set answers for learners, in the Spanish version; they show what was taught, not what learners believed."
+  },
+  {
+   "id": "p2",
+   "label": "Catechism: church, pope, forgiveness, the host, salvation",
+   "ref": "Las preguntas (Spanish)",
+   "lines": [
+    2613,
+    2651
+   ],
+   "anchor": {
+    "line": 2619,
+    "words": "ysuuicauio en la tierra"
+   },
+   "speaker": "The catechism's set questions and answers",
+   "questions": [
+    "C6.S2",
+    "C4.S5",
+    "C7.S2",
+    "C4.S1",
+    "C7.S5"
+   ],
+   "establishes": "The church is all Christians with Christ as head and the pope his vicar; baptism and repentant confession remove sins; the host is Christ; salvation requires keeping God's and the church's commandments.",
+   "limit": "A brief summary for new Christians, without argument or explanation."
+  },
+  {
+   "id": "p3",
+   "label": "The Ten Commandments in Spanish and Tagalog",
+   "ref": "Los mandamientos",
+   "lines": [
+    2175,
+    2250
+   ],
+   "anchor": {
+    "line": 2181,
+    "words": "El primero, amarasa dios"
+   },
+   "speaker": "The teaching book itself",
+   "questions": [],
+   "establishes": "Lists the ten commandments, three for God's honour and seven for the neighbour's good, summed up as loving God and neighbour.",
+   "limit": "A list to be learned; it gives no examples of how the rules were applied in the Philippines."
+  },
+  {
+   "id": "p4",
+   "label": "The Church's five commandments and the sacraments",
+   "ref": "Mandamientos de la iglesia; Sacramentos",
+   "lines": [
+    2251,
+    2337
+   ],
+   "anchor": {
+    "line": 2260,
+    "words": "El quarto, ayunar quando lo"
+   },
+   "speaker": "The teaching book itself",
+   "questions": [
+    "C7.S5",
+    "C10.S2"
+   ],
+   "establishes": "Christians must hear Mass, confess at least yearly, receive communion at Easter, fast when the church orders it, and pay tithes and first fruits; sacraments are listed.",
+   "limit": "Duties as prescribed, not as practised. The Spanish sacrament list is incomplete in this transcription."
+  },
+  {
+   "id": "p5",
+   "label": "The fourteen works of mercy",
+   "ref": "Las obras de misericordia",
+   "lines": [
+    2370,
+    2453
+   ],
+   "anchor": {
+    "line": 2377,
+    "words": "Ujsitar los enfermos. Dar de"
+   },
+   "speaker": "The teaching book itself",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Every Christian should visit the sick, feed, give drink, ransom captives, clothe, shelter and bury, and also teach, counsel, correct, forgive, console and pray.",
+   "limit": "A standard list of duties; it does not show what care was actually given."
+  },
+  {
+   "id": "p6",
+   "label": "The words of confession",
+   "ref": "La confesion",
+   "lines": [
+    2454,
+    2526
+   ],
+   "anchor": {
+    "line": 2461,
+    "words": "ya todos los sanc"
+   },
+   "speaker": "The penitent, in a set form",
+   "questions": [
+    "C7.S7",
+    "C7.S5"
+   ],
+   "establishes": "The penitent confesses sins in thought, word and deed to God, Mary, saints and the priest, and asks Mary and the saints to pray for him.",
+   "limit": "A fixed formula to recite, not anyone's personal confession."
+  },
+  {
+   "id": "p7",
+   "label": "The same catechism in Tagalog",
+   "ref": "Ang tanongan",
+   "lines": [
+    2652,
+    2906
+   ],
+   "anchor": {
+    "line": 2654,
+    "words": "Tanongan. Christiano cana?"
+   },
+   "speaker": "The catechism's set questions and answers",
+   "questions": [],
+   "establishes": "Gives the question-and-answer teaching in Tagalog, in roman letters and then in Tagalog characters, showing the words chosen for converts.",
+   "limit": "A translation made within the mission. Check its wording with a reader of old Tagalog."
+  }
+ ]
+}

@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "dias-manuel-tang-jingjiao-beisong-zhengquan-lzh-sh/manuel-dias-1641-shanghai-re-cut-1878",
+ "file": "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt",
+ "title": "Manuel Dias, commentary on the Tang stele of the Luminous Teaching (1641)",
+ "row_ids": [
+  "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--dias-commentary-1641"
+ ],
+ "work_lines": [
+  13,
+  355
+ ],
+ "in_brief": "A Jesuit's Chinese commentary on the Tang stele of 781, with a preface dated 1641. It explains the stele phrase by phrase, with notes, questions and answers. Dias reads it as the same Christian teaching the missionaries of his day brought, using scripture and Catholic saints.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The commentary is headed as notes by Yang Manuo (Manuel Dias), a Jesuit from the far West, and he signs the preface.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "景教流行中國碑頌正詮 泰西耶穌會士陽瑪諾註"
+    },
+    {
+     "line": 17,
+     "words": "大明崇禎辛巳孟春之望陽瑪諾題"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated the fifteenth of the first month of the xinsi year of Chongzhen, 1641. Havret, in the 1890s, says the book appeared in 1644.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "大明崇禎辛巳孟春之望陽瑪諾題"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 3859,
+     "words": "Em.  Diaz,  qui panit  en  1644."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It takes the stele's text phrase by phrase, adding long bracketed notes, often with objections or questions that begin 'someone doubts' or 'someone asks' and their answers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "或疑寺、僧、為釋、不知寺本官"
+    },
+    {
+     "line": 94,
+     "words": "〈或問、原義何、曰、渾焉內外"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Dias says the stele was dug up in the third year of Tianqi (1623) and that Li Zhizao received a rubbing, and he writes to explain its deep meaning for later readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "大明天啟三年。關中官命啟土"
+    },
+    {
+     "line": 15,
+     "words": "惟碑旨淵義古。不敏慮覽者未辨"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The finding date is disputed. Havret, in the 1890s, suspected an engraver's slip for 1625, but in the end did not call Dias's 1623 absolutely improbable.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 3955,
+     "words": "Ce  dernier,  dana  ie  bel  ouvragre"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 4308,
+     "words": "improbable  la  date  de  1623  t'ournie"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He writes for Chinese readers, fearing some might not understand the old wording or might use it to hold on to earlier errors, and he addresses scholars of his day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "或猶託其詞以固前惑也。因弗避"
+    },
+    {
+     "line": 347,
+     "words": "今時學者、稽古多勤、苟詳斯序"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Dias reads the stele as the same teaching carried to China in his own day, and writes so that readers across the ages may reach one view without doubt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 347,
+     "words": "今之所傳、無二于昔、信好之望"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "His explanations rest on scripture and on named Christian writers, including Augustine, Thomas Aquinas and Bernard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "奧斯定聖人曰、元祖迷甚、樂境"
+    },
+    {
+     "line": 110,
+     "words": "奧斯定及多瑪兩聖人、評元祖夫"
+    },
+    {
+     "line": 172,
+     "words": "伯爾納聖人曰、奇哉聖母之大奇"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He argues that the stele's words for temple and monk do not make it Buddhist, since its teachings on the Trinity, creation and incarnation are not found in Buddhism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "不知寺本官制得名、如大理、太"
+    },
+    {
+     "line": 58,
+     "words": "釋教悉無、繇斯以觀、衆疑昭釋"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He reports that stones carved with the cross were dug up at Quanzhou in Fujian in the Wanli and Chongzhen reigns, and takes them as further proof that the teaching was long present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "迨大明萬厯崇禎間、于閩之泉州"
+    },
+    {
+     "line": 50,
+     "words": "極西東、乃碑刻多証、流行惟舊"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The commentary is in Literary Chinese. It explains foreign words that the stele transliterates, such as Aluohe for God's own name and suodan for the devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "阿羅訶者、如德亞國、天主降生救世之地"
+    },
+    {
+     "line": 98,
+     "words": "娑殫者、邪魔本稱、譯言讐也"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is a proofread Wikisource transcription of the 1878 Shanghai re-cut. Quotations should still be checked against the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "a re-cut edition, '光緒四年歲次戊寅重鐫"
+    },
+    {
+     "line": 9,
+     "words": "A proofread transcription; quotations are still checked against the scan"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "He explains a text of 781 by later Catholic teaching, such as the Pope's authority and purgatory. His notes are evidence for Jesuit teaching in 1641, not by themselves for what the Tang authors meant.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 207,
+     "words": "三、為教皇代吾主居世、獲主殊"
+    },
+    {
+     "line": 231,
+     "words": "稍上一重、為煉罪苦所、在教之"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Havret, a Jesuit writing in the 1890s, says the book's aim was purely apologetic and doctrinal, so it gives historical details only a very secondary place.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 20728,
+     "words": "L'ouvrage  chinois  du  P.  Emmanuel  Diaz"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 20729,
+     "words": "but  purement  apolou-etique"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the preface and the commentary's end, lines 13-17 and 347-355"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why did the teaching come so late?",
+   "ref": "Preface",
+   "lines": [
+    13,
+    17
+   ],
+   "anchor": {
+    "line": 15,
+    "words": "曷弗于數代以前。俾吾先人咸蒙"
+   },
+   "speaker": "Dias, answering an objection put to him",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "Asked why their ancestors were not reached, Dias answers that God's timing is his own, natural teaching comes before grace, and the teaching spreads gradually like the sun.",
+   "limit": "A missionary's argument to Chinese readers in 1641 about lateness. It should not be stretched into a ruling on the ancestors' fate."
+  },
+  {
+   "id": "p2",
+   "label": "Why the stele's monks are not Buddhists",
+   "ref": "Commentary on the title and author",
+   "lines": [
+    54,
+    58
+   ],
+   "anchor": {
+    "line": 58,
+    "words": "景士名僧者、當時之士、削頂存"
+   },
+   "speaker": "Dias",
+   "questions": [],
+   "establishes": "He says temple and monk were official or current titles, and lists teachings and practices on the stele that he says Buddhism lacks.",
+   "limit": "His argument for reading the stele as Christian; it is a polemic about names, not a history of the Tang monks."
+  },
+  {
+   "id": "p3",
+   "label": "Original sin and infants",
+   "ref": "Commentary on the fall",
+   "lines": [
+    112,
+    119
+   ],
+   "anchor": {
+    "line": 118,
+    "words": "昔異教人、不信小兒初胎皆有原罪"
+   },
+   "speaker": "Dias, citing Augustine and Paul",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "All descend from Adam and share his fault; to the doubt that newborns cannot have it, he answers with Augustine's man in a pit and Paul on sin's entry.",
+   "limit": "Catholic doctrine as a Jesuit taught it in Chinese. The analogies are his presentation of Augustine."
+  },
+  {
+   "id": "p4",
+   "label": "How one knows what to believe",
+   "ref": "Commentary on the three virtues",
+   "lines": [
+    201,
+    208
+   ],
+   "anchor": {
+    "line": 207,
+    "words": "三、為教皇代吾主居世、獲主殊"
+   },
+   "speaker": "Dias",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He grounds certainty that teaching is from God in the Church's handed-down consent, in bishops and scholars meeting to settle it, and in the Pope as Christ's deputy, whose decisions cannot mislead.",
+   "limit": "A Jesuit's statement of authority in 1641, offered while explaining the stele's line on the three virtues."
+  },
+  {
+   "id": "p5",
+   "label": "What baptism does",
+   "ref": "Commentary on the water of the law",
+   "lines": [
+    241,
+    246
+   ],
+   "anchor": {
+    "line": 243,
+    "words": "約言聖洗之大能有三、一、洗原"
+   },
+   "speaker": "Dias",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Baptism washes original sin and gives grace, remits one's own sins and remits all their punishment; Dias links this to water's cleansing and cooling.",
+   "limit": "A brief doctrinal summary, not a report of baptisms."
+  },
+  {
+   "id": "p6",
+   "label": "No slaves, one teaching for all ranks",
+   "ref": "Commentary on not keeping slaves",
+   "lines": [
+    261,
+    264
+   ],
+   "anchor": {
+    "line": 261,
+    "words": "西方教人、從古及今、毋得鬻身"
+   },
+   "speaker": "Dias",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He says Western Christians have never been allowed to sell themselves, wives or children into slavery, only to hire out labour. Teachers treat high and low alike, yet each rank keeps its place.",
+   "limit": "His claim about the West, made to Chinese readers. It speaks of selling one's household, not of every kind of slaveholding."
+  },
+  {
+   "id": "p7",
+   "label": "Who shares in prayer for the dead",
+   "ref": "Commentary on the seven daily praises",
+   "lines": [
+    283,
+    292
+   ],
+   "anchor": {
+    "line": 291,
+    "words": "或問、通功之利、奚獨益夫聖會"
+   },
+   "speaker": "Dias",
+   "questions": [
+    "C3.S5",
+    "C4.S6"
+   ],
+   "establishes": "The sevenfold daily office of those in orders helps the living and souls in purgatory; the unbaptised cannot earn true merit, nor can wicked believers share it.",
+   "limit": "Catholic teaching read into the stele's line about praise. His view of outsiders is one missionary's doctrine."
+  },
+  {
+   "id": "p8",
+   "label": "Why Sunday",
+   "ref": "Commentary on the seventh-day offering",
+   "lines": [
+    293,
+    298
+   ],
+   "anchor": {
+    "line": 295,
+    "words": "主日者、乃天主始造天地人物之日也"
+   },
+   "speaker": "Dias",
+   "questions": [
+    "C7.S6",
+    "C7.S4"
+   ],
+   "establishes": "Every seventh day Christians stop work, go to church for Mass, preaching and prayer, and give thanks for creation; he identifies the day on the Chinese calendar.",
+   "limit": "An account of what should be done, written for Chinese readers; it does not show practice."
+  }
+ ]
+}

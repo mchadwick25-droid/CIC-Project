@@ -1,0 +1,19 @@
+{"file":"maurice_theological-essays_2nd-ed1853.txt","sha256":"c3ffdfd45684fda0f24878d9f453a636348358962a0ee47822e49362e754e663","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":141159,"covered":0.961,"families":{"essay":{"n":16,"missing":0,"resets":0,"quality":1.0,"clean":0.62,"median_words":7482,"ok":true}},"contents_lines":[[771,823],[786,821],[4982,5068],[5380,5911]]},"sections":[
+["contents",1,"CONTENTS.",774,823,147,1,"373b4ed76e8f"],
+["essay1",1,"ESSAY I. / ON CHARITY.",826,1395,4610,0,"68278585ff96"],
+["essay2",1,"ESSAY 11. / ON SIN.",1398,1925,4145,2,"55b241d3af97"],
+["essay3",1,"ESSAY III. / ON THE EVIL SPIRIT.",1928,2636,5696,0,"9bd0f2cb9ac5"],
+["essay4",1,"ESSAY IV. / ON THE SENSE OF RIGHTEOUSNESS IN MEN, AND THEIR / DISCOVERY OP A REPBEMER.",2639,3385,6110,0,"b95f283d0666"],
+["essay5",1,"ESSAY T. / THE SON OF GOD.",3388,4154,6091,2,"e4c898351f64"],
+["essay6",1,"ESSAY VL / THE INCARNATION.",4157,5162,8073,0,"37bea378d313"],
+["essay7",1,"ESSAY VIL / ON THE ATONEMENT.",5165,6043,6595,0,"c86884a98adb"],
+["essay8",1,"ESSAY VIII. / THE RESURRECTION OF THE SON OF GOD FROM DEATH, / THE GRAVE, AND HELL.",6046,7254,10242,0,"c5e806640135"],
+["essay9",1,"ESSAY IX. / ON JUSTIFICATION BY FAITR",7257,8080,6791,0,"b7e3bb189053"],
+["essay10",1,"ESSAY X. / ON REGENERATION.",8083,9441,11218,0,"e6997a17b3de"],
+["essay11",1,"ESSAY XI. / ON THE ASCENSION OF CHRIST.",9444,10573,9302,0,"0032611784e3"],
+["essay12",1,"ESSAY xn. / THE JUDGMENT DAY,",10576,11596,8555,0,"2b00ada59545"],
+["essay13",1,"ESSAY xin. / ON INSPIRATION.",11599,12873,10528,0,"685778ef8c9d"],
+["essay14",1,"ESSAY XIV. / ON THE PERSONALITY AND TEACHING OF THE HOLY / SPIRIT.",12876,13804,7482,0,"7adce6e4bd19"],
+["essay15",1,"ESSAY XV. / ON THE UNITY OF THE CHURCH.",13807,14831,7731,0,"c9786d1b35d3"],
+["essay16",1,"ESSAY XVI. / ON THE TRINITY IN UNITY.",14834,17577,22467,0,"4bb80f335960"]
+]}

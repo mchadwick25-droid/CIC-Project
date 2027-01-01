@@ -1,0 +1,430 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/the-letter-of-the-churches-of-lyons-and-vienne-pseud-irenaeu",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "The Letter of the Churches of Vienne and Lyons on their martyrs",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--the-letter-of-the-churches-of-lyons-and-vienne-pseud"
+ ],
+ "work_lines": [
+  72961,
+  73625
+ ],
+ "in_brief": "The churches of Vienne and Lyons write to Christians in Asia and Phrygia about a persecution: arrests, torture, deaths, and members who denied, many of whom later confessed. It survives in extracts kept by Eusebius. The editor dates it to 177 and says authorship by Irenaeus cannot be proved.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A letter from the Christians of Vienne and Lyons to churches in Asia and Phrygia, reporting a persecution and the sufferings of those who confessed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73015,
+     "words": "The Letter of the Churches of Vienna"
+    },
+    {
+     "line": 73028,
+     "words": "brethren throughout Asia and Phrygia, who have the same faith"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It speaks in the name of a group, the servants of Christ living in Vienne and Lyons, and uses 'us' throughout.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73027,
+     "words": "servants of Christ who sojourn in Vienna and Lugdunum of Gaul"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The American editor says some critics credited the letter to Irenaeus, which cannot be proved. Eusebius' translator says Valesius held that view, and calls it highly improbable.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72967,
+     "words": "Critics of no mean name have credited it to Irenæus"
+    },
+    {
+     "line": 72968,
+     "words": "cannot be proved, I have accordingly marked it as a"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26867,
+     "words": "In fact, Valesius’ opinion seems to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The American editor dates it to A.D. 177 and reports that Lardner kept Eusebius' date, Marcus Aurelius' seventeenth year.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72963,
+     "words": "[ a.d. 177.] This"
+    },
+    {
+     "line": 72971,
+     "words": "Eusebius, assigning its date to the seventeenth year of Marcus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "A note to Eusebius reports that some earlier scholars rejected his date, linking the persecution to about 167. The note's author sees no reason to doubt 177.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26710,
+     "words": "the seventh year of Marcus Aurelius (167), and consequently some"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26735,
+     "words": "There is no reason, therefore, for doubting the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The letter has come down only in extracts quoted by Eusebius, who marks places where he leaves material out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73017,
+     "words": "letter has come down to us in fragments quoted by Eusebius"
+    },
+    {
+     "line": 73313,
+     "words": "Eusebius omits something"
+    },
+    {
+     "line": 73543,
+     "words": "Eusebius here breaks off his series of continuous"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The volume 8 translation in the Ante-Nicene Fathers rests on an earlier one by Lord Hailes; its headnote is the American editor's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73018,
+     "words": "have used the translation of Lord Hailes as the basis of ours"
+    },
+    {
+     "line": 73691,
+     "words": "All the introductions in these"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The translator's notes quote the underlying Greek, for instance on the words rendered 'witnesses' and 'testimony'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73035,
+     "words": "translated μάρτυρες"
+    },
+    {
+     "line": 73326,
+     "words": "The Greek is"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The addressees are fellow believers throughout Asia and Phrygia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73028,
+     "words": "brethren throughout Asia and Phrygia"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The writers set out to describe the tribulation in their region, the heathen anger against the saints and what the witnesses endured.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73032,
+     "words": "The greatness of the tribulation in this region"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The writers tell events from inside the suffering churches, as a contest in which the devil attacks and God's grace defends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73039,
+     "words": "For with all his strength did the adversary assail us"
+    },
+    {
+     "line": 73047,
+     "words": "But the grace of God acted as our general"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The translator renders the Greek word behind 'martyrs' as 'Witnesses'. The letter uses it for the living as well as the dead, though the confessors themselves refused the title.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73036,
+     "words": "“witnesses” and μαρτυρία"
+    },
+    {
+     "line": 73401,
+     "words": "and the Witnesses conferred favours on"
+    },
+    {
+     "line": 73555,
+     "words": "neither proclaim themselves Witnesses"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Eusebius' translator wrote that no one he knew questioned the letter's genuineness, and that it contains little of the marvellous.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26819,
+     "words": "entered so largely into the spurious martyrologies of a later day. Its"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26820,
+     "words": "genuineness is in fact questioned by no one so far as I am aware"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The scale is disputed. Lightfoot, quoted in the headnote, calls the persecution wholesale; Eusebius' translator says that overstates it, and that later persecutions were far greater.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 73003,
+     "words": "The persecution was wholesale"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26836,
+     "words": "is rather overstating the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 26842,
+     "words": "sinks into insignificance when compared with those"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the letter and headnote, lines 72961-73625, for the place where the letter was written down"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mob violence, arrest and the first advocate",
+   "ref": "opening and first examinations",
+   "lines": [
+    73026,
+    73099
+   ],
+   "anchor": {
+    "line": 73043,
+    "words": "not only were we excluded from houses"
+   },
+   "speaker": "The churches of Vienne and Lyons, writing together",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Christians were barred from public places, mobbed, examined and jailed; Vettius Epagathus was arrested after offering to defend them.",
+   "limit": "The sufferers' own churches describing one local persecution, preserved in Eusebius' extracts."
+  },
+  {
+   "id": "p2",
+   "label": "Those who fell away and the slaves' accusations",
+   "ref": "after the first confessors",
+   "lines": [
+    73100,
+    73136
+   ],
+   "anchor": {
+    "line": 73121,
+    "words": "Some heathen household slaves"
+   },
+   "speaker": "The churches, writing together",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C8.S3"
+   ],
+   "establishes": "About ten denied; heathen slaves, fearing torture and pressed by soldiers, falsely accused Christians of cannibal feasts and incest.",
+   "limit": "The writers call the charges false. It reports what happened in this persecution, not a general rule."
+  },
+  {
+   "id": "p3",
+   "label": "Blandina, Sanctus and Biblias under torture",
+   "ref": "tortures of the confessors",
+   "lines": [
+    73137,
+    73233
+   ],
+   "anchor": {
+    "line": 73175,
+    "words": "and there is no evil done amongst us"
+   },
+   "speaker": "The churches, with short words quoted from the prisoners",
+   "questions": [
+    "C9.S1",
+    "C8.S3"
+   ],
+   "establishes": "Torture was used to extract admissions. Blandina, who had an earthly mistress among the prisoners, and Sanctus held firm; Biblias, who had denied, confessed.",
+   "limit": "A devout account that reads endurance and healing as Christ's work; it is narrative from within the community."
+  },
+  {
+   "id": "p4",
+   "label": "Pothinus dies and the deniers stay imprisoned",
+   "ref": "prison and the old bishop",
+   "lines": [
+    73254,
+    73312
+   ],
+   "anchor": {
+    "line": 73254,
+    "words": "Now the blessed Pothinus, who had been entrusted"
+   },
+   "speaker": "The churches, writing together",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "The bishop Pothinus, over ninety, was beaten and died in prison; those who had denied were held too, and grieved.",
+   "limit": "The contrast between joyful confessors and downcast deniers is the writers' own portrayal."
+  },
+  {
+   "id": "p5",
+   "label": "The lapsed return and confess",
+   "ref": "second examination",
+   "lines": [
+    73398,
+    73437
+   ],
+   "anchor": {
+    "line": 73404,
+    "words": "Witnesses the greater number of those who had denied returned"
+   },
+   "speaker": "The churches, writing together",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Through the confessors' care most who had denied confessed at a new hearing, though some did not.",
+   "limit": "One community's account of how its own lapsed members came back under persecution."
+  },
+  {
+   "id": "p6",
+   "label": "Blandina's death and the burning of the bodies",
+   "ref": "last day of the games",
+   "lines": [
+    73463,
+    73542
+   ],
+   "anchor": {
+    "line": 73529,
+    "words": "The bodies of the Witnesses, after having"
+   },
+   "speaker": "The churches, quoting the mockery of the heathen",
+   "questions": [
+    "C9.S1",
+    "C3.S6"
+   ],
+   "establishes": "Blandina and the boy Ponticus die; the dead confessors' bodies are burned and swept into the Rhone, mocking the hope of resurrection.",
+   "limit": "The heathen words are reported by the Christians in the letter."
+  },
+  {
+   "id": "p7",
+   "label": "Refusing the title of martyr and praying for persecutors",
+   "ref": "character of the confessors",
+   "lines": [
+    73547,
+    73611
+   ],
+   "anchor": {
+    "line": 73565,
+    "words": "But we are mean and humble"
+   },
+   "speaker": "The churches, with words quoted from the confessors",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Confessors refused to be called Witnesses, asked for prayers, forgave their torturers and helped the fallen.",
+   "limit": "An admiring portrait by their own churches, chosen and excerpted by Eusebius."
+  },
+  {
+   "id": "p8",
+   "label": "Alcibiades gives up his bread and water diet",
+   "ref": "added story",
+   "lines": [
+    73612,
+    73625
+   ],
+   "anchor": {
+    "line": 73617,
+    "words": "to bread and water, and partaking of nothing else"
+   },
+   "speaker": "Eusebius introducing the churches' account",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "The letter says a revelation to Attalus showed that the ascetic Alcibiades was wrong to refuse God's creatures and might make others stumble; he then ate all foods, thanking God.",
+   "limit": "One case in prison, about one man's practice; it is not a rule laid down for all."
+  }
+ ]
+}

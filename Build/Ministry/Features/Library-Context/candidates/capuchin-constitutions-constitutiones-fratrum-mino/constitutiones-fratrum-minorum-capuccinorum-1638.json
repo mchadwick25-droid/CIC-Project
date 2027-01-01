@@ -1,0 +1,442 @@
+{
+ "schema_version": 1,
+ "work_key": "capuchin-constitutions-constitutiones-fratrum-mino/constitutiones-fratrum-minorum-capuccinorum-1638",
+ "file": "capuchin-constitutions_constitutiones-fratrum-minorum-capuccinorum-lat_1638.txt",
+ "title": "Constitutions of the Capuchin Friars Minor, as confirmed by Pope Urban VIII (Rome, 1638)",
+ "row_ids": [
+  "capuchin-constitutions_constitutiones-fratrum-minorum-capuccinorum-lat_1638--constitutiones-fratrum-minorum-capuccinorum-1638"
+ ],
+ "work_lines": [
+  66,
+  5446
+ ],
+ "in_brief": "The Capuchin friars' own law in Latin, printed at Rome in 1638 and confirmed by Pope Urban VIII. It orders poverty, prayer, admission, preaching, care of the sick and discipline. It says what friars should do, not what they did. The scan misreads many letters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a religious order's constitutions: statutes meant as a hedge around the Capuchin congregation and the faithful keeping of the Franciscan Rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "Scraphicsc Rcgul^ obfcruantia mclius"
+    },
+    {
+     "line": 84,
+     "words": "vifum fuitnonnulla ftatuta ordinarc"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The prologue presents the statutes as the work of the order's general chapter, speaking as \"we\", not of one named writer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "Gcncrali noftroCapitulo"
+    },
+    {
+     "line": 85,
+     "words": "Unquam fcpcs ciuJdcm Congrcgationis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The prologue places an earlier general chapter at Saint Euphemia in Rome in the 1530s; the last digit of the year is garbled in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "Romx in noflro S. Euphcmia: loco An"
+    },
+    {
+     "line": 83,
+     "words": "noDomini 153^, cclcbrato"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "A later general chapter at Saint Bonaventure in Rome added decrees of the Council of Trent and popes and had the statutes reprinted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "ncralis.Roma: in noftro Monallcrio S. Bonaucnturc"
+    },
+    {
+     "line": 103,
+     "words": "bus , quas difti cxigcbant Dccrcta itcrum imprimcnda"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "This reprint follows the rule that decrees of Clement VIII, renewed under Urban VIII, be written into every order's own constitutions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "Papa: Vlll.innouatis pra^cipicur, vt ipftDccrcta in pcrpc"
+    },
+    {
+     "line": 105,
+     "words": "mcntis VIII. mcmoria, pro Rcgularium rcformationc"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The closing papal letter confirming the constitutions is dated at Saint Peter's, Rome, in March 1638, the fifteenth year of Urban VIII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5441,
+     "words": "rcnt cihibitar , vcl ortcnfar . Dat. Romx apud"
+    },
+    {
+     "line": 5443,
+     "words": "Marti j MDCXXXVIII. Pontificatus Noftrf"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The text addresses the friars themselves: it commands, urges and warns the brothers, superiors and novices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145,
+     "words": "Idcirco horramur Fratrcs,vtillud fcmpcran»"
+    },
+    {
+     "line": 147,
+     "words": "fimulq. ftatuimus, vt fingulis dicbus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It takes a strict reforming line: the Rule is to be kept simply, to the letter and without gloss, giving up privileges that loosen it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "vt Regula flmpliciter ad lic"
+    },
+    {
+     "line": 177,
+     "words": "cundis Priuilegijs » & Glollis renunciamus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The text rests on the Franciscan Rule, takes Francis's Testament as its explanation, and admits papal declarations, especially of Nicholas III and Clement V.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "non intendamus; ipfum nihilominus Te/lamentum pro Regu"
+    },
+    {
+     "line": 183,
+     "words": "tim Nicolai III. & Clemencis V. fandar mem."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin. The papal letter says the friars intend to print the constitutions in Latin and Italian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "ttvPipiunc Conftitutiones Frarrum Mino"
+    },
+    {
+     "line": 5368,
+     "words": "idiomacc cypfs mandarc intcndant"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The title page reads Rome, printed by the Apostolic Camera, 1638.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "RO M AE j Typis Rca- Cam. Apoft. MDCXXXVIU."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "These are rules and penalties laid down for friars. By themselves they show what was required, not how far anyone kept them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "vifum fuitnonnulla ftatuta ordinarc"
+    },
+    {
+     "line": 147,
+     "words": "fimulq. ftatuimus, vt fingulis dicbus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held scan is uncorrected: long s often reads as f, and words and numbers are garbled, so exact wording needs a page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 78,
+     "words": "noftra Congrcgatio vcluti Altiflimi Fi"
+    },
+    {
+     "line": 102,
+     "words": "Dni i57?TCongrcgati"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "Its chapters rule, among much else, on receiving novices, prayer, poverty, care of sick friars, preaching, and penalties for those who break the rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 293,
+     "words": "Primo. Vt flnt Catholici, firmiter credentes omnia"
+    },
+    {
+     "line": 1426,
+     "words": "Memincrintporro Fratres, orarc nil aliudelTe"
+    },
+    {
+     "line": 2011,
+     "words": "»ftatuimi;s. vc FratrcsnnJJomodointerra habcant Procurato"
+    },
+    {
+     "line": 2753,
+     "words": "cjfdcm ncceflaria, & poflibilia adminicuJa"
+    },
+    {
+     "line": 4260,
+     "words": "wonesfupcruacancas, curiofas doarinas, argutias"
+    },
+    {
+     "line": 1420,
+     "words": "cellatione, & ieiunio vt fupra muIAentur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The prologue says Cardinal Sant'Onofrio, the order's Protector, had the revised statutes approved by the cardinals' congregation for religious orders, then confirmed by Urban VIII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "EminentifT.D. Card.S.Honuphrij"
+    },
+    {
+     "line": 117,
+     "words": "abcodcm dcindc SanaiflT D. N. VRB ANO"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "named drafters: the prologue (lines 76-119) and the closing papal letter (lines 5324-5446)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the constitutions arose, and the Rule to the letter",
+   "ref": "Prologue and opening of chapter I",
+   "lines": [
+    76,
+    198
+   ],
+   "anchor": {
+    "line": 172,
+    "words": "vt Regula flmpliciter ad lic"
+   },
+   "speaker": "The general chapter, speaking for the order",
+   "questions": [],
+   "establishes": "The history of the statutes, table readings from the Gospel on most days and the Rule on Fridays, and the order's resolve to keep the Rule simply and without gloss.",
+   "limit": "The order's own account of its law and aims. The scan garbles some dates."
+  },
+  {
+   "id": "p2",
+   "label": "Who may be received, and giving goods to the poor",
+   "ref": "Chapter II, admission of novices",
+   "lines": [
+    277,
+    440
+   ],
+   "anchor": {
+    "line": 293,
+    "words": "Primo. Vt flnt Catholici, firmiter credentes omnia"
+   },
+   "speaker": "The constitutions, addressed to provincial ministers",
+   "questions": [
+    "C10.S1",
+    "C12.S6"
+   ],
+   "establishes": "Conditions for entry (Catholic faith, sound mind and body, good name, no parents left destitute, ages) and the instruction to sell goods and give to the poor.",
+   "limit": "Entry rules for one order of friars, not for lay Christians."
+  },
+  {
+   "id": "p3",
+   "label": "Mental prayer at set hours",
+   "ref": "Chapter III, on prayer",
+   "lines": [
+    1375,
+    1464
+   ],
+   "anchor": {
+    "line": 1426,
+    "words": "Memincrintporro Fratres, orarc nil aliudelTe"
+   },
+   "speaker": "The constitutions, addressed to the friars",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Two daily hours of inward prayer, the teaching that prayer is speaking to God with the heart, and prayers for Church, rulers, benefactors and conversions.",
+   "limit": "A rule for friars' prayer life. It does not show how ordinary believers prayed."
+  },
+  {
+   "id": "p4",
+   "label": "Poverty and money",
+   "ref": "Chapter IV",
+   "lines": [
+    1996,
+    2102
+   ],
+   "anchor": {
+    "line": 2011,
+    "words": "»ftatuimi;s. vc FratrcsnnJJomodointerra habcant Procurato"
+   },
+   "speaker": "The constitutions, speaking for the order",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Friars are to keep no agent to hold money for them, not to lead sick people to leave them legacies, and to turn to friends only in real need.",
+   "limit": "Norms for friars' own poverty, argued from the Rule and Francis; they do not describe church finances generally."
+  },
+  {
+   "id": "p5",
+   "label": "Care of sick friars",
+   "ref": "Chapter VI, the infirmary",
+   "lines": [
+    2752,
+    2840
+   ],
+   "anchor": {
+    "line": 2753,
+    "words": "cjfdcm ncceflaria, & poflibilia adminicuJa"
+   },
+   "speaker": "The constitutions, addressed to superiors and friars",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "Each house is, where possible, to have an infirmary; a friar tends each sick brother, more tenderly even than a mother tends an only son.",
+   "limit": "A rule for care within the order. It does not record how sick friars were in fact nursed."
+  },
+  {
+   "id": "p6",
+   "label": "What preachers are to preach",
+   "ref": "Chapter IX, on preachers",
+   "lines": [
+    4251,
+    4334
+   ],
+   "anchor": {
+    "line": 4260,
+    "words": "wonesfupcruacancas, curiofas doarinas, argutias"
+   },
+   "speaker": "The constitutions, addressed to preachers",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Preachers are to drop idle and subtle matter, preach repentance and Christ crucified in plain words, not single out persons, and take no payment.",
+   "limit": "The ideal set for Capuchin preachers, not a sermon or a record of preaching."
+  },
+  {
+   "id": "p7",
+   "label": "Avoiding familiarity with women",
+   "ref": "Chapter XI",
+   "lines": [
+    4874,
+    4975
+   ],
+   "anchor": {
+    "line": 4895,
+    "words": "« EtquoniJm vcros ReguJares, & Chrffti fcruos"
+   },
+   "speaker": "The constitutions, speaking for the general chapter",
+   "questions": [],
+   "establishes": "Friars may not take charge of nunneries, confraternities or other congregations, need written leave to visit religious women, and may not bring women within the enclosure.",
+   "limit": "A male order's rules of caution, with its view of women; women's own voices are not here."
+  },
+  {
+   "id": "p8",
+   "label": "Going to preach to non-Christians",
+   "ref": "Chapter XII",
+   "lines": [
+    4978,
+    5018
+   ],
+   "anchor": {
+    "line": 4999,
+    "words": "rit ititcr infideJcs facis m^fucios"
+   },
+   "speaker": "The constitutions, speaking for the order",
+   "questions": [
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "Friars who wish to preach to unbelievers ask the General's leave; peoples newly met in the Indies are contrasted with Turks, who defend their sect by arms.",
+   "limit": "A friars' rule with the order's hostile view of Islam. It records no actual mission or convert."
+  }
+ ]
+}

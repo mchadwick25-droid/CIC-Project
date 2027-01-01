@@ -1,0 +1,478 @@
+{
+ "schema_version": 1,
+ "work_key": "monumenta-vetera-donatistarum-migne-pl8/passio-benedicti-martyris-marculi",
+ "file": "monumenta-vetera-donatistarum_migne-pl8.txt",
+ "title": "The Passion of the blessed martyr Marculus",
+ "row_ids": [
+  "monumenta-vetera-donatistarum_migne-pl8--passio-benedicti-martyris-marculi"
+ ],
+ "work_lines": [
+  665,
+  1359
+ ],
+ "in_brief": "A Latin Donatist account of the beating and death of Marculus in Numidia under the imperial envoy Macarius. It praises him as a martyr. Catholics of Augustine's time said he had thrown himself from the rock.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer speaks in the first person, stirred by the martyr's honour. Monceaux says the author is unknown and takes him for a dissident cleric of Numidia. Duchesne thought Macrobius possible.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 882,
+     "words": "idcirco me quoque et honor martyris"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3827,
+     "words": "Nous n'en connaissons point"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3828,
+     "words": "qui devait être un clerc dissident de Numidie"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome2-fra_3e-ed1907.txt",
+     "line": 9216,
+     "words": "Il est possible que Macrobe soit aussi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Monceaux thinks Marculus was first killed with the sword and his corpse then thrown down. He points to the writer's own words, which arm the executioner with both precipice and iron.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1233,
+     "words": "przecipitio armatus et ferro"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3737,
+     "words": "Ce qu'on a lancé dans le précipice, ce"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3746,
+     "words": "le bourreau frappa l'évêque avec"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The writer calls the death recent. The editor reports that Baronius put these troubles in 348. Monceaux dates the death to 29 November 347 and the writing to early 348.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 885,
+     "words": "traditorum nuper scelere consummatam"
+    },
+    {
+     "line": 833,
+     "words": "Annum 348 his Macarianis turbis"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3770,
+     "words": "Marculus a donc été martyrisé le"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 3826,
+     "words": "composée vers le début de l'année 348"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A martyr's passion, praising his life and death, written in the tradition of accounts read aloud to the church to spur hearers to virtue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 880,
+     "words": "dum ad incentivum virtutis et laudis Ecclesi"
+    },
+    {
+     "line": 887,
+     "words": "sed plena amoris ora"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "It speaks from Marculus's own side: the rage of the traditors who send martyrs to heaven serves Antichrist, and the Christian people are being forced at sword-point into union with traditors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 893,
+     "words": "rabies Anticliristo serviens"
+    },
+    {
+     "line": 960,
+     "words": "cum traditoribus faciendam nudatis militum gladiis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "It remembers Marculus, killed when Constans's envoys Macarius and Paul were enforcing church unity in Africa with soldiers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 934,
+     "words": "Macarianæ persecutionis murmur increpuit"
+    },
+    {
+     "line": 957,
+     "words": "eodem ) scilicet Macario et Paulo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "The events are set in Numidia: a beating at an estate called Vegesela, and death from the crag beside the fort of Nova Petra.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 965,
+     "words": "in Numidia tamen, et erga Marculum"
+    },
+    {
+     "line": 1002,
+     "words": "Vegesclzs nomen est"
+    },
+    {
+     "line": 1010,
+     "words": "Novz-Petrz, quod ardui montis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The writer addresses brothers, and presents Marculus as an example for every rank of the clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1114,
+     "words": "Magnam, fratres, martyri suo Dominus"
+    },
+    {
+     "line": 1353,
+     "words": "necessarium universis ecclesiasticis gradibus docu"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The passion says an executioner pushed him. Augustine reports the Catholic account that Marculus threw himself down, and says he does not know what happened.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1235,
+     "words": "impulit martyrem, et eum in tetrum chaos"
+    },
+    {
+     "file": "augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt",
+     "line": 11798,
+     "words": "Marculus de petra praecipitatus est"
+    },
+    {
+     "line": 784,
+     "words": "Quia ipsi se pracipitaverunt"
+    },
+    {
+     "line": 783,
+     "words": "Quid gestum sit nescio"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "By its own account only the soldiers knew of the killing until heavenly signs showed it, and the soldiers had drawn back from the act itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1321,
+     "words": "intra solas militum conscien"
+    },
+    {
+     "line": 1228,
+     "words": "inde universi milites partim metu, partim dolore se"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor quotes Optatus. He says Optatus does not deny that Macarius's soldiers killed Marculus and Donatus, but refuses them the title of martyr.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 795,
+     "words": "Marculum et Donatum a militibus Mocarianis occisos"
+    },
+    {
+     "line": 811,
+     "words": "Denique idem martyris titulum przdictis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor reports that at the Carthage conference the Donatist bishop of Nova Petra named Marculus, whose blood God would require at the judgement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 733,
+     "words": "de quo Dativus episcopus Novapetreusis"
+    },
+    {
+     "line": 773,
+     "words": "cujus sanguinem Deus exiget in"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor calls Marculus a presbyter. The passion calls him a supreme priest and places him among ten bishops sent to Macarius. Monceaux takes him for a bishop.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 681,
+     "words": "presbyter, quein ἃ Macarianis"
+    },
+    {
+     "line": 931,
+     "words": "summus pontifex coustitutus"
+    },
+    {
+     "line": 969,
+     "words": "decem e numero suo"
+    },
+    {
+     "line": 1000,
+     "words": "Inter hos igituret sanctissimus Marculus"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+     "line": 4044,
+     "words": "avant et après son élection à l'épiscopat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Mabillon printed it from a manuscript found at Saint Gall, and used another given to the church of Laon in 921. Feast days differ among the manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 817,
+     "words": "in bibliotheca sancti Galli reperissemus"
+    },
+    {
+     "line": 825,
+     "words": "concessus est anno 921"
+    },
+    {
+     "line": 831,
+     "words": "Variat dies in codicibus mss."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The passion is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 874,
+     "words": "INCIPIT PASSIO BENEDICTI MARTYRIS MARCULI"
+    },
+    {
+     "line": 36,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "The held text is Migne's volume 8 reprint of Mabillon, compared with a Corbie manuscript. It is uncorrected scan text, with columns mixed and variant readings inside the lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 672,
+     "words": "Ex Analectorum. Mabillonii"
+    },
+    {
+     "line": 673,
+     "words": "ad codicem ms. Corbeiensem"
+    },
+    {
+     "line": 77,
+     "words": "OCR quality: Raw, uncorrected OCR"
+    },
+    {
+     "line": 79,
+     "words": "and a two-column page layout typical of"
+    },
+    {
+     "line": 885,
+     "words": "(al. fulgentis), traditorum nu"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why tell it, and who Marculus was",
+   "ref": "Passion of Marculus, preface and early life",
+   "lines": [
+    874,
+    933
+   ],
+   "anchor": {
+    "line": 900,
+    "words": "mox ubi primum beate fidei rudimenta"
+   },
+   "speaker": "The anonymous writer",
+   "questions": [],
+   "establishes": "He sets new martyrs beside ancient ones and tells how Marculus, on receiving the faith, left worldly letters and law-court work for the church.",
+   "limit": "A panegyrist's portrait, and very general. The scan carries variant readings and mixed columns."
+  },
+  {
+   "id": "p2",
+   "label": "Ten bishops go to meet Macarius and are beaten",
+   "ref": "Passion, the persecution and Vegesela",
+   "lines": [
+    929,
+    1009
+   ],
+   "anchor": {
+    "line": 957,
+    "words": "execrandum pror"
+   },
+   "speaker": "The anonymous writer",
+   "questions": [
+    "C9.S5",
+    "C6.S7",
+    "C9.S1"
+   ],
+   "establishes": "Union with the traditors is enforced by drawn swords; a council sends ten bishops to Macarius; at Vegesela they are tied to columns and beaten.",
+   "limit": "The Donatist account of the imperial mission. Columns are badly interleaved."
+  },
+  {
+   "id": "p3",
+   "label": "Endurance, and four days at Nova Petra",
+   "ref": "Passion, the beating and imprisonment",
+   "lines": [
+    917,
+    1122
+   ],
+   "anchor": {
+    "line": 944,
+    "words": "Seviebat itaque contra unum multiplex carnificum"
+   },
+   "speaker": "The anonymous writer",
+   "questions": [
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Marculus embraces the column and praises God; he is paraded through towns, prays and fasts in custody, and reports a vision of cup, crown and palm.",
+   "limit": "Devotional telling, including marvels. It shows how endurance was honoured, not an independent record of events. The scan mixes the columns: the scene at the pillar begins at lines 1037-1042."
+  },
+  {
+   "id": "p4",
+   "label": "The night order and the executioner's dream",
+   "ref": "Passion, before the execution",
+   "lines": [
+    1070,
+    1193
+   ],
+   "anchor": {
+    "line": 1126,
+    "words": "subito cum Macarii feralibus jussis"
+   },
+   "speaker": "The anonymous writer, reporting the executioner's words",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "A messenger brings Macarius's death sentence; guards weep while Marculus stays calm; an executioner tells a dream that the writer reads as prophecy.",
+   "limit": "Reported speech and interpretation in a work of praise. The scan mixes the columns: the dream is introduced at the end of these lines and told near their start."
+  },
+  {
+   "id": "p5",
+   "label": "The climb, the fall and the body",
+   "ref": "Passion, the execution",
+   "lines": [
+    1165,
+    1327
+   ],
+   "anchor": {
+    "line": 1234,
+    "words": "crudeli dexiera iu przceps"
+   },
+   "speaker": "The anonymous writer",
+   "questions": [
+    "C9.S1",
+    "C13.S3"
+   ],
+   "establishes": "Marculus climbs to the summit; an executioner throws him down; the writer says the body landed unharmed and a shining cloud marked where it lay.",
+   "limit": "The disputed point of his death, told by one side, with miracles. The writer himself says the soldiers stood back and only they knew of the killing.",
+   "read_with": "Claims c2 and c9, on the other accounts of his death"
+  },
+  {
+   "id": "p6",
+   "label": "The search, the burial and the lesson",
+   "ref": "Passion, conclusion",
+   "lines": [
+    1285,
+    1359
+   ],
+   "anchor": {
+    "line": 1340,
+    "words": "desideratum ab omnibus"
+   },
+   "speaker": "The anonymous writer",
+   "questions": [
+    "C13.S5",
+    "C12.S5"
+   ],
+   "establishes": "Believers of every age and both sexes search the mountain, find the body by the signs and bury it with rejoicing. The writer holds Marculus up as an example.",
+   "limit": "Early veneration as the writer presents it. The scan mixes in variant readings and notes."
+  }
+ ]
+}

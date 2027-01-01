@@ -1,0 +1,8 @@
+{"file":"united-associate-synod_testimony_lothian1828.txt","sha256":"ed97aa47735a3b50ac6ea6ed5e8e79798ec2b165c449500bbf177fa28222206f","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":92793,"covered":0.989,"families":{"part":{"n":2,"missing":0,"resets":0,"quality":0.97,"clean":1.0,"median_words":36372,"ok":true},"chapter":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":19804,"ok":true}},"contents_lines":[[124,153],[129,140],[130,269],[144,150],[161,227],[165,179],[204,210],[231,256],[250,259],[683,1888],[4344,4531],[4793,4833],[4874,4951],[5657,5726],[6225,6274],[6309,6347],[6666,6906],[7319,7406],[8255,8301]]},"sections":[
+["contents",1,"CONTENTS.",118,269,533,1,"f4591269927e"],
+["part1",1,"PART I. / HISTORICAL ACCOUNT OF THE / SECESSION.",272,4180,36372,0,"1310cae3014c"],
+["part2",1,"PART II. / DOCTRINAL STATEMENTS / AGAINST ERROR AND IMMORALITY.",4183,10004,55373,0,"4876311a5489"],
+["part2/chapter1",2,"CHAPTER I. / VINDICATION OF THE CLAIMS OF THE HOLY / SCRIPTURES.",4245,5059,7649,0,"2103b05ca301"],
+["part2/chapter2",2,"CHAPTER II. / DEFENCE OF THE DOCTRINES CONTAINED IN THE / HOLY SCRir-TURES. / 1. CONCERNING GoD.",5061,8304,31959,0,"20f5158171e1"],
+["part2/chapter3",2,"CHAPTER III. / WARNING AGAINST PRACTICAL EVILS.",8307,10004,15337,0,"d4cbc1c28019"]
+]}

@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "nejedly-prameny-k-synodam-strany-prazske-a-taborsk/prameny-k-synod-m-strany-pra-sk-a-t-borsk-nejedl-prague-part",
+ "file": "nejedly_prameny-k-synodam-strany-prazske-a-taborske-ces_1900.txt",
+ "title": "Prague party documents from the Bohemian synod disputes of 1441-1444 (in Nejedlý's sources)",
+ "row_ids": [
+  "nejedly_prameny-k-synodam-strany-prazske-a-taborske-ces_1900--prameny-k-synodam-strany-prazske-a-taborske-nejedly-prague"
+ ],
+ "work_lines": [
+  1375,
+  8621
+ ],
+ "in_brief": "Latin and Czech papers from the Prague side of a church quarrel with the Taborite priests: proposals, synod decisions, an agreement to dispute, a partisan letter, the land diet's verdict and Rokycana's treatise. Rokycana's paper to the diet survives only inside a later Brethren work.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Nejedlý gathers 28 documentary sources on the religious talks of 1441-1444, including some known only by summary. Prague pieces include proposals, synod articles, an agreement, a letter, a diet verdict and a treatise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 762,
+     "words": "řadu  28  listinných  pramenů"
+    },
+    {
+     "line": 1377,
+     "words": "Artikule  podané  od  M.  Jana  Příbrama"
+    },
+    {
+     "line": 5579,
+     "words": "Rozsudek  sněmu  zemského  o  víře"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Prague pieces have different authors: Jan Příbram, the Prague clergy, a synod at Kutná Hora, Jan of Rokycany, and the Bohemian land diet, which gave the verdict.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1377,
+     "words": "Artikule  podané  od  M.  Jana  Příbrama"
+    },
+    {
+     "line": 1490,
+     "words": "Artikulové  ode  všeho  kněžstva  Pražského"
+    },
+    {
+     "line": 1555,
+     "words": "Nos  sacerdotes  in  synodo  Montibus"
+    },
+    {
+     "line": 6096,
+     "words": "M.  Jana  z  Rokycan  Tractatus"
+    },
+    {
+     "line": 5579,
+     "words": "Rozsudek  sněmu  zemského  o  víře"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The pieces run from Příbram's proposals of 5 August 1441 to the diet's verdict, which Nejedlý dates to 31 January 1444.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 767,
+     "words": "I.  1441,  Aiig.  5.  Jan  Příbram"
+    },
+    {
+     "line": 1123,
+     "words": "XXVII.  1444,  Jan  31.  Rozsudek  sněmu"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Nejedlý places Rokycana's Latin treatise in the second half of 1443, reasoning that it mentions the Kutná Hora synod but not the verdict of January 1444.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1222,
+     "words": "napsán  byl  traktát  v  druhé  polovici"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The verdict says clergy differed about Christ's body in the sacrament and other points; a synod at Kutná Hora could not settle them, so they went to the diet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5587,
+     "words": "Z  dopuštění  božího  když  se  stal  rozdíl"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Rokycana says he takes up the word of God against writings on the sacrament, especially those of the priest Nicholas of Pelhřimov and his associates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6174,
+     "words": "presertim  confra  scripta  Nicolai  sacerdotis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The pieces have differing readers: synod rules bind the party's priests, Příbram writes to lord Jakoubek of Vřesovice, and the verdict orders both sides to accept it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1555,
+     "words": "Nos  sacerdotes  in  synodo  Montibus"
+    },
+    {
+     "line": 2104,
+     "words": "List  M.  Jana  Príbrama  p.  Jakubovi"
+    },
+    {
+     "line": 6079,
+     "words": "A  tak  zřejmě  každý  muož  viděti"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "These give the Prague side's case and the diet's ruling for it. Of Příbram's 1441 proposals to the cathedral chapter, Nejedlý remarks that a Catholic programme is plainly stated there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1528,
+     "words": "Zde    katolický     program   jednání"
+    },
+    {
+     "line": 1133,
+     "words": "kožto  právní  zakončení  čtyřletého  sporu"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "No. XX is an opponents' account of the Taborites. Nejedlý says it joins a circular sent round by Ptáček of Pirkštejn to Příbram's own addition. Check its quotations against Taborite papers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 954,
+     "words": "dělí  se  dle  toho  ve  dvě  části"
+    },
+    {
+     "line": 2157,
+     "words": "Také  jeden  z  Táborských  seznal"
+    },
+    {
+     "line": 2224,
+     "words": "Mistr  Jan  Příbram"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The pieces are in Latin and in fifteenth-century Czech. The 1441 synod articles and Rokycana's treatise are Latin; the agreement, letter and verdict are printed in Czech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1555,
+     "words": "Nos  sacerdotes  in  synodo  Montibus"
+    },
+    {
+     "line": 6100,
+     "words": "Hereses  ipsas"
+    },
+    {
+     "line": 1966,
+     "words": "My  kněz  Bedřich  a  Šimon"
+    },
+    {
+     "line": 2107,
+     "words": "dalo  nynie  u  Hory"
+    },
+    {
+     "line": 5587,
+     "words": "Z  dopuštění  božího  když"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Nejedlý says Rokycana's paper to the diet is lost in its original form. It survives inside Brother Lukáš's Trialog, finished in 1524, which adds Lukáš's own judgements.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1022,
+     "words": "Spis  ten  se  v  původním  znění"
+    },
+    {
+     "line": 1037,
+     "words": "Lukáš  spis  svůj  skončil"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In the Trialog, Lukáš's insertions are set in smaller type than Rokycana's paragraphs and the Taborite answers. The scan text does not show type size, so check who speaks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2907,
+     "words": "M  Rukopis  v  archivu  Ochranovském"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "In this 1900 Prague edition Nejedlý prints Rokycana's treatise without most long citations, noting their sources below, which he says shortens it by a third.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1185,
+     "words": "pod  čáru.  Proto  vydávám  traktát"
+    },
+    {
+     "line": 1187,
+     "words": "Tím  zkrátí  se  traktát  o  třetinu"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The verdict is printed from a Prague university manuscript. Nejedlý says the date appears in the version in Lukáš's Trialog, while the other texts are undated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1133,
+     "words": "kožto  právní  zakončení  čtyřletého  sporu"
+    },
+    {
+     "line": 1140,
+     "words": "v  Lukášově  Trialogu,  kde  je  i  datum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The volume also prints Taborite answers and complaints. Their long Latin defence to the diet is only outlined, and readers are referred to Höfler's edition of the Taborite chronicle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1039,
+     "words": "XXIV.  1444,  Jan.  Kněží  Táborští"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The 1441 synod on Christ in the sacrament and communion",
+   "ref": "Document V, articles 3-10",
+   "lines": [
+    1602,
+    1710
+   ],
+   "anchor": {
+    "line": 1604,
+    "words": "Singuli  sacerdotes  syncere  credant"
+   },
+   "speaker": "The Prague party's synod of priests (Latin)",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "Priests must teach that the whole Christ is present in his natural substance and to be adored; guard and carry the sacrament reverently; and admit no one in mortal sin without confession.",
+   "limit": "Rules of one party's synod. They state what priests were told to do, not what parishes did."
+  },
+  {
+   "id": "p2",
+   "label": "Purgatory, prayers to saints, and clergy and money",
+   "ref": "Document V, articles 16-23",
+   "lines": [
+    1779,
+    1865
+   ],
+   "anchor": {
+    "line": 1781,
+    "words": "Ex  multis  scripturis  sanctorum  doctorum"
+   },
+   "speaker": "The same synod of Prague priests (Latin)",
+   "questions": [
+    "C3.S5",
+    "C13.S5",
+    "C7.S7",
+    "C10.S6",
+    "C10.S5"
+   ],
+   "establishes": "The synod affirms purgatory and help for the dead without greed, saints' intercession without divine worship, support for clergy, no payment for sacraments, and regular preaching against usury.",
+   "limit": "A programme agreed by one side against Tábor; it is a rule, not evidence of compliance."
+  },
+  {
+   "id": "p3",
+   "label": "Both sides agree how to dispute",
+   "ref": "Document XVI, 25 June 1443",
+   "lines": [
+    1947,
+    2056
+   ],
+   "anchor": {
+    "line": 1966,
+    "words": "My  kněz  Bedřich  a  Šimon"
+   },
+   "speaker": "Priest Bedřich of Strážnice, his brother Šimon, and the captain, officials and town of Kolín, for the Taborite side",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Priests may challenge each other on teaching; two chosen persons guide the synod; unresolved differences go to the diet, whose approval under God's law and holy doctors both sides must accept.",
+   "limit": "An agreement on procedure recorded before the debate. Nejedlý reports that the Taborites later complained it had not been kept."
+  },
+  {
+   "id": "p4",
+   "label": "The Prague side reports the Kutná Hora debate",
+   "ref": "Document XX, letter of 21 July 1443",
+   "lines": [
+    2102,
+    2227
+   ],
+   "anchor": {
+    "line": 2107,
+    "words": "dalo  nynie  u  Hory"
+   },
+   "speaker": "Ptáček of Pirkštejn's circular, sent on by the Prague master Jan Příbram with his own addition",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The circular says Taborites refused Rokycana's formula, would not grant that Christ is alive in the sacrament, and that one said he would rather kneel to the devil. Příbram adds harsher charges.",
+   "limit": "Hostile participants' account, sent round to lords and towns. The editor calls the main copy very faulty."
+  },
+  {
+   "id": "p5",
+   "label": "The diet prefers Rokycana's confession",
+   "ref": "Document XXVII, verdict on the sacrament",
+   "lines": [
+    5579,
+    5910
+   ],
+   "anchor": {
+    "line": 5618,
+    "words": "novanými stranami  vedle  na  ně  svolení"
+   },
+   "speaker": "The Bohemian land diet",
+   "questions": [
+    "C6.S3",
+    "C7.S2",
+    "C6.S5"
+   ],
+   "establishes": "The diet judges Rokycana's and Příbram's confession safer and surer than Nicholas's, and bars preaching to the people subtle or offensive comparisons about the sacrament.",
+   "limit": "A political assembly's ruling for one side; the Taborites contested it in a reply not reprinted here."
+  },
+  {
+   "id": "p6",
+   "label": "The diet on sacraments, purgatory, saints, fasts and vestments",
+   "ref": "Document XXVII, other disputed points",
+   "lines": [
+    5911,
+    6088
+   ],
+   "anchor": {
+    "line": 5913,
+    "words": "Sedmera  sváiost,  totiž  křest"
+   },
+   "speaker": "The Bohemian land diet",
+   "questions": [
+    "C3.S5",
+    "C13.S5",
+    "C7.S7",
+    "C7.S5",
+    "C7.S4"
+   ],
+   "establishes": "The diet upholds seven sacraments, prayer for souls in purgatory, asking saints' help, Church fasts, contrition with confession and satisfaction, and vestments, often citing Wyclif against the Taborites.",
+   "limit": "A verdict, so it states what was approved. Its use of Wyclif and Hus is argument aimed at opponents."
+  },
+  {
+   "id": "p7",
+   "label": "Rokycana on how heresy should be met",
+   "ref": "Document XXIX, opening chapter",
+   "lines": [
+    6096,
+    6212
+   ],
+   "anchor": {
+    "line": 6112,
+    "words": "Tamen  non  est  parcendum  heresi"
+   },
+   "speaker": "Jan of Rokycany (Latin), quoting scripture and church writers",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Heresy may serve God's purpose but must not be spared; he cites Deuteronomy's death penalty, then Bernard: catch heretics by argument, not arms, and avoid the obstinate.",
+   "limit": "An introduction to a polemic, mixing severe and milder authorities. It does not report any punishment carried out."
+  },
+  {
+   "id": "p8",
+   "label": "Whether Christ in the sacrament is to be adored",
+   "ref": "Document XXIII, fifth and sixth differences",
+   "lines": [
+    3194,
+    3262
+   ],
+   "anchor": {
+    "line": 3195,
+    "words": "křesťané  pánu  Ježíšovi  nejsou  povinni"
+   },
+   "speaker": "Rokycana's paper, with Brother Lukáš's answers added",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Rokycana calls it error to deny Christ divine worship in the sacrament, since he is one person. The answer says the bread was given to eat, not to adore.",
+   "limit": "Rokycana's words come through a Brethren writer of 1524; the reply under 'the law' is Lukáš's, not the Taborites'."
+  }
+ ]
+}

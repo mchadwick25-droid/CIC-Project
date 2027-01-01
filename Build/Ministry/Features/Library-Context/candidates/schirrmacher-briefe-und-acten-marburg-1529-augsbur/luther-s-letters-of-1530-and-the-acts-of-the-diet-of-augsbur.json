@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "work_key": "schirrmacher-briefe-und-acten-marburg-1529-augsbur/luther-s-letters-of-1530-and-the-acts-of-the-diet-of-augsbur",
+ "file": "schirrmacher_briefe-und-acten-marburg-1529-augsburg-1530-lat-deu_1876.txt",
+ "title": "Letters of 1530 and records of the Diet of Augsburg, from Aurifaber's manuscript",
+ "row_ids": [
+  "schirrmacher_briefe-und-acten-marburg-1529-augsburg-1530-lat-deu_1876--luther-s-letters-of-1530-and-the-acts-of-the-diet-of-augsburg-from-aurifaber-s-manuscript-schirrmacher"
+ ],
+ "work_lines": [
+  2221,
+  20382
+ ],
+ "in_brief": "A large collection of letters, statements and day-by-day accounts, in Latin and German, about the Diet of Augsburg in 1530. It includes many letters of Luther, some given only by heading. Johann Aurifaber's manuscript preserves it, and Schirrmacher printed it in 1876. The voices are many, and the scan of the German is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The collection mixes letters, official statements and narrative accounts under the heading of Luther's letters of 1530 and the acts of the Diet of Augsburg on religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2231,
+     "words": "CELEBRATA  IN  CAUSA"
+    },
+    {
+     "line": 2229,
+     "words": "ACTA  COMITIORVM  AVGVSTANORVM"
+    },
+    {
+     "line": 4963,
+     "words": "Sed  principes,  deliberatione  habita"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It is not all Luther's writing. It includes, for example, Justus Jonas's letter to him and Eck's judgement on the Augsburg Confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19228,
+     "words": "B.    Justi    Jonae    ad    doctorein    Martinum"
+    },
+    {
+     "line": 11140,
+     "words": "doetoris  Eccii   de  Augustana  confessione"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Schirrmacher concludes that the run of Diet records forms one unified work that is not by Aurifaber, though Aurifaber may have added some documents.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 657,
+     "words": "bag  äurifaber  auö  feinem  reid^en"
+    },
+    {
+     "line": 659,
+     "words": "fd^altet  l^at;  im  ®angen  aber  liegt"
+    },
+    {
+     "line": 661,
+     "words": "bon  äurifaBer  flammt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The editor cannot say which Protestant leader began the collection. He considers Justus Jonas, but notes an objection.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 897,
+     "words": "biefer  ©ammlung  gelegt  ^t"
+    },
+    {
+     "line": 898,
+     "words": "an  3.  3ona§  ju  benfen"
+    },
+    {
+     "line": 904,
+     "words": "(Sin  Sebenfen  bagegen  liegt  frcilid^"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Aurifaber sent Duke Johann Albrecht of Mecklenburg a written volume of Luther's letters and dealings of 1529 and 1530, in a letter dated Erfurt, 1574.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "gefd^rieBencn  Tomum,  bon  ßutl^eri  Briefen"
+    },
+    {
+     "line": 299,
+     "words": "ju   Erfforth    am    freittage"
+    },
+    {
+     "line": 307,
+     "words": "Joannes  Aurifaber"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The editor faults Aurifaber for passing the copy on unchecked: headings are missing, some pieces are copied twice, and some later documents stand as belonging to 1530.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "gegeben  ol^ne  bie  ©d^rift"
+    },
+    {
+     "line": 345,
+     "words": "flnb  hop\\^U  anfgenomnten"
+    },
+    {
+     "line": 349,
+     "words": "äutifaBet  fie  fo  mt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Friedrich Wilhelm Schirrmacher printed it at Gotha in 1876, noting in footnotes where other printings, such as Coelestin's, read differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Gotha: Friedrich Andreas Perthes"
+    },
+    {
+     "line": 11175,
+     "words": "(Sötcpin  II,  36"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The documents move between Latin and German, sometimes on the same page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9356,
+     "words": "35en  erften  tag  Augusti"
+    },
+    {
+     "line": 9370,
+     "words": "Cum  uero  epilogus  confutationis  esset"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Schirrmacher holds that these records were the chief source for Coelestin's history of the Diet, printed in 1577.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 668,
+     "words": "$au))tqueUe  gu  Söleftinß  Historia"
+    },
+    {
+     "line": 669,
+     "words": "comitiomm  anno  1530  Augnstae  celebratorum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The narrative is told from the Protestant side: it calls the Catholic reply \"the papists'\" refutation of the protesting estates' confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9350,
+     "words": "papisten  confatation  auf  der  protestirenden"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The narrative says the Emperor's opening proposal named two chief points, lasting help against the Turk and unity in faith, and that the princes judged religion should come first.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4946,
+     "words": "3)tefe  jtoene  furneme  puntt"
+    },
+    {
+     "line": 4963,
+     "words": "Sed  principes,  deliberatione  habita"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The pieces belong mostly to 1530, from letters dated in January to one dated in early December. Some later documents are wrongly placed in that year.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2229,
+     "words": "ACTA  COMITIORVM  AVGVSTANORVM"
+    },
+    {
+     "line": 2255,
+     "words": "Wittenbergae,  2^  die  Jannarii"
+    },
+    {
+     "line": 20252,
+     "words": "Vigilia  S.  Nicolai  (Decemb."
+    },
+    {
+     "line": 348,
+     "words": "f^)äteten  Saluten"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "Aurifaber offered the manuscript to the Duke of Mecklenburg. The letters inside have their own recipients, so no one audience covers the whole.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "^ab  id^  bor  bier  tood^cn"
+    },
+    {
+     "line": 2234,
+     "words": "Domino  Michaeli  Stieffei"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The German passages in this scan are badly garbled. Check wording against the page image before quoting, the Latin too.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9356,
+     "words": "35en  erften  tag  Augusti"
+    },
+    {
+     "line": 9364,
+     "words": "6^  ipat  aber  jum  erften"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Many of Luther's letters appear only as a heading. A footnote then gives the date, a reference to de Wette's edition and different readings, not the letter itself.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2234,
+     "words": "Domino  Michaeli  Stieffei"
+    },
+    {
+     "line": 2236,
+     "words": "Domino  Nicoiao  Hausman,  episcopo  ecclesiae  Cigneae"
+    },
+    {
+     "line": 2260,
+     "words": "3.  Januarii,  o^nno  1530."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Schirrmacher argues that the historian Sleidan copied several of the Latin reports from these records, and not the other way round.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 819,
+     "words": "ttma  SlurifaBer,  ober  ein  anberer"
+    },
+    {
+     "line": 822,
+     "words": "einfad^  bon  ©leiban  aBgefd^ricBen  tourben"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's foreword, lines 160-1070, and the headings of the collection; places are given letter by letter, not for the whole"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Catholic refutation is cut down and read out",
+   "ref": "1 and 3 August",
+   "lines": [
+    9350,
+    9482
+   ],
+   "anchor": {
+    "line": 9364,
+    "words": "6^  ipat  aber  jum  erften"
+   },
+   "speaker": "A Protestant-side narrative, partly German, partly Latin",
+   "questions": [
+    "C4.S1",
+    "C7.S2",
+    "C6.S7"
+   ],
+   "establishes": "The Emperor cut a long first refutation down sharply; the version read rejected teachings such as faith alone and communion in both kinds, and copies were offered only on conditions.",
+   "limit": "A Protestant account of the other side's document, not its text. The German is badly scanned."
+  },
+  {
+   "id": "p2",
+   "label": "Eck weighs the Augsburg Confession article by article",
+   "ref": "Judicium of Doctor Eck",
+   "lines": [
+    11140,
+    11448
+   ],
+   "anchor": {
+    "line": 11159,
+    "words": "Articulus  4.  concordat  cum  ecclesia"
+   },
+   "speaker": "John Eck, to the archbishop of Mainz and Duke George of Saxony",
+   "questions": [
+    "C4.S1",
+    "C7.S2"
+   ],
+   "establishes": "Eck marks where he finds agreement and disagreement, for example agreeing that our own strength cannot justify but rejecting justification by faith with merits denied.",
+   "limit": "One opposing theologian's judgement, with his own proposals for agreement. Schirrmacher prints it from the manuscript and notes where Coelestin's printing reads differently."
+  },
+  {
+   "id": "p3",
+   "label": "Luther: the Emperor as judge, as at Worms",
+   "ref": "Luther to Melanchthon, 19 July",
+   "lines": [
+    7627,
+    7664
+   ],
+   "anchor": {
+    "line": 7630,
+    "words": "Yides  autem  can"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Luther says their cause is heading where his did at Worms, under the Emperor's judgement, and that so far he sees only threats from the opponents.",
+   "limit": "A private letter of encouragement, written away from the Diet and reacting to news. The Latin scan has errors."
+  },
+  {
+   "id": "p4",
+   "label": "Luther: give God and Caesar each their own",
+   "ref": "Luther to Melanchthon, 5 August",
+   "lines": [
+    10287,
+    10316
+   ],
+   "anchor": {
+    "line": 10291,
+    "words": "uos  nihil  m&"
+   },
+   "speaker": "Martin Luther",
+   "questions": [
+    "C6.S7",
+    "C9.S4"
+   ],
+   "establishes": "Luther advises answering that they will give God and Caesar what is theirs, and asking the other side to show that its demands belong to either.",
+   "limit": "One man's counsel on questions sent to him; the editor's note links them to Queen Mary. It does not show what the Protestants then answered."
+  },
+  {
+   "id": "p5",
+   "label": "Preaching is stopped at Augsburg",
+   "ref": "Jonas to Luther, June",
+   "lines": [
+    19228,
+    19320
+   ],
+   "anchor": {
+    "line": 19232,
+    "words": "Suspendit  hie  Caesar"
+   },
+   "speaker": "Justus Jonas",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Jonas reports the Emperor banned preaching by all parties until a hearing, that they chose to obey, and that only bare Gospel and Pauline texts are read on Sundays.",
+   "limit": "A participant's fresh report, written before the hearing it expects; the scan has errors."
+  },
+  {
+   "id": "p6",
+   "label": "Protestants ask for a council; the Emperor replies",
+   "ref": "September exchange",
+   "lines": [
+    14071,
+    14116
+   ],
+   "anchor": {
+    "line": 14075,
+    "words": "nullam  se  nouam  sectam"
+   },
+   "speaker": "The Protestant estates, then the Emperor through Truchsess",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "The Protestants deny founding a new sect and ask for a free council in Germany; the Emperor answers that they differ greatly from the church and the minority should yield.",
+   "limit": "A Protestant-side summary of both speeches, not the official texts."
+  },
+  {
+   "id": "p7",
+   "label": "Saxony on Anabaptists, and the refused Apology",
+   "ref": "22 September",
+   "lines": [
+    16841,
+    16921
+   ],
+   "anchor": {
+    "line": 16912,
+    "words": "In  anabaptistas  etiam  uindicasse"
+   },
+   "speaker": "Chancellor Pontanus for Saxony and its allies, as reported",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "King Ferdinand makes the Emperor draw back from their Apology; they say they forced no one into their doctrine, yet had punished Anabaptists so the sect could not take root in their lands.",
+   "limit": "A party's own defence before the Emperor, not a record of particular punishments."
+  },
+  {
+   "id": "p8",
+   "label": "Comfort for a friend tempted by sadness",
+   "ref": "Consolation, 1530",
+   "lines": [
+    20219,
+    20364
+   ],
+   "anchor": {
+    "line": 20223,
+    "words": "Melior  est  spiritus  tristitiae"
+   },
+   "speaker": "Luther as reported, with a questioner marked H. W.",
+   "questions": [
+    "C14.S8",
+    "C4.S4",
+    "C13.S1"
+   ],
+   "establishes": "The advice: sadness of spirit is better than worldly carelessness; Satan accuses the conscience; one should flee from one's own sin to Christ's righteousness and not face it alone.",
+   "limit": "Reported talk, not a treatise, and no substitute for care today. It includes a wild remark about hanging himself. The editor says only the heading is in Aurifaber's hand."
+  }
+ ]
+}

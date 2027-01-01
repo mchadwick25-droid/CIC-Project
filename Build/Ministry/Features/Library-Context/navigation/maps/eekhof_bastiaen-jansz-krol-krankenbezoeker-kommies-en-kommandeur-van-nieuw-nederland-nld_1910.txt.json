@@ -1,0 +1,9 @@
+{"file":"eekhof_bastiaen-jansz-krol-krankenbezoeker-kommies-en-kommandeur-van-nieuw-nederland-nld_1910.txt","sha256":"11f315c17a69c0844f7e9bebcd4d19425a4ab3a7d96a0ff4b1398388022bd4c1","extractor":"1.0","language":["nld"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":38195,"covered":0.674,"families":{"chapter":{"n":5,"missing":0,"resets":0,"quality":1.0,"clean":0.8,"median_words":3875,"ok":true}},"contents_lines":[[191,223],[200,218],[716,983],[814,980],[875,984],[1085,1095],[1097,1127],[1172,1441],[1333,1339],[1333,1419],[1484,1734],[1832,1944],[1994,2032],[2390,2758],[2645,2653],[3203,4866],[3537,3557],[3889,3964],[4075,4162],[4331,4667]]},"sections":[
+["contents",1,"INHOUD.",194,229,75,1,"dcecfe0b858e"],
+["chapter1",1,"HOOFDSTUK I. / Inleiding.",232,530,2828,0,"81c50d384229"],
+["chapter2",1,"HOOFDSTUK II.",533,1446,7553,0,"83ef1dfaba2e"],
+["chapter3",1,"HOOFDSTUK lïl. / Bastiaen Jansz. Krol als Krankenbezoeker.",1449,1953,4540,2,"9aa8ee4d6d0f"],
+["chapter4",1,"HOOFDSTUK IV. / Bastiaen Jansz. Krol als Kommies van het Fort Oranje.",1956,2302,3211,0,"9907686c2c72"],
+["chapter5",1,"HOOFDSTUK V.",2305,3227,7606,0,"961f25472061"],
+["appendix",1,"BIJLAGEN",3230,5963,11640,5,"f8442e74437e"]
+]}

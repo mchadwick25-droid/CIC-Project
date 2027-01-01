@@ -1,0 +1,14 @@
+{"file":"hodder_life-and-work-of-seventh-earl-of-shaftesbury-v1_1887.txt","sha256":"1f3f5356fba76e8e9e70e1d16b125fec28d2964c0e7b8d01300a34977f7cc169","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",1,1,1898]],"evidence":{"words":196700,"covered":0.93,"families":{"chapter":{"n":10,"missing":1,"resets":0,"quality":1.0,"clean":0.9,"median_words":13478,"ok":true}},"contents_lines":[[371,622]]},"sections":[
+["preface",1,"PREFACE.",103,365,1963,1,"e086b2ced0cf"],
+["contents",1,"CONTENTS",368,1895,11749,1,"79e56eddcfe5"],
+["chapter2",1,"CHAPTER II. / CHILDHOOD AND EARLY YEARS.",1898,4180,18424,0,"5328abc785a3"],
+["chapter3",1,"CHAPTER III.",4183,7773,25600,0,"89d6f5ad3bb0"],
+["chapter4",1,"CHAPTER IV. / ITALY — 1833.",7776,8795,8803,0,"4c4f347d4c9e"],
+["chapter5",1,"CHAPTER V.",8798,10297,12046,0,"0bc0d7cfb755"],
+["chapter6",1,"CHAPTER VI. / 1S38— 1839.",10300,11401,9459,0,"9887425371c5"],
+["chapter7",1,"CHAPTER VII. / SCOTLAND — 1839.",11404,12743,11912,0,"b780364793d7"],
+["chapter8",1,"CHAPTER VIII.",12746,14323,13478,0,"5995e60df187"],
+["chapter9",1,"CHAPTER IXC",14326,16899,22479,2,"a896ea9d41f1"],
+["chapter10",1,"CHAPTER X.",16902,19359,20150,0,"17e0106262fe"],
+["chapter11",1,"CHAPTER XI.",19362,25288,40563,0,"e9cc7f8a87f6"]
+]}

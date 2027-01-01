@@ -1,0 +1,365 @@
+{
+ "schema_version": 1,
+ "work_key": "assam-mission-papers-and-discussions-of-the-jubile/the-assam-mission-of-the-american-baptist-missionary-union-p",
+ "file": "assam-mission_papers-and-discussions-of-the-jubilee-conference-1886_1887.txt",
+ "title": "Papers and Discussions of the Assam Mission's Jubilee Conference, 1886",
+ "row_ids": [
+  "assam-mission_papers-and-discussions-of-the-jubilee-conference-1886_1887--the-assam-mission-of-the-american-baptist-missionary-union"
+ ],
+ "work_lines": [
+  150,
+  16423
+ ],
+ "in_brief": "The 1887 record of an American Baptist mission conference held at Nowgong, Assam, in December 1886: minutes, historical sketches of fields, papers on method and short reports of discussion, by many missionaries. The \"native brethren\" held a separate conference, joined with this one when practicable.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume is by many hands: named missionaries' papers and historical sketches, with discussions reporting speakers one by one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5253,
+     "words": "By  Rev.  S.  W.  Rivenbueg."
+    },
+    {
+     "line": 8655,
+     "words": "Mr.  Clark  said"
+    },
+    {
+     "line": 10837,
+     "words": "By  Rev.  E.  W.  Clark."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The conference met at Nowgong from December 18 to 29, 1886, and the volume was printed in 1887.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "DECEMBER  18-2  9,  188  6."
+    },
+    {
+     "line": 175,
+     "words": "PRINTED    r.Y    J.    W.    THOMAS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The conference was held at Nowgong in Assam; the book was printed at Calcutta.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "HELD  IN  NOWGONG."
+    },
+    {
+     "line": 172,
+     "words": "CALCUTTA : PRINTED    r.Y"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface says the conference marked the end of the mission's fiftieth year, and that the whole mission had not gathered since 1854.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "The  workers  of  the  Assam  Mission  have  always  been  so  far"
+    },
+    {
+     "line": 186,
+     "words": "fiftieth  year  of  our  Assam  Mission  work"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The workers published the papers and brief discussions to preserve the history and to acquaint others with the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "benefited,  and  conceived  it  desirable"
+    },
+    {
+     "line": 192,
+     "words": "the  papers  presented,  together  with  a  brief"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a conference record: minutes, historical sketches of mission fields, papers on methods, and summaries of discussion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 373,
+     "words": "MINUTES  OF  THE  JUBILEE  CONFERENCE"
+    },
+    {
+     "line": 5252,
+     "words": "HISTORICAL  SKETCH  OF  THE  AO  NAGA  MISSION."
+    },
+    {
+     "line": 5885,
+     "words": "METHODS  OF  MISSION  WOEK."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The publisher and main voices are the American Baptist Missionary Union's Assam Mission; missionaries of two other societies also attended and spoke.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "PUBLISHED  BY  THE   ASSAM  MISSION"
+    },
+    {
+     "line": 357,
+     "words": "Other  Societies."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "This is an English record. Its preface says the \"native brethren\", all familiar with Assamese, held a separate conference at the same time, joined with this one when practicable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 195,
+     "words": "As  there  was  no  common  language"
+    },
+    {
+     "line": 197,
+     "words": "all  being  familiar  with  the  Assamese"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "A committee of Phillips, Burdette and Rivenburg was appointed to arrange, prepare and print the conference matter, in 500 copies. The discussions are printed only as a brief.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 606,
+     "words": "to  arrange,  prepare  and  print"
+    },
+    {
+     "line": 607,
+     "words": "for  500  copies"
+    },
+    {
+     "line": 192,
+     "words": "together  with  a  brief"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held copy is the 1887 Calcutta printing published by the Assam Mission, with a preface and errata list.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "PUBLISHED  BY  THE   ASSAM  MISSION"
+    },
+    {
+     "line": 203,
+     "words": "ERRATA. Page      4,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "At least one paper warns of its own sources: Clark says he prepared his while travelling to India, trusting memory without reference works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10842,
+     "words": "Preparing  this  en  route  to  India"
+    },
+    {
+     "line": 10843,
+     "words": "I  am  obliged  to  trust  entirely  to  memory"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan has misread letters and figures, such as a year printed as 3872 in the Ao Naga sketch; verify dates and names.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5283,
+     "words": "The  6th  of  April  3872"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The book's own errata list changes sense and dates: on page 141, in Rivenburg's paper on tithes, \"demands\" should read \"demons\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 226,
+     "words": ",,    32,     ,,   demands"
+    },
+    {
+     "line": 7761,
+     "words": "The  people  can  afford  to  worship  demands"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The beginnings of the Ao Naga mission",
+   "ref": "Historical Sketch of the Ao Naga Mission",
+   "lines": [
+    5252,
+    5425
+   ],
+   "anchor": {
+    "line": 5272,
+    "words": "induced  an  Assamese  Christian,  named  Godhula"
+   },
+   "speaker": "Rev. S. W. Rivenburg",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "How a mission history tells the Ao beginnings: a man baptized in 1851 and later killed, the Assamese Christian Godhula's visits from 1871, baptisms from 1872, Clark's move to the hills, later schools and setbacks.",
+   "limit": "A missionary's sketch, partly in quotation marks without naming its source, read at a mission jubilee; Ao Christians appear only through it."
+  },
+  {
+   "id": "p2",
+   "label": "The conference withdraws fellowship from a minister",
+   "ref": "Minutes, December 24",
+   "lines": [
+    502,
+    540
+   ],
+   "anchor": {
+    "line": 530,
+    "words": "Rev.  Godhula  R.  Brown,  our  fellowship"
+   },
+   "speaker": "The conference minutes",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "A case of discipline: the conference withdrew ministerial fellowship from Godhula R. Brown and recommended that the Sibsagar church rescind his ordination, withdraw Christian fellowship and try to restore him.",
+   "limit": "The minutes give only the outcome and brief grounds; Brown's reply is mentioned but not reported.",
+   "read_with": "The Ao Naga sketch (p1), which tells of Godhula's earlier work and his leaving it."
+  },
+  {
+   "id": "p3",
+   "label": "A native ministry and how to supply it",
+   "ref": "Paper by P. H. Moore, with discussion",
+   "lines": [
+    8362,
+    8751
+   ],
+   "anchor": {
+    "line": 8370,
+    "words": "Introduction. — The  merchant"
+   },
+   "speaker": "Rev. P. H. Moore, then speakers in discussion",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "What Moore meant by a native ministry, including deaconesses or Bible women, and the disagreement over whether and how to train preachers.",
+   "limit": "The recorded speakers are all missionaries, discussing Assamese and other converts; their views differ and include harsh judgements on the Assamese."
+  },
+  {
+   "id": "p4",
+   "label": "Tithes and support of ministers",
+   "ref": "Paper by S. W. Rivenburg, with discussion",
+   "lines": [
+    7341,
+    7858
+   ],
+   "anchor": {
+    "line": 7341,
+    "words": "TITHES. Paper  by  Eev."
+   },
+   "speaker": "Rev. S. W. Rivenburg, then speakers in discussion",
+   "questions": [
+    "C10.S2",
+    "C10.S6"
+   ],
+   "establishes": "Rivenburg argues that Christians owe at least a tenth and that baptism be refused without that promise. In discussion most prefer teaching generous giving to a fixed rule, and Jones reports Khasi giving.",
+   "limit": "Missionaries' views in 1886; the figures on giving are a speaker's own report."
+  },
+  {
+   "id": "p5",
+   "label": "Work among Assamese women",
+   "ref": "Paper by Miss Orrell Keeler",
+   "lines": [
+    9455,
+    9756
+   ],
+   "anchor": {
+    "line": 9459,
+    "words": "From  the  time  woman  plucked  the  apple"
+   },
+   "speaker": "Miss Orrell Keeler",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A woman missionary's account of girls' schools, zenana visits, two women who responded to the teaching, and the shortage of Bible women.",
+   "limit": "Written by a missionary about Assamese women, with a low view of other religions; the women's words come through her. A closing note, not hers, records her death the following May."
+  },
+  {
+   "id": "p6",
+   "label": "Peoples still without the gospel",
+   "ref": "Paper by E. W. Clark",
+   "lines": [
+    10836,
+    11180
+   ],
+   "anchor": {
+    "line": 10849,
+    "words": "I  note  first  a  large  body  of  Cacharis"
+   },
+   "speaker": "Rev. E. W. Clark",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "Clark surveys peoples around Assam and urges American Baptists to extend the mission to them as a duty to Christ.",
+   "limit": "An advocate's appeal from memory; its descriptions of peoples are a missionary's judgements of the time, some of them demeaning."
+  }
+ ]
+}

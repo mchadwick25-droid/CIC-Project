@@ -1,0 +1,287 @@
+{
+ "schema_version": 1,
+ "work_key": "anf08-twelve-patriarchs-clementina-apocrypha-edess/fragments-of-pantaenus",
+ "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+ "title": "Fragments of Pantaenus of Alexandria",
+ "row_ids": [
+  "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-pantaenus"
+ ],
+ "work_lines": [
+  72868,
+  72953
+ ],
+ "in_brief": "Two short fragments linked with Pantaenus, the Alexandrian teacher of Clement. One gives his remark on how prophecy uses tenses. The other reports an answer about how God knows the world, which this English gives to his followers. Both reach us through other writers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "transmission",
+   "statement": "The first fragment comes from the Extracts from the Prophets; the second from Maximus's notes on Gregory the Divine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72906,
+     "words": "written probably by Theodotus, and"
+    },
+    {
+     "line": 72921,
+     "words": "In the Scholia"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "In the first fragment only the remark on tenses is credited to Pantaenus. The readings of the psalm before it are views the collector reports from others, Hermogenes among them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72917,
+     "words": "But our Pantænus said:"
+    },
+    {
+     "line": 72910,
+     "words": "affirm that the reference is to the Lord’s body"
+    },
+    {
+     "line": 72915,
+     "words": "Hermogenes, for instance"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Pratten's English gives the second fragment's reply to \"the followers of Pantaenus\". Gale, quoted in Routh, translates the same Greek as Pantaenus himself.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72926,
+     "words": "followers of Pantænus"
+    },
+    {
+     "line": 72937,
+     "words": "they replied:"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 21613,
+     "words": "magister Stromatei (verte, et Pantzenus"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 21616,
+     "words": "magni Stromatei, Gale"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "One piece is a note on how Scripture speaks; the other is an answer to a philosophical question about how God knows what exists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72918,
+     "words": "The language employed by prophecy"
+    },
+    {
+     "line": 72932,
+     "words": "in what way the Christians supposed God"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The reported answer was given to people who prided themselves on learning from outside the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72931,
+     "words": "some who prided themselves on the outside learning"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "ANF's translator says Pantaenus died about 212, and Jerome has him teaching under Severus and Caracalla. The 1890 Eusebius translator calls Jerome's dates mistaken and says his birth and death are unknown.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 70000,
+     "words": "till his death, which took place about the year 212"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40220,
+     "words": "taught in the reigns of the emperor Severus"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28500,
+     "words": "Of his birth and death we know nothing"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28510,
+     "words": "during the reigns of Septimius Severus and Caracalla, is erroneous"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Eusebius's translator of 1890 says Pantaenus was first a Stoic philosopher and was Clement's teacher; Eusebius says he became head of the Alexandrian school.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28494,
+     "words": "Pantænus was originally a"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28490,
+     "words": "the fact that he was the teacher of"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28638,
+     "words": "Pantænus finally became the head of the school at Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Eusebius says Pantaenus is said to have gone to India and found Matthew's Gospel in Hebrew there; Jerome says Demetrius sent him. Eusebius reports it as hearsay.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28621,
+     "words": "is said to have gone to India"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40214,
+     "words": "he was sent to India by Demetrius bishop of Alexandria"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The footnotes give the Greek behind phrases in both fragments, which suggests the English rests on Greek texts.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 72910,
+     "words": "affirm that the reference is"
+    },
+    {
+     "line": 72931,
+     "words": "who prided themselves on"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "B. P. Pratten's English translation from the Edinburgh series, reprinted in the Ante-Nicene Fathers. The American editor says the introductions and their bracketed dates are his own, except the translator's opening notice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69936,
+     "words": "collaborator, the Rev. B. P. Pratten"
+    },
+    {
+     "line": 73682,
+     "words": "be worth while to"
+    },
+    {
+     "line": 73691,
+     "words": "All the introductions in these"
+    },
+    {
+     "line": 73692,
+     "words": "save the prefatory paragraphs of the translator"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Jerome says many of his commentaries were extant. The 1890 Eusebius translator says no traces of his works remain, unless some brief reminiscences of his teaching come from them.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40218,
+     "words": "Many of his commentaries on Holy"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 28533,
+     "words": "No traces of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "headnote and both fragments, lines 72868-72953; Eusebius HE v. 10 (npnf201 lines 28485-28670)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Tenses in prophecy",
+   "ref": "Fragment I",
+   "lines": [
+    72905,
+    72920
+   ],
+   "anchor": {
+    "line": 72917,
+    "words": "But our Pantænus said:"
+   },
+   "speaker": "An unnamed collector, quoting Pantaenus",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Pantaenus is reported as saying that prophetic language is for the most part indefinite, using the present for the future and for the past.",
+   "limit": "One remark on grammar, preserved inside a comment on Psalm 19. The other readings there are not his. The American editor calls the collection corrupt or forged, but allows that he may have said this."
+  },
+  {
+   "id": "p2",
+   "label": "How God knows the world",
+   "ref": "Fragment II",
+   "lines": [
+    72921,
+    72953
+   ],
+   "anchor": {
+    "line": 72937,
+    "words": "they replied:"
+   },
+   "speaker": "Followers of Pantaenus in this English, as reported by Maximus",
+   "questions": [],
+   "establishes": "In this English, his followers answered that God knows existing things as products of his own will, not by the senses or the understanding.",
+   "limit": "A later writer's report of an answer. Pratten gives it to the followers; Gale, in Routh, to Pantaenus himself."
+  }
+ ]
+}

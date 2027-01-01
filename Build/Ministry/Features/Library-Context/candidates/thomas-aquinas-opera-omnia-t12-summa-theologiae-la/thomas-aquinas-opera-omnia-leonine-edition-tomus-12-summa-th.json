@@ -1,0 +1,496 @@
+{
+ "schema_version": 1,
+ "work_key": "thomas-aquinas-opera-omnia-t12-summa-theologiae-la/thomas-aquinas-opera-omnia-leonine-edition-tomus-12-summa-th",
+ "file": "thomas-aquinas_opera-omnia-t12-summa-theologiae-lat_leonine1906.txt",
+ "title": "Thomas Aquinas, Summa theologiae, Third Part, questions 60 to 90, with the Supplement (Leonine edition, volume 12, Latin)",
+ "row_ids": [
+  "thomas-aquinas_opera-omnia-t12-summa-theologiae-lat_leonine1906--thomas-aquinas-opera-omnia-leonine-edition-tomus-12-summa-theolo"
+ ],
+ "work_lines": [
+  11,
+  154473
+ ],
+ "in_brief": "Thomas Aquinas's Latin questions on the sacraments, broken off in the Third Part, followed by a Supplement that a compiler drew from his commentary on the Sentences. Printed in Rome in 1906 with Cajetan's commentary, a different voice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives questions 60 to 90 of the Third Part, where the sacraments are treated, as Thomas Aquinas's, with Cajetan's commentaries and a Supplement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "THOMAE AQUINATIS ORDINIS PRAEDICATORUM"
+    },
+    {
+     "line": 57,
+     "words": "A QUAESTIONE LX AD QUAESTIONEM XC"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t11-summa-theologiae-lat_leonine1903.txt",
+     "line": 7209,
+     "words": "secundo, de sacramentis eius"
+    },
+    {
+     "line": 67,
+     "words": "ET SUPPLEMENTO EIUSDEM TERTIAE PARTIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor says the Supplement covers what Thomas, overtaken by death, could not treat; a compiler took it from Thomas's commentary on the fourth book of the Sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72740,
+     "words": "materiae, quas S. Thomas morte prae"
+    },
+    {
+     "line": 72823,
+     "words": "Pars Commentarii in Supple"
+    },
+    {
+     "line": 72871,
+     "words": "Compilator enim non sola transcriptione"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The compiler is disputed. Some witnesses name Peter of Auvergne, one note names Guillaume Sudre, another Henry of Gorcum for a Cologne version. The editor rejects Peter.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 72869,
+     "words": "Petri de Alvernia protulit"
+    },
+    {
+     "line": 75700,
+     "words": "nomen Petri de Alvernia Supplemento iam non societur"
+    },
+    {
+     "line": 75708,
+     "words": "frater Guillelmus Sudre"
+    },
+    {
+     "line": 75786,
+     "words": "M. h. de Gorikem bone"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The editor, in the preface to the volume before this one, calls the Third Part a work born as its century, the thirteenth, was waning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t11-summa-theologiae-lat_leonine1903.txt",
+     "line": 110,
+     "words": "ubi agitur de opere labente saeculo nato"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t11-summa-theologiae-lat_leonine1903.txt",
+     "line": 115,
+     "words": "saeculo xiii adscribendus sit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor says the Supplement was copied from a manuscript of the Sentences commentary about the middle of the fourteenth century. A fourteenth-century note he prints says the work was completed in 1350.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72747,
+     "words": "culo XIV. ex aliquo codice Commentarii"
+    },
+    {
+     "line": 75712,
+     "words": "anno dom. mill. ccclo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The Supplement is not Thomas's finished Summa. The editor says its compiler rearranged commentary material, added some of his own, worked carelessly, and sometimes created a new opinion in his haste.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72873,
+     "words": "dam ex proprio ingenio contribuit"
+    },
+    {
+     "line": 75738,
+     "words": "Tam neghgenter et praecipitanter"
+    },
+    {
+     "line": 75667,
+     "words": "rapidus Compilatoris cala"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Articles open with arguments to be answered, then a contrary text, a reply (\"Respondeo\") and answers. The opening arguments are not the writer's view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18649,
+     "words": "D SECUNDUM sic PROCEDiTUR. Videtur quod sine baptismo"
+    },
+    {
+     "line": 18686,
+     "words": "Respondeo dicendum quod sacramentum bapti"
+    },
+    {
+     "line": 18724,
+     "words": "Ad primum ergo dicendum quod, sicut dicitur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Summa's opening prologue, printed in Tomus 4, says it sets out Christian teaching in a way suited to instructing beginners.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 867,
+     "words": "propositum nostrae intentionis"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 869,
+     "words": "congruit ad eruditionem incipientium"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The same prologue says beginners were hindered by useless questions, by material taught out of proper order, and by repetition that bred weariness and confusion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 873,
+     "words": "vitios , in his quae a diversis conscripta sunt"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 883,
+     "words": "secundum ordinem disciplinae"
+    },
+    {
+     "file": "thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+     "line": 887,
+     "words": "fastidium et confusionem generabat"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer argues as a church theologian who judges rival views; he calls the view that bread's substance remains after consecration heretical.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31234,
+     "words": "Unde haec positio"
+    },
+    {
+     "line": 31234,
+     "words": "vitanda est tanquam hae"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is in Latin, and so are the editor's prefaces and Cajetan's commentary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18676,
+     "words": "Sed contra est quod Augustinus dicit, super"
+    },
+    {
+     "line": 72746,
+     "words": "Supplementum scilicet cum medio sae"
+    },
+    {
+     "line": 18784,
+     "words": "ad salutem puerorum sufftcere videtur baptismus in voto"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Tomus 12 of the Leonine Opera omnia, printed in Rome in 1906 by the Propaganda Fide press, checked against Vatican manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "TOMUS DUODECIMUS"
+    },
+    {
+     "line": 59,
+     "words": "AD CODICES MANUSCRIPTOS VATICANOS EXACTA"
+    },
+    {
+     "line": 76,
+     "words": "DE PROPAGANDA FIDE MCMVI"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "For the Supplement the editor relied on a Brescia manuscript as virtually his only authority for the edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72812,
+     "words": "Sic liber Bri"
+    },
+    {
+     "line": 72813,
+     "words": "xiensis nobis quasi unicus edendi auctor fuit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor holds that the whole manuscript tradition of the Third Part began from a single copy of Thomas's own text, with errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "tota traditio autographi ab una eius transcriptione"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The volume also prints Cajetan's commentary and his own questions on the sacraments. These are a later commentator's voice, not Thomas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64793,
+     "words": "QUAESTIONES DE SACRAMENTIS"
+    },
+    {
+     "line": 64787,
+     "words": "THOMAE DE VIO CAIETANI ORDINIS PRAEDICATORUM"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan output; two printed columns are sometimes mixed together. Check wording and the order of lines against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Extracted unaltered: the item's own djvu.txt"
+    },
+    {
+     "line": 103841,
+     "words": "significari aliqua eminentia gradus , quia mulier statum h Quidam autem dicunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and prefaces, lines 40-500 and 72732-72920"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Can anyone be saved without baptism?",
+   "ref": "III q.68 a.2",
+   "lines": [
+    18620,
+    18771
+   ],
+   "anchor": {
+    "line": 18715,
+    "words": "sine baptismo actuali salutem consequi"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Someone who desires baptism but dies first can be saved, though not passing at once to eternal life; contempt of the sacrament excludes.",
+   "limit": "One theologian's teaching. It speaks of people who desire baptism, such as catechumens, and of those who refuse it; infants are treated in a later article."
+  },
+  {
+   "id": "p2",
+   "label": "Should infants be baptised?",
+   "ref": "III q.68 a.9",
+   "lines": [
+    20309,
+    20497
+   ],
+   "anchor": {
+    "line": 20368,
+    "words": "Unde necessarium fuit"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C7.S1",
+    "C4.S2"
+   ],
+   "establishes": "Infants should be baptised because they carry original sin; they receive salvation through the Church's act, even if their parents are unbelievers.",
+   "limit": "A scholastic defence of an established practice. It does not show how often or how baptism was done."
+  },
+  {
+   "id": "p3",
+   "label": "May Jewish children be baptised against their parents' will?",
+   "ref": "III q.68 a.10",
+   "lines": [
+    20533,
+    20643
+   ],
+   "anchor": {
+    "line": 20610,
+    "words": "contra iusti"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "Thomas says no for children too young to reason: natural right puts them under their parents' care, and it is not church custom. Children who can reason may choose baptism against their parents' will.",
+   "limit": "He also accepts that Jews are subject to princes in civil servitude. His refusal here does not describe how Jews were in fact treated."
+  },
+  {
+   "id": "p4",
+   "label": "Does the bread remain after consecration?",
+   "ref": "III q.75 a.2",
+   "lines": [
+    31145,
+    31291
+   ],
+   "anchor": {
+    "line": 31234,
+    "words": "vitanda est tanquam hae"
+   },
+   "speaker": "Thomas Aquinas",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Thomas argues that the substance of bread and wine does not remain; Christ's body comes to be there by conversion of the bread's substance.",
+   "limit": "A theologian's argument against a view he says some have held. The opening arguments for the bread remaining are objections."
+  },
+  {
+   "id": "p5",
+   "label": "Where the Supplement comes from",
+   "ref": "Preface to the Supplement",
+   "lines": [
+    72732,
+    72920
+   ],
+   "anchor": {
+    "line": 72740,
+    "words": "materiae, quas S. Thomas morte prae"
+   },
+   "speaker": "The 1906 editor",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The editor explains that the Supplement was added from Thomas's Sentences commentary, edited from a Brescia manuscript, and that older witnesses do not name the compiler.",
+   "limit": "A modern editor's judgment from 1906, not a medieval witness or present scholarship."
+  },
+  {
+   "id": "p6",
+   "label": "May a woman be ordained?",
+   "ref": "Supplement q.39 a.1",
+   "lines": [
+    103688,
+    103883
+   ],
+   "anchor": {
+    "line": 103827,
+    "words": "sexus virilis requiritur ad susceptionem"
+   },
+   "speaker": "The Supplement, drawn from Thomas's Sentences commentary",
+   "questions": [
+    "C8.S2",
+    "C6.S6"
+   ],
+   "establishes": "Male sex is required for the sacrament itself, since a woman's state of subjection cannot signify rank. Women may prophesy and hold temporal rule; a deaconess shares some act of a deacon.",
+   "limit": "A medieval argument from the Supplement, not the Summa proper. The scanned columns run into the next article here."
+  },
+  {
+   "id": "p7",
+   "label": "Do prayers for the dead help those in purgatory?",
+   "ref": "Supplement q.71 a.6",
+   "lines": [
+    125820,
+    125933
+   ],
+   "anchor": {
+    "line": 125869,
+    "words": "suffragia per vivos facta"
+   },
+   "speaker": "The Supplement, drawn from Thomas's Sentences commentary",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The prayers and works offered by the living help those in purgatory, because one person's satisfaction can count for another.",
+   "limit": "Supplement material from the Sentences commentary. It is scholastic teaching, not a report of what mourners did."
+  },
+  {
+   "id": "p8",
+   "label": "Do the saints know our prayers?",
+   "ref": "Supplement q.72 a.1",
+   "lines": [
+    127093,
+    127258
+   ],
+   "anchor": {
+    "line": 127203,
+    "words": "in Verbo cognoscunt vota et ora"
+   },
+   "speaker": "The Supplement, drawn from Thomas's Sentences commentary",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "The saints, seeing God, know in him what concerns them, including prayers to them, though they do not know everything.",
+   "limit": "Supplement material. The argument that they cannot hear is given at the start only to be answered."
+  }
+ ]
+}

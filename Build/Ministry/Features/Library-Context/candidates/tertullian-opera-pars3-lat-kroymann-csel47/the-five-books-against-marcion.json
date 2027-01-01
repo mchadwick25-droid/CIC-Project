@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "tertullian-opera-pars3-lat-kroymann-csel47/the-five-books-against-marcion",
+ "file": "tertullian_opera-pars3-lat_kroymann-csel47.txt",
+ "title": "Against Marcion, five books (Latin text)",
+ "row_ids": [
+  "tertullian_opera-pars3-lat_kroymann-csel47--the-five-books-against-marcion-2",
+  "tertullian_opera-pars3-lat_kroymann-csel47--the-five-books-against-marcion",
+  "tertullian_opera-pars3-lat_kroymann-csel47--the-five-books-against-marcion-3"
+ ],
+ "work_lines": [
+  14512,
+  30963
+ ],
+ "in_brief": "Tertullian's large Latin reply to Marcion, who taught a second god besides the Creator. Five books defend the Creator and his Christ, finally arguing from the Gospel and Paul's letters as Marcion used them. It is hostile polemic, and speaks up for the new prophecy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints the five books as Tertullian's. The writer presents them as a reworking of an earlier, hastier piece of his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1561,
+     "words": "VII.  Aduersus  Marcionem  libri  quinque"
+    },
+    {
+     "line": 14521,
+     "words": "quasi  properatum  pleniore  postea  compositione"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "He says this is the third form: a hasty first one, a fuller one lost by a brother's deceit (who later left the faith) and published with many errors, then this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14523,
+     "words": "fratris,  dehinc  apostatae,  amisi"
+    },
+    {
+     "line": 14526,
+     "words": "ita  stilus  iste  nunc  de  secundo  tertius"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "In Book I he writes as of the fifteenth year of the emperor Severus, in which, he says, no trace of Marcion's other world has appeared.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15391,
+     "words": "anno  quinto   decimo  Tiberii"
+    },
+    {
+     "line": 15394,
+     "words": "Seueri  imperatoris  nulla  omnino  comperta  sit"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The introduction to the held English translation gives AD 207 for that year (Pamelius: 208), and says the other books were very likely issued separately.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 709,
+     "words": "This year is assigned to the year of our Lord",
+     "file": "anf03_tertullian.xml"
+    },
+    {
+     "line": 712,
+     "words": "it is far from clear that it describes more",
+     "file": "anf03_tertullian.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says Marcion of Pontus brings in two gods, the Creator and one of his own, after struggling with where evil comes from.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14613,
+     "words": "Duos  Ponticus  deos  adfert"
+    },
+    {
+     "line": 14622,
+     "words": "unde  malum,  et  obtusis  sensibus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A controversial work in five books. Book II defends the true God as Creator, and the fourth turns to Marcion's Gospel, the fifth to Paul.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16470,
+     "words": "alterum  deum  definientes  omnino  non  esse,  alterum  defendentes"
+    },
+    {
+     "line": 20553,
+     "words": "ad  ipsum  iam  euangelium  eius  prouocamus"
+    },
+    {
+     "line": 27213,
+     "words": "apostoli  quoque  Pauli  originem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "In Book IV he answers Marcion's Antitheses and then tests Marcion's Gospel, which he judges Marcion made by cutting down Luke's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20706,
+     "words": "Habes  hanc  (ad)  'Antithesis'  expeditam"
+    },
+    {
+     "line": 20729,
+     "words": "Lucam   uidetur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "He points to another of his books on prescription against heretics, to one called On the Hope of the Faithful, and to his volume on the resurrection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14605,
+     "words": "alius  libellus  hunc  gradum"
+    },
+    {
+     "line": 20405,
+     "words": "quod  inscribimus  *de  spe  lidelium"
+    },
+    {
+     "line": 28885,
+     "words": "cui  et  alias  quidem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "He writes for readers, some not knowing his other works and some who may meet differing copies, while often turning to address Marcion directly.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14528,
+     "words": "quem  uarietas  eius  in  disperso  reperta  confundat"
+    },
+    {
+     "line": 28887,
+     "words": "propter  eos,   qui  illud  opusculum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The writer counts himself with the new prophecy: he cites it in support, names the Paraclete, and mentions a dispute between \"us\" and the \"psychics\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16392,
+     "words": "spiritalis  ratio  paracleto  auctore  defendit"
+    },
+    {
+     "line": 20416,
+     "words": "qui  apud  fidem  nostram  est  nouae  prophotiae"
+    },
+    {
+     "line": 23781,
+     "words": "nos  et  psychicos  quaestio  est"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin, printed with the editor's critical notes on the manuscripts and earlier editions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14517,
+     "words": "LIBER  PRIMVS."
+    },
+    {
+     "line": 14613,
+     "words": "Duos  Ponticus  deos  adfert"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Kroymann's 1906 text marks in the margins of Books I and II traces he finds of two versions, since the author says he issued them twice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1396,
+     "words": "quod  in  libris  aduersus  Marcionem  piimo  et  secundo"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1906"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Kroymann notes whole clauses missing in six places from one eleventh-century manuscript, Montpellier 54, and he has moved some sentences from where the manuscripts have them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 820,
+     "words": "In  libris  aduersus  Marcionem  sex  locis  tota  membra"
+    },
+    {
+     "line": 16366,
+     "words": "huctranstuli"
+    },
+    {
+     "line": 1499,
+     "words": "M      =  Montepessulanus  54  saec.  XI."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This is one opponent's attack: it says nothing in savage Pontus is as barbarous as the fact that Marcion was born there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14569,
+     "words": "sed  nihil  tam"
+    },
+    {
+     "line": 14570,
+     "words": "barbarum  ac  triste  apud  Pontum  quam  quod  illic  Marcion"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with notes and line numbers mixed in, so quotations need checking against a clean page.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR artifacts, running heads, line numbers and apparatus left as found"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Book I ch. 1 (lines 14517-14612), openings of Books II (16464-16500), IV (20550-20580) and V (27206-27230), and the close of Book V (30920-30963)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Marcion's rule on marriage, and marriage defended",
+   "ref": "Book I, ch. 29",
+   "lines": [
+    16348,
+    16463
+   ],
+   "anchor": {
+    "line": 16392,
+    "words": "spiritalis  ratio  paracleto  auctore  defendit"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C11.S7",
+    "C8.S4",
+    "C8.S5",
+    "C7.S1"
+   ],
+   "establishes": "He says Marcion baptizes only virgins, widows, the unmarried or the divorced. He ranks continence higher yet defends marriage, limited to one under the Paraclete.",
+   "limit": "An opponent's report of Marcion's rule. His own view carries the marks of the new prophecy."
+  },
+  {
+   "id": "p2",
+   "label": "Why did a good God let humanity fall?",
+   "ref": "Book II, chs. 5-6",
+   "lines": [
+    16752,
+    16930
+   ],
+   "anchor": {
+    "line": 16754,
+    "words": "si  deus  bonus  et  praescius"
+   },
+   "speaker": "Tertullian, quoting an objection he answers",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "He answers that God made humans free, in his image, so that their goodness might be their own and reward or punishment just.",
+   "limit": "The opening objection is the opponents' case, not his. The answer is one writer's argument about free will."
+  },
+  {
+   "id": "p3",
+   "label": "Two kinds of evil: sin and punishment",
+   "ref": "Book II, ch. 14",
+   "lines": [
+    17399,
+    17464
+   ],
+   "anchor": {
+    "line": 17424,
+    "words": "nos  autem  adhibita"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S7",
+    "C5.S7a"
+   ],
+   "establishes": "He assigns the evils of sin to the devil and those of punishment to God, and defends the flood, the plagues of Egypt and other judgments as just.",
+   "limit": "A defence of the Creator against Marcionite charges; it treats every such judgment as deserved."
+  },
+  {
+   "id": "p4",
+   "label": "The Jews' dispersion read as punishment",
+   "ref": "Book III, ch. 23",
+   "lines": [
+    20273,
+    20390
+   ],
+   "anchor": {
+    "line": 20275,
+    "words": "praedicabantur   ob   impietatera"
+   },
+   "speaker": "Tertullian, addressing Marcion",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He reads Isaiah and the Psalms to say the Jews' desolation and scattering followed their rejection and killing of Christ, and turns this against Marcion.",
+   "limit": "Harsh anti-Jewish polemic from one writer. It blames a whole people and is no historical account."
+  },
+  {
+   "id": "p5",
+   "label": "A thousand-year kingdom, then heaven",
+   "ref": "Book III, ch. 24",
+   "lines": [
+    20391,
+    20549
+   ],
+   "anchor": {
+    "line": 20407,
+    "words": "nam  et  confitemur  in  terra"
+   },
+   "speaker": "Tertullian, after a Marcionite reply at the start",
+   "questions": [
+    "C3.S8",
+    "C3.S6",
+    "C5.S5"
+   ],
+   "establishes": "He expects the raised saints to reign a thousand years in a Jerusalem sent down from heaven, then pass to heaven, and cites the new prophecy.",
+   "limit": "He also reports a city seen hanging over Judea, which he says even pagans witness. These are his claims."
+  },
+  {
+   "id": "p6",
+   "label": "The older Gospel is the true one",
+   "ref": "Book IV, chs. 4-5",
+   "lines": [
+    20815,
+    20989
+   ],
+   "anchor": {
+    "line": 20896,
+    "words": "si  constat  id  uerius  quod  prius"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C5.S1c",
+    "C1.S7",
+    "C6.S4",
+    "C11.S7"
+   ],
+   "establishes": "He argues that the older is the truer, appeals to churches founded by apostles, and upholds Matthew, John, Mark and Luke against Marcion's Gospel.",
+   "limit": "A case made against one opponent, resting on church usage as he knew it. He reports Marcion's opposite charge, that defenders of Judaism had altered the Gospel called Luke's."
+  },
+  {
+   "id": "p7",
+   "label": "\"The figure of my body\"",
+   "ref": "Book IV, ch. 40",
+   "lines": [
+    26780,
+    26880
+   ],
+   "anchor": {
+    "line": 26809,
+    "words": "fecit  hoc  est  corpus  meum  dicendo"
+   },
+   "speaker": "Tertullian, against Marcion",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He says Christ made the bread his body by saying so, explains this as the figure of his body, and argues a figure needs a real body.",
+   "limit": "Said to disprove a phantom body. It is not a full account of how he understood the meal."
+  },
+  {
+   "id": "p8",
+   "label": "Spiritual gifts, women prophets, and Marcion's church",
+   "ref": "Book V, ch. 8",
+   "lines": [
+    28540,
+    28692
+   ],
+   "anchor": {
+    "line": 28653,
+    "words": "praescribens  silentium  mulieribus  in  ecclesia"
+   },
+   "speaker": "Tertullian",
+   "questions": [
+    "C2.S4",
+    "C8.S2"
+   ],
+   "establishes": "He reads Paul as silencing women who ask to learn yet allowing them to prophesy, and challenges Marcion to show prophets, psalms and visions, saying he can produce such things more readily.",
+   "limit": "A polemical challenge from a supporter of the new prophecy, not a description of any one gathering."
+  }
+ ]
+}

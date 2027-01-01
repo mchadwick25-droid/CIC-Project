@@ -1,0 +1,574 @@
+{
+ "schema_version": 1,
+ "work_key": "commodian-instructiones-lat-dombart1887-csel-tei/the-instructions-of-commodianus-instructiones",
+ "file": "commodian_instructiones-lat_dombart1887-csel-tei.txt",
+ "title": "Commodian's Instructions: short acrostic poems against the gods and for church members",
+ "row_ids": [
+  "commodian_instructiones-lat_dombart1887-csel-tei--the-instructions-of-commodianus-instructiones"
+ ],
+ "work_lines": [
+  191,
+  5324
+ ],
+ "in_brief": "Two books of rough Latin acrostic poems by Commodian, a convert from paganism. They attack the gods, argue with Jews and waverers, and exhort many groups within the church. His date, homeland and rank are disputed, and his teaching was later judged doubtful.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The last poem's first letters, read from the bottom up, spell 'Commodianus mendicus Christi' (Commodian, beggar of Christ). Its heading reads 'Nomen Gasei', whose meaning is disputed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5233,
+     "words": "XXXVIIII.  NOMEN GASEI."
+    },
+    {
+     "line": 5234,
+     "words": "Incolae caelorum futuri cum Deo Christo"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24587,
+     "words": "Gleichung:  „Nomen  Gasei  =  Commodianus  meudicus  Christi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The author says he long went astray attending pagan shrines, left them through reading the law, and now teaches the ignorant. He writes as a convert.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 316,
+     "words": "Ego similiter erraui tempore multo"
+    },
+    {
+     "line": 318,
+     "words": "Abstuli me tandem inde legendo de lege"
+    },
+    {
+     "line": 321,
+     "words": "Ob ea perdoctus ignaros instruo uerum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Older editors date him to the third century: the English edition prints A.D. 240, and Dombart (1887) held the middle of that century no longer doubtful.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 19606,
+     "words": "a.d.</span> 240.]  Our"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 150,
+     "words": "media  fere  parte  tertii  post  Christum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Harnack (1904) dates him 260 to about 350, probably soon after Diocletian's persecution, which Monceaux (1905) also thinks likeliest. Brewer (1906) says 458 to 466; Schanz's handbook (1922) favours the fifth century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24900,
+     "words": "Zeit  260— c.  350  zuzuweisen"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37383,
+     "words": "peu de temps après la persécution de Dioclétien"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 1614,
+     "words": "welche  die  Entstehung  der  Gedichte  zwischen  458  und  466"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 37592,
+     "words": "Inhalt weit mehr für das 5. als für das 3. Jahrhundert"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "His homeland is disputed. The English edition makes him North African; Harnack thinks Africa possible but not certain; Brewer argues for southern Gaul with origins in Gaza; Schanz's handbook also suggests Gaza.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 19607,
+     "words": "author seems to have been a North-African bishop"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24591,
+     "words": "Commodian  war  also,  da  an  Afrika  als  sein  Heimatland"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24903,
+     "words": "läßt  sich  nicht  sicher  ausmachen"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 1615,
+     "words": "und  Südgallien  als  die  Heimat  des  Dichters"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 266,
+     "words": "Herkunft  aus  Gaza  in  Syrien"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 37580,
+     "words": "Als seine Heimat darf man Gaza im"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The English edition says he seems to have been a bishop. Harnack calls that very precarious, since it rests on a faded note ending the other poem; Schanz's handbook calls him a layman.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 19607,
+     "words": "author seems to have been a North-African bishop"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24529,
+     "words": "daß  er  Bischof  war,  ist  sehr  prekär"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 37586,
+     "words": "Jedenfalls war"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Two books of short Latin poems, 41 and 39. As a rule the first letters of the lines spell out a title or message; one poem runs through the alphabet instead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "COMMODIANI INSTRVCTIONES PER LITTERAS VERSVVM PRIMAS."
+    },
+    {
+     "line": 2577,
+     "words": "XLI.  DE ANTECHRISTI TEMPORE."
+    },
+    {
+     "line": 5233,
+     "words": "XXXVIIII.  NOMEN GASEI."
+    },
+    {
+     "line": 2236,
+     "words": "Adam protoplastus ut Dei praecepta uitaret"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Poem headings address many groups: pagans, those living between two ways, Jews, judges, the rich, catechumens, the faithful, penitents, church women, clergy of several kinds, and the poor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1495,
+     "words": "INTER VTRVMQVE VIVENTIBVS"
+    },
+    {
+     "line": 2108,
+     "words": "XXXIII.  GENTILIBVS."
+    },
+    {
+     "line": 2473,
+     "words": "XXXVIII.  IVDAEIS."
+    },
+    {
+     "line": 3174,
+     "words": "V.  CATECVMINIS."
+    },
+    {
+     "line": 3965,
+     "words": "XVIII.  MATRONIS ECCLESIAE DEI VIVI."
+    },
+    {
+     "line": 4666,
+     "words": "XXVIII.  PASTORIBVS DEI."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The preface gives the reason: grief that the crowd of citizens goes ignorantly to ruin seeking empty gods, and a wish to instruct the ignorant in the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 319,
+     "words": "Testifico Dominum: doleo pro ciuica turba"
+    },
+    {
+     "line": 320,
+     "words": "Inscia quod pergit periens deos quaerere uanos"
+    },
+    {
+     "line": 321,
+     "words": "Ob ea perdoctus ignaros instruo uerum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The Latin is rough and popular. Gennadius's verdict, as translated, is 'barely tolerable semi-versified language'; Harnack held the common speech was deliberate, since Commodian wrote for the people.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42430,
+     "words": "in barely tolerable semi-versified language"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 221,
+     "words": "nimiam,  opinor,  et  sermonis  et  uersuum  asperitatem"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24554,
+     "words": "Sprache  ist  gewollt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Dombart found much use of Cyprian, above all his collected scripture testimonies, and Harnack agreed. On Lactantius they differ: Dombart puts Commodian earlier; Harnack thinks he probably used Lactantius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 210,
+     "words": "praecipuus  Cyprianus  fuit"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24796,
+     "words": "Testimonien  reichlich  benutzt  hat"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 205,
+     "words": "At  Lactantium  aetate  non  prio"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24890,
+     "words": "den  Lactantius  benutzt  hat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "A second poem, against Jews and pagans, survives without an author's name. Pitra gave it to Commodian, and Dombart accepted this, on grounds of matter, wording and verse.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 255,
+     "words": "Quod  carmen  quia  homo"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 258,
+     "words": "non  dubitauit  Commodiani  nomen  ei  praeponere"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24483,
+     "words": "die  Identität  der  Verfasser  sehr"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "His teaching was not received as sound: a decree under Pope Gelasius's name lists his works as apocryphal, and Gennadius judged him weak in Christian learning.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 162,
+     "words": "agitur,  Commodiani  opuscula  apocrypha  uocantur"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42431,
+     "words": "because he was very little acquainted with our literature"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The oldest surviving manuscript Dombart used, of the eleventh century, often reads better than earlier editions but swarms with errors. His notes mark many readings printed here as his own proposals ('scripsi').",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 494,
+     "words": "saec.  XI,  membranaceus"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 517,
+     "words": "ita  plurimis  et  foedissimis  scatet  mendis"
+    },
+    {
+     "line": 3195,
+     "words": "genitalia aola donantur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This file is Dombart's 1887 Latin text (CSEL 15) in a machine-corrected transcription with his notes. The licence asks attribution and share-alike for quotations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Rights: CC BY-SA 4.0"
+    },
+    {
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The poems speak harshly of Jews, calling them stubborn and saying they will be disinherited and unworthy of the heavenly kingdom. This is one side of a dispute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2474,
+     "words": "Inprobi semper et dura ceruice recalces"
+    },
+    {
+     "line": 2475,
+     "words": "Vinci uos non uultis: sic exheredes eritis"
+    },
+    {
+     "line": 2480,
+     "words": "Sic ideo digni non eritis regno caelesti"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "The poems' preface, lines 311-321, and the last poem, lines 5233-5310, for where the work was written; no statement of the place of writing was found there."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: how he left the shrines",
+   "ref": "Book I, poem 1",
+   "lines": [
+    311,
+    321
+   ],
+   "anchor": {
+    "line": 318,
+    "words": "Abstuli me tandem inde legendo de lege"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "The author says he went round the shrines for a long time, his parents themselves ignorant, and left them by reading the law. He now teaches others.",
+   "limit": "One writer's brief account of himself in acrostic verse. 'Law' is his word; the lines do not say which books he read or how he was received into the church.",
+   "read_with": "Book I, poem 26, lines 1719-1735, where he says he once thought the soul perished at death."
+  },
+  {
+   "id": "p2",
+   "label": "Catechumens, the baptised, penitents",
+   "ref": "Book II, poems 5-8",
+   "lines": [
+    3174,
+    3366
+   ],
+   "anchor": {
+    "line": 3231,
+    "words": "Semel es latus, numquid poteris denuo mergi?"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C4.S5",
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "Catechumens are told to shun great sins; the baptised that there is no second washing; penitents to pray night and day, stay near their mother, and roll in sackcloth. He counts himself among them.",
+   "limit": "One teacher's exhortation, not a church rule. Line 3231 prints 'latus', but the note to it gives 'lotus', washed. The wording on what baptism forgives (line 3182) is the editor's proposal."
+  },
+  {
+   "id": "p3",
+   "label": "To one who wants martyrdom",
+   "ref": "Book II, poem 21",
+   "lines": [
+    4253,
+    4305
+   ],
+   "anchor": {
+    "line": 4303,
+    "words": "Nunc si benefactis uinc(es), eris martyr in illo"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "He tells an aspirant first to overcome evil by right living, faults those who say their blood conquers the evil one, and says one who conquers by good deeds is a martyr.",
+   "limit": "One writer's counsel to someone addressed as 'son'. The Latin is terse and in places obscure or damaged; it does not show how others in the church answered such wishes.",
+   "read_with": "Book II, poem 7, lines 3315-3319, on martyrdoms without bloodshed, and poem 22."
+  },
+  {
+   "id": "p4",
+   "label": "Against half-Jews who also keep idols",
+   "ref": "Book I, poem 37",
+   "lines": [
+    2383,
+    2439
+   ],
+   "anchor": {
+    "line": 2385,
+    "words": "Quid? medius Iudaeus, medius uis esse profanus?"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He rebukes someone half Jew, half pagan, who goes to Jewish teachers and then to idols. He calls those teachers blind and says worshipping both God and shrines is wholly wrong.",
+   "limit": "Hostile polemic by a Christian, not evidence of what Jews taught. Several lines are obscure. It shows that he saw people moving between these practices, not how many did.",
+   "read_with": "Book I, poem 24, lines 1537-1541, on running to the synagogue and back to the shrines; Harnack took 'synagogue' there to mean church."
+  },
+  {
+   "id": "p5",
+   "label": "The end: fire, the first resurrection, judgment",
+   "ref": "Book II, poems 2-4",
+   "lines": [
+    2947,
+    3129
+   ],
+   "anchor": {
+    "line": 3046,
+    "words": "Et generant ipsi per annos mille nubentes"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C3.S8",
+    "C3.S1"
+   ],
+   "establishes": "He expects judging fire; a city from heaven where the risen who overcame under Antichrist marry and have children for a thousand years; then fire again, and a second death for those who earn it.",
+   "limit": "One writer's expectation in verse, with obscure lines. It is a thousand-year hope held by him, not shown here as the teaching of any whole church.",
+   "read_with": "Book I, poem 41, and Book II, poem 39."
+  },
+  {
+   "id": "p6",
+   "label": "Visiting the sick poor",
+   "ref": "Book II, poem 30",
+   "lines": [
+    4765,
+    4812
+   ],
+   "anchor": {
+    "line": 4807,
+    "words": "Verbis opus non est uisitare sed benefactis."
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He tells believers not to visit a sick poor brother empty-handed, to send money if they will not go, and to have their married women take food to a poor sister.",
+   "limit": "An exhortation, showing what he urged, not what was done. The fourfold repayment is his own pledge of what the Lord will give."
+  },
+  {
+   "id": "p7",
+   "label": "Chatter in God's house",
+   "ref": "Book II, poem 35",
+   "lines": [
+    5040,
+    5128
+   ],
+   "anchor": {
+    "line": 5085,
+    "words": "Sacerdos Domini cum \"Susum corda\" praecepit"
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He complains that people gossip during the reading and prayer, although the priest has called 'Lift up your hearts' and silence is due.",
+   "limit": "A scolding about some worshippers, in one writer's setting. It touches on a reader, a priest and prayer in passing and is not an order of service."
+  },
+  {
+   "id": "p8",
+   "label": "Do not wail for children",
+   "ref": "Book II, poem 32",
+   "lines": [
+    4890,
+    4941
+   ],
+   "anchor": {
+    "line": 4893,
+    "words": "In nigris exire tamen nec plangere fas est."
+   },
+   "speaker": "Commodian",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "He allows that a child's death leaves grief in the heart, but forbids black clothes and wailing, and rebukes tearing the face and beating the breast as pagan, pointing to the promised resurrection.",
+   "limit": "One writer's demand, and it implies some Christians did mourn so. Line 4903, on praying for them, is uncertain: the editor brackets words in it and witnesses differ.",
+   "read_with": "Book II, poem 33, on funeral display."
+  }
+ ]
+}

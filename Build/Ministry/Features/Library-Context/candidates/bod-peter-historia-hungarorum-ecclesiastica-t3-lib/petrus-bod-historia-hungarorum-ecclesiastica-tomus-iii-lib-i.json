@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "bod-peter-historia-hungarorum-ecclesiastica-t3-lib/petrus-bod-historia-hungarorum-ecclesiastica-tomus-iii-lib-i",
+ "file": "bod-peter_historia-hungarorum-ecclesiastica-t3-lib4-lat_rauwenhoff-prins1889.txt",
+ "title": "Peter Bod, Church History of the Hungarians, Volume III (Book IV)",
+ "row_ids": [
+  "bod-peter_historia-hungarorum-ecclesiastica-t3-lib4-lat_rauwenhoff-prins1889--historia-hungarorum-ecclesiastica"
+ ],
+ "work_lines": [
+  206,
+  21846
+ ],
+ "in_brief": "The last book of Peter Bod's Latin church history, on Hungarian and Transylvanian Protestants from 1711 into the 1760s. It prints many petitions, royal orders and protests, including a very long Protestant report on the religious commission of 1721. Bod was a Reformed minister writing about his own century.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Petrus Bod of Felső-Csernáton, a Reformed minister at M. Igen and notary of the Reformed General Synod in Transylvania.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "ET LABORE PETKI^BOD^"
+    },
+    {
+     "line": 51,
+     "words": "M. IGENIENSIS ET STNODI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book copies a church letter dated 21 January 1765. The preface to volume I says Bod died in 1769.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18195,
+     "words": "An. Dom. MDCCLXV die 21 M. Januarii"
+    },
+    {
+     "file": "bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt",
+     "line": 183,
+     "words": "M. Igeni anno 1769 obiit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "Book IV is a church history from the Peace of Szatmár to the author's present, with chapters on Hungary and Transylvania by reign and then on institutions, disputes, families and schools.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "a Gompositione Szathmariensi ad praesens"
+    },
+    {
+     "line": 18458,
+     "words": "De controversiis in Ecclesia Reformata"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Chapter II, almost half the volume, presents the report that the Protestant commissioners gave Charles VI about the Pest religious commission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 645,
+     "words": "RELATIO ET OPINIO"
+    },
+    {
+     "line": 10686,
+     "words": "perpetuique fideles Subditi, ex parte"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Bod says he meant to give only the report's main points, but supporters wanted it whole. He prints it as he received it, rough style and all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 637,
+     "words": "constitueram hic recensere; verum obstitit"
+    },
+    {
+     "line": 642,
+     "words": "Stilus quamvis sit ut plurimum scaber"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Bod writes from the Protestant side. He says the ban on collective church petitions and on synods was excused as preventing rebellion, but really aimed to weaken the Protestant religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 367,
+     "words": "Praetextus fuit ne semina rebellionis"
+    },
+    {
+     "line": 367,
+     "words": "revera ut Religio"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "In chapter II the Catholic side's replies are mostly met through a report written for the Protestant commissioners. Read its account of them with that in mind.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2260,
+     "words": "cum Replicis et Contra-Replicis Partis utriusque"
+    },
+    {
+     "line": 10686,
+     "words": "perpetuique fideles Subditi, ex parte"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The preface to volume I says Book IV was not in Bod's Leiden manuscript. A copy was found in a library at Kolozsvár and was to be sent to Leiden.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt",
+     "line": 333,
+     "words": "Repertus enim est in Bibliotheca"
+    },
+    {
+     "file": "bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt",
+     "line": 353,
+     "words": "Quartus autem Liber Lugdunum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This Leiden printing of 1889 issued Book IV before the volume holding Book III. Prins, who wrote its preface, says Rauwenhoff fell ill and died, and C. H. Dee took his part in correcting proofs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "apud E. J. BRILL socios"
+    },
+    {
+     "line": 116,
+     "words": "hunc Tomum tertium, qui Operis totius"
+    },
+    {
+     "line": 131,
+     "words": "aegrotante ac dein mortuo Praeside"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The history is written in Latin and copies official documents in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 559,
+     "words": "Jam ab aliquot annis diaetaliter"
+    },
+    {
+     "line": 10896,
+     "words": "Michael Fridericus Divina Miseratione"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "In the chapter on noble families, Bod says he lists the remaining Reformed houses out of concern for posterity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19084,
+     "words": "Visum est igitur, Posteritatis"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Bod appears by name, in the third person, urging the purchase of Hungarian Bibles printed at Basel and offering to share the cost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19780,
+     "words": "commode supervenit Petrus Bod"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Volume I's foreword states the aim of the history: to report matters candidly as they came to his knowledge, without letting hatred of opponents or love of friends break the historian's rules.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt",
+     "line": 838,
+     "words": "Nullius in hoc Tractatu existimationem laedere"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and chapter openings, lines 1-660, 10704-11140, 11941-12030, 18207-18300, 19068-19200 and the end, lines 21740-21856"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Pest commission and the Protestant demands",
+   "ref": "Book IV, ch. 2, sections 1-2",
+   "lines": [
+    555,
+    643
+   ],
+   "anchor": {
+    "line": 562,
+    "words": "in sequentia Puncta porrexerunt Instantiam"
+   },
+   "speaker": "Bod, listing the petition of the Augsburg and Helvetic Protestants",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "It sets out what Protestants asked for in 1721: free worship, no forced change of religion, their own ministers and books, no forced processions, and no oaths by Mary and the saints.",
+   "limit": "These are one side's demands, not findings. They show what the petitioners said was being denied."
+  },
+  {
+   "id": "p2",
+   "label": "A cardinal protests the royal ruling of 1731",
+   "ref": "Book IV, ch. 3, section 3",
+   "lines": [
+    10890,
+    10941
+   ],
+   "anchor": {
+    "line": 10893,
+    "words": "Cui Protestationem opposuit Episcopus Vatziensis"
+   },
+   "speaker": "Cardinal Althan, bishop of Vác, quoted after Bod's introduction",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The bishop protests against religious provisions and earlier laws he judges harmful to Catholic faith, declares their effects void, and appeals to the Pope.",
+   "limit": "An opponent's protest copied into a Protestant history. It is one bishop's formal act, though Bod says Catholic bishops disliked the ruling.",
+   "read_with": "Book IV, ch. 3, section 2, the royal ruling itself"
+  },
+  {
+   "id": "p3",
+   "label": "Reformed nobles arrested on unexplained charges",
+   "ref": "Book IV, ch. 4, sections 11-12",
+   "lines": [
+    11627,
+    11689
+   ],
+   "anchor": {
+    "line": 11636,
+    "words": "Nam XXIX Martii aliquot Magnates Reformati"
+   },
+   "speaker": "Bod, narrating",
+   "questions": [],
+   "establishes": "During war and plague in 1738, imperial soldiers seized Reformed nobles and the superintendent. Bod says no one could guess the reason.",
+   "limit": "Bod's Reformed account. It also tells of informers against others who were later cleared.",
+   "read_with": "Book IV, ch. 4, sections 13-15, on the appeal to Vienna, the finding of innocence and the release in January 1739"
+  },
+  {
+   "id": "p4",
+   "label": "Protestant grievances laid before Maria Theresa",
+   "ref": "Book IV, ch. 5, section 2",
+   "lines": [
+    12246,
+    12330
+   ],
+   "anchor": {
+    "line": 12287,
+    "words": "alibi mortui, eo quod in vita sua"
+   },
+   "speaker": "Petitioners of the Augsburg and Helvetic confessions, 1741",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They complain of restricted worship, seized books, forced attendance at Catholic rites, exclusion from office, punishment of some Protestants as apostates, and refused burial.",
+   "limit": "A petition pressing a case, with most places unnamed. It shows the grievances claimed, not how widespread each was.",
+   "read_with": "Book IV, ch. 5, section 1"
+  },
+  {
+   "id": "p5",
+   "label": "Getting Hungarian Bibles into Transylvania",
+   "ref": "Book IV, ch. 11, sections 8-9",
+   "lines": [
+    19763,
+    19820
+   ],
+   "anchor": {
+    "line": 19781,
+    "words": "qui suasit vehementer omnia exemplaria emenda"
+   },
+   "speaker": "Bod, narrating",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "Imported Bibles were often held and lost at customs. Buying and binding a hundred copies led to rumours and an official inquiry into Professor Ajtai.",
+   "limit": "One episode of the 1750s, told by someone involved. The chapter ends at the charges; no outcome appears here."
+  },
+  {
+   "id": "p6",
+   "label": "A consistory to govern the Reformed church",
+   "ref": "Book IV, ch. 7, sections 1-2",
+   "lines": [
+    18212,
+    18262
+   ],
+   "anchor": {
+    "line": 18226,
+    "words": "Constitutio Consistorii Politico-Ecclesiastici"
+   },
+   "speaker": "Bod, then the founding text of 1709",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Once rule passed to Austria, the Reformed set up a consistory, under noble curators and the superintendent, to oversee churches and schools, hear complaints and defend the church.",
+   "limit": "The founding rule for Transylvania's Reformed church. It states duties, not how well they were carried out."
+  },
+  {
+   "id": "p7",
+   "label": "Office and conversion among noble families",
+   "ref": "Book IV, ch. 10, section 1",
+   "lines": [
+    19073,
+    19094
+   ],
+   "anchor": {
+    "line": 19085,
+    "words": "Reformatas, quae nunc adhuc supersunt"
+   },
+   "speaker": "Bod, in his own voice",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Bod says public offices were open almost only to Catholics, drawing some away, so he records the families still Reformed.",
+   "limit": "A committed Reformed writer's judgment of Catholic methods."
+  },
+  {
+   "id": "p8",
+   "label": "The royal ruling of 1731 on Protestant worship",
+   "ref": "Book IV, ch. 3, section 2",
+   "lines": [
+    10768,
+    10887
+   ],
+   "anchor": {
+    "line": 10781,
+    "words": "Resolutio ad Acta Com. Pestiensis"
+   },
+   "speaker": "Bod's introduction, then Charles VI",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Charles VI allows Protestants private worship everywhere but public worship only in named places, orders converts who leave Catholicism punished, and requires Catholic feasts to be kept outwardly.",
+   "limit": "The ruling as Bod copies it. It shows what was ordered for Hungary, not how it was enforced. Bod says it dashed Protestant hopes.",
+   "read_with": "Book IV, ch. 3, sections 3-4, on the bishop's protest and later orders"
+  }
+ ]
+}

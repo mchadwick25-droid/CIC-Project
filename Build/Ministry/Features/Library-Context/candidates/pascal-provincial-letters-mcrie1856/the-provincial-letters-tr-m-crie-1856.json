@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "pascal-provincial-letters-mcrie1856/the-provincial-letters-tr-m-crie-1856",
+ "file": "pascal_provincial-letters_mcrie1856.txt",
+ "title": "Pascal's Provincial Letters, in M'Crie's English (1856)",
+ "row_ids": [
+  "pascal_provincial-letters_mcrie1856--the-provincial-letters-tr-m-crie-1856"
+ ],
+ "work_lines": [
+  2391,
+  14595
+ ],
+ "in_brief": "Pascal's anonymous letters of 1656 and 1657, first on a Sorbonne case against Arnauld, then attacking Jesuit moral teaching. They are polemic, written for one side. This English is by Thomas M'Crie, a Protestant whose introduction and notes carry his own judgements.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator says the letters are Pascal's, published anonymously under the name Louis de Montalte; beyond his friends, the authorship was not publicly known until after his death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1238,
+     "words": "The Letters were published anonymously"
+    },
+    {
+     "line": 1243,
+     "words": "fact certainly or publicly known till after his death"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "M'Crie says Arnauld and Nicole revised the manuscripts, sometimes suggested plans, and supplied most quotations; apart from Escobar, Pascal appears never to have read the casuists, though he did not take quotations simply on trust.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1270,
+     "words": "where they were carefully revised and corrected by Arnauld"
+    },
+    {
+     "line": 1274,
+     "words": "appears never to have read"
+    },
+    {
+     "line": 1275,
+     "words": "suppose, however, that he took these on trust"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The letters are dated from January 23, 1656 (Letter I) to March 24, 1657 (Letter XVIII). M'Crie's introduction says the first appeared on January 13, which does not match its heading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2397,
+     "words": "PARIS, _January 23, 1656_"
+    },
+    {
+     "line": 13747,
+     "words": "_March 24, 1657._"
+    },
+    {
+     "line": 1179,
+     "words": "The first letter appeared January 13, 1656"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The early letters are headed Paris. M'Crie says Pascal left Port-Royal des Champs after the third and lodged in Paris under another name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3468,
+     "words": "PARIS, _February 9, 1656_"
+    },
+    {
+     "line": 1246,
+     "words": "took up his residence in"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Letters I to X report conversations and disputes to a friend; XI to XVI are addressed to the Jesuit Fathers, and XVII and XVIII to Father Annat.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8726,
+     "words": "those which I wrote to one of my friends on your morality"
+    },
+    {
+     "line": 8716,
+     "words": "TO THE REVEREND FATHERS, THE JESUITS."
+    },
+    {
+     "line": 12835,
+     "words": "TO THE REVEREND FATHER ANNAT, JESUIT."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Beyond the named addressees, the writer aims at the public: in Letter XIV he thinks it matters more to give the public a horror of Jesuit opinions on killing than to defend his quotations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10546,
+     "words": "as I think it of much more importance to inspire the public with a"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The first letter reports the Sorbonne's examination of Arnauld, who had written that he could not find in Jansenius's book the propositions the pope had condemned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2416,
+     "words": "that he had not discovered the propositions condemned by the late pope"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer calls himself a private man, not a member of Port-Royal, attached only to the Catholic, Apostolic and Roman Church, in communion with the pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12888,
+     "words": "I am not a member of that community"
+    },
+    {
+     "line": 12910,
+     "words": "Catholic, Apostolic and Roman Church, in the bosom of which I desire"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "M'Crie says Pascal's sister and niece were nuns at Port-Royal and that he was intimate with its leading solitaries, but had no other connection with the house beyond a temporary retreat.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1091,
+     "words": "His sister and niece being nuns in Port-Royal"
+    },
+    {
+     "line": 1097,
+     "words": "beyond a temporary retreat to Port-Royal"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "M'Crie writes as a Protestant. He calls Pascal's Church corrupt, faults him for timidity on papal authority, and says some notes correct what he holds to be error.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "as might be expected from a Protestant editor"
+    },
+    {
+     "line": 1811,
+     "words": "he touches on the"
+    },
+    {
+     "line": 1914,
+     "words": "members of a corrupt Church"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work was written in French. M'Crie translated from the Amsterdam edition of 1767, comparing Nicole's Latin version of 1658.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 293,
+     "words": "the basis of the following translation is that of"
+    },
+    {
+     "line": 297,
+     "words": "Nicole’s Latin"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is M'Crie's translation, New York 1856, in Project Gutenberg's proofread text. It adds a fragment of a nineteenth letter and carries the translator's long introduction and footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1856"
+    },
+    {
+     "line": 236,
+     "words": "Fragment of a nineteenth Provincial Letter, addressed to Père"
+    },
+    {
+     "line": 6,
+     "words": "Project Gutenberg eBook #73959"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Accuracy of the quotations was contested: M'Crie says the French clergy found them correct, while Jesuits still repeated the charge that Pascal had garbled his extracts.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1367,
+     "words": "he was found to be perfectly correct"
+    },
+    {
+     "line": 1853,
+     "words": "exploded charge of his having garbled his"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Jesuit father of the early letters speaks inside Pascal's own narrative. His lines are Pascal's presentation, not an independent record of what any Jesuit said in conversation.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4762,
+     "words": "I expressed my satisfaction, and requested him to explain what was meant"
+    },
+    {
+     "line": 4762,
+     "words": "Glad to see him come to the point to which I had been drawing him on"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "M'Crie reports that the Parliament of Provence had the Letters burnt in February 1657 and that Pope Alexander VII condemned them in September 1657.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1386,
+     "words": "the Parliament of Provence, by whose orders they were burnt"
+    },
+    {
+     "line": 1389,
+     "words": "condemnation of the Provincials by a censure of the pope, Alexander"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "M'Crie allows one charge as not easily answered: the loose moral teaching Pascal lays on the Jesuits was, he says, common to the divines of their whole Church, though the Jesuits mainly spread it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1755,
+     "words": "to another charge, seldomer advanced, and not so easily answered"
+    },
+    {
+     "line": 1759,
+     "words": "was common to all the divines of that Church"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The wounded man and the three physicians",
+   "ref": "Letter II",
+   "lines": [
+    3158,
+    3202
+   ],
+   "anchor": {
+    "line": 3158,
+    "words": "Shall I present you with a picture of the Church amidst these"
+   },
+   "speaker": "A Jansenist friend in the narrator's account",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "A parable on grace: one healer says only God can restore the man, a second says he has strength enough, a third sides with the second in words only.",
+   "limit": "A partisan picture of the quarrel over sufficient and efficacious grace; the third physician stands for the Dominicans. It is no neutral statement of any party's doctrine."
+  },
+  {
+   "id": "p2",
+   "label": "Why the Society keeps both strict and lax casuists",
+   "ref": "Letter V",
+   "lines": [
+    4475,
+    4560
+   ],
+   "anchor": {
+    "line": 4475,
+    "words": "You imagine,” he began"
+   },
+   "speaker": "The narrator's Jansenist friend",
+   "questions": [],
+   "establishes": "He argues that the Jesuits aim not to corrupt manners but to govern all consciences, supplying severe guides to the few and lax ones to the many.",
+   "limit": "An opponent's account of Jesuit motives, not the Jesuits' own. It is a charge to weigh, not a finding."
+  },
+  {
+   "id": "p3",
+   "label": "Directing the intention",
+   "ref": "Letter VII",
+   "lines": [
+    5890,
+    6037
+   ],
+   "anchor": {
+    "line": 5935,
+    "words": "Know, then, that this marvellous principle is our grand"
+   },
+   "speaker": "The narrator and a Jesuit father in the narrative",
+   "questions": [],
+   "establishes": "The father explains that an act of violence for one's honour may be allowed if the intention is turned from revenge to defending honour; the narrator doubts it.",
+   "limit": "Satirical dialogue: Pascal stages the father's defence to expose it. Check the casuists' own wording before citing any of them."
+  },
+  {
+   "id": "p4",
+   "label": "Must one love God to be saved?",
+   "ref": "Letter X",
+   "lines": [
+    8265,
+    8505
+   ],
+   "anchor": {
+    "line": 8435,
+    "words": "such is the goodness of God!"
+   },
+   "speaker": "A Jesuit father's quotations, then the narrator's protest",
+   "questions": [
+    "C4.S1",
+    "C7.S5"
+   ],
+   "establishes": "The father cites authors holding that fear with the sacrament suffices and love is scarcely required; the narrator answers that this overturns the great commandment.",
+   "limit": "One side's selection from the casuists, with the narrator's verdict on it. The translator's footnotes add his own Protestant criticism of Arnauld too."
+  },
+  {
+   "id": "p5",
+   "label": "Ridicule as a fair weapon",
+   "ref": "Letter XI",
+   "lines": [
+    8723,
+    8850
+   ],
+   "anchor": {
+    "line": 8755,
+    "words": "there is a vast difference between laughing at"
+   },
+   "speaker": "The writer, to the Jesuit Fathers",
+   "questions": [],
+   "establishes": "Answering the charge of mocking sacred things, he separates laughing at religion from laughing at those who profane it, appealing to Scripture and the church fathers.",
+   "limit": "The author's defence of his own method, in a quarrel where he is a party."
+  },
+  {
+   "id": "p6",
+   "label": "Who may take a life",
+   "ref": "Letter XIV",
+   "lines": [
+    10541,
+    10660
+   ],
+   "anchor": {
+    "line": 10590,
+    "words": "the sole prerogative of God"
+   },
+   "speaker": "The writer, to the Jesuit Fathers",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He holds that only God has power over human life and has given it to public rulers; whoever kills without that authority, or without justice, commits murder.",
+   "limit": "A case against particular casuists, citing Augustine and Scripture. It accepts lawful capital punishment, and sets aside one exception he says even heathens made: when life or chastity could be saved no other way."
+  },
+  {
+   "id": "p7",
+   "label": "Answering the charge of heresy",
+   "ref": "Letter XVII",
+   "lines": [
+    12844,
+    12940
+   ],
+   "anchor": {
+    "line": 12888,
+    "words": "I am not a member of that community"
+   },
+   "speaker": "The writer, to Father Annat",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He demands proof that he is a heretic, denies membership of Port-Royal, rejects the condemned propositions, and declares himself in communion with the pope.",
+   "limit": "His self-description while anonymous and under attack; the translator's account of his ties to Port-Royal should be read beside it."
+  },
+  {
+   "id": "p8",
+   "label": "Facts are learned by the senses, even against a papal decree",
+   "ref": "Letter XVIII",
+   "lines": [
+    14308,
+    14450
+   ],
+   "anchor": {
+    "line": 14313,
+    "words": "these three principles of our knowledge"
+   },
+   "speaker": "The writer, to Father Annat",
+   "questions": [
+    "C5.S2b",
+    "C6.S2",
+    "C5.S3d"
+   ],
+   "establishes": "Senses, reason and faith each have their own field; Scripture is not to be read against sure sense or reason; a pope's decree cannot settle a matter of fact.",
+   "limit": "Argued to show the five propositions must be looked for in Jansenius. He still refers revealed truth to Scripture and the Church's decisions."
+  }
+ ]
+}

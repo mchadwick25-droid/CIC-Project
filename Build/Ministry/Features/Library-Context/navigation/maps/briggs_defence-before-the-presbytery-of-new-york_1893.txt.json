@@ -1,0 +1,10 @@
+{"file":"briggs_defence-before-the-presbytery-of-new-york_1893.txt","sha256":"87332f6f5e0c138eb4674b5107e0b809ba0d66e3e01f135851d473667ed6fadc","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":87021,"covered":0.931,"families":{"bare-roman":{"n":8,"missing":0,"resets":0,"quality":0.86,"clean":0.88,"median_words":9489,"ok":true}},"contents_lines":[]},"sections":[
+["n1",1,"l / 2 THE DEFENCE OF PROFESSOR BRIGGS",791,1709,7962,2,"a04e1916ba18"],
+["n2",1,"II / THE BIBLE THE ONLY FOUNTAIN OF DIVINE AUTHORITY",1712,2800,9777,0,"99a803c40205"],
+["n3",1,"III / THE REASON",2802,3853,9724,0,"3eb33b459007"],
+["n4",1,"IV / THE CHURCH",3856,4632,6895,0,"6a30832df0a9"],
+["n5",1,"V / THE INERRANCY OF HOLY SCRIPTURE",4634,6103,13441,0,"e3f1c33bd295"],
+["n6",1,"VI / THE AUTHENTICITY OF HOLY SCRIPTURE",6106,6735,5815,0,"296a011bc782"],
+["n7",1,"VII / WHO WROTE ISAIAH?",6738,7811,9489,0,"7f03de5c16e5"],
+["n8",1,"VIII / PROGRESSIVE SANOTIFICATION AFTER DEATH",7814,9721,17882,0,"f2c91e5cfa9e"]
+]}

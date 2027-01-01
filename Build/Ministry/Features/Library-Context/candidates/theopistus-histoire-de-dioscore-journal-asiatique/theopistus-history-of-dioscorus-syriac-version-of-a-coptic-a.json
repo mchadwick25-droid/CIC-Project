@@ -1,0 +1,483 @@
+{
+ "schema_version": 1,
+ "work_key": "theopistus-histoire-de-dioscore-journal-asiatique/theopistus-history-of-dioscorus-syriac-version-of-a-coptic-a",
+ "file": "theopistus_histoire-de-dioscore-journal-asiatique-1903-fra_nau1903.txt",
+ "title": "History of Dioscorus of Alexandria, attributed to his disciple Theopistus",
+ "row_ids": [
+  "theopistus_histoire-de-dioscore-journal-asiatique-1903-fra_nau1903--histoire-de-dioscore-miaphysite"
+ ],
+ "work_lines": [
+  163,
+  17179
+ ],
+ "in_brief": "An admiring life of Dioscorus, deposed patriarch of Alexandria, presented as his disciple's account of Chalcedon, exile at Gangra and death. It is fiercely opposed to the council and full of speeches, visions and miracles. Its date and origin are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work presents itself as by Theopistus, Dioscorus's disciple, who says he hid and wrote it in \"the city of Pentapolis\" after a warning two months after Dioscorus's death. Nau reads \"the Pentapolis\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17022,
+     "words": "Et deux mois après sa mort saint Pierre"
+    },
+    {
+     "line": 17029,
+     "words": "allai à la ville de Pen"
+    },
+    {
+     "line": 17052,
+     "words": "Je témoigne devant Dieu que j’ai écrit la vérité"
+    },
+    {
+     "line": 17034,
+     "words": "Dans la Pentapole"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Nau reports that Assemani judged it a later invention. Nau doubts this: Peter is called \"now a priest\", which suggests early writing, and an account by Theopistus may lie behind a reworked text.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "Il semblerait donc assez naturel de supposer avec"
+    },
+    {
+     "line": 472,
+     "words": "L’archidiacre Pierre, lequel est maintenant"
+    },
+    {
+     "line": 530,
+     "words": "Mais il nous semble peu probable a priori que"
+    },
+    {
+     "line": 581,
+     "words": "Peu après la mort de Dioscore, on écrivit en"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Nau proposes Egyptian accounts soon after Dioscorus died, then a reworking after 512. A vision naming Severus as patriarch of Antioch places the present form after 512.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 484,
+     "words": "Cependant, Dioscore, dans une vision, apprend"
+    },
+    {
+     "line": 587,
+     "words": "Après l’an 5 12, l’un des rhéteurs"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The writer addresses friends, brothers and a faithful people, and at the close asks them to believe that he has not written down all the miracles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13487,
+     "words": "Mes amis, j’apprends à votre affection quels"
+    },
+    {
+     "line": 16124,
+     "words": "ô peuple fidèle, que de tout cet argent"
+    },
+    {
+     "line": 17052,
+     "words": "Je témoigne devant Dieu que j’ai écrit la vérité"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It opens by saying it will tell the struggles the writer and Dioscorus went through, and how those who met at Chalcedon left the orthodox faith after first fighting for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13487,
+     "words": "Mes amis, j’apprends à votre affection quels"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Nau calls it a panegyric, in which a few facts, likely historical in his view, frame visions, speeches and wonders. He does not vouch for many details.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 640,
+     "words": "écrit que la présente histoire est un panégyrique"
+    },
+    {
+     "line": 643,
+     "words": "Les faits ont chance d’être"
+    },
+    {
+     "line": 419,
+     "words": "Nous sommes loin de nous porter garants"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The narrator is wholly on Dioscorus's side. He calls the council of Chalcedon wicked and impious, a departure from the orthodox faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13487,
+     "words": "Mes amis, j’apprends à votre affection quels"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "It makes Pulcheria an adulteress in love with Marcian. Nau notes that its tale of a gift apple is told elsewhere of Theodosius, Eudoxia and Paulinus, and that orthodox authors say Marcian respected her virginity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13638,
+     "words": "adultère la prit et l’envoya aussitôt secrètement"
+    },
+    {
+     "line": 13659,
+     "words": "Cette histoire est racontée de Théodose, Eudoxie et Paulin"
+    },
+    {
+     "line": 13717,
+     "words": "Marcien respecta la virginité de Pulchérie"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Nau found nothing like the letter it quotes as Leo's to Marcian, and calls blasphemous, among Leo's letters to Marcian. He suggests the author had Leo's Tome in mind.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14088,
+     "words": "Nous n’avons pas trouvé de lettre analogue"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Nau had thought Dioscorus's quotations of popes Liberius and Innocent invented, then found the Innocent words in a letter published from Arabic. The letter may not be genuine, but the speeches are not wholly invented.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 427,
+     "words": "Ainsi, nous regardions comme"
+    },
+    {
+     "line": 434,
+     "words": "Il ne s’ensuit pas nécessairement que la lettre"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Nau prints a Syriac text with his French translation. He thinks the Syriac was made from Greek, and says newly found Coptic fragments will help establish which text is the original.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 593,
+     "words": "le syriaque que nous publions semble être une traduction"
+    },
+    {
+     "line": 17173,
+     "words": "M. Crum a trouvé des fragments coptes anciens"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Nau prints the Syriac from a thirteenth-century Paris manuscript written at Antioch, completed from one at Oxford, with variants from two fragmentary London manuscripts, one of the tenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 920,
+     "words": "La présente publication"
+    },
+    {
+     "line": 504,
+     "words": "Nous dirons plus loin qu’elle figure"
+    },
+    {
+     "line": 925,
+     "words": "Nous donnons les variantes de deux manuscrits"
+    },
+    {
+     "line": 964,
+     "words": "Nous avons donc pu compléter le manuscrit de"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "In this scanned copy the Syriac was not recovered. The introduction and French can mostly be read, but parts of sections 9, 10 and 12 are badly garbled. Other articles separate the two instalments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "French translation and introduction recovered"
+    },
+    {
+     "line": 15008,
+     "words": "ont écrit Ica paroles"
+    },
+    {
+     "line": 15757,
+     "words": "faveur tie tes serviteurs"
+    },
+    {
+     "line": 13477,
+     "words": "(suite et fin"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Nau reports an Arabic version in Syriac script at Rome, opening with the same words. A closing note adds old Coptic fragments corresponding to sections 7, 13, 18, 19 (queried) and 20.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 970,
+     "words": "Une traduction arabe écrite en caractères syriaques"
+    },
+    {
+     "line": 17173,
+     "words": "M. Crum a trouvé des fragments coptes anciens"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Nau argues that the Coptic panegyric on Macarius of Tkow depends on this history and was built to expand a Scripture text Dioscorus quotes in it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 739,
+     "words": "Le panégyrique de Macaire de Tkoou"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Nau finds Egyptian traits, such as named Egyptian abbots and a bishop, and also many points of contact with the Plerophories that seem to betray a Palestinian origin.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 478,
+     "words": "une origine égyptienne, comme la mention de Victor"
+    },
+    {
+     "line": 487,
+     "words": "On trouve aussi de nombreux points de"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dioscorus and Marcian argue over Leo before the council",
+   "ref": "§7, second part",
+   "lines": [
+    14562,
+    14836
+   ],
+   "anchor": {
+    "line": 14669,
+    "words": "core répondit à l’empereur"
+   },
+   "speaker": "Theopistus, reporting Emperor Marcian and Dioscorus",
+   "questions": [
+    "C6.S7",
+    "C6.S2"
+   ],
+   "establishes": "Dioscorus asks what the fathers' faith lacks and tells the emperor, no bishop, to let the bishops debate it. Marcian calls Leo first of archbishops; Dioscorus answers that Satan was first of creation.",
+   "limit": "A partisan story of an audience before the council, with speeches shaped to praise Dioscorus. It is evidence of how his admirers remembered it, not of what was said."
+  },
+  {
+   "id": "p2",
+   "label": "The emperor hesitates, then presses Leo's letter on Chalcedon",
+   "ref": "§8-9",
+   "lines": [
+    14837,
+    15141
+   ],
+   "anchor": {
+    "line": 14845,
+    "words": "l’empire sur le corps m’a été confié"
+   },
+   "speaker": "Theopistus, reporting Marcian, a hermit, the bishops and Dioscorus",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "Marcian says bodies are his charge and souls the bishops'; a bribed envoy reverses a hermit's warning; Dioscorus asks whether emperor or Messiah leads the council.",
+   "limit": "Told from Dioscorus's side and hostile to Marcian. Nau thinks the mission to the hermit was imagined; this is not a record of the council's sessions. The scan is badly damaged in section 9."
+  },
+  {
+   "id": "p3",
+   "label": "Letters and anathemas against those who accept Chalcedon",
+   "ref": "§11",
+   "lines": [
+    15295,
+    15632
+   ],
+   "anchor": {
+    "line": 15579,
+    "words": "Voilà quelle sera ma foi, de moi Dio"
+   },
+   "speaker": "Letters given as Dioscorus's, written down and carried by Theopistus; Juvenal, Basil, Leontius and Panopropius reply",
+   "questions": [
+    "C1.S2",
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "The letters rebuke Juvenal, anathematise two natures in Christ after the indivisible union, and confess divinity and humanity united without change or confusion.",
+   "limit": "Letters as this narrative gives them; Nau says they may be Theopistus's own writing or from a lost source. They state one side's faith."
+  },
+  {
+   "id": "p4",
+   "label": "Alms in exile: Dioscorus gives a merchant's gold away",
+   "ref": "§14",
+   "lines": [
+    16039,
+    16187
+   ],
+   "anchor": {
+    "line": 16146,
+    "words": "je ne mangerais pas encore l’aumône de"
+   },
+   "speaker": "Theopistus, reporting a merchant, grumbling disciples and Dioscorus",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "Dioscorus gives the gift away while his disciples go short; he will not eat from it, not knowing it was justly gained, preferring to work or beg.",
+   "limit": "An edifying story praising a teacher, told by a disciple's voice. It shows an ideal of giving and clean gain, not general practice."
+  },
+  {
+   "id": "p5",
+   "label": "The bishop of Gangra demands church goods and is anathematised",
+   "ref": "§15",
+   "lines": [
+    16188,
+    16376
+   ],
+   "anchor": {
+    "line": 16239,
+    "words": "si tu es évêque, l’apôtre Pierre te"
+   },
+   "speaker": "Theopistus, reporting the bishop of Gangra, Peter the archdeacon and Dioscorus",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "The bishop calls Dioscorus deposed and demands church treasure; Dioscorus answers that bishops must not lord it over others and anathematises him; servants then manhandle Dioscorus.",
+   "limit": "The exiles' own side of a quarrel with their keeper. The opposing bishop's words are written by his enemies."
+  },
+  {
+   "id": "p6",
+   "label": "Healings, an angel at the church door and two merchants",
+   "ref": "§16-18",
+   "lines": [
+    16377,
+    16711
+   ],
+   "anchor": {
+    "line": 16395,
+    "words": "en criant ; * Vive le Dieu de ce diacre"
+   },
+   "speaker": "Theopistus, narrating as a witness",
+   "questions": [
+    "C13.S3",
+    "C13.S5",
+    "C11.S1"
+   ],
+   "establishes": "Dioscorus's blood and shoes heal; an angel frightens the bishop into submission; two Jewish merchants feign illness, are struck lame and withered, then healed and baptised.",
+   "limit": "Miracle stories told to praise a saint. The episode of the merchants casts Jews as tricksters and should not be read as evidence about Jews."
+  },
+  {
+   "id": "p7",
+   "label": "A liturgy at Gangra with angels and light on the altar",
+   "ref": "§19, first part",
+   "lines": [
+    16712,
+    16821
+   ],
+   "anchor": {
+    "line": 16756,
+    "words": "main et commença la grande anaphore des apôtres"
+   },
+   "speaker": "Theopistus, reporting Dioscorus, Peter and Paphnutius",
+   "questions": [
+    "C7.S2",
+    "C7.S4",
+    "C13.S4"
+   ],
+   "establishes": "On a feast day Dioscorus says Paul, John, Luke and Christ have read the lessons. Peter begins the apostles' anaphora; angels sing, the Spirit is invoked, light descends, and they communicate.",
+   "limit": "A visionary account of one celebration. The order it mentions hints at this writer's expectations of worship; the wonders are part of the praise."
+  },
+  {
+   "id": "p8",
+   "label": "Dioscorus's last warning, deathbed prayer and burial",
+   "ref": "§20",
+   "lines": [
+    16921,
+    17064
+   ],
+   "anchor": {
+    "line": 16982,
+    "words": "pécheur. Que ceux qui se tiennent au passage"
+   },
+   "speaker": "Theopistus, reporting Dioscorus's last words",
+   "questions": [
+    "C3.S5",
+    "C12.S5",
+    "C3.S8"
+   ],
+   "establishes": "Dioscorus foretells the son of perdition. He prays not to be frightened on the way, met by the river of fire or barred by gatekeepers. He is buried with chants and the offering.",
+   "limit": "Prophecy and prayer put in a dying man's mouth by an admiring narrator. It shows one circle's picture of the soul's passage and the last days."
+  }
+ ]
+}

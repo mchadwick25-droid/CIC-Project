@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "bucer-judgement-of-martin-bucer-concerning-divorce/bucer-de-regno-christi-on-marriage-and-divorce-in-milton-s-e",
+ "file": "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820.txt",
+ "title": "Martin Bucer on marriage and divorce, from The Kingdom of Christ, in John Milton's English",
+ "row_ids": [
+  "bucer_judgement-of-martin-bucer-concerning-divorce-in-milton-doctrine-and-discipline-of-divorce_1820--bucer-de-regno-christi-on-marriage-and-divorce-in-milton-s"
+ ],
+ "work_lines": [
+  6087,
+  8514
+ ],
+ "in_brief": "Martin Bucer argues to Edward VI that rulers, not the pope's courts, should govern marriage, and may allow divorce and remarriage for more than adultery. John Milton translated and shortened it to support his own case, so his voice stands beside Bucer's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The treatise is by Martin Bucer; John Milton put it into English, adding his own preface, headnotes and postscript.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6866,
+     "words": "written by Martin Bucer to"
+    },
+    {
+     "line": 6854,
+     "words": "John  Milton,"
+    },
+    {
+     "line": 8443,
+     "words": "Thus  far  Martin  Bucer"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Bucer wrote it to King Edward VI as part of his book on the Kingdom of Christ. The repository header dates Milton's English to 1644 and Bucer's original to 1550.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6096,
+     "words": "WRITTEN  TO  EDWARD  THE  SIXTH"
+    },
+    {
+     "line": 8,
+     "words": "from  Bucer's  De  regno  Christi  (1550)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Bucer addresses the English king directly, asking him to take on the just ordering of marriage. Milton addresses the Parliament of England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6878,
+     "words": "require  from  your  sacred  majesty"
+    },
+    {
+     "line": 6107,
+     "words": "TO  THE  PARLIAMENT  OF  ENGLAND."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Milton published it to back his own book on divorce with Bucer's authority, against those who called his view new and licentious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6101,
+     "words": "is  here  confirmed  and  justified  by  the  authority  of"
+    },
+    {
+     "line": 6605,
+     "words": "licentious,  new,  and  dangerous"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Milton says he reached the same view before reading Bucer, whose work on divorce he first heard of after his own second edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6574,
+     "words": "came  to  hear  that  Martin  Bucer  had  written  much"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is one part of a larger reform programme. Milton says Bucer set out fourteen heads and gave divorce almost as much space as all the rest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6436,
+     "words": "reduced  his  model  of  reformation  to  fourteen  heads"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Bucer argues as a reformer against papal canon law, which he says took marriage cases from civil rulers and forbids true divorce with remarriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6904,
+     "words": "the  Antichrist  of  Rome,  to  get  the  imperial"
+    },
+    {
+     "line": 7162,
+     "words": "will  they  permit  a  final  divorce"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Bucer's original is Latin; what is read here is Milton's English. Milton refers readers to the Latin for a chapter he leaves out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8208,
+     "words": "know  further  I  commend  to  the  Latin  original"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is not Bucer's whole discussion. Milton omits or summarises a number of chapters and says outright that he has epitomised it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8445,
+     "words": "not  to  have  epitomized"
+    },
+    {
+     "line": 6942,
+     "words": "I  omit;  only"
+    },
+    {
+     "line": 7608,
+     "words": "spare  the  translating."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is an 1820 London printing of Milton's divorce tracts. Its title page names the editor only as \"a Civilian\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55,
+     "words": "A   CIVILIAN"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1820"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Bucer argues from scripture, and also from the laws of Christian Roman emperors and from church fathers, naming Jerome, Origen and, for a comment he quotes on 1 Corinthians 7, Ambrose.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6895,
+     "words": "emperors acknowledging,  and"
+    },
+    {
+     "line": 7706,
+     "words": "Hence  Ambrose,  upon  that  place"
+    },
+    {
+     "line": 7361,
+     "words": "Ye  see  Origen  and  the  doctors  of  his  age"
+    },
+    {
+     "line": 7213,
+     "words": "Jerome  also,  though  zealous  of"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Milton reports that Bucer's heirs and friends first published the book at Basel, through Oporinus, and dedicated it to Christian III of Denmark.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6441,
+     "words": "published  this  his  book  by  Oporinus  at  Basil"
+    },
+    {
+     "line": 6439,
+     "words": "of  his  heirs  and  learned  friends"
+    },
+    {
+     "line": 6453,
+     "words": "Christian  III.  a  worthy  and  pious  king"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Short headnotes such as \"I omit\" or \"This is his third Axiom\" are Milton speaking, not Bucer. Some chapters appear here only as a heading or Milton's summary.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7564,
+     "words": "This  is  his  third  Axiom,  whereof  there  needs  no"
+    },
+    {
+     "line": 7629,
+     "words": "This  Chapter  also  I  omit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A chapter heading shows Bucer also holding that adultery should be punished with death. Milton left that chapter's text out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7627,
+     "words": "That  adultery  is  to  be  punished  with  death"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "Milton's postscript says Bucer wrote this treatise on divorce \"in England and for England\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8468,
+     "words": "in  England  and  for  England"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The ruler's duty over marriage",
+   "ref": "Ch. XV",
+   "lines": [
+    6857,
+    6938
+   ],
+   "anchor": {
+    "line": 6878,
+    "words": "require  from  your  sacred  majesty"
+   },
+   "speaker": "Bucer to Edward VI",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Bucer holds that marriage is a civil matter: the church teaches, but rulers must make laws for contracting, keeping and, where needed, dissolving it.",
+   "limit": "One reformer's proposal to one king. His claim that Rome seized these cases by fraud and force is polemic."
+  },
+  {
+   "id": "p2",
+   "label": "Elders who watch over marriages",
+   "ref": "Ch. XXI",
+   "lines": [
+    7105,
+    7150
+   ],
+   "anchor": {
+    "line": 7113,
+    "words": "every church  be  ordained  certain  grave  and  godly"
+   },
+   "speaker": "Bucer",
+   "questions": [
+    "C8.S4",
+    "C8.S2"
+   ],
+   "establishes": "Each church should appoint grave men to watch husbands' and wives' duties and warn offenders; contempt goes to the magistrate, who may punish.",
+   "limit": "A proposed discipline, not evidence that it was practised. The wife's subjection stands beside the husband's duty to love."
+  },
+  {
+   "id": "p3",
+   "label": "Divorce and remarriage in the early church",
+   "ref": "Ch. XXII to XXIV",
+   "lines": [
+    7150,
+    7408
+   ],
+   "anchor": {
+    "line": 7152,
+    "words": "what  the  ancient  churches  have  thought"
+   },
+   "speaker": "Bucer",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Bucer argues that early emperors allowed remarriage after divorce and that some fathers and bishops tolerated it, though Augustine and others taught against it.",
+   "limit": "A reformer's reading of the fathers for his own case. He denies that Christ's command may be waived, and argues that remarriage agrees with it. Line 7185 prints \"Austria\" for Austin (Augustine); compare line 7419."
+  },
+  {
+   "id": "p4",
+   "label": "Christ, Moses and divorce",
+   "ref": "Ch. XXVI to XXVIII",
+   "lines": [
+    7450,
+    7556
+   ],
+   "anchor": {
+    "line": 7483,
+    "words": "Now  what  the  Lord  permitted  to  his  first-born"
+   },
+   "speaker": "Bucer, translated by Milton",
+   "questions": [
+    "C8.S4",
+    "C5.S8"
+   ],
+   "establishes": "Argues that what God commanded Israel about divorce also belongs to Christians, and that Christ gave no new civil law but recalled men to the right meaning.",
+   "limit": "An argument about how to read Jesus' words, and one side of a disputed question. Bucer rests much on his reading of Deuteronomy 24 and Malachi 2."
+  },
+  {
+   "id": "p5",
+   "label": "Grounds beyond adultery",
+   "ref": "Ch. XXXVI",
+   "lines": [
+    7741,
+    7815
+   ],
+   "anchor": {
+    "line": 7745,
+    "words": "granted  it  for  other  causes  also"
+   },
+   "speaker": "Bucer",
+   "questions": [
+    "C8.S4",
+    "C5.S8"
+   ],
+   "establishes": "Bucer holds that since God's words cannot contradict each other, Christ must allow divorce for more than adultery, beginning with desertion in 1 Corinthians 7.",
+   "limit": "His own inference from scripture. He grants that Matthew names adultery only, and argues that other passages must widen it."
+  },
+  {
+   "id": "p6",
+   "label": "Civil-law causes of divorce",
+   "ref": "Ch. XXXVII",
+   "lines": [
+    7812,
+    7855
+   ],
+   "anchor": {
+    "line": 7844,
+    "words": "if he  beat  her,  she  had  the  like  liberty"
+   },
+   "speaker": "Bucer, reporting imperial law he approves",
+   "questions": [
+    "C8.S4",
+    "C8.S8"
+   ],
+   "establishes": "Lists offences for which husband or wife could divorce under Theodosius and Valentinian, including a husband beating his wife; the woman had to wait a year to remarry.",
+   "limit": "Old Roman law urged on a Christian prince, with unequal terms. It is not counsel for anyone facing harm today."
+  },
+  {
+   "id": "p7",
+   "label": "What marriage is for",
+   "ref": "Ch. XXXVIII and XXXIX",
+   "lines": [
+    7855,
+    7977
+   ],
+   "anchor": {
+    "line": 7945,
+    "words": "the  full  and  proper  and  main  end  of  marriage"
+   },
+   "speaker": "Bucer",
+   "questions": [
+    "C8.S4",
+    "C8.S2",
+    "C8.S5"
+   ],
+   "establishes": "Marriage asks for life together, shared faith and mutual duties; its main end is not sex or children but sharing all duties with goodwill and affection.",
+   "limit": "Bucer's definition, built to support divorce where those duties fail. It keeps the husband as head and asks the wife to obey."
+  },
+  {
+   "id": "p8",
+   "label": "Desertion frees the one deserted",
+   "ref": "Ch. XLI",
+   "lines": [
+    8140,
+    8200
+   ],
+   "anchor": {
+    "line": 8142,
+    "words": "Whether  the  husband  or  wife  deserted  may  marry"
+   },
+   "speaker": "Bucer",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "A husband who leaves his wife for a year without cause, neither supporting her nor, though able, signalling that he means to return, forfeits his right; a believer deserted without cause may seek another spouse.",
+   "limit": "One reformer's ruling, read from 1 Corinthians 7. He says the emperors had not ruled this way for a husband who deserts; the year's term is his own reading."
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "schema_version": 1,
+ "work_key": "eckhart-meister-eckhart-vol1-evans1924/meister-eckhart-german-works-in-english-evans-from-pfeiffer",
+ "file": "eckhart_meister-eckhart-vol1_evans1924.txt",
+ "title": "Meister Eckhart's German works in English, volume 1 (Evans, from Pfeiffer's text)",
+ "row_ids": [
+  "eckhart_meister-eckhart-vol1_evans1924--meister-eckhart-german-works-in-english-evans-from-pfeiffer"
+ ],
+ "work_lines": [
+  13,
+  27831
+ ],
+ "in_brief": "Evans's 1924 English of German sermons, tractates, sayings and dialogues given as Meister Eckhart's, from Pfeiffer's collection. Some pieces are left out and others swapped in. The sermons cannot be securely dated, and some ascriptions are doubted. Check the introduction's account of his condemnation against the bull.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives these pieces as Eckhart's. Pfeiffer believed no important item would prove wrongly attributed; Evans says a few of his attributions seem wrong.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "believe 1 need not fear that any important item"
+    },
+    {
+     "line": 564,
+     "words": "attributions would seem to have been wrongly made"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is volume 1 of Evans's 1924 London English, made from Pfeiffer's German. It omits Pfeiffer's six last, doubtful sermons and replaces some other numbers with pieces from elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39,
+     "words": "WITH SOME OMISSIONS AND ADDITIONS"
+    },
+    {
+     "line": 566,
+     "words": "In the following translation the six last and doubtful"
+    },
+    {
+     "line": 568,
+     "words": "been replaced by substitutes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Pfeiffer found no data for ordering the sermons by date. He thought numbers 105-110 perhaps among the earliest, about 1307; Evans's numbering here stops at 104.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "putting them in order of age or time of delivery"
+    },
+    {
+     "line": 303,
+     "words": "his Vicar-Generalship in Bohemia"
+    },
+    {
+     "line": 1246,
+     "words": "CIV. Suffering"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Evans says Eckhart preached in German to lay people and communities such as Beguines, Beghards and Friends of God, as well as to religious of his own Order.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 436,
+     "words": "For he had conceived the then novel idea of instructing"
+    },
+    {
+     "line": 438,
+     "words": "Beguines, Beghards, Friends of God"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "One sermon says it is speaking of clerks and souls enlightened by God and scripture, then turns to a 'poor profane' person, ignorant of bodily discipline, who has taken a vow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2375,
+     "words": "ing here of clerks and those enlightened souls"
+    },
+    {
+     "line": 2376,
+     "words": "what about the poor profane"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The sermons open on scripture texts, but Pfeiffer says those texts seem chosen at random and the Sunday or feast is usually not given.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 313,
+     "words": "the sermons being prefaced by texts chosen"
+    },
+    {
+     "line": 314,
+     "words": "all reference to the Sunday or"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The book has four parts: sermons and collations, tractates, sayings, and the Liber Positionum, which Pfeiffer describes as dialogues between master and pupil.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 350,
+     "words": "dialogues between master and pupil"
+    },
+    {
+     "line": 817,
+     "words": "The discourses read aloud in monasteries"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Some of the Sayings are other people's report of Eckhart: they tell what he said in a sermon and how he answered when asked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24326,
+     "words": "Meister Eckhart said in a sermon"
+    },
+    {
+     "line": 24333,
+     "words": "On being asked the reason why"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Pfeiffer gathered the German from manuscripts and printed books. He says many pieces survive only in late, bad copies, where confused or missing sentences could not be restored.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78,
+     "words": "collect out of manuscripts and printed books"
+    },
+    {
+     "line": 358,
+     "words": "With the numerous pieces preserved only"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The preacher often reports what the doctors or masters hold and then presses his own view, as on what burns in hell.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3983,
+     "words": "Doctors reply with one"
+    },
+    {
+     "line": 3984,
+     "words": "But I maintain"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The German behind this English is mostly the Alemannic High German of Strassburg; Pfeiffer says other dialects appear only rarely and in late manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 378,
+     "words": "written almost entirely in"
+    },
+    {
+     "line": 381,
+     "words": "only rarely and in late MSS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Baeumker finds nearly all the passages Eckhart's Latin defence cites from Benedictus deus in the German Book of Divine Consolation. Tractate V here, opening with those words, is the Book of Godly Comfort.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "eckhart_lateinische-rechtfertigungsschrift-lat_daniels1923.txt",
+     "line": 338,
+     "words": "Tat finden sich, wie Büttner sah"
+    },
+    {
+     "line": 18492,
+     "words": "THE BOOK OF GODLY COMFORT"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Evans says Eckhart never recanted, though willing to retract proven error. The 1329 bull, as Denifle prints it, reports that before death he revoked the articles as to any heretical sense.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 486,
+     "words": "recantation of his teaching"
+    },
+    {
+     "file": "ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd2-deu-lat_1886.txt",
+     "line": 35586,
+     "words": "Bulle Johanns XXII"
+    },
+    {
+     "file": "ehrle-denifle_archiv-literatur-kirchengeschichte-mittelalters-bd2-deu-lat_1886.txt",
+     "line": 35813,
+     "words": "in fine vite sue fidem catholicam profitens predictos"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some pieces are partial or doubtful: only Part I of the Book of Godly Comfort is given, and a note calls one short piece on detachment an excerpt of doubtful authorship.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18558,
+     "words": "Only Part I is givon here"
+    },
+    {
+     "line": 13504,
+     "words": "Authorship doubtful. Excerpt only"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "Pfeiffer had no outside evidence that Eckhart wrote the fourth part, the Liber Positionum. He gave it to him because its outlook seemed unmistakably Eckhart's and he met its pieces only among Eckhart's writings.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 347,
+     "words": "I had no external evidence of Eckhart"
+    },
+    {
+     "line": 348,
+     "words": "genius and characteristic outlook seem to me"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Evans says Eckhart's writings were passed on secretly for at least two generations after his death, and after 1329 survived mostly under other names.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 532,
+     "words": "gradually lost all"
+    },
+    {
+     "line": 533,
+     "words": "his writings survived mostly under other"
+    },
+    {
+     "line": 536,
+     "words": "secretly passed"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where particular sermons were preached: Pfeiffer's preface and Evans's introduction, lines 62-600"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God speaking his Word in a silent soul",
+   "ref": "Sermon I",
+   "lines": [
+    1418,
+    1790
+   ],
+   "anchor": {
+    "line": 1456,
+    "words": "not running out"
+   },
+   "speaker": "The preacher, in Evans's English of Pfeiffer's text",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God speaks in the ground of the soul, which images and the senses cannot reach; the hearer is to withdraw, be still and let God act, in unknowing.",
+   "limit": "The preacher says this holds only for the perfected person walking in God's way. It is preaching, which argues from scripture and authorities."
+  },
+  {
+   "id": "p2",
+   "label": "Good works, pious practices and vows",
+   "ref": "Sermon III",
+   "lines": [
+    2118,
+    2390
+   ],
+   "anchor": {
+    "line": 2326,
+    "words": "Outward works were instituted and appointed"
+   },
+   "speaker": "The preacher, in Evans's English of Pfeiffer's text",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "Prayer, fasting and like practices train the outer person. One with real inner experience may drop them while it lasts, even vowed ones; an untrained person may give up a vowed practice that hinders.",
+   "limit": "One sermon's counsel. It treats vows before priests, such as marriage, differently; practices remain right when God's working is not felt, and vows resume when the experience ends."
+  },
+  {
+   "id": "p3",
+   "label": "Self-will, hell and asking for prayers",
+   "ref": "Sermon XIII",
+   "lines": [
+    3931,
+    4092
+   ],
+   "anchor": {
+    "line": 3983,
+    "words": "what burns in hell"
+   },
+   "speaker": "The preacher, in Evans's English of Pfeiffer's text",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Against the doctors' answer that self-will burns in hell, he says it is 'not', the lack of what the blessed have. He urges works done without why.",
+   "limit": "One preacher's speculative reading of hell. The wording 'not' is Evans's and needs the German beside it."
+  },
+  {
+   "id": "p4",
+   "label": "Give up everything, and pray only for God's will",
+   "ref": "Sermon LV, God made the poor for the rich",
+   "lines": [
+    9151,
+    9268
+   ],
+   "anchor": {
+    "line": 9189,
+    "words": "Never pray for any mortal"
+   },
+   "speaker": "The preacher, in Evans's English of Pfeiffer's text",
+   "questions": [
+    "C14.S1",
+    "C10.S2",
+    "C7.S3"
+   ],
+   "establishes": "God repays what is lent to his poor; one should seek and pray for God's will alone, and take sickness or whatever comes as that will.",
+   "limit": "One collation, or spoken discourse; Evans added its closing line, which names Eckhart, from Wackernagel's text. Its counsel to the sick is one preacher's blunt answer."
+  },
+  {
+   "id": "p5",
+   "label": "Sacraments as signs that can become hindrances",
+   "ref": "Sermon LXXVI, part 4, Hindrances",
+   "lines": [
+    12119,
+    12233
+   ],
+   "anchor": {
+    "line": 12170,
+    "words": "indulgence in sheer"
+   },
+   "speaker": "The preacher, in Evans's English of Pfeiffer's text",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Sinners, pious people resting in the sacraments or in re-confessing, and those clinging to Christ's manhood apart from his godhead are all held back.",
+   "limit": "He calls the sacraments signs that all point to one reality, and faults resting in the sign. It is one sermon."
+  },
+  {
+   "id": "p6",
+   "label": "The poor in spirit will, know and have nothing",
+   "ref": "Sermon LXXXVII",
+   "lines": [
+    13483,
+    13695
+   ],
+   "anchor": {
+    "line": 13655,
+    "words": "Why I pray God to rid me of God"
+   },
+   "speaker": "The preacher, in Evans's English of Pfeiffer's text",
+   "questions": [],
+   "establishes": "Inner poverty is willing nothing, knowing nothing and having nothing, even no will to do God's will; the preacher speaks of being free of God and creatures.",
+   "limit": "Daring speculative language that the preacher himself says not everyone will follow. Read it whole; single lines mislead."
+  },
+  {
+   "id": "p7",
+   "label": "Detachment above love and humility, and what prayer can change",
+   "ref": "Tractate IX, Detachment",
+   "lines": [
+    20280,
+    20718
+   ],
+   "anchor": {
+    "line": 20480,
+    "words": "he has denied it thee already in his eternity"
+   },
+   "speaker": "The writer of the tractate",
+   "questions": [
+    "C14.S2",
+    "C7.S3"
+   ],
+   "establishes": "Detachment is ranked the highest virtue. God is unmoved; he saw each prayer from eternity and granted or refused it then, yet good works are not in vain. The wholly detached heart asks for nothing.",
+   "limit": "A treatise's argument about God's changelessness, not pastoral comfort for one person."
+  },
+  {
+   "id": "p8",
+   "label": "Comfort in loss and suffering",
+   "ref": "Tractate V, Book of Godly Comfort, Part I",
+   "lines": [
+    18490,
+    18678
+   ],
+   "anchor": {
+    "line": 18656,
+    "words": "all sorrow comes from love of that"
+   },
+   "speaker": "The writer of the book",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Three kinds of trouble are named; comfort is in God alone, sorrow comes from loving what can be lost, and the just person is not cast down.",
+   "limit": "Only the first of the book's three parts is here. It is consolation by argument, one author's answer."
+  }
+ ]
+}

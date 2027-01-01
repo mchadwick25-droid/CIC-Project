@@ -1,0 +1,11 @@
+{"file":"world-missionary-conference_edinburgh-1910-v9-history-and-records_1910.txt","sha256":"16609b3ef1ff546c76c17db09aca7ccb14167cafe321cbd8dd068cafb70a6f4d","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":121361,"covered":0.942,"families":{"part":{"n":4,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":9469,"ok":true},"session":{"n":3,"missing":0,"resets":0,"quality":1.0,"clean":1.0,"median_words":1021,"ok":true}},"contents_lines":[[73,124],[77,190],[138,142],[173,202],[204,214],[218,219],[1796,2302],[1931,4136],[2718,2742],[2804,2885],[3000,4605],[3156,3213],[4264,4390],[4474,4501],[4513,4568],[4607,4724],[4617,4684],[4734,4879],[4885,4953],[5961,5968]]},"sections":[
+["contents",1,"CONTENTS",71,242,587,1,"d0afa922466d"],
+["part1",1,"PART I / HISTORY",245,1463,9469,0,"cd2edf9553af"],
+["part2",1,"PART II / RECORDS",1466,8116,27712,0,"c7e3f5ee692a"],
+["part2/session1",2,"FIRST SESSION",7022,7195,1155,0,"30084df6b941"],
+["part2/session2",2,"SECOND SESSION",7197,7333,887,0,"ac6ec2edf919"],
+["part2/session3",2,"THIRD SESSION",7335,8116,3246,0,"cbdbfe320ecc"],
+["part3",1,"PART III / THE CONTINUATION / COMMITTEE",8119,8336,1570,0,"66c7b270080d"],
+["part4",1,"PART IV / ADDRESSES / DELIVERED AT THE / EVENING MEETINGS",8339,17266,75576,0,"b4bc2f55f747"],
+["index",1,"INDEX",17269,19420,6373,1,"5976c69c605d"]
+]}

@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "anf09-gospel-of-peter-diatessaron-origen-commentar/the-gospel-of-peter",
+ "file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+ "title": "The Gospel of Peter (Akhmim fragment)",
+ "row_ids": [
+  "anf09_gospel-of-peter-diatessaron-origen-commentaries--the-gospel-of-peter"
+ ],
+ "work_lines": [
+  624,
+  788
+ ],
+ "in_brief": "A broken piece of a passion and resurrection story told in Peter's name, found in Egypt. A bishop of Antioch, Serapion, wrote a work refuting it. It lays blame on the Jews, so read it with care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The fragment narrates the trial's end, crucifixion, burial, guard at the tomb, resurrection, and the women at the empty tomb, then the disciples' return home.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 634,
+     "words": "But of the Jews none washed his hands"
+    },
+    {
+     "line": 757,
+     "words": "And at dawn upon the Lord’s day Mary"
+    },
+    {
+     "line": 784,
+     "words": "But I Simon Peter and Andrew"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The narrator speaks as Simon Peter. The editor's introduction calls him the ostensible author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 784,
+     "words": "But I Simon Peter and Andrew"
+    },
+    {
+     "line": 515,
+     "words": "the ostensible author, Peter, and Andrew"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Serapion, as Eusebius quotes him, counted this gospel among writings falsely ascribed to the apostles.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33706,
+     "words": "intelligently the writings falsely ascribed to them",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 33710,
+     "words": "all of you held the true faith, and as I had not read the Gospel",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Rutherfurd reports disagreement: Harnack assigns the work to the first quarter of the second century; Armitage Robinson and others place it later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 619,
+     "words": "Harnack assigns it to"
+    },
+    {
+     "line": 620,
+     "words": "while Mr. Armitage Robinson"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "Eusebius reports that Serapion, bishop of Antioch, wrote a work refuting this gospel because some at Rhossus had been led by it into heterodox notions.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33696,
+     "words": "He wrote this last to refute",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 33698,
+     "words": "parish of Rhossus",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "Serapion says he got this gospel from successors of its first users, whom he calls Docetae, since most of their opinions belong to that teaching.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33741,
+     "words": "6. For having obtained this",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 33743,
+     "words": "successors of those who first used it, whom we call Docet",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Rutherfurd, introducing it, says the passion story follows the main lines of the canonical gospels, with important variations, and is much fuller between burial and resurrection.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 521,
+     "words": "which follows the main lines of"
+    },
+    {
+     "line": 523,
+     "words": "Of the events between the burial and the resurrection"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Rutherfurd says it is still doubtful whether the author used sources other than the canonical gospels.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 600,
+     "words": "Whether the author used any other sources than the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The fragment was found in 1886 in a grave at Akhmim in Upper Egypt, in a parchment codex dated between the eighth and twelfth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 436,
+     "words": "discovered by the French"
+    },
+    {
+     "line": 443,
+     "words": "The parchment codex is assigned to a date between the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The fragment begins in the middle of the Passion and breaks off in mid-sentence. What came before and after is missing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 511,
+     "words": "in the middle of the history of the Passion"
+    },
+    {
+     "line": 512,
+     "words": "ends in the middle of a"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Rutherfurd says the work blames the Jews and clears Pilate, in what he calls a later and more exaggerated form of a tendency he sees in John.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 609,
+     "words": "the Petrine Gospel seems to present a"
+    },
+    {
+     "line": 611,
+     "words": "to blame the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Rutherfurd finds features open to a Docetic reading. An earlier Eusebius editor, writing before the fragment appeared, saw no reason to conclude it taught that.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 614,
+     "words": "liable to a Docetic interpretation"
+    },
+    {
+     "line": 33776,
+     "words": "narrative rather than denying the truth of it",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 990,
+     "words": "April 15, 1890.",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 438,
+     "words": "It was published in 1892"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The fragment is in Greek; the translator refers to a corrected Greek text and notes places where he judges the Greek faulty.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 630,
+     "words": "A corrected Greek text will be found"
+    },
+    {
+     "line": 679,
+     "words": "The text here is"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "J. Armitage Robinson's translation, revised against a photographic facsimile; the introduction and synoptical table are by Andrew Rutherfurd.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "Introduction and Synoptical"
+    },
+    {
+     "line": 629,
+     "words": "carefully revised in accordance with the photographic facsimile."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Eusebius, as Rutherfurd quotes him, counts it among gospels heretics put out under the apostles' names. Rutherfurd says it is uncertain whether Eusebius knew the book himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 487,
+     "words": "he includes the Gospel of Peter among the"
+    },
+    {
+     "line": 497,
+     "words": "uncertain whether Eusebius himself was acquainted with the Gospel of"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Origen, as Rutherfurd quotes him, names the Gospel according to Peter or the Book of James as recording that Jesus' brothers were Joseph's sons by a former wife.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "the tradition that is recorded in the Gospel according to Peter or in"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Editor's introduction, lines 431-621, and the fragment, lines 624-788; Rhossus is known only as a place where it was read"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Editor's introduction, lines 431-621, and the fragment, lines 624-788"
+  },
+  {
+   "field": "place",
+   "looked_in": "Editor's introduction, lines 431-621; the find spot and a place of use are given, not a place of writing"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How one early writer is said to have judged this gospel",
+   "ref": "Editor's introduction",
+   "lines": [
+    445,
+    472
+   ],
+   "anchor": {
+    "line": 470,
+    "words": "a Gospel of Peter was in use in the church of Rhossus"
+   },
+   "speaker": "Andrew Rutherfurd, introducing, quoting Serapion from Eusebius",
+   "questions": [
+    "C5.S1c",
+    "C1.S7"
+   ],
+   "establishes": "A bishop first allowed it unread; later, having heard of heresy, he went through it and found most sound but some things added.",
+   "limit": "One bishop's judgment about one church, reaching us through Eusebius. It does not show how other churches treated the book.",
+   "read_with": "Eusebius, Church History, Book VI, ch. 12"
+  },
+  {
+   "id": "p2",
+   "label": "Mockery and crucifixion",
+   "ref": "Sections 1-5",
+   "lines": [
+    634,
+    689
+   ],
+   "anchor": {
+    "line": 652,
+    "words": "And he delivered him to the people on the day"
+   },
+   "speaker": "The narrator, writing as Peter",
+   "questions": [
+    "C1.S3",
+    "C11.S1"
+   ],
+   "establishes": "This account has Herod order the execution and 'the people' carry it out, and tells of a darkness and the cry 'My power'.",
+   "limit": "A writing under Peter's name, of disputed date. Its blame on the Jews is its own telling, not evidence of what happened, and has to be read critically."
+  },
+  {
+   "id": "p3",
+   "label": "The guard, the rising and the empty tomb",
+   "ref": "Sections 8-14",
+   "lines": [
+    706,
+    786
+   ],
+   "anchor": {
+    "line": 726,
+    "words": "And in the night in which the Lord’s day"
+   },
+   "speaker": "The narrator, writing as Peter",
+   "questions": [
+    "C1.S4"
+   ],
+   "establishes": "Soldiers and elders see figures leave the tomb with a cross following; women are later told he is risen; the disciples grieve and go home.",
+   "limit": "One writing's picture, going well beyond the four gospels. The fragment breaks off mid-sentence, so its ending is unknown."
+  }
+ ]
+}

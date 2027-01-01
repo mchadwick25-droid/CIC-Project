@@ -1,0 +1,14 @@
+{"file":"wellhausen_prolegomena-zur-geschichte-israels-deu_reimer1883.txt","sha256":"ce269ad9276524a631f18e500b4dd81fb716f9f9779f785335ebebc0344c15c2","extractor":"1.0","language":["deu"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["chapter",10,10,20564]],"evidence":{"words":175112,"covered":0.951,"families":{"chapter":{"n":10,"missing":1,"resets":0,"quality":0.89,"clean":1.0,"median_words":15027,"ok":true}},"contents_lines":[[7647,7707],[12634,13278],[23183,23512],[23960,24147],[23977,24122]]},"sections":[
+["introduction",1,"PROLEGOMENA »",79,97,23,1,"1e539591e162"],
+["preface",1,"Vorwort",100,1156,8563,1,"e799d0034a5e"],
+["chapter1",1,"Erstes Kapitel. / Der Ort des Golerdiehsten",1159,2997,14229,0,"832e5119561a"],
+["chapter2",1,"Zweites Kapitel.",3000,4548,12203,0,"c02c8c2a5844"],
+["chapter3",1,"Drittes Kapitel.",4551,6520,15027,0,"c23bc0d95439"],
+["chapter4",1,"Viertes Kapitel. / Die Priester und Leviten.",6523,8291,12628,0,"16a1964f8d51"],
+["chapter5",1,"Fünftes Kapitel.",8294,9222,6350,0,"c394b7c5912e"],
+["chapter6",1,"Sechstes Kapitel. / Die Chronik.",9225,12593,22992,0,"58b9a09dbf5f"],
+["chapter7",1,"Siebentes Kapitel. / Richter Samuelis und Könige.",12596,16515,27970,0,"beeb46c242d2"],
+["chapter8",1,"Achtes Kapitel.",16518,20561,28725,0,"8487f8dc28ff"],
+["chapter9",1,"Neuntes Kapitel.",20564,23146,18822,0,"c4f082ed8d63"],
+["chapter11",1,"Elftes Kapitel.",23149,24251,7531,0,"8825dc50b08e"]
+]}

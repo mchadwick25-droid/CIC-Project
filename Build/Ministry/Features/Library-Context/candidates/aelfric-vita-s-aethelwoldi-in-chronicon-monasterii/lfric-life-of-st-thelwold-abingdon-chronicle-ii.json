@@ -1,0 +1,357 @@
+{
+ "schema_version": 1,
+ "work_key": "aelfric-vita-s-aethelwoldi-in-chronicon-monasterii/lfric-life-of-st-thelwold-abingdon-chronicle-ii",
+ "file": "aelfric_vita-s-aethelwoldi-in-chronicon-monasterii-de-abingdon-v2-lat_stevenson1858.txt",
+ "title": "Ælfric's Life of Saint Æthelwold, bishop of Winchester",
+ "row_ids": [
+  "aelfric_vita-s-aethelwoldi-in-chronicon-monasterii-de-abingdon-v2-lat_stevenson1858--lfric-life-of-st-thelwold-abingdon-chronicle-ii"
+ ],
+ "work_lines": [
+  19885,
+  20442
+ ],
+ "in_brief": "A short Latin life of Æthelwold, monastic founder and bishop of Winchester, by an abbot Ælfric, a pupil of Winchester. It praises him, tells of the clerics he expelled, and reports wonders. Stevenson takes Ælfric for the archbishop of Canterbury, though he calls himself only an abbot. Stevenson prints one manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The prologue names the writer as Ælfric, an abbot and a pupil ('alumnus') of Winchester.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19890,
+     "words": "Alfricus  abbas,  Wintoniensis  alumnus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Stevenson accepts that this Ælfric was the archbishop of Canterbury, though the writer calls himself only an abbot. Mabillon thought him Ælfric of Abingdon, perhaps the same: Stevenson's index makes the archbishop an Abingdon monk.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19820,
+     "words": "It  is  assumed  that"
+    },
+    {
+     "line": 43675,
+     "words": "archbishop  of  Canterbury,  a  monk"
+    },
+    {
+     "line": 5813,
+     "words": "mus videtur Alfricus Abandoniensis",
+     "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The prologue says twenty years have passed since Æthelwold's death, which Stevenson puts in 984. Stevenson himself concludes it was written in 1006, the year he gives for Ælfric's death.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19894,
+     "words": "Dignum  ducens  clenique  aliqua  de  gestis  patris"
+    },
+    {
+     "line": 19836,
+     "words": "We  are  led  to  tlie  conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The prologue greets Bishop Kenulf and the brothers of Winchester.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19891,
+     "words": "episcopo  Kenulfo,  et  fratribus  Uuintoniensibus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says he records what he learned from faithful people, there and elsewhere, lest it be wholly forgotten for lack of writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19896,
+     "words": "commcndare,  transactis  videlicet  viginti  annis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A short Latin saint's life: a prologue, then numbered sections from Æthelwold's birth to his death, with dreams, wonders and reports of miracles at his tomb.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19903,
+     "words": "Explicit  prologus;  incipit  vita."
+    },
+    {
+     "line": 20400,
+     "words": "fieri  audivimus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer honours Æthelwold as 'our father' and a great teacher, and shows the Winchester clerics he expelled as proud and dissolute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19894,
+     "words": "de  gestis  patris"
+    },
+    {
+     "line": 20138,
+     "words": "malemorigerati  clerici"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The writer says he learned from faithful informants, and reports that Æthelwold himself, as bishop, told him of an experience before birth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19898,
+     "words": "quoe  apud  vos  vel  alios  a  fidelibus  didici"
+    },
+    {
+     "line": 19936,
+     "words": "gaudendo  nobis  narravit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Another Life, ascribed to Wolstan, shares much with this one. Mabillon thought Ælfric wrote first and that Wolstan repeats the same matter, often in the same words, with additions. Stevenson finds details peculiar to each.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 19799,
+     "words": "It  possesses  much  in  common"
+    },
+    {
+     "line": 19840,
+     "words": "Although  the  biography  by  Wolstan"
+    },
+    {
+     "line": 5815,
+     "words": "breviter mandavit",
+     "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt"
+    },
+    {
+     "line": 5843,
+     "words": "jdcirco pretulimus",
+     "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Stevenson prints it from what he calls the unique manuscript, Paris Latin 5862, apparently written in France in the eleventh century, with errors in names. Mabillon had earlier found the work in a Fécamp manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19845,
+     "words": "from  the  unique  mnuscript"
+    },
+    {
+     "line": 5816,
+     "words": "ms. codice Fiscamnensi",
+     "file": "wulfstan-winchester_vita-s-ethelwoldi-pl137-lat_migne1853.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Printed as Appendix I of Stevenson's Rolls Series edition of the Abingdon chronicle, volume II, 1858, with English marginal headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: London: Longman"
+    },
+    {
+     "line": 19788,
+     "words": "APPENDIX  I."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The Life is in Latin; the writer calls his own telling brief and rustic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19897,
+     "words": "brevi  quidem  narratione  niea"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is scan text of the print: marginal English headings are mixed into the Latin lines and words are misread, so check quotations against the page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 20187,
+     "words": "Dehinc  denique,  ex  inviclia  clericorum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Stevenson notes that the writer does not stress personal acquaintance with Æthelwold, and that the remark about hearing something from him stands in nearly the same words in Wolstan's Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19865,
+     "words": "own  personal"
+    },
+    {
+     "line": 19877,
+     "words": "but  the  same  statement"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement of where the Life was written: Stevenson's preface and prologue, lines 19791-19900"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Abingdon given to Æthelwold and endowed",
+   "ref": "Sections 7-9",
+   "lines": [
+    19997,
+    20070
+   ],
+   "anchor": {
+    "line": 20004,
+    "words": "Placuit  tunc  regi  Eadredo"
+   },
+   "speaker": "Ælfric, narrating",
+   "questions": [
+    "C13.S3",
+    "C10.S6"
+   ],
+   "establishes": "Queen Eadgifu has King Eadred keep Æthelwold from going abroad; the king gives him neglected Abingdon, land and money; at a feast there for the king the mead hardly runs down.",
+   "limit": "An admiring account of royal favour and a wonder by a pupil of Winchester, written some decades after the events."
+  },
+  {
+   "id": "p2",
+   "label": "Clerics expelled from Winchester and replaced by monks",
+   "ref": "Sections 12-14",
+   "lines": [
+    20137,
+    20186
+   ],
+   "anchor": {
+    "line": 20141,
+    "words": "repudiantes  uxores"
+   },
+   "speaker": "Ælfric, narrating",
+   "questions": [
+    "C6.S6",
+    "C6.S8"
+   ],
+   "establishes": "With King Edgar's leave Æthelwold drives out clerics accused of pride, gluttony and dropping unlawfully married wives for others; a royal officer orders them to become monks or go; three later conform.",
+   "limit": "Told wholly from the reforming side. The clerics' own account is not given here."
+  },
+  {
+   "id": "p3",
+   "label": "Poison from the clerics, survived by faith",
+   "ref": "Section 15",
+   "lines": [
+    20187,
+    20206
+   ],
+   "anchor": {
+    "line": 20187,
+    "words": "ex  inviclia  clericorum,  datum  est"
+   },
+   "speaker": "Ælfric, narrating",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "The writer says the clerics' envy led to poisoning the bishop; recalling Christ's words about deadly drink, he recovered and repaid no harm.",
+   "limit": "A miracle account in a saint's life; the charge against the clerics rests on this narrative."
+  },
+  {
+   "id": "p4",
+   "label": "Monasteries spread and Æthelwold governs them",
+   "ref": "Sections 17-20",
+   "lines": [
+    20217,
+    20292
+   ],
+   "anchor": {
+    "line": 20263,
+    "words": "mores  instituens,  obedientes  admonendo"
+   },
+   "speaker": "Ælfric, narrating",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Æthelwold buys and endows sites for houses of monks and sets nuns under an abbess; he visits monasteries, correcting the foolish with blows but gentle to the humble; he explains books to youths in English.",
+   "limit": "Praise by an admirer; 'blows' and 'terrible as a lion' are his words, offered as virtues."
+  },
+  {
+   "id": "p5",
+   "label": "His death and miracles at the tomb",
+   "ref": "Sections 26-29",
+   "lines": [
+    20386,
+    20441
+   ],
+   "anchor": {
+    "line": 20399,
+    "words": "sedem  ejus  episcopalem.  Ad  ejus"
+   },
+   "speaker": "Ælfric, partly citing Bishop Ælfheah",
+   "questions": [
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Æthelwold dies on 1 August and is buried at his see. The writer has heard of tomb miracles and tells two wonders: a blind man healed there, and a thief freed after a vision.",
+   "limit": "Reports the writer says he heard; one comes from Ælfheah, Æthelwold's successor."
+  }
+ ]
+}

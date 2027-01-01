@@ -1,0 +1,483 @@
+{
+ "schema_version": 1,
+ "work_key": "paiva-manso-historia-do-congo-documentos-por-1877/historia-do-congo-documentos-the-documents-after-1650",
+ "file": "paiva-manso_historia-do-congo-documentos-por_1877.txt",
+ "title": "History of Kongo in documents: the papers from after 1650",
+ "row_ids": [
+  "paiva-manso_historia-do-congo-documentos-por_1877--kongo-christianity-after-1650-tradition"
+ ],
+ "work_lines": [
+  10847,
+  17524
+ ],
+ "in_brief": "Separate papers on Kongo and Soyo from 1651 to the 1720s: letters of rulers and popes, Portuguese orders, a peace treaty, chronicle extracts and missionary quarrels. Few are by Kongo people. Each must be read as its own writer's account.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This part of the volume is a dossier of separate documents: royal orders, rulings and letters from Rome, rulers' letters, council opinions, chronicle extracts, a peace treaty and missionaries' reports.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10965,
+     "words": "Provisão concedendo aos capuchinhos"
+    },
+    {
+     "line": 11052,
+     "words": "Declara a congregação da Propaganda"
+    },
+    {
+     "line": 14066,
+     "words": "Artigos das pazes entre D. Pedro II"
+    },
+    {
+     "line": 12505,
+     "words": "extrahida da obra de António de Oliveira Cadornega"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writers differ from piece to piece. Kongo voices include King António I and Prince D. João Manuel; the Count of Soyo writes too, beside Portuguese officials, popes, bishops and Capuchins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11536,
+     "words": "Manifesto de guerra de D. António I"
+    },
+    {
+     "line": 13730,
+     "words": "Carta do príncipe de Congro D. João Manuel"
+    },
+    {
+     "line": 16152,
+     "words": "Carta de D. António Barreto da Silva, Conde de Sonho"
+    },
+    {
+     "line": 11257,
+     "words": "Escreve Alexandre vn a D. Garcia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "By their headings the documents run from 1651 into the 1720s. The closing exchange on the missions is a copy signed in June 1724.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10850,
+     "words": "por parte do rei do Congo a confirmação da paz"
+    },
+    {
+     "line": 17051,
+     "words": "30 de Maio de 1722"
+    },
+    {
+     "line": 17519,
+     "words": "22 de Junho de 1724"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Some items are extracts from Cadornega's work, dated 1680-81 by the editor, that tell of earlier years such as 1643 and 1647. They are later accounts, not records made then.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12984,
+     "words": "Extracto de Cadornega sobre o cabido de Congo em 1643"
+    },
+    {
+     "line": 13057,
+     "words": "com os hollandezes em 1647"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Most documents here are printed in Portuguese; papal letters, and the Count of Soyo's letters of 1701 and 1708, appear in Latin, and a few pieces in Italian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11262,
+     "words": "Etsi longis terrarum oceanique spatiis"
+    },
+    {
+     "line": 16156,
+     "words": "Sors quse méis antecessoribus"
+    },
+    {
+     "line": 16474,
+     "words": "Ego D. Paulo Generoso da Sylva"
+    },
+    {
+     "line": 11213,
+     "words": "Noi Luduvico Martino de Sosa"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The Latin letters of the Counts of Soyo are translations: the editor says the Portuguese letters are in the Capuchin archive in Rome, and he prints the Latin of the Bullarium Capucinorum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16219,
+     "words": "A carta em portuguez existe"
+    },
+    {
+     "line": 16551,
+     "words": "Damos a Iraducção segundo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The 1665 war manifesto of António I is incomplete. It is taken from António de Sousa de Macedo's Lisbon news-sheet, Mercurio Portuguez, which leaves out a long speech as too long to copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11563,
+     "words": "demasiada para se tresladar aqui"
+    },
+    {
+     "line": 11619,
+     "words": "António de Sousa de Macedo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Much of the dossier turns on crises: the 1665 war with Portugal, the fights over Kongo's throne, peace with Soyo and quarrels between Capuchins and local clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11536,
+     "words": "Manifesto de guerra de D. António I"
+    },
+    {
+     "line": 16567,
+     "words": "occasionaram a ruina total do dito reino"
+    },
+    {
+     "line": 14066,
+     "words": "Artigos das pazes entre D. Pedro II"
+    },
+    {
+     "line": 17077,
+     "words": "RELAÇÃO DAS MISSÕES"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Addressees vary: the king of Portugal and his officials, kings of Kongo, the Capuchin superiors in Rome, and, in the 1710 letter, someone the editor cannot identify because the address is missing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17203,
+     "words": "para Sua Magestade"
+    },
+    {
+     "line": 11257,
+     "words": "a D. Garcia, rei do Gongo"
+    },
+    {
+     "line": 16153,
+     "words": "o padre geral dos Capuchinhos"
+    },
+    {
+     "line": 16832,
+     "words": "porque lhe falta a direcção"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Each writer argues from a side. In the 1720s the Capuchin prefect accuses secular clergy of trading and charging for sacraments; the bishop defends them, calls trading unavoidable and leaves fees to a court inquiry.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17131,
+     "words": "o seu emprego é negociar"
+    },
+    {
+     "line": 17202,
+     "words": "Resposta do Sr. D. Fr. Manoel de Santa Catharina"
+    },
+    {
+     "line": 17346,
+     "words": "sem ella se não pode viver"
+    },
+    {
+     "line": 17362,
+     "words": "crimes que requerem judicial"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The editor's headings need checking against the text below: CLXII is headed Clement VII, but the letter itself opens 'Clemens Papa X'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12066,
+     "words": "Breve de Clemente VII para D. Garcia"
+    },
+    {
+     "line": 12070,
+     "words": "Clemens Papa X."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The text is Historia do Congo (Documentos), a posthumous work of the Visconde de Paiva Manso, published by the Lisbon Academy of Sciences in 1877. The held file is uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "OBRA POSTHUMA"
+    },
+    {
+     "line": 38,
+     "words": "VISCONDE DE PAIVA MANSO"
+    },
+    {
+     "line": 1,
+     "words": "publicada pela Academia Real das Sciencias de Lisboa"
+    },
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor draws the documents from various places, among them the Navy Ministry archive, the Luanda church court's registers, an Évora manuscript and printed books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10775,
+     "words": "Cartório do antigo conselho"
+    },
+    {
+     "line": 16830,
+     "words": "Ms. da Bibliotheca d'Evora"
+    },
+    {
+     "line": 17102,
+     "words": "Archivo da Gamara Ecclesiastica de Loanda"
+    },
+    {
+     "line": 11570,
+     "words": "Cavazzi, loc."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Judging by the headings, most pieces here come from Portuguese or Roman hands; only a few are by Kongo or Soyo rulers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11207,
+     "words": "Attestado do governador de Angola"
+    },
+    {
+     "line": 14877,
+     "words": "Carta regia ao governador de Angola sobre as missões"
+    },
+    {
+     "line": 16467,
+     "words": "Carta do conde de Sonho para o padre procurador"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Alexander VII urges King Garcia to root out three sins",
+   "ref": "Doc. CXLIV, 5 October 1660",
+   "lines": [
+    11255,
+    11313
+   ],
+   "anchor": {
+    "line": 11276,
+    "words": "necromanticarum fallaciarum et incantationum abu"
+   },
+   "speaker": "Pope Alexander VII, writing to King Garcia of Kongo",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "He names conjuring of the dead and incantations, theft among common people, and nobles' oppression of the poor, and asks the king to use his authority against them.",
+   "limit": "Rome's view from a distance, on reports it does not name here; it does not show how common these things were."
+  },
+  {
+   "id": "p2",
+   "label": "King António I calls his people to war",
+   "ref": "Doc. CL, 13 July 1665",
+   "lines": [
+    11534,
+    11586
+   ],
+   "anchor": {
+    "line": 11548,
+    "words": "Ouvi o mandado"
+   },
+   "speaker": "D. António I, king of Kongo, in a royal proclamation",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Styling himself defender of the faith, he orders every man able to bear arms to enlist within ten days to defend lands, families and liberty against the Portuguese.",
+   "limit": "A war proclamation, abridged, copied from a Portuguese news-sheet. It gives the king's charge against Portugal, as printed by the other side, not Portugal's case."
+  },
+  {
+   "id": "p3",
+   "label": "Soyo turns on the Capuchins over lack of rain",
+   "ref": "Doc. CLXIII, consultation of 31 July 1674",
+   "lines": [
+    12114,
+    12183
+   ],
+   "anchor": {
+    "line": 12137,
+    "words": "não chovia naquellas"
+   },
+   "speaker": "Lisbon's overseas council, reporting the governor of Angola",
+   "questions": [],
+   "establishes": "The governor reports that the Count of Soyo and his people blamed the Capuchins for the drought and expelled them, after new friars from Brabant arrived.",
+   "limit": "A Portuguese official's account at second hand; Soyo does not speak. The council discusses punishing the Count."
+  },
+  {
+   "id": "p4",
+   "label": "Peace terms: the faith, missionaries and the slave sale",
+   "ref": "Doc. CLXXXVII, treaty of 18 October 1690",
+   "lines": [
+    14366,
+    14485
+   ],
+   "anchor": {
+    "line": 14472,
+    "words": "No que toca ao negocio dos escravos"
+   },
+   "speaker": "Treaty set out by the governor of Angola with the Count of Soyo's envoy",
+   "questions": [
+    "C9.S5",
+    "C8.S3"
+   ],
+   "establishes": "The Count of Soyo must keep his people in the faith, root out rites and superstitions gently, admit missionaries, and let captives be sold only to Christians, not to those the treaty calls heretics.",
+   "limit": "Treaty terms drawn up on the Portuguese side. The slave article restricts buyers; it does not forbid the trade. It does not show compliance."
+  },
+  {
+   "id": "p5",
+   "label": "A Count of Soyo reports release from excommunication",
+   "ref": "Doc. CC, letter of 4 October 1701",
+   "lines": [
+    16150,
+    16189
+   ],
+   "anchor": {
+    "line": 16179,
+    "words": "ob venditionem mancipiorum"
+   },
+   "speaker": "D. António Barreto da Silva, Count of Soyo, to the Capuchin general",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He says he and his people were excommunicated for selling slaves to heretics, and that the Capuchin prefect, visiting, absolved them.",
+   "limit": "Printed in Latin from a Bullarium, though the editor says a Portuguese letter survives. The penalty concerns sales to heretics, not all slave selling.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p6",
+   "label": "How the kingdom came apart after António",
+   "ref": "Doc. CCVIII, Pedro Mendes, 2 January 1710",
+   "lines": [
+    16560,
+    16830
+   ],
+   "anchor": {
+    "line": 16573,
+    "words": "14 são os reis"
+   },
+   "speaker": "Pedro Mendes, who had served the church in Kongo",
+   "questions": [],
+   "establishes": "He recounts rival kings after António was killed, the capital left deserted, and fighting down to his own day, naming the families and their alliances.",
+   "limit": "One observer's summary; he says he gathered it with some checking and leaves out the unverified. The editor values it as filling a forty-year gap, but does not know the addressee."
+  },
+  {
+   "id": "p7",
+   "label": "A Capuchin prefect charges the Kongo clergy",
+   "ref": "Doc. CCXI, enclosed report on the missions",
+   "lines": [
+    17077,
+    17200
+   ],
+   "anchor": {
+    "line": 17131,
+    "words": "o seu emprego é negociar"
+   },
+   "speaker": "Fr. José de Modena, Capuchin prefect in Angola",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "He says clergy in Kongo and Bamba trade, and that the one at Bamba will not baptise or hear confession without payment, or marry unless given a slave.",
+   "limit": "One side in a quarrel over who holds these missions. Read the bishop's reply. The editor notes the writer's poor Portuguese.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p8",
+   "label": "The bishop answers the prefect",
+   "ref": "Doc. CCXI, reply of Bishop Manuel de Santa Catharina",
+   "lines": [
+    17202,
+    17519
+   ],
+   "anchor": {
+    "line": 17346,
+    "words": "sem ella se não pode viver"
+   },
+   "speaker": "Bishop Manuel de Santa Catharina, to the king of Portugal",
+   "questions": [
+    "C8.S3",
+    "C10.S6"
+   ],
+   "establishes": "He defends the vicar, says everyone, clergy too, needs slaves and trade to live, leaves the fees to a court inquiry, and says Capuchin preaching gains little beyond baptisms of dying infants.",
+   "limit": "The accused side's answer, with its own interest. His judgement of Kongo Christians is the bishop's, partly on missionaries' reports, not their own account.",
+   "read_with": "p7"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{"file":"schleiermacher_on-religion_oman1893.txt","sha256":"15355a6cf32f3838f703c8f0cfd5ac2a2464209a76a0da52d57a9d1adde6faab","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":127587,"covered":0.852,"families":{"speech":{"n":5,"missing":0,"resets":0,"quality":1.0,"clean":0.8,"median_words":17889,"ok":true}},"contents_lines":[[60,74]]},"sections":[
+["contents",1,"CONTENTS.",48,2345,17643,1,"8cfcd7d4d9ad"],
+["speech1",1,"FIRST SPEECH. / DEFENCE.",2348,3387,9135,0,"f7b78076d00f"],
+["speech2",1,"SECOND SPEECH. / THE NATUEE OF KELIGION.",3390,7443,36165,0,"ed33c3aff6ad"],
+["speech3",1,"THIRD SPEECH. / THE CULTIVATION OF KELIGION.",7446,8626,10071,0,"d918fba140a4"],
+["speech4",1,"FOUETH SPEECH. / ASSOCIATION IN RELIGION, OR CHURCH AND PRIESTHOOD.",8629,11430,25708,0,"8178e0019ddf"],
+["speech5",1,"FIFTH SPEECH. / THE RELIGIONS.",11433,14616,27576,0,"d699cd95b778"],
+["index",1,"INDEX.",14619,15123,1245,1,"f0fcd6c1db25"]
+]}

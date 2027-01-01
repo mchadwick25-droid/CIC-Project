@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "trubar-catehismus-sdveima-islagama-slv-deu-gruppen/primo-trubar-catehismus-sdveima-islagama-t-bingen-georg-grup",
+ "file": "trubar_catehismus-sdveima-islagama-slv-deu_gruppenbach1575.txt",
+ "title": "Slovene Protestant catechism with a sermon on true and false faith (Trubar, Tübingen 1575)",
+ "row_ids": [
+  "trubar_catehismus-sdveima-islagama-slv-deu_gruppenbach1575--catehismus-sdveima-islagama-1575"
+ ],
+ "work_lines": [
+  13,
+  11015
+ ],
+ "in_brief": "A Slovene Lutheran book of 1575, compiled by Primož Trubar, with catechism questions, prayers and a long sermon on the true old faith against Catholic teaching on baptism, mass, saints and images. The scanned text is very badly damaged and seems to lack much of the book.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page, as this file's notes read it from the page image, says the book is by way of Primož Trubar (\"skusi Primosha Truberia\").",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Primosha Truberia ('skusi Primosha Truberia'), as the title page image"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "The German title says the catechism carries the expositions of Brenz and M. C. Vischer, with a sermon on true and false faith, the household table and a short agenda.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Catechismus mit des Herren Brentij vnd M. C. Vischers ausslegung"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The Slovene title says the material was gathered from Holy Scripture, old chronicles and teachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "is S. Pisma, starih cronik inu vuzhenikou vkupe sbrana"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The title page image, as this file's notes read it, gives 1575, and Elze, editing Trubar's letters in 1897, lists a catechism with two expositions under 1575.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "reads 'VTIBINGI, M. D. LXXV.'"
+    },
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 1287,
+     "words": "katechismus  mit  zwei  auslegungen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "It was printed at Tübingen: the title page image and Elze both say so. The title page image names no printer; the library's record gives Georg Gruppenbach.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Place and year from the title page image: 'VTIBINGI, M. D. LXXV'"
+    },
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 25081,
+     "words": "GatehismuB  s  dvaima  islagama,  Utibingi  1575"
+    },
+    {
+     "line": 3,
+     "words": "the title page image does not name the printer"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "On 5 May 1575 Trubar told the Carniolan provincial officials of a booklet, due for printing within days, that treated the office of rulers. Elze's footnote identifies it as this catechism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 25051,
+     "words": "in  einem  jetzigen  büchlein,  das  in  wenigen  tagen  gedruckt"
+    },
+    {
+     "file": "trubar_primus-trubers-briefe-deu_elze1897.txt",
+     "line": 25081,
+     "words": "GatehismuB  s  dvaima  islagama"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The book is in Slovene, with German on its title page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: slv, deu"
+    },
+    {
+     "line": 323,
+     "words": "Luli Crainci im"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The sermon on the old faith turns to its hearers as dear Carniolans and Slovenes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 323,
+     "words": "Luli Crainci im"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The sermon's heading says young and simple people who cannot read or lack a whole Bible can learn the old Christian faith from this catechism, defend it, and answer the \"false Papist\" faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 311,
+     "words": "DIGA, V KATERI SE"
+    },
+    {
+     "line": 319,
+     "words": "kriuo falsh Pap"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It speaks for the Lutheran side against Catholic teaching and practice, heading sections against the Catholic mass and answering why Lutherans do not believe in Mary and the saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7220,
+     "words": "OD KIHVIGA FALS"
+    },
+    {
+     "line": 8749,
+     "words": "Luterski vto Diuizo Maryo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "The scanned text runs from catechism questions and prayers into a long sermon, with sections headed on baptism, the mass, saints, miracles and images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "Nebeški Kluzhi. 51"
+    },
+    {
+     "line": 307,
+     "words": "ENA PRIDNA IN'* POTREBNA"
+    },
+    {
+     "line": 6368,
+     "words": "OD KERSTA. r ?apssbniki>"
+    },
+    {
+     "line": 9606,
+     "words": "OD ZAIHNOV zhudeflbu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "A prayer in the book thanks God for having mercy on \"us poor Slovenes\" and asks that the gospel burn on, even among Turks and those the Antichrist has led astray.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "Sa Valo kirfe ie tudi \\bes nas"
+    },
+    {
+     "line": 266,
+     "words": "Turkih inu per tih,od jlntkftihta"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is the unaltered scan text of the Ljubljana National and University Library copy, taken from its digital library, dLib.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Source: dLib.si, the Digitalna"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "In the copy scanned, the title leaf is a photographic reproduction of the title page, bound in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "the title leaf is a bound-in photographic reproduction"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is very badly damaged and opens at printed page 51. Readings here rest on the legible parts; check page images before quoting any wording.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "Nebeški Kluzhi. 51"
+    },
+    {
+     "line": 9,
+     "words": "it is not established whether printed pages 1-50 are in the TXT"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The held text looks incomplete. The library's record counts 531 pages, but the last clearly legible page number is 267, and the text stops a few pages later, among pages on pagan gods and saints.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "254 pages, [2], 531, [2] pages"
+    },
+    {
+     "line": 10852,
+     "words": "Od Pildou.Malanev 267"
+    },
+    {
+     "line": 10983,
+     "words": "Aydoiiski Maliki"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A prayer after children recite the catechism",
+   "ref": "Prayer before the sermon",
+   "lines": [
+    166,
+    232
+   ],
+   "anchor": {
+    "line": 170,
+    "words": "gori ^teucidali.Ta Pridigar"
+   },
+   "speaker": "A prayer set for the preacher to say",
+   "questions": [
+    "C8.S7",
+    "C7.S3"
+   ],
+   "establishes": "When children have recited the catechism in church, the preacher prays for them: that they receive the Holy Spirit, grow in faith and are not led away by false teaching.",
+   "limit": "A set form, not evidence of how often it was used. The middle lines are damaged in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "The catechism for those who cannot read",
+   "ref": "Sermon on true and false faith, opening",
+   "lines": [
+    305,
+    380
+   ],
+   "anchor": {
+    "line": 311,
+    "words": "DIGA, V KATERI SE"
+   },
+   "speaker": "The book's preaching voice; Trubar is the named compiler",
+   "questions": [
+    "C5.S6a"
+   ],
+   "establishes": "Its heading offers the catechism to young and simple people who cannot read or own no whole Bible, so they can know, witness to and defend the old faith.",
+   "limit": "This is the book's own aim. It does not show how many read or heard it. The page is damaged."
+  },
+  {
+   "id": "p3",
+   "label": "What Catholic preachers are said to say against Lutherans",
+   "ref": "Sermon pages headed on the old faith",
+   "lines": [
+    553,
+    636
+   ],
+   "anchor": {
+    "line": 577,
+    "words": "bya prepouiduiemo &c. Satu prauio oni"
+   },
+   "speaker": "The preacher, reporting what opponents say",
+   "questions": [],
+   "establishes": "Opponents are reported to charge Lutherans with a new faith that forbids pilgrimage, fasting, prayer, mass and good works, and to blame them for wars and troubles.",
+   "limit": "A polemical report of opponents, not their own words. Much of the passage is garbled; check each charge on the page image."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism with water only",
+   "ref": "Section on baptism",
+   "lines": [
+    6400,
+    6482
+   ],
+   "anchor": {
+    "line": 6476,
+    "words": "preš Ole inu Soli"
+   },
+   "speaker": "The book's preaching voice; Trubar is the named compiler",
+   "questions": [
+    "C7.S1",
+    "C7.S8"
+   ],
+   "establishes": "The sermon argues that John and the apostles baptised with water alone, without oil or salt, against the added Catholic ceremonies.",
+   "limit": "A Protestant argument about early practice, not independent evidence for it. The surrounding lines are badly damaged."
+  },
+  {
+   "id": "p5",
+   "label": "Two ways of honouring the saints",
+   "ref": "Section on honouring the saints",
+   "lines": [
+    8967,
+    9048
+   ],
+   "anchor": {
+    "line": 9029,
+    "words": "de ie duii"
+   },
+   "speaker": "The book's preaching voice; Trubar is the named compiler",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "Saints are rightly honoured as God's friends whose faith one follows; it is wrong to flee to them for forgiveness and help as though to God.",
+   "limit": "A Lutheran position stated against Catholic practice. The page is damaged and breaks off."
+  },
+  {
+   "id": "p6",
+   "label": "False prophets who work wonders",
+   "ref": "Section on signs and miracles",
+   "lines": [
+    9691,
+    9716
+   ],
+   "anchor": {
+    "line": 9695,
+    "words": "fe imamo varouatipredfalsb Prerok"
+   },
+   "speaker": "The book's preaching voice; Trubar is the named compiler",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Moses, the prophets and Christ are said to warn against false prophets working great signs and wonders; Deuteronomy and Matthew 7 are cited.",
+   "limit": "An argument used against reports of saints' miracles; it does not examine any particular miracle."
+  },
+  {
+   "id": "p7",
+   "label": "Images: what may stay in church",
+   "ref": "Section on images and pictures",
+   "lines": [
+    10740,
+    10851
+   ],
+   "anchor": {
+    "line": 10797,
+    "words": "tfe Tildeprepouedal vfem ludem"
+   },
+   "speaker": "The book's preaching voice; Trubar is the named compiler",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Some allow images such as the crucifix but forbid venerating them; others want none. Faith comes from hearing God's word, and believers should contemplate creation instead.",
+   "limit": "One preacher's summary of a dispute, including among Protestants. The scan is uneven, so the positions need checking on the page."
+  }
+ ]
+}

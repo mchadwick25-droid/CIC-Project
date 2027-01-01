@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "national-christian-conference-chinese-church-as-re/the-chinese-church-as-revealed-in-the-national-christian-con",
+ "file": "national-christian-conference_chinese-church-as-revealed-shanghai-1922_1922.txt",
+ "title": "The Chinese Church as Revealed in the National Christian Conference (Shanghai, 1922)",
+ "row_ids": [
+  "national-christian-conference_chinese-church-as-revealed-shanghai-1922_1922--the-chinese-church-as-revealed-in-the-national-christian"
+ ],
+ "work_lines": [
+  15,
+  44736
+ ],
+ "in_brief": "The printed report of a conference held in Shanghai in May 1922, where Chinese church and Western mission delegates were represented on an equal basis. Its editors grouped most of the material around five commission reports. One, the Message of the Church, came from a wholly Chinese commission and speaks to Christians and to non-Christians. The conference said it was not a church council with authority over doctrine.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume reports a conference held in Shanghai from 2 to 11 May 1922, edited by a committee chaired by F. Rawlinson.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "Shanghai,  Tuesday,  May  2,  to  Thursday,"
+    },
+    {
+     "line": 27,
+     "words": "EDITORIAL  COMMITTEE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The editors arranged the material around five commission reports, not in the order of the sessions. The opening and closing speeches are excepted, and the resolutions are printed together in their own section.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "The  material  in  this  report  was  arranged  around  the  five"
+    },
+    {
+     "line": 56,
+     "words": "The  one  exception  to  this  rule"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Where manuscripts had to be shortened, the editors say they cut missionaries' opinions more than Chinese ones. They also warn that printing errors are to be expected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "it   was   necessary   to  condense  the  material"
+    },
+    {
+     "line": 71,
+     "words": "the  appearance  of  typographical  errors  is  to"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The conference was bilingual, and the Message commission's report was put before delegates in both English and Chinese. This volume prints it in English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "Since  the  Conference  was  bi-lingual"
+    },
+    {
+     "line": 31691,
+     "words": "You  have  before  you  the  Report  of  the  Commission  both  in"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The interpretative introduction says almost every Protestant group was represented. Chinese churches and missions stood on an equal basis, though Chinese church delegates outnumbered the missions' Western representatives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1010,
+     "words": "China  and  represented  almost  every  Protestant  group,"
+    },
+    {
+     "line": 1017,
+     "words": "Chinese  Churches    and  the    Missions    were  represented  on   an"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "C. Y. Cheng, chairing, said delegates met to review past work, consider the Chinese Church's future development and adjust its work to that of the missions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5302,
+     "words": "We  are  here  to  try  to  concentrate"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The Message of the Church came from a commission composed wholly of Chinese members, chaired by C. Y. Cheng, with missionaries as advisers when asked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31622,
+     "words": "Message  of  the  Church  be  entirely  composed  of  Chinese"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Message's preamble says it states religious experiences, not doctrines, and that its authors are striving to express the mind of the whole Chinese Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31830,
+     "words": "We  are  not  aiming  to  make  a  statement  of  doctrines"
+    },
+    {
+     "line": 31840,
+     "words": "articulate  expression  of  the  mind  of  the  whole  Chinese  Church"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The introduction says the reports lean to educated members' thinking, though others' problems have a large place, and point to hoped-for levels more than to present Christian life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1146,
+     "words": "they  sum  up  more  the  thinking  of  the"
+    },
+    {
+     "line": 1152,
+     "words": "In  general,  however,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The conference stated that it was not a church council with authority over doctrine or polity, and left essential affirmations of faith to the member churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42789,
+     "words": "The  Conference  however  is  not  constituted  as  a  church  council"
+    },
+    {
+     "line": 42799,
+     "words": "authority  to  determine  what  are  the  essential  affirmations"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Saying time was too short to vote on many resolutions, the conference referred the five commissions' findings to churches, missions and the National Christian Council for consideration.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42729,
+     "words": "Whereas  the  limitations  of  time  under  which  this  Conference"
+    },
+    {
+     "line": 42747,
+     "words": "Resolved :  That  these  findings  and  recommendations  in  the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The commission's central committee met at Hangchow from 20 to 24 February 1922 to draft the final report, after hearing from sub-committees; final wording was left to certain members.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33744,
+     "words": "meeting  was  held  in  one  of  Dr.  Main's  houses"
+    },
+    {
+     "line": 33769,
+     "words": "were  lett  in  the  hands  of  certain"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The Message of the Church addresses two audiences: fellow Christians at home and abroad in its first chapter, and fellow countrymen not yet Christian in its second.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31833,
+     "words": "We  are  presenting  a  message  not  only  to  our  fellow-Chris"
+    },
+    {
+     "line": 32255,
+     "words": "CHAPTER  II.    TO  NON-CHRISTIANS."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Message commission sent two questionnaires, one to all pastors in China and one to a selected list. It reports a little over one hundred replies, ten per cent of those sent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33728,
+     "words": "first  questionnaire  was  mailed  to  all  pastors  in  China"
+    },
+    {
+     "line": 33730,
+     "words": "A  little  over  one  hundred  replies"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The introduction reports a dispute: some said only a few foreign-educated leaders decried denominations and 'uncritical swallowing' of Western forms. It answers that Chinese leaders voiced what the largely inarticulate rank and file thought.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1078,
+     "words": "It  is  said  by  some  that"
+    },
+    {
+     "line": 1083,
+     "words": "The  answer  to  this  is"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the volume was edited: title page and preface, lines 15-110"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cheng: the Church in China must become Chinese",
+   "ref": "Opening address, C. Y. Cheng",
+   "lines": [
+    5277,
+    5760
+   ],
+   "anchor": {
+    "line": 5494,
+    "words": "We  do  not  want  to  build  a  church  that  is  foreign"
+   },
+   "speaker": "C. Y. Cheng, chairman, opening the conference and speaking as a Chinese Christian",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Cheng seeks a church free of foreign control. He says missionary pastors still hold power in many churches, yet wants missionaries as partners and rejects a narrow nationalism.",
+   "limit": "One leader's opening address in 1922. It says plainly that churches differed widely in how far they had moved toward self-direction."
+  },
+  {
+   "id": "p2",
+   "label": "Christ alone for China; no other name",
+   "ref": "Presentation of Commission III's report",
+   "lines": [
+    31605,
+    31772
+   ],
+   "anchor": {
+    "line": 31722,
+    "words": "It  is  our  firm  conviction  that  Christ,  and"
+   },
+   "speaker": "C. Y. Cheng, presenting the commission's report",
+   "questions": [
+    "C11.S5"
+   ],
+   "establishes": "Cheng says Christ alone can meet China's deepest spiritual needs, quotes that there is salvation in no other, and calls proclaiming the Gospel the Church's real object.",
+   "limit": "A presentation speech for an evangelistic appeal; it is not a debate about the fate of people of other religions.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p3",
+   "label": "One Church, and an indigenous Church",
+   "ref": "The Message, ch. I, sections A-B",
+   "lines": [
+    31873,
+    31978
+   ],
+   "anchor": {
+    "line": 31878,
+    "words": "we  are  divided  by  the"
+   },
+   "speaker": "The Message of the Church, by the all-Chinese commission; read to the conference by T. T. Lew",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Regrets denominations brought from the West, appeals for one Church, and asks for self-support, self-government and self-propagation without breaking continuity with the historical Churches.",
+   "limit": "An appeal in the commission's report. The conference said it had no authority to settle doctrine or church government."
+  },
+  {
+   "id": "p4",
+   "label": "The Bible, social sin and China under foreign pressure",
+   "ref": "The Message, ch. I, sections C-G",
+   "lines": [
+    31979,
+    32254
+   ],
+   "anchor": {
+    "line": 32011,
+    "words": "accept  the  Bible  as  the  inspired"
+   },
+   "speaker": "The Message of the Church, addressed to Christians",
+   "questions": [
+    "C5.S1d",
+    "C5.S6b",
+    "C9.S6"
+   ],
+   "establishes": "Calls the Bible the supreme guide, for every citizen to read, and fears no genuine scientific study of it; calls sin also social; regrets Christianity's association with national humiliation.",
+   "limit": "Statements of one commission of Chinese Protestants in 1922, on their own time and country."
+  },
+  {
+   "id": "p5",
+   "label": "Who Christ is, told to non-Christians",
+   "ref": "The Message, ch. II",
+   "lines": [
+    32255,
+    32720
+   ],
+   "anchor": {
+    "line": 32511,
+    "words": "Christ  is  the  Saviour  of  Men"
+   },
+   "speaker": "The Message of the Church, addressed to non-Christian Chinese",
+   "questions": [
+    "C1.S3",
+    "C1.S2"
+   ],
+   "establishes": "Presents Christ as revealer of God, saviour whose death opens the way from sin, living Lord, example, God incarnate and friend.",
+   "limit": "A simple evangelistic appeal from experience; its presenter says it is not a statement of beliefs or confession of faith."
+  },
+  {
+   "id": "p6",
+   "label": "Ruth Cheng on women in the Church",
+   "ref": "Evening address, Women and the Church",
+   "lines": [
+    17200,
+    17325
+   ],
+   "anchor": {
+    "line": 17271,
+    "words": "why  women  are  not  recognized  as  worthy"
+   },
+   "speaker": "Miss Ruth Cheng",
+   "questions": [
+    "C8.S2",
+    "C15.S6"
+   ],
+   "establishes": "Asks for real equality in service, literacy and training, and why women are not recognized as worthy of the pastorate, while saying she is not advocating women pastors.",
+   "limit": "One delegate's address. Her account of churches' practice describes what she saw in China then."
+  },
+  {
+   "id": "p7",
+   "label": "The doctrinal resolution",
+   "ref": "Resolution VII, On Doctrinal Standards",
+   "lines": [
+    42755,
+    42811
+   ],
+   "anchor": {
+    "line": 42782,
+    "words": "joyfully  confess  our"
+   },
+   "speaker": "Resolution moved by D. Z. T. Yui for the Business Committee, adopted by rising vote",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The conference confessed faith in Father, Son and Spirit and loyalty to Scripture, but declined to draw up a creed, leaving essential beliefs to each church.",
+   "limit": "Put forward in the hope of unanimity before the National Christian Council was appointed; it shows this gathering's limits, not any one church's creed."
+  }
+ ]
+}

@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-confessiones-lat-knoll-csel33/augustine-s-confessions-knoll-s-critical-edition-csel-33",
+ "file": "augustine_confessiones-lat_knoll-csel33.txt",
+ "title": "Augustine, Confessions (Latin, Knoll's edition, CSEL 33)",
+ "row_ids": [
+  "augustine_confessiones-lat_knoll-csel33--augustine-s-confessions-knoll-s-critical-edition-csel-33"
+ ],
+ "work_lines": [
+  1875,
+  25059
+ ],
+ "in_brief": "Augustine's thirteen books of prayer to God, in Latin, edited by Pius Knoll in 1896. By his own account the first ten are about himself and the last three about Scripture, from creation to the sabbath rest. He writes for believers, looking back on sins he says God has forgiven. Scholars have disputed how reliable the self-portrait is. The held file is uncorrected scan text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote this work. A manuscript closing printed in Knoll's preface names Aurelius Augustine, bishop, and Augustine's later review of his works calls the thirteen books \"my Confessions\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1611,
+     "words": "EXPLICIT LIBER CONFESSIONUM AURELII AUGUSTINI EPI"
+    },
+    {
+     "line": 3789,
+     "words": "Books of my Confessions whether they refer to my evil or",
+     "file": "npnf101_augustine-confessions-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Schaff's introduction to the English translation dates the work about 397; Bardenhewer's 1924 handbook says about 400. Augustine later wrote that he published it before the Pelagian heresy arose.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2009,
+     "words": "the year 397, ten years after his conversion",
+     "file": "npnf101_augustine-confessions-letters.xml"
+    },
+    {
+     "line": 919,
+     "words": "wie  es  augenblicklich,  um  400",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt"
+    },
+    {
+     "line": 3832,
+     "words": "published them before the Pelagian heresy had come into existence",
+     "file": "npnf101_augustine-confessions-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The work is addressed to God with readers in view. Augustine says he recounts these things to stir up feeling for God, his own and his readers'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18452,
+     "words": "sed affectum meum excito in te"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "In his later review, Augustine says the first ten books are about himself and the last three about Scripture, from the creation in Genesis to the sabbath rest.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3795,
+     "words": "From the First to the Tenth they have been",
+     "file": "npnf101_augustine-confessions-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes for believers who will hear it, whom he calls companions of his joy, fellow mortals, fellow citizens and fellow pilgrims, his brothers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15526,
+     "words": "etiam in auribus credentium filiorum hominum"
+    },
+    {
+     "line": 15529,
+     "words": "hi sunt serui tui, fratres mei"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In Book X Augustine says many people, some who know him and some who do not, wish to learn who he is at the time of writing, not only who he was.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15435,
+     "words": "et multi hoc nosse cupiunt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a minister: he says God has led him to preach the word and give the sacrament to God's people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18503,
+     "words": "quibus me perduxisti praedicare uerbum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "In Book X he calls the earlier books confessions of past evils that God has forgiven, and says that hearing them rouses a heart from despair to God's mercy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15421,
+     "words": "eliqua mihi, nam confessiones praeteritorum malorum meorum"
+    },
+    {
+     "line": 15424,
+     "words": "citant cor, ne dormiat in desperatione"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is in Latin. It opens \"Magnus es, domine, et laudabilis ualde\" (\"You are great, Lord, and greatly to be praised\").",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1877,
+     "words": "Magnus es, domine, et laudabilis ualde"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Pius Knoll's critical edition, CSEL 33 (1896). The held file is uncorrected scan text: page headings and textual notes break into sentences, so check quotations against the printed page.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1896"
+    },
+    {
+     "line": 8,
+     "words": "nothing else altered, no OCR error corrected"
+    },
+    {
+     "line": 1890,
+     "words": "2] Ps. 144, 3. 3] Ps. 146, 5."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Knoll judges the Sessorian manuscript, copied in the late seventh or early eighth century, the oldest and least corrupted, and says he followed it everywhere as his best guide.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1702,
+     "words": "Omnium codicum mss. antiquissimus et optimus est codex"
+    },
+    {
+     "line": 115,
+     "words": "semiunciali exeunte VII uel ineunte VIII saeculo exaratus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Knoll judges that the manuscripts he examined seem to descend from one copy, likely of the fifth or sixth century, since they share errors. He proposes corrections of his own.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1661,
+     "words": "Quotquot autem examinati sunt libri manuscripti, ex uno"
+    },
+    {
+     "line": 1666,
+     "words": "ruptelarum ueri simile est"
+    },
+    {
+     "line": 1678,
+     "words": "dubium est, quin per eos corruptum sit; ipse emendare conatus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Knoll says he found no manuscript where the copyist marked chapters or paragraphs. The printer Amerbach's edition first added chapters, he believes, and the Maurist editors paragraphs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "in hoc neque in ullo libro"
+    },
+    {
+     "line": 167,
+     "words": "Primus capitum distinctionem, quod sciam, Amerbachius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Knoll prints the heading of a mostly ninth-century Paris manuscript, which places the work in Augustine's own city of Hippo. That is a manuscript heading, not a statement by Augustine.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 969,
+     "words": "IN • CIUITATE . SUA . IPPONENSI"
+    },
+    {
+     "line": 980,
+     "words": "sed maior tantum pars earum a librario VIIII saeculi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Bardenhewer reports in 1924 that some recent scholars found this self-portrait unreliable, preferring Augustine's early philosophical writings. He rejects this, though he grants that Augustine judged his own faults too harshly.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 965,
+     "words": "Einige  neuere  Forscher  haben  behauptet",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt"
+    },
+    {
+     "line": 971,
+     "words": "unbedingten  Glaubwürdigkeit",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt"
+    },
+    {
+     "line": 957,
+     "words": "seine  Fehltritte  allzu  streng  zu  beurteilen",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "In the garden scene Knoll prints the voice as coming \"de diuina domo\", a divine house, from the Sessorian manuscript. His notes show other manuscripts and editions read \"uicina\", neighbouring.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13463,
+     "words": "uocem de diuina domo"
+    },
+    {
+     "line": 13486,
+     "words": "diuina S: uicina"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement by Augustine himself of where he wrote: Books IX.8-13, X.1-6 and XI.1-2, and his later review in the English volume, lines 3780-3835"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A sick boy asks for baptism, and it is put off",
+   "ref": "Book I, ch. 11",
+   "lines": [
+    2758,
+    2878
+   ],
+   "anchor": {
+    "line": 2809,
+    "words": "dilata est itaque"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Seized by a sudden stomach illness, the boy asks for baptism; he recovers and it is put off, since guilt from sins after washing was thought greater.",
+   "limit": "One household's choice and Augustine's later questioning of it. The saying \"let him be, he is not yet baptized\" is one he says is still heard all around."
+  },
+  {
+   "id": "p2",
+   "label": "Cicero's Hortensius, then a disappointing turn to Scripture",
+   "ref": "Book III, chs. 4-6",
+   "lines": [
+    4767,
+    5091
+   ],
+   "anchor": {
+    "line": 4770,
+    "words": "cuiusdam Ciceronis, cuius linguam"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C11.S3",
+    "C11.S7"
+   ],
+   "establishes": "Cicero's book turns him to seek wisdom, though it lacks Christ's name. Scripture seems unworthy beside Cicero. He falls among proud talkers who name Christ but offer him sun and moon for God.",
+   "limit": "A hostile look back at a group whose teaching he once believed. The name Manichee comes later in Book III, in chapter 10."
+  },
+  {
+   "id": "p3",
+   "label": "The Platonist books and what evil is",
+   "ref": "Book VII, chs. 9-13",
+   "lines": [
+    11163,
+    11528
+   ],
+   "anchor": {
+    "line": 11465,
+    "words": "non est substantia, quia"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C11.S3",
+    "C2.S7"
+   ],
+   "establishes": "In Platonist books he finds much like John's opening but not that the Word became flesh. He concludes that evil is not a substance and that all God made is good.",
+   "limit": "His later account, in his own words, of what he found and concluded; it is not the Platonists' own text."
+  },
+  {
+   "id": "p4",
+   "label": "The garden: \"tolle lege\"",
+   "ref": "Book VIII, ch. 12",
+   "lines": [
+    13407,
+    13556
+   ],
+   "anchor": {
+    "line": 13464,
+    "words": "„tolle lege,"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Weeping under a fig tree, he hears a voice like a child's chanting \"take up, read\", reads Romans 13:13-14, and his doubt leaves him. Alypius joins him; they tell his mother.",
+   "limit": "One man's conversion as he later told it to God. That the voice was a divine command is how he took it. Manuscripts differ on where it came from."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism, hymns and the martyrs' bodies at Milan",
+   "ref": "Book IX, chs. 6-7",
+   "lines": [
+    14179,
+    14336
+   ],
+   "anchor": {
+    "line": 14241,
+    "words": "tunc hymni et psalmi ut canerentur"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C7.S4",
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "He is baptized with Alypius and his son Adeodatus. He recalls hymns begun while Ambrose's people kept watch against Justina, and healings when two martyrs' bodies were moved.",
+   "limit": "A Catholic account: it gives Arian heresy as the reason Justina, the young emperor's mother, persecuted Ambrose. Augustine says a vision showed Ambrose where the martyrs' bodies lay."
+  },
+  {
+   "id": "p6",
+   "label": "Monica's death and prayer for her",
+   "ref": "Book IX, chs. 11-13",
+   "lines": [
+    14828,
+    15296
+   ],
+   "anchor": {
+    "line": 14890,
+    "words": "ut ad domini altare memineritis mei"
+   },
+   "speaker": "Augustine, narrating; Monica's words as he reports them",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "Monica lets her sons bury her anywhere, asking only remembrance at the Lord's altar. The sacrifice is offered beside the grave. Augustine prays for her sins and asks readers to remember her.",
+   "limit": "A son's account of one devout woman's death and burial. It shows what she asked and what he did and believed; it does not show how every church acted."
+  },
+  {
+   "id": "p7",
+   "label": "Pleasure and use in church singing",
+   "ref": "Book X, ch. 33",
+   "lines": [
+    17456,
+    17523
+   ],
+   "anchor": {
+    "line": 17513,
+    "words": "proferens cantandi consuetudinem approbare"
+   },
+   "speaker": "Augustine, examining himself before God",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He weighs the pleasure of chant against its power to stir devotion, recalls being told that Athanasius had psalms nearly spoken, and leans to approving singing.",
+   "limit": "He says he gives no final ruling. The Athanasius detail is something he had been told."
+  },
+  {
+   "id": "p8",
+   "label": "Many true readings of Moses, held in charity",
+   "ref": "Book XII, chs. 25-32",
+   "lines": [
+    21720,
+    22326
+   ],
+   "anchor": {
+    "line": 22255,
+    "words": "cur non utrumque potius"
+   },
+   "speaker": "Augustine, narrating and praying",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "He argues that readers should not quarrel over which true sense Moses meant; one text may hold several true senses, held with love of God and neighbour.",
+   "limit": "His argument about Genesis's creation words, against those who insist only their reading is right; he sets aside readings he calls carnal."
+  }
+ ]
+}

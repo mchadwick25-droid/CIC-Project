@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "wulfila-gothic-bible-v1-got-streitberg1908/the-gothic-bible-critical-text-streitberg-vol-i",
+ "file": "wulfila_gothic-bible-v1-got_streitberg1908.txt",
+ "title": "The Gothic Bible: Streitberg's critical text, volume 1",
+ "row_ids": [
+  "wulfila_gothic-bible-v1-got_streitberg1908--gothic-bible-critical"
+ ],
+ "work_lines": [
+  208,
+  35751
+ ],
+ "in_brief": "Streitberg's 1908 edition of the surviving Gothic Bible fragments, with a reconstructed Greek source and German notes. He takes them to be Wulfila's fourth-century translation. Smaller Gothic texts follow. The held scan is rough and also contains the 1910 dictionary.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Streitberg's volume is a critical edition of the surviving fragments of the Gothic Bible, with its Greek source text, an introduction, variant readings, source notes and smaller Gothic monuments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 252,
+     "words": "DER GOTISCHE TEXT UND SEINE GRIECHISCHE VORLAGE"
+    },
+    {
+     "line": 336,
+     "words": "Die vorliegende Ausgabe will die Bruchstücke der gotischen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The editor says he does not try to restore an original form. He aims to give the transmitted text faithfully, keeping each manuscript's own character, as a base for later reconstruction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 341,
+     "words": "Das Buch geht nicht darauf aus, die Urform herzustellen"
+    },
+    {
+     "line": 348,
+     "words": "die Überlieferung unverworren"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editor says the fragments carry no translator's name, but he does not doubt they remain from the translation that tradition gives to Wulfila, West Gothic bishop, in the fourth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "Obwohl die Bruchstücke der gotischen Bibel ohne den Namen"
+    },
+    {
+     "line": 607,
+     "words": "Wulfila im vierten Jahrhundert unternommen hat"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Philostorgius, in an excerpt kept by Photius and printed here, reports that Ulfila devised Gothic letters and translated all the scriptures except the books of Kingdoms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 984,
+     "words": "Philostorgius (} nach 425)"
+    },
+    {
+     "line": 1037,
+     "words": "μετέφραςεν εἰς τὴν αὐτῶν"
+    },
+    {
+     "line": 1037,
+     "words": "μάτων αὐτοῖς οἰκείων εὑρετὴς καταςτάς"
+    },
+    {
+     "line": 1038,
+     "words": "πλὴν γε δὴ τῶν βαειλειῶν"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The historian Socrates, printed here, says Ulfilas invented Gothic letters and translated the divine scriptures so that the barbarians could learn the divine words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1105,
+     "words": "τότε δὲ καὶ Οὐλφίλας ὁ τῶν Γότθων ἐπίεκοπος γράμματα"
+    },
+    {
+     "line": 1106,
+     "words": "τοὺς βαρβάρους μανθάνειν τὰ θεῖα λόγια"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editor dates the Codex Argenteus to the fifth or sixth century: silver and gold letters on purple parchment, 187 of 330 leaves surviving, with fragments of the four gospels.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1352,
+     "words": "Geschrieben im 5./6. Jh. mit Silber- und"
+    },
+    {
+     "line": 1354,
+     "words": "330 Blätter gehabt, von denen 187 noch vorhanden sind"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The other Bible manuscripts the editor lists are all palimpsests, holding among other things Pauline letters, a little of Matthew and part of Nehemiah.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1383,
+     "words": "Die übrigen Bibelhandschriften sind samt und sonders"
+    },
+    {
+     "line": 1449,
+     "words": "paulinischen Briefe in der gleichen Reihenfolge"
+    },
+    {
+     "line": 1486,
+     "words": "Bruchstücken aus Matthaeus Kap. 25—27"
+    },
+    {
+     "line": 1495,
+     "words": "mit Bruchstücken aus Nehemias Kap. 5—7"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The editor holds that the translation was made from Greek: an Antiochene type of New Testament text with some admixture, and Lucian's recension for the Old Testament.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1684,
+     "words": "Daß Wulfila die gotische Bibel aus dem Griechischen übersetzt"
+    },
+    {
+     "line": 1731,
+     "words": "daß die Rezension Lucians"
+    },
+    {
+     "line": 2039,
+     "words": "Wulfllas Vorlage ein *K-Text ist"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The editor finds that Old Latin translations reshaped the Gothic text, more strongly in Paul's letters than in the gospels.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2213,
+     "words": "Aber die gotische Fassung der paulinischen Briefe hat gleich"
+    },
+    {
+     "line": 2214,
+     "words": "den Evangelien, jedoch in noch höherm"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The Greek printed with the Gothic is the editor's own reconstruction of the translator's source, not one manuscript. An apparatus lets readers check it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 396,
+     "words": "streng systematische Herstellung des griechischen Textes"
+    },
+    {
+     "line": 384,
+     "words": "Hierzu gehört vor allen Dingen der Wortlaut des griechischen"
+    },
+    {
+     "line": 402,
+     "words": "Apparat gestattet die Nach"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Sources printed here disagree about Wulfila's faith. Socrates says he held the Nicene faith until a later council; in the creed Auxentius quotes, Wulfila says he always believed the Son subject to the Father.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1067,
+     "words": "τὸν γὰρ ἔμπροςθεν χρόνον τὴν ἐν Νικαίᾳ πίςτιν ἠςπάζετο"
+    },
+    {
+     "line": 881,
+     "words": "semper sic credidi"
+    },
+    {
+     "line": 902,
+     "words": "et filium subditum et oboedieniem suo in omnibus deo patri"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The editor's preface is dated Münster in Westphalia, 21 June 1908.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "Münster in Westfalen, den 21. Juni 1908"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The editor expects the new readings to serve textual critics and linguists, and announces a second part: a concise Gothic-Greek-German dictionary for university teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 373,
+     "words": "Textkritikern und Sprachforschern in"
+    },
+    {
+     "line": 457,
+     "words": "Der zweite Teil des Buches wird ein knappes"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editor calls the author of the Skeireins, a fragmentary Gothic commentary on John in the appendix, unknown and its date uncertain. Dietrich chose Wulfila, without compelling reasons in the editor's view.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1560,
+     "words": "Eine Erläuterung des Johannesevangeliums"
+    },
+    {
+     "line": 1615,
+     "words": "Wer der Verfasser der Skeireins sei, wissen wir nicht"
+    },
+    {
+     "line": 1618,
+     "words": "Die Zeit der Abfassung ist nicht"
+    },
+    {
+     "line": 1616,
+     "words": "entscheidet sich für Wulfila, ohne zwingende Gründe"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The held file is raw, uncorrected OCR. It also contains the 1910 dictionary volume, with an addendum on a Latin-Gothic gospel leaf from Egypt, now at Giessen.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11,
+     "words": "Raw, uncorrected djvu OCR (rough)"
+    },
+    {
+     "line": 35788,
+     "words": "ZWEITER TEIL |"
+    },
+    {
+     "line": 35948,
+     "words": "daß das Fragment aus Ägypten stammt"
+    },
+    {
+     "line": 35848,
+     "words": "Ein Nachtrag zum ersten Bande bietet das Gießener Bruchstück"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "language",
+   "statement": "The Bible text is Gothic with Greek facing it; the editor's introduction and notes are in German and quote Greek and Latin sources.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2833,
+     "words": "πάτερ ἡμῶν ὃ ἐν τοῖς οὐρανοῖς"
+    },
+    {
+     "line": 2886,
+     "words": "atta unsar Pu in"
+    },
+    {
+     "line": 662,
+     "words": "uere confessor Cristi, doctor"
+    },
+    {
+     "line": 384,
+     "words": "Hierzu gehört vor allen Dingen der Wortlaut des griechischen"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 596-2420"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Auxentius on what Wulfila taught about Father, Son and Spirit",
+   "ref": "Introduction, ch. 1, Auxentius",
+   "lines": [
+    662,
+    790
+   ],
+   "anchor": {
+    "line": 662,
+    "words": "uere confessor Cristi, doctor"
+   },
+   "speaker": "Auxentius, bishop of Durostorum, Wulfila's pupil",
+   "questions": [
+    "C2.S3",
+    "C1.S2",
+    "C2.S4",
+    "C2.S5"
+   ],
+   "establishes": "A pupil reports that Wulfila held the Father alone unbegotten, the Son begotten and second, and the Spirit made through the Son in third rank; he attacked both the Homoousian and Homoeousian parties.",
+   "limit": "A devoted pupil's partisan account, copied into an Arian polemic. It reports Wulfila's teaching and is not the Bible translation. The scan has errors.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Wulfila's ordination, persecution, exile, death and last creed",
+   "ref": "Introduction, ch. 1, Auxentius",
+   "lines": [
+    798,
+    903
+   ],
+   "anchor": {
+    "line": 798,
+    "words": "Hic dei prowidentia et Oristi misericordia"
+   },
+   "speaker": "Auxentius, then Wulfila's creed as Auxentius quotes it",
+   "questions": [
+    "C6.S9",
+    "C9.S1",
+    "C2.S3"
+   ],
+   "establishes": "Auxentius says Wulfila became bishop at thirty, was driven with many confessors into Roman land by a Gothic judge's persecution after seven years, served forty, and left a creed subordinating Son and Spirit.",
+   "limit": "Praise by a disciple, with biblical parallels (David, Joseph, Moses) that may shape the numbers. The creed is given as Auxentius quotes it. Gaps and scan errors remain.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Philostorgius on the Gothic letters and the books left out",
+   "ref": "Introduction, ch. 1, Philostorgius",
+   "lines": [
+    980,
+    1047
+   ],
+   "anchor": {
+    "line": 1037,
+    "words": "μετέφραςεν εἰς τὴν αὐτῶν"
+   },
+   "speaker": "Philostorgius, in Photius's summary",
+   "questions": [
+    "C5.S6b",
+    "C5.S7a"
+   ],
+   "establishes": "He reports that Ulfila translated all scripture except Kingdoms, because it tells of wars and the warlike Goths needed restraint more than incitement.",
+   "limit": "A later Eunomian-leaning historian, known through an excerpt. The reason is his report, not Ulfila's own words. The Greek in this scan is damaged."
+  },
+  {
+   "id": "p4",
+   "label": "The Lord's Prayer in Gothic, within Matthew 6",
+   "ref": "Matthew 6:1-15",
+   "lines": [
+    2868,
+    2895
+   ],
+   "anchor": {
+    "line": 2886,
+    "words": "atta unsar Pu in"
+   },
+   "speaker": "Jesus in Matthew's gospel, in the Gothic translation",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The Gothic text of Matthew 6:1-15: giving alms and praying in secret, the prayer to 'our Father', its closing praise of kingdom, power and glory, and forgiving others.",
+   "limit": "A translation of a gospel, not an account of how Goths prayed. Gothic letters are garbled by the scan; check the printed page before quoting."
+  },
+  {
+   "id": "p5",
+   "label": "The Skeireins on why the Saviour took a human body",
+   "ref": "Skeireins, leaf I",
+   "lines": [
+    34196,
+    34265
+   ],
+   "anchor": {
+    "line": 34209,
+    "words": "gasaljands sik faur uns hunsl"
+   },
+   "speaker": "The unknown author of the Gothic commentary on John",
+   "questions": [
+    "C1.S3",
+    "C4.S3"
+   ],
+   "establishes": "Christ, says the writer, gave himself to God as a sacrifice for us. He did not save people by compulsion through divine power alone; those who willingly obeyed the devil should willingly follow him.",
+   "limit": "Our reading of the Gothic, to be checked by a Gothic reader. A fragment by an unknown author of uncertain date; one commentator, not a church's formal teaching."
+  },
+  {
+   "id": "p6",
+   "label": "The Gothic calendar fragment and its martyrs",
+   "ref": "Appendix II, Gothic calendar",
+   "lines": [
+    35029,
+    35178
+   ],
+   "anchor": {
+    "line": 35038,
+    "words": "gaminpi marwtre Pize bi Werekan"
+   },
+   "speaker": "The calendar's compiler, then the editor's notes",
+   "questions": [
+    "C7.S6",
+    "C9.S1"
+   ],
+   "establishes": "A calendar for late October and November marks Gothic martyrs, apostles and an emperor. The editor puts Wereka and Batwin's martyrdom between 367 and 378, and explains the missing December by an Advent without feasts.",
+   "limit": "Only part of the calendar survives. Identifications, dates and the reading of December rest on the editor, who notes that others construed the burned-church entry differently. The scan jumbles the day numbers."
+  },
+  {
+   "id": "p7",
+   "label": "The editor's aims and the limits of his text",
+   "ref": "Preface (Vorwort)",
+   "lines": [
+    333,
+    446
+   ],
+   "anchor": {
+    "line": 341,
+    "words": "Das Buch geht nicht darauf aus, die Urform"
+   },
+   "speaker": "Wilhelm Streitberg, the editor, 1908",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Streitberg prints the manuscripts faithfully, uses Braun's new readings of the Milan palimpsests, supplies a reconstructed Greek source and notes where Latin and parallel passages changed the Gothic.",
+   "limit": "A 1908 editor's own account of his method. His claims of reliability are his; later work on the manuscripts is outside this volume."
+  },
+  {
+   "id": "p8",
+   "label": "A Latin preface on differences between Greek, Latin and Gothic",
+   "ref": "Introduction, Codex Brixianus preface",
+   "lines": [
+    2303,
+    2378
+   ],
+   "anchor": {
+    "line": 2324,
+    "words": "Et ideo ne in interpraetationibus linguarum"
+   },
+   "speaker": "An unnamed preface writer, after a Clementine speech given to Peter",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "The preface tells readers not to be shaken if Greek, Latin and Gothic seem to differ, and explains marks showing whether a note follows the Greek or the Latin.",
+   "limit": "Found in a Latin codex; linking it to a Gothic-Latin bilingual is the scholar Burkitt's argument, as Streitberg reports it. The Latin is damaged and partly emended."
+  }
+ ]
+}

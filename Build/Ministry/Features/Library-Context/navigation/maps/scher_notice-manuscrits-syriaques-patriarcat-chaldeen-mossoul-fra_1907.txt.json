@@ -1,0 +1,12 @@
+{"file":"scher_notice-manuscrits-syriaques-patriarcat-chaldeen-mossoul-fra_1907.txt","sha256":"f7ff2705a3104ddeac24761d28b1e065e4aea3515c2799e18f77b76a945d0ea1","extractor":"1.0","language":["fra"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":11712,"covered":0.993,"families":{"title-roman":{"n":10,"missing":0,"resets":0,"quality":0.75,"clean":1.0,"median_words":832,"ok":true}},"contents_lines":[]},"sections":[
+["n1",1,"I. — Livres Saints.",40,449,2252,0,"26a7f3c48e64"],
+["n2",1,"II. — Commentaires Bibliques.",453,574,748,0,"64d7a5a269ac"],
+["n3",1,"III. — Théologie et Philosophie.",578,647,415,0,"c6e2504b9e09"],
+["n4",1,"IV. Eclaircissement dij 2° chapitre du Livre des Analylica.",649,1033,2366,0,"9ab04da82a9c"],
+["n5",1,"V. — Droit canonique.",1037,1084,274,0,"989ad594188b"],
+["n6",1,"VI. — Poèmes, Homélies et Hymnes.",1088,1341,1447,0,"08c03ab3bb29"],
+["n7",1,"VII. — Hagiographie.",1345,1453,698,0,"eb3d98b93af5"],
+["n8",1,"VIII. — Ouvrages Ascétiques.",1457,1683,1537,0,"8bebb547ef87"],
+["n9",1,"IX. — Grammaire et Lexicographie.",1687,1840,832,0,"be9ef7e37137"],
+["n10",1,"X. — Ouvrages divers.",1844,2190,1061,0,"4d8b15913210"]
+]}

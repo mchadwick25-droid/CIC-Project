@@ -1,0 +1,495 @@
+{
+ "schema_version": 1,
+ "work_key": "gildas-de-excidio-britanniae-lorica-penitential-la/gildas-de-excidio-britanniae-the-ruin-of-britain-the-fragmen",
+ "file": "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt",
+ "title": "Gildas, The Ruin of Britain, with the letter fragments, the penitential and the Lorica",
+ "row_ids": [
+  "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899--de-excidio"
+ ],
+ "work_lines": [
+  320,
+  18647
+ ],
+ "in_brief": "A sermon-like Latin letter, placed by its editor before 547, rebuking Britain's kings and clergy and recounting some of its earlier history. Also printed are letter extracts, a penitential under Gildas's name, and the Lorica, a prayer whose authorship is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The 1899 editor reads De Excidio as no history but a message or sermon to rulers and churchmen. The work calls itself a letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "it is, really, in no way a history"
+    },
+    {
+     "line": 147,
+     "words": "it is a message or a sermon addressed"
+    },
+    {
+     "line": 383,
+     "words": "WHATEVER my attempt shall be in this epistle"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor publishes these as works ascribed to Gildas. He takes the De Excidio writer for a monk, reading \"my own order\" as the order of monks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "the works ascribed to Gildas"
+    },
+    {
+     "line": 148,
+     "words": "to rulers and ecclesiastics by a fervent monk"
+    },
+    {
+     "line": 9629,
+     "words": "ishimself a monk, one of these very clerici"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor's opening note places the works about 540 to 560. He holds De Excidio was written before 547, his approximate year for King Maelgwn's death.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "date is assigned during the twenty years"
+    },
+    {
+     "line": 4798,
+     "words": "adopt 547 as the approximate date"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The writer dates his birth to the year of the Badon Hill siege. How to read his count of forty-four years is disputed among the writers the editor cites.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3951,
+     "words": "And this commences, a fact I know, as the forty-fourth year"
+    },
+    {
+     "line": 3929,
+     "words": "Beda took them to mean"
+    },
+    {
+     "line": 3931,
+     "words": "M. de la Borderie, in an article"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer says he kept silent ten years or more, feeling unfit. His own reflection and the pleas of fellow Christians then moved him to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 394,
+     "words": "I have kept silence, I confess"
+    },
+    {
+     "line": 766,
+     "words": "In my zeal, therefore, for the holy law"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The work turns first on Britain's kings and judges, then on its bishops, priests and clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4133,
+     "words": "General Denunciation of Princes and Judges"
+    },
+    {
+     "line": 9461,
+     "words": "So far, I have argued with the kings"
+    },
+    {
+     "line": 9800,
+     "words": "Priests Britain has, but foolish ones"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer, a churchman, attacks clergy of his own order. He grants that not all bishops and presbyters are so wicked, then faults even the blameless ones by biblical examples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9480,
+     "words": "evil committed by bishops or the"
+    },
+    {
+     "line": 9481,
+     "words": "by clergy of my own order also"
+    },
+    {
+     "line": 10486,
+     "words": "Neither do I also strongly deny this"
+    },
+    {
+     "line": 10490,
+     "words": "But while I know them to be chaste and good"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "The editor rejects a view held by many, resting on the Life by a monk of Ruys, that Gildas wrote De Excidio late in life at Ruys in Brittany.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9764,
+     "words": "it disposes completely of the view"
+    },
+    {
+     "line": 9766,
+     "words": "Ruys in Brittany. Such, it is well known"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "For Britain's story under Rome the writer follows foreign writers, whose account he calls full of gaps. Native records, if any existed, he says were burnt or carried overseas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1274,
+     "words": "not so much by the aid of native writings"
+    },
+    {
+     "line": 1275,
+     "words": "inasmuch as these (if they ever existed) have been burnt"
+    },
+    {
+     "line": 1279,
+     "words": "account of foreign writers"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The editor finds the work's quotations from some Old Testament books to be a very literal Latin rendering of the Greek Septuagint.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "places in which Gildas quotcs from ccrtain books"
+    },
+    {
+     "line": 227,
+     "words": "these quotations is found to be a rude and excessively literal"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The works are in Latin. This edition prints the Latin with the editor's English on facing pages; the held file is an uncorrected scan with misread letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 324,
+     "words": "In hac epistola quicquid deflendo potius"
+    },
+    {
+     "line": 383,
+     "words": "WHATEVER my attempt shall be in this epistle"
+    },
+    {
+     "line": 13,
+     "words": "Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Hugh Williams's 1899 edition takes Mommsen's Latin text of De Excidio, with some changes of punctuation and wording, and adds notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "Mommsen's text has bcen adopted for the present edition"
+    },
+    {
+     "line": 219,
+     "words": "some changes of punctuation"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The letter fragments survive as extracts in church rule collections: a ninth or tenth century Cambridge manuscript and an older Irish collection. The editor rejects the last two, on British customs, as Gildas's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15186,
+     "words": "is based upon a MS. preserved at Corpus"
+    },
+    {
+     "line": 15194,
+     "words": "found in a collection of Irish Canons"
+    },
+    {
+     "line": 15984,
+     "words": "Although the extract cannot be regarded as conveying to us any words of"
+    },
+    {
+     "line": 16117,
+     "words": "certainly impossible as words of Gildas"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor reports that Columbanus, writing to Gregory the Great around 600, cites Gildas against simony and on monks leaving monasteries for solitude.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "Columbanus in his letter to St."
+    },
+    {
+     "line": 120,
+     "words": "has written against simony in bishops"
+    },
+    {
+     "line": 121,
+     "words": "respecting the monks who were"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The authorship of the Lorica, a prayer for protection, is disputed. The editor's opening note calls it probably genuine; his appendix assigns it to an unknown writer of the late seventh century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 178,
+     "words": "it has been thought better to include this poem"
+    },
+    {
+     "line": 18025,
+     "words": "work of some unknown writer, who, late in the seventh century"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The penitential bears Gildas's name, but the editor suspects that some parts of it are later than his time.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16568,
+     "words": "some parts of this Penitential belong to"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the works were written, beyond the Ruys question: preliminary note, lines 108-260; preface and opening chapters, lines 320-860; introduction and notes to Part IV, lines 9066-9860"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Alban and the British martyrs",
+   "ref": "De Excidio, chs. 10-12",
+   "lines": [
+    1626,
+    1982
+   ],
+   "anchor": {
+    "line": 1737,
+    "words": "I speak of Saint Alban of Verulam"
+   },
+   "speaker": "The writer of De Excidio",
+   "questions": [
+    "C9.S1",
+    "C13.S5"
+   ],
+   "establishes": "The writer names Alban, Aaron and Julius as martyrs, tells of Alban sheltering a confessor, and says their graves would still inspire had barbarians not cut many off.",
+   "limit": "A sixth-century preacher's account, with wonders, of a much earlier persecution; he only infers which one it was. Editor's notes and Welsh extracts are mixed into the lines."
+  },
+  {
+   "id": "p2",
+   "label": "Saxons invited, then the fight back to Badon",
+   "ref": "De Excidio, chs. 23-26",
+   "lines": [
+    3314,
+    4067
+   ],
+   "anchor": {
+    "line": 3415,
+    "words": "that those wild Saxons"
+   },
+   "speaker": "The writer of De Excidio",
+   "questions": [],
+   "establishes": "He tells how the Britons' council and their tyrant invited the Saxons, how survivors fought back under Ambrosius Aurelianus, and how victory went to and fro until the siege of Badon Hill.",
+   "limit": "A moral preacher's telling, not a history by the editor's judgement. The count of years at the end is disputed."
+  },
+  {
+   "id": "p3",
+   "label": "Rebuke of King Maglocunus, who left monastic vows",
+   "ref": "De Excidio, chs. 33-36",
+   "lines": [
+    4760,
+    5349
+   ],
+   "anchor": {
+    "line": 4878,
+    "words": "vow thyself for ever a monk"
+   },
+   "speaker": "The writer, addressing King Maglocunus",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He says the king once vowed to be a monk, went back to his sins, and killed his wife and nephew to remarry. He still urges him to repent, with warning of hell.",
+   "limit": "One hostile address to one ruler. It shows the writer's view of a broken vow, not the king's own account."
+  },
+  {
+   "id": "p4",
+   "label": "Indictment of Britain's clergy",
+   "ref": "De Excidio, chs. 66 to the opening of 69",
+   "lines": [
+    9800,
+    10493
+   ],
+   "anchor": {
+    "line": 9800,
+    "words": "Priests Britain has, but foolish ones"
+   },
+   "speaker": "The writer of De Excidio",
+   "questions": [
+    "C6.S8",
+    "C10.S6",
+    "C6.S1"
+   ],
+   "establishes": "He charges clergy with greed, immorality and buying office, some going overseas to get it, while allowing that not all are so.",
+   "limit": "Sweeping invective from one critic. It shows what he condemned, not how common each fault was.",
+   "read_with": "c7 and the ordination passage"
+  },
+  {
+   "id": "p5",
+   "label": "Ordination readings and Peter's keys",
+   "ref": "De Excidio, chs. 106-110",
+   "lines": [
+    14285,
+    15110
+   ],
+   "anchor": {
+    "line": 14959,
+    "words": "To the true priest it is said"
+   },
+   "speaker": "The writer, addressing unworthy bishops and priests",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "He recalls the Scripture readings at their ordination, applies Christ's words to Peter to every true or holy priest, and ends by urging penance.",
+   "limit": "One writer's use of the texts in rebuke. He aims them at priests and bishops generally. The editor's notes on ordination are mixed into these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Fasting without love; rival monastic strictness",
+   "ref": "Fragments II-IV",
+   "lines": [
+    15379,
+    15776
+   ],
+   "anchor": {
+    "line": 15381,
+    "words": "Abstinence from fleshly foods vvithout love is profitless"
+   },
+   "speaker": "Extracts from letters under Gildas's name",
+   "questions": [
+    "C8.S5",
+    "C7.S5"
+   ],
+   "establishes": "Abstaining from food without love is useless. People who scorn others over food or riding, and prefer the cell to the church, are sharply faulted. Rules follow on receiving monks from other abbots.",
+   "limit": "Short extracts kept in later rule collections, so the original setting is lost. The editor thinks them probably from letters, some perhaps from short sermons."
+  },
+  {
+   "id": "p7",
+   "label": "Penances for clergy and monks",
+   "ref": "Penitential, rules 1-27",
+   "lines": [
+    16405,
+    16914
+   ],
+   "anchor": {
+    "line": 16408,
+    "words": "A presbyter or deacon committing natural or sodomite forni"
+   },
+   "speaker": "The penitential's rules, under Gildas's name",
+   "questions": [
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "It sets graded penances for sexual sin, theft, drunkenness, mishandling the Eucharist and anger, and says offerings are made for good kings, not bad.",
+   "limit": "Monastic discipline, chiefly for monks and clergy. The editor suspects some parts are later than Gildas."
+  },
+  {
+   "id": "p8",
+   "label": "The Lorica, a prayer for protection",
+   "ref": "Lorica of Gildas",
+   "lines": [
+    18105,
+    18647
+   ],
+   "anchor": {
+    "line": 18121,
+    "words": "So that the plague of this year"
+   },
+   "speaker": "The one praying; authorship disputed",
+   "questions": [
+    "C7.S3",
+    "C12.S4"
+   ],
+   "establishes": "A prayer calling on the Trinity, angels and saints to shield each part of the body from demons, enemies and plague.",
+   "limit": "The editor's appendix assigns it to an unknown writer of the late seventh century, not Gildas. Do not cite it as his without saying so.",
+   "read_with": "c15"
+  }
+ ]
+}

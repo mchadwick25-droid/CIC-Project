@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "bleby-death-struggles-of-slavery-3rd-ed1868/death-struggles-of-slavery-a-narrative-of-facts-and-incident",
+ "file": "bleby_death-struggles-of-slavery_3rd-ed1868.txt",
+ "title": "Death Struggles of Slavery: Henry Bleby's account of the 1831-32 Jamaica revolt and its aftermath",
+ "row_ids": [
+  "bleby_death-struggles-of-slavery_3rd-ed1868--death-struggles-of-slavery-a-narrative-of-facts-and"
+ ],
+ "work_lines": [
+  16,
+  14890
+ ],
+ "in_brief": "Henry Bleby, a Wesleyan missionary in Jamaica, tells of the slave insurrection of 1831-32, drawing partly on talks with prisoners, Samuel Sharpe among them. He opposes slavery and defends the missionaries. This is the third edition of 1868.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Henry Bleby, seventeen years a resident in the colony, writes as a Wesleyan missionary. He lived at Lucea in 1831, and was for a time pastor to Henry Williams, whose story he tells.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "BY HENRY BLEBY,"
+    },
+    {
+     "line": 33,
+     "words": "A RESIDENT IN THE COLONY SEVENTEEN YEARS"
+    },
+    {
+     "line": 412,
+     "words": "In 1831, I was residing at Lucea"
+    },
+    {
+     "line": 3006,
+     "words": "stood for some time in the relation of a pastor"
+    },
+    {
+     "line": 7217,
+     "words": "Mr.  Murray  and  myself  were  the  only  missionaries"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Bleby says a committee of the colonial assembly suppressed the prisoners' evidence he helped collect, so as to blame the missionaries. That charge is his own.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5510,
+     "words": "important  evidence  was  suppressed  by  that  Committee"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "He calls it a true narrative, a plain statement of facts showing how slavery operated in Britain's own colonies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14731,
+     "words": "that this is a true narrative, and not a mere fiction"
+    },
+    {
+     "line": 14738,
+     "words": "simple, unadorned statement of facts"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It sets out to tell the 1831-2 slave insurrection in Jamaica and the last struggles of slavery there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 375,
+     "words": "of the slave-insurrection in Jamaica in 1831-2"
+    },
+    {
+     "line": 408,
+     "words": "history of the negro insurrection in Jamaica"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The third edition is dated 1868, and its preface speaks of a Spanish decree of November 1868.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "LONDON. 1868."
+    },
+    {
+     "line": 83,
+     "words": "The governing power in that country (November, 1868)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The closing chapter quotes a visitor to Puerto Rico in 1850 and treats American slavery as still standing, so that part was written after that visit and before American abolition.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14776,
+     "words": "A visitor to Porto Eico in 1850"
+    },
+    {
+     "line": 14830,
+     "words": "the abolition of slavery in America is encompassed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Bleby addresses British readers as fellow members of the nation that held, and then ended, colonial slavery.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14738,
+     "words": "simple, unadorned statement of facts"
+    },
+    {
+     "line": 14823,
+     "words": "our own hands were purged from the foul stain"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as an opponent of slavery. He calls it thoroughly and essentially bad, and says only ending it could cure it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14760,
+     "words": "negro slavery in the British colonies"
+    },
+    {
+     "line": 14767,
+     "words": "of that only effectual remedy"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "A central aim is to show that missionaries did not stir up the revolt, a charge he says was tried in court and never proved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5912,
+     "words": "charges so frequently urged against missionaries"
+    },
+    {
+     "line": 5939,
+     "words": "be proved that, directly or indirectly, a missionary"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "His account of the revolt's origin rests on talks with prisoners: Edward Hylton, Samuel Sharpe and others, some conducted with fellow ministers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5469,
+     "words": "requested Messrs. Murray, Knibb, and myself"
+    },
+    {
+     "line": 5642,
+     "words": "After obtaining permission to see the prisoners"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Sharpe's words reach us through Bleby's memory and writing, not from Sharpe's own pen; Hylton's account is likewise retold by Bleby.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5516,
+     "words": "Edward Hylton, one of the original conspirators"
+    },
+    {
+     "line": 5646,
+     "words": "Samuel Sharpe fuUy confirmed"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The book also quotes others, including a legislator's account of his military service and sworn witness statements; those words are not Bleby's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1395,
+     "words": "said Mr. Beaumont"
+    },
+    {
+     "line": 3970,
+     "words": "Dr. Stennet sworn"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Bleby uses the racial language of his day, speaking for example of an excitable character in Black people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5816,
+     "words": "excitable character of the negroes whom he sought to bene"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The book is in English. Reported speech of enslaved people is sometimes written in a rendering of their Jamaican idiom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3602,
+     "words": "Him  never  tell"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The preface is headed as the third edition's and notes that American slavery ended after the first edition appeared.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "PREFACE TO THE THIRD EDITION"
+    },
+    {
+     "line": 110,
+     "words": "Since the first edition of this work was issued"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "His preface reads emancipation as providence: national wickedness meets retribution, and slaveholders destroyed the system they defended.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "One great truth which all"
+    },
+    {
+     "line": 125,
+     "words": "the slaveholders themselves have been the destroyers"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, preface and closing chapter (lines 16-278, 14700-14890)"
+  },
+  {
+   "field": "date",
+   "looked_in": "preface and closing chapter for the date of the first edition (lines 46-278, 14700-14890)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Hylton's account of the meeting and oath",
+   "ref": "ch. X",
+   "lines": [
+    5516,
+    5620
+   ],
+   "anchor": {
+    "line": 5516,
+    "words": "Edward Hylton, one of the original conspirators"
+   },
+   "speaker": "Edward Hylton's account, retold by Bleby",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Sharpe argued from scripture that whites had no more right to enslave blacks than the reverse, and said the king wanted them free. All swore not to work as slaves after Christmas.",
+   "limit": "A conspirator's account, given in custody and retold by a missionary. Bleby believed Sharpe knew that freedom had not in fact been granted."
+  },
+  {
+   "id": "p2",
+   "label": "Sharpe's plan of refusing to work",
+   "ref": "ch. X",
+   "lines": [
+    5642,
+    5678
+   ],
+   "anchor": {
+    "line": 5646,
+    "words": "Samuel Sharpe fuUy confirmed"
+   },
+   "speaker": "Bleby, reporting Sharpe's statements in gaol",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Sharpe meant passive refusal to work after Christmas, fighting only if forced; burning and violence were no part of the plan, and he gave up hope when fires began.",
+   "limit": "Sharpe's intention as reported by Bleby. It is not a record of what others did during the revolt."
+  },
+  {
+   "id": "p3",
+   "label": "Sharpe's words and his execution",
+   "ref": "ch. X",
+   "lines": [
+    5731,
+    5895
+   ],
+   "anchor": {
+    "line": 5791,
+    "words": "Sharpe acknowledged to me"
+   },
+   "speaker": "Bleby, quoting and describing Sharpe",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Sharpe said the Bible taught him slavery was wrong and he would rather die than be a slave. Pressed with scripture, he trusted to be forgiven if wrong. Hanged 23 May 1832.",
+   "limit": "A missionary's admiring and grieving portrait, written in his own words. He also says he could not dispute the sentence while slavery stood."
+  },
+  {
+   "id": "p4",
+   "label": "Sharpe the Baptist and the missionaries' innocence",
+   "ref": "ch. X, end",
+   "lines": [
+    5896,
+    5968
+   ],
+   "anchor": {
+    "line": 5896,
+    "words": "observed that Sharpe was a Baptist"
+   },
+   "speaker": "Bleby, in his own voice",
+   "questions": [],
+   "establishes": "Sharpe used prayer meetings to recruit. Some free men of colour had learned their religion only from him. No missionary could be proved to have backed the revolt.",
+   "limit": "A defence of missionaries by one of them. Its judgments about the Baptists' members are his own."
+  },
+  {
+   "id": "p5",
+   "label": "Henry Williams and the young men flogged",
+   "ref": "ch. VII",
+   "lines": [
+    3495,
+    3760
+   ],
+   "anchor": {
+    "line": 3520,
+    "words": "They then told him that two young men"
+   },
+   "speaker": "Bleby, telling a story he heard from Williams himself",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "Officers pressed two young men to say Henry Williams had promised freedom at Christmas. Both refused and were flogged. Williams was then flogged and sent to the workhouse. Bleby blames the rector, Mr Bridges.",
+   "limit": "One man's story, told to Bleby more than fourteen years later. The motives given to the persecutors are Bleby's judgement. It contains graphic violence."
+  },
+  {
+   "id": "p6",
+   "label": "Wesleyans and others punished after the revolt",
+   "ref": "ch. VIII",
+   "lines": [
+    4634,
+    4698
+   ],
+   "anchor": {
+    "line": 4634,
+    "words": "One of the female members of"
+   },
+   "speaker": "Bleby, narrating; one account from the injured man",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "A Wesleyan woman was tied and whipped after rebuking swearing; a man for whistling a hymn; a member who had defended his master's property was later flogged and chained.",
+   "limit": "Examples chosen by a missionary, mostly about members of his own society. They show cases, not how common such treatment was."
+  },
+  {
+   "id": "p7",
+   "label": "A white mob tars Bleby at Falmouth",
+   "ref": "ch. XIX",
+   "lines": [
+    9688,
+    9945
+   ],
+   "anchor": {
+    "line": 9688,
+    "words": "The same evening, just after it had grown dark"
+   },
+   "speaker": "Bleby, in the first person",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Planters broke into his house, tarred him and tried to set him alight; his wife knocked away the candle; black and coloured men drove the attackers off.",
+   "limit": "His own account of an attack on himself and his family, written later. He reports keeping loaded pistols but choosing not to fire."
+  }
+ ]
+}

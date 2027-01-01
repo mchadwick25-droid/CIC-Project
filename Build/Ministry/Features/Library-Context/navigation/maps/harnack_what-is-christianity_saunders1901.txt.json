@@ -1,0 +1,18 @@
+{"file":"harnack_what-is-christianity_saunders1901.txt","sha256":"f1f770bb343663364f742e04d89ead815e3e130f34e36441b53e326239bd4bac","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[["lecture",1,1,872]],"evidence":{"words":87708,"covered":0.937,"families":{"lecture":{"n":15,"missing":1,"resets":0,"quality":1.0,"clean":0.93,"median_words":4827,"ok":true}},"contents_lines":[[13518,13525]]},"sections":[
+["contents",1,"CONTENTS",144,869,5061,1,"e93aacd64990"],
+["lecture2",1,"LECTURE II.",872,1538,4908,0,"28db83660480"],
+["lecture3",1,"LECTURE IIL",1541,2245,5122,0,"5138784ef63f"],
+["lecture4",1,"LECTURE IV.",2248,2884,4631,0,"07f506de68f1"],
+["lecture5",1,"LECTURE V.",2887,3591,4746,0,"8f6255c246f9"],
+["lecture6",1,"LECTURE VI. / Ar the close of the last lecture I referred to the",3594,4325,5175,0,"6001c54e048e"],
+["lecture7",1,"LECTURE VII.",4328,5014,5052,0,"8290a698165d"],
+["lecture8",1,"LECTURE VIII.",5017,5741,5349,0,"a35b4f2c0eb8"],
+["lecture9",1,"LECTURE IX.",5744,6365,4543,0,"70297475cd08"],
+["lecture10",1,"LECTURE X.",6368,7065,5017,0,"f1a0d9ac39b1"],
+["lecture11",1,"LECTURE XI.",7068,7768,4938,0,"76ae5f40c4a3"],
+["lecture12",1,"LECTURE XII.",7771,8426,4416,0,"ac8c46e90908"],
+["lecture13",1,"LECTURE XIII.",8429,9068,4406,0,"a097f561bacd"],
+["lecture14",1,"LECTURE XIV. / THE CHRISTIAN ReLicion IN RoMAN CATHOLICISM.",9071,9731,4578,0,"579301cf5d89"],
+["lecture15",1,"LECTURE XV.",9734,10396,4578,0,"7f41adfd1b25"],
+["lecture16",1,"LECTURE XVI.",10399,13947,14753,0,"6af4e9a945a5"]
+]}

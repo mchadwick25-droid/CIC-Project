@@ -1,0 +1,16 @@
+{"file":"world-missionary-conference_edinburgh-1910-v3-report-of-commission-3_1910.txt","sha256":"204fec38f19578fee25d1cb790562fe445a5702f34ffaeaa0db017cc03449606","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":170241,"covered":0.918,"families":{"chapter":{"n":11,"missing":0,"resets":0,"quality":0.96,"clean":0.91,"median_words":11996,"ok":true}},"contents_lines":[[85,98],[86,91],[1179,1242],[3860,6354],[6857,6894],[6925,8544],[7185,7362],[10591,10727],[11930,15925],[12777,13073],[13982,14712],[15850,16187],[17416,17480],[17645,18307]]},"sections":[
+["contents",1,"CONTENTS",80,895,2711,1,"1213b0c0bcb2"],
+["chapter1",1,"CHAPTER I / INTRODUCTION",897,1320,3107,0,"35dd02a07e49"],
+["chapter2",1,"CHAPTER II / INDIA / INTRODUCTORY",1323,3785,18113,0,"a72a3a572477"],
+["chapter3",1,"CHAPTER III / CHINA1 / INTRODUCTION",3788,6434,19652,0,"16707ecf5107"],
+["chapter4",1,"CHAPTER IV / JAPAN / INTRODUCTION",6437,8551,14532,0,"2227c46edd0e"],
+["chapter5",1,"CHAPTER V / AFRICA1 / INTRODUCTORY",8554,10729,16540,0,"d87c9a555fe2"],
+["chapter6",1,"CHAPTER Vi / MOHAMMEDAN LANDS IN THE / NEAR EAST / INTRODUCTION",10732,11806,8113,0,"b6b65d69c634"],
+["chapter7",1,"CHAPTER VII / THE RELATING OF CHRISTIAN TRUTH / TO INDIGENOUS THOUGHT AND / FEELING",11809,13089,9831,0,"12e0062c484a"],
+["chapter8",1,"CHAPTER VIII / INDUSTRIAL TRAINING",13092,14721,12363,0,"02fdf677d0ca"],
+["chapter9",1,"CHAPTER IX / THE TRAINING OF TEACHERS",14724,15960,9210,0,"842749d7e1ef"],
+["chapter10",1,"CHAPTER X / LITERATURE 1",15963,17500,11629,0,"f5cb8d71d9b3"],
+["chapter11",1,"CHAPTER XI / CONCLUSIONS1 / I. THE RESULTS OF MISSIONARY EDUCATION",17503,21239,33209,0,"1a9a89f3bdf4"],
+["appendix",1,"APPENDIX",21242,21918,6205,1,"69c74687cacf"],
+["index",1,"INDEX",21921,23745,4924,1,"81a3bc863da7"]
+]}

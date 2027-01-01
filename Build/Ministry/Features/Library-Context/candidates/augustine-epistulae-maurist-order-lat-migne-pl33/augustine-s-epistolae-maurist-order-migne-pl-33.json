@@ -1,0 +1,480 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-epistulae-maurist-order-lat-migne-pl33/augustine-s-epistolae-maurist-order-migne-pl-33",
+ "file": "augustine_epistulae-maurist-order-lat_migne-pl33.txt",
+ "title": "Augustine's letters, Latin, in the Maurist order (Migne, volume 33)",
+ "row_ids": [
+  "augustine_epistulae-maurist-order-lat_migne-pl33--augustine-s-epistolae-maurist-order-migne-pl-33"
+ ],
+ "work_lines": [
+  90,
+  90137
+ ],
+ "in_brief": "Augustine's Latin letters, with many written to him, in the order of date worked out by his Benedictine editors and reprinted by Migne in 1861. An older English editor says writers cite the letters by this order. An appendix holds letters wrongly given his name. The held text is uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers letters in four classes, plus an appendix of letters wrongly given Augustine's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "Classis prima. Epislola: quas scripsit nondum episcopus"
+    },
+    {
+     "line": 80397,
+     "words": "ALIQUOT EPISTOLAS IPSIUS NOMINE OLIM FALSO PRAENOTATAS."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Maurist editors place the classes in 386 to 395, 396 to 410, and 411 to 430. The fourth holds letters of uncertain date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "Classis prima. Epislola: quas scripsit nondum episcopus"
+    },
+    {
+     "line": 183,
+     "words": "Classis III. Epistola quas scripsit reliquo vita tempore"
+    },
+    {
+     "line": 186,
+     "words": "Classis IV. Epistola inso etiam episcopo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Besides Augustine's own letters, the editors include many sent to him, and some issued by councils or bishops that they count as his work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 286,
+     "words": "non solum quas Augustinus nomine suo misit ad alios"
+    },
+    {
+     "line": 290,
+     "words": "catholicorum episcoporum rescripta ad MarceUinum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The editors reject sixteen short notes between Augustine and Boniface as an idle writer's exercise, while noting that Baronius held otherwise.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 80419,
+     "words": "Breviores epistolas scxdecim sub nomine Augustini et Bonifacii"
+    },
+    {
+     "line": 80439,
+     "words": "Quorum judicio, tametsi adversetur Barouius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "This is volume 33 of Migne's Latin Patrology, Paris 1861: a reprint of the Benedictine (Maurist) text, described on its title page as corrected and enlarged.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "EDITIO notissima, EMENDATA et AUCTIOR,"
+    },
+    {
+     "line": 99,
+     "words": "MOENIA PARISINA. 1861"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Two letters found after the Benedictine edition, published by Bessel in 1732, are added with the word Bis after the number, so as not to disturb the order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3292,
+     "words": "Ab exacta PP. Benedictinorum editione"
+    },
+    {
+     "line": 3296,
+     "words": "quem sequuntur voculam Bis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The Maurists say some letters rested on a single, poorly corrected manuscript. Manuscripts differed greatly in their order, and few held even half the letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 352,
+     "words": "unico duntaxat codice MS. coque non satis emendato continerentur"
+    },
+    {
+     "line": 363,
+     "words": "media saltem cx parte S. Doctoris contineant Epistolas"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The NPNF English translation follows the Benedictine edition and says its letter order had been universally adopted for citing Augustine's letters.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 21811,
+     "words": "Their order has been universally adopted"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "In the held Latin volumes of Goldbacher's later edition, Letters 93, 130, 189 and 228 carry the same numbers as here.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_epistulae-1-123-lat_goldbacher-csel34.txt",
+     "line": 30676,
+     "words": "XCIII. 5 DILECTISSIMO FRATRI YINCENTIO"
+    },
+    {
+     "file": "augustine_epistulae-124-184a-lat_goldbacher-csel44.txt",
+     "line": 2177,
+     "words": "epistularum CXXX."
+    },
+    {
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 4799,
+     "words": "Iam rescripseram caritati tuae"
+    },
+    {
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 18029,
+     "words": "Caritati tuae misso"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The order of dates is the editors' reconstruction. They say it sometimes rests on conjecture and expect it holds mistakes; the 1872 English editor leaves its accuracy open.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3274,
+     "words": "sed tamen aliquando ex conjecturis"
+    },
+    {
+     "line": 3278,
+     "words": "in errata non pauca"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 21814,
+     "words": "the date assigned by the Benedictine editors can be accepted as"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "In church disputes Augustine writes as a party. Letter 93, for example, defends the use of imperial power to restrain and correct the Donatists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23431,
+     "words": "quos per ordinatas a Deo potestates cohiberi atque corrigi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Recipients differ from letter to letter. Examples include a wealthy widow, a serving soldier, a community of nuns, Jerome and fellow bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36267,
+     "words": "religiosa: famul"
+    },
+    {
+     "line": 62776,
+     "words": "Boni facio in militia merenti"
+    },
+    {
+     "line": 70275,
+     "words": "ut non solum carnales nuptias contemneretis"
+    },
+    {
+     "line": 20184,
+     "words": "fratri et compreshytcro"
+    },
+    {
+     "line": 74272,
+     "words": "Augustinus Honorato"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Many letters answer a question or meet a crisis, such as Januarius's queries on church customs or a bishop asking whether clergy may flee invasion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14670,
+     "words": "Ad ea qux me interrogasti"
+    },
+    {
+     "line": 74281,
+     "words": "quaerendo consilium quid in his periculis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The letters are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14670,
+     "words": "Ad ea qux me interrogasti"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The text here is uncorrected scan text. Migne's two columns and the footnotes can run into one another, so check wording before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 9,
+     "words": "Migne's two-column page can interleave columns and notes"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Not every numbered item is a letter. The editors kept some treatises that earlier editions had placed among the letters, and the public record in which Augustine names his successor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 276,
+     "words": "qui hactenus in Epistolarum ordinem relati sunt"
+    },
+    {
+     "line": 278,
+     "words": "sibi successorem designat Augustinus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place of writing for the collection: title page and Elenchus, lines 90-191, and the Maurist preface, lines 200-420"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Which customs bind everyone and which vary by place",
+   "ref": "Letter 54, to Januarius",
+   "lines": [
+    14650,
+    14983
+   ],
+   "anchor": {
+    "line": 14742,
+    "words": "Cum Romam venio , jejuno sabbato"
+   },
+   "speaker": "Augustine to Januarius, quoting Ambrose's advice given for his mother",
+   "questions": [
+    "C7.S8",
+    "C7.S2",
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "Augustine separates Scripture's commands and universal customs from local ones, such as Sabbath fasting or daily communion, where one follows the church one visits.",
+   "limit": "One bishop's rule for judging customs. His claim that universal unwritten practices come from apostles or general councils is his own inference."
+  },
+  {
+   "id": "p2",
+   "label": "Only the canonical books are held free from error",
+   "ref": "Letter 82, to Jerome, chapters 1 and 2",
+   "lines": [
+    20148,
+    20323
+   ],
+   "anchor": {
+    "line": 20258,
+    "words": "solis eis Scripturarum"
+   },
+   "speaker": "Augustine writing to Jerome",
+   "questions": [
+    "C5.S3a",
+    "C5.S1d"
+   ],
+   "establishes": "He credits only canonical writers with freedom from error; an apparent fault means a bad copy, a bad translator or his own misunderstanding. Other authors must persuade him.",
+   "limit": "Part of a dispute with Jerome over Paul's rebuke of Peter. It states Augustine's principle; Jerome's view appears here only as Augustine reports and answers it."
+  },
+  {
+   "id": "p3",
+   "label": "Why Augustine gave up opposing compulsion",
+   "ref": "Letter 93, to Vincentius, sections 16 to 18",
+   "lines": [
+    23987,
+    24078
+   ],
+   "anchor": {
+    "line": 24009,
+    "words": "Nam mea primitus sententia non erat"
+   },
+   "speaker": "Augustine to Vincentius, a Rogatist bishop",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "He once held that nobody should be forced into unity; examples of whole towns, his own among them, turned by imperial laws changed his mind. He reports what grateful converts now say.",
+   "limit": "The case for coercion by one of those using it. The thankful voices are given in Augustine's words; they are not recorded testimony."
+  },
+  {
+   "id": "p4",
+   "label": "How and why to pray; the Lord's Prayer",
+   "ref": "Letter 130, to Proba, chapters 8 to 15",
+   "lines": [
+    36675,
+    37104
+   ],
+   "anchor": {
+    "line": 36752,
+    "words": "non voluntatem nostram sibi velit"
+   },
+   "speaker": "Augustine writing to the widow Proba",
+   "questions": [
+    "C7.S3",
+    "C14.S2"
+   ],
+   "establishes": "Asking does not inform God but trains desire. Fixed hours revive it, the Lord's Prayer covers every right request, and a refused petition may still be mercy.",
+   "limit": "One bishop's counsel to one wealthy widow. The remark about the brief prayers of brothers in Egypt is reported hearsay."
+  },
+  {
+   "id": "p5",
+   "label": "Can a soldier please God",
+   "ref": "Letter 189, to Boniface",
+   "lines": [
+    62774,
+    62973
+   ],
+   "anchor": {
+    "line": 62855,
+    "words": "Noli existimare neminem Deo placere"
+   },
+   "speaker": "Augustine writing to Boniface, a military man",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He tells Boniface that soldiering can please God, citing David and centurions; war is waged to win peace, and the beaten or captured are owed mercy.",
+   "limit": "One letter of pastoral advice to one soldier, written in haste. It ranks a life of celibate service higher than the soldier's."
+  },
+  {
+   "id": "p6",
+   "label": "A rule of common life for a house of nuns",
+   "ref": "Letter 211, to a women's monastery",
+   "lines": [
+    70216,
+    70712
+   ],
+   "anchor": {
+    "line": 70339,
+    "words": "sed sint vobis omnia communia"
+   },
+   "speaker": "Augustine writing to the nuns",
+   "questions": [
+    "C8.S1",
+    "C10.S3",
+    "C8.S6"
+   ],
+   "establishes": "After rebuking their revolt against their superior, he orders shared property, set prayer, fasting, plain dress and mutual correction. Love between sisters must be spiritual, not carnal; he condemns shameful play between women.",
+   "limit": "A man's rebuke and rules for one house, not the women's own voices. The rules show what was required, not what was done."
+  },
+  {
+   "id": "p7",
+   "label": "A bishop names his successor before the congregation",
+   "ref": "Letter 213, church minutes",
+   "lines": [
+    70755,
+    70949
+   ],
+   "anchor": {
+    "line": 70833,
+    "words": "elium mihi successorem volo"
+   },
+   "speaker": "Augustine and the people, taken down by church notaries",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "On 26 September 426 Augustine names the presbyter Eraclius to succeed him and asks the people's assent; their acclamations are recorded and counted.",
+   "limit": "One church's procedure at one moment. Augustine himself says his own ordination beside a living bishop broke a Nicene rule he had not known."
+  },
+  {
+   "id": "p8",
+   "label": "May clergy flee when invaders come",
+   "ref": "Letter 228, to Honoratus",
+   "lines": [
+    74270,
+    74699
+   ],
+   "anchor": {
+    "line": 74616,
+    "words": "qui maneant el qui fugiant, sorte"
+   },
+   "speaker": "Augustine writing to bishop Honoratus",
+   "questions": [
+    "C7.S5",
+    "C4.S5"
+   ],
+   "establishes": "Ministers should not leave people who need them, though one specially hunted may flee if others can serve. In danger people crowd the church for baptism, reconciliation and penance.",
+   "limit": "One bishop's answer for a time of invasion. Choosing by lot who stays is his own suggestion, for which he says no example occurs to him."
+  }
+ ]
+}

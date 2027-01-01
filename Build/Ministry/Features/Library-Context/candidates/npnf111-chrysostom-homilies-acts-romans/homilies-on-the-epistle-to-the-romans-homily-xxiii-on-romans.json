@@ -1,0 +1,285 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf111-chrysostom-homilies-acts-romans/homilies-on-the-epistle-to-the-romans-homily-xxiii-on-romans",
+ "file": "npnf111_chrysostom-homilies-acts-romans.xml",
+ "title": "Chrysostom, Homily XXIII on Romans 13: obedience to rulers",
+ "row_ids": [
+  "fleet-sweep-additions-npnf111--homilies-on-the-epistle-to-the-romans-homily-xxiii-on-romans"
+ ],
+ "work_lines": [
+  53943,
+  54496
+ ],
+ "in_brief": "One sermon from Chrysostom's Romans series, on 'Let every soul be subject unto the higher powers'. It says God appoints that there be rule, not each ruler, that all must be subject, and that taxes are owed. It closes on love.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermon stands in the series the edition gives to St. John Chrysostom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37700,
+     "words": "the homilies of st. john chrysostom"
+    },
+    {
+     "line": 53946,
+     "words": "Homily XXIII."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Oxford preface argues the Romans series was preached before Chrysostom became bishop of Constantinople. It rests this on other homilies in the series, and records an objection.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37762,
+     "words": "But Tillemont has detected even surer indications"
+    },
+    {
+     "line": 37765,
+     "words": "It has been objected that he speaks of himself as Pastor"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The sermon was one of a series. The series opening says most hearers had wives, children and households to care for.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37907,
+     "words": "since the greater"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The sermon comes in course: the one before treats Romans 12 from verse 14, and this one goes on to Romans 13.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53549,
+     "words": "Homily XXII."
+    },
+    {
+     "line": 53553,
+     "words": "Bless them which"
+    },
+    {
+     "line": 53948,
+     "words": "Rom. XIII. 1"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a verse-by-verse sermon on Romans 13 that ends with a long appeal to love one another, drawing on Genesis.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53948,
+     "words": "Rom. XIII. 1"
+    },
+    {
+     "line": 54334,
+     "words": "the commandments, but the whole sum of virtue in us"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The preacher speaks as one whose rulers are now believers, and says the honour due to them is owed all the more than when rulers were Gentiles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54236,
+     "words": "For if he laid these laws down at that time"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The sermon is translated from Greek; the text shows the Greek word in places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37831,
+     "words": "The present Translation is from"
+    },
+    {
+     "line": 54084,
+     "words": "You see how he has made him friends"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the American volume of the Oxford translation by J. B. Morris and W. H. Simcox, revised with notes by George B. Stevens.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37707,
+     "words": "rev. J. B. morris"
+    },
+    {
+     "line": 37709,
+     "words": "rev. w. h. simcox"
+    },
+    {
+     "line": 37712,
+     "words": "GEORGE B. STEVENS"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Stevens's footnote calls the split between authority and particular rulers more philosophy than exposition; he holds Paul states a general principle that does not exclude exceptions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53994,
+     "words": "distinction which Chrys. carries through"
+    },
+    {
+     "line": 54005,
+     "words": "and he says nothing of exceptions. His language does not exclude"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The preacher says equal honour often leads to fighting, so God made forms of rule and subjection. He lists man and wife, father and son, bond and free, ruler and ruled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54019,
+     "words": "For since equality of"
+    },
+    {
+     "line": 54020,
+     "words": "He hath made many governments"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The preacher says it is God's work that there be rulers, but not that God chooses each one. Everyone must be subject, priests and monks included.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53986,
+     "words": "is every ruler then elected by God? This I do not say"
+    },
+    {
+     "line": 53974,
+     "words": "even for priests, and monks"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The preacher treats tax as a salary paid to rulers for the peace and order they provide, and as a debt rather than a favour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54173,
+     "words": "by paying him a salary"
+    },
+    {
+     "line": 54231,
+     "words": "For it is not a favor that"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "any event in the city behind this sermon: the whole homily, lines 53946-54496, and the Oxford preface, lines 37720-37865"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rule is from God, not every ruler",
+   "ref": "Homily XXIII, on Rom. 13:1-2",
+   "lines": [
+    53950,
+    54070
+   ],
+   "anchor": {
+    "line": 53986,
+    "words": "be said; is every ruler then elected by God? This I do not say"
+   },
+   "speaker": "The preacher, voicing hearers' questions and Paul's answers",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "He holds that all, even apostles, priests and monks, must be subject; God wills that there be rule, not that each ruler is his choice.",
+   "limit": "His reading of Paul, arguing for subjection and speaking of rule in general. Stevens's footnote says the split between rule and rulers is not Paul's own, and that exceptions remain possible."
+  },
+  {
+   "id": "p2",
+   "label": "The ruler's sword as God's servant",
+   "ref": "Homily XXIII, on Rom. 13:3-4",
+   "lines": [
+    54074,
+    54140
+   ],
+   "anchor": {
+    "line": 54123,
+    "words": "For he beareth not the"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He says the ruler punishes the wicked and honours the good as God's minister, even without knowing it, and that fear of him can lead people toward virtue.",
+   "limit": "A general argument about government from Paul's text. It concerns rulers punishing wrongdoers; it should not be stretched into teaching on war or on soldiers' service."
+  },
+  {
+   "id": "p3",
+   "label": "Taxes and honour owed to rulers",
+   "ref": "Homily XXIII, on Rom. 13:6-8",
+   "lines": [
+    54162,
+    54255
+   ],
+   "anchor": {
+    "line": 54236,
+    "words": "For if he laid these laws down at that time"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "He argues that tribute pays rulers for keeping order, and that honour and fear are debts, owed even to an unbelieving ruler.",
+   "limit": "A preacher's defence of civil order, not a record of how taxes worked. He waves aside the ruler who misuses office and points to the good of the institution."
+  }
+ ]
+}

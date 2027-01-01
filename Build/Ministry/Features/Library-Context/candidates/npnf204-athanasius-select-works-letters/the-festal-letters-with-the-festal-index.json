@@ -1,0 +1,486 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf204-athanasius-select-works-letters/the-festal-letters-with-the-festal-index",
+ "file": "npnf204_athanasius-select-works-letters.xml",
+ "title": "Athanasius's Easter letters, with the yearly Index",
+ "row_ids": [
+  "npnf204_athanasius--the-festal-letters-with-the-festal-index"
+ ],
+ "work_lines": [
+  61980,
+  68960
+ ],
+ "in_brief": "Yearly letters announcing Easter to the churches under Athanasius, teaching fasting and feasting, with many years missing or surviving only in fragments. A separate chronicle, the Index, summarises each year. Letter 39 lists the books of Scripture.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are given as Athanasius's own; closing notes in the collection name him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64883,
+     "words": "Here endeth the first Festal Letter of holy"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "The Index, a yearly summary, is a different writing from the letters; the editor thinks it comes from their original collector, but notes signs that it once belonged to another collection.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 61993,
+     "words": "The latter document is"
+    },
+    {
+     "line": 61994,
+     "words": "from the hand, it would seem, of the original collector"
+    },
+    {
+     "line": 62137,
+     "words": "phenomena might suggest"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "They run through Athanasius's years as bishop. The editor counts 45 as the full number, for the Easters of 329 to 373, many now missing; the Arabic History of the Patriarchs says forty-seven.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62061,
+     "words": "letter of Ath. was his"
+    },
+    {
+     "line": 62064,
+     "words": "bishop for 45 Easters"
+    },
+    {
+     "line": 62080,
+     "words": "But we observe that many of the 45 Letters are"
+    },
+    {
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt",
+     "line": 31204,
+     "words": "forty-seven Festal"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Index's date is uncertain; the editor judges it only somewhat later than Athanasius, and says the writer makes occasional slips.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 62127,
+     "words": "This chronicle, so constantly referred to throughout"
+    },
+    {
+     "line": 62128,
+     "words": "this volume, is of uncertain date"
+    },
+    {
+     "line": 62134,
+     "words": "The writer undoubtedly makes occasional slips"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Index says he sent them year by year to the cities and provinces subject to him, from Pentapolis and Libya through the oases and Egypt to the Thebaid.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64063,
+     "words": "The Festal Letters of Athanasius, Bishop of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Each announces Easter. The editor says Alexandria's bishops did this in the third century and that Nicaea asked the see to do so, though a reference article doubts that request.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62003,
+     "words": "The variations of practice which had rendered the"
+    },
+    {
+     "line": 62011,
+     "words": "requested to undertake the duty of announcing"
+    },
+    {
+     "line": 62012,
+     "words": "principal foreign Churches as well as to its own"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "They are pastoral circular letters. The editor finds their interest, apart from chronology, mainly personal and practical, with fast and feast prominent throughout.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62007,
+     "words": "interval beforehand by circular letters"
+    },
+    {
+     "line": 62100,
+     "words": "Their interest, however"
+    },
+    {
+     "line": 62101,
+     "words": "Naturally the use and"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "They speak as a bishop in his own quarrels: Letter 10 calls the Arians opponents of Christ and heretics, and speaks of schismatics with them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66816,
+     "words": "Now because they did not thus consider these"
+    },
+    {
+     "line": 66849,
+     "words": "but also to the schismatics"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The bulk of the letters survive only in a Syriac translation; the editor refers to the Greek copy the translator worked from. Some fragments of the later letters are preserved in the original Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61008,
+     "words": "the other prefixed to the Syriac"
+    },
+    {
+     "line": 66569,
+     "words": "Syriac translator must have found in the Greek copy"
+    },
+    {
+     "line": 68835,
+     "words": "following fragments are, except Letter 44, preserved"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Until 1842 they were known only by mentions and fragments. Syriac manuscripts from a desert monastery in Skete, brought to the British Museum, then yielded a large collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62027,
+     "words": "The Easter letters of Athanasius were, until"
+    },
+    {
+     "line": 62033,
+     "words": "1842 Archdeacon Tattam brought home from the Monastery"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Letter 39, which lists the books of Scripture, came by another route: its main part survives in Greek through Theodore Balsamon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68720,
+     "words": "wherein he defines canonically what are the divine books"
+    },
+    {
+     "line": 68744,
+     "words": "remainder of the thirty-ninth Letter has long been"
+    },
+    {
+     "line": 62058,
+     "words": "while Letter 39, preserved by a different writer"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Miss Payne Smith's revision of the Oxford Library of the Fathers translation, in Nicene and Post-Nicene Fathers, series 2, volume 4, edited by Archibald Robertson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62176,
+     "words": "of the Index"
+    },
+    {
+     "line": 62177,
+     "words": "and Festal Letters is revised by Miss Payne Smith"
+    },
+    {
+     "line": 880,
+     "words": "ARchibald Robertson"
+    },
+    {
+     "line": 48,
+     "words": "NPNF2-04. Athanasius: Select Works and Letters"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editor gives the Index great weight where it agrees with the Historia Acephala, another chronicle printed in the same volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62131,
+     "words": "where it agrees with the Hist. Aceph."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Letter 4 says it was sent from the imperial court, where Constantine had summoned Athanasius and where Meletian accusers had been put to shame.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 65554,
+     "words": "For I am at the Court"
+    },
+    {
+     "line": 65555,
+     "words": "having been summoned by the emperor Constantine"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Index groups facts round each year's leading event, using the Egyptian year from August to August; read as a plain calendar, it can mislead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62146,
+     "words": "The writer’s method, however, must be"
+    },
+    {
+     "line": 62152,
+     "words": "he groups antecedent or consequent facts"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Some Index notes conflict with the letters; the editor cites a year where the Index says no letter was written but one survives, apparently entire.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62090,
+     "words": "But occasionally the Index is either corrupt or mistaken"
+    },
+    {
+     "line": 62091,
+     "words": "where the Pope is stated to have written no letter"
+    },
+    {
+     "line": 62092,
+     "words": "contains one, apparently entire"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introduction, lines 61985-62181; places differ from letter to letter (court, Alexandria, exile, Rome) and no single place applies"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A fast of the soul as well as the body",
+   "ref": "Letter 1, §§4-6",
+   "lines": [
+    64657,
+    64746
+   ],
+   "anchor": {
+    "line": 64695,
+    "words": "how much a fast can do"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He teaches that fasting means turning from vice and feeding the soul on virtue and God's word, and warns against fasting with pride or wrongdoing.",
+   "limit": "Preaching for one Easter season; it says what he urged, not what people did."
+  },
+  {
+   "id": "p2",
+   "label": "The dates of the fast, and remember the poor",
+   "ref": "Letter 1, §§10-11",
+   "lines": [
+    64829,
+    64878
+   ],
+   "anchor": {
+    "line": 64869,
+    "words": "Let us remember the poor"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The first letter sets the holy fast, its end on the holy sabbath, the Sunday feast and seven weeks to Pentecost, and ends asking care for the poor and strangers.",
+   "limit": "The dates given belong to the year 329 alone."
+  },
+  {
+   "id": "p3",
+   "label": "The feast is now kept in every place",
+   "ref": "Letter 4, §§3-5",
+   "lines": [
+    65464,
+    65561
+   ],
+   "anchor": {
+    "line": 65520,
+    "words": "wherever God willed it to be"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C5.S2c",
+    "C7.S6"
+   ],
+   "establishes": "He reads the Passover as a shadow fulfilled in Christ, so the feast is no longer tied to Jerusalem; he ends with dates and news from the court.",
+   "limit": "A Christian argument against Jewish observance, which he calls \"unseasonable\". It is not evidence for how Jews kept or understood the feast."
+  },
+  {
+   "id": "p4",
+   "label": "A way back for those who fell",
+   "ref": "Letter 7, §§9-10",
+   "lines": [
+    66398,
+    66458
+   ],
+   "anchor": {
+    "line": 66436,
+    "words": "and also those who return to Him and repent"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He warns that one who grows careless in the calling is defiled and shut out. He uses the lost son to promise that those who confess and return are welcomed to the feast.",
+   "limit": "A festal sermon on the parable, promising God's welcome. It is not a church rule on penance."
+  },
+  {
+   "id": "p5",
+   "label": "Keeping the feast together from exile",
+   "ref": "Letter 10, §§1-2",
+   "lines": [
+    66506,
+    66557
+   ],
+   "anchor": {
+    "line": 66537,
+    "words": "For although place separate us"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "He writes as one kept at a great distance by persecution, and says shared faith and prayer unite separated believers in one feast.",
+   "limit": "His own words to his flock. The editor thinks this opening fits only his exile at Trier, but that the letter may have been finished after his return."
+  },
+  {
+   "id": "p6",
+   "label": "Not only virgins and monks",
+   "ref": "Letter 10, §4",
+   "lines": [
+    66607,
+    66658
+   ],
+   "anchor": {
+    "line": 66641,
+    "words": "virgins alone is such a field adorned"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "He says the Church's field bears fruit among married people as well as virgins and monks, and that mercy reaches the middle and third ranks too.",
+   "limit": "He still speaks of ranks and of greater and lesser advance; one passage in one letter."
+  },
+  {
+   "id": "p7",
+   "label": "Persuade Egypt to keep the forty-day fast",
+   "ref": "Letter 12, to Serapion",
+   "lines": [
+    67480,
+    67563
+   ],
+   "anchor": {
+    "line": 67503,
+    "words": "proclaim the fast of forty days to the"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "He asks Serapion to persuade the brethren to fast forty days. Others mock Egypt, he says, as the only people who do not fast.",
+   "limit": "A letter to one bishop, though he says he wrote the same to each. It shows his worry that Egypt neglected the fast. A closing note says he wrote from Rome."
+  },
+  {
+   "id": "p8",
+   "label": "Which books are in the canon, and which are read",
+   "ref": "Letter 39, §§2-7",
+   "lines": [
+    68743,
+    68829
+   ],
+   "anchor": {
+    "line": 68778,
+    "words": "There are, then, of the Old Testament"
+   },
+   "speaker": "Athanasius",
+   "questions": [
+    "C5.S1a",
+    "C5.S1b",
+    "C5.S1c",
+    "C5.S1d"
+   ],
+   "establishes": "He lists the Old and New Testament books as divine. He names others, Esther among them, as outside the Canon but appointed to be read by newcomers, and rejects apocryphal writings as inventions of heretics.",
+   "limit": "One bishop's list, from 367, presented as handed down and written for fear some will read apocryphal books. The editor identifies an earlier section, not included here, in a Coptic Life of Theodore."
+  }
+ ]
+}

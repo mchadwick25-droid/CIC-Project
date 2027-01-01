@@ -1,0 +1,340 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v3-selected-various1930/an-earnest-exhortation-for-all-christians-warning-them-again",
+ "file": "luther_works-v3-selected_various1930.txt",
+ "title": "An Earnest Exhortation against Insurrection and Rebellion (1522)",
+ "row_ids": [
+  "luther_works-v3-selected_various1930--an-earnest-exhortation-for-all-christians-warning-them"
+ ],
+ "work_lines": [
+  10441,
+  11651
+ ],
+ "in_brief": "Luther warns ordinary Christians against armed revolt against the clergy. He argues that Christ's word will expose the papacy and Christ's coming destroy it, and that rulers, not crowds, may act against abuses. He also asks people to call themselves Christians, not Lutherans, and to treat simple believers gently.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer speaks of the party name taken from him and asks men to call themselves not Lutherans but Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11431,
+     "words": "First of all, I ask that men make no reference to my"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editor says Luther sent the manuscript to Spalatin in mid-December 1521 and that it appears to have been published in January 1522.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10617,
+     "words": "Hardly more than a week after his return to the Wartburg"
+    },
+    {
+     "line": 10620,
+     "words": "It appears to have been published in January, 1522."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The editor says the manuscript was sent little more than a week after Luther's return to the Wartburg.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10617,
+     "words": "Hardly more than a week after his return to the Wartburg"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It greets all Christians who read or hear it. The editor says Luther addresses the people and appeals to Christians everywhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10649,
+     "words": "GRACE and peace from God to all Christians who read"
+    },
+    {
+     "line": 10613,
+     "words": "could accomplish little unless they could stir up the people"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "This volume's editor thinks rumours of the Wittenberg disturbances, reaching Luther on his way there, prompted the work. The volume two introduction says he sensed the unrest during the visit itself.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10474,
+     "words": "directly in the following treatise to the disturbances in Wittenberg"
+    },
+    {
+     "line": 10475,
+     "words": "For it seems impossible not to believe that rumors"
+    },
+    {
+     "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+     "line": 14493,
+     "words": "sensed the unrest in Wittenberg and elsewhere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The text says there seems danger of an insurrection in which clergy might be murdered or exiled unless they reform, though Luther is confident no general one will come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10657,
+     "words": "revealed and brought to shame. Now it seems probable"
+    },
+    {
+     "line": 10696,
+     "words": "But I feel quite confident, and have no fear"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a pamphlet of exhortation. It gives four numbered reasons against revolt, then advice on spreading the gospel, including gentleness with simple believers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10649,
+     "words": "GRACE and peace from God to all Christians who read"
+    },
+    {
+     "line": 10935,
+     "words": "I. As has been said, there will be no real violence."
+    },
+    {
+     "line": 11487,
+     "words": "you must not bully and startle"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Luther opposes both revolt and the papacy: he welcomes the clergy's fear yet tells the common people to take no action unbidden.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 10674,
+     "words": "Now, I am not at all displeased to hear that the clergy"
+    },
+    {
+     "line": 11022,
+     "words": "keep quiet your hand, your mouth and your heart"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work was written in German; the editor lists where the German text is printed, and his notes quote its German wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10622,
+     "words": "The German text isfoundin Clemen"
+    },
+    {
+     "line": 11232,
+     "words": "Mein Wort, the message contained in the words"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This English version in the Philadelphia Edition, volume three, has an introduction signed by W. A. Lambert.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10627,
+     "words": "W. A. LAMBERT."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor links the text to the pamphlet Karsthans, which he thinks it refers to. He suggests the more revolutionary Neukarsthans, by Hutten, may lie behind the rumours that troubled Luther.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10680,
+     "words": "“the man with the hoe,” hence the peasant"
+    },
+    {
+     "line": 10596,
+     "words": "another Karsthans, less cautiously written"
+    },
+    {
+     "line": 10606,
+     "words": "It is not at all impossible that"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editor quotes Luther in June 1520 weighing force against the curia, and in January 1521 rejecting defence of the gospel by violence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10490,
+     "words": "Luther had himself considered the possibility of an appeal to force"
+    },
+    {
+     "line": 10524,
+     "words": "But in January, 1521, he wrote to Spalatin"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Luther holds that Christ's word will expose the pope and Christ's coming destroy him. Action against abuses belongs to the constituted authorities, not the common man; against the clergy, he says, words and edicts suffice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10811,
+     "words": "These texts teach us how both the pope"
+    },
+    {
+     "line": 10857,
+     "words": "Christ will by His coming completely destroy the pope"
+    },
+    {
+     "line": 10920,
+     "words": "authority cannot be regarded as rebellion"
+    },
+    {
+     "line": 10968,
+     "words": "Words and edicts will more than suffice"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God, not human hands, will bring down the papacy",
+   "ref": "Opening pages",
+   "lines": [
+    10649,
+    10912
+   ],
+   "anchor": {
+    "line": 10872,
+    "words": "As I have said, these texts have made me certain that"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Luther expects the pope's lies to be exposed by Christ's word and the papacy finally destroyed at Christ's coming, not by insurrection.",
+   "limit": "His expectation of 1521-22, built on Daniel and Paul; fiercely hostile to the clergy."
+  },
+  {
+   "id": "p2",
+   "label": "Why insurrection is never right",
+   "ref": "Reasons I to IV",
+   "lines": [
+    10913,
+    11160
+   ],
+   "anchor": {
+    "line": 10913,
+    "words": "Although it will not come to violence, and there is"
+   },
+   "speaker": "Luther",
+   "questions": [],
+   "establishes": "Luther argues that revolt is unreasoning, forbidden by God and prompted by the devil, and that the sword belongs to rulers.",
+   "limit": "His view in this crisis; it says what rulers ought to do, not what they did."
+  },
+  {
+   "id": "p3",
+   "label": "The spiritual insurrection of preaching",
+   "ref": "What to do instead",
+   "lines": [
+    11161,
+    11411
+   ],
+   "anchor": {
+    "line": 11266,
+    "words": "Therefore you need not desire an armed insurrection."
+   },
+   "speaker": "Luther",
+   "questions": [],
+   "establishes": "If rulers will not act, Christians should confess sin, pray and spread the gospel; Luther says words have already hurt the papacy more than arms.",
+   "limit": "His own estimate of his preaching's effect. Luther says his words are Christ's; the editor's note says he claims no form of inspiration, but the scan cuts that note off before its end."
+  },
+  {
+   "id": "p4",
+   "label": "Call yourselves Christians, not Lutherans",
+   "ref": "Against party names",
+   "lines": [
+    11412,
+    11460
+   ],
+   "anchor": {
+    "line": 11431,
+    "words": "First of all, I ask that men make no reference to my"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Luther rebukes rash followers and asks that no one take a party name from him, since Christ alone is master.",
+   "limit": "His wish in this text. He also complains that some already want to be considered good Lutherans; that is his own report, and it does not show how widely the name was used."
+  },
+  {
+   "id": "p5",
+   "label": "Harshness with the hardened, gentleness with the simple",
+   "ref": "Telling others",
+   "lines": [
+    11461,
+    11650
+   ],
+   "anchor": {
+    "line": 11542,
+    "words": "If, in dealing with such people, you want to display your"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Luther advises patient explanation to simple believers about fasting and the mass, and sharp opposition only to hardened deceivers.",
+   "limit": "His pastoral advice to zealous followers; his language about opponents is harsh."
+  }
+ ]
+}

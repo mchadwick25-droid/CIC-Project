@@ -1,0 +1,479 @@
+{
+ "schema_version": 1,
+ "work_key": "pollard-fifteenth-century-prose-and-verse-1903/william-thorpe-examination-before-archbishop-arundel-1407-in",
+ "file": "pollard_fifteenth-century-prose-and-verse_1903.txt",
+ "title": "The Examination of William Thorpe before Archbishop Arundel, 1407",
+ "row_ids": [
+  "pollard_fifteenth-century-prose-and-verse_1903--william-thorpe-examination-before-archbishop-arundel-1407-in"
+ ],
+ "work_lines": [
+  6159,
+  10119
+ ],
+ "in_brief": "A priest's first-person account of being questioned for heresy by Archbishop Arundel in 1407, on charges about the sacrament, images, pilgrimage, tithes and swearing. The wording was revised into later English before printing. It gives Thorpe's side of the hearing.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The account is written in the first person by William Thorpe, a priest, about his own questioning; Arundel's words appear only as Thorpe reports them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6571,
+     "words": "I, William of Thorpe, being"
+    },
+    {
+     "line": 6361,
+     "words": "both that were spoken to me, and that I spake"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Thorpe says friends, some visiting him in prison, urged him to write down the questions and answers, and that he thought some profit might come of it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6352,
+     "words": "examined before the Archbishop, have come to me in"
+    },
+    {
+     "line": 6367,
+     "words": "I considering the great desire of divers"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a dialogue record of an interrogation, with a preface. Thorpe says those who asked for it told him to keep as near the sense and words spoken as he could.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6360,
+     "words": "to go as near the Sentence and the words as I could"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The text dates the examination to the Sunday after Lammas 1407, with Thorpe brought from prison in Saltwood castle before Thomas Arundel, archbishop and chancellor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6571,
+     "words": "seventh year, I, William of Thorpe, being"
+    },
+    {
+     "line": 6572,
+     "words": "in prison in the castle of Saltwood"
+    },
+    {
+     "line": 6574,
+     "words": "Arondell, Archbishop of Canterbury"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The note closing the Testament is dated 1460 and puts 'this' writing fifty-three years after the 1407 accusation. Pollard takes the trial account to be meant; Thorpe's preface has friends urging him while in prison.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10105,
+     "words": "in the year of our Lord a thousand four hundred and sixty"
+    },
+    {
+     "line": 10114,
+     "words": "the Day that this was written three and fifty years"
+    },
+    {
+     "line": 1051,
+     "words": "to write this account of his trial three-and-fifty years after"
+    },
+    {
+     "line": 6352,
+     "words": "have come to me in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Thorpe writes for friends and brethren who asked for the account, and addresses men and women who hear of it, urging them to turn from sin and bear persecution patiently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6355,
+     "words": "sent to me, and required me, on GOD's behalf"
+    },
+    {
+     "line": 6367,
+     "words": "the great desire of divers"
+    },
+    {
+     "line": 6397,
+     "words": "Ye men and women that hear the Truth"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "A preface by the person who prepared it for print says he put it into the English then used in England, adding and removing nothing; the edition's side note names Tyndale.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6287,
+     "words": "This I have corrected and put forth in the English that"
+    },
+    {
+     "line": 6258,
+     "words": "Tindale. X530W"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Foxe says he received it corrected by William Tyndale, who altered the English somewhat, though some old speech remains; Foxe would rather have had it in Thorpe's own speech.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20395,
+     "words": "Master  William  Tindal  (who  had",
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt"
+    },
+    {
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt",
+     "line": 20400,
+     "words": "rather  wished  it  in  his  own  natural  speech"
+    },
+    {
+     "line": 20409,
+     "words": "albeit  he  did  somewhat  alter",
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Who prepared the printed text is disputed: Walter's 1848 notes quote More that it was said George Constantine put it forth, while Walter argues the language marks Tyndale.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1020,
+     "words": "The examination  of  Thorpe  was  put  forth",
+     "file": "tyndale_doctrinal-treatises_walter1848.txt"
+    },
+    {
+     "line": 1023,
+     "words": "marks  Tyndale  as  its  corrector",
+     "file": "tyndale_doctrinal-treatises_walter1848.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Pollard's 1903 volume prints its extracts in modern spelling; square-bracketed explanations inside the text belong to the edition, not to Thorpe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "the extracts in this volume are given in modern spelling"
+    },
+    {
+     "line": 7197,
+     "words": "false harlot [debased man. This term was at"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The wording here is an English revision, not Thorpe's original form. Foxe names a Master Whitehead as having seen the old English copy.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt",
+     "line": 20404,
+     "words": "in  its  own  old  English"
+    },
+    {
+     "line": 6287,
+     "words": "put forth in the English that"
+    },
+    {
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt",
+     "line": 20406,
+     "words": "is  Master  Whitehead"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Thorpe speaks as a follower of Wyclif's teaching. He names Wyclif above others as the source of what he taught, and says some of the others now oppose what they once taught.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7204,
+     "words": "Master John Wyclipfb was"
+    },
+    {
+     "line": 7239,
+     "words": "especially of Wyclipfb himself"
+    },
+    {
+     "line": 7245,
+     "words": "For though some of these men be contrary to the learning"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Pollard judges Thorpe a fair reporter who gives his examiner good arguments, but it remains one party's account of a hostile hearing.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1046,
+     "words": "gift as a reporter, and to have exercised it"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The examination is followed by Thorpe's Testament, which Foxe describes as seeming a complaint against vicious priests.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23357,
+     "words": "The  Testament  of  William  Thorpe",
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt"
+    },
+    {
+     "line": 23353,
+     "words": "a  complaint  of  vicious  priests",
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Foxe says he found no record of Thorpe's end. He thinks it most likely that Thorpe was kept in strict prison and was either secretly killed or died there of sickness.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23575,
+     "words": "of  this  good  man,  and  blessed  servant  of  God",
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt"
+    },
+    {
+     "line": 23585,
+     "words": "was   so   straightly  kept",
+     "file": "foxe_acts-and-monuments-v3_cattley-townsend1837.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "A certification from Shrewsbury charged him with preaching there in 1407 on the sacrament, images, pilgrimage, tithes and swearing; Thorpe denies having taught these points as charged.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7315,
+     "words": "WiLLiAM Thorpe came unto the"
+    },
+    {
+     "line": 7336,
+     "words": "for I never preached nor taught"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Thorpe's statement of belief and of authority",
+   "ref": "Examination, opening exchange",
+   "lines": [
+    6619,
+    6849
+   ],
+   "anchor": {
+    "line": 6822,
+    "words": "I believe these Laws are sufficient for the"
+   },
+   "speaker": "William Thorpe, reporting his exchange with Archbishop Arundel",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Thorpe confesses the Trinity, describes Holy Church as those who keep God's commandments, holds God's laws sufficient for salvation, and accepts saints and doctors as far as they accord with scripture.",
+   "limit": "A statement made under charge of heresy, to show he is no heretic; it is one man's confession."
+  },
+  {
+   "id": "p2",
+   "label": "Refusing to inform on others who hold Lollard opinions",
+   "ref": "Examination, the Archbishop's demand",
+   "lines": [
+    6875,
+    7002
+   ],
+   "anchor": {
+    "line": 6915,
+    "words": "I should become an Appealer"
+   },
+   "speaker": "William Thorpe, reporting his exchange with Archbishop Arundel",
+   "questions": [
+    "C9.S2",
+    "C9.S5"
+   ],
+   "establishes": "Arundel demands Thorpe renounce Lollard opinions and report those who hold them; Thorpe refuses to become an informer, and Arundel threatens him with degrading and Smithfield.",
+   "limit": "Words on both sides are as Thorpe remembers and reports them."
+  },
+  {
+   "id": "p3",
+   "label": "Preaching without a bishop's licence",
+   "ref": "Examination, on preaching",
+   "lines": [
+    7436,
+    7621
+   ],
+   "anchor": {
+    "line": 7445,
+    "words": "is every priest's office and duty for to preach"
+   },
+   "speaker": "William Thorpe, reporting his exchange with Archbishop Arundel",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Thorpe holds that God's law binds every priest to preach, bishop's letter or not. Vicious rulers must not be obeyed in what displeases God, though their cruelty is to be suffered patiently.",
+   "limit": "Thorpe's own argument against the Archbishop's, who says a subject earns merit by obeying even a vicious command. The scan is damaged from about line 7610, where Thorpe's reply breaks up."
+  },
+  {
+   "id": "p4",
+   "label": "What is Holy Church",
+   "ref": "Examination, before the charges",
+   "lines": [
+    7709,
+    7747
+   ],
+   "anchor": {
+    "line": 7726,
+    "words": "yet it hath two parts"
+   },
+   "speaker": "William Thorpe, reporting his exchange with Archbishop Arundel",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Asked what Holy Church is, Thorpe answers Christ and his saints, with one part reigning in heaven and another on earth fighting temptation.",
+   "limit": "A short answer under questioning; the Archbishop presses for a definition of the church on earth and rejects it."
+  },
+  {
+   "id": "p5",
+   "label": "The sacrament of the altar",
+   "ref": "Examination, first charge",
+   "lines": [
+    7757,
+    7950
+   ],
+   "anchor": {
+    "line": 7829,
+    "words": "that the worshipful Sacrament of the Altar is the Sacrament of"
+   },
+   "speaker": "William Thorpe, reporting his exchange with Archbishop Arundel",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Thorpe calls the sacrament of the altar the sacrament of Christ's flesh and blood in form of bread and wine, citing \"This is my body\", and will not grant the school term accident without subject.",
+   "limit": "He declines to affirm or deny that bread remains; his caution should not be read as either view stated outright."
+  },
+  {
+   "id": "p6",
+   "label": "Images",
+   "ref": "Examination, second charge",
+   "lines": [
+    7954,
+    8188
+   ],
+   "anchor": {
+    "line": 7986,
+    "words": "imagery ought not to be worshipped in the form"
+   },
+   "speaker": "William Thorpe, reporting his exchange with Archbishop Arundel",
+   "questions": [
+    "C2.S8",
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "Denying the charge as worded, Thorpe says the materials are worshipful in their kind, but images made by hand should not be worshipped. The Archbishop defends images as moving people to devotion.",
+   "limit": "The Archbishop's defence reaches us only through Thorpe's telling."
+  },
+  {
+   "id": "p7",
+   "label": "Pilgrimage and music on the road",
+   "ref": "Examination, third charge",
+   "lines": [
+    8190,
+    8430
+   ],
+   "anchor": {
+    "line": 8209,
+    "words": "them true pilgrims travelling towards the bliss of heaven"
+   },
+   "speaker": "William Thorpe, reporting his exchange with Archbishop Arundel",
+   "questions": [
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "Thorpe distinguishes true pilgrimage, a life of keeping God's commandments, from journeys to bones and images, and argues with Arundel over pilgrims' songs, bagpipes and church organs.",
+   "limit": "A polemical picture of pilgrims from one side; it is not a neutral description of their practice."
+  },
+  {
+   "id": "p8",
+   "label": "Confession to a priest",
+   "ref": "Examination, the conversation at Saltwood",
+   "lines": [
+    9118,
+    9322
+   ],
+   "anchor": {
+    "line": 9232,
+    "words": "privy counselling, that the LORD GOD only forgiveth sin"
+   },
+   "speaker": "William Thorpe, reporting his exchange with Archbishop Arundel",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Thorpe recounts teaching that only God forgives sin and that priests who claim to absolve blaspheme God, though someone who cannot avoid a sin by his own wit needs a good priest's counsel.",
+   "limit": "Said in answer to a clerk's charge. Thorpe says he was informed on by the man; his version of that talk is his defence."
+  }
+ ]
+}

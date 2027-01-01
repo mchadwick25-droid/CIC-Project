@@ -1,0 +1,23 @@
+{"file":"wodrow_history-of-the-sufferings-of-the-church-of-scotland-v1_burns1828.txt","sha256":"167caeacc8b36a088521bb978973f58ffcd873b4c8c2f05c3b2601e281bcb377","extractor":"1.0","language":["eng"],"method":"headings","grade":"strong","fields":["ref","level","title","start_line","end_line","words","flags","sha1_12"],"gaps":[],"evidence":{"words":412702,"covered":0.785,"families":{"chapter":{"n":6,"missing":0,"resets":0,"quality":1.0,"clean":0.83,"median_words":49743,"ok":true},"title-roman":{"n":13,"missing":0,"resets":0,"quality":0.9,"clean":1.0,"median_words":165,"ok":true}},"contents_lines":[[5471,5483],[5485,5515],[5606,5630],[5632,5648],[5654,5666],[5668,5684],[5686,5696],[5717,5874],[6121,6309],[42935,42955],[42959,42967],[42993,42999],[44305,44379],[44385,44409],[46043,46057],[46065,46081],[46133,46211],[46213,46237],[46239,46265],[50611,50625]]},"sections":[
+["contents",1,"CONTENTS.",6220,6609,3079,1,"9a3a684a82e0"],
+["introduction",1,"INTRODUCTION.",6612,13518,47022,1,"1afd8653132c"],
+["chapter1",1,"CHAPTER I. / OF THE STATE AND SUFFERINGS OF PRESBY- / TERIANS, DURING THE YEAR 1660.",13520,17355,25363,0,"08342845bdce"],
+["chapter2",1,"CHAP. II. / OF THE STATE AND SUFFERINGS OF PRESBY- / TERIANS, DURING THE YEAR 1661.",17357,38815,144705,0,"6a93ec23fc86"],
+["chapter3",1,"CHAP. HI. / OF THE SUFFERINGS OF PRESBYTERIANS, AND / STATE OF AFFAIRS IN SCOTLAND, DURING / THE YEAR 1662.",38817,50218,64145,0,"d646a9f7006d"],
+["chapter4",1,"CHAP. IV.]",50221,58476,49743,0,"c1c153da5d6d"],
+["chapter4/n1",2,"I. SYNOD OF LOTHIAN AND TWEEDDALE.",50395,50617,743,0,"d7b6bcfb34f9"],
+["chapter4/n2",2,"II. SYNOD OF MERSE AND TEVIOXDATr",50619,50753,401,0,"4d517d4ca7c4"],
+["chapter4/n3",2,"III. SYNOD or DUMFRIES.",50755,50884,326,0,"0a9e035fc967"],
+["chapter4/n4",2,"IV. SYNOD OF GAIXOWAY.",50886,50944,205,0,"b276fdbd0d81"],
+["chapter4/n5",2,"V. SYNOD OF GLASGOW AND AYR. / 1. Presbytery of Ayr.",50946,51256,811,0,"519f996a295d"],
+["chapter4/n6",2,"VI. SYNOD OF ARGYLE.",51258,51297,126,0,"c8b8abd63c37"],
+["chapter4/n7",2,"VII. SYNOD OK PEBTH AND STIRLING.",51299,51338,125,0,"c25311b12eab"],
+["chapter4/n8",2,"VIII. SYNOD OF FIFE.",51340,51460,486,0,"e12c8148f918"],
+["chapter4/n9",2,"IX. SYNOn OF ANGUS AND MEARNS.",51462,51487,79,0,"797c81c14a8a"],
+["chapter4/n10",2,"X. SYNOD OF ABERDEEN.",51489,51523,84,0,"5f37df563407"],
+["chapter4/n11",2,"XI. SYNOD OF MURRAY.",51525,51542,50,0,"ca49e4005381"],
+["chapter4/n12",2,"XII. SYNOD OF ROSS AND SUTHF.RLAKD.",51544,51556,43,0,"47b1db005f6a"],
+["chapter4/n13",2,"XIII. SYNOD OF CAITHNESS.",51558,58476,45248,4,"5976562a1153"],
+["chapter5",1,"CHAP. V- / OF THE STATE AND SUFFERINGS OF PRESBY- / TERIANS, DURING THE YEAR 1664.",58478,63077,28949,0,"c7454e18351f"],
+["chapter6",1,"CHAP. VI. / OF THE STATE AND SUFFERINGS OF PRESBY- / TERIANS, DURING THE YEAR 1665.",63080,64846,11240,0,"0bb1c2432fed"]
+]}
