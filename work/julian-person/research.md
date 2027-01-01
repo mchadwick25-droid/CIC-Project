@@ -6,8 +6,8 @@ Reusable without the narrative. Each fact has its location. "ST" is the Short Te
 
 | Short name | Work | Where | Rights |
 |---|---|---|---|
-| ST (Harford) | *Comfortable Words for Christ's Lovers*, ed. Dundas Harford (London: Allenson, 1911), from the one manuscript, British Library Add. 37790. Chapters numbered by Harford | `library/cic/texts/julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt`. Read in full, except chs. 20–25 (read in the LT's parallel chapters and consulted) | Public domain |
-| LT (Warrack) | *Revelations of Divine Love*, ed. Grace Warrack (London: Methuen, 1901), from British Library Sloane 2499, spelling modernised | `library/cic/texts/julian-of-norwich_revelations-of-divine-love_warrack1901.txt`. Read: chs. 1–9, 27–28, 31–33, 35, 37, 45, 47, 49–51, 59–62, 65 (end), 66, 68, 78, 83–86 | Public domain |
+| ST (Harford) | *Comfortable Words for Christ's Lovers*, ed. Dundas Harford (London: Allenson, 1911), from the one manuscript, British Library Add. 37790. Chapters numbered by Harford | `library/cic/texts/julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt`. Read in full | Public domain |
+| LT (Warrack) | *Revelations of Divine Love*, ed. Grace Warrack (London: Methuen, 1901), from British Library Sloane 2499, spelling modernised | `library/cic/texts/julian-of-norwich_revelations-of-divine-love_warrack1901.txt`. Read: chs. 1–9, 27–29, 31–33, 35–37, 45, 47, 38, 49–57, 59–66, 68, 78, 83–86 | Public domain |
 | LT (Cressy) | *XVI Revelations of Divine Love*, 1670, reprint 1843 | `library/cic/texts/julian-of-norwich_sixteen-revelations-of-divine-love_cressy1843.txt`. Preface, dedication, ch. 36 | Public domain |
 | Kempe | *The Book of Margery Kempe*, Book I, ch. 18, in Middle English | https://english.selu.edu/kempe/KempeReaderEditionEntire.html (Reader's Edition, Southeastern Louisiana University) | Online edition in copyright; the medieval words are not. Translate for ourselves |
 | Gascoigne | Margaret Gascoigne's devotions, and Augustine Baker's *Life and Death of Dame Margaret Gascoigne* (Stanbrook Baker MS 19, pp. 46–47), transcribed by J. B. Holloway and Dame Margaret Truran | https://www.umilta.net/gascoign.html | 17th-century words free; transcription credited |
@@ -22,7 +22,7 @@ Not opened: Watson and Jenkins (2006), Colledge and Walsh (1978), Windeatt (2016
 
 ## May 1373
 
-- Date: LT 2, "the year of our Lord 1373, the Thirteenth day of May". (The other manuscript tradition reads 8 May. The numerals viii and xiii are easily confused.) Month and year are safe; the day is not.
+- Date: LT 2, "the year of our Lord 1373, the Thirteenth day of May". Warrack (her introduction) prints "xiij" for both the Paris and the Sloane manuscripts; Holloway's edition gives the Sloane reading as the eighth, Paris as the thirteenth. Cressy's 1843 reprint seems to read xiiij (poor OCR). Modern books give 8 or 13 May. Month and year are safe; the day is not.
 - Age: "thirty winters old and a half" (ST 2; LT 3). So born about the end of 1342.
 - As a younger woman she had asked for three things: to feel Christ's Passion as those who loved him did, a bodily sickness, and three "wounds": contrition, compassion and longing for God (ST 1; LT 2). She wanted the sickness to be so severe that she and all around her would think she was dying, at thirty. She says the first two desires passed from her mind. **Significant: the sickness was something she had once asked for.**
 - Three days and nights ill; last rites on the fourth night; two more days; on the third night "thought ofttimes to have passed". She was "right sorry, and loth to die" because she wished to live to love God better (ST 2).
@@ -56,13 +56,14 @@ Not opened: Watson and Jenkins (2006), Colledge and Walsh (1978), Windeatt (2016
 - "I saw no manner of wrath in God" (LT 49). The wrath is in us.
 - "Between these two contraries my reason was greatly travailed... and could have no rest" (LT 50). "Ah! Lord Jesus, King of bliss, how shall I be eased? Who shall teach me?"
 - The answer: the lord and the servant (LT 51). The servant runs in haste, for love, to do his lord's will, falls into a dell, is hurt, cannot rise and cannot turn his head to see his lord, "which was to him full near". The lord looks on him with pity, blames him for nothing, and means to reward him.
-- She did not understand it. It is absent from the ST. "Twenty years after the time of the Shewing, save three months", so about February 1393, she was told to attend to every detail (LT 51). The servant is Adam, everyone; he is also Christ. "When Adam fell, God's Son fell."
+- It was part of the original showing, given "full mistily". She did not understand it, and "the marvelling over the example went never from me". It is absent from the ST; that she left it out because she could not yet understand it is a likely inference (Sheldrake: "probably"), not her statement. "Twenty years after the time of the Shewing, save three months", so about February 1393, she was told to attend to every detail (LT 51). The servant is Adam, everyone; he is also Christ. "When Adam fell, God's Son fell."
 - Yet "I stand desiring, and will unto my end" to know how the two judgments agree (LT 45). She does not claim a solution.
 
 ## Mother
 
 - LT 57–63; not in the ST. "As verily as God is our Father, so verily God is our Mother" (LT 59). Our mothers bear us to pain and dying; "our Very Mother, Jesus", bears us to joy (LT 60). A mother gives milk; he feeds us with himself (LT 60). A hurt child "runneth hastily to the mother for help" (LT 61). A mother may let a child fall for its own good; "though our earthly mother may suffer her child to perish, our heavenly Mother, Jesus, may not" (LT 61).
 - Precedent: Isaiah 49 and 66; Matthew 23:37; Anselm's *Prayer to St Paul* ("Sed et tu, Jesu, bone Domine, nonne et tu mater?": "And you, Jesus, good Lord, are you not a mother too?"), 11th century; 12th-century Cistercians; the *Ancren Riwle* has Christ playing with us as a mother with her child (quoted in Warrack's note to LT 61). So the image was old. What is hers is how far she takes it: into the Trinity itself, and into birth, feeding and discipline. It was not condemned in her time so far as is known.
+- After the servant she says her great difficulty was "some deal eased", "in part answered" (LT 53): not solved.
 - It does not show that she had children. She may have been a mother, a widow or neither. Benedicta Ward argues for a young widow; others for a nun of Carrow; Sheldrake thinks the evidence insufficient for any.
 
 ## Two books
@@ -82,8 +83,10 @@ Not opened: Watson and Jenkins (2006), Colledge and Walsh (1978), Windeatt (2016
 - Name: often said to be the church's. Fr John-Julian, having surveyed the recorded English anchorites, found no case of taking a church's name; Julian was also a woman's name. Sheldrake thinks it likely adopted. Open.
 - Enclosure (Clay, pp. 94–96): a Mass, the last anointing, a grave opened, dust scattered, the door built up. This is the Exeter rite. We have no account of hers.
 - Anchorhold (*Ancren Riwle*): a window to the church, a parlour window with a black cloth bearing a white cross; maids who went out; "Ye shall not possess any beast... except only a cat." (13th-century advice to others. There is no evidence of Julian's cat.)
-- Norwich: perhaps 25,000 people before the plague, perhaps 8,000 after (Sheldrake). 1349; again 1361 (many of the dead were children) and 1369 (Blomefield 3, for Norwich; Sheldrake). She was about six, about eighteen, about twenty-six. **She never mentions it.** Also 1381: the rising in Norfolk, put down by Bishop Despenser. Also Lollards, burned in Norwich from 1428, after her last record. Despenser favoured severity earlier.
+- Norwich: perhaps 25,000 people before the plague, perhaps 8,000 after (Sheldrake). 1349; again 1361 (many of the dead were children) and 1369 (Blomefield 3, for Norwich; Sheldrake). She was about six, about eighteen, about twenty-six. **She never mentions it.** But LT 64 has a body on the earth, "heavy and horrible... a swollen quag of stinking mire", from which springs "a little Child... whiter than lily" that glides up into heaven. Some hear a lost child or the plague in it; it may be conventional imagery of death. Neither can be asserted. Also 1381: the rising in Norfolk, put down by Bishop Despenser. Also Lollards, burned in Norwich from 1428, after her last record. William Sawtre, a priest at Lynn, abjured before Bishop Despenser in 1399 and was burned in London in 1401 (Foxe, *Acts and Monuments* vol. 3, in the Library). Archbishop Arundel restricted religious writing in English in 1409. No evidence that Julian was ever examined.
 - Kempe I.18, about 1413: Margery went to "an ankres... whych hyte dame Ielyan" to learn whether there was deceit in her revelations, "for the Ankres was expert in swech thyngys & good cownsel cowd yevyn". Julian: the Holy Ghost never moves anyone against charity, "for he is al charite"; "Settyth al yowr trust in god, & feryth not the langage of the world". They were together "many days". Kempe, dictated in the 1430s, does not mention Julian's book.
+
+- What an anchoress was for: people left her money so that she would pray for them, above all for release from purgatory (Sheldrake). Only Emund's will ties her by name to St Julian's church; Plumpton's says only "the anchoress".
 
 ## The book afterwards
 
