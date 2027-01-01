@@ -6,6 +6,8 @@ Mark approves the credits and the cap before the run. No sample or test recordin
 
 Every recording, a person or a tradition, is brought to −23.5 LUFS, Daniel's measured level, by one linear gain before its single encode, with its true peak at or below −1 dBTP. The run prints each item's measured loudness, the gain and the result.
 
+The finished recording is then raised to about −16 LUFS, the level of the Shorts, with `Build/Ministry/Features/Brief-Videos/production-tools/loud.sh` (Mark, 2027-01-01: "make the volume higher, more like the shorts"). This changes no word or timing and uses no credits.
+
 ## What the tool does to the text first
 
 Every run, a person or a tradition, in either voice, sends the voice the approved text with these changes and no others (Decision-Log, 2026-12-06 and 2026-12-07):
