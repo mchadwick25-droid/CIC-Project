@@ -21,24 +21,25 @@ Firmness: **A** = contemporary or eyewitness; **B** = an early account at one re
 | "She despises gold"; worship the only gift; the king put it off | *aurum despicit*; *interim distulit, saepius licet ab uxore commonitus* | B |
 | The darkness; a vow not yet spoken | *nondum verbo, sed sola mente devoverat* | B |
 | The column; her night of prayer; a foot above its base | *quantum unius pedis spatio* | B. A miracle story, told as Rufinus tells it |
+| The men believed through the king, the women through the queen | *credunt viri per regem, feminae per reginam* | B |
 | Priests from Constantine, on her advice | *captivae monitis* | B. Constantine died in 337 |
-| Told by a man of the royal family to a friend in Jerusalem | Rufinus's closing sentence | A for the telling |
+| Told by a man of the royal family to a friend in Jerusalem | Rufinus's closing sentence. He calls Bacurius *gentis ipsius rex*, "king of that people"; "of the royal family" is our more cautious wording, as his kingship is debated | A for the telling |
 | The name Nino, the vine cross | Wardrop 21–22, 62; Lang 25 | C |
 | "God of Nino, light up this darkness for me!" | ღმერთო ნინოჲსო, განმინათლე ბნელი ესე. Shatberdi text; Wardrop; Lang 29 | C, exact |
-| A governor's sword; idols broken | *Short chronicle*: "the governor turned the sword a little, and in fear they gave up their idols to be broken", Nino being present (Wardrop 63). *Life*: the king's governor uses the sword after Nino has said, "It is not commanded by God to raise the sword, but to show the way of truth by the gospel" (Wardrop 52); heavy taxes follow | C. Neither can be tied to the 330s |
+| A governor's sword; idols broken | *Short chronicle*: "the governor turned the sword a little, and in fear they gave up their idols to be broken" (our translation of the Georgian), Nino being present (Wardrop 63, "raised his sword a little"). *Life*: the king himself declares that he will convert the mountaineers "at the edge of the sword"; his governor uses it, after Nino has said, "It is not commanded by God to raise the sword, but to show the way of truth by the gospel" (Wardrop 52); heavy taxes follow | C. Neither can be tied to the 330s |
 | Persian overlordship by about 390 | The kingdom was divided between Rome and Persia about 370 (Ammianus 27.12); the settlement of about 387 left it to Persia | D for the exact date |
-| Persians worshipping before sun and fire | *Peter* §7; *Shushanik* 1. Zoroastrians honoured these as signs of the Wise Lord, Ohrmazd; "worship of fire" is the Christian writers' phrase | A for how Christians saw it |
-| Bakur: sweeping, baskets, poorhouse, the sunrise, both speeches | *Peter* §7, Raabe 16–18 | B. Family memory, admiring, told by a disciple |
-| Shushanik Armenian; Varsken's birth and apostasy | *Shushanik* 1. Her father was Vardan Mamikonian, killed fighting Persia in 451 | A |
+| Persians worshipping sun and sacred fire | *Peter* §7; *Shushanik* 1. Zoroastrians honoured these as signs of the Wise Lord, Ohrmazd; "worship of fire" is the Christian writers' phrase | A for how Christians saw it |
+| Bakur "the first" Christian king; sweeping, poorhouse, the sunrise (the Persian king too dismounted), both speeches | *Peter* §§6–7, Raabe 15–18 | B. Family memory, admiring, told by a disciple |
+| Shushanik Armenian; called queen (*dedopali*, which can also mean a ruler's wife or great lady); Varsken's birth, apostasy, and Persian wife, asked for "to please the king" | *Shushanik* 1. Her father was Vardan Mamikonian, killed fighting Persia in 451 | A |
 | "without being forced" | Jacob: he went not to receive honour but "offered himself", and asked for a wife; the Armenian version: "with a sound mind he willingly offered himself" | A, from a hostile witness |
 | The altar; "enlightened from the holy font" | *Shushanik* 2: განათლებულნი წმიდისაგან ემბაზისა | A; ours, Dondua agrees in sense ("baptized") |
 | "These troubles are mine alone … write down your labour" | *Shushanik* 3; not in Lang | A; ours |
-| The dinner, the blow, "the beginning of joy", bread in wine | *Shushanik* 6–7; Lang 49–51. She cried: "When was it ever so, that men and women ate together?" Varsken's brother and a Persian intervened for her | A |
+| The dinner, the blow, "the beginning of joy", bread in wine | *Shushanik* 6–7; Lang 49–51. She cried: "When was it ever so, that men and women ate together?" Varsken's brother Jojik fought him off; a Persian, who had earlier come to her as Varsken's agent, pleaded until she was unchained | A |
 | Dragged, beaten, imprisoned | *Shushanik* 8–9: three hundred strokes | A |
 | Six years, fetters | *Shushanik* 10. Her neck-chain was removed; she refused to have the fetters taken off | A |
 | Silk-work, Psalms | *Shushanik* 12; not in Lang | A; ours |
-| The Persian woman | *Shushanik* 11; not in Lang | A for Jacob's belief in it |
-| The children | *Shushanik* 12 | A |
+| The Persian woman | *Shushanik* 11; not in Lang. She is a სპარსი მოგჳ, a Persian "Magian"; the Magi were the priests of the Zoroastrian religion, and the name was used for its followers | A for Jacob's belief in it |
+| The children | *Shushanik* 12. **Unresolved, and left out of the narrative:** the chapter ends სახელიცა მისი სძაგდა სმენად, "even [her / his or her] name was hateful to hear". Dondua takes it that she could not bear the children's names; the singular მისი may mean that they could not bear hers. For a specialist | A, except as noted |
 | The judgment | *Shushanik* 16: წინაშე მსაჯულისა მის მსაჯულთაჲსა და მეუფისა მის მეუფეთაჲსა, სადა არა არს რჩევა მამაკაცისა და დედაკაცისა. Cf. Galatians 3:28. Not in Lang | A; ours |
 | Farewell, burial, vigil | *Shushanik* 17–19. Bishops John and Apots carried her with candles and incense | A |
 
