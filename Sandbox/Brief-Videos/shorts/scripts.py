@@ -206,7 +206,7 @@ SHORTS = [
          'out-to-the-bread/bread', 'Roman loaf, burned black · Herculaneum, Italy · 79', (0.5, 0.5, 1), (0.5, 0.5, 0.85)),
     ]),
     dict(slug='what-would-a-christian-carve-on-a-ring', film='logos',
-         title='What Would Clement Put on Your Ring?',
+         title='What Did a Ring Say About Christianity?',
          invite='Meet Clement of Alexandria', shots=[
         ('A dove, a fish,',
          'taught-by-the-logos/fish-gem', 'Fish carved in chalcedony · early Christian, about 250–350', (0.55, 0.55, 0.5), (0.52, 0.55, 0.8)),
