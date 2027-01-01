@@ -1,6 +1,6 @@
 # John Wesley: Reference Brief
 
-Companion to *Not Afraid to Die*. About 1,050 words, a little over seven minutes at 142 words a minute.
+Companion to *Not Afraid to Die*. About 1,050 words, a little under seven and a half minutes at 142 words a minute.
 
 **Sources, short titles.** *Journal*: N. Curnock's Standard Edition, 8 vols, 1909–16 (Library). Words in its square brackets come from manuscripts, not from what Wesley printed. *Diary*: his private daily notes, in the same volumes. *Letters*: J. Telford's edition, 1931, read in the online transcription at wesley.nnu.edu. *Plain Account*: *A Plain Account of the People called Methodists*, 1749. *Minutes*: Methodist Conference minutes, 1744–98. Taft: Z. Taft, *Holy Women*, 1825–28. Tyerman: L. Tyerman, *Life and Times of Wesley*, vol. 3. **Firmness:** *firm* = documented at the time; *his account* = known only or chiefly from Wesley; *reported* = from someone else, later or interested.
 
@@ -15,25 +15,26 @@ Small modernizations in the narrative: "Was you not afraid?" becomes "Were you n
 | "The hope of saving my own soul" | To John Burton, 10 Oct. 1735, *Letters* | Firm. |
 | The Oxford group; "Methodists" | *Journal* 1, introductory letter and notes | Firm. Charles began the group while John was away; John became its leader. |
 | Sophia Hopkey | *Journal* 1.328–400 | Mostly his account. Married 12 March 1737; refused communion 7 Aug. His reasons: letters of 5 July and 11 Aug. |
-| Went to law; left by night | *Journal* 1.377 f., 400 | Her husband claimed £1,000. Wesley appeared at several courts and was not tried; he had been ordered not to leave. |
+| Went to law; left by night | *Journal* 1.377 f., 400 | Her husband claimed £1,000. He says he appeared at six or seven courts asking to be heard, and was then ordered not to leave. |
 | "Who shall convert me?" | *Journal* 1.418, 24 Jan. 1738 | Firm. |
 | Faith a gift, with assurance | *Journal* 1.471–72 | The teacher was Peter Böhler. |
 | Aldersgate | *Journal* 1.472–76 | Firm as his own report, written within months and printed in 1740. |
 | "I am not a Christian now" | *Journal* 2.125–26, 4 Jan. 1739 | Printed as the reflections of "one who had had the form of godliness many years". The Diary that day has "writ Account of myself", and it is accepted as his. |
 | "Almost a sin"; the first open-air sermon | *Journal* 2.167, 172; 31 March and 2 April 1739 | Firm. "About three thousand" is his estimate. |
 | Grace free for all | *Journal* 2.184–85, 29 April 1739; sermon "Free Grace" | Firm. |
-| "All the world as my parish" | *Journal* 2.217–18, letter under 11 June 1739 | Firm. |
+| "All the world as my parish" | To James Hervey, 20 March 1739, *Letters*; printed in *Journal* 2.217–18 under 11 June as written "some time since" | Firm. It was written before he first preached out of doors. Hervey, a former pupil, objected to his gathering "Christians, who are none of my charge" in other men's parishes. |
+| On the road; 79 | *Journal* 6, 28 June 1782: "my still travelling four or five thousand miles a year" and "my constant preaching" | His estimate, on entering his eightieth year. |
 | The penny and the class | *Plain Account*, pp. 9–10; *Journal* 2.528, 15 Feb. 1742 | His account. |
 | Sarah Crosby | Taft 2.41–43; Wesley, 14 Feb. 1761 | Firm: her journal and his reply. |
-| "I do not love God" | To Charles, 27 June 1766, *Letters* | Firm. See below. |
+| "I do not love God" | To Charles, 27 June 1766, *Letters* | Firm. He was sixty-two, a day short of sixty-three. See below. |
 | "Child of the devil"; "this does not follow" | Sermon "On Faith" (Hebrews 11:6), I.11, 1788 | Firm. He speaks of the early preachers, himself included by implication. |
 | His wife | To her, 15 July 1774, *Letters* | His account. See below. |
 | The ordinations | *Journal* and *Diary* 7.15, 1–2 Sept. 1784 | Firm. |
-| "Our partnership here is dissolved" | Charles to Dr Chandler, 28 April 1785, Tyerman 3.439–40 | Firm. He had not been told, though he was in Bristol at the time. |
+| "Our partnership here is dissolved" | Charles to Dr Chandler, 28 April 1785, Tyerman 3.439–40 | Firm. Written to another clergyman, not to John. He had not been told, though he was in Bristol at the time. |
 | Never left the Church | "Farther Thoughts on Separation", 11 Dec. 1789, *Works* 13.274 | Firm. Most Methodists separated, by stages, after his death. |
 | Over seventy thousand | *Minutes*: 71,463 in 1790; 72,476 in 1791 | Firm. Full members; hearers were many more. |
 | To Wilberforce | 24 Feb. 1791, *Letters* | Firm. |
-| The deathbed | Elizabeth Ritchie's narrative, 8 March 1791, *Journal* 8.131–44 | Reported, by a devoted friend, written at once and circulated; others were present. |
+| The deathbed | Elizabeth Ritchie's narrative, 8 March 1791, *Journal* 8.131–44 | Reported, by a devoted friend, written at once and circulated; others were present. For this psalm (Isaac Watts, on Psalm 146) she writes that he "broke out ... in these blessed words"; that he sang it is the natural sense, and Tyerman's word. "Most of the night following" he tried to "repeat" it. |
 
 ## How he understood his own faith
 
@@ -62,7 +63,7 @@ His severity has a background in his teaching on **perfection**: loving God with
 
 **Sophia Hopkey's side** survives in one sworn statement: he had urged her to leave her relations, offered marriage more than once, and after her wedding "often terrified her with the danger her soul would be in" if she did not go on talking with him (*Journal* 1.384–85).
 
-**His marriage.** Mary Vazeille, a widow, married him in 1751 and left him more than once. He says that she opened his papers and accused him with other women; he refused to give up his correspondence. The quoted sentence follows, "of what importance is your character to mankind", meaning her reputation. The same letter says "I love you still". When she died in 1781 he was told a day or two after the burial. Stories of her violence come from others.
+**His marriage.** Mary Vazeille, a widow, married him in 1751 and left him more than once. He says that she opened his papers and accused him with other women; he refused to give up his correspondence. An angry letter of hers to Charles survives from 22 May 1752 (Duke Divinity School, *Charles Wesley In-Correspondence 1751–55*, pp. 27–30), signed "Your much injured and offended friend and sister"; it concerns Charles more than the later quarrel. The quoted sentence follows, "of what importance is your character to mankind", meaning her reputation. The same letter says "I love you still". When she died in 1781 he was told a day or two after the burial. Stories of her violence come from others.
 
 ## Sayings
 
