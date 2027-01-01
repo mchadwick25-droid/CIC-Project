@@ -141,7 +141,7 @@ async function run() {
     try {
       const { audio, cost } = await synthesizeWithCost(e.text, { apiKey, voiceId: opts.voiceId, modelId: opts.model, outputFormat: opts.outputFormat, voiceSettings: opts.voiceSettings });
       fs.writeFileSync(audioPathFor(e.key), audio);
-      manifest[e.key] = { hash: e.hash, voiceId: opts.voiceId, model: opts.model, outputFormat: opts.outputFormat, voiceSettings: opts.voiceSettings, chars: e.text.length };
+      manifest[e.key] = { hash: e.hash, bytes: audio.length, voiceId: opts.voiceId, model: opts.model, outputFormat: opts.outputFormat, voiceSettings: opts.voiceSettings, chars: e.text.length };
       fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 1) + '\n');
       ok++; credits += cost;
       console.log(`  ok: ${e.key} voice=${opts.voiceId} model=${opts.model} format=${opts.outputFormat} settings=${JSON.stringify(opts.voiceSettings)} chars=${e.text.length} cost=${cost} bytes=${audio.length}`);

@@ -639,8 +639,8 @@ function storyFilm(movement, i) {
   const key = `${movement.id}-${i}`, film = videoManifest[key];
   if (!film) return null;
   const text_sha256 = crypto.createHash('sha256').update(movement.documentedStories[i].text).digest('hex');
-  const file = path.join(rootDir, 'cft-website/audio/docstories', `${key}.mp3`);
-  return briefVideo(key, film, fs.existsSync(file) ? { text_sha256, bytes: fs.statSync(file).size } : null);
+  const rec = docStoryManifest[key];
+  return briefVideo(key, film, rec ? { text_sha256, bytes: rec.bytes } : null);
 }
 function storyFilmHtml(st, film) {
   return `<button type="button" class="story-film" data-youtube="${escapeHtml(film.youtube)}" data-title="${escapeHtml(st.title)}" aria-haspopup="dialog"><span class="story-film-pic"><img src="../video/${escapeHtml(film.poster)}" alt="" width="1280" height="720" loading="lazy"><span class="story-film-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="story-film-t">Watch<small>Film \u00b7 ${clockOf(film.seconds)}</small></span></button>
