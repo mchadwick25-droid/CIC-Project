@@ -45,4 +45,6 @@ How many Black Philadelphians died. The year of the walkout. Whether Cranchal di
 - Whether to keep the hard line "the vilest of the blacks". I kept it, once, because the pamphlet answers that exact phrase.
 - **The water story** (a dying man at a window, a stranger offering eight dollars, and the Black man who would not take it) is out for length. It is the best thing left out; it could replace Mary Scott and the turned-out nurses.
 - **Bleeding.** They bled over eight hundred people and thought that it saved lives; it did not. This is only in the Brief.
+- **"A white trustee"** pulled at Jones. Allen does not state his race; his account makes it plain. Strictly, "white" is an inference and could go.
+- **Their own notice of September 1793** spoke of gratitude to the white inhabitants, as Rush had asked. The narrative gives only their later reason; the Brief gives both.
 - **1830 as a last paragraph**, if he prefers that ending.

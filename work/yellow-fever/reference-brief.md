@@ -2,7 +2,7 @@
 
 *The yellow fever in Philadelphia, 1793*
 
-**In brief.** In the late summer of 1793 yellow fever killed thousands of people in Philadelphia. Told that they could not catch it, members of the African Church nursed the sick and buried the dead. They could catch it, and many died. Mathew Carey's popular account thanked Absalom Jones and Richard Allen by name and accused "some of the vilest of the blacks" of extortion and theft. Jones and Allen replied in January 1794 with *A Narrative of the Proceedings of the Black People, during the Late Awful Calamity in Philadelphia*.
+**In brief.** In the late summer of 1793 yellow fever killed thousands of people in Philadelphia. Told that they could not catch it, members of the African Church nursed the sick and buried the dead. They could catch it, and many died. Mathew Carey's popular account thanked Absalom Jones, Richard Allen and William Gray by name and accused "some of the vilest of the blacks" of extortion and theft. Jones and Allen replied in January 1794 with *A Narrative of the Proceedings of the Black People, during the Late Awful Calamity in Philadelphia*.
 
 ## Sources and abbreviations
 
@@ -60,7 +60,7 @@ Quotations in the narrative keep the 1794 words; spelling and punctuation are mo
 
 **Did their treatment help?** Dr. Rush taught Jones and Allen to bleed and purge. They bled more than eight hundred people and believed that they had saved "some hundreds" (N 5, 17–18). Bleeding and mercury purges do not cure yellow fever, and could do harm. Doctors quarrelled over it at the time.
 
-**Was Carey fair?** He said that it was "wrong to cast a censure on the whole", and praised Jones, Allen and Gray. But of extortion and theft he accused only Black nurses. (He also condemned the early attendants at Bush Hill, who by the *Narrative*'s account were nearly all white.) His 4th edition, dated 16 January 1794, added a footnote: "many of the white nurses behaved with equal rapacity." The *Narrative* was entered for copyright a week later, on 23 January. In **1830** his fifth edition changed "some of the vilest of the blacks" to "some of those who acted in that capacity, both coloured and white" (C1830 68). It also dropped the warning and the praise. He does not say why. Jones had died in 1818; Allen was still living.
+**Was Carey fair?** He said that it was "wrong to cast a censure on the whole", and praised Jones, Allen, Gray "and others of their colour". But of extortion and theft he accused only Black nurses. (He also condemned the early attendants at Bush Hill, who by the *Narrative*'s account were nearly all white.) His 4th edition, dated 16 January 1794, added a footnote: "many of the white nurses behaved with equal rapacity." The *Narrative* was entered for copyright a week later, on 23 January. In **1830** his fifth edition changed "some of the vilest of the blacks" to "some of those who acted in that capacity, both coloured and white" (C1830 68). It also dropped the warning and the praise. He does not say why. Jones had died in 1818; Allen was still living.
 
 **Were the nurses always good?** No. Rush complained of some who slept or did not know the work (RL, 25 September, 20 October). Jones and Allen answered that nine-tenths had never nursed before (N 12). A white Philadelphian, Isaac Heston, wrote ten days before he died: "I don't know what the people would do, if it was not for the Negroes, as they are the principal nurses" (quoted in Hogarth).
 
