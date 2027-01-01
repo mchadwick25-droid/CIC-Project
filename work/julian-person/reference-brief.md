@@ -22,7 +22,7 @@ All quotations in the narrative are put into present-day English by us from thes
 | What she saw in the word *sin* | LT 27: "all that is not good, and the shameful despite and the utter noughting that He bare for us in this life, and His dying; and all the pains and passions of all His creatures" | Her account |
 | "Sin was behovely... all shall be well" | LT 27, Sloane manuscript: "Synne is behovabil, but al shal be wel & al shal be wel & al manner of thyng shal be wele." ST 13: "Sin is behovely" | Her account |
 | "How might all be well?" | LT 29: "Ah! good Lord, how might all be well, for the great hurt that is come, by sin, to the creature?" ST 14: "to thy creatures" | Her account |
-| Plague in Norwich | 1349, 1361 and 1369: Blomefield, *Norfolk*, vol. 3. Population perhaps 25,000 before and 8,000 after: Sheldrake, ch. 1, an estimate. Some historians suggest more than half died | Outbreaks firm; proportion an estimate |
+| Plague in Norwich | 1349, 1361 and 1369: Blomefield, *Norfolk*, vol. 3. Population perhaps 25,000 before and 8,000 after: Sheldrake, ch. 1, an estimate. Those figures would mean about two in three, including later losses; "perhaps half or more" is the cautious form | Outbreaks firm; proportion an estimate |
 | Her book never mentions it | LT and ST searched. LT 64 has a swollen body from which a child springs and goes up to heaven; some hear the plague or a lost child in it. Neither can be shown | Firm as stated |
 | Harm that seems past mending | LT 32: "there be deeds evil done in our sight, and so great harms taken, that it seemeth to us that it were impossible that ever it should come to good end" | Her account |
 | Adam's sin the greatest harm | LT 29: "since I have made well the most harm, then it is my will that thou know thereby that I shall make well all that is less" | Her account |
@@ -36,15 +36,16 @@ All quotations in the narrative are put into present-day English by us from thes
 | Nearly twenty years | LT 51: "twenty years after the time of the Shewing, save three months": about February 1393. The parable itself was shown in 1373 | Her account |
 | "When Adam fell, God's Son fell" | LT 51, with "into the deep of the Maiden's womb" and "taken upon Him all our blame" | Her account |
 | Eased in part | LT 53: "was my desire in part answered, and my great difficulty some deal eased". LT 45: "I stand desiring, and will unto my end" | Her account |
-| All the pain of hell rather than sin | ST 18: "I had liefer choose all that pain than sin. For sin is so vile"; LT 40 has the parallel | Her account |
 | The hurt child; God our Mother | LT 61: "when it is hurt, or adread, it runneth hastily to the mother". LT 59: "As verily as God is our Father, so verily God is our Mother". LT 60: "our mothers' bearing is us to pain and to dying... our Very Mother, Jesus... beareth us to joy" | Her account |
 | Others before her | Anselm, *Prayer to St Paul* (11th century): "Sed et tu, Jesu, bone Domine, nonne et tu mater?" Also Isaiah 49 and 66, Matthew 23:37, and 12th-century Cistercian writers | Firm |
 | Many lost for ever; "not impossible to me" | LT 32: "That which is impossible to thee is not impossible to me: I shall save my word in all things and I shall make all things well" | Her account |
 | Margery Kempe | *The Book of Margery Kempe*, I.18: "The holy gost mevyth nevyr a thing a geyn charite... Settyth al yowr trust in god, & feryth not the langage of the world." About 1413; dictated some twenty years later, and written partly in Margery's own defence | Meeting firm; wording as Margery remembered it |
-| The book written again, six times as long | ST about 11,000 words, LT about 63,000 (Sheldrake). That the ST came first is the consensus, not proved | Likely |
+| The book written again, many times longer; the servant and the mother new | ST about 11,000 words, LT about 63,000, "roughly six times" (Sheldrake); the British Library says four. The lord and servant, and Christ as mother, are in no chapter of the ST (searched). The British Library puts the rewriting "in or after 1393", finished some time before her death; whether before or after Margery's visit is unknown. That the ST came first is the consensus, not proved | Additions firm; order likely |
+| No earlier book in English known to be a woman's | Jesus College, Cambridge, "Julian of Norwich: mother, mystic, radical": the first woman, as far as we know, to write in English (jesus.cam.ac.uk; read in a search summary). Anonymous works may be by women, hence "known to be" | Firm as worded |
 | "Love was his meaning" | LT 86. She dates the answer "fifteen years after, and more", so before the full understanding of the servant | Her account |
 | Begun, not finished | LT 86: "This book is begun by God's gift and His grace, but it is not yet performed, as to my sight" | Firm. What "performed" means is discussed: perhaps lived out |
 | The nuns | British Library catalogue, Sloane MS 2499: the earliest complete copies were "made by English recusant nuns in Northern France" | Firm; details debated |
+| "Rejoice in me, your Saviour" | Baker's wording of what was written at the crucifix. Margaret's own notes have "reioice in thy Sauiour", as Cressy's LT 36 has "enjoy in thy Saviour" | Firm |
 | The dying nun | Margaret Gascoigne, 1608–1637, of Cambrai. Augustine Baker, *Life and Death*, Stanbrook Baker MS 19, pp. 46–47: "Intend (or attend) to me. I am enough for thee: rejoice in me thy Saviour and in thy salvation. Those words, I say, remained before her eyes beneath the Crucifix till her death." From LT 36. Cambrai was then in the Spanish Netherlands | Firm, from her adviser |
 
 ## What the narrative leaves out
@@ -57,17 +58,21 @@ All quotations in the narrative are put into present-day English by us from thes
 
 **Did she believe that everyone will be saved?** She does not say so. She says that she cannot see how the church's teaching and the promise are both true, and that God will do a deed on the last day that no one knows (LT 32). Readers still differ.
 
+**Sin.** That she saw no blame does not mean that she thought sin a small thing. "I had liefer choose all that pain than sin. For sin is so vile, and so much for to hate": she means the pain of hell, purgatory and death (ST 18; the parallel is LT 40). Whoever takes her teaching as leave to sin, she says, is listening to the enemy.
+
 **Danger.** William Sawtre, a priest at Lynn, was made to abjure before the bishop of Norwich in 1399, and was burned in London in 1401 (Foxe, *Acts and Monuments*, vol. 3). In 1409 Archbishop Arundel restricted religious writing in English. There is no sign that Julian was ever questioned. Whether her professions of obedience are also prudence is a matter of judgment.
 
 **Her household.** Emund left 12 pence to Julian and 8 to "Sarah, living with her". John Plumpton, in 1415, left 40 pence to "the anchoress" at St Julian's, and 12 each to her maid and to her former maid, Alice. The Countess of Suffolk left 20 shillings in 1416 to "Julian, recluse at Norwich": the last record of her. Such gifts asked for prayers, especially for release from purgatory.
 
 **The cell.** An English rite for enclosing anchorites had the last anointing, an open grave and a door built up (Clay, pp. 94–96). A 13th-century guide allows a cat (*Ancren Riwle*). Neither is evidence about Julian herself.
 
-**Was she a mother, a widow, a nun?** Benedicta Ward suggested a young widow; others a nun of nearby Carrow. Her pages on motherhood show knowledge, which need not be her own experience.
+**Was she a mother, a widow, a nun?** Benedicta Ward suggested a young widow; others a nun of nearby Carrow. Her pages on motherhood show close knowledge, which need not be her own experience.
 
 **Her name.** Often said to be taken from the church. Fr John-Julian found no English anchorite who did that, and Julian was also a woman's name. Sheldrake still thinks it likely.
 
-**The manuscripts.** One copy of the ST, of about 1450, in the British Library (Add. 37790). Complete copies of the LT: Paris, BnF anglais 40 (c. 1580 or later); Sloane 2499, perhaps by Clementina Cary; Sloane 3705. First printed by Serenus Cressy, 1670. Grace Warrack's edition of 1901 made her widely known. St Julian's was bombed in 1942; the church and the cell there now are rebuilt.
+**What changed between the two books.** New in the long one: the lord and the servant; Christ as mother; most of her reasoning about blame and anger; the deed on the last day; "Love was his meaning". Gone from it: her mother's hand, the child with the priest, and "I am a woman, unlearned". She gives no reason.
+
+**The manuscripts.** One copy of the ST, of about 1450, in the British Library (Add. 37790). The one medieval witness to the LT is a book of extracts (Westminster Cathedral Treasury MS 4). Complete copies: Paris, BnF anglais 40 (c. 1580 or later); Sloane 2499, perhaps by Clementina Cary; Sloane 3705. First printed by Serenus Cressy, 1670. Grace Warrack's edition of 1901 made her widely known. St Julian's was bombed in 1942; the church and the cell there now are rebuilt.
 
 ## Words
 

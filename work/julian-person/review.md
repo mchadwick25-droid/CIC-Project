@@ -101,3 +101,71 @@ I wrote my outline after reading the research and before opening the plan. I the
 - Declined: ending with Julian. The nun is kept, unnamed, in under 80 words, because the scene is documented and shows what the book was to those who kept it. Left for Mark as a choice.
 - Kept: the mother's hand, in two sentences.
 
+
+## Stage 3. Draft review
+
+### Reviewer A: first-time listener
+
+**Who:** a fresh subagent. **Given:** first the story alone; afterwards the benchmarks, the Brief and the standard. **Withheld:** the plan and all earlier reviews.
+
+**Basis:** one straight reading of the text, not a listening test. I settled the main Step 1 impressions before opening anything else and worded them in full afterwards.
+
+*Step 1: first encounter*
+
+- **Story, and whom I followed.** Julian throughout. Apparently dying, she sees Christ bleeding and is promised that all shall be well. She asks how that can be, and keeps asking for decades.
+- **What happened.** She recovers, writes, lives enclosed in a cell, returns to a puzzling vision of a fallen servant, and writes again at greater length.
+- **At stake.** Whether God's love can be trusted when harm is real, and when her church teaches blame, anger and hell.
+- **Why people acted.** She wrote because she thought the showings were for everyone. She kept asking because she believed both the church and the showings.
+- **What changed.** Her understanding, in part: the fallen servant is pitied, not blamed. The "how" is never explained.
+- **Why it mattered.** Her words reached another dying woman centuries later. I did not learn why her book is historically remarkable.
+- **What I remember.** The hazelnut; the man who stops laughing; the servant who cannot turn his face; the nun looking at the words.
+- **Where I was confused.** "But she was watching Christ suffer, and did not want to be kept from it": "she" could briefly be the mother, and "it" is vague. "So he would make good everything less": hard to parse by ear. "This eased her, she says, in part": I had to recover what "this" was, the blame question from two paragraphs earlier. "He bears us to joy": "He" follows "our own mothers"; the surprise is good, but the referent needs help.
+- **Where attention weakened.** From "She would sooner, she said, have all the pain of hell than sin" through Margery Kempe. Sin, motherhood, hell and a visitor arrive quickly, each a new idea rather than a next step.
+- **What I would tell a friend.** "She was told all would be well, and she argued." Yes, I would share it: she asks what most people ask, and the story does not pretend she got a full answer.
+- **Awkward aloud.** "He did not say, she wrote, that she would not be storm-tossed, or weary, or distressed": a double negative with an interruption. Try: "He did not say, 'You shall not be storm-tossed.' He said, 'You shall not be overcome.'" The raving paragraph: "she said," "she told him," "she thought" in quick succession. "She would sooner, she said, have..." and "God forbid, she said, that...": interrupted syntax.
+
+*Step 2: after the benchmarks, Brief and standard*
+
+1. **Why the book is remarkable.** It is generally described as the earliest surviving book in English known to be by a woman. Neither the narrative nor the Brief says so. I have not checked this against a source; verify it and add it to the Brief. One short sentence after "I am a woman, unlearned..." would give that passage its stakes. *Cut:* the "pain of hell than sin" sentence, which interrupts the movement from servant to mother.
+2. **The person she loved.** The Brief records that she asked about one particular person and was told to take the promise generally. This is the most human form of her question, and would make "how might all be well?" personal. About 25 words near the hell paragraph. *Cut:* part of the Kempe paragraph. This is optional; do it only if Kempe can shrink without becoming a stub.
+3. **Chronology.** "Love was his meaning" follows the 1413 visit, so it sounds like a late-life answer. The Brief dates it "fifteen years after, and more," before the full understanding of the servant. Adding "some fifteen years after the showings" fixes this. *Cut:* "she says at the end".
+
+**Kempe.** The visit shows Julian as others met her, and is worth keeping, but it is the least connected paragraph. If space is needed, take it here.
+
+**Protect.** The opening, without preamble. "Homely," explained in one breath. The hazelnut. "Ah, good Lord, how might all be well", directly after the promise. The plague paragraph's honesty: "Her book never mentions it." The laughing man. The servant who cannot turn his face. The unresolved hell paragraph. The ending: a dying woman looking at a cross returns, unannounced, and no one explains it. Add nothing after it.
+
+**Beside the benchmarks?** Yes, with small repairs. Like them, it lets people speak, and it has a clearer single line than either: one person, one question. It is thinner on her surrounding world, which suits a person profile. The middle is its one weaker stretch. It needs local corrections, not restructuring.
+
+**Priority.** Repair the four confusing sentences and the "storm-tossed" line. Cut the "pain of hell" sentence, and use the space for the book's significance once verified. Date the "Love" answer. Optional: the person she loved, in exchange for part of Kempe.
+
+### Reviewer B: historical and editorial integrity
+
+**Who:** this branch's `reviewer`, a fresh context. **Given:** the narrative, the Brief, the assignment, the standard, `launch.md`, the sources. **Withheld:** the plan, this file, the writer's reasoning.
+
+**Verdict: needs local corrections, not redevelopment.** The portrait is sound. We meet Julian through her own questions, and "all shall be well" is rightly met with an objection. It belongs beside the benchmarks. Two points could mislead an informed listener and should be fixed.
+
+1. **The rewriting is placed wrongly, and what changed is never said.** (Serious) "She wrote her book again, six times as long" comes straight after Margery Kempe, "in about 1413". A listener will conclude that Julian rewrote after that visit. No source says so. The British Library catalogue (Sloane MS 3705) says she began the expanded version "in or after 1393" and finished it at some point before her death. The listener also never learns what was new. I searched Harford's Short Text. It has no lord and servant, and no motherhood of Christ. The two things her long reflection produced are told before the rewriting, as if they had always been there. Repair: move the sentence to follow "This eased her, she says, in part." For example: "She wrote her book again, some six times as long. The servant is in it, and so is something else her first account does not have." Then go on to sin, the hurt child and the Mother. After Margery, resume with "She had often wanted to know, she says at the end of her book…" This adds about 17 words. To pay for it, cut "and even her name, Julian, may have been the church's" (10 words). The Brief already covers it and reports the contrary evidence. Also cut "in every detail" and "she says" after "This eased her".
+2. **The plague paragraph leans on its quotation.** (Moderate to serious) "Her book never mentions it. But she writes of harm so great…" The "But" invites the listener to hear plague in the quotation. That is the narrator's interpretation, which Mark's rule excludes. The source points elsewhere. LT 32 reads: "there be deeds evil done in our sight, and so great harms taken". The narrative drops the evil deeds. Repair: "Her book never mentions it. She writes of evil deeds, and of harm so great that it seems impossible…" This adds about three words. Cut "the city" from "the city where she later lived".
+3. **"Perhaps half the people of Norwich."** The Brief's own figures (25,000 falling to 8,000, from Sheldrake) imply about two-thirds. I found no Norwich-specific rate. "Perhaps half or more" would fit the Brief.
+4. ***Behovely*: "it had its place".** This is weaker than the Brief's own "needful, fitting". Harford compares Luke 24:26 ("Behoved it not the Christ to suffer?"). Her protest is sharper if the word keeps its force: "it was needful, it had its part".
+5. **Margery Kempe.** The scene is accurate, but only Margery reports it, and the narrative does not say so. Under the "who says this?" rule, make it "The Holy Spirit, Julian told her, Margery says, never moves…" or similar: two words.
+6. **The dying nun's words.** Baker has: "I am enough for thee: rejoice in me thy Saviour and in thy salvation." The narrative's "Rejoice in your Saviour" loses the speaker. "Rejoice in me, your Saviour" restores it for one word. Julian's LT 36 itself has "enjoy in thy Saviour".
+7. **Reference Brief.** The manuscript list omits the Westminster manuscript. The British Library calls it the single medieval manuscript of the Long Text, in heavily abridged extracts. The same catalogue says the Long Text is "four times longer", against Sheldrake's roughly six. Note the difference. Add that the lord and servant and the motherhood passages are absent from the Short Text. The row "The book written again" should give the date range (in or after 1393, before her death) and say that its order relative to Margery's visit is unknown.
+
+**Points to test.** "All shall be well" resisted: yes, well done, and carried through to "not impossible to me". Motherhood: proportionate. "Others had called him so before her" avoids claiming novelty, and Anselm's prayer confirms it. What she could not reconcile: both tensions are present and fairly stated, and she keeps the church's teaching. No universalism is claimed. Plague, motherhood, nun: no claim is made, apart from the implication in point 2. Length: about 1,043 words of body text. The limit is 1,050, so additions must be paid for. Vocabulary: *homely*, *showings*, *behovely*, *even-Christians* and *anchoress* are all explained on arrival.
+
+**Verified in the sources.** Short Text (Harford): the priest, child and cross; the darkness; the mother's hand; the hazelnut; "I am a woman"; the "raving" scene; "how might all be well"; pain rather than sin. Long Text (Warrack): the blood; *homely*; LT 27, 29, 32, 36, 45, 50, 51, 53, 59–61, 66, 68 and 86. This includes "twenty years… save three months", "When Adam fell, God's Son fell", "some deal eased" and "not yet performed". The modernized quotations are faithful apart from the points above. Others: Margery Kempe I.18; Baker on Gascoigne (umilta.net); the British Library record for Sloane 3705.
+
+**Not verified.** Sheldrake's chapter 1, Blomefield's plague years, the wills and the Clay pages: I did not open these. Anselm and Sawtre: I ran searches only. Foxe confirms Sawtre as a priest and martyr. I did not check the 1399 abjuration, and my search for Anselm's exact Latin returned nothing, so confirm that quotation against the file. The pronunciations.
+
+I change no files. Once points 1 and 2 are repaired, I would consider the piece ready for Mark.
+
+### What was done
+
+- **Historical corrections (B1–B6):** all made. The rewriting now follows the servant, and says what was new.
+- **Structure:** Margery Kempe moved up to the paragraph on the cell. Her question now runs unbroken from the blame to "Love was his meaning", and the rewriting no longer seems to follow 1413. This also answers A's weak stretch.
+- **Accessibility (A):** the four confusing sentences and the "storm-tossed" line rewritten.
+- **Essential context (A):** that no earlier book in English is known to be a woman's, added after checking.
+- **Cut to pay for it:** the sentence on sin and the pain of hell (now in the Brief, with her warning); the remark on her name.
+- **Declined:** the person she loved, for length. It is in the Brief.
+- **Brief (B7):** all added. Anselm's Latin is in the Library file at line 70805, where poor scanning defeats a search. Foxe has the abjuration before the bishop of Norwich in his account of "William Sautre".
