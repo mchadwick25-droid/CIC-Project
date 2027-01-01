@@ -42,7 +42,7 @@ Two rules protect discovery. **A label may sort a passage or warn about it, neve
 
 ## 3. The simplest credible alternative
 
-**Word search, restated questions and a careful reader, with no meaning index.** It found a direct answer for 78% on the kept-back questions. It needs one 2.6 GB file, builds in 18 minutes on one processor core, and **already runs over the whole Library**: 38 of 48 practice questions had a direct answer in the first five.
+**Word search, restated questions and a careful reader, with no meaning index.** It found a direct answer for 78% on the kept-back questions. It needs one 2.6 GB file, builds in 18 minutes on one processor core, and **already runs over the whole Library**: 38 of 48 practice questions had a direct answer in the first five, and so did 47 of 64 visitor questions that we did not write, including 13 of 14 that our earlier systems had failed.
 
 This is the right place to start. It costs nothing to hold on one computer, and it shows which questions need more. Meaning search is then added as one more list to merge. Nothing else changes.
 
@@ -56,6 +56,7 @@ This is the right place to start. It costs nothing to hold on one computer, and 
 |---|---|
 | Writing descriptions for every passage | No gain in finding an answer once the question is restated. One in 80 was seriously wrong |
 | A small general re-ranking model | Did harm: 80% down to 67% |
+| Searching by section, or letting neighbours lend weight | 77% against 80% on practice questions. Show the surrounding text; do not search by it |
 | Records as the gateway | Reaches 1.5% of the sample's passages |
 | Model-built knowledge graph | Costly, and puts machine-made claims about people between the reader and the source (**Documented** mixed results) |
 | A managed search service | Works within budget, but the measured gains came from steps we would still have to supply. Worth a second look if no one wants to maintain code |
@@ -71,7 +72,40 @@ In order of value for effort (**Inferred** from the whole-Library run):
 4. **The 87,262 scripture references already tagged** in 36 files and used by nothing today.
 5. Descriptions of passages: only if a later test shows a need.
 
-## 7. Now and later
+## 7. How an application asks
+
+The Library finds and describes evidence. The application decides what to do with it. Everything an application needs to say fits in one request, and nothing about the application's own workings goes into the Library. **Proposed**, and modelled on what the prototype already accepts.
+
+| The application sends | The Library returns |
+|---|---|
+| The question, and what was said before | Passages that answer, best first, with the reader's verdict: answered, partly, or not answered |
+| Limits, if it has any: dates, place, whose voice | For each passage: its words, its address, the text before and after, and the edition with its source and rights |
+| How many passages, and how wide to look | What is uncertain: date range, disputed author, editor's heading, poor scan |
+
+| Application | What it asks for |
+|---|---|
+| A Representative | Strict limits on time, place and voice. Uses only "answered" and "partly" |
+| A storyteller or researcher | No limits, more passages, and the agent when time allows |
+| A checker | An exact phrase or an address, and the trail back to the edition |
+
+The Library never writes the reply, and never fills a gap with something merely related.
+
+## 8. Your ten ambitions, and where each stands
+
+| Ambition | State today |
+|---|---|
+| Discovery across everything | **Demonstrated.** Every file is searched, shelved or not |
+| Meaning and circumstances | **Demonstrated** on 42 books. Words only on the rest |
+| Historical context | **Partly.** The sample has author, date range, place and whose voice. Date of the event, manuscripts and audience are left in the edition's own words; filling them in for every work would be invented precision |
+| Passage integrity | **Demonstrated.** Exact address, section, neighbours and edition |
+| Many languages | **Partly.** Found direct evidence in Spanish, French, Russian, Latin and Arabic, a little of each. Weak for Chinese; Greek, Armenian and German untested. A machine translation must be marked as one |
+| Relationships | **Partly.** Links between editions, shelves and records are in the package. The prototype has no stored graph, and questions about conflicting testimony were answered without one. Add a stored link only when a question fails for lack of it |
+| Kinds of evidence | **Partly.** Own voice, outsider and editor are marked. Rule or practice, and eyewitness or hearsay, depend on the question, so the reader should judge them each time. No reliability scores |
+| Unexpected finds | **Demonstrated** that it surfaces passages no record cites. **Proposed:** always show a researcher two or three from books nobody has used. Opposing voices were not tested as a feature |
+| Traceability | **Demonstrated.** One command follows a record to its words, place, edition, origin and fingerprint. All but three of 481 quotations checked out by machine, and those three were found by eye |
+| Serving any application | **Proposed** in section 7. No application was connected |
+
+## 9. Now and later
 
 **Now:** originals, passages, labels for the works people reach, word search over everything, restating, the reader, a log of real questions.
 
@@ -79,7 +113,7 @@ In order of value for effort (**Inferred** from the whole-Library run):
 
 **Later or never:** an agent for researchers; fine-tuned or paid models; public identifiers.
 
-## 8. What each choice costs to undo
+## 10. What each choice costs to undo
 
 | Choice | Cost to reverse |
 |---|---|
@@ -90,11 +124,11 @@ In order of value for effort (**Inferred** from the whole-Library run):
 | Editing an original file | **High.** Every address into it breaks. Never do it; add a new edition |
 | Rewriting the repository's history | **Cannot be undone for anyone who already cites it** |
 
-## 9. Unresolved
+## 11. Unresolved
 
 - Whether a human historian agrees with the grades.
 - How meaning search behaves over 3.4 million passages. More text means more near misses. Full-size vectors (14.7 GB) do not fit the proposed server; a compressed form (0.5 GB) should, and has not been tested.
-- How to reach Chinese, Latin and Arabic evidence reliably. Five of eight failures were there.
+- How to reach Chinese, Latin and Arabic evidence reliably. Five of eight failures were there. Restating in the sources' languages recovered three of them, but not the Chinese ones. It was designed after seeing the failures, so it needs new questions.
 - Whether other meaning models do better. No paid one was tried.
 - How much a mid-priced model is needed for restating. The cheapest one was clearly worse (73% against 93% on practice questions).
-- Real visitors' questions. None were used.
+- Real visitors' questions. Two of the 64 came from real people.

@@ -9,7 +9,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from hl import export, ingest, store  # noqa: E402
+from hl import export, ingest, store, trace  # noqa: E402
 from hl.search import rrf  # noqa: E402
 
 PLAIN = """Title: A Test Book
@@ -103,3 +103,22 @@ def test_package_notices_a_changed_original(package):
     f.write_text(f.read_text().replace("second", "third"))
     r = rebuild(package)
     assert r.returncode == 1 and "file changed" in r.stdout and "passage does not match" in r.stdout
+
+
+def test_a_citation_becomes_an_address_and_its_words_are_checked(tmp_path, monkeypatch):
+    texts = tmp_path / "texts"
+    texts.mkdir()
+    write(texts, "a.txt", PLAIN)
+    monkeypatch.setattr(trace, "TEXTS", texts)
+    con = sqlite3.connect(":memory:")
+    con.executescript('CREATE TABLE files(fid,name,format,sha256); CREATE TABLE passages(fid,start,"end");')
+    p = ingest.parse(texts / "a.txt")
+    con.execute("INSERT INTO files VALUES(1,'a.txt',?,?)", (p.fmt, p.sha256))
+    con.executemany("INSERT INTO passages VALUES(1,?,?)", [(x.start, x.end) for x in p.passages])
+    line = 1 + PLAIN[:PLAIN.index("Another chapter")].count("\n")
+    record = {"id": "r", "record_type": "quote", "text": "Another chapter begins here",
+              "sources": [{"locus": f"ch. 2 (cic/texts/a.txt, line {line})"}]}
+    got, = trace.addresses(con, record, {})
+    assert (got["state"], got["words"], got["start"]) == ("addressed", "exact", p.passages[1].start)
+    got, = trace.addresses(con, {**record, "text": "These words are nowhere in it"}, {})
+    assert got["words"] == "no"

@@ -38,6 +38,12 @@ Search the whole Library:
 python -m hl.whole search --db $W/full.db "captives ransom"
 ```
 
+Follow a research record back to its words, edition and origin:
+
+```bash
+python -m hl.trace one --db $W/full.db cappadocian.quote.basil-on-common-life
+```
+
 Run the tests, including one that alters a file and checks that the change is caught:
 
 ```bash
@@ -54,13 +60,16 @@ python -m pytest tests
 6. `python evaluation/evaluate.py pool --work $W --split dev` writes blind sheets for the judges.
 7. `python evaluation/evaluate.py score --work $W --split dev` prints the table. `compare` gives the paired differences and ranges. `slices.py` breaks results down by kind of question.
 
+Two later tests have scripts of their own. `evaluation/visitors.py` asks past failures and visitor questions of the whole Library. `evaluation/context_and_languages.py` tries neighbouring text and the sources' languages; its restated questions are in `evaluation/languages.json`.
+
 Each script explains its own options with `--help`.
 
 ## Where the results are
 
 | File (in `evaluation/`) | What it holds |
 |---|---|
-| `judgments.csv` | All 5,771 grades, by passage address |
+| `judgments.csv` | All 5,844 grades, by passage address |
+| `visitor_questions.csv` | The 64 visitor and past-failure questions, every passage judged, and its grade |
 | `results.json` | Every score, and the first ten passages for the main methods |
 | `descriptions.jsonl` | The trial descriptions, machine-written and kept apart from the texts. Four known to be misaligned are left out |
 | `human_check.md`, `human_check_key.json` | A blind sheet for a historian, and its key |

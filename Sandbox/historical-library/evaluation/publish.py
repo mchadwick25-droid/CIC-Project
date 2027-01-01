@@ -42,7 +42,7 @@ for split in ("dev", "heldout"):
     t = json.loads((a.work / f"score_{split}.json").read_text())
     out[split] = {k: {m: round(x, 3) for m, x in v.items() if m != "per"} for k, v in t.items()}
 out["first_ten"] = {k: {q: [address(p) for p in ps[:10]] for q, ps in v.items()} for k, v in runs.items()
-                    if k.split()[0] in ("H1", "Q1", "Q2", "Q4", "Q2C", "Q4C", "Q8", "Q8C")}
+                    if k.split()[0] in ("H1", "Q1", "Q2", "Q4", "Q2C", "Q4C", "Q8", "Q8C", "L1C")}
 (a.out / "results.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 
 with (a.out / "descriptions.jsonl").open("w", encoding="utf-8") as f:

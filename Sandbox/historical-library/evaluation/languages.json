@@ -1,0 +1,983 @@
+{
+ "fasting-1": {
+  "grc": {
+   "phrasings": [
+    "νηστεία σβέννυσι τὰ πάθη τῆς σαρκός",
+    "νηστεύομεν ἵνα ἡ προσευχὴ ἀνέλθῃ πρὸς τὸν Θεόν"
+   ],
+   "passage": "Ἡ νηστεία προσευχὴν εἰς οὐρανὸν ἀναπέμπει, δαίμονας ἐκδιώκει, τὰ πάθη μαραίνει καὶ τὸν νοῦν καθαρίζει. Νηστεύσωμεν οὖν, ἀδελφοί, οὐχ ὡς βδελυσσόμενοι τὰ βρώματα, ἀλλ' ἵνα τὴν σάρκα δουλαγωγήσωμεν καὶ τῷ πεινῶντι δῶμεν τὴν τροφὴν ἡμῶν."
+  },
+  "lat": {
+   "phrasings": [
+    "ieiunio caro domatur et mens ad Deum elevatur",
+    "ieiunia preces alunt et daemonia fugant"
+   ],
+   "passage": "Ieiunamus, fratres, non quod creaturam Dei damnemus, sed ut caro subiecta sit spiritui, ut oratio nostra efficacior ascendat, peccata deleantur, et quod ventri subtrahitur pauperi tribuatur. Sic ieiunium animam purgat et daemonem vincit."
+  }
+ },
+ "fasting-2": {
+  "lat": {
+   "phrasings": [
+    "pauper qui non habet unde ieiunet",
+    "non ab escis tantum sed a peccatis ieiunandum"
+   ],
+   "passage": "Nemo se excuset de paupertate. Qui cotidie esurit, si gratias agit et a peccatis abstinet, ieiunium acceptum offert. Deus non quaerit quod non habes; abstine linguam ab detractione, cor ab ira, et paupertas tua pro ieiunio reputabitur."
+  },
+  "grc": {
+   "phrasings": [
+    "πένης οὐ δύναται νηστεύειν, ἀπεχέσθω τῶν κακῶν",
+    "νηστεία ἀληθὴς ἡ ἀποχὴ τῶν ἁμαρτιῶν"
+   ],
+   "passage": "Μὴ λέγε· πένης εἰμί. Ὁ Θεὸς κατὰ τὴν δύναμιν ἀπαιτεῖ. Ὁ ἀναγκαστικῶς πεινῶν, ἐὰν εὐχαριστῇ καὶ μὴ γογγύζῃ, μισθὸν ἔχει· ἀληθὴς γὰρ νηστεία ἐστὶν ἡ τῶν κακῶν ἀλλοτρίωσις."
+  }
+ },
+ "fasting-3": {
+  "lat": {
+   "phrasings": [
+    "non ieiunio iustificamur sed gratia Dei",
+    "ieiunium sine caritate nihil prodest apud Deum"
+   ],
+   "passage": "Noli gloriari de ieiunio tuo. Non enim abstinentia ciborum Deo nos commendat, sed fides quae per dilectionem operatur. Esca nos non commendat Deo. Ieiunant et daemones, qui numquam comedunt; sine humilitate ieiunium vanum est."
+  },
+  "grc": {
+   "phrasings": [
+    "βρῶμα ἡμᾶς οὐ παρίστησι τῷ Θεῷ",
+    "οὐ διὰ νηστείας δικαιούμεθα ἀλλὰ χάριτι"
+   ],
+   "passage": "Μὴ ἐπαίρου ἐπὶ τῇ νηστείᾳ. Οὐ γὰρ ἐξ ἔργων ἡμῶν δικαιούμεθα, ἀλλὰ τῇ χάριτι καὶ τῇ πίστει. Καὶ οἱ δαίμονες οὐδέποτε ἐσθίουσιν, ἀλλ' ὑπερήφανοί εἰσιν· νηστεία χωρὶς ταπεινοφροσύνης καὶ ἀγάπης οὐδὲν ὠφελεῖ."
+  }
+ },
+ "fasting-4": {
+  "grc": {
+   "phrasings": [
+    "τί ὄφελος νηστεύειν καὶ τὸν πεινῶντα παραπέμπειν",
+    "κρεῶν ἀπέχεσθε τὸν δὲ ἀδελφὸν κατεσθίετε"
+   ],
+   "passage": "Τί ὄφελος, ὅταν ὀρνίθων μὲν καὶ ἰχθύων ἀπεχώμεθα, τοὺς δὲ ἀδελφοὺς δάκνωμεν καὶ τὸν πεινῶντα κενὸν ἀποπέμπωμεν; Οὐ τοιαύτην νηστείαν ἐξελεξάμην, λέγει Κύριος· διάθρυπτε πεινῶντι τὸν ἄρτον σου."
+  },
+  "lat": {
+   "phrasings": [
+    "ieiunium sine misericordia nihil est",
+    "quod ieiunando subtrahis esurienti porrige"
+   ],
+   "passage": "Ieiunium sine eleemosyna lucerna sine oleo est. Qui ieiunat et esurientem vacuum dimittit, non Christo sed marsupio suo ieiunat. Frange esurienti panem tuum, ut refectio pauperis sit abstinentia ieiunantis."
+  }
+ },
+ "fasting-5": {
+  "lat": {
+   "phrasings": [
+    "infirmi et praegnantes a ieiunio excusantur",
+    "necessitas aegritudinis solvit legem ieiunii"
+   ],
+   "passage": "Infirmis, senibus, pueris, praegnantibus et lactantibus ieiunium non imponitur, quia necessitas non habet legem. Qui aegrotat, sumat cibum cum gratiarum actione, et quod corpore non potest, eleemosynis et orationibus compenset."
+  },
+  "grc": {
+   "phrasings": [
+    "ἀσθενοῦντι συγχωρεῖται λύειν τὴν νηστείαν",
+    "γυνὴ λεχὼ καὶ ἄρρωστος ἐλαίου μεταλαμβανέτω"
+   ],
+   "passage": "Εἴ τις ἐπίσκοπος ἢ κληρικὸς τὴν τεσσαρακοστὴν οὐ νηστεύει, καθαιρείσθω, ἐκτὸς εἰ μὴ δι' ἀσθένειαν σωματικὴν ἐμποδίζοιτο. Τὸν δὲ νοσοῦντα καὶ τὴν τεκοῦσαν συγχωρητέον οἴνου καὶ ἐλαίου μεταλαμβάνειν."
+  }
+ },
+ "fasting-6": {
+  "lat": {
+   "phrasings": [
+    "uxor non ieiunet invito viro",
+    "mulier fidelis cum marito infideli stationibus"
+   ],
+   "passage": "Mulier quae virum habet infidelem, serviat ei in omnibus quae contra Deum non sunt. De abstinentia ex consensu agat, ne maritus scandalizetur; mansuetudine eum lucretur. Quis enim sinet uxorem stationibus vacare sine suspicione?"
+  },
+  "grc": {
+   "phrasings": [
+    "γυνὴ πιστὴ ἀνδρὶ ἀπίστῳ ὑποτασσέσθω",
+    "μὴ νηστευέτω γυνὴ παρὰ γνώμην τοῦ ἀνδρός"
+   ],
+   "passage": "Εἰ ἄπιστός ἐστιν ὁ ἀνήρ, μὴ καταφρόνει αὐτοῦ, ἀλλὰ πραότητι κέρδαινε αὐτόν. Ἡ ἐγκράτεια μετὰ συμφώνου γινέσθω· οὐ γὰρ ἡ νηστεία μείζων τῆς εἰρήνης, εἰς δὲ τὴν εὐσέβειαν μηδενὶ ὑπάκουε κωλύοντι."
+  }
+ },
+ "giving-1": {
+  "lat": {
+   "phrasings": [
+    "etiam pauper habet unde det eleemosynam",
+    "vidua duo minuta plus omnibus misit"
+   ],
+   "passage": "Nec pauper se excuset. Vidua illa duo minuta misit et plus omnibus dedit. Calix aquae frigidae mercedem habet. Laboret quisque manibus suis, ut habeat unde tribuat necessitatem patienti; Deus voluntatem pensat, non censum."
+  },
+  "grc": {
+   "phrasings": [
+    "καὶ ὁ πένης ἐλεημοσύνην ποιείτω κατὰ δύναμιν",
+    "ἡ χήρα τὰ δύο λεπτὰ βαλοῦσα"
+   ],
+   "passage": "Μηδεὶς πενίαν προβαλλέσθω. Κἂν πτωχότατος ᾖς, οὐκ εἶ τῆς χήρας πενέστερος. Νηστεύσας δὸς τὴν τροφήν σου τῷ δεομένῳ· ἐργαζόμενος ταῖς χερσὶ μεταδίδου τῷ χρείαν ἔχοντι."
+  }
+ },
+ "giving-2": {
+  "grc": {
+   "phrasings": [
+    "ὁ ἔχων παιδία καὶ πενόμενος τί δώσει",
+    "ποτήριον ψυχροῦ ὕδατος οὐκ ἀπολέσει τὸν μισθόν"
+   ],
+   "passage": "Οὐκ ἀπαιτεῖ ὁ Θεὸς ὑπὲρ δύναμιν. Τρέφε τὰ τέκνα σου· εἰ δὲ ἔχεις ὀβολὸν ἢ ἄρτου κλάσμα ἢ ποτήριον ψυχροῦ, δός. Εἰ μηδὲν ἔχεις, συμπάθησον, ἐπισκέψαι τὸν ἀσθενῆ, καὶ ἡ προαίρεσις λογισθήσεται."
+  },
+  "lat": {
+   "phrasings": [
+    "filios habeo non possum eleemosynam facere",
+    "inter filios tuos Christum numera"
+   ],
+   "passage": "Dicis: filios habeo. Adde unum filium, Christum inter liberos tuos numera. Non exigitur a te quod non habes; da secundum vires, vel fragmentum panis. Ubi facultas deest, bona voluntas sufficit."
+  }
+ },
+ "giving-3": {
+  "lat": {
+   "phrasings": [
+    "decimas dare praeceptum est Christianis",
+    "unusquisque prout destinavit in corde suo"
+   ],
+   "passage": "Iudaei decimas dabant; nos qui maiorem gratiam accepimus plus debemus. Modicam unusquisque stipem menstrua die, vel cum velit et si modo possit, apponit; nemo compellitur, sed sponte confert. Haec quasi deposita pietatis sunt."
+  },
+  "grc": {
+   "phrasings": [
+    "ἀπαρχὰς καὶ δεκάτας διδόναι τοῖς ἱερεῦσιν",
+    "ἕκαστος κατὰ προαίρεσιν ὃ βούλεται συνεισφέρει"
+   ],
+   "passage": "Οἱ εὐποροῦντες καὶ βουλόμενοι κατὰ προαίρεσιν ἕκαστος τὴν ἑαυτοῦ ὃ βούλεται δίδωσι. Ἰουδαῖοι μὲν δεκάτας ἐτέλουν· ὁ δὲ Χριστὸς πάντα τὰ ὑπάρχοντα διδόναι πτωχοῖς παρῄνεσεν."
+  }
+ },
+ "giving-4": {
+  "grc": {
+   "phrasings": [
+    "παντὶ τῷ αἰτοῦντί σε δίδου",
+    "ἱδρωσάτω ἡ ἐλεημοσύνη εἰς τὰς χεῖράς σου"
+   ],
+   "passage": "Παντὶ τῷ αἰτοῦντί σε δίδου καὶ μὴ ἀπαίτει. Οὐαὶ τῷ λαμβάνοντι χωρὶς χρείας. Ἀλλὰ καὶ περὶ τούτου εἴρηται· ἱδρωσάτω ἡ ἐλεημοσύνη σου εἰς τὰς χεῖράς σου, μέχρις ἂν γνῷς τίνι δῷς. Μὴ περιεργάζου τὸν πένητα."
+  },
+  "lat": {
+   "phrasings": [
+    "omni petenti te tribue sine discretione",
+    "cui des considerandum est ordo in largiendo"
+   ],
+   "passage": "Omni petenti da, ne dum quaeris cui des, praeteriens dignum. Attamen est discretio liberalitatis: primum fidelibus, senibus, infirmis qui laborare nequeunt; validis mendicantibus et fraudulentis non temere largiendum, ne pauperum panis rapiatur."
+  }
+ },
+ "giving-5": {
+  "grc": {
+   "phrasings": [
+    "χήρας σὺν θλιβομένοις ὑπὲρ χιλίας πεντακοσίας τρέφει",
+    "κατάλογος χηρῶν καὶ παρθένων ἐκκλησίας"
+   ],
+   "passage": "Ἐν τῇ Ῥωμαίων ἐκκλησίᾳ πρεσβύτεροι τεσσαράκοντα ἕξ, χῆραι σὺν θλιβομένοις ὑπὲρ τὰς χιλίας πεντακοσίας, οὓς πάντας ἡ τοῦ Δεσπότου χάρις διατρέφει. Ἡ δὲ ἐν Ἀντιοχείᾳ τρισχιλίας χήρας καὶ παρθένους καθ' ἡμέραν τρέφει."
+  },
+  "lat": {
+   "phrasings": [
+    "breves de rebus ecclesiae inventario pauperum matricula",
+    "quadripartita divisio reditus episcopo clero pauperibus fabricae"
+   ],
+   "passage": "Inventa sunt in domo ubi Christiani conveniebant calices, lucernae, tunicae muliebres octoginta duae, tunicae viriles, caligae. De reditibus ecclesiae quattuor fiant portiones; matricula pauperum et polyptychum quid singulis erogetur ostendit."
+  }
+ },
+ "lapsed-1": {
+  "lat": {
+   "phrasings": [
+    "tormentis victi lapsis paenitentia non deneganda",
+    "post cruciatus negaverunt pax concedenda"
+   ],
+   "passage": "Qui diu fortiter steterunt et postea tormentis excruciati succubuerunt, non voluntate sed carnis infirmitate, misericordiam merentur. Triennio iam paenitentiam agentes ad communicationem admittantur. Nec spes pacis auferenda est, ne desperatione ad saeculum redeant."
+  },
+  "grc": {
+   "phrasings": [
+    "μετὰ βασάνους ἀρνησαμένοις μετάνοια δίδοται",
+    "τοῖς ἐν βασάνοις ἐκπεσοῦσι τεσσαράκοντα ἡμέραι"
+   ],
+   "passage": "Τοῖς μετὰ πολλὰς βασάνους καὶ ἀνάγκην ἀσθενείᾳ σαρκὸς ἐνδοῦσι, τρία ἔτη μετανοίας ἤδη πληρώσασι προστεθήτωσαν ἄλλαι τεσσαράκοντα ἡμέραι, καὶ δεχθήτωσαν εἰς κοινωνίαν. Οὐ γὰρ ἀπογνωστέον αὐτῶν."
+  }
+ },
+ "lapsed-2": {
+  "lat": {
+   "phrasings": [
+    "non una causa omnium lapsorum discernenda voluntas",
+    "aliud sponte ad aram aliud vi coactum"
+   ],
+   "passage": "Nec aequandi sunt inter se qui ad sacrificium sponte prosiluit et qui diu reluctatus ad funestum opus necessitate pervenit; qui se et omnes suos prodidit, et qui pro cunctis periculum subiens familiam protexit. Examinandae causae singulorum."
+  },
+  "grc": {
+   "phrasings": [
+    "διάφορος ἡ μετάνοια κατὰ τὴν προαίρεσιν ἑκάστου",
+    "χωρὶς ἀνάγκης παραβάντες καὶ βίᾳ ἀναγκασθέντες"
+   ],
+   "passage": "Περὶ τῶν παραβάντων χωρὶς ἀνάγκης ἢ χωρὶς ἀφαιρέσεως ὑπαρχόντων ἔδοξε δώδεκα ἔτη. Τοὺς δὲ βίᾳ ἀχθέντας καὶ μετὰ δακρύων φαγόντας ἄλλως κριτέον· οὐ γὰρ πάντων μία αἰτία."
+  }
+ },
+ "lapsed-3": {
+  "lat": {
+   "phrasings": [
+    "libellatici qui libellum acceperunt nec sacrificaverunt",
+    "conscientiam libello maculatam habent"
+   ],
+   "passage": "Nec sibi blandiantur libellatici quod manus a sacrificiis puras habeant; libello conscientia polluta est. Tamen inter libellaticos et sacrificatos discrimen est: placuit examinatis causis libellaticos interim admitti, sacrificatis in exitu subveniri."
+  },
+  "grc": {
+   "phrasings": [
+    "λίβελλον ἐπιδόντες χωρὶς τοῦ θῦσαι",
+    "χρήμασι πριάμενοι τὸ μὴ θῦσαι ἓξ μῆνες"
+   ],
+   "passage": "Τοῖς σοφισαμένοις καὶ χάρτην δόντας ἢ ἀνθ' ἑαυτῶν ἐθνικοὺς ὑποβαλοῦσιν ἓξ μῆνες ἐπιτεθήτωσαν μετανοίας. Οἱ δὲ χρήμασιν ἐξωνησάμενοι ἑαυτοὺς οὐκ ἐγκλητέοι, ὅτι τὰ χρήματα μᾶλλον ἢ τὴν ψυχὴν ἀπέβαλον."
+  }
+ },
+ "lapsed-4": {
+  "lat": {
+   "phrasings": [
+    "libelli pacis a martyribus lapsis dati",
+    "confessores pacem dare sine episcopo non possunt"
+   ],
+   "passage": "Martyres libellos lapsis faciunt: communicet ille cum suis. Sed nemo potest dimittere nisi Dominus solus; petitiones martyrum apud episcopum servandae sunt, ut examinatis singulis, paenitentia acta et manu imposita, pax ecclesiae reddatur."
+  },
+  "grc": {
+   "phrasings": [
+    "μάρτυρες τοῖς παραπεπτωκόσι χεῖρα ὤρεγον",
+    "ὁμολογηταὶ ἔλυον ἅπαντας ἐδέσμευον δὲ οὐδένα"
+   ],
+   "passage": "Οἱ θεῖοι μάρτυρες τῶν παραπεπτωκότων ἀδελφῶν τινας προσελάβοντο, καὶ τὴν ἐπιστροφὴν αὐτῶν ἰδόντες ἐδέξαντο καὶ συνηυλίσθησαν. Πᾶσι μὲν ἀπελογοῦντο, κατηγόρουν δὲ οὐδενός· ἔλυον ἅπαντας, ἐδέσμευον δὲ οὐδένα."
+  }
+ },
+ "lapsed-5": {
+  "grc": {
+   "phrasings": [
+    "Σαραπίων γέρων ἐπιθύσας νοσῶν πρεσβύτερον ἐκάλει",
+    "ἐπιτεθυκὼς μέλλων τελευτᾶν ἔλαβε τῆς εὐχαριστίας"
+   ],
+   "passage": "Σαραπίων τις ἦν παρ' ἡμῖν πιστὸς γέρων, ὃς ἐπεθύκει. Νοσήσας καὶ ἄφωνος γενόμενος, τὸν θυγατριδοῦν ἔπεμψε καλέσαι πρεσβύτερον· ὁ δὲ βραχὺ τῆς εὐχαριστίας ἔδωκε τῷ παιδί, καὶ οὕτως ἀνελύθη."
+  },
+  "lat": {
+   "phrasings": [
+    "lapsus in exitu constitutus pacem petiit",
+    "qui sacrificaverat moriens reconciliatus est"
+   ],
+   "passage": "Quidam qui sacrificaverat, infirmitate correptus et de vita exiturus, cum lacrimis presbyterum poposcit. Si periculum urgeat, etiam apud diaconum exomologesin facere possint, ut manu imposita in pace ad Dominum veniant."
+  }
+ },
+ "lapsed-6": {
+  "lat": {
+   "phrasings": [
+    "lapsi ad episcopum scripserunt nomine omnium",
+    "epistula lapsorum pacem sibi datam asserentium"
+   ],
+   "passage": "Miror quosdam temeraria audacia ita mihi scribere ut ecclesiae nomine litteras facerent, dicentes pacem iam a Paulo martyre omnibus datam. Celerinus Luciano: sorores meae in persecutione ceciderunt, pro quibus die noctuque in fletu sum."
+  },
+  "grc": {
+   "phrasings": [
+    "ὡμολόγησα θύσας ἐγράφη αἴτησις τῶν παραπεσόντων",
+    "ἐγὼ ὁ ἄθλιος ἄκων ἔθυσα συγγνώμην αἰτῶ"
+   ],
+   "passage": "Τοῖς ἐπὶ τῶν θυσιῶν ᾑρημένοις· ἀεὶ θύουσα τοῖς θεοῖς διετέλεσα, καὶ νῦν ἔθυσα. Ἕτερος δὲ λέγει· ἐγὼ ὁ ταλαίπωρος ὑπὸ ἀνάγκης ἐνικήθην, καὶ κλαίω νυκτὸς καὶ ἡμέρας τὴν πτῶσίν μου."
+  }
+ },
+ "outsiders-1": {
+  "grc": {
+   "phrasings": [
+    "ἐν τῷ λοιμῷ καὶ τοὺς ἔξωθεν ἐθεράπευον",
+    "ἀγαθοποιεῖν πρὸς πάντας οὐ μόνον τοὺς πιστούς"
+   ],
+   "passage": "Οὐδὲν θαυμαστὸν εἰ τοὺς ἡμετέρους μόνους περιέπομεν. Τότε γὰρ τέλειος γένοιτ' ἄν τις, εἰ καὶ τὸν τελώνην καὶ τὸν ἐθνικὸν εὖ ποιοίη. Εὐεργέτει πάντας, ὡς ὁ Θεὸς τὸν ἥλιον ἀνατέλλει ἐπὶ δικαίους καὶ ἀδίκους."
+  },
+  "lat": {
+   "phrasings": [
+    "misericordia nostra plus insumit vicatim quam templa",
+    "in pestilentia etiam gentilibus ministrare"
+   ],
+   "passage": "Plus nostra misericordia insumit vicatim quam vestra religio templatim. Non est mirabile si nostros tantum debito caritatis obsequio foveamus; perfectus est qui publicano et ethnico benefacit, ut boni fiant non solis domesticis fidei sed omnibus."
+  }
+ },
+ "outsiders-2": {
+  "grc": {
+   "phrasings": [
+    "ἐν τῷ λιμῷ καὶ λοιμῷ τοὺς διώκτας ἐθεράπευσαν",
+    "Χριστιανοὶ νεκροὺς ἔθαπτον καὶ ἄρτους διένεμον πᾶσιν"
+   ],
+   "passage": "Μόνοι γὰρ ἐν τηλικαύτῃ κακῶν περιστάσει τὸ συμπαθὲς ἔργοις ἐπεδείκνυντο· οἱ μὲν τῇ κηδείᾳ τῶν θνῃσκόντων προσκαρτεροῦντες, οἱ δὲ τοὺς ὑπὸ λιμοῦ τετρυχωμένους συνάγοντες ἄρτους διένεμον, ὡς πάντας δοξάζειν τὸν Χριστιανῶν Θεόν."
+  },
+  "lat": {
+   "phrasings": [
+    "persecutoribus suis in peste subvenerunt Christiani",
+    "martyr custodi et carnificibus cenam dari iussit"
+   ],
+   "passage": "Diligite inimicos vestros. Cum lues saeviret, hortatus est episcopus ut non solum fratribus sed et persecutoribus officia pietatis impenderent. Martyr ad mortem ductus carnifici aureos dari praecepit, et pro iis a quibus patiebatur oravit."
+  }
+ },
+ "outsiders-3": {
+  "grc": {
+   "phrasings": [
+    "τρέφουσιν οἱ Γαλιλαῖοι καὶ τοὺς ἡμετέρους πτωχούς",
+    "Λουκιανὸς Περεγρῖνος Χριστιανοὶ σπουδὴ καὶ βοήθεια"
+   ],
+   "passage": "Αἰσχρὸν γὰρ εἰ τῶν μὲν Ἰουδαίων οὐδεὶς μεταιτεῖ, τρέφουσι δὲ οἱ δυσσεβεῖς Γαλιλαῖοι πρὸς τοῖς ἑαυτῶν καὶ τοὺς ἡμετέρους, οἱ δὲ ἡμέτεροι τῆς παρ' ἡμῶν ἐπικουρίας ἐνδεεῖς φαίνονται."
+  }
+ },
+ "outsiders-4": {
+  "lat": {
+   "phrasings": [
+    "studebant augendo patrimonio non in operibus misericordia",
+    "inter fratres discordia odium et contentio"
+   ],
+   "passage": "Studebant augendo patrimonio singuli; non in sacerdotibus religio devota, non in operibus misericordia, non in moribus disciplina. Fraudes ad decipienda corda simplicium, circumveniendis fratribus subdolae voluntates. Pauperes neglegebantur et divites fastu tumebant."
+  },
+  "grc": {
+   "phrasings": [
+    "ἀλλήλοις διεφθονούμεθα καὶ διελοιδορούμεθα πρὸ τοῦ διωγμοῦ",
+    "ἀδελφοὺς ἀποστρέφονται χήρας καὶ ὀρφανοὺς παρορῶσιν"
+   ],
+   "passage": "Ἐπεὶ δὲ ἐκ τῆς ἐπὶ πλέον ἐλευθερίας ἐπὶ χαυνότητα μετηλλάττομεν, ἄλλων ἄλλοις διαφθονουμένων καὶ διαλοιδορουμένων, καὶ μόνον οὐχὶ πολεμούντων ἑαυτοῖς λόγοις, ἄρχοντες ἄρχουσι προσρηγνύντες καὶ λαοὶ ἐπὶ λαοὺς στασιάζοντες."
+  }
+ },
+ "outsiders-5": {
+  "grc": {
+   "phrasings": [
+    "εὔχεσθε ὑπὲρ τῶν ἐχθρῶν καὶ μὴ ἀνταποδίδοτε",
+    "ἀποστερούμενοι μὴ δικάζεσθε ἀγαπᾶτε τοὺς μισοῦντας"
+   ],
+   "passage": "Πρὸς τὰς ὀργὰς αὐτῶν ὑμεῖς πραεῖς, πρὸς τὰς βλασφημίας ὑμεῖς τὰς προσευχάς. Τὸν ἀδικοῦντα μὴ ἀμύνου, τὸν καταγελῶντα εὐλόγει· ἐὰν πεινᾷ ὁ ἐχθρός σου, ψώμιζε αὐτόν."
+  },
+  "lat": {
+   "phrasings": [
+    "fraudem passus non reddas malum pro malo",
+    "patientia christiana iniuriam et irrisionem ferre"
+   ],
+   "passage": "Si quis tibi fraudem fecerit, relinque ultionem Domino. Christianus nullius est hostis; qui laeditur non relaedat, qui irridetur oret pro irridente. Amicos diligere omnium est, inimicos solorum Christianorum."
+  }
+ },
+ "slavery-1": {
+  "lat": {
+   "phrasings": [
+    "servos scribere venditionis tabulas recusavit",
+    "instrumentum venditionis ancillae conscribere coactus"
+   ],
+   "passage": "Cum dominus meus iuberet me, adulescentem notarium, scribere instrumentum venditionis ancillulae, contristatus sum in animo et dixi hoc peccatum esse; scripsi tamen necessitate, sed postea confessus sum me numquam amplius tale scripturum."
+  },
+  "spa": {
+   "phrasings": [
+    "escribano que hacía cartas de venta de esclavos",
+    "no quiso firmar la escritura de los indios esclavos"
+   ],
+   "passage": "Siendo forzado por razón de mi oficio a escrebir las cartas de venta de aquellos miserables, lo hacía con gran dolor de mi conciencia, y ponía en ellas que eran habidos contra justicia, y procuraba su libertad cuanto podía."
+  }
+ },
+ "slavery-2": {
+  "lat": {
+   "phrasings": [
+    "ex rapina et oppressione pauperum munera recusare",
+    "saccharum labore servorum comparatum non emere"
+   ],
+   "passage": "Non accipiebat oblationes eorum qui pauperes opprimebant aut servos male tractabant. Quidam monachus, audiens pretium ex iniustitia partum esse, noluit inde comedere, dicens: particeps fit rapinae qui fructum eius sumit."
+  },
+  "grc": {
+   "phrasings": [
+    "μὴ δέχεσθαι προσφορὰς ἀπὸ τῶν ἀδικούντων πένητας",
+    "οὐκ ἔφαγεν ἐκ τῶν ἐξ ἀδικίας"
+   ],
+   "passage": "Φυλάττου, ὦ ἐπίσκοπε, μὴ λαμβάνειν δῶρα παρὰ τῶν ἀδίκων καὶ τῶν τοὺς οἰκέτας κακῶς διατιθέντων ἢ χήρας θλιβόντων. Κρεῖσσον λιμῷ διαφθαρῆναι ἢ δέξασθαί τι παρὰ τῶν ἀσεβῶν."
+  },
+  "spa": {
+   "phrasings": [
+    "no quiso comer cosa ganada con sudor de indios",
+    "restituir la hacienda habida del trabajo de los indios"
+   ],
+   "passage": "Conoció el clérigo que no podía con buena conciencia gozar de lo adquirido con la sangre y sudores de los indios, y determinó dejarlos y no recibir más fruto de su trabajo, porque todo era injusto y tiránico."
+  }
+ },
+ "slavery-3": {
+  "spa": {
+   "phrasings": [
+    "tan injusto es el captiverio de los negros como indios",
+    "arrepentido del aviso que dio de traer negros"
+   ],
+   "passage": "Este aviso de que se diese licencia para traer esclavos negros dio primero el clérigo Casas, no advirtiendo la injusticia con que los portugueses los toman; y después se halló arrepiso, porque la misma razón es dellos que de los indios."
+  }
+ },
+ "slavery-4": {
+  "spa": {
+   "phrasings": [
+    "licencias de negros no se libertaron los indios",
+    "negros morían en los ingenios de azúcar"
+   ],
+   "passage": "Este remedio no aprovechó, porque los indios no fueron libertados, y las licencias vendiéronse a genoveses. Con los ingenios de azúcar creció la saca de negros de Guinea, y los que nunca morían ahora mueren cada día de los trabajos y pestilencias."
+  }
+ },
+ "slavery-5": {
+  "deu": {
+   "phrasings": [
+    "Missionare nicht Urheber des Negeraufstandes in Jamaica",
+    "Aufstand der Sklaven 1831 den Missionaren zur Last gelegt"
+   ],
+   "passage": "Die Pflanzer beschuldigten die Missionare, die Neger zum Aufruhr gereizt zu haben; mehrere Kapellen wurden niedergerissen und Brüder verhaftet. Die Untersuchung aber ergab ihre Unschuld, denn sie hatten die Sklaven stets zum Gehorsam und zur Geduld ermahnt."
+  },
+  "fra": {
+   "phrasings": [
+    "les missionnaires accusés d'avoir excité la révolte",
+    "insurrection des esclaves de la Jamaïque en 1831"
+   ],
+   "passage": "Les colons accusèrent les missionnaires baptistes et wesleyens d'avoir soulevé les nègres. Les enquêtes ne prouvèrent rien contre eux ; les esclaves s'étaient persuadés que le roi leur avait accordé la liberté et que leurs maîtres la retenaient."
+  }
+ },
+ "slavery-6": {
+  "deu": {
+   "phrasings": [
+    "Samuel Sharpe vor seiner Hinrichtung erklärte",
+    "lieber am Galgen sterben als in Sklaverei leben"
+   ],
+   "passage": "Sharpe sagte im Gefängnis, er habe aus der Bibel geschlossen, der Mensch habe kein Recht, den andern als Sklaven zu halten. Er wolle lieber dort am Galgen sterben als in der Knechtschaft leben; nur den Verlust so vieler Leben beklage er."
+  },
+  "fra": {
+   "phrasings": [
+    "paroles de Samuel Sharpe avant son supplice",
+    "j'aime mieux mourir sur ce gibet qu'être esclave"
+   ],
+   "passage": "Avant d'être pendu, Sharpe déclara qu'il n'avait voulu qu'un refus paisible de travailler, qu'il regrettait le sang versé, mais qu'il préférait mourir sur ce gibet plutôt que de vivre dans l'esclavage ; les missionnaires n'y étaient pour rien."
+  }
+ },
+ "slavery-7": {
+  "spa": {
+   "phrasings": [
+    "esclavitud lícita según la sagrada Escritura hijos de Cam",
+    "siervos obedeced a vuestros amos esclavos negros"
+   ],
+   "passage": "No es contra la ley divina tener esclavos, pues Abraham los tuvo y el Apóstol manda que los siervos obedezcan a sus señores. Los negros, descendientes de Cam, salen por el cautiverio de su gentilidad y alcanzan el bautismo."
+  },
+  "fra": {
+   "phrasings": [
+    "l'esclavage autorisé par l'Écriture sainte malédiction de Cham",
+    "esclaves soyez soumis à vos maîtres colons"
+   ],
+   "passage": "La religion ne condamne point l'esclavage ; Abraham avait des serviteurs achetés à prix d'argent, la loi de Moïse le permet et saint Paul renvoie Onésime à son maître. C'est un bienfait d'amener ces peuples à la connaissance du vrai Dieu."
+  },
+  "lat": {
+   "phrasings": [
+    "servitus iure divino licita maledictio Cham",
+    "Abraham servos habuit Paulus servos oboedire iubet"
+   ],
+   "passage": "Servitutem non esse iuri divino contrariam probatur: Noe filium Cham servituti addixit; lex Moysis servos ex gentibus possidere permittit; Apostolus servos dominis subditos esse iubet. Licet ergo mancipia iusto titulo emere et retinere."
+  }
+ },
+ "dryprayer-1": {
+  "spa": {
+   "phrasings": [
+    "deseaba que se acabase la hora de oración",
+    "escuchar cuando daba el reloj en la oración"
+   ],
+   "passage": "Muy muchas veces, algunos años, tenía más cuenta con desear se acabase la hora que tenía por mí de estar, y escuchar cuando daba el reloj, que no en otras cosas buenas; y no sé qué penitencia grave no acometiera de mejor gana."
+  },
+  "fra": {
+   "phrasings": [
+    "sécheresse et ennui dans l'oraison",
+    "je m'endors pendant mon oraison et mon action de grâces"
+   ],
+   "passage": "Mon oraison n'est que sécheresse et sommeil. Je ne puis rien tirer de moi-même, le temps me dure, et je reste là sans goût ni pensée, n'ayant que la volonté de demeurer devant Dieu."
+  }
+ },
+ "dryprayer-2": {
+  "spa": {
+   "phrasings": [
+    "desear se acabase la hora y escuchar el reloj",
+    "reloj de arena en la oración Teresa"
+   ],
+   "passage": "Y es cierto que algunos años tenía más cuenta con desear se acabase la hora que tenía por mí de estar, y escuchar cuando daba el reloj, que no en otras cosas buenas que se me ofrecían en la oración."
+  }
+ },
+ "dryprayer-3": {
+  "spa": {
+   "phrasings": [
+    "la indisposición del cuerpo estorba la oración",
+    "enfermedad y flaqueza no fuercen al alma"
+   ],
+   "passage": "Muchas veces viene esto de indisposición corporal, que somos tan miserables que participa esta encarceladita del alma de las miserias del cuerpo. No se ahogue a la pobre; sirva entonces al cuerpo por amor de Dios, con obras de caridad o lección."
+  }
+ },
+ "dryprayer-4": {
+  "spa": {
+   "phrasings": [
+    "sequedades en la oración por culpa o prueba",
+    "no siempre la sequedad es por nuestra culpa"
+   ],
+   "passage": "Las sequedades pueden nacer de tres causas: de pecados e imperfecciones, de melancolía o indisposición corporal, o de que Dios purga el alma y la quiere llevar a contemplación. No se aflijan, pues no está la perfección en los gustos."
+  },
+  "lat": {
+   "phrasings": [
+    "unde mentis sterilitas in oratione tribus causis",
+    "compunctio subtrahitur non semper ex culpa"
+   ],
+   "passage": "Triplex ratio est sterilitatis mentis: aut enim ex neglegentia nostra, aut ex impugnatione diaboli, aut ex dispensatione Domini et probatione descendit. Gratia subtrahitur interdum ne superbiat anima, interdum ut ardentius quaerat."
+  },
+  "fra": {
+   "phrasings": [
+    "aridité dans la prière est-ce notre faute",
+    "sécheresses épreuve de Dieu ou infidélité"
+   ],
+   "passage": "Les sécheresses viennent quelquefois de nos infidélités, mais souvent Dieu les envoie pour purifier l'âme et la détacher des consolations sensibles. La prière n'en est pas moins agréable quand la volonté demeure fidèle sans rien sentir."
+  }
+ },
+ "dryprayer-5": {
+  "spa": {
+   "phrasings": [
+    "muchos años pasé con grandes sequedades en la oracion",
+    "no podia discurrir con el entendimiento ni orar sin libro"
+   ],
+   "passage": "Diez y ocho años pasé este trabajo y grandes sequedades, por no poder discurrir. Muchas veces tenia mas cuenta con desear se acabase la hora que tenia por mí de estar, y escuchar cuando daba el relox, que no en otras cosas buenas. No osaba tener oracion sin un libro."
+  }
+ },
+ "dryprayer-6": {
+  "deu": {
+   "phrasings": [
+    "wenn du dich kalt und unlustig zum Beten fühlest",
+    "man soll beten, ob man gleich keine Andacht fühlet"
+   ],
+   "passage": "Wenn ich fühle, dass ich kalt und unlustig zu beten bin worden, so nehme ich mein Psälterlein und laufe in die Kammer. Darum sollst du nicht warten, bis du würdig seist, sondern auf Gottes Gebot und Verheissung beten, ob dein Herz gleich hart und trocken ist."
+  },
+  "lat": {
+   "phrasings": [
+    "etiam si frigidus sis, orandum propter mandatum Dei",
+    "oratio non pendet ex dignitate aut sensu nostro"
+   ],
+   "passage": "Etsi cor sentiat se frigidum et indignum, tamen orandum est, quia Deus praecepit et promisit se exauditurum. Non nitatur oratio nostro fervore aut dignitate, sed verbo Dei. Spiritus enim interpellat pro nobis gemitibus inenarrabilibus, etiam cum nihil sentimus."
+  }
+ },
+ "mission-1": {
+  "fra": {
+   "phrasings": [
+    "le Sauvage me ferma la bouche par sa response",
+    "je ne sceus que repliquer à ses raisons"
+   ],
+   "passage": "Il me repartit que nous autres parlions de choses que nous n'avions jamais veuës, et que si nostre pays estoit si bon, nous n'avions que faire de venir au leur. Tous se mirent à rire, et je confesse que je demeuray court, ne sçachant que luy respondre."
+  },
+  "spa": {
+   "phrasings": [
+    "respondieron los indios y no supimos que replicar",
+    "arguyeron contra los religiosos con muy buenas razones"
+   ],
+   "passage": "Y el cacique respondió que si los cristianos iban al cielo, no queria él ir allá, sino al infierno, por no estar donde ellos estuviesen. Los principales dijeron otras razones tan vivas contra lo que les predicábamos, que los padres quedaron confusos y no supieron qué responder."
+  },
+  "lat": {
+   "phrasings": [
+    "barbari respondentes nos ratione convicerunt",
+    "non habuimus quid illis responderemus"
+   ],
+   "passage": "Tunc senior quidam surgens ait: Si Deus vester bonus est et omnipotens, cur tam sero misit vos ad nos? Et cur patitur malos? Quibus verbis tanta fuit acclamatio populi, ut fratres nostri conticescerent nec haberent in promptu quod responderent."
+  }
+ },
+ "mission-2": {
+  "fra": {
+   "phrasings": [
+    "ils ne peuvent croire que nous venions sans interest",
+    "on nous soupçonne de chercher quelque profit en les soignant"
+   ],
+   "passage": "Ils ne sçauroient se persuader qu'on traverse tant de mers pour leur seul bien. Quand nous visitons les malades et donnons des remedes, ils demandent ce que nous pretendons, et disent que nous voulons leurs terres, ou que nos medecines les font mourir."
+  },
+  "lzh": {
+   "phrasings": [
+    "西士施藥濟人必有所圖",
+    "遠來傳教不求利其意何在"
+   ],
+   "passage": "或問曰：西士航海九萬里而來，施醫贈藥，不取分文，天下豈有無所利而為人者乎？必有所圖也。答曰：吾輩非求財利爵位，惟欲人認識天主，愛人如己，以報主恩耳。"
+  },
+  "spa": {
+   "phrasings": [
+    "no creen que venimos sin buscar su oro",
+    "pensaban que los curábamos por algun interés"
+   ],
+   "passage": "Maravillábanse los naturales de que curásemos sus enfermos sin pedirles cosa alguna, y sospechaban que debajo desto habia engaño, que veniamos por sus haciendas como los otros españoles, hasta que vieron que no recibiamos oro ni plata ni otra paga."
+  }
+ },
+ "mission-3": {
+  "lat": {
+   "phrasings": [
+    "primus pontificum Coifi respondit regi Aeduino",
+    "nihil omnino virtutis habet religio quam hactenus tenuimus"
+   ],
+   "passage": "Cui primus pontificum ipsius Coifi continuo respondit: Tu vide, rex, quale sit hoc quod nobis modo praedicatur; ego autem tibi verissime, quod certum didici, profiteor, quia nihil omnino virtutis habet, nihil utilitatis religio illa quam hucusque tenuimus."
+  }
+ },
+ "mission-4": {
+  "lat": {
+   "phrasings": [
+    "libentius audiebant gentis suae hominem in propria lingua",
+    "indigenam praedicantem avidius audiunt quam peregrinum"
+   ],
+   "passage": "Multo libentius populus audiebat virum ex sua gente ortum, qui patria lingua sacras litteras legebat, quam advenas per interpretem loquentes. Dicebant enim: Hic noster est, novit mores nostros, nec decipiet nos; et verba eius facilius in cordibus suscipiebant."
+  },
+  "fra": {
+   "phrasings": [
+    "ils écoutent bien mieux un homme de leur nation",
+    "surpris d'entendre un des leurs lire l'Évangile"
+   ],
+   "passage": "Quand c'est un homme de leur pays qui leur lit la parole de Dieu en leur langue, ils prêtent une tout autre attention. Ils disent que la religion n'est donc pas seulement l'affaire des blancs, puisque l'un des leurs l'a comprise et la croit."
+  }
+ },
+ "mission-5": {
+  "deu": {
+   "phrasings": [
+    "der Sklavenhändler antwortete dem Prediger auf dem Markte",
+    "Niger Expedition 1841 Predigt gegen den Sklavenhandel"
+   ],
+   "passage": "Als der Missionar auf dem Sklavenmarkte gegen den Menschenhandel predigte, erwiderte der Händler, die Weissen selbst hätten sie diesen Handel gelehrt und die Sklaven gekauft; wenn sie nicht mehr kaufen wollten, so möchten sie andere Waare bringen, davon man leben könne."
+  },
+  "ara": {
+   "phrasings": [
+    "تاجر الرقيق يقول إن بيع العبيد حلال",
+    "جواب النخاس للقسيس في السوق"
+   ],
+   "passage": "فقال التاجر للقسيس إن الله قد أحل لنا ملك اليمين، وإن آباءنا كانوا يبيعون ويشترون الرقيق، والنصارى أنفسهم كانوا يشترونهم منا، فإن أردتم أن نترك هذه التجارة فأتونا بتجارة غيرها نعيش منها."
+  }
+ },
+ "mission-6": {
+  "fra": {
+   "phrasings": [
+    "les ames s'en vont fort loin vers le Soleil couchant",
+    "ils se fascherent et dirent que je n'avois point d'esprit"
+   ],
+   "passage": "Je leur demanday où alloient les ames après la mort; ils me dirent qu'elles alloient bien loin, en un grand village où le Soleil se couche, marchant à pied, mangeant de l'escorce et du bois pourry. Comme je me mocquois, ils se mirent en cholere."
+  }
+ },
+ "mission-7": {
+  "deu": {
+   "phrasings": [
+    "Samuel Crowther findet seine Mutter wieder nach Jahren",
+    "der Sohn erkannte die Mutter, sie konnte nicht reden"
+   ],
+   "passage": "Als sie mich sah, zitterte sie und konnte ihren eigenen Augen nicht trauen. Wir fassten einander bei den Händen und sahen uns mit grossem Erstaunen an, während die Thränen über ihre Wangen rollten. Wir konnten nicht viel sprechen, sondern sassen lange still beisammen."
+  },
+  "fra": {
+   "phrasings": [
+    "Crowther retrouve sa mère après vingt-cinq ans",
+    "elle tremblait en reconnaissant son fils vendu esclave"
+   ],
+   "passage": "Lorsqu'elle me vit, elle se mit à trembler; elle n'osait en croire ses yeux. Nous nous prîmes les mains, nous regardant l'un l'autre avec étonnement, tandis que de grosses larmes coulaient sur ses joues. Elle ne pouvait parler."
+  }
+ },
+ "illness-1": {
+  "grc": {
+   "phrasings": [
+    "ἰατρικὴν τέχνην παρὰ θεοῦ δεδόσθαι ἡμῖν",
+    "οὔτε φεύγειν πάντη οὔτε πᾶσαν ἐλπίδα ἐν ἰατροῖς"
+   ],
+   "passage": "Ἑκάστη τῶν τεχνῶν παρὰ Θεοῦ ἡμῖν ἐπὶ τὸ τῆς φύσεως ἀσθενὲς κεχάρισται, καὶ ἡ ἰατρική. Οὔτε οὖν φευκτέον πάντη τὴν τέχνην, οὔτε ἐπ' αὐτῇ τὰς ἐλπίδας πάσας τίθεσθαι προσήκει, ἀλλὰ τῷ Θεῷ τὴν ἔκβασιν ἐπιτρέπειν."
+  },
+  "lat": {
+   "phrasings": [
+    "medicina a Deo creata non est spernenda",
+    "Altissimus creavit de terra medicamenta"
+   ],
+   "passage": "Non est peccatum medicum quaerere, quia Altissimus creavit de terra medicamenta, et vir prudens non abhorrebit illa. Qui autem remedia contemnit, Deum tentat. Orandum tamen est, ut Deus medicinae effectum praestet, a quo omnis sanitas procedit."
+  }
+ },
+ "illness-2": {
+  "lat": {
+   "phrasings": [
+    "an liceat variolas inoculare sanis hominibus",
+    "de insitione variolarum quaestio moralis, an peccatum sit"
+   ],
+   "passage": "Quaeritur an licitum sit homini sano morbum inserere, ut graviorem evadat. Videtur non licere, quia nemo debet se periculo exponere nec providentiam Dei praevenire. Sed contra: si periculum insitionis longe minus est quam morbi naturalis, prudentia id suadet."
+  },
+  "fra": {
+   "phrasings": [
+    "s'il est permis en conscience d'inoculer la petite vérole",
+    "l'inoculation est-elle contraire à la providence divine"
+   ],
+   "passage": "Les théologiens demandent s'il est permis de donner une maladie à un homme sain, au hasard de le tuer, pour le préserver d'un mal incertain. Est-ce tenter Dieu, ou user sagement des moyens que sa providence nous met entre les mains?"
+  },
+  "deu": {
+   "phrasings": [
+    "ob man mit gutem Gewissen die Blattern einpfropfen dürfe",
+    "Einimpfung der Pocken Versuchung Gottes Gewissensfrage"
+   ],
+   "passage": "Es ist die Frage, ob ein Christ ohne Verletzung seines Gewissens sich oder seinen Kindern die Blattern einimpfen lassen könne. Einige halten es für einen Eingriff in die göttliche Vorsehung, andere für ein erlaubtes Mittel, das Leben zu erhalten, welches Gott uns befohlen hat."
+  }
+ },
+ "illness-3": {
+  "spa": {
+   "phrasings": [
+    "vino una pestilencia de viruelas que mató los indios",
+    "quiso Dios dar viruelas para librarlos de tantos trabajos"
+   ],
+   "passage": "En el año de mil y quinientos y diez y ocho vino una plaga terrible de viruelas en los indios, que casi ninguno quedó. Díjose que de Castilla las habian traido. Fué sentencia del cielo, para librar á los miserables de tantos tormentos y castigar á los españoles."
+  }
+ },
+ "illness-4": {
+  "fra": {
+   "phrasings": [
+    "la maladie leur fait quitter la foy et le baptesme",
+    "ils disent que la priere les fait mourir"
+   ],
+   "passage": "La contagion s'estant jettée parmy eux, plusieurs de ceux qui avoient receu le baptesme y renoncerent, disant que depuis qu'ils prioient la mort les emportoit plus que les autres, et qu'il falloit retourner à leurs anciennes coustumes et à leurs jongleurs."
+  },
+  "lat": {
+   "phrasings": [
+    "pestilentia ingruente a fide recedentes ad idola reversi",
+    "relictis fidei sacramentis ad erratica idolatriae medicamina"
+   ],
+   "passage": "Quo tempore mortalitatis, relictis fidei sacramentis quibus erant imbuti, multi ad erratica idololatriae medicamina concurrebant, quasi missam a Deo plagam per incantationes vel fylacteria cohibere valerent. Sighere quoque cum suis ad apostasiam conversus est."
+  }
+ },
+ "illness-5": {
+  "lat": {
+   "phrasings": [
+    "petivit a Deo infirmitatem corporalem ad purgationem",
+    "oravit ut gravi morbo visitaretur a Domino"
+   ],
+   "passage": "Devota femina instanter a Domino postulabat ut ante mortem gravi infirmitate corporis visitaretur, quatenus purgata per dolorem purius Deo viveret. Cuius petitionem Dominus exaudivit, et in tantum languorem decidit ut ab omnibus moritura crederetur et sacramenta reciperet."
+  }
+ },
+ "illness-6": {
+  "lat": {
+   "phrasings": [
+    "tempore pestilentiae sacerdotes confessiones audire timebant",
+    "mortalitas magna anno domini MCCCXLVIII processiones factae"
+   ],
+   "passage": "Anno Domini millesimo trecentesimo quadragesimo octavo fuit mortalitas tanta ut pater filium non visitaret. Sacerdotes timidi recedebant, religiosi autem infirmos confitentes audiebant et plerique moriebantur. Populus processiones faciebat, flagellantes nudi per civitates ibant, et multi testamenta condebant."
+  },
+  "fra": {
+   "phrasings": [
+    "en l'an mil trois cent quarante neuf la mortalité",
+    "les prestres n'osoient visiter les malades de l'épidémie"
+   ],
+   "passage": "En ce temps fut si grant mortalité de boce que l'en ne povoit ensevelir les mors. Les curés s'en fuyoient de paour, et les religieux plus hardis administroient les sacremens. Les saintes sereurs de l'Ostel Dieu servoient les malades sans craindre la mort."
+  }
+ },
+ "captives-1": {
+  "lat": {
+   "phrasings": [
+    "pecuniam collectam misimus ad redimendos fratres captivos",
+    "vasa ecclesiae confringere pro redemptione captivorum"
+   ],
+   "passage": "Cum maximo animi gemitu legimus litteras vestras de fratrum et sororum captivitate. Misimus autem sestertium centum milia nummorum, collatione cleri et plebis collecta, ut redimantur. Optamus nihil tale in posterum fieri; si acciderit, nuntiate nobis incunctanter."
+  },
+  "grc": {
+   "phrasings": [
+    "χρήματα ἀποστεῖλαι εἰς λύτρωσιν τῶν αἰχμαλώτων ἀδελφῶν",
+    "ἐκκλησία ἐρρύσατο αἰχμαλώτους ἀπὸ τῶν βαρβάρων"
+   ],
+   "passage": "Ἐπυθόμεθα τὴν αἰχμαλωσίαν τῶν ἀδελφῶν ὑπὸ τῶν βαρβάρων, καὶ συναγαγόντες κατὰ δύναμιν ἀπεστείλαμεν χρήματα διὰ τῶν διακόνων εἰς λύτρον αὐτῶν. Καὶ γὰρ τὰ μέλη πάσχοντα συμπάσχειν ὀφείλομεν καὶ τοὺς δεδεμένους ῥύεσθαι."
+  }
+ },
+ "women-2": {
+  "grc": {
+   "phrasings": [
+    "γυνὴ προσεποιεῖτο εὐχαριστεῖν καὶ βαπτίζειν πολλούς",
+    "γυναῖκες προσφέρουσιν καὶ βαπτίζουσι παρ' αὐτοῖς"
+   ],
+   "passage": "Γυνή τις ἐξαίφνης ἀνέστη, προφῆτιν ἑαυτὴν λέγουσα, καὶ ἐτόλμα ἄρτον ἁγιάζειν καὶ εὐχαριστίαν ποιεῖν προσποιεῖσθαι, καὶ ἐβάπτιζε πολλούς, τὰ νενομισμένα τῆς ἐπερωτήσεως ῥήματα παραλαμβάνουσα, ὡς μηδὲν δοκεῖν παραλλάττειν τοῦ ἐκκλησιαστικοῦ κανόνος."
+  },
+  "lat": {
+   "phrasings": [
+    "mulier ausa est baptizare et eucharistiam facere",
+    "feminas sacris altaribus ministrare audivimus"
+   ],
+   "passage": "Emersit mulier quaedam quae se propheten praeferret; quae ausa est invocatione non contemptibili sanctificare panem et eucharistiam facere simularet, et baptizaret multos. Item audivimus ad tantum venisse contemptum ut feminae sacris altaribus ministrare firmentur."
+  }
+ },
+ "otherfaith-3": {
+  "lzh": {
+   "phrasings": [
+    "天主何不早降生傳教於中國",
+    "我祖宗未聞天主教豈皆下地獄乎"
+   ],
+   "passage": "中士曰：天主既愛人，何不早使聖教至中國？吾祖宗未嘗聞之，將奈何？西士曰：天主賦人良知，能守性教者，主必不棄。漢明帝聞西方有聖人，遣使往求，誤得佛經以歸。"
+  },
+  "lat": {
+   "phrasings": [
+    "cur tam sero lex Dei ad Sinas pervenit",
+    "quaerunt de maioribus suis an damnati sint"
+   ],
+   "passage": "Illud saepe obiiciunt: si haec lex vera est et ad salutem necessaria, cur Deus tot saeculis Sinas eius ignaros reliquit? Et maiores nostri, num omnes in inferno sunt? Respondemus eos qui legem naturae servassent, divina ope salvari potuisse."
+  },
+  "spa": {
+   "phrasings": [
+    "por qué Dios tardó tanto en enviar predicadores á China",
+    "preguntan los chinos si sus antepasados están en el infierno"
+   ],
+   "passage": "Preguntábannos los chinos que si esta ley era tan necesaria, cómo Dios no la habia enviado antes á su reino, y si sus padres y abuelos estaban en el infierno. Y como les respondíamos que los que no adoraron al verdadero Dios se condenaron, lloraban amargamente."
+  }
+ },
+ "otherfaith-4": {
+  "lzh": {
+   "phrasings": [
+    "聖曆年釋子用壯騰口於東周",
+    "先天末下士大笑訕謗於西鎬"
+   ],
+   "passage": "聖曆年，釋子用壯，騰口於東周。先天末，下士大笑，訕謗於西鎬。有若僧首羅含，大德及烈，並金方貴緒，物外高僧，共振玄綱，俱維絕紐。玄宗至道皇帝令寧國等五王親臨福宇，建立壇場。"
+  }
+ },
+ "otherfaith-5": {
+  "ara": {
+   "phrasings": [
+    "المسلمون مع الافرنج في عافية والفتنة بين العسكرين",
+    "رعايا المسلمين تحت حكم الافرنج يؤدون الضريبة"
+   ],
+   "passage": "واختلاف القوافل من مصر الى دمشق على بلاد الافرنج غير منقطع. وأهل الحرب مشتغلون بحربهم والناس في عافية. وسكان الضياع كلهم مسلمون، وهم مع الافرنج على حالة ترفيه، يؤدون لهم نصف الغلة ولا يعترضونهم في غير ذلك."
+  }
+ },
+ "otherfaith-6": {
+  "lzh": {
+   "phrasings": [
+    "景教碑稱僧稱寺非佛氏也",
+    "或疑景教即佛教辨之"
+   ],
+   "passage": "或曰：碑稱僧、稱寺，得非釋氏之流乎？曰：非也。初入中國，言語未通，借彼名號以自表。觀其言三一妙身、判十字以定四方，室女誕聖，皆天主之教，與佛氏空寂之說迥異。"
+  },
+  "lat": {
+   "phrasings": [
+    "monumentum Sinicum bonzios esse falso putarunt",
+    "nomine Sem sacerdotes Christiani appellati in lapide"
+   ],
+   "passage": "Nec moveat quemquam quod sacerdotes in lapide vocantur Sem et ecclesiae Su, quae nomina bonziorum sunt. Cum enim Sinica lingua propriis vocabulis careret, primi praecones usitata adhibuerunt. Crux autem insculpta et doctrina de Trinitate Christianum esse monumentum evidenter demonstrant."
+  }
+ },
+ "inquisition-1": {
+  "lat": {
+   "phrasings": [
+    "interrogatus si credit, respondit: credo si Deus vult",
+    "haereticus callide respondet inquisitori ne capiatur"
+   ],
+   "passage": "Interrogatus si credit corpus Christi esse in altari, respondet: Et vos, domine, nonne hoc creditis? Dicit inquisitor: Ego plene credo. Respondet: Et ego similiter credo. Interrogatus si iurare velit, dicit: Libenter, si debeo; sed nolo iurare de consuetudine."
+  },
+  "spa": {
+   "phrasings": [
+    "preguntado si sabe la causa por que está preso",
+    "dixo que no se acuerda haber dicho tal cosa"
+   ],
+   "passage": "Fué preguntado si sabe ó presume la causa por que ha sido preso. Dixo que no la sabe. Fué amonestado que diga verdad y descargue su conciencia. Dixo que no tiene más que decir, y que si alguna palabra dixo, no fué con mala intencion."
+  }
+ },
+ "inquisition-2": {
+  "lat": {
+   "phrasings": [
+    "carnes non comedunt quia ex coitu generantur",
+    "credunt animas transire de corpore in corpus animalium"
+   ],
+   "passage": "Dicunt quod comedere carnes, ova vel caseum est peccatum mortale, quia ex coitu nascuntur et a diabolo creata sunt; pisces autem comedunt, quia ex aqua generantur. Nec animal occidunt nec avem, credentes in eis spiritus lapsos de corpore in corpus migrare."
+  }
+ },
+ "inquisition-3": {
+  "lat": {
+   "phrasings": [
+    "dicunt nullo casu licere iurare",
+    "maluit comburi quam iurare, quia Dominus prohibuit"
+   ],
+   "passage": "Dicunt omne iuramentum esse illicitum et peccatum mortale, quia Dominus dixit: Nolite iurare omnino. Interrogatus et requisitus ut iuraret super sancta Dei evangelia, respondit se nolle iurare pro aliquo in mundo, etiam si deberet comburi; et in hoc pertinaciter perseveravit."
+  }
+ },
+ "inquisition-4": {
+  "lat": {
+   "phrasings": [
+    "ossa et cineres combustorum collegerunt tamquam reliquias",
+    "combustos pro sanctis martyribus venerantur et nomina scribunt"
+   ],
+   "passage": "Confessus est quod de ossibus combustorum noctu collegit et apud se pro reliquiis servabat; item quod eos sanctos et gloriosos martyres reputat, et habebant kalendarium in quo nomina eorum cum die passionis scripta erant, et legebant inter se eorum passiones."
+  }
+ },
+ "inquisition-5": {
+  "lat": {
+   "phrasings": [
+    "haeretici cognoscuntur per mores et verba",
+    "signa exteriora quibus beguini et valdenses dignosci possunt"
+   ],
+   "passage": "Haeretici cognoscuntur per mores et verba. Sunt enim in moribus compositi et modesti, superbiam in vestibus non habent, iuramenta et mendacia vitant. Beguini vero in salutando dicunt: Benedictus sit Iesus Christus; et in mensa flexis genibus certo modo orant."
+  }
+ },
+ "kings-1": {
+  "rus": {
+   "phrasings": [
+    "отъ соборнаго правленія не опасатися отечеству мятежей",
+    "простый народъ не вѣдаетъ, како разнствуетъ власть духовная отъ самодержавной"
+   ],
+   "passage": "Велико и сіе, что отъ соборнаго правленія не опасатися отечеству мятежей и смущенія, яковые происходятъ отъ единаго собственнаго правителя духовнаго. Ибо простый народъ, высокою честію пастыря удивляемый, помышляетъ, что то вторый государь, самодержцу равносильный или и большій."
+  }
+ },
+ "kings-5": {
+  "rus": {
+   "phrasings": [
+    "священнику объявить о злодѣйственномъ умыслѣ, открытомъ на исповѣди",
+    "ежели кто при исповѣди объявитъ намѣреніе на государя"
+   ],
+   "passage": "Ежели кто при исповѣди объявитъ духовному отцу своему нѣкое не сдѣланное, но еще къ дѣлу намѣренное отъ него воровство, наипаче же измѣну или бунтъ на Государя, и въ томъ не раскается, то духовникъ долженъ тотчасъ объявить, гдѣ надлежитъ."
+  }
+ },
+ "everyday-1": {
+  "ara": {
+   "phrasings": [
+    "زفاف عروس من الافرنج بمدينة صور",
+    "العروس تخرج في أبهى زي والناس ينظرون"
+   ],
+   "passage": "ومن مشاهد زخارف الدنيا المحدث بها زفاف عروس شاهدناه بصور عند مينائها، وقد احتفل لذلك جميع النصارى رجالا ونساء، والعروس في أبهى زي وأفخر لباس، تسحب أذيال الحرير المذهب، يمسكها رجلان من ذوي أرحامها، نعوذ بالله من الفتنة."
+  }
+ },
+ "holymen-6": {
+  "lat": {
+   "phrasings": [
+    "Gherardinus Segalellus de Parma ordinis Apostolorum inventor",
+    "illiteratus et idiota, combustus tamquam haereticus"
+   ],
+   "passage": "Erat quidam iuvenis Parmae natus, vilis progeniei, illitteratus et laicus, idiota et stultus, nomine Gherardinus Segalellus, qui postquam a fratribus Minoribus repulsus est, barbam et capillos nutrivit, mantellum album sumpsit et per civitatem clamabat: Penitentiagite."
+  }
+ },
+ "fear-3": {
+  "spa": {
+   "phrasings": [
+    "mas me movia temor servil que amor á tomar estado",
+    "me determiné á forzarme para ser monja"
+   ],
+   "passage": "En esta batalla estuve tres meses, forzándome á mí misma con esta razon: que los trabajos de ser monja no podian ser mayores que el purgatorio, y que yo habia bien merecido el infierno. Y en este movimiento de tomar estado, mas me parece me movia un temor servil que amor."
+  }
+ },
+ "compare-1": {
+  "lat": {
+   "phrasings": [
+    "lapsis ignoscendum quos tormentorum violentia vicit",
+    "sacrificaverunt idolis, quomodo ad paenitentiam recipiendi sint"
+   ],
+   "passage": "Non omnes pari condicione iudicandi sunt. Alius sponte ad Capitolium cucurrit, alius post longa tormenta victus carne, non animo, cecidit. Huic compatiendum est et paenitentia medendum, nec spes pacis neganda, ne desperatione ad saeculum revertatur."
+  },
+  "grc": {
+   "phrasings": [
+    "περὶ τῶν ἐν τῷ διωγμῷ παραπεσόντων καὶ μετανοούντων",
+    "διὰ βασάνους ἐνδεδωκότες συγγνώμης ἄξιοι"
+   ],
+   "passage": "Τοῖς διὰ βασάνους ἀφορήτους καὶ δεσμωτήριον παραπεσοῦσιν, οὐ προθέσει ἀλλ' ἀσθενείᾳ τῆς σαρκός, συγγινώσκειν χρή· μετανοοῦντας δὲ δεκτέον μετὰ χρόνον ὡρισμένον, ἐπεὶ καὶ τὰ στίγματα τοῦ Χριστοῦ ἐν τῷ σώματι φέρουσιν."
+  },
+  "lzh": {
+   "phrasings": [
+    "教難中背教者悔罪復歸",
+    "畏刑背教神父赦之否"
+   ],
+   "passage": "是時官府嚴禁，拘執教友，逼令踐踏聖像。有畏刑而從者，非心背主也，後皆痛悔流淚，求神父告解。神父憐其軟弱，命行補贖，仍許復領聖事。"
+  }
+ },
+ "compare-2": {
+  "grc": {
+   "phrasings": [
+    "ἐλεημοσύνη λύτρον ἁμαρτιῶν καὶ δάνειον πρὸς θεόν",
+    "τοῦ πεινῶντός ἐστιν ὁ ἄρτος ὃν κατέχεις"
+   ],
+   "passage": "Δὸς τῷ πένητι, ἵνα δανείσῃς τῷ Θεῷ καὶ λύσῃς τὰς ἁμαρτίας σου. Τοῦ πεινῶντός ἐστιν ὁ ἄρτος ὃν σὺ κατέχεις· κοινὰ γὰρ ὁ Δεσπότης πάντα ἔδωκεν, καὶ ἐν τῷ πτωχῷ αὐτὸν τὸν Χριστὸν τρέφεις."
+  },
+  "lat": {
+   "phrasings": [
+    "sicut aqua extinguit ignem, eleemosyna extinguit peccatum",
+    "res alienas possidet qui superflua possidet"
+   ],
+   "passage": "Date pauperibus, quia Christus in paupere esurit. Superflua divitum necessaria sunt pauperum; res alienae possidentur cum superflua possidentur. Eleemosyna a morte liberat et peccata redimit, et thesaurum in caelo recondit, ubi fur non appropiat."
+  }
+ },
+ "compare-3": {
+  "lat": {
+   "phrasings": [
+    "plures habes filios, plus eleemosynae faciendum est",
+    "excusatio filiorum non valet ad negandam eleemosynam"
+   ],
+   "passage": "Sed dicis multos tibi esse in domo liberos. Hoc ipso largius operari debes, quia pro pluribus Dominus exorandus est. Christum inter filios tuos computa, et patrimonium Deo commenda, qui melior est tutor quam tu; noli saeculo magis quam Deo eos credere."
+  },
+  "grc": {
+   "phrasings": [
+    "μὴ πρόφασιν τοὺς παῖδας ποιοῦ τῆς ἀμεταδοσίας",
+    "παιδία ἔχω, φησί, καὶ βούλομαι αὐτοῖς καταλιπεῖν"
+   ],
+   "passage": "Ἀλλὰ παῖδας ἔχω, φησίν. Καλὴ πρόφασις τῆς πλεονεξίας. Ὅτε ηὔχου τεκεῖν, μὴ προσέθηκας· δός μοι τέκνα, ἵνα παρακούσω τῶν ἐντολῶν; Κατάλιπε αὐτοῖς τὸν Θεὸν ὀφειλέτην, καὶ ἕνα παῖδα πλέον λόγισαι τὸν Χριστόν."
+  }
+ }
+}

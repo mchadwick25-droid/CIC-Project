@@ -29,7 +29,7 @@ a = ap.parse_args()
 runs = json.loads((a.work / "runs.json").read_text())[a.route]
 lib = Library(a.work / "lib.db")
 home = a.work / a.home
-qs = [q for q in questions() if not a.split or q["split"] == a.split]
+qs = [q for q in questions() if q["id"] in runs and (not a.split or q["split"] == a.split)]
 
 
 def shown(qid):

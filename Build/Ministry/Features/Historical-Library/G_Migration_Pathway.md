@@ -23,7 +23,7 @@ Copy, never cut over. The new Library is built beside the old one from the same 
 
 ## Do before any migration
 
-1. **Give evidence an address that survives.** Records cite line numbers today. The exporter already converts record citations to passage addresses for the editions it packs. Run the same conversion for all records, and keep the quoted words with each address. This is the blocking item.
+1. **Give evidence an address that survives.** Records cite line numbers today. **A first conversion is done for all 2,644 records** (`inventory/record_addresses.csv`); no record was changed. See below for what it covers. What remains is to check the addresses that carry no quotation, then decide where they live. This is still the blocking item.
 2. **Make a second copy of the originals outside GitHub.** It costs cents a month and needs an account Mark approves.
 3. **Mark the 48 files that list a script they barely contain.** Otherwise a search there returns nothing and looks like an honest "nothing found".
 
@@ -49,6 +49,25 @@ The prototype writes one. It is a folder of ordinary files: the originals byte f
 **Demonstrated:** a package of seven editions was copied to an empty folder and rebuilt with one Python file and nothing installed. All 5,211 passages and 374 record links checked out, and the rebuilt copy could be searched. To repeat it, follow `D_Running_the_Experiments.md`.
 
 **Limits of the demonstration.** It covered seven editions. Vectors are not in the package; they can be recomputed, and would be added as a separate file. The links between editions were set by hand for these seven.
+
+## From line numbers to addresses
+
+**Demonstrated** on every record, except the test world. Each citation was turned into a range of characters in a fingerprinted file.
+
+| Records | Count |
+|---|---:|
+| Have at least one address of their own | 1,280 |
+| Rest on another record that has one | 35 |
+| Describe a source rather than cite a passage | 741 |
+| Name no passage a machine can find (a chapter, a whole book, or the project's own reasoning) | 588 |
+
+That gives 3,440 addressed citations. 74 more could not be placed: 50 point to a heading, note or blank line, 12 name only a file, and in 12 the numbers ran past the end of the file.
+
+**The quotations held up.** Of 481 quotation records with an address, 449 stand in the cited passage word for word and 29 nearly so (verse numbers, footnote marks, scanning errors). We looked at the last three by eye. One is in a footnote, one is in a badly scanned Latin page, and one mixes Latin with its translation. **None is missing from its source.**
+
+**One caution.** Citations are written as sentences, and some name a second book and then return to the first. The tool can then pick the wrong book. We looked at most of the 12 that ran past the end, and the records were right and the tool was wrong. Others may be hidden, so an address without a matching quotation is a proposal to check.
+
+To follow one record all the way back, use `hl.trace` in `D_Running_the_Experiments.md`.
 
 ## What could go wrong
 

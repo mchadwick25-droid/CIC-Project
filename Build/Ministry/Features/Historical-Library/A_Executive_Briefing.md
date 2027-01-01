@@ -18,6 +18,7 @@ The Library holds 3,376 files and about 600 million words. Nearly every file say
 
 - **Most of it has never been used.** 2,448 files appear in no research record and on no page of the Church Family Tree.
 - **About 61% of the words are in files that are not mainly English.** Latin alone is a quarter.
+- **The quotations are sound.** We traced all 481 quotation records that name a passage back to the source files. None is missing.
 - **The judgment around the texts is harder to replace than the texts.** That means 2,644 research records, the shelves, the notes on who is speaking, and the searches that found nothing.
 - **Our records see the early church mostly through one Victorian series.** Nine of the twelve most-used files belong to it.
 
@@ -43,6 +44,8 @@ Share of kept-back questions with a direct answer in the first five results:
 - **A careful reader did the rest.** It looks at the best 25 passages and keeps those that answer. It also says when nothing does. Of nine questions with no answer, it never claimed to have found one, though it called three "partly" answered.
 - **Follow-up questions worked, in a very small test.** All 8 questions that depended on something said earlier got a direct answer, including yours about the three children. Ordinary search managed one.
 - **It finds unresearched evidence.** Of 239 directly answering passages it placed in its first fives, 204 are cited by no record.
+- **It answers questions our earlier systems failed.** We took 14 real failures, such as tithing, lending at interest, and anger at God after a death. Over the whole Library, the simpler version found a passage that answers 13 of them. Plain word search found one.
+- **It copes with questions we did not write.** Of 50 taken at random from our list of what visitors ask, it found a direct answer to 34 and something useful for 47. Plain word search found one.
 - **It works across the whole Library.** The simpler version, run over all 3,376 files, gave a direct answer to 38 of 48 practice questions. It drew on 24 books outside the test sample, among them Amanda Smith's autobiography and a life of Samuel Crowther.
 
 ## What did not work
@@ -51,7 +54,8 @@ Share of kept-back questions with a direct answer in the first five results:
 - **A popular small re-ranking model.** It pushed good passages down.
 - **Records as the only way in.** They remain valuable for context and checking.
 - **Using the cheapest model for everything.** It reads well but rewrites questions poorly.
-- **Reaching sources in Chinese, Latin and Arabic reliably.** Five of the first eight failures were there.
+- **Reaching sources in Chinese, Latin and Arabic reliably.** Five of the first eight failures were there. Also rewriting the question in those languages recovered three, though not the Chinese ones. It is promising and needs fresh questions to confirm.
+- **Searching by whole sections.** It did slightly worse than searching by passage.
 
 **An outside challenge found a real fault.** One independent reviewer checked everything. It discovered that a label meant to set editors' prefaces aside was hiding some ancient texts too. We removed it and tested again: still 91%. The reviewer also corrected our costs and our claims.
 
@@ -83,7 +87,7 @@ Later, and only if the trial goes well: a capped comparison of paid models (abou
 
 ## The most valuable next step
 
-Ask it real questions. Everything we know so far comes from questions we wrote ourselves.
+Ask it real questions. Only two of the questions so far came from real people.
 
 ---
 
