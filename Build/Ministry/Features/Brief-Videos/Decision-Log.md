@@ -1,5 +1,9 @@
 # Brief Videos — Decision Log
 
+## 2027-01-01: Sources pages lead to the Tree
+
+Mark: "The ultimate is to have people accessing through church family tree", then "Prepare the button". Each film's sources page gets a picture link at the top to the Tree page that plays the film. The link is made from the film's line in `cft-website/video/manifest.json`, so it appears by itself when a Tree page carries the film. Ten pages have it now. The other five get it when the four new Tree pages and Justin's trial are merged and the pages are generated again. Prepared, not live: it waits for his word.
+
 ## 2026-12-08: what the videos are (converged with Mark)
 
 - **Purpose:** a channel of its own, to make the briefs more accessible.

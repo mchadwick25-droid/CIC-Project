@@ -874,6 +874,22 @@ test('a map story shows its player only when its recording exists: a story with 
   assert.ok(map.includes("STORIES_WITHOUT_RECORDING.has(s.id)?foldHTML('Read the story'"), 'an unrecorded story opens its text on the card');
 });
 
+test('a film\'s sources page leads to the entry that shows the film, and has no link when none does', () => {
+  const read = generate(census);
+  const films = JSON.parse(fs.readFileSync(path.join(root, 'cft-website/video/manifest.json'), 'utf8'));
+  for (const f of fs.readdirSync(path.join(root, 'Build/tools/video_sources')).filter(f => f.endsWith('.md'))) {
+    const slug = f.slice(0, -3), page = read(`video/${slug}.html`);
+    const link = page.match(/<a class="tree-link" href="\.\.\/tree\/([^"#]+)\.html(?:#([^"]+))?"><img src="([^"]+)"/);
+    const shown = Object.values(films).find(v => v.sources === slug || v.page === slug);
+    assert.equal(Boolean(link), Boolean(shown), slug);
+    if (!link) continue;
+    const entry = read(`tree/${link[1]}.html`);
+    assert.ok(entry.includes(`data-youtube="${shown.youtube}"`), `${slug}: the page it leads to plays the film`);
+    if (link[2]) assert.ok(entry.includes(`id="${link[2]}"`), `${slug}: the story is on the page`);
+    assert.equal(link[3], shown.poster);
+  }
+});
+
 test('a film\'s sources page shows every picture with its credit, keeps the table, and is in the sitemap', () => {
   const read = generate(census);
   const page = read('video/the-potters-songs.html');
