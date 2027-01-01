@@ -48,6 +48,14 @@ JUNK = re.compile(r"[^\w\s.,;:'\"()\-—–’‘“”!?«»¿¡·]")
 NUMBERS = re.compile(r"\d")
 ENUMS = json.loads((HERE / "terms.json").read_text())
 
+
+def online(row: dict) -> str:
+    """Where a reader can see the scan: the stated page, or the Internet Archive item. A licence page is not a source."""
+    if row["source_url"] and "creativecommons.org" not in row["source_url"]:
+        return row["source_url"]
+    return f"https://archive.org/details/{row['archive_id']}" if re.fullmatch(r"[\w.-]+", row["archive_id"]) else ""
+
+
 ap = argparse.ArgumentParser()
 ap.add_argument("cmd", choices=["sheets", "collect"])
 ap.add_argument("--db", type=Path, required=True)
@@ -179,7 +187,7 @@ else:
             x |= {"address": f"{Path(name).stem}:{s}-{e}", "text": clean(raw[s:e], fmt != "plain")}
         inv = inventory[name]
         good.append({"id": Path(name).stem, "file": name, "sha256": inv["sha256"], "words": int(inv["words"] or 0), "languages": inv["languages"],
-                     "source_url": inv["source_url"], "used_in_records": int(inv["records_citing"] or 0), **d})
+                     "source_url": online(inv), "rights": inv["rights_stated"], "used_in_records": int(inv["records_citing"] or 0), **d})
     if a.out:
         a.out.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in good))
     (a.home / "wrong.json").write_text(json.dumps(wrong))

@@ -9,6 +9,7 @@ A chooser follows choose.md, a translator witness.md, and a checker check.md.
 import argparse
 import json
 import random
+import re
 import sqlite3
 import sys
 from pathlib import Path
@@ -16,6 +17,16 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from hl.ingest import clean  # noqa: E402
 from hl.store import TEXTS  # noqa: E402
+
+
+def plain(x):
+    """A reader sees the book, not the working sheet it was read from."""
+    if not isinstance(x, str):
+        return x
+    x = re.sub(r"\b([Oo])n the sheet\b", lambda m: ("I" if m[1] == "O" else "i") + "n this book", x)
+    x = re.sub(r" \(passages? [^)]*\)", "", x)
+    return re.sub(r"\b([Tt])(?:he|his) sheet\b", lambda m: m[1] + "his book", x)
+
 
 ap = argparse.ArgumentParser()
 ap.add_argument("cmd", choices=["lists", "sheets", "collect"])
@@ -77,6 +88,7 @@ else:
         raw = (TEXTS / e["file"]).read_text(encoding="utf-8", errors="replace", newline="")
         d |= check.get("corrected") or {}
         rows.append({"book": e["id"], "address": f"{e['id']}:{first[0]}-{last[1]}", "original": clean(raw[first[0]:last[1]], e["file"].endswith(".xml")),
-                     "check": check["verdict"], **{x: d[x] for x in ("headline", "who", "when", "where", "setting", "english", "limits", "themes")}})
+                     "check": check["verdict"], "english": d["english"], "themes": d["themes"],
+                     **{x: plain(d[x]) for x in ("headline", "who", "when", "where", "setting", "limits")}})
     a.out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
     print(len(rows), "kept,", len(dropped), "dropped", dropped[:20])
