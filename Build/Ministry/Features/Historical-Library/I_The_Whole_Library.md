@@ -129,16 +129,16 @@ Counts are of files, by where and when they were written. A file can count more 
 
 **Verified on this machine.** The package holds every original byte for byte (4.3 GB in all), a list of editions with fingerprints, rights and origin, all 3.4 million passage addresses, the catalogue, the witnesses, these documents and the code.
 
-- **Nothing is missing or changed.** All 3,376 originals match their fingerprints, and all 13,043 quoted passages match the originals word for word. When we altered one file by a single letter, the check named it.
+- **Nothing is missing or changed.** All 3,376 originals match their fingerprints, and all 14,113 quoted passages match the originals word for word. When we altered one file by a single letter, the check named it.
 - **It rebuilds.** From the package files alone, with only Python, its search was rebuilt over all 3,424,413 passages in about six minutes and answered a question.
 - **The site rebuilds.** Made again from the package alone, it came out identical, file for file.
 - **The check earned its keep.** Its first run found two witnesses whose original text still held computer markup, and rights statements that had been cut short. Both were corrected at the source.
 
 The private site is made from two of its files, the catalogue and the witnesses, and the list of collections, with `code/catalogue/site.py`. Losing the site loses nothing.
 
-The package is made on request and is too large for this branch. Everything in it that is new is saved here, and `D_Running_the_Experiments.md` gives the one command that makes it again. **It has not been copied to a second place.** That needs an account Mark approves.
+The package is made on request and is too large for this branch. Everything in it that is new is saved here, and `D_Running_the_Experiments.md` gives the one command that makes it again. A copy is kept in private storage outside GitHub: see `preservation/RECOVERY.md`.
 
-The project's 2,644 research records are not inside it. They stay where they are, and [an address for each citation](inventory/record_addresses.csv) ties them to the same originals.
+The project's 2,644 research records stay where they are, with a copy in the `source` folder of the preserved version, and [an address for each citation](inventory/record_addresses.csv) ties them to the same originals.
 
 ## 9. What is verified, provisional and open
 

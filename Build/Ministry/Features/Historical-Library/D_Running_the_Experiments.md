@@ -110,7 +110,7 @@ python3 library.py find "poor widow gift"
 python3 library.py about perpetua
 ```
 
-Copy the research, pictures, recordings and film files out of git into a second checked folder (about a minute, 2 GB). Every branch named in `collections/assets.csv` must have been fetched, and `--git` can be given more than once:
+Copy the research, pictures, recordings and film files out of git into a second checked folder (about a minute, 2 GB). Every branch named in `collections/assets.csv` must have been fetched, and `--git` can be given more than once. It fails, and leaves no folder, if any file is missing:
 
 ```bash
 python3 collections/carry.py --collections $D/collections --git ../.. --to $W/assets

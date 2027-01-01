@@ -6,35 +6,46 @@ The layout follows BagIt (RFC 8493). Originals are copied byte for byte and neve
 import argparse
 import csv
 import gzip
-import hashlib
 import json
 import shutil
 import sqlite3
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from .bag import Incomplete, digest, making, stop_if
 from .store import TEXTS
 
 HOME = Path(__file__).resolve().parents[1]
 FIELDS = ["edition_id", "file", "bytes", "sha256", "format", "title", "author", "written", "printed", "languages", "scan", "rights", "source_url"]
 
 
-def digest(p: Path) -> str:
-    with p.open("rb") as f:
-        return hashlib.file_digest(f, "sha256").hexdigest()
-
-
 def write(db: Path, inventory: Path, entries: Path, witnesses: Path | None, out: Path, also: dict[str, Path] = {}) -> dict:
-    if out.exists() and any(out.iterdir()):
-        raise SystemExit(f"{out} is not empty")
-    data = out / "data"
-    (data / "originals").mkdir(parents=True)
+    for p in (db, inventory, entries, *([witnesses] if witnesses else []), *also.values()):
+        if not p.exists():
+            raise Incomplete(f"FAILED: {p} is not there")
+    with making(out) as part:
+        done = fill(part / "data", db, inventory, entries, witnesses, also)
+    done["bytes"] = sum(p.stat().st_size for p in (out / "data").rglob("*") if p.is_file())
+    return done
+
+
+def fill(data: Path, db: Path, inventory: Path, entries: Path, witnesses: Path | None, also: dict[str, Path]) -> dict:
+    (data / "originals").mkdir()
     con = sqlite3.connect(db)
     files = con.execute("SELECT fid,name,sha256,format FROM files ORDER BY name").fetchall()
     inv = {Path(r["path"]).name: r for r in csv.DictReader(inventory.open())}
     cards = {e["file"]: e for e in map(json.loads, entries.open())}
+    stop_if([] if files else [str(db)], "an index with no files in it")
+    names, ids = {f[1] for f in files}, {Path(f[1]).stem for f in files}
+    stop_if(sorted(names - {p.name for p in TEXTS.iterdir()}), "originals that are not there")
+    stop_if(sorted(inv.keys() - names), "files on the inventory that are not in the index")
+    stop_if(sorted(cards.keys() - names), "catalogue entries with no file")
+    told = [json.loads(x) for x in witnesses.open()] if witnesses else []
+    stop_if([w["address"] for w in told if w["book"] not in ids], "witnesses with no file")
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(lambda f: shutil.copyfile(TEXTS / f[1], data / "originals" / f[1]), files))
+        same = list(pool.map(lambda f: digest(data / "originals" / f[1]) == f[2], files))
+    stop_if([f[1] for f, ok in zip(files, same) if not ok], "originals that have changed since they were indexed")
     with (data / "editions.csv").open("w", newline="", encoding="utf-8") as h:
         w = csv.DictWriter(h, FIELDS)
         w.writeheader()
@@ -55,12 +66,7 @@ def write(db: Path, inventory: Path, entries: Path, witnesses: Path | None, out:
         shutil.copytree(folder, data / name, ignore=shutil.ignore_patterns("__pycache__", ".pytest_cache", "entries.jsonl", "witnesses.jsonl"))
     shutil.copyfile(HOME / "portable" / "LIBRARY.md", data / "LIBRARY.md")
     shutil.copyfile(HOME / "portable" / "library.py", data / "library.py")
-    (out / "bagit.txt").write_text("BagIt-Version: 1.0\nTag-File-Character-Encoding: UTF-8\n")
-    every = sorted(p for p in data.rglob("*") if p.is_file())
-    with ThreadPoolExecutor(4) as pool:
-        sums = list(pool.map(digest, every))
-    (out / "manifest-sha256.txt").write_text("".join(f"{s}  {p.relative_to(out).as_posix()}\n" for s, p in zip(sums, every)))
-    return {"files": len(files), "catalogued": len(cards), "bytes": sum(p.stat().st_size for p in every)}
+    return {"files": len(files), "catalogued": len(cards), "witnesses": len(told)}
 
 
 if __name__ == "__main__":

@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Library system plan</title>
+<meta name="claude:search" content="A plan for hosting a large historical text library affordably. Compares monthly prices of ten search tools as bars, recommends a setup, and sets out six steps with costs, a fair test, and the decisions needed. Also called a migration plan or platform comparison.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#eef3f5);--red:light-dark(#e3120b,#ff6a5f);--slate:light-dark(#2e6f8e,#7fbcd8);--pale:light-dark(#e3ecf0,#1b2a32);--rule:light-dark(#b9c8cf,#3a4f5a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Inter,Arial,sans-serif;overflow-x:clip}
+section{padding:clamp(28px,4.5vw,54px) max(5vw,16px)}section>*{max-width:1100px;margin-inline:auto}.pale{background:var(--pale)}
+h1,h2,.n{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.08}h1{font-size:clamp(33px,5vw,50px);margin-block:14px}h2{font-size:clamp(26px,3.4vw,35px);margin-block:0 12px}h3{font-size:18px;margin:0 0 4px}
+p,li{max-width:68ch}section>p{max-width:1100px}section>p>span{display:block;max-width:68ch}
+.tab{background:#e3120b;width:52px;height:14px;margin:0 max(5vw,16px)}
+.r{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 16px;align-items:center;padding:7px 0;border-top:1px solid var(--rule)}.r small{display:block;font-size:14px}.b{display:flex;align-items:center;gap:8px}.b i{height:20px;background:var(--slate);min-width:3px}.us .b i{background:var(--red)}.b b{white-space:nowrap}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px 36px}.g>div{border-top:2px solid var(--ink);padding-top:12px}.g p{margin:0}.n{font-size:40px;color:var(--red)}
+ol.s{list-style:none;padding:0;counter-reset:c}ol.s li{counter-increment:c;max-width:none;display:grid;grid-template-columns:44px minmax(0,1fr) minmax(90px,auto);gap:12px;border-top:1px solid var(--rule);padding:16px 0}ol.s li::before{content:counter(c);font:600 34px/1 "Source Serif 4",serif;color:var(--red)}ol.s p{margin:0}ol.s b{text-align:right}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}td+td,th+th{text-align:right}a{color:var(--slate)}
+@media(max-width:600px){.r{grid-template-columns:1fr}table{font-size:14px}ol.s li{grid-template-columns:32px minmax(0,1fr)}ol.s b{grid-column:2;text-align:left}}
+</style></head><body><div class="tab"></div>
+<section><h1>The best affordable Library is one we own, on a small server, for about $26 a month</h1>
+<p><span>It costs nothing until something needs it live. Before we commit, one small test should give the big companies a fair chance to beat it. Nothing has been moved, bought or uploaded.</span></p>
+<h3 style="margin-top:26px">Monthly cost of the search part, at 1,000 questions</h3>
+<div id="c"></div>
+<p style="font-size:14px"><span>Prices read 1 January 2027. We count eight searches per question, because asking in several languages is what works. Model costs come on top and are much the same for every tool.</span></p></section>
+
+<section class="pale"><h2>Why I lean toward our own</h2><div class="g">
+<div><div class="n">21% to 59%</div><p>That is how much more a question could find once we asked it in the sources’ own languages and allowed for word endings. None of the tools we checked lists word endings for Latin, a quarter of our words. Ours already allows for them.</p></div>
+<div><div class="n">4 seconds</div><p>A typical search of all 3.4 million passages, measured today on one processor core over 25 questions. The slowest took 6. It used very little memory, so a small server should be enough. The model steps add more time.</p></div>
+<div><div class="n">$0 to prepare</div><p>In our whole-Library test a small meaning index added nothing, so we can start without paying $14 to $220 to build a better one. A stronger one did help on 42 books, so the test below tries it again.</p></div>
+<div><div class="n">Ours to move</div><p>It is one 2.7 GB file built from plain texts. We can copy it to any company, or to a laptop. It also finds exact phrases and every occurrence, which scholars need.</p></div></div>
+<p style="margin-top:24px"><span><strong>What counts against it:</strong> we look after the code, perhaps one to three hours a month. One small server can also be down for a few minutes during an update.</span></p></section>
+
+<section><h2>The recommended system</h2><div class="g">
+<div><h3>Home for the texts: Cloudflare R2</h3><p>Plain file storage with a company you already use. The first 10 GB are free and the Library is 4.3 GB. Taking files out is free too, so leaving is easy.</p></div>
+<div><h3>Search: our own, on Render</h3><p>You already use Render. A $25 server and a small disk, kept apart from your other apps. Fly.io would be about $14 if the lowest price matters more than one familiar bill.</p></div>
+<div><h3>Thinking: Claude</h3><p>For you and your researchers, Claude can do the asking and reading inside your plan. A public app needs paid model calls.</p></div>
+<div><h3>Safety copy: one more company</h3><p>Amazon S3 or Backblaze, about 10 cents a month or less. GitHub stays as it is for now.</p></div></div></section>
+
+<section class="pale"><h2>What it costs all together</h2><table><thead><tr><th>Use</th><th>Server</th><th>Models</th><th>Each month</th></tr></thead><tbody>
+<tr><td>Now: research in Claude, no server</td><td>$0</td><td>in your plan</td><td><strong>under $1</strong></td></tr>
+<tr><td>Live for your researchers, through Claude</td><td>$26</td><td>in your plan</td><td><strong>about $26</strong></td></tr>
+<tr><td>A public app, 1,000 questions</td><td>$26</td><td>$16</td><td><strong>about $42</strong></td></tr>
+<tr><td>A public app, 3,000 questions</td><td>$26</td><td>$47</td><td><strong>about $73</strong></td></tr>
+<tr><td>A public app, 10,000 questions</td><td>$26</td><td>$155</td><td><strong>about $182</strong></td></tr></tbody></table>
+<p><span><strong>At higher use the model is the main cost, not the search.</strong> Nine-tenths of it is rewriting the question in many languages. If the cheapest model can do that well enough, 10,000 questions would cost about $49. It fell short in an earlier test, so we try again in step 3 with better instructions.</span></p>
+<p><span>These model figures are higher than my earlier $40 and $108, because we now ask in several languages. They are estimates from the length of our test questions. I suggest a firm ceiling of $50 a month for the Library.</span></p></section>
+
+<section><h2>The plan, in six steps</h2><ol class="s" id="p"></ol></section>
+
+<section class="pale"><h2>How the test stays fair</h2><div class="g">
+<div><h3>Who takes part</h3><p>Our search, Google’s Agent Search and Amazon Bedrock’s managed search. Google is the cheapest complete service that could hold us. Bedrock is the one you raised, and you already have an account.</p></div>
+<div><h3>What they search</h3><p>The same 42 books, plus the books behind a set of Latin, Greek and other questions. Only texts whose rights allow it are uploaded.</p></div>
+<div><h3>What they are asked</h3><p>The same questions, in the same languages. Results are graded without showing which system found them. I would ask a historian for an hour to check the grading.</p></div>
+<div><h3>How we decide, agreed beforehand</h3><p>A big-company service wins if it finds clearly more, or as much for less money. It must also point to the exact passage in the original text. Otherwise we keep our own.</p></div></div></section>
+
+<section><h2>Tools I looked at and would leave out</h2><div class="g">
+<div><h3>Gemini File Search</h3><p>Storage is free, after roughly $200 to $280 to load. I found only a way to get a written answer, not the passages themselves. That makes checking sources harder.</p></div>
+<div><h3>OpenAI vector stores</h3><p>Returns passages, and costs at least $9 a month to store. I found no advantage for old languages.</p></div>
+<div><h3>Cloudflare AI Search</h3><p>About $14 a month, but about $1,000 to load, and again if we ever rebuild it.</p></div>
+<div><h3>Pinecone, Elastic, Typesense</h3><p>Pinecone starts at $50. Elastic’s own example is $190. Typesense would need about 32 GB of memory. Elastic does handle Greek word endings.</p></div>
+<div><h3>Amazon S3 Vectors, turbopuffer</h3><p>Cheap, at about $2 and $16. We would still build everything around them, and they give up exact control. Good fallbacks if upkeep becomes a burden.</p></div>
+<div><h3>Not settled</h3><p>Azure’s prices did not load, and Meilisearch gives no memory guidance for a collection this size. Azure lists Greek but not Latin.</p></div></div></section>
+
+<section class="pale"><h2>What I need from you</h2><p><span><strong>First, one decision: may I copy the Library into a private Cloudflare R2 space?</strong> It should cost $0 if your account has room in its free 10 GB, and I would check that first. It changes nothing in GitHub, and it helps whichever search system wins.</span></p><p><span>The test, the server and each app come back to you separately, with an exact price.</span></p>
+<p><span><a href="https://github.com/mchadwick25-droid/cic-project/blob/claude/friendly-rubin-mfhxoh/Build/Ministry/Features/Historical-Library/I_The_Whole_Library.md">The test results behind this</a> and <a href="https://github.com/mchadwick25-droid/cic-project/blob/claude/friendly-rubin-mfhxoh/Build/Ministry/Features/Historical-Library/research/F_Infrastructure_and_Costs.md">the earlier cost research</a>. New price pages: <a href="https://developers.cloudflare.com/r2/pricing/">Cloudflare R2</a>, <a href="https://render.com/pricing">Render</a>, <a href="https://docs.fly.io/about/pricing">Fly.io</a>, <a href="https://cloud.google.com/generative-ai-app-builder/pricing">Google</a>, <a href="https://developers.openai.com/api/docs/pricing">OpenAI</a>, <a href="https://www.pinecone.io/pricing/">Pinecone</a>, <a href="https://www.elastic.co/pricing/serverless-search">Elastic</a>.</span></p></section>
+<script>{const C=[['Amazon S3 Vectors','parts, not a full service',2,'$2'],['Google Agent Search','free allowance may cover it',12,'$0 to $12'],['OpenAI vector stores','storage only',9,'$9 or more'],['Our own search, Fly.io','',14,'$14'],['Cloudflare AI Search','plus about $1,000 once',14,'$14'],['turbopuffer','parts, not a full service',16,'$16'],['Our own search, Render','recommended',26,'$26'],['Amazon Bedrock managed','',28,'$28'],['Pinecone','monthly minimum',50,'$50'],['Elastic','their example, a larger collection',190,'$190']];
+document.getElementById('c').innerHTML=C.map(([n,s,v,l])=>`<div class="r ${n[0]=='O'&&n[1]=='u'?'us':''}"><div>${n}${s?`<small>${s}</small>`:''}</div><div class="b"><i style="width:${v/190*78}%"></i><b>${l}</b></div></div>`).join('');
+const P=[['Give the Library a safe home','Copy the package to R2, then check every file arrived unchanged. Add the safety copy with a second company.','about 10 cents a month'],['Use it now','You and a few researchers ask about 50 real questions through Claude. Real questions show what matters better than any I write.','$0'],['Run the fair test','Our search against Google and Bedrock. The same test tries a stronger meaning index and the cheapest model for rewriting.','about $10 to $25, capped at $30'],['Choose together','I bring you one page of results, and you decide. If one of them wins, the same package loads into it.','$0'],['Go live, small','Put the chosen system on its own server and connect it to Claude for your researchers. Set a spending limit. Practise rebuilding it from the safe copy.','about $26 a month for ours'],['Connect apps one at a time','Each app gets its own yes from you and its own limit. Moving the texts out of GitHub comes last, as a separate decision.','about $42 a month at 1,000 questions']];
+document.getElementById('p').innerHTML=P.map(([h,t,c])=>`<li><div><h3>${h}</h3><p>${t}</p></div><b>${c}</b></li>`).join('')}</script></body></html>

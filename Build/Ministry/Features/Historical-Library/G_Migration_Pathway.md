@@ -24,7 +24,7 @@ Copy, never cut over. The new Library is built beside the old one from the same 
 ## Do before any migration
 
 1. **Give evidence an address that survives.** Records cite line numbers today. **A first conversion is done for all 2,644 records** (`inventory/record_addresses.csv`); no record was changed. See below for what it covers. What remains is to check the addresses that carry no quotation, then decide where they live. This is still the blocking item.
-2. **Make a second copy of the originals outside GitHub.** It costs cents a month and needs an account Mark approves.
+2. **Make a second copy of the originals outside GitHub.** Done on 2027-01-01, with everything else in the Library: see `preservation/Recovery_Report.md`.
 3. **Mark the 48 files that list a script they barely contain.** Otherwise a search there returns nothing and looks like an honest "nothing found".
 
 ## Wait for evidence from the pilot

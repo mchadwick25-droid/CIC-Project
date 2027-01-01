@@ -93,7 +93,6 @@ None is urgent today.
 
 1. **Approved and ready: a private trial over the whole Library.** You and a few researchers can ask about 50 real questions on [this private page](https://claude.ai/artifact/M1Jdn7SCRjQRjfC5ZM1xMH), and mark whether each answer helped. It runs inside your plan.
 2. **Who could check our grading?** An hour from a historian on `evaluation/human_check.md` would tell us more than another round of our own tests.
-3. **Should we keep a second copy of the original texts outside GitHub?** It costs cents a month. I recommend yes.
 
 Later, and only if the trial goes well: a capped comparison of paid models (about $50), hosting, and moving the texts out of the code repository.
 

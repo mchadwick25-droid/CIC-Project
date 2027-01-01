@@ -1,0 +1,19 @@
+What the work was done with. Only Python is needed to recover and use the Library.
+
+Python 3.13.18 with SQLite 3.55.0 (FTS5). Python 3.12 is the earliest that will do.
+git 2.43.0
+Linux x86_64, 4 processors, 15 GB of memory
+
+For the project's own programs and tests:
+PyYAML 6.0.5
+pytest 9.2.0
+
+For searching by meaning only (with models fetched from outside):
+numpy 2.6.0
+torch 2.16.0+cpu
+transformers 5.27.1
+sentence-transformers 6.3.0
+
+For rendering a film only:
+pillow 13.0.0
+ffmpeg

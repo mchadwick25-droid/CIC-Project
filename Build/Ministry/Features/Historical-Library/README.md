@@ -19,6 +19,8 @@ Strategic research, tests and a working prototype, 1 January 2027. **Start with 
 | I | [The whole Library](I_The_Whole_Library.md): catalogue, witnesses, reach, comparison, quality, gaps | Done. No historian has checked it |
 | J | [The wider Library](J_The_Wider_Library.md): research, people, pictures, recordings, films, the links between them, and what can be read in English | Done. Proposed links wait for a person |
 
+**Kept safe:** a full copy is in private storage outside GitHub. [How to recover the Library from it](preservation/RECOVERY.md); [what was preserved and tested](preservation/Recovery_Report.md).
+
 **Private pages:** [the Historical Library](https://claude.ai/artifact/DPMJYaLyJ66EHsiU5QUe1U) to browse and read; [Ask the Historical Library](https://claude.ai/artifact/M1Jdn7SCRjQRjfC5ZM1xMH) with the 72 open questions answered.
 
 **Data:** `catalogue/entries.jsonl` (3,375 entries), `catalogue/witnesses.jsonl` (passages translated in full), `evaluation/` (every question, grade and check), `inventory/` (every file), `collections/` (research, pictures, recordings, films, people, works and links).
@@ -28,5 +30,4 @@ Strategic research, tests and a working prototype, 1 January 2027. **Start with 
 ## Decisions for Mark, none urgent
 
 1. Who could check our grading: an hour on the [blind sheet](evaluation/human_check.md).
-2. A second copy of the original texts outside GitHub, for cents a month. Recommended.
-3. Five questions from a working historian, marked by that historian.
+2. Five questions from a working historian, marked by that historian.

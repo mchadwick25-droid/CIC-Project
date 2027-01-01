@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Historical Library briefing</title>
+<meta name="claude:search" content="A ten-minute executive briefing on making a historical text library searchable by question. Shows test results as shelves of lit book spines, what worked, what failed, monthly cost, and three decisions, with links to the full reports.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Newsreader:opsz,wght@6..72,500&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a101d);--ink:light-dark(#21152a,#f1e8f3);--soft:light-dark(#f4ecf5,#2a1a2f);--rule:light-dark(#d9c8dc,#4b3452);--plum:#4a1a52;--hot:light-dark(#b3175a,#ff86b4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+section,header{padding:clamp(30px,5vw,60px) max(5vw,16px)}section>*,header>*{max-width:1100px;margin-inline:auto}
+p,li{max-width:68ch}h1,h2{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.08}
+h1{font-size:clamp(34px,5.4vw,52px);margin-block:0 16px}h2{font-size:clamp(27px,3.6vw,36px);margin-block:0 14px}h3{font-size:18px;margin:0 0 4px}
+header{background:var(--plum);color:#fff}header p{margin-block:0 10px}.in{width:100%}
+.shelf{margin-top:26px}.shelf b{font:500 40px/1 Newsreader,Georgia,serif;margin-right:12px}.row{display:flex;gap:2px;align-items:flex-end;height:64px;border-bottom:5px solid #c9a3cf;margin-top:6px}
+.row i{flex:1;background:#74477c;border-radius:1px 1px 0 0}.row i.on{background:#ffd0e1}
+.soft{background:var(--soft)}a{color:var(--hot);text-underline-offset:3px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 40px}.g p{margin:0}
+.n{font:500 42px/1.1 Newsreader,Georgia,serif;color:var(--hot)}
+ol.d{padding:0;list-style:none;counter-reset:c}ol.d li{counter-increment:c;max-width:none;border-top:2px solid var(--rule);padding:18px 0 18px 54px;position:relative}ol.d li::before{content:counter(c);position:absolute;left:6px;top:10px;font:500 40px/1 Newsreader,Georgia,serif;color:var(--hot)}ol.d p{margin:0}
+table{border-collapse:collapse;width:100%;max-width:800px}td,th{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}td+td,th+th{text-align:right}
+.flow{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}.flow li{flex:1 1 180px;background:var(--plum);color:#fff;padding:16px;font-size:15px;line-height:1.45}.flow strong{display:block;font-size:17px}
+</style></head><body>
+<header><h1>The Library can answer a person’s question, even from books nobody has studied</h1>
+<p>Faithways Historical Library, 1 January 2027. We tested 87 kept-back questions. Each book below is one question. A lit book had a real answer in the first five results.</p>
+<div class="in" id="s"></div>
+<p style="margin-top:22px"><strong>How sure are we?</strong> Sure of the direction, less sure of the figures. The test used 42 books, and we wrote the questions from those books. AI models did the grading, and no historian has checked it. On little-known works, expect nearer 80% than 91%.</p></header>
+<section><h2>What I need from you</h2><p>Nothing is urgent. The first matters most.</p><ol class="d">
+<li><h3>May we run a private trial over the whole Library?</h3><p>You and a few researchers would ask about 50 real questions and mark which ones it helped. It needs no hosting. Model use would cost under $2, or nothing inside your plan. I recommend yes.</p></li>
+<li><h3>Who could check our grading?</h3><p>An hour from a historian on the <a href="https://github.com/mchadwick25-droid/cic-project/blob/claude/friendly-rubin-mfhxoh/Build/Ministry/Features/Historical-Library/evaluation/human_check.md">blind sheet</a> would tell us more than another round of our own tests.</p></li>
+<li><h3>Should we keep a second copy of the original texts outside GitHub?</h3><p>It costs cents a month. I recommend yes.</p></li></ol>
+<p>Later, if the trial goes well: a capped comparison of paid models (about $50), hosting, and moving the texts out of the code repository.</p></section>
+<section class="soft"><h2>How it works</h2><p>The original texts stay as plain files that are never edited. The intelligence goes into the question and the final reading.</p>
+<ol class="flow"><li><strong>Understand</strong>A model uses what was said earlier and rewrites the question in words the sources might use.</li><li><strong>Search</strong>Every passage in every book is searched by word, and later by meaning too.</li><li><strong>Read</strong>A careful reader takes the best 25 and keeps those that answer.</li><li><strong>Be honest</strong>If nothing answers, it says so.</li></ol>
+<p>Research records, shelves and dates add help. They never hide a passage.</p></section>
+<section><h2>What we have, and what hides it</h2><div class="g">
+<div><div class="n">600 million</div><p>words in 3,376 files. Nearly every file says where it came from and why we may use it.</p></div>
+<div><div class="n">2,448</div><p>files appear in no research record and on no page of the Church Family Tree.</p></div>
+<div><div class="n">1.5%</div><p>of our sample’s passages are touched by any research record. Records had become the doorway.</p></div>
+<div><div class="n">61%</div><p>of the words are in files that are not mainly English. Latin alone is a quarter.</p></div>
+<div><div class="n">48</div><p>files have almost entirely lost their original script. A search there finds nothing and looks like honest silence.</p></div>
+<div><div class="n">“2%”</div><p>was an old test result that pointed the wrong way. It counted a passage as right only if a record already cited it.</p></div></div></section>
+<section class="soft"><h2>What the tests showed</h2><div class="g">
+<div><h3>Rewriting the question did most of the work</h3><p>Just making it complete gave 33%. Writing it several ways, in the sources’ own manner, gave 80%. The reader brought that to 91%.</p></div>
+<div><h3>It finds unresearched evidence</h3><p>Of 239 direct passages in the first fives, 204 are cited by no record.</p></div>
+<div><h3>Follow-up questions worked, in a tiny test</h3><p>“I have three children and barely enough to feed them… So what would you expect me to give?” got a direct answer. So did the other seven of this kind. Ordinary search managed one of the eight.</p></div>
+<div><h3>The simpler version runs on everything</h3><p>Over all 3,376 files it gave a direct answer to 38 of 48 practice questions. It drew on 24 books outside the sample, among them Amanda Smith’s autobiography.</p></div></div></section>
+<section><h2>What did not work</h2><ul>
+<li><strong>Writing a description for every passage.</strong> Once the question was rewritten, it added nothing to finding an answer. In a check of 80, one was seriously wrong. I recommend against it.</li>
+<li><strong>A small re-ranking model.</strong> It pushed good passages down.</li>
+<li><strong>The cheapest model for everything.</strong> It reads well but rewrites questions poorly.</li>
+<li><strong>Chinese, Latin and Arabic sources.</strong> Five of the first eight failures were there.</li></ul>
+<p><strong>An independent reviewer found a real fault.</strong> A label meant to set editors’ prefaces aside was hiding some ancient texts too. We removed it and tested again: still 91%. The reviewer also corrected our costs and some of our claims.</p></section>
+<section class="soft"><h2>What it would cost</h2><table><thead><tr><th></th><th>Once</th><th>Each month</th></tr></thead><tbody><tr><td>Build and test on one computer</td><td>$0</td><td>$0 hosting</td></tr><tr><td>Hosted, 1,000 questions</td><td>$14 to $220</td><td>about $40</td></tr><tr><td>Hosted, 10,000 questions</td><td>same</td><td>about $108</td></tr></tbody></table>
+<p>A cheaper hosted service would take about $31 off each month, with less control for scholarly checking. Hours spent labelling books are not included. Nothing was bought, and no paid service was used.</p></section>
+<section><h2>The next step is to ask it real questions</h2><p>Everything we know so far comes from questions we wrote ourselves. The most useful preparation is modest: who wrote each work, when, and whether the words are their own or an editor’s.</p><p id="l"></p></section>
+<script>{const S=[["Ordinary search, in the person’s own words",26],["The simpler version, ready to try now",68],["The full method",79]];
+document.getElementById('s').innerHTML=S.map(([t,n])=>`<div class="shelf"><b>${Math.round(n/87*100)}%</b>${t}<div class="row" role="img" aria-label="${n} of 87 questions">${Array.from({length:87},(_,i)=>`<i class="${i<n?'on':''}" style="height:${58+(i*37%11)*4}%"></i>`).join('')}</div></div>`).join('');
+const B='https://github.com/mchadwick25-droid/cic-project/blob/claude/friendly-rubin-mfhxoh/Build/Ministry/Features/Historical-Library/';
+document.getElementById('l').innerHTML='Full reports: '+[['Start page','README.md'],['The Library','B_Library_Assessment.md'],['Recommendation','C_Architecture_Recommendation.md'],['Tests','E_Evaluation.md'],['Challenge','H_Independent_Challenge.md'],['Moving safely','G_Migration_Pathway.md'],['Costs','research/F_Infrastructure_and_Costs.md']].map(([t,f])=>`<a href="${B+f}">${t}</a>`).join(', ')+'.'}</script>
+</body></html>

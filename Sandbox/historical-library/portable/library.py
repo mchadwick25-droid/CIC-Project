@@ -52,10 +52,26 @@ def quotes(job):
     return bad
 
 
+MADE_HERE = {"data/library.db", "data/library.common.json"}
+
+
+def unlisted(lines):
+    """What the list leaves out: an edition with no original on it, or a file nobody listed."""
+    listed = {name: s for s, name in (x.split("  ", 1) for x in lines)}
+    there = {p.relative_to(DATA.parent).as_posix() for p in DATA.rglob("*") if p.is_file() and "__pycache__" not in p.parts}
+    lost = [f"data/originals/{r['file']}" for r in editions().values() if listed.get(f"data/originals/{r['file']}") != r["sha256"]]
+    return sorted({*lost, *(there - listed.keys() - MADE_HERE)})
+
+
 def check():
     known = editions()
+    lines = (DATA.parent / "manifest-sha256.txt").read_text(encoding="utf-8").splitlines()
+    if not lines or not known:
+        print("FAILED: the list of files is empty")
+        return False
     with Pool() as pool:
-        bad = [x for x in pool.imap_unordered(fingerprint, (DATA.parent / "manifest-sha256.txt").read_text().splitlines(), 8) if x]
+        bad = [x for x in pool.imap_unordered(fingerprint, lines, 8) if x]
+        bad += [x for x in unlisted(lines) if x not in bad]
         wanted = {}
         for e in map(json.loads, (DATA / "catalogue.jsonl").open(encoding="utf-8")):
             wanted.setdefault(e["id"], []).extend((f["address"], f["text"]) for f in e.get("finds", []))
@@ -65,7 +81,7 @@ def check():
         lost = [k for k in wanted if k not in known]
         broken = [x for r in pool.imap_unordered(quotes, ((known[k], v) for k, v in wanted.items() if k in known), 4) for x in r]
     print(f"{len(known)} files, {sum(map(len, wanted.values()))} quoted passages checked")
-    print(f"{len(bad)} files changed or missing, {len(lost)} descriptions without a file, {len(broken)} quotations that do not match")
+    print(f"{len(bad)} files changed, missing or not listed, {len(lost)} descriptions without a file, {len(broken)} quotations that do not match")
     for x in [*bad, *lost, *broken][:20]:
         print("  ", x)
     return not (bad or lost or broken)
