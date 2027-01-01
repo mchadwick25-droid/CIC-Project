@@ -18,7 +18,7 @@ Where the narrative and film work stands now is in the newest Faithways Studio h
 
 ## How a new piece is made
 
-1. **Writing.** The process is on the branch `faithways-narrative`: its `CLAUDE.md`, its two benchmarks and `launch.md`. It is kept apart from this branch on purpose.
+1. **Writing.** The process is on the branch `faithways-narrative`: its `CLAUDE.md`. It is kept apart from this branch on purpose.
 2. **Recording and film.** `Build/Ministry/Features/Brief-Videos/production-tools/README.md`.
 3. **Onto the tree,** on Mark's word, as below.
 

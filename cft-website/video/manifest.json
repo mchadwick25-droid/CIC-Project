@@ -78,5 +78,45 @@
     "text_sha256": "6adea84cfa901ef73cbb4397c16497ebf99cdf27abc1cdcfe621391d8b5905dd",
     "audio_bytes": 5412197,
     "sources": "let-them-knock"
+  },
+  "post-apostolic-house-church-5": {
+    "youtube": "J3tZ8phhnAI",
+    "poster": "post-apostolic-house-church-5.jpg",
+    "seconds": 360,
+    "text_sha256": "2e03983c11d8c5724291971ddf4612c84a98f734702ba9375e48dc58336687e8",
+    "audio_bytes": 2819805,
+    "page": "what-life-do-you-lead"
+  },
+  "latin-pastoral-congregational-christianity": {
+    "youtube": "ak6_UE8FXRs",
+    "poster": "latin-pastoral-congregational-christianity.jpg",
+    "seconds": 712,
+    "text_sha256": "c42eef95a00e0d30e315d892c9403563c398498cfde3f8463ad226ce848f43da",
+    "audio_bytes": 5642284,
+    "sources": "many-grains"
+  },
+  "danubian-latin-christianity": {
+    "youtube": "fUMyaXXN8N4",
+    "poster": "danubian-latin-christianity.jpg",
+    "seconds": 575,
+    "text_sha256": "1e4c77273a12d0ab14d82b6806c61c69cfde307fa9c30a9d378d1682d7af0772",
+    "audio_bytes": 4501464,
+    "sources": "out-to-the-bread"
+  },
+  "justin-martyr": {
+    "youtube": "ZvYspdV0THw",
+    "poster": "justin-martyr.jpg",
+    "seconds": 568,
+    "text_sha256": "b41df2becefb92c23943dfb1940a8737c74a4c55e375a7747fa0bf00906ca6db",
+    "audio_bytes": 8992853,
+    "sources": "the-philosophers-cloak"
+  },
+  "anatolian-church-third-century": {
+    "youtube": "cGl6NlbZ75g",
+    "poster": "anatolian-church-third-century.jpg",
+    "seconds": 634,
+    "text_sha256": "fa7f2c5029b738f9e01c3b2a922ff88953287a9fc280b38d10aed66d27d41f55",
+    "audio_bytes": 9996373,
+    "sources": "the-church-and-my-family"
   }
 }

@@ -15,6 +15,7 @@
  * - Faithways Studio attribution
  */
 
+import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -632,6 +633,20 @@ function quotesHtml(card) {
   return html + '</details>';
 }
 
+// A story's film sits in video/manifest.json under the story's recording key, <entry id>-<its place in the list>.
+// It shows only while the page tells the text the film was made from.
+function storyFilm(movement, i) {
+  const key = `${movement.id}-${i}`, film = videoManifest[key];
+  if (!film) return null;
+  const text_sha256 = crypto.createHash('sha256').update(movement.documentedStories[i].text).digest('hex');
+  const rec = docStoryManifest[key];
+  return briefVideo(key, film, rec ? { text_sha256, bytes: rec.bytes } : null);
+}
+function storyFilmHtml(st, film) {
+  return `<button type="button" class="story-film" data-youtube="${escapeHtml(film.youtube)}" data-title="${escapeHtml(st.title)}" aria-haspopup="dialog"><span class="story-film-pic"><img src="../video/${escapeHtml(film.poster)}" alt="" width="1280" height="720" loading="lazy"><span class="story-film-ico"><svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6 3l11 7-11 7z"/></svg></span></span><span class="story-film-t">Watch<small>Film \u00b7 ${clockOf(film.seconds)}</small></span></button>
+<p class="story-film-note">The film plays from YouTube, which loads only when you press Watch.${film.page ? ` <a href="../video/${escapeHtml(film.page)}.html">Sources and pictures</a>` : ''}</p>`;
+}
+
 // An entry's documented stories, each told in full with the printed wording of its quotations, and its recording
 // when the docstory manifest holds one made from this text.
 function storiesHtml(movement) {
@@ -641,8 +656,9 @@ function storiesHtml(movement) {
     const rec = docStoryManifest[key];
     const audio = rec && rec.hash === docStoryFingerprint(st.text)
       ? `<div class="narration"><audio controls preload="none" src="../audio/docstories/${key}.mp3"></audio></div>` : '';
+    const film = storyFilm(movement, i);
     const text = st.text.split('\n').map(p => p.trim()).filter(p => p).map(p => `<p>${escapeHtml(p)}</p>`).join('');
-    return `<h3 id="story-${i + 1}">${escapeHtml(st.title)}</h3>${audio}<div class="reading">${text}</div>${quotesHtml(st)}`;
+    return `<h3 id="story-${i + 1}">${escapeHtml(st.title)}</h3>${film ? storyFilmHtml(st, film) : ''}${audio}<div class="reading">${text}</div>${quotesHtml(st)}`;
   }).join('');
 }
 
@@ -807,7 +823,7 @@ ${siteHeader('../')}
 </main>
 
 ${siteFooter('../')}
-${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${video ? `<script src="../assets/film.js"></script>\n<script>${VIDEO_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
+${parts.people.includes('class="narration"') ? '<script src="../assets/narration-player.js" defer></script>\n' : ''}${narrated ? `<script>${BRIEF_PLAYER_SCRIPT}</script>\n` : ''}${video || parts.people.includes('class="story-film"') ? '<script src="../assets/film.js"></script>\n' : ''}${video ? `<script>${VIDEO_SCRIPT}</script>\n` : ''}${(parts.card.timeline || []).length > 1 ? `<script>${TIMELINE_SCRIPT}</script>\n` : ''}${notesLinkHtml(movement) ? '<script src="../assets/notes-sheet.js" defer></script>\n' : ''}<script src="../assets/feedback.js" defer></script>
 </body>
 </html>`;
 
@@ -1045,7 +1061,23 @@ const SOURCES_STYLE = `<style>
 .sources-table th{font-family:var(--sans);text-align:left;color:var(--action);padding:.5rem .8rem .5rem 0}
 .sources-table td{vertical-align:top;width:33%;padding:.7rem .8rem .7rem 0;border-top:1px solid var(--rule)}
 @media(max-width:640px){.sources-table thead{display:none}.sources-table tr{display:block;border-top:1px solid var(--rule);padding:.8rem 0}.sources-table td{display:block;width:auto;border:0;padding:.2rem 0}.sources-table td::before{content:attr(data-label);display:block;font-family:var(--sans);font-size:.85rem;color:var(--muted)}}
+.tree-link{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin:0 0 2rem;border:2px solid var(--action);border-radius:14px;overflow:hidden;color:var(--text);text-decoration:none}
+.tree-link:hover{border-color:var(--action-hover);color:var(--text)}
+.tree-link img{flex:1 1 14rem;max-width:18rem;width:100%}
+.tree-link span{flex:1 1 15rem;padding:.9rem 1.1rem;font-family:var(--sans)}
+.tree-link strong{display:block;font-family:var(--serif);font-weight:500;font-size:1.3rem;line-height:1.25;margin-bottom:.35rem}
+@media(max-width:640px){.tree-link{gap:0}.tree-link img{max-width:none}}
 </style>`;
+// The way from a film's sources page to its place on the tree: the entry, or the story inside an entry, whose line in
+// video/manifest.json names this page. A film with no such line has no link.
+function treeLinkHtml(slug) {
+  const [key, film] = Object.entries(videoManifest).find(([, v]) => v.sources === slug || v.page === slug) || [];
+  if (!film) return '';
+  const [, entry, story] = key.match(/^(.+?)(?:-(\d+))?$/);
+  const movement = movementMap.get(key) || movementMap.get(entry);
+  const hash = movementMap.has(key) ? '' : `#story-${Number(story) + 1}`;
+  return `<a class="tree-link" href="../tree/${movement.id}.html${hash}"><img src="${escapeHtml(film.poster)}" alt="" width="1280" height="720"><span><strong>See this on the Church Family Tree</strong>Watch the film, read along, and meet the people around it.</span></a>\n`;
+}
 function videoSourcesPage(slug, markdown) {
   const [, title, body] = markdown.match(/^# (.+)\n\n([\s\S]+)$/);
   const parts = [...body.matchAll(/^## (.+)$/gm)].map(m => m[1]);
@@ -1069,7 +1101,7 @@ ${analyticsTag}</head>
 ${siteHeader('/')}
 <main class="page sources" id="content">
   <div class="titleblock"><p class="eyebrow">Film sources</p><h1>${escapeHtml(title)}</h1></div>
-  <nav aria-label="On this page"><ul>
+${treeLinkHtml(slug)}  <nav aria-label="On this page"><ul>
 ${parts.map(h => `    <li><a href="#${anchor(h)}">${escapeHtml(h)}</a></li>`).join('\n')}
   </ul></nav>
 ${sourcesHtml(body)}

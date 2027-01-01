@@ -1047,7 +1047,7 @@ assignments:
   author: ambrose-hypomnemata
   locus: div2 9.18
   atlas_ids:
-  - greek-apologists-second-century
+  - post-apostolic-house-church
   role: context
   confidence: provisional
   note: 'this work leaves the Greek Apologists'' own roster. Public-domain scholarship reads it as a
@@ -1060,7 +1060,7 @@ assignments:
     only where the Syriac transmission preserved it. This is Greek apologetic that survives
     only in Syriac - the volume''s own headnote says the original was Greek, because the
     Syriac mistranslates it in places, and pairs it with the pseudo-Justin Discourse to the
-    Greeks. So greek-apologists-second-century is where the argument belongs, and
+    Greeks. So post-apostolic-house-church is where the argument belongs, and
     syriac-edessa-nisibis is kept, which is how it reached us. `provisional` because the
     APOLOGIST half is a date question - the entry''s window is 124-200 and this piece is
     undated - not because the Syriac half is in doubt.'
@@ -1079,7 +1079,7 @@ assignments:
     only where the Syriac transmission preserved it. This is Greek apologetic that survives
     only in Syriac - the volume''s own headnote says the original was Greek, because the
     Syriac mistranslates it in places, and pairs it with the pseudo-Justin Discourse to the
-    Greeks. So greek-apologists-second-century is where the argument belongs, and
+    Greeks. So post-apostolic-house-church is where the argument belongs, and
     syriac-edessa-nisibis is kept, which is how it reached us. `provisional` because the
     APOLOGIST half is a date question - the entry''s window is 124-200 and this piece is
     undated - not because the Syriac half is in doubt. The `transmission` role - the fourth
@@ -1092,13 +1092,10 @@ assignments:
   locus: div2 10.3
   atlas_ids:
   - post-apostolic-house-church
-  - greek-apologists-second-century
   role: tradition
   confidence: assigned
   note: 'The earliest apologist (c. 125, to Hadrian); Athens is outside pahc''s named regions
-    but the era and church-world are pahc''s. greek-apologists-second-century holds this work
-    for the era''s outward-facing writing; pahc is kept because the era and church-world are
-    genuinely its.'
+    but the era and church-world are pahc''s.'
 - row_id: anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-aristo-of-pella
   work: Fragments of Aristo of Pella
   author: aristo-of-pella
@@ -1106,26 +1103,21 @@ assignments:
   atlas_ids:
   - ebionite-nazoraean-current
   - post-apostolic-house-church
-  - greek-apologists-second-century
   role: tradition
   confidence: assigned
   note: 'Remains of the Dialogue of Jason and Papiscus — a Hebrew-Christian apologetic dialogue
     from Pella. The Jewish-Christian current and pahc are both defensible; neither is demonstrated
-    by the fragments. greek-apologists-second-century holds this work for the era''s
-    outward-facing writing; pahc is kept because the era and church-world are genuinely its.'
+    by the fragments.'
 - row_id: anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-melito-of-sardis
   work: Fragments of Melito of Sardis
   author: melito-of-sardis
   locus: div2 10.5
   atlas_ids:
   - post-apostolic-house-church
-  - greek-apologists-second-century
   role: tradition
   confidence: assigned
   note: 'Bishop of Sardis, 2nd-century Asia Minor: apology, Paschal (Quartodeciman) material,
-    the first known Christian OT canon list — core pahc evidence. greek-apologists-second-century
-    holds this work for the era''s outward-facing writing; pahc is kept because the era and
-    church-world are genuinely its.'
+    the first known Christian OT canon list — core pahc evidence.'
 - row_id: anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-hegesippus
   work: Fragments of Hegesippus
   author: hegesippus
@@ -1187,24 +1179,12 @@ assignments:
     strength of correspondence with Origen, who himself moved to Caesarea around 231. Still
     `needs-ruling`: the attribution of this large fragment is itself disputed (it circulates
     with Methodius'' material, per the notice), and that doubt is untouched by the new entry.'
-- row_id: anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-claudius-apollinaris
-  work: Fragments of Claudius Apollinaris
-  author: claudius-apollinaris
-  locus: div2 10.10
-  atlas_ids:
-  - post-apostolic-house-church
-  role: tradition
-  confidence: assigned
-  note: 'Bishop of Hierapolis and apologist, c. 170s. A second row places his anti-Montanist
-    witness with the Montanism entry.
-
-    '
 - row_id: anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac--fragments-of-claudius-apollinaris-2
   work: Fragments of Claudius Apollinaris
   author: claudius-apollinaris
   locus: div2 10.10
   atlas_ids:
-  - greek-apologists-second-century
+  - post-apostolic-house-church
   role: tradition
   confidence: assigned
   note: 'This same div is headed in the source itself "Claudius Apollinaris, Bishop of

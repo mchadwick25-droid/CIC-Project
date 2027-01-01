@@ -737,7 +737,7 @@ test('a film with a sources text makes its brief\'s notes page from the history 
   for (const [id] of films) {
     const page = read(`tree/notes/${id}.html`);
     assert.equal(page, fs.readFileSync(path.join(root, 'cft-website/tree/notes', `${id}.html`), 'utf8'));
-    assert.match(page, /What the (piece|narrative) claims, and how firmly/);
+    assert.match(page, /<div class="notes-scroll"><table>/);
     assert.doesNotMatch(page.slice(page.indexOf('<main')), /\*\*|\| |^#/m);
   }
 });
@@ -855,6 +855,16 @@ test('a brief video is left off until it has a YouTube id, and while its recordi
   }
 });
 
+test('a story\'s film shows on its story while the page tells the text it was made from, and not after a change', () => {
+  const key = Object.keys(JSON.parse(fs.readFileSync(path.join(root, 'cft-website/video/manifest.json'), 'utf8'))).find(k => !census.movements.some(m => m.id === k));
+  const id = key.replace(/-\d+$/, ''), at = Number(key.slice(id.length + 1));
+  const page = generate(census)(`tree/${id}.html`), story = page.slice(page.indexOf(`<h3 id="story-${at + 1}">`));
+  assert.match(story, /^<h3 id="story-\d+">[^<]+<\/h3><button type="button" class="story-film" data-youtube="[\w-]{11}"/);
+  const c = structuredClone(census);
+  c.movements.find(m => m.id === id).documentedStories[at].text += ' More.';
+  assert.doesNotMatch(generate(c)(`tree/${id}.html`), /class="story-film"/);
+});
+
 test('a brief video id that is not a YouTube id stops the build', () => {
   assert.throws(() => generate(census, null, ['--video', videoDir({ ...matching, youtube: 'https://youtu.be/abc' })]));
 });
@@ -872,6 +882,22 @@ test('a map story shows its player only when its recording exists: a story with 
   for (const s of census.stories) assert.ok(recorded.has(s.id) !== listed.has(s.id), `${s.id}: a story has a recording or is listed without one, never both and never neither`);
   for (const id of listed) assert.ok(census.stories.some(s => s.id === id), `${id}: a listed story is in the census`);
   assert.ok(map.includes("STORIES_WITHOUT_RECORDING.has(s.id)?foldHTML('Read the story'"), 'an unrecorded story opens its text on the card');
+});
+
+test('a film\'s sources page leads to the entry that shows the film, and has no link when none does', () => {
+  const read = generate(census);
+  const films = JSON.parse(fs.readFileSync(path.join(root, 'cft-website/video/manifest.json'), 'utf8'));
+  for (const f of fs.readdirSync(path.join(root, 'Build/tools/video_sources')).filter(f => f.endsWith('.md'))) {
+    const slug = f.slice(0, -3), page = read(`video/${slug}.html`);
+    const link = page.match(/<a class="tree-link" href="\.\.\/tree\/([^"#]+)\.html(?:#([^"]+))?"><img src="([^"]+)"/);
+    const shown = Object.values(films).find(v => v.sources === slug || v.page === slug);
+    assert.equal(Boolean(link), Boolean(shown), slug);
+    if (!link) continue;
+    const entry = read(`tree/${link[1]}.html`);
+    assert.ok(entry.includes(`data-youtube="${shown.youtube}"`), `${slug}: the page it leads to plays the film`);
+    if (link[2]) assert.ok(entry.includes(`id="${link[2]}"`), `${slug}: the story is on the page`);
+    assert.equal(link[3], shown.poster);
+  }
 });
 
 test('a film\'s sources page shows every picture with its credit, keeps the table, and is in the sitemap', () => {

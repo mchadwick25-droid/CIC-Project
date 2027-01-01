@@ -1,5 +1,5 @@
 # Greek original (Lake, Loeb 1917, Perseus / First1KGreek TEI) of the Epistle to Diognetus, already
-# assigned to greek-apologists-second-century and post-apostolic-house-church from ANF01 (under the
+# assigned to post-apostolic-house-church from ANF01 (under the
 # author slug mathetes).
 source_file: pseudo-justin_epistle-to-diognetus-grc_lake1917.txt
 
@@ -9,7 +9,6 @@ assignments:
     author: mathetes
     locus: "file line 87 (TEI <head> 'EPISTOLE PROS DIOGNETON', Greek chapter 1 follows)"
     atlas_ids:
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned

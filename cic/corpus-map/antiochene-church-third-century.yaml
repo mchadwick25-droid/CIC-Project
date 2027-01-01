@@ -3,6 +3,24 @@
 # overwrites it. The filename is the census movement id; that is the join.
 atlas_id: antiochene-church-third-century
 works:
+- row_id: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--a-plea-for-the-christians
+  work: A Plea for the Christians
+  author: athenagoras
+  locus: div2 5.2 under div1 'ATHENAGORAS'
+  role: tradition
+  confidence: assigned
+  note: Athenian apologist, c. 177 - in the entry's window but not its named regions, and
+    the census has no Greek-apologist entry. Placed with the era-1 mainstream entry; a better
+    home may appear in a later survey.
+  source_file: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml
+- row_id: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--the-resurrection-of-the-dead
+  work: The Resurrection of the Dead
+  author: athenagoras
+  locus: div2 5.3 under div1 'ATHENAGORAS'
+  role: tradition
+  confidence: assigned
+  note: Same placement doubt as the Plea.
+  source_file: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml
 - row_id: john-chrysostom_homily-martyr-lucian-grc-lat_migne-pg50--in-sanctum-lucianum-martyrem
   work: In Sanctum Lucianum Martyrem
   author: chrysostom
@@ -230,3 +248,121 @@ works:
 
     '
   source_file: philo_works-v4_yonge1854.txt
+- row_id: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--address-to-the-greeks
+  work: Address to the Greeks
+  author: tatian
+  locus: div2 3.2 under div1 'TATIAN'
+  locus_ids:
+  - iii.ii
+  - iii.ii.i
+  - iii.ii.i/notes
+  - iii.ii.ii
+  - iii.ii.iii
+  - iii.ii.iii/notes
+  - iii.ii.iv
+  - iii.ii.iv/notes
+  - iii.ii.v
+  - iii.ii.v/notes
+  - iii.ii.vi
+  - iii.ii.vi/notes
+  - iii.ii.vii
+  - iii.ii.vii/notes
+  - iii.ii.viii
+  - iii.ii.viii/notes
+  - iii.ii.ix
+  - iii.ii.ix/notes
+  - iii.ii.x
+  - iii.ii.x/notes
+  - iii.ii.xi
+  - iii.ii.xi/notes
+  - iii.ii.xii
+  - iii.ii.xii/notes
+  - iii.ii.xiii
+  - iii.ii.xiii/notes
+  - iii.ii.xiv
+  - iii.ii.xiv/notes
+  - iii.ii.xv
+  - iii.ii.xv/notes
+  - iii.ii.xvi
+  - iii.ii.xvi/notes
+  - iii.ii.xvii
+  - iii.ii.xvii/notes
+  - iii.ii.xviii
+  - iii.ii.xviii/notes
+  - iii.ii.xix
+  - iii.ii.xix/notes
+  - iii.ii.xx
+  - iii.ii.xx/notes
+  - iii.ii.xxi
+  - iii.ii.xxi/notes
+  - iii.ii.xxii
+  - iii.ii.xxii/notes
+  - iii.ii.xxiii
+  - iii.ii.xxiii/notes
+  - iii.ii.xxiv
+  - iii.ii.xxiv/notes
+  - iii.ii.xxv
+  - iii.ii.xxv/notes
+  - iii.ii.xxvi
+  - iii.ii.xxvii
+  - iii.ii.xxvii/notes
+  - iii.ii.xxviii
+  - iii.ii.xxix
+  - iii.ii.xxix/notes
+  - iii.ii.xxx
+  - iii.ii.xxx/notes
+  - iii.ii.xxxi
+  - iii.ii.xxxi/notes
+  - iii.ii.xxxii
+  - iii.ii.xxxii/notes
+  - iii.ii.xxxiii
+  - iii.ii.xxxiii/notes
+  - iii.ii.xxxiv
+  - iii.ii.xxxv
+  - iii.ii.xxxv/notes
+  - iii.ii.xxxvi
+  - iii.ii.xxxvii
+  - iii.ii.xxxvii/notes
+  - iii.ii.xxxviii
+  - iii.ii.xxxix
+  - iii.ii.xxxix/notes
+  - iii.ii.xl
+  - iii.ii.xl/notes
+  - iii.ii.xli
+  - iii.ii.xlii
+  - iii.ii.xlii/notes
+  role: tradition
+  confidence: assigned
+  language: eng
+  note: 'Tatian sits awkwardly across two entries: a pupil of Justin writing in Rome (pahc''s
+    window and region), later returned east and claimed as a forefather by the Syriac tradition,
+    which the syr world already reaches through his Diatessaron in anf09. The row is `assigned`:
+    the Address is inside this entry''s window on every dating read (c. 150-172, Contested);
+    his later Encratite turn is reported by Irenaeus (Adv. haer. I.28.1) and is a disclosure
+    duty, not a reason to hold the row provisional.'
+  source_file: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml
+- row_id: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--theophilus-to-autolycus
+  work: Theophilus to Autolycus
+  author: theophilus
+  locus: div2 4.2 under div1 'THEOPHILUS'
+  role: tradition
+  confidence: assigned
+  note: Theophilus, bishop of Antioch, c. 180 - squarely in the entry's window and named region.
+  source_file: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml
+- row_id: theophilus_ad-autolycum-grc-lat_otto1861--theophilus-to-autolycus
+  work: Theophilus to Autolycus
+  author: theophilus
+  locus: file line 2571 (heading 'LIBER PRIMUS' (Book I, after the prolegomena))
+  role: tradition
+  confidence: assigned
+  note: 'Latin translation (Otto) second witness of the ALREADY-PRESENT English entry for
+    this work (source_file anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml)
+    in the bucket(s) named here. SECOND WITNESS ONLY, because of scan quality (cic/texts/INTAKE.md
+    section 2 and 6): the OCR of this scan holds zero Greek-script characters: every Greek
+    passage is Latin-letter noise. Only Otto''s Latin translation and Latin notes are real
+    text. Not to be quoted as the original until a clean witness is vendored or the page image
+    is checked. Otto, Corpus apologetarum vol. VIII (Jena, 1861). No clean Greek Theophilus
+    is vendored. Mirrors the English twin''s role and confidence exactly.
+
+    '
+  source_file: theophilus_ad-autolycum-grc-lat_otto1861.txt
