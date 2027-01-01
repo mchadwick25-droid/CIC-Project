@@ -30,28 +30,27 @@ All were opened at the Internet Archive or the sites named, except those marked 
 | The house, the clerical guests, the open Bible | Foxe 115 | Foxe's informant is not named; Tyndale confirms trouble with local clergy (Walter 394–395) |
 | The lady's question | Foxe 115–116, "as Tyndale reported" | Foxe alone. She was Lady Walsh, of Little Sodbury. Our wording is a paraphrase |
 | "Better without God's laws than the pope's"; the boy at the plough | Foxe 117 | Foxe alone, about forty years on. The saying echoes Erasmus, who in 1516 had wished that the farmer might sing Scripture at the plough |
-| The English law and its reason | Council of Oxford, 1408, Pollard 79–81 | Firm. It required approval; no approved version is known to have followed. Some older copies were licensed or tolerated (Pollard 3) |
+| The English law and its reason | Council of Oxford, 1408, Pollard 79–81 | Firm. It required approval; no approved version is known to have followed. Older copies were tolerated: More had seen some, known to the bishop and left "in laymen's hands—and women's too" (More 3.15, p. 317; Pollard 3, 80 note). He took these for versions older than Wyclif; the copies we know of are Wycliffite |
 | Other countries had printed Bibles | German from 1466, about eighteen before Luther; Dutch Old Testament, 1477 | Firm in general. Not every country was free: a French version was condemned in Paris (Pollard 124) |
 | "Except the Scripture were plainly laid before their eyes" | Preface to Genesis, 1530, Walter 394 | His own words. "Impossible to establish lay people in any truth" is his phrase too |
 | The bishop of London; "no place to do it in all England" | Walter 395–396 | His own words. He was Cuthbert Tunstall, a scholar whom Erasmus praised |
 | New Testament from Greek, with Luther's German; in secret | Pollard 4, 104–108 | Firm. A first printing at Cologne in 1525 was stopped; the complete book was printed at Worms |
 | "Sing, dance, and leap for joy" | *A Pathway into the Holy Scripture*, Walter 8; first in the 1525 prologue | His words, in a prologue that reworks Luther's |
-| The dishes and the apostle | *The Wicked Mammon*, 1528, Walter 100–102 | His. "The tasks differ" shortens "if thou compare deed to deed, there is difference" |
+| The dishes and the apostle | *The Wicked Mammon*, 1528, Walter 100–102 | His. "Between the tasks there is a difference" shortens "if thou compare deed to deed, there is difference" |
 | The books burned | Ridley's letter, 1527, Pollard 125; More 3.8 | Firm |
 | More on an English Bible | More 3.16, Pollard 81–86 | Firm |
 | The false coin | More 3.8, p. 285 | Firm |
 | "Congregation", "love"; "yet is not love always charity" | More 3.8, pp. 285–289 | More's words are "yet is not, ye wot well, love always charity"; "ye wot well" ("as you well know") is left out. He also objected to "senior" for "priest", which Tyndale changed to "elder" |
 | "I say not, charity God" | Answer 21 | His words |
-| "Shaven flock" who "shore the whole world" | Answer 13 | His words: "the shaven flock of them that shore the whole world". A few pages on he likens More to Judas |
+| More likened to Judas | Answer 15–16 | Firm. He also calls the clergy "the shaven flock of them that shore the whole world" (13) |
 | "Let there be light" | Pentateuch, Genesis 1:3 | See the phrases below |
-| Fear of rebellion | Tyndale's report of the charge, Pollard 93 | The German peasants' rising of 1525 gave it force |
-| No subject may resist a king | *The Obedience of a Christian Man*, 1528, Walter 177 | Firm. He held that one must still refuse a command against God, and suffer for it |
+| Fear of rebellion | Tyndale's report of what unnamed clergy said, Pollard 93 | The German peasants' rising of 1525 gave it force |
+| Never rise against a king; refuse a command against God | *The Obedience of a Christian Man*, 1528, Walter 177 and 332: if rulers "command to do evil, we must then disobey, and say, 'We are otherwise commanded of God;' but not to rise against them" | Firm |
 | The king's marriage | Prelates 319–321 and following | Firm. He thought that the marriage to Catherine of Aragon should stand |
-| The field; "My name is Tyndale"; exile, hunger, cold; tears; the offer | Stephen Vaughan to Henry VIII, April and 20 May 1531, Walter's notice | Vaughan reports near word for word, he says, but he liked Tyndale and was writing to please a king. There were at least two meetings, joined here. The tears and the offer belong to the later one. "Had tears in his eyes" is Vaughan's "water stood in his eyes" |
+| The field; "My name is Tyndale"; exile, hunger, cold; tears; the offer | Stephen Vaughan to Henry VIII, April and 20 May 1531, Walter's notice | Vaughan reports near word for word, he says, but he liked Tyndale and was writing to please a king. The field is the April meeting; the tears and the offer, a later one. The minister was Thomas Cromwell. The hope of mercy was a clause he added to a letter which also said that Henry was glad to be rid of Tyndale, and that the agent should stop persuading him to return. "Had tears in his eyes" is Vaughan's "water stood in his eyes" |
 | No answer recorded | Walter's notice | We have not found one. An angry royal message of that spring answers Vaughan's earlier report, not this offer |
 | Phillips, the passage, the pointing finger | Foxe 121–123 | From the landlord, Thomas Poyntz, who was away that day and heard it from the officers. Hall confirms the betrayal by an Englishman studying at Louvain |
-| Who paid him | | Unknown. Suspicion fell on English bishops (Hall) |
-| The letter | Latin in Demaus 437–438; the autograph is in Brussels | Firm that it is his. Undated and with no name on it; probably autumn 1535, to the castle's governor |
+| The letter | Latin in Demaus 437–438; the autograph is in Brussels | Firm. Signed "W. Tindalus", but undated and with no addressee named; probably autumn 1535, to the castle's governor |
 | Trial; faith alone | Arblaster; Demaus 423–430, from the replies of the theologian Jacobus Latomus | Firm |
 | Five hundred days | Arblaster: payment for 501 days | Firm. The usual date of death, 6 October, is doubted; Hall says September |
 | The last words | Foxe 127 | Foxe alone. Hall, earlier, tells of the death without them |
@@ -74,6 +73,8 @@ All were opened at the Internet Archive or the sites named, except those marked 
 ## What the narrative leaves out
 
 - **A favourite story.** Hall tells how the bishop of London paid for copies to burn, and so paid for the next edition. It is lively and partisan. That the archbishop of Canterbury bought up copies in 1527 is certain (Pollard no. XVIII).
+- **Who paid Phillips.** Not known. He had money to spend, and Hall reports that many suspected English bishops.
+- **"The powers that be are ordained of God"**, his wording of Romans 13, the text behind his teaching on kings.
 - **Helpers.** Humphrey Monmouth, a London cloth merchant, lodged and paid him. Poyntz was himself arrested while trying to free him, and escaped. Thomas Cromwell wrote on his behalf.
 - **Thomas More.** As chancellor he pursued heretics, and defended their burning. He was beheaded in July 1535, while Tyndale was in prison, for refusing to accept Henry as head of the English church.
 - **John Frith**, Tyndale's friend, burned in London in 1533. To him Tyndale wrote: "I never altered one syllable of God's word against my conscience" (Walter's notice).
