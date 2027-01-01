@@ -2,7 +2,7 @@
 
 python -m hl.archive source --git REPO --commit SHA --to DIR PATH [PATH ...]
 python -m hl.archive pack --to OUT --version NAME --commit SHA library=DIR assets=DIR source=DIR
-python -m hl.archive send --from OUT --account ID --bucket NAME --version NAME      (needs CLOUDFLARE_API_TOKEN)
+python -m hl.archive send --from OUT --account ID --bucket NAME --version NAME      (needs R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY)
 
 `source` takes the named files and folders from one commit, as they were committed. Each archive is an ordinary .tar.gz under 300 MB. `index.json` lists them with their fingerprints. A version is never written twice.
 """
@@ -10,18 +10,16 @@ import argparse
 import gzip
 import hashlib
 import json
-import os
 import subprocess
+import sys
 import tarfile
-import urllib.parse
-import urllib.request
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 from .bag import Incomplete, digest, making, problems, stop_if
 
 LIMIT = 270_000_000
-API = "https://api.cloudflare.com/client/v4/accounts/{}/r2/buckets/{}/objects"
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "portable"))
 
 
 def source(repo: str, commit: str, out: Path, paths: list[str]) -> int:
@@ -73,20 +71,13 @@ def pack(folders: dict[str, Path], out: Path, version: str, about: dict) -> dict
     return index
 
 
-def ask(url, method="GET", data=None, kind="application/octet-stream"):
-    head = {"Authorization": "Bearer " + os.environ.get("CLOUDFLARE_API_TOKEN", "")}
-    if data is not None:
-        head["Content-Type"] = kind
-    with urllib.request.urlopen(urllib.request.Request(url, data, head, method=method), timeout=600) as r:
-        return json.load(r)
-
-
 def send(folder: Path, account: str, bucket: str, version: str) -> int:
     """Sends the archives first and the index last, so a version without an index is known to be unfinished."""
     index = json.loads((folder / "index.json").read_text())
     stop_if([a["name"] for a in index["archives"] if digest(folder / a["name"]) != a["sha256"]], "archives that do not match the index")
-    place = API.format(account, bucket)
-    there = {o["key"]: o["etag"] for o in ask(f"{place}?" + urllib.parse.urlencode({"prefix": version + "/", "per_page": 1000}))["result"]}
+    from recover import Bucket
+    store = Bucket(account, bucket, version)
+    there = store.there()
     if f"{version}/index.json" in there:
         raise Incomplete(f"FAILED: {version} is already stored and complete. Use a new version name.")
 
@@ -95,10 +86,8 @@ def send(folder: Path, account: str, bucket: str, version: str) -> int:
         mine, key = hashlib.md5(data).hexdigest(), f"{version}/{name}"
         if there.get(key) == mine:
             return
-        if key in there:
-            raise Incomplete(f"FAILED: a different {key} is already stored")
-        got = ask(f"{place}/{urllib.parse.quote(key)}", "PUT", data)["result"]
-        stop_if([] if got["etag"].strip('"') == mine else [key], "arrived changed")
+        stop_if([key] if key in there else [], "a different file is already stored under this name")
+        stop_if([] if store.put(name, data) == mine else [key], "arrived changed")
         print("stored", key, len(data), flush=True)
 
     with ThreadPoolExecutor(3) as pool:

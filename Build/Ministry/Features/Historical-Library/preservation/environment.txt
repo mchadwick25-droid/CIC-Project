@@ -10,6 +10,7 @@ pytest 9.2.0
 
 For searching by meaning only (with models fetched from outside):
 numpy 2.6.0
+model2vec 0.13.0
 torch 2.16.0+cpu
 transformers 5.27.1
 sentence-transformers 6.3.0

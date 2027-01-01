@@ -4,15 +4,19 @@ Use this if the computer or the session that made the Library is gone. You need 
 
 ## 1. Get permission
 
-The copy is in a private Cloudflare R2 bucket named `historical-library`, in the project's own Cloudflare account. Its folders are versions, such as `v1`. The account owner opens the Cloudflare dashboard, goes to **R2**, then **Manage API tokens**, and makes a token that can read that bucket. The owner also gives you the account ID, which is shown on the same page.
+The copy is in a private Cloudflare R2 bucket named `historical-library`, in the project's own Cloudflare account. Its folders are versions, such as `v1`. The account owner opens the Cloudflare dashboard, goes to **R2 Object Storage**, then **Manage API tokens**, and makes a token with **Object Read only** permission for that one bucket. Cloudflare then shows an Access Key ID and a Secret Access Key. The owner also gives you the account ID.
 
-Put the token in your terminal. Do not write it in a file:
+Put the two keys in your terminal. Do not write them in a file:
 
 ```bash
-export CLOUDFLARE_API_TOKEN=the-token
+export R2_ACCESS_KEY_ID=the-id
 ```
 
-Without a token, the owner can download the archives and `index.json` from the dashboard by hand. Then use `--from FOLDER` in place of the account, bucket and version below.
+```bash
+export R2_SECRET_ACCESS_KEY=the-secret
+```
+
+Without keys, the owner can download the archives and `index.json` from the dashboard by hand. Then use `--from FOLDER` in place of the account, bucket and version below.
 
 ## 2. Bring it back
 

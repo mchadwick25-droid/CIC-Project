@@ -1,6 +1,7 @@
 """Bring the preserved Library back, and check it. Python 3.12 or later, nothing to install.
 
-python3 recover.py fetch --to DIR --account ID --bucket NAME --version NAME     (needs CLOUDFLARE_API_TOKEN)
+python3 recover.py fetch --to DIR --account ID --bucket NAME --version NAME
+                                                                                (needs R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY)
 python3 recover.py fetch --to DIR --from FOLDER                                 (archives already downloaded)
 python3 recover.py check --in DIR --baseline baseline.json
 python3 recover.py film --in DIR --film film:the-wells --to DIR                 (one film's working folder, and the program that renders it)
@@ -10,7 +11,9 @@ fingerprints taken from the original project before anything was packed.
 """
 import argparse
 import csv
+import datetime
 import hashlib
+import hmac
 import json
 import os
 import shutil
@@ -18,6 +21,7 @@ import sys
 import tarfile
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree
 from multiprocessing import Pool
 from pathlib import Path
 
@@ -38,16 +42,47 @@ class Folder:
 
 
 class Bucket:
+    """A private R2 bucket, read and written with an R2 access key (the S3 way of signing requests)."""
+
     def __init__(self, account, bucket, version):
-        self.place = f"https://api.cloudflare.com/client/v4/accounts/{account}/r2/buckets/{bucket}/objects/{urllib.parse.quote(version)}/"
+        self.host, self.base = f"{account}.r2.cloudflarestorage.com", f"/{bucket}"
+        self.version = version
+        self.key, self.secret = os.environ.get("R2_ACCESS_KEY_ID", ""), os.environ.get("R2_SECRET_ACCESS_KEY", "")
+        if not self.key or not self.secret:
+            sys.exit("FAILED: set R2_ACCESS_KEY_ID and R2_SECRET_ACCESS_KEY first")
+
+    def ask(self, path="", method="GET", data=b"", query="", extra=None):
+        now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+        scope = f"{now[:8]}/auto/s3/aws4_request"
+        path, body = self.base + urllib.parse.quote(path), hashlib.sha256(data).hexdigest()
+        head = {"host": self.host, "x-amz-content-sha256": body, "x-amz-date": now, **(extra or {})}
+        names = ";".join(sorted(head))
+        plain = "\n".join([method, path, query, *(f"{k}:{head[k]}" for k in sorted(head)), "", names, body])
+        sign = ("AWS4" + self.secret).encode()
+        for part in (now[:8], "auto", "s3", "aws4_request"):
+            sign = hmac.new(sign, part.encode(), "sha256").digest()
+        text = f"AWS4-HMAC-SHA256\n{now}\n{scope}\n{hashlib.sha256(plain.encode()).hexdigest()}"
+        mark = hmac.new(sign, text.encode(), "sha256").hexdigest()
+        head["Authorization"] = f"AWS4-HMAC-SHA256 Credential={self.key}/{scope}, SignedHeaders={names}, Signature={mark}"
+        url = f"https://{self.host}{path}" + (f"?{query}" if query else "")
+        return urllib.request.urlopen(urllib.request.Request(url, data if method == "PUT" else None, head, method=method), timeout=600)
 
     def get(self, name, to):
-        ask = urllib.request.Request(self.place + name, headers={"Authorization": "Bearer " + os.environ.get("CLOUDFLARE_API_TOKEN", "")})
         try:
-            with urllib.request.urlopen(ask, timeout=600) as r, open(to, "wb") as out:
+            with self.ask(f"/{self.version}/{name}") as r, open(to, "wb") as out:
                 shutil.copyfileobj(r, out, 1 << 20)
         except OSError as wrong:
             sys.exit(f"FAILED: {name} could not be fetched: {wrong}")
+
+    def there(self):
+        with self.ask(query="list-type=2&max-keys=1000&prefix=" + urllib.parse.quote(self.version + "/", safe="")) as r:
+            listed = xml.etree.ElementTree.fromstring(r.read())
+        return {x.find("{*}Key").text: x.find("{*}ETag").text.strip('"') for x in listed.findall("{*}Contents")}
+
+    def put(self, name, data):
+        """Stores one file, and is refused by the bucket itself if anything already has that name."""
+        with self.ask(f"/{self.version}/{name}", "PUT", data, extra={"if-none-match": "*"}) as r:
+            return r.headers["ETag"].strip('"')
 
 
 def fetch(store, to):
