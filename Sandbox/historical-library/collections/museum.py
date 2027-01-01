@@ -15,9 +15,9 @@ from pathlib import Path
 
 
 def ask(url):
-    for wait in (1, 4, 12):
+    for wait in (1, 5):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "picture-catalogue/1.0"}), timeout=25) as reply:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "HistoricalPictureCatalogue/1.0 (automated; low volume) python-urllib"}), timeout=12) as reply:
                 return json.load(reply)
         except Exception as trouble:
             time.sleep(wait)
@@ -29,13 +29,20 @@ def bare(text):
     return " ".join(re.sub(r"<[^>]+>", " ", str(text or "")).split())[:400]
 
 
+def commons(sources):
+    """Fifty pictures to a question, which is how Wikimedia asks to be used."""
+    names = {urllib.parse.unquote(s.split("/wiki/")[1].split("?")[0]).replace("_", " "): s for s in sources if "commons.wikimedia.org/wiki/File:" in s}
+    found, titles = {}, list(names)
+    for n in range(0, len(titles), 50):
+        got = ask("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "extmetadata", "titles": "|".join(titles[n:n + 50])}))
+        for page in got.get("query", {}).get("pages", {}).values():
+            more = {k: bare(v.get("value")) for k, v in (page.get("imageinfo") or [{}])[0].get("extmetadata", {}).items()}
+            if more and page["title"] in names:
+                found[names[page["title"]]] = {"from": "Wikimedia Commons", "title": more.get("ObjectName"), "date": more.get("DateTimeOriginal"), "maker": more.get("Artist"), "licence": more.get("LicenseShortName"), "licence_page": more.get("LicenseUrl"), "credit": more.get("Credit")}
+    return found
+
+
 def look(source):
-    if "commons.wikimedia.org/wiki/File:" in source:
-        name = urllib.parse.unquote(source.split("/wiki/")[1].split("?")[0])
-        got = ask("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "extmetadata", "titles": name}))
-        page = next(iter(got.get("query", {}).get("pages", {}).values()), {})
-        more = {k: bare(v.get("value")) for k, v in (page.get("imageinfo") or [{}])[0].get("extmetadata", {}).items()}
-        return {"from": "Wikimedia Commons", "title": more.get("ObjectName"), "date": more.get("DateTimeOriginal"), "maker": more.get("Artist"), "licence": more.get("LicenseShortName"), "licence_page": more.get("LicenseUrl"), "credit": more.get("Credit")} if more else got
     met = re.search(r"metmuseum\.org/art/collection/search/(\d+)", source)
     if met:
         got = ask("https://collectionapi.metmuseum.org/public/collection/v1/objects/" + met[1])
@@ -52,8 +59,9 @@ def main():
     place = Path(sys.argv[1])
     pictures = [json.loads(line) for line in open(place / "pictures.jsonl", encoding="utf-8")]
     sources = sorted({p["source"] for p in pictures})
-    with ThreadPoolExecutor(6) as pool:
+    with ThreadPoolExecutor(3) as pool:
         found = dict(zip(sources, pool.map(look, sources)))
+    found |= commons(sources)
     with open(place / "picture_records.jsonl", "w", encoding="utf-8") as out:
         for picture in pictures:
             record = found[picture["source"]]
