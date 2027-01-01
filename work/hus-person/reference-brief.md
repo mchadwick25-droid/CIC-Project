@@ -14,7 +14,7 @@ Almost everything intimate comes from Hus's own letters and from Peter of Mlado�
 
 | In the narrative | Source | How firm |
 |---|---|---|
-| The hooded priest, warned of; "Hood! Write that down…"; "he carried it, but he took away some of the truth" | Hus's notes beside the testimony of the priest Protiva, Doc. 176. Published text: *Kuklíku! napiš to, a nes na onu stranu! I nesl jest, ale utrhl pravdy.* Palacký explains "the other side" as the Lesser Town, to the archbishop | Hus's own claim. The testimony dates the sermon to about 1409. Protiva was a witness against him in 1414 |
+| The hooded priest, warned of; "Hood! Write that down…"; "he carried it, but he took away some of the truth" | Hus's notes beside the testimony of the priest Protiva, Doc. 176. Published text: *Kuklíku! napiš to, a nes na onu stranu! I nesl jest, ale utrhl pravdy.* Palacký explains "the other side" as the Lesser Town, to the archbishop | Hus's own claim. Hus says he had been told that the man came *ad tentandum*, to test or trap him. The testimony dates the sermon to about 1409. Protiva was a witness against him in 1414 |
 | Built for Czech preaching, 1391 | Foundation, Lützow 74–75; Doc. 169 | Firm |
 | "Three thousand" | Michael de Causis, his accuser in Rome, 1412: *in numero trium millium et plurium*, Doc. 169–70 | The accuser's figure. Lützow thinks over a thousand |
 | Christ painted on the walls | The dream, Doc. 93; Letters 190–94. Texts were painted there too | Good |
@@ -22,8 +22,8 @@ Almost everything intimate comes from Hus's own letters and from Peter of Mlado�
 | Debt to Wyclif; condemned | Doc. 184; Decrees, sessions 8 and 15. Wyclif had been condemned by church authorities in England and Prague before the council did so in May 1415 | Firm |
 | Church as the chosen; Christ its head; a bad pope has the office but not worthily | *The Church*; Doc. 301, 310 | His repeated explanation. The council did not accept it as an account of his books |
 | "To rebel against an erring pope is to obey Christ" | *The Church*, p. 211 (1413) | Firm. In his text the "erring pope" is one who acts against Christ |
-| Gerson | To the archbishop of Prague, 24 September 1414, Doc. 528, 185–88. Summarized, not quoted. He also calls for "fire and sword" rather than argument, and grants that the clergy's vices "abound too much" | Firm |
-| Pope John XXIII's offer, 1412; Páleč | Letters 69 and following; Doc. 246, 726. Forgiveness of sins for those who fought or contributed; the church's teaching required repentance and confession as well | Firm. Peter says Páleč had at first told friends the document had errors one could touch with the hand |
+| Gerson | To the archbishop of Prague, 24 September 1414. That no one can know who is worthy, Doc. 185; that such authority would be "most uncertain and unstable", political and spiritual alike, Doc. 528. Summarized, not quoted. He also calls for "fire and sword" rather than argument, and grants that the clergy's vices "abound too much" | Firm |
+| Pope John XXIII's offer, 1412; Páleč | Letters 69 and following; Doc. 246, 726. The war was against Ladislas, king of Naples. Those who defended the offer in Prague stated it as for the "truly penitent, confessed and contrite" (Doc. 451, 455) | Firm. Peter says Páleč had at first told friends the document had errors one could touch with the hand, but did not dare oppose it, because this pope had once had him seized and robbed at Bologna |
 | "That chapel full of gold" | Hus's answer to a witness, Doc. 184: he would not take the chapel full of gold "to draw back from the truth that I have come to know from Wyclif's words", not because it is Wyclif's truth but because it is Christ's | His correction of a hostile report. Undated; before 1414 |
 | Leaving Prague | October 1412, because services were stopped wherever he was. He was later unsure that he did right (Lützow 163) | Firm |
 | The letter of protection | Speyer, 18 October 1414, Doc. 237–38: *transire, stare, morari et redire libere* | Firm. Hus had set out before it reached him |
@@ -31,20 +31,20 @@ Almost everything intimate comes from Hus's own letters and from Peter of Mlado�
 | Arrest; no promise could protect a heretic | 28 November 1414, Doc. 248–52; Richental 78: the learned told the king that by no law could a heretic have safe conduct. Sigismund on 7 June, Doc. 284 | Firm that it was argued |
 | Prison beside a latrine | Doc. 252. Later Gottlieben castle, then the Franciscan house | Peter's account |
 | The dream | Doc. 93; Letters 191. Undated, placed by editors in March 1415. He took the pictures to be the life of Christ painted in people's hearts by preachers better than himself (Letters 193) | His own account |
-| The hearings | 5, 7 and 8 June 1415, Doc. 273–315. The narrative draws the three together. "We cannot judge by your conscience" is Cardinal Pierre d'Ailly, 7 June (Doc. 278), about the witnesses; the exchange on abjuring is 8 June (Doc. 308–10) | Peter was present on the 7th and 8th |
+| The hearings | 5, 7 and 8 June 1415, Doc. 273–315. The narrative draws the three together. "We cannot judge by your conscience" is Cardinal Pierre d'Ailly, 7 June (Doc. 278), answering his appeal to God and his conscience against the witnesses; the council's answer on the scholars, and the exchange on abjuring, are 8 June (Doc. 308–10) | Peter was present on the 7th and 8th |
 | Two kinds of article | Those from witnesses, and those from his books. He said that many of the second kind had also been cut or twisted | See below |
 | "That is not what the word means" | *Domine rex, hoc non sonat illud vocabulum vel verbum "abjurare"*, Doc. 309. The king: *ego volo abjurare omnes errores … non tamen oportet, quod aliquem prius tenui* | Peter's report |
 | Sigismund to the council | Doc. 314–15. He did not notice that the Czechs were still at the window | Peter's report |
-| The offer to swear; not enough | Doc. 136: *ego jurabo, quod numquam illos errores … tenui*; "and at once they draw back" | Hus's letter |
-| Páleč weeps | 23 June, Doc. 128; about 24 June, Doc. 136 | Hus's letters |
+| The offer to swear; not enough | Doc. 136: *ego jurabo, quod numquam illos errores … tenui*; "and at once they draw back". The errors meant are those *attestatos*, sworn to by witnesses, not the articles from his books | Hus's letter |
+| Páleč weeps | 23 June, Doc. 129; about 24 June, Doc. 136 | Hus's letters |
 | Hard to rejoice; Christ afraid | 23 June, Doc. 130 | Hus's letter |
 | Greetings | To Martin, 16 June, in Latin, Doc. 120: *sutores, sartores et scriptores* | Hus's letter |
 | Letter to Bohemia | 10 June, in Czech, Doc. 115–16: *abyste se milovali, dobrých násilím tlačiti nedali a pravdy každému přáli* | Hus's letter |
-| 6 July | Doc. 317–23. At the stake he said that he would gladly die in the truth of the gospel he had taught "from the sayings and expositions of the holy doctors", that is, the church's own teachers | Peter's account |
+| 6 July | Doc. 317–23. At the stake he said that he would gladly die in the truth of the gospel he had taught "from the sayings and expositions of the holy doctors", that is, the church's own teachers | Peter's account. The fear of leading astray the many he had taught: *ne tantam multitudinem, cui praedicavi, scandalisem*, Doc. 320 |
 | Singing in the fire | Doc. 323: "Christ, Son of the living God, have mercy on us"; "have mercy on me"; "who was born of the Virgin Mary". **Richental (p. 81) says that he cried out terribly and was soon burned** | Two accounts that differ; both may be true |
 | What followed | Letter of 452 nobles, September 1415 (Lützow 338–39); first crusade against the Hussites under Sigismund, 1420 | Firm |
 | Coat and shoes | Doc. 323; the ashes were then put in the Rhine | Peter's account |
-| The fur cloak | 29 June, Doc. letter to friends; Letters 274: *Petre, amice carissime, pellicium tibi serva in mei memoriam* | Hus's letter. We do not know whether Peter received it |
+| The fur cloak | 29 June, Doc. letter to friends; Letters 274: *Petre, amice carissime, pellicium tibi serva in mei memoriam* | Hus's letter. We do not know whether Peter received it. After the arrest Peter had brought him his fur coat (Doc. 252) |
 
 Translations are ours, in present-day English, checked against the Latin and Czech in Palacký and Erben.
 
@@ -66,6 +66,8 @@ Hus came to think that Sigismund had "acted deceitfully throughout" (Letters 270
 
 ## What the narrative leaves out
 
+- **More from the letter to Bohemia.** If any had seen frivolous ways in him, they should not copy them, but pray for him. Craftsmen should do their work faithfully "and take delight in it", or "enjoy its fruits" (*a jeho požívali*; the Czech allows both).
+- **His name.** *Hus* is Czech for goose, and he often joked about it: "If you love your poor Goose…" (Letters, March 1415).
 - **Czechs and Germans.** In 1409 the king of Bohemia gave the Czechs control of Prague's university, and the German masters left. Hus supported it, and had preached that Czechs were treated worse than dogs in their own country. He also wrote that he loved "a good German more than a bad Czech, even if he were my own brother" (Doc. 168).
 - **Three young men** who spoke against the indulgences in church were beheaded in 1412 and buried at Bethlehem Chapel.
 - **Women.** Devout women lived near the chapel, and Hus wrote *The Daughter* for them; he greets several from prison. He also repeated harsh inherited warnings about women.
