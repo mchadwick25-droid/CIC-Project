@@ -34,4 +34,9 @@
 
 **Length.** About 1,000 words, not above 1,150.
 
-**For Mark to decide.** Whether Lérins, Cassian and the argument over grace should have a profile of their own (recommended); whether Trier has the right share.
+**Changed after the plan review.** The community gets the fullest space it can; one village scene with a second in brief, and the funeral goes to the Brief; Trier is told mainly through the second visit; Lérins is not named in the narrative; the ending does not say that the pope meant Martin's kind or Lérins.
+
+**For Mark to decide.**
+1. Whether the south (Lérins, Cassian at Marseille, Vincent, the argument over grace) should have a profile of its own. Recommended.
+2. Length: about 1,300 words, a little over nine minutes. One reviewer could cut to 1,150; the other thinks that a whole scene would be lost. The first to go would be the silver and the captives.
+3. The ending: the pope's letter of 428, or Martin's death and burial.
