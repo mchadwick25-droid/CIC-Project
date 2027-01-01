@@ -10,7 +10,7 @@ Macrina, about 327 to 379. Places are in Gregory of Nyssa, *Life of Macrina*, tr
 |---|---|---|
 | Born about 1,700 years ago | No source gives the year. About 327 is the usual estimate | Estimate |
 | Rich Christian family | 980C-D: wealth, and grandparents punished for their faith | Firm |
-| Land in Cappadocia and Pontus | Clarke's introduction: "estates in Cappadocia and Pontus". Father known in Pontus (982B); the house was by the river Iris in Pontus (968A-B). Basil and Gregory were bishops in Cappadocia | Firm |
+| Land in Cappadocia and Pontus | Clarke's introduction: "estates in Cappadocia and Pontus". Father known in Pontus (982B); the house was on the family estate at Annesi, by the river Iris in Pontus (Clarke's introduction, section III). Basil and Gregory were bishops in Cappadocia | Firm |
 | Promised at twelve; the young man died; she refused others | 964A-C | Firm |
 | "Only away" | 964D: "absent only, not dead; it was wrong not to keep faith with the bridegroom who was away" | Gregory's report |
 | Would not leave her mother | 964D-966A | Firm |
