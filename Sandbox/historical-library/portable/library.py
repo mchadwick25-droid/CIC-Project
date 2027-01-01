@@ -99,16 +99,84 @@ def build():
     print(f"{n} passages ready to search")
 
 
-def find(query, k=8):
-    known = editions()
-    q = " OR ".join(f'"{w}"' for w in re.findall(r"\w+", query.lower()) if w not in STOP)
-    for e, a, b, h in sqlite3.connect(DATA / "library.db").execute("""SELECT edition,start,"end",heading FROM
-            (SELECT rowid r, bm25(words,1.0,0.3) s FROM words WHERE words MATCH ? ORDER BY s LIMIT ?) JOIN passages ON n=r ORDER BY s""", (q, k)):
+def common(con):
+    """Words in so many passages that they do not help to tell them apart."""
+    kept = DATA / "library.common.json"
+    if not kept.exists():
+        con.execute("CREATE VIRTUAL TABLE temp.seen USING fts5vocab(main, words, row)")
+        kept.write_text(json.dumps([r[0] for r in con.execute("SELECT term FROM temp.seen WHERE doc>=120000")]))
+    return set(json.loads(kept.read_text()))
+
+
+def ranked(con, text, endings, usual, k=100):
+    got = [w for w in dict.fromkeys(re.findall(r"\w+", text.lower())) if w not in STOP and len(w) > 1 and bare(w) not in usual]
+    terms = [f'"{w[:-2]}"*' if endings and len(w) > 7 else f'"{w}"' for w in got]
+    return [r[0] for r in con.execute("SELECT rowid FROM words WHERE words MATCH ? ORDER BY bm25(words,1.0,0.3) LIMIT ?", (" OR ".join(terms), k))] if terms else []
+
+
+def bare(text):
+    return "".join(c for c in unicodedata.normalize("NFD", text.lower()) if not unicodedata.combining(c))
+
+
+def together(lists):
+    score = {}
+    for got in lists:
+        for place, n in enumerate(got):
+            score[n] = score.get(n, 0) + 1 / (10 + place)
+    return sorted(score, key=lambda n: -score[n])
+
+
+def find(ways, k=8):
+    """Each way is the question again: in other words, or in Latin, Greek, French, German and so on. The answers are put together."""
+    con, known = sqlite3.connect(DATA / "library.db"), editions()
+    usual = common(con)
+    lists = [ranked(con, ways[0], False, usual)] + [together([ranked(con, w, False, usual), ranked(con, w, True, usual)]) for w in ways[1:]]
+    for n in together(lists)[:k]:
+        e, a, b, h = con.execute('SELECT edition,start,"end",heading FROM passages WHERE n=?', (n,)).fetchone()
         print(f"{known[e]['title'][:100]}\n{e}:{a}-{b}\n{clean(read(known[e])[a:b], known[e]['format'] != 'plain')[:400]}\n")
 
 
+def show(address, around=600):
+    """One passage, with what stands before and after it."""
+    edition, span = address.rsplit(":", 1)
+    a, b = map(int, span.split("-"))
+    row = editions()[edition]
+    raw = read(row)
+    for name, text in (("before", raw[max(0, a - around):a]), ("PASSAGE", raw[a:b]), ("after", raw[b:b + around])):
+        print(f"[{name}] {clean(text, row['format'] != 'plain')}\n")
+
+
+def about(name):
+    """Everything in every collection that is linked to a person, church, council, story, film or work."""
+    place = next(p for p in (DATA / "collections", DATA) if (p / "relationships.jsonl").exists())
+    get = lambda f: [json.loads(x) for x in (place / (f + ".jsonl")).open(encoding="utf-8")]
+    label, hits, want = {}, [], bare(name)
+    for f in ("tree", "people", "works", "films", "research", "recordings", "pictures"):
+        for r in get(f):
+            label[r["id"]] = r.get("name") or r.get("title") or r.get("caption") or r.get("path")
+            if f in ("tree", "people", "works", "films") and want in bare(" ".join([str(label[r["id"]]), r.get("original_title") or ""])):
+                hits.append(r["id"])
+    near, links = {}, get("relationships")
+    sure = {"is the same person as", "is about", "wrote or issued", "is a copy of", "contains"}
+    wide = set(hits)
+    for r in links:
+        if r["link"] in sure and r["to"] in hits and r["from"].startswith(("person:", "film:")):
+            wide.add(r["from"])
+        if r["link"] in sure and r["from"] in hits and r["to"].startswith(("tree:", "work:")):
+            wide.add(r["to"])
+    for r in links:
+        for one, other in ((r["from"], r["to"]), (r["to"], r["from"])):
+            if one in wide:
+                near.setdefault(other.split(":")[0], {}).setdefault(other, (r["link"], r["state"]))
+    print(f"{name}: " + "; ".join(str(label.get(h, h)) for h in sorted(wide)) + "\n")
+    for kind, found in sorted(near.items()):
+        print(f"{kind} ({len(found)})")
+        for key, (how, state) in sorted(found.items(), key=lambda x: x[1][1] != "recorded")[:12]:
+            print(f"  {str(label.get(key, key))[:110]}  [{how}, {state}]  {key}")
+
+
 if __name__ == "__main__":
-    what = sys.argv[1] if len(sys.argv) > 1 else "check"
+    what, rest = (sys.argv + ["check"])[1], sys.argv[2:]
     if what == "check":
         sys.exit(not check())
-    build() if what == "build" else find(" ".join(sys.argv[2:]))
+    {"build": build, "find": lambda: find(rest), "show": lambda: show(rest[0]), "about": lambda: about(" ".join(rest))}[what]()

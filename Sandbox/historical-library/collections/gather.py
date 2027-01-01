@@ -18,8 +18,8 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 OLD = "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/"
-WORLDS = {"aec": "gallic-nicene-episcopate"}
 PICTURE, SOUND = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"), (".mp3", ".wav", ".flac", ".m4a", ".ogg")
+SERIES = {"post-apostolic-house-church": "post-apostolic-house-church", "what-life-do-you-lead": "justin-martyr"}
 LINK = re.compile(r"cic/texts/([^\s`'\"|)\]},;]+)")
 WORLD_DOC = re.compile(r"Doc_0?(\d+)_")
 
@@ -221,6 +221,7 @@ def sound_kind(path):
 
 
 def recordings(shelf, tree, subjects):
+    worlds = world_ids(shelf.repo)
     groups, notes = collections.OrderedDict(), {}
     for item in shelf.files:
         if item[1].lower().endswith(SOUND):
@@ -245,6 +246,8 @@ def recordings(shelf, tree, subjects):
         note = next((notes[(b, p)] for b, p, _ in items if (b, p) in notes), ("", {}))
         if kind == "narration master":
             subject = note[0] or subject
+        if kind == "opening words":
+            subject = worlds.get(subject, subject)
         about = subject if subject.startswith("film:") or subject in tree else subjects.get(subject, "")
         entry = note[1]
         rows.append({"id": "sound:" + blob[:12], "kind": kind, "about": [about] if about else [], "name": subject if not about else "", "branch": branch, "path": path, "git": blob,
@@ -254,7 +257,7 @@ def recordings(shelf, tree, subjects):
     return rows
 
 
-def shots(text):
+def shots(text, known):
     found, names = [], {}
     try:
         code = ast.parse(text)
@@ -269,13 +272,20 @@ def shots(text):
                 if isinstance(call, ast.Call) and call.args:
                     first = call.args[0]
                     value = first.value if isinstance(first, ast.Constant) else names.get(getattr(first, "id", ""), "")
+                    if isinstance(value, str) and value + ".jpg" in known:
+                        value += ".jpg"
                     if isinstance(value, str) and value.lower().endswith(PICTURE):
-                        caption = call.args[1].value if len(call.args) > 1 and isinstance(call.args[1], ast.Constant) else ""
+                        caption = (call.args[1].value if isinstance(call.args[1], ast.Constant) else names.get(getattr(call.args[1], "id", ""), "")) if len(call.args) > 1 else ""
                         found.append({"at": node.elts[0].value, "picture": value, "caption": caption if isinstance(caption, str) else ""})
     return sorted(found, key=lambda s: s["at"])
 
 
-def films(shelf, subjects, recorded):
+def films(shelf, subjects):
+    told = {}
+    for item in shelf.files:
+        if item[1] == "recordings/manifest.json":
+            for key, entry in json.loads(shelf.text(item)).items():
+                told[item[0].split("recording-")[-1]] = subjects.get(key, "")
     folders = collections.defaultdict(lambda: collections.defaultdict(dict))
     for branch, path, blob in shelf.files:
         hit = re.match(r"Sandbox/Brief-Videos/episodes/([^/]+)/(.+)", path)
@@ -295,17 +305,17 @@ def films(shelf, subjects, recorded):
             return shelf.text((branch, "Sandbox/Brief-Videos/episodes/" + slug + "/" + name, parts[name])) if name in parts else ""
 
         code, about = read("shots.py"), read("description.txt")
-        line = shots(code)
         words = json.loads(read("words.json") or "[]")
         records = json.loads(read("pictures.json") or "{}")
         key, entry = online.get(slug, ("", {}))
         long = re.search(r"^DURATION\s*=\s*([\d.]+)", code, re.M)
         series = re.search(r"^SERIES\s*=\s*['\"](.+?)['\"]", code, re.M)
         pictures = {name[9:]: blob for name, blob in parts.items() if name.startswith("pictures/")}
+        line = shots(code, pictures)
         for name, blob in pictures.items():
             used[blob].append({"film": slug, "as": name, "at": [s["at"] for s in line if s["picture"] == name]})
-        rows.append({"id": "film:" + slug, "title": (about.splitlines() or [""])[0][:160] if about else (series[1] if series else slug), "about": [key] if key else [], "branch": branch,
-                     "path": "Sandbox/Brief-Videos/episodes/" + slug, "seconds": entry.get("seconds") or (float(long[1]) if long else None), "youtube": entry.get("youtube"),
+        rows.append({"id": "film:" + slug, "title": (about.splitlines() or [""])[0][:160] if about else (series[1] if series else slug), "about": [a for a in [key or told.get(slug) or SERIES.get(slug)] if a],
+                     "about_from": "the film's page" if key else "the title, matched by machine", "branch": branch, "path": "Sandbox/Brief-Videos/episodes/" + slug, "seconds": entry.get("seconds") or (float(long[1]) if long else None), "youtube": entry.get("youtube"),
                      "finished_film": "not kept in the repository; " + ("on YouTube" if entry.get("youtube") else "no YouTube number recorded"),
                      "chapters": [{"at": a, "title": t.strip()} for a, t in re.findall(r"^(\d{1,2}:\d{2}(?::\d{2})?)\s+[-–—·]?\s*(.+)$", about, re.M)],
                      "spoken_words": len(words), "words_end": words[-1][1] if words else None, "pictures": len(pictures), "pictures_with_record": sum(n in records for n in pictures), "timeline": line,
@@ -345,11 +355,13 @@ def pictures(shelf, args, used):
             kind = ("screenshot or test image" if "screenshot" in low or "/audits/" in low or "shots/" in low else "portrait of a Representative" if "portrait" in low else "icon or logo" if low.endswith((".svg", ".ico")) or "icon" in low or "logo" in low
                     else "film still" if "/video/" in low else "photograph of a historic place" if "world-media" in low else "site picture")
             other.append({**row, "kind": kind})
-    for row in extra:
+    for number, row in enumerate(extra):
+        look = seen.get(str(1000 + number), {})
+        row.update({k: look.get(k) for k in ("kind", "evidence", "made", "depicts", "place", "holder", "subjects", "seen", "limits")}, query=look.get("mismatch"))
         for path in (row["path"].rsplit("/pictures/", 1)[0] + "/pictures.json",):
             for item in shelf.files:
                 if item[1] == path and item[0] == row["branch"]:
-                    record = json.loads(shelf.text(item)).get(row.get("as"), {})
+                    record = json.loads(shelf.text(item)).get(row["as"], {})
                     row.update({k: record.get(k) for k in ("caption", "credit", "source", "note")})
     return rows, extra, other
 
@@ -368,11 +380,10 @@ def main():
     write(out / "tree.jsonl", census(tree))
     write(out / "research.jsonl", research(shelf, library, tree, subjects))
     write(out / "recordings.jsonl", recordings(shelf, tree, subjects))
-    rows, used = films(shelf, subjects, {})
+    rows, used = films(shelf, subjects)
     write(out / "films.jsonl", rows)
     main_rows, extra, other = pictures(shelf, args, used)
-    write(out / "pictures.jsonl", main_rows)
-    write(out / "pictures_not_in_library.jsonl", extra)
+    write(out / "pictures.jsonl", main_rows + extra)
     write(out / "site_images.jsonl", other)
 
 
