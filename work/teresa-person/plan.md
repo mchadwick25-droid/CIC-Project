@@ -35,3 +35,7 @@
 - *The Interior Castle* has two sentences: it needs a piece of its own. Is that right for people who know her by it?
 - Her grandfather's penance gets four or five sentences, and we say plainly that she never mentions it.
 - **Left out for length, and why each matters:** the Inquisition took the book of her *Life* and she never had it back, though its head told her he found the teaching sound; the flood on the road to Burgos; the drivers made to keep silence to her bell; the nuns sad that they were "not poor any more"; the portrait that made her "ugly and bleary-eyed". All are in the Brief. The first is the one I would most like to restore.
+- Also left out: what came after her. Her houses spread to France and the Low Countries within a generation, and in 1970 she was named a Doctor of the Church. A reviewer called this the one real gap for a person profile, but advised against adding it after the last line.
+- Pronunciations follow Spanish spelling rules and need checking against a recorded source before recording.
+
+**Final length.** 1,047 words, about seven and a half minutes.
