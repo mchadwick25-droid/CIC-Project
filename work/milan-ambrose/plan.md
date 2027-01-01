@@ -30,6 +30,10 @@
 
 **Length.** About 1,000 words, seven minutes; not past 1,150.
 
+**Changed after the plan review.** Monica's visit to the shrines now follows baptism; the week before Easter comes before the watch and the hymns, with no order claimed between them; the story ends with the Easter vigil, not with Jews and pagans at the funeral.
+
+**Length as drafted.** About 1,260 words, just under nine minutes. Past the limit of 1,150; both draft reviewers judged it justified.
+
 ## For Mark to decide
 1. Is Monica the right companion? Augustine is named once, only as her son and witness.
 2. The altar of Victory is left out, because it was the senate's quarrel at Rome. Is that right?
