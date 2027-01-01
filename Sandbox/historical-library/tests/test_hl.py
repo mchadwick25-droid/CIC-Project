@@ -122,3 +122,45 @@ def test_a_citation_becomes_an_address_and_its_words_are_checked(tmp_path, monke
     assert (got["state"], got["words"], got["start"]) == ("addressed", "exact", p.passages[1].start)
     got, = trace.addresses(con, {**record, "text": "These words are nowhere in it"}, {})
     assert got["words"] == "no"
+
+
+def test_catalogue_search_finds_a_book_by_what_it_is(tmp_path, monkeypatch):
+    from hl import cards, whole
+    monkeypatch.setattr(whole, "TEXTS", tmp_path)
+    monkeypatch.setattr(cards, "TEXTS", tmp_path)
+    write(tmp_path, "nobody_test-book_1900.txt", PLAIN)
+    db, card = tmp_path / "full.db", tmp_path / "cards.db"
+    whole.build(db, 1)
+    found = next(whole.search(db, "broken word", 1))
+    entry = {"file": "nobody_test-book_1900.txt", "title": "A Test Book", "author": "", "summary": "Advice for shepherds.", "kind": "letters",
+             "era": ["before 325"], "region": ["Egypt"], "tradition": ["early church"],
+             "finds": [{"what": "A shepherd loses a lamb.", "why": "Rare.", "address": found["ref"], "text": found["text"]}]}
+    (tmp_path / "entries.jsonl").write_text(json.dumps(entry) + "\n")
+    assert cards.build(tmp_path / "entries.jsonl", card) == (1, 1)
+    assert cards.described(card, "lost lambs", 5) == [found["ref"]]
+    assert cards.show(db, found["ref"])["text"] == found["text"]
+    assert found["ref"] in cards.inside(card, db, "shepherds", "broken word")
+
+
+def test_whole_package_checks_itself_and_notices_a_change(tmp_path, monkeypatch):
+    from hl import package, whole
+    texts = tmp_path / "texts"
+    texts.mkdir()
+    monkeypatch.setattr(whole, "TEXTS", texts)
+    monkeypatch.setattr(package, "TEXTS", texts)
+    write(texts, "nobody_test-book_1900.txt", PLAIN)
+    db = tmp_path / "full.db"
+    whole.build(db, 1)
+    found = next(whole.search(db, "broken word", 1))
+    (tmp_path / "files.csv").write_text("path,title,languages\nnobody_test-book_1900.txt,A Test Book,eng\n")
+    (tmp_path / "entries.jsonl").write_text(json.dumps({"id": "nobody_test-book_1900", "file": "nobody_test-book_1900.txt", "title": "A Test Book",
+                                                        "finds": [{"address": found["ref"], "text": found["text"]}]}) + "\n")
+    out = tmp_path / "bag"
+    package.write(db, tmp_path / "files.csv", tmp_path / "entries.jsonl", None, out)
+    run = lambda *w: subprocess.run([sys.executable, str(out / "data" / "library.py"), *w], capture_output=True, text=True)
+    assert run("check").returncode == 0
+    assert "ready to search" in run("build").stdout
+    assert found["ref"] in run("find", "broken word").stdout
+    original = out / "data" / "originals" / "nobody_test-book_1900.txt"
+    original.write_text(PLAIN.replace("broken", "mended"))
+    assert run("check").returncode == 1
