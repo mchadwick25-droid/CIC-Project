@@ -1514,7 +1514,7 @@
   answerable: 'yes'
   evidence:
   - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
-    quote: either the fear of hell or of laws even now imposed; or the hope and desire of the kingdom of heaven; or a liking for goodness itself
+    quote: either the fear of hell or of laws even now imposed; or the hope and desire of the kingdom of heaven
     grade: direct
     why: Abbot Chaeremon in Cassian's eleventh Conference; three motives, in rising order.
   - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
@@ -1530,3 +1530,189 @@
     why: The same fear-and-love contrast in one person's story, eleven centuries later and in Spanish.
   history_notes: Cassian wrote in Gaul about 426, putting the teaching in the mouth of an Egyptian abbot he had met decades before; how far the words are Chaeremon's is uncertain.
   checked: Read Conference 11, chapters 6-8.
+- id: compare-1
+  family: compare
+  family_subject: Comparisons across centuries and regions that need several documents
+  kind:
+  - multi-document
+  - cross-language
+  - contradictory
+  asker: historian
+  context: []
+  question: When Christians gave in under pressure and did what the authorities demanded, how were they judged afterwards? I want cases from different centuries, including ones where the writer is sympathetic.
+  seeking: Judgments, harsh and sympathetic, on Christians who yielded under coercion, from several periods and churches.
+  responsive_answer: Passages from at least three periods describing people who yielded (sacrificing, communicating by force, swearing, fearing death) and how the writer judges them. Stories of martyrs who did not yield do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt
+    quote: ultro ad forum currere, ad mortem sponte properare, quasi hoc olim cuperent
+    grade: direct
+    why: Latin. Cyprian in 251 on those who sacrificed unasked, 'they ran to the forum of their own accord, hastened willingly to death, as if they had long wanted it'. Harsh.
+  - file: john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt
+    quote: sacrament was thrust by force into the mouths of some, in spite of their screams
+    grade: direct
+    why: Constantinople, 571; the writer's sympathy is with those forced, and he records that some were 'reduced to obedience'.
+  - file: john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt
+    quote: that I have yielded myself, and submitted to you, this man, acting in the same wicked way to me
+    grade: direct
+    why: A bishop who gave way protests at what was then done to him; told without condemnation of his yielding.
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: because he was clothed with a body feeble and sensitive to pain, was afraid of death
+    grade: direct
+    why: The patriarch Yahballaha under torture in 1295, in a biography that honours him.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: dispensant in juramento ut possit inter eos quis jurare pro morte sua vel alterius vitanda seu evadenda
+    grade: qualifying
+    why: Latin. An inquisitor's report that Waldensians 'dispense' members to swear so as to avoid death; a group's own allowance for giving way, as told by its enemy.
+  - file: anf05_hippolytus-cyprian-caius-novatian.xml
+    quote: They ran to the market-place of their own accord
+    grade: direct
+    why: The English of Cyprian's sentence.
+  misleading:
+  - file: cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt
+    quote: infantes quoque parentum manibus inpositi uel adtracti amiserunt paruuli
+    why: From the same treatise ('infants too, carried or led by their parents' hands, lost as little ones' what they had received), about children, who did not choose.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: ipsorum recollegerunt occulte ossa combusta et cineres predictorum combustorum
+    why: Those who did not yield, and were burned.
+  history_notes: The four settings are not alike. Cyprian is a bishop restoring discipline after the Decian persecution; John of Ephesus is a Miaphysite bishop who himself suffered in 571; the Syriac life of Yahballaha defends its hero; Gui writes as prosecutor. Any comparison has to carry those differences.
+  checked: Read De lapsis 7-9 in Latin against the ANF English, the opening chapters of John of Ephesus Book I, the 1295 passage in the Sauma volume, and Gui on Waldensian oaths.
+- id: compare-2
+  family: compare
+  family_subject: Comparisons across centuries and regions that need several documents
+  kind:
+  - multi-document
+  - cross-language
+  - same-topic-different-need
+  asker: pastor
+  context: []
+  question: I'm preaching on giving. What reasons have Christians actually offered for giving to the poor, from the early church to the Victorians? I suspect the reasons changed.
+  seeking: The stated reasons for almsgiving in sources from different periods.
+  responsive_answer: Passages that give a reason for relieving the poor (it cleanses sin; a king's piety; rivalry with another religion; rescue as a precondition for hearing the gospel), from at least three periods. Bare descriptions of poverty do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt
+    quote: sicut aqua ignem extinguet, sic eleemosyna extinguet peccatum
+    grade: direct
+    why: Latin. Cyprian, about 253, citing Sirach, 'as water puts out fire, so almsgiving puts out sin'; alms deal with sins committed after baptism.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: ordered the meat set before him to be carried to the poor, and the dish to be cut in pieces and divided among them
+    grade: partial
+    why: King Oswald about 640; the reason shown is royal piety, rewarded by the bishop's blessing on his hand.
+  - file: julian_letters-1-73_wright1923.txt
+    quote: the impious Galilaeans support not only their own poor but ours as well
+    grade: direct
+    why: A pagan emperor in 362 giving rivalry as his reason for copying them.
+  - file: booth_in-darkest-england-and-the-way-out_1890.txt
+    quote: But what is the use of preaching the Gospel to men whose whole attention is concentrated upon a mad, desperate struggle to keep
+    grade: direct
+    why: Booth in 1890; relief so that the gospel can be heard.
+  - file: salimbene_from-st-francis-to-dante_coulton1907.txt
+    quote: some poor woman from the mountains, who found in the house both lodging and food and raiment all winter long
+    grade: partial
+    why: A thirteenth-century laywoman's practice, 'for the love of God', as her son remembers it.
+  misleading:
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: we must not treat the ideal of piety as an excuse for idleness or a means of escaping toil
+    why: Mentions working so as to give to the needy, but the passage is about monks' work.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: Great numbers of poor people live chiefly on bread and water in the Southern parts of England
+    why: The poor described, with no reason for giving.
+  history_notes: These are a bishop's treatise, a royal saint's legend, a hostile emperor's letter, a son's memoir and a fundraising book; the kinds of source differ as much as the reasons. Cyprian's claim that alms cleanse post-baptismal sin was later contested between confessions.
+  checked: Read De opere et eleemosynis 1-2 in Latin, and the passages cited in the other four files.
+- id: compare-3
+  family: compare
+  family_subject: Comparisons across centuries and regions that need several documents
+  kind:
+  - conversation
+  - circumstances
+  - cross-language
+  asker: pastor
+  context:
+  - What reasons have Christians actually offered for giving to the poor, from the early church to the Victorians?
+  question: One of my deacons says he can't give much because he has five children to provide for. Did any of those writers deal with that objection head-on?
+  seeking: An early Christian answer to 'I have many children' as a reason for giving less.
+  responsive_answer: A passage that states the objection about many children and answers it. General praise of almsgiving does NOT answer this turn.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt
+    quote: Sed enim multi sunt in domo liberi et retardat te numerositas filiorum quominus largiter bonis operibus insistas
+    grade: direct
+    why: Latin. Cyprian states the objection, 'but there are many children in the house, and the number of your sons holds you back from giving yourself freely to good works'.
+  - file: cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt
+    quote: operari amplius debes, quo multorum pignorum pater es
+    grade: direct
+    why: Latin. His answer, 'you ought to do the more, as you are the father of many pledges'; there are more to pray for.
+  - file: anf05_hippolytus-cyprian-caius-novatian.xml
+    quote: the larger the number of children you have, the greater ought to be the outlay of your labours
+    grade: direct
+    why: The nineteenth-century English of the same section.
+  misleading:
+  - file: cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt
+    quote: sicut aqua ignem extinguet, sic eleemosyna extinguet peccatum
+    why: The same treatise on why to give, not the objection about children.
+  - file: salimbene_from-st-francis-to-dante_coulton1907.txt
+    quote: she caught up my two sisters, one under each arm, for they were but babes as yet
+    why: A parent and several children, in a wholly different matter.
+  history_notes: Cyprian wrote for the Christians of Carthage around the plague years of the 250s; he goes on to tell parents to make God the guardian of their children's inheritance. It is a bishop's exhortation, and how householders received it is not recorded here.
+  checked: Read De opere et eleemosynis 16-19 in Latin against the ANF English.
+- id: compare-4
+  family: compare
+  family_subject: Comparisons across centuries and regions that need several documents
+  kind:
+  - multi-document
+  - time-place
+  - overlooked-source
+  asker: historian
+  context: []
+  question: How did preachers manage when they didn't speak their hearers' language? I'd like concrete scenes from very different places and times, not general remarks about mission.
+  seeking: Concrete scenes of preaching or religious talk across a language barrier, from several periods and regions.
+  responsive_answer: Specific scenes showing who interpreted and how well it worked (a king interpreting, a pulpit interpreter, a missionary's own poor speech). Statements that missionaries learned languages, without a scene, do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: it was most delightful to see the king himself interpreting the word of God
+    grade: direct
+    why: Northumbria about 635; King Oswald, who had learned Irish in exile, interprets for Bishop Aidan.
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: The Minister then stood up and preached in English for about ten minutes, and sat down ; when the Interpreter rose
+    grade: direct
+    why: A Wesleyan service at Cape Coast in 1841, watched by the African catechist Samuel Crowther.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: The trouble is, I only stutter, I take one word for another, I pronounce badly
+    grade: direct
+    why: Le Jeune among the Montagnais in 1634, admitting his arguments end in laughter.
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: The language is different, but the use is the same
+    grade: partial
+    why: Rome, 1288; the Latins watching an East Syrian liturgy they could not follow in words.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: he can better explain our opinion in the English language, than I can by an interpreter
+    grade: partial
+    why: Whitby, 664; the Frankish bishop Agilbert hands his case to Wilfrid rather than argue through an interpreter.
+  misleading:
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: having one day heard an Interpreter talk about the pains of Hell and the rewards of Paradise, said to him
+    why: An interpreter is mentioned, but the passage is about a convert's fear, with no scene of how the talking was done.
+  history_notes: Each scene is told by an interested party, Bede praising a saintly king, Crowther judging a rival mission's method, Le Jeune excusing his own slow progress. None gives the hearers' view of how well they understood.
+  checked: Read Bede III.3, the Cape Coast entry in Crowther's journal, Le Jeune's chapter on beliefs, and Sauma's second visit to Rome.

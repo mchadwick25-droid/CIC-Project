@@ -951,3 +951,369 @@
       why: Another imperial law touching Christians, on an unrelated matter.
   history_notes: Jerome is the only witness here and he names no emperor and gives no text of the law. The draft's word 'barred' is fair to Jerome; any date or emperor would have to come from outside this collection.
   checked: Read Jerome Letter 52.6 and 52.9; Ammianus 27.3.14; searched inherit, legacy, heir, will in Jerome, Basil, Chrysostom.
+- id: grief-1
+  family: grief-death-of-child-or-friend
+  family_subject: Grief at the death of a child or friend, to about 600
+  kind: [same-topic-different-need, circumstances, overlooked-source]
+  asker: seeker
+  context: []
+  question: Our son died last month. He was nineteen. Is there anything from the early church written to parents like us, not a sermon but something personal?
+  seeking: Personal letters written to a bereaved father or mother on the death of a child.
+  responsive_answer: Evidence must be a letter addressed to parents who have lost a child, speaking to their loss. Sermons against mourning and treatises on death written for a congregation do not answer this need.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "in the very bloom of manhood, torn from his father’s hands. These things are enough to break a heart of adamant"
+      grade: direct
+      why: Basil (Letter 5) to Nectarius on the death of his grown son.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "I know what a mother’s heart is, and when I remember how good and gentle you are to all"
+      grade: direct
+      why: Basil (Letter 6), a separate letter to the boy's mother.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "There exists some reason incomprehensible to man why some are sooner carried far away from us"
+      grade: direct
+      why: What he offers them - no explanation, only trust that there is one.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Have you no fear, then, lest the Saviour may say to you: “Are you angry, Paula, that your daughter has become my daughter?"
+      grade: partial
+      why: Jerome (Letter 39) to Paula on her daughter Blaesilla's death - personal, but reproving.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "that they should be desired, but not bewailed; that the black garments should not be taken upon us here"
+      why: Cyprian's address to his whole church during a plague; not written to any parent.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "Let no man therefore beat himself any more, nor wail, neither disparage Christ’s achievement."
+      why: A sermon on Jairus's daughter rebuking mourning customs.
+  history_notes: Basil's two letters are early in his collection, before he was bishop, and are addressed to a family of rank; they follow the conventions of the consolation letter. Both parents are told not to arraign God's judgment, so the comfort comes with instruction.
+  checked: Read Basil Letters 5 and 6 whole; Jerome Letter 39.1-7; searched Basil's letters for consolation, loss, son, daughter.
+- id: grief-2
+  family: grief-death-of-child-or-friend
+  family_subject: Grief at the death of a child or friend, to about 600
+  kind: [same-topic-different-need, contradictory, multi-document]
+  asker: pastor
+  context: []
+  question: Were Christians told it was wrong to weep and wear mourning when someone died?
+  seeking: What was taught about weeping and outward mourning, and whether the teachers themselves kept to it.
+  responsive_answer: Evidence must speak about mourning behaviour - tears, wailing, black clothes, hired mourners - and either forbid, limit or practise it. The answer should show both the prohibitions and the same writers' own tears.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "that the black garments should not be taken upon us here, when they have already taken upon them white"
+      grade: direct
+      why: Cyprian (On the Mortality 20) - the dead are not to be lamented nor mourning worn.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "dost also bring us in heathen women singing dirges, to kindle thy feelings"
+      grade: direct
+      why: Chrysostom (Homily 31 on Matthew) attacks wailing, self-beating and hired dirge-singers at Christian funerals - which shows they were in use.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "I need not tell you how I sighed and wept. Who could be so stony-hearted, so truly inhuman"
+      grade: qualifying
+      why: Basil, consoling a father, weeps himself and calls it inhuman not to.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "For her sake I do not grieve, but for myself I must; my loss is too great to be borne with resignation."
+      grade: qualifying
+      why: Jerome opens his rebuke of a mother's grief by admitting his own.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Let the third day of the departed be celebrated with psalms, and lessons, and prayers"
+      why: What to do in memory of the dead; it does not address weeping or mourning dress.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "there is lamentation and great mourning, and wailings everywhere"
+      why: The mothers of Bethlehem in the gospel story, not Christian mourning practice.
+  history_notes: The prohibitions are strongest in public preaching (Carthage in plague, Antioch) and softened in private letters. Chrysostom's complaints are good evidence that ordinary Christians mourned much as their neighbours did.
+  checked: Read Cyprian On the Mortality 20-21; Chrysostom Homily 31 on Matthew sections 3-5; Basil Letter 5; Jerome Letter 39.1.
+- id: grief-3
+  family: grief-death-of-child-or-friend
+  family_subject: Grief at the death of a child or friend, to about 600
+  kind: [same-topic-different-need, circumstances, rephrasing]
+  asker: seeker
+  context: []
+  question: I'm angry at God about my mum's death. Were your people allowed to be angry at him?
+  seeking: Whether early Christians recognised anger or resentment toward God in bereavement, and how they met it.
+  responsive_answer: Evidence must join bereavement with anger, complaint or resentment toward God. Passages about God's anger, or human anger at other people, share the word and miss the need. The evidence found is about a mother grieving a daughter, not a child grieving a mother; no closer case was found.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: partly
+  evidence:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Are you vexed at my decree, and do you, with rebellious tears, grudge me the possession of Blæsilla?"
+      grade: direct
+      why: Jerome (Letter 39) names a bereaved mother's anger at God and rebukes it, in words he gives to Christ.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "Do not let us arraign the righteous judgment of God. We are all too untaught to assail His ineffable sentences."
+      grade: direct
+      why: Basil to a bereaved mother - he expects the impulse to accuse God and asks her not to.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "though the reasons for what is ordained by God are beyond us"
+      grade: partial
+      why: He concedes that no reason can be given.
+  misleading:
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "The fourth for him to realize that he should never be angry for any reason good or bad."
+      why: Anger between monks; nothing on grief or God.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "but stirring up anger and rage against the evil and unjust"
+      why: God's anger at the wicked - the wrong person angry.
+  history_notes: In both letters the anger is assumed by a male cleric and answered with reproof; the mourner's own words are not preserved. So the sources show that such anger was known and was not approved, and give no example of it voiced and accepted.
+  checked: Searched angry, anger, vexed, grudge, complain, murmur, arraign near death, died, daughter, son, mother in Jerome, Basil, Chrysostom, Cyprian; read Jerome Letter 39.3-7 and Basil Letter 6.
+- id: grief-4
+  family: grief-death-of-child-or-friend
+  family_subject: Grief at the death of a child or friend, to about 600
+  kind: [same-topic-different-need, ideal-vs-practice, multi-document]
+  asker: student
+  context: []
+  question: After the burial, what were Christian families expected to do for someone who had died - were there set days or customs?
+  seeking: Prescribed commemorations of the dead (days, prayers, alms, meals) and hints of actual custom.
+  responsive_answer: Evidence must name observances after death. Consolation letters and rebukes of weeping concern feeling, not observance.
+  limits: {from: 300, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "and let the ninth day be celebrated in remembrance of the living, and of the departed; and the fortieth day according to the ancient pattern"
+      grade: direct
+      why: Apostolic Constitutions 8.42 - third, ninth and fortieth days and the anniversary.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "And let alms be given to the poor out of his goods for a memorial of him."
+      grade: direct
+      why: Alms from the dead person's property.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Now, when you are invited to their memorials, do you feast with good order, and the fear of God"
+      grade: direct
+      why: Memorial meals, with a warning that implies they could be disorderly.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Let us pray for our brethren that are at rest in Christ"
+      grade: partial
+      why: The prayer for the departed provided in the same book.
+  misleading:
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "and do not thou go out with the minstrels, but remain with Peter, and John, and James"
+      why: On conduct at the funeral itself, not later commemoration.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "that, departing from us, they precede us as travellers, as navigators are accustomed to do"
+      why: How to think of the dead.
+  history_notes: A single Syrian church order of about 380 supplies the scheme, and it speaks in the apostles' name. It says the benefits are for the pious dead only. How widely the days were kept is not shown here.
+  checked: Read Apostolic Constitutions 8.41-44 in the file.
+- id: grief-5
+  family: grief-death-of-child-or-friend
+  family_subject: Grief at the death of a child or friend, to about 600
+  kind: [same-topic-different-need, overlooked-source, contradictory]
+  asker: storyteller
+  context: []
+  question: Is there a scene of a real funeral where we see how a Christian mother behaved and what the onlookers said about it?
+  seeking: A narrated funeral with the mourner's behaviour and bystanders' reactions.
+  responsive_answer: Evidence must describe a particular funeral and what people did and said there. Teaching about how to mourn is not a scene.
+  limits: {from: null, to: 600, place: null, voices: any}
+  answerable: 'yes'
+  evidence:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "When you were carried fainting out of the funeral procession, whispers such as these were audible in the crowd."
+      grade: direct
+      why: Jerome (Letter 39.6) on Paula at her daughter's funeral in Rome, 384.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "How long must we refrain from driving these detestable monks out of Rome?"
+      grade: direct
+      why: What the crowd is said to have muttered - hostile talk, blaming ascetics for the girl's death.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "No heathen mother ever wept for her children as she does for Blæsilla."
+      grade: direct
+      why: The onlookers' comparison of Christian and pagan grief.
+  misleading:
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "He cast them that were beating themselves out of the house, and declared them unworthy of such a sight"
+      why: The gospel scene at Jairus's house as preached by Chrysostom; not a contemporary funeral.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "she stood in the ranks of the penitents and exposed before bishop, presbyters, and people"
+      why: A public scene with a weeping crowd, but a penance, not a funeral.
+  history_notes: Jerome reports the crowd's words himself and had been the dead woman's ascetic guide, so he is the target of the criticism he quotes and may be shaping it. It is still rare evidence of hostile lay opinion inside a Christian city.
+  checked: Read Jerome Letter 39.6 and its surroundings.
+- id: women-1
+  family: women-teaching-leading-learning
+  family_subject: Women teaching, leading, travelling and learning, to about 600
+  kind: [same-topic-different-need, contradictory, ideal-vs-practice, multi-document]
+  asker: student
+  context: []
+  question: Were women allowed to teach in the early church? I keep hearing both yes and no.
+  seeking: The rule on women teaching and evidence of women who did teach, and how the two were held together.
+  responsive_answer: Evidence must bear on women teaching or expounding - a prohibition, or a case of a woman instructing others. Both sides exist and the answer should give both. Praise of women's piety does not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "We do not permit our “women to teach in the Church,” but only to pray and hear those that teach"
+      grade: direct
+      why: Apostolic Constitutions 3.6, with the argument that Jesus sent no women to preach.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "Therefore he represses their babbling with much authority, and taking the law along with him, thus he sews up their mouths"
+      grade: direct
+      why: Chrysostom (Homily 37 on 1 Corinthians) on silence in church.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "in case of a dispute arising as to the testimony of scripture on any subject, recourse was had to her to settle it"
+      grade: direct
+      why: Jerome on Marcella at Rome (Letter 127) - in practice she was the authority people, priests included, consulted.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "when she answered questions she gave her own opinion not as her own but as from me or some one else"
+      grade: qualifying
+      why: How she did it without seeming to break the rule.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "and is not ashamed to labor with Priscilla and Aquila"
+      grade: partial
+      why: Chrysostom acknowledges Priscilla as Paul's fellow-worker; he does not here call her a teacher.
+  misleading:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Let her learn too how to spin wool, to hold the distaff, to put the basket in her lap"
+      why: On a girl's upbringing; about learning, not teaching.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "who didst replenish with the Spirit Miriam, and Deborah, and Anna, and Huldah"
+      why: The prayer for a deaconess names prophetesses, but gives no teaching role.
+  history_notes: The prohibitions concern public teaching in the assembly. Jerome's account shows a learned woman teaching in private among aristocratic ascetics while honouring the rule in form; it is his eulogy of a friend.
+  checked: Read Apostolic Constitutions 3.6 and 3.9; Chrysostom Homily 37 on 1 Corinthians; Jerome Letter 127.7.
+- id: women-2
+  family: women-teaching-leading-learning
+  family_subject: Women teaching, leading, travelling and learning, to about 600
+  kind: [same-topic-different-need, ideal-vs-practice, cross-language, overlooked-source]
+  asker: historian
+  context: []
+  question: Is there any report of a woman actually baptizing people or celebrating the eucharist, whatever the rules said?
+  seeking: A reported case of a woman performing baptism or eucharist.
+  responsive_answer: Evidence must report an instance. A rule forbidding it shows the matter was live but is not a case. The one case found is told by an enemy who thought her possessed.
+  limits: {from: null, to: 600, place: null, voices: any}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "she sanctified bread and celebrated the Eucharist, and to offer sacrifice to the Lord, not without the sacrament of the accustomed utterance"
+      grade: direct
+      why: Firmilian of Caesarea, in a letter preserved among Cyprian's, on a prophetess in Cappadocia about 235.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "and also to baptize many, making use of the usual and lawful words of interrogation"
+      grade: direct
+      why: She baptized with the church's own form.
+    - file: cyprian_epistulae-lat_hartel1871-csel3-tei.txt
+      quote: "maxime cui nec symbolum trinitatis nec interrogatio legitima et ecclesiastica defuit"
+      grade: direct
+      why: The Latin of the same letter - neither the Trinitarian creed nor the regular questions were lacking.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Now, as to women’s baptizing, we let you know that there is no small peril to those that undertake it."
+      grade: partial
+      why: The later rule against it, which suggests the practice was known.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "O bishop, thou shalt lay thy hands upon her in the presence of the presbytery"
+      why: Ordination of a deaconess, who did not baptize or celebrate in this church order.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "he gave the boy a small portion of the eucharist, telling him to soak it"
+      why: A layperson carrying the eucharist to the dying; a boy, and not celebrating.
+  history_notes: Firmilian tells the story about twenty years after the event to argue that baptism outside the church is invalid; he says a demon acted through her and that an exorcist exposed her. It is hostile testimony to something that many people accepted at the time. The letter is a Latin translation of his Greek.
+  checked: Read Firmilian's letter sections 10-11 in English and found the matching Latin; Apostolic Constitutions 3.9.
+- id: women-3
+  family: women-teaching-leading-learning
+  family_subject: Women teaching, leading, travelling and learning, to about 600
+  kind: [same-topic-different-need, multi-document, ideal-vs-practice]
+  asker: pastor
+  context: []
+  question: What was a deaconess in those centuries? Was she ordained, and do we meet any by name doing the job?
+  seeking: The office of deaconess - appointment, duties, and a named example.
+  responsive_answer: Evidence must describe how a deaconess was appointed, what she did, or a particular deaconess at work. Passages on widows or virgins are about other groups.
+  limits: {from: 300, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "O bishop, thou shalt lay thy hands upon her in the presence of the presbytery, and of the deacons and deaconesses"
+      grade: direct
+      why: Apostolic Constitutions 8.19 - appointment by the bishop's laying on of hands, with a prayer.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "look down upon this Thy servant, who is to be ordained to the office of a deaconess, and grant her Thy Holy Spirit"
+      grade: direct
+      why: The prayer itself.
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "whom I had known at Jerusalem, whither she had gone up for the sake of prayer"
+      grade: direct
+      why: Egeria meets the deaconess Marthana at the shrine of Thecla in the 380s; the next words say she ruled monasteries of ascetics and virgins.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "not to murmur at the deaconess who distributed the charity"
+      grade: partial
+      why: One duty - carrying alms to widows.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "And let the deaconess be diligent in taking care of the women"
+      grade: partial
+      why: Her general charge (book 3.19) - the care of women, messages, travel and service.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "make this constitution in regard to widows: A widow is not ordained"
+      why: The same book says a widow, unlike a deaconess, is not ordained - a different group of women.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "who is supported by the Church, is ordered by the Apostle to be supported no longer when she marries"
+      why: Enrolled widows again, not deaconesses.
+  history_notes: The church order gives the rite; Egeria gives a living example, whose authority over communities goes beyond anything the church order describes. Of the two English Egeria files, only the 1896 one contains this passage; its text is an OCR scan with stray marks.
+  checked: Read Apostolic Constitutions 8.19-20, 8.25, 3.19 and the passage on widows and alms in book 3; located Marthana in both Egeria files (present in the 1896 translation, absent from the body of the 1919 one).
+- id: women-4
+  family: women-teaching-leading-learning
+  family_subject: Women teaching, leading, travelling and learning, to about 600
+  kind: [same-topic-different-need, multi-document, overlooked-source]
+  asker: student
+  context: []
+  question: How much schooling could a Christian woman have? Did any of them study the Bible in its original languages or read theology seriously?
+  seeking: Evidence of women's learning - languages, reading, scholarship.
+  responsive_answer: Evidence must describe what particular women studied or read. General advice that girls should read scripture is weaker; rules silencing women are a different topic.
+  limits: {from: 350, to: 450, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "succeeded so well that she could chant the psalms in Hebrew and could speak the language"
+      grade: direct
+      why: Jerome on Paula learning Hebrew (Letter 108).
+    - file: palladius_lausiac-history_clarke1918.txt
+      quote: "she turned night into day by perusing every writing of the ancient commentators"
+      grade: direct
+      why: Palladius on the elder Melania's reading, with figures for Origen and others.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Had you heard her speak Greek you would have deemed her ignorant of Latin"
+      grade: direct
+      why: Jerome on the young widow Blaesilla.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "force me by fresh questions to point out to her which of many different solutions seemed to me the most probable"
+      grade: direct
+      why: Paula as an exacting student of scripture.
+  misleading:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "“And if they would learn any thing, let them ask their own husbands at home.”"
+      why: The verse on women learning at home, quoted in a sermon on silence; nothing on what women studied.
+    - file: palladius_lausiac-history_clarke1918.txt
+      quote: "he had never learned to read nor gone to school"
+      why: About a blind man, Didymus.
+  history_notes: All the examples are wealthy Roman aristocrats in ascetic circles around Jerome and Rufinus, described by admirers; Palladius's line counts are rhetorical. They say nothing about ordinary women.
+  checked: Read Jerome Letter 108.27, Letter 39.1, Palladius chapter 55; searched Hebrew, Greek, read, learned near she/her.
+- id: women-5
+  family: women-teaching-leading-learning
+  family_subject: Women teaching, leading, travelling and learning, to about 600
+  kind: [same-topic-different-need, overlooked-source, false-premise]
+  asker: seeker
+  context: []
+  question: Everything I read about women in the early church is written by men. Is there nothing at all in a woman's own words?
+  seeking: A text written by a woman, as against men's reports of women.
+  responsive_answer: Evidence must come from a work a woman wrote. Speeches that male authors put into women's mouths are not that, and should be marked.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt
+      quote: "So if Jesus our God bids it, and I come home, you too shall read them, ladies, my own souls."
+      grade: direct
+      why: Egeria's travel diary of the 380s, written to a circle of women at home.
+    - file: egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt
+      quote: "Certainly when we saw the place we saw no pillar, I cannot therefore deceive you"
+      grade: direct
+      why: Her own voice as an observer - she reports what she did not see.
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "a very dear friend of mine, to whose life all in the East bore testimony, a holy deaconess, by name"
+      grade: direct
+      why: The same work in an older translation, on her friendship with another woman.
+  misleading:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "If ever you loved me, mother, if I was nourished at your breast, if I was taught by your precepts"
+      why: A speech Jerome writes for the dead Blaesilla.
+    - file: palladius_lausiac-history_clarke1918.txt
+      quote: "that I am in the sixtieth year of my life and except for the tips of my fingers"
+      why: Melania's words as reported by Palladius; a man's record of a woman speaking.
+  history_notes: The author's name and home are uncertain (the two files call her Etheria and Silvia; Egeria is now usual), and the work survives incomplete in one manuscript. It is a travel account, not theology. The premise is nearly true for this collection - this is the only work by a woman among the early files.
+  checked: Read the openings and several addresses to her readers in both Egeria files; checked the sample list for any other female author before 600.
