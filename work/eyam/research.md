@@ -8,7 +8,7 @@ Eyam, Derbyshire, September 1665 to November 1666. All web sources opened 1 Janu
 
 **1a. Mompesson to Sir George Saville, 1 September 1666: the original.** The sheet survives among the Chatsworth manuscripts. Photographed as Plate XVII in G. R. Batho, "The Plague of Eyam: A Tercentenary Re-evaluation", *Derbyshire Archaeological Journal* 84 (1964), 81–91. [PDF](https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-2300-1/dissemination/pdf/084/DAJ_v084_1964_081-091.pdf). Journal in copyright; the letter itself is not. The transcript below is **ours, from the photograph**; the printed versions (Seward, Wood) differ in many small places.
 
-> This is the saddest letter that ever my pen did write, The destroying Angell having taken up his Quarters within my habitation, My dearest Dear is gone to her eternall rest, and is invested with the Crown of rightiousnesse, having made a most happy end. And had she loved her selfe as well as mee, she had fled from the list [? pit] of destruction with her sweet Infants, & might have prolonged her dayes. But she was resolved to dye a Martyr for my interest. My drooping spirits are much refreshed with her joyes, which I assure my selfe are unutterable. Sir this paper is to bid you a hearty Farewell for ever […] I hope you will believe a dying man […]
+> This is the saddest letter that ever my pen did write, The destroying Angell having taken up his Quarters within my habitation, My dearest Dear is gone to her eternall rest, and is invested with the Crown of rightiousnesse, having made a most happy end. And had she loved her selfe as well as mee, she had fled from the list of destruction with her sweet Infants, & might have prolonged her dayes. But she was resolved to dye a Martyr for my interest. My drooping spirits are much refreshed with her joyes, which I assure my selfe are unutterable. Sir this paper is to bid you a hearty Farewell for ever […] I hope you will believe a dying man […]
 
 > […] I have made bold to name you in my will for an Executor […] Your favourable aspect, I know, will be a great comfort to my distressed Orphans. I am not desirous they may be great, but good. […] I thank God, I am content to shake hands with all the World, & have many comfortable assurances, that God will accept mee upon the Account of his Son; And I find God more good than ever I thought or imagined […] I desire you would be pleased to make choice of a humble pious man to succeed mee in this Parsonage; And could I see your face before my departure hence, I could inform you which way I think he may live comfortably among these people, which would be some satisfaction to mee before I dye. […] And with tears I begg that when you are praying for Fatherlesse Infants, that you would remember my two pretty babes. Sir pardon the rudenesse of this paper, & if my head be discomposed you cannot wonder at mee […]
 
@@ -16,7 +16,7 @@ Eyam, Derbyshire, September 1665 to November 1666. All web sources opened 1 Janu
 
 > Honoured Sir, Mr Mompesson did not write this, but dictated it to mee yesterday upon Eyam Moore, & desires you would be pleased to consider Mr Wright, he having a very hard bargain of the Lott & Cope by reason of the infection, & sayes he would have bin silent in it, had he not motioned Mr Wright to it. A boy came from him this day, & told mee an imperfect story that he desired Mr Gardner to send him some Cordiall spirits. (Blessed be God) He is yet in good health. Soe rests Your worship's Humble servant John Walker vic. Hathersage Septemb. 2. 1666
 
-So the famous "dying man" letter was spoken aloud on the open moor between two parishes and written down by the vicar of the next one. *Not stated:* how far apart they stood, or why it was done so. The reason is given in 1d for another letter. "Lot and cope" were dues on lead ore.
+So the famous "dying man" letter was spoken aloud on the open moor and written down by the vicar of Hathersage, the next parish to the north. "Yet in good health": the dying man was not ill. Contact with outside was managed, not absent: he met Walker on the moor, and a boy brought a garbled message next day. The boy's home and route are not stated. *Not stated:* how far apart they stood, or why it was done so. The reason is given in 1d for another letter. "Lot and cope" were dues on lead ore.
 
 **1c. Mompesson to his children, George and Elizabeth, August 1666.** Original lost (Batho, p. 82, n. 7; Wallis, p. 7, n. 7). First printed by William Seward, *European Magazine* 1793, then *Anecdotes*; used here: 4th ed. (1798), II, 113–120. [Text](https://archive.org/details/anecdotesofdisti02sewaiala). Public domain. Wood (1842) prints an altered text. Seward dates it only "August 1666"; Wood gives 31 August.
 
@@ -27,7 +27,7 @@ So the famous "dying man" letter was spoken aloud on the open moor between two p
 - "we being surrounded with infected families, she undoubtedly got the distemper from them." She already had "a sad consumption". (117)
 - "often cried out, *One drop of my Saviour's blood to save my soul!* At the beginning of her sickness she intreated me not to come near her, for fear that I should receive harm thereby; but I can assure you that I did not desert her, but (thank God) I stood to my resolution not to be from her in all her sickness, who had been so tender a nurse to me in her health." (117)
 - "she asked forgiveness of her maid for giving her sometimes an angry word." (118)
-- She sent for him to pray; "she was but looking when the good hour should come". "She had her answers in the Common-Prayer-Book as perfect as if she had been in perfect health, and an *Amen* to every pathetic expression." They used the prayers for the Visitation of the Sick, then *The Whole Duty of Man*; "when I heard her say nothing, I urged her, and said, My dear, dost thou mind? — Yes, was the last word which she spoke." (118–19)
+- She sent for him to pray; "she was but looking when the good hour should come" ("hour" is in Anna Seward's and Wood's texts and missing from the 1798 page). "She had her answers in the Common-Prayer-Book as perfect as if she had been in perfect health, and an *Amen* to every pathetic expression." They used the prayers for the Visitation of the Sick, then *The Whole Duty of Man*; "when I heard her say nothing, I urged her, and said, My dear, dost thou mind? — Yes, was the last word which she spoke." (118–19)
 
 **1d. Mompesson to John Beilby, 20 November 1666.** Seward, *Anecdotes*, II, 123–27.
 
@@ -44,7 +44,7 @@ None of the three letters mentions a boundary, an agreement to stay, the Earl, o
 
 **1f. The burial register.** The original is lost; the copy of about 1705 was checked by Leslie Bradley against the returns sent to the bishop and found accurate (Naylor 2018, p. 124, citing Bradley 1977). Day-by-day list in William Wood, *History and Antiquities of Eyam* (1842), [transcript](https://texts.wishful-thinking.org.uk/EyamHistory/Plague.html).
 
-- First: George Vicars, 7 September 1665 (6 September in Whittles and Didelot and in Batho). Deaths by month in Wood's list: Sept 1665 6, Oct 23, Nov 7, Dec 9, Jan 5, Feb 8, March 6, April 9, May 4, June 19, July 56, August 77 or 78, September 24, October 14.
+- First: George Vicars, 7 September 1665 (6 September in Whittles and Didelot and in Batho). Deaths by month in Wood's list: Sept 1665 6, Oct 23, Nov 7, Dec 9, Jan 5, Feb 8, March 6, April 9, May 4, June 19, July 56, August 77 or 78, September 24, October 14. These add up to about 267, because the register also holds people who died of other things: Whittles and Didelot remove 11.
 - **Hancock:** John the younger and Elizabeth 3 August; Oner, John, William 7 August; Alice 9 August; Ann 10 August. Seven in eight days. Their stones at Riley, outside the village, carry the same dates (Wood, "Traditions", transcript [here](https://texts.wishful-thinking.org.uk/EyamHistory/Traditions.html)). The register confirms the deaths. That the mother lived and **buried them with her own hands** is tradition, printed by Wood in 1842 (C). Her first name is not in the register list; it is given as Elizabeth in modern accounts.
 - Catherine Mompesson buried 25 August 1666.
 
@@ -67,7 +67,7 @@ None of the three letters mentions a boundary, an agreement to stay, the Earl, o
 
 - The box from London to a tailor; a servant told to dry damp goods at the fire, "was seized with the Plague, and died".
 - "it was restrained from reaching beyond that Parish by the Care of the Rector; from whose Son, and another worthy Gentleman, I have the Relation. This Clergyman advised, that the Sick should be removed into Hutts or Barracks built upon the Common; and procuring by the Interest of the then Earl of Devonshire, that the People should be well furnished with Provisions, he took effectual Care, that no one should go out of the Parish: and by this means he protected his Neighbours from Infection with compleat Success."
-- Earliest source for the box, the food and the staying in. Mead was arguing for just such measures (Wallis, 11–12). George was about four and had been sent away.
+- Earliest source for the box, the food and the staying in. Mead was arguing for just such measures (Wallis, 11–12). George was about four and had been sent away. Mompesson's own November letter confirms pest-houses (1d).
 
 **Neither account says the villagers chose it, or that the two ministers acted together.**
 
@@ -75,9 +75,11 @@ None of the three letters mentions a boundary, an agreement to stay, the Earl, o
 
 | Detail | First found |
 |---|---|
-| Worship outdoors in the rocky dell, "a yard distant from each other" | Anna Seward, letter of 1766, *Poetical Works* I (1810), [text](https://www.gutenberg.org/ebooks/79615). Born at Eyam, daughter of its rector |
+| Worship outdoors in the rocky dell, "a yard distant from each other" | Anna Seward, letter headed Lichfield, 13 February 1765 (Wallis says 1766), *Poetical Works* I (1810), [text](https://www.gutenberg.org/ebooks/79615). Born at Eyam, daughter of its rector |
 | The villagers' own consent; food left on the hills at set hours | Same. Her words: a regiment "could not… have detained them against their will" |
-| The two ministers persuading the village together | Wood, 1842 |
+| "By the persuasion and authority of the excellent Rector, the inhabitants were prevailed upon to remain within a certain district" | William Seward, *Anecdotes*, II, 112 (1790s) |
+| The two ministers persuading the village together | Later than Wood. In Wood (1842) Mompesson speaks alone; he praises the "joint exertions" of both, and has both appoint people to fetch goods |
+| Some of the richest fled early; others lived in huts on the hills; one or two crossed the line; Tideswell set a watch and pelted a woman from Eyam | Wood, 1842. The tradition's own evidence that it was not everyone |
 | Half-mile circle, solemn agreement, money in the well or stone troughs, June start | Wood, 1842. **Vinegar:** not in Wood's Eyam account; William Hutton tells it of Derby in 1665 (*History of Derby*, 1791, via Batho, 86) |
 | Families burying their own; church and churchyard closed | Wood, 1842. Supported physically by graves outside the churchyard, as at Riley |
 | Emmot Sydall and Rowland Torre | Wood, 1842. Emmot is in the register (30 April 1666); the romance is not |
@@ -86,13 +88,15 @@ None of the three letters mentions a boundary, an agreement to stay, the Earl, o
 ## 4. The two ministers
 
 - **Thomas Stanley.** Put in by Parliament's side in 1644 in place of the royalist Shoreland Adams. Adams returned after the king did (1660), Stanley perhaps serving as curate until August 1662 (Wood; Fletcher). The Act of Uniformity required clergy to give "unfeigned assent and consent" to everything in the Book of Common Prayer.
-- **The Five Mile Act** (17 Cha. II c. 2, *Statutes of the Realm* V, 575, [text](https://www.british-history.ac.uk/statutes-realm/vol5/p575)): from 24 March 1665 (1666 in our reckoning), such a minister who had not taken an oath might not come within five miles of a parish where he had been minister, on a forfeit of £40. Whether Stanley took the oath is not known. If not, being in Eyam in the summer of 1666 was against the law. This fits the attempt to have him removed (2a).
+- **The Five Mile Act** (17 Cha. II c. 2, *Statutes of the Realm* V, 575, [text](https://www.british-history.ac.uk/statutes-realm/vol5/p575)): from 24 March 1665 (1666 in our reckoning), such a minister who had not taken an oath might not come within five miles of a parish where he had been minister, on a forfeit of £40. Whether Stanley took the oath is not known. If not, being in Eyam in the summer of 1666 was against the law. The attempt to have him removed (2a) is undated, and the Earl's reply sounds as if the plague was over; a link with this Act is only a possibility.
 - **William Mompesson.** Saville's chaplain; rector from 1664; about 27. Left for Eakring 1669, died 1708/9. The story that Eakring made him live in a hut is later tradition, and Batho (91) gives another reason for the outdoor preaching.
 - **Catherine**, daughter of Ralph Carr of County Durham, died aged 27 (Seward; Wood).
 
+**The plague law of 1604** (1 Jac. I c. 31), still in force: justices could tax people within five miles of an infected village to relieve it, and could order the infected to keep their houses; an infected person who wilfully went out into company with an open sore could be hanged as a felon. [Text](https://statutes.org.uk/site/the-statutes/seventeenth-century/1604-2-james-1-c-31-for-the-charitable-relief-and-ordering-of-persons-infested-with-the-plague/). So feeding and confining a plague-stricken place was familiar. No order for Eyam has been found, and the Act did not plainly confine the healthy.
+
 ## 5. What historians dispute
 
-- **Numbers.** 259 (Mompesson). 257 of about 700, 37%: Whittles and Didelot, *Proc. R. Soc. B* 283 (2016), [open access](https://pmc.ncbi.nlm.nih.gov/articles/PMC4874723), from the edited register and hearth tax. Wood's 350 people and "five-sixths" are not now accepted. Bagshaw's 259 + 58 children stands alone.
+- **Numbers.** 259 (Mompesson). 257 of about 700, 37%: Whittles and Didelot, *Proc. R. Soc. B* 283 (2016), [open access](https://pmc.ncbi.nlm.nih.gov/articles/PMC4874723), from the edited register and hearth tax. Wood's 350 people and "five-sixths" are not now accepted. Bradley thought nearer 1,000 (Naylor, 125), Batho about 750. Bagshaw's 259 + 58 children stands alone.
 - **The choice.** Patrick Wallis, "A Dreadful Heritage" (LSE working paper 02/05, 2005; *History Workshop Journal* 61, 2006), [PDF](https://researchonline.lse.ac.uk/id/eprint/22546/1/0205Wallis.pdf): the story as told "is largely a fiction", made by poets and local historians; closing places off in return for food was a known practice (after Paul Slack); Eyam was poor, depended on bought food and was open to pressure. Samuel Naylor, *DAJ* 138 (2018), 120–38, [PDF](https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-2300-1/dissemination/pdf/138/DAJ_v138_2018_120-138.pdf), agrees. Batho thinks the older man "very likely" helped the younger.
 - **Did it work?** Nobody can show what the staying prevented. Some hold it raised the deaths inside (Coleman 1986, in Naylor 133).
 - **The cloth.** Possible; rests on Mead (1722).
