@@ -47,9 +47,9 @@ python -m pytest tests
 ## Repeat the comparison
 
 1. `python -m hl.embed --db $W/lib.db --help` lists the meaning models. The heading version of bge-m3 takes about two hours on one processor.
-2. Copy `evaluation/interpretations.json` into `$W`. It holds the restated questions we used.
+2. Copy `evaluation/interpretations.json` and `evaluation/interpretations_cheap.json` into `$W`. They hold the restated questions we used, from a mid-priced and a cheap model.
 3. `python evaluation/evaluate.py resolve --work $W` finds the quoted evidence in the passages.
-4. `python evaluation/evaluate.py run --work $W` runs every search method.
+4. `python evaluation/evaluate.py run --work $W` runs every search method. Q2 is the one recorded in advance. Q8 is the repaired one to build on.
 5. `python evaluation/reader.py sheets ...` writes the reader's sheets; `collect` takes in the replies.
 6. `python evaluation/evaluate.py pool --work $W --split dev` writes blind sheets for the judges.
 7. `python evaluation/evaluate.py score --work $W --split dev` prints the table. `compare` gives the paired differences and ranges. `slices.py` breaks results down by kind of question.
@@ -60,7 +60,7 @@ Each script explains its own options with `--help`.
 
 | File (in `evaluation/`) | What it holds |
 |---|---|
-| `judgments.csv` | All 5,277 grades, by passage address |
+| `judgments.csv` | All 5,771 grades, by passage address |
 | `results.json` | Every score, and the first ten passages for the main methods |
 | `descriptions.jsonl` | The trial descriptions, machine-written and kept apart from the texts. Four known to be misaligned are left out |
 | `human_check.md`, `human_check_key.json` | A blind sheet for a historian, and its key |

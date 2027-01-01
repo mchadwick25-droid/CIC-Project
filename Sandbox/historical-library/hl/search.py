@@ -54,7 +54,7 @@ class Library:
                 return False
         return True
 
-    def bm25(self, q: str, n=100, table="stem", head=0.3, limits=None, source_only=True) -> list[int]:
+    def bm25(self, q: str, n=100, table="stem", head=0.3, limits=None, source_only=False) -> list[int]:
         w = words(q)
         if not w:
             return []
@@ -62,7 +62,7 @@ class Library:
                                 (" OR ".join(f'"{x}"' for x in dict.fromkeys(w)), n * 5))
         return [p for (p,) in rows if self.keep(p, limits, source_only)][:n]
 
-    def dense(self, qv: np.ndarray, view: str, n=100, limits=None, source_only=True, langs=None) -> list[int]:
+    def dense(self, qv: np.ndarray, view: str, n=100, limits=None, source_only=False, langs=None) -> list[int]:
         pid, v = self.vec[view]
         s = v @ qv
         out = []
@@ -76,8 +76,8 @@ class Library:
 
     def row(self, pid: int) -> dict:
         r = self.con.execute("""SELECT p.file_id,p.seq,p.start,p."end",p.text,p.author,p.year_from,p.year_to,p.place,p.lang,
-            p.stance,s.path FROM passages p JOIN sections s ON s.file_id=p.file_id AND s.n=p.section WHERE pid=?""", (pid,)).fetchone()
-        return dict(zip("file_id seq start end text author year_from year_to place lang stance section".split(), r))
+            p.stance,s.path,p.layer FROM passages p JOIN sections s ON s.file_id=p.file_id AND s.n=p.section WHERE pid=?""", (pid,)).fetchone()
+        return dict(zip("file_id seq start end text author year_from year_to place lang stance section layer".split(), r))
 
     def around(self, pid: int, before=1, after=1) -> list[int]:
         f, s = self.meta[pid][:2]

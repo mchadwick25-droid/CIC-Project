@@ -49,7 +49,8 @@ if a.cmd == "sheets":
         lines += [f"QUESTION: {q['question']}", ""]
         for n, pid in enumerate(shown(q["id"]), 1):
             r = lib.row(pid)
-            lines += [f"[{n}] {r['author']}, {r['year_from']}-{r['year_to']}, {r['place']} ({r['stance']}; {r['lang']}) {r['section'][-120:]}",
+            lines += [f"[{n}] {r['author']}, {r['year_from']}-{r['year_to']}, {r['place']} ({r['stance']}; {r['lang']}) {r['section'][-120:]}"
+                      + (" (under a heading that may be an editor's)" if r["layer"] != "text" else ""),
                       r["text"][:1500], ""]
         (home / "in" / f"{q['id']}.txt").write_text("\n".join(lines))
     print(len(qs), "sheets")

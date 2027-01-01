@@ -133,6 +133,10 @@ The repository's current rule is that model spend goes through AWS Bedrock, and 
 | Rerank, Amazon Rerank | $1 | $10 | $100 |
 | Rerank, Cohere 3.5 on Bedrock | $2 | $20 | $200 |
 | Haiku 5.5 reads 30 passages and judges which answer | $1.50 | $15 | $150 |
+| Interpret the question, Sonnet 5.6 (mid-priced) | $6 | $60 | $600 |
+| Sonnet 5.6 reads 30 passages | $30 | $300 | $3,000 |
+
+**Correction after the experiments (Demonstrated).** The cheapest model read passages about as well as the mid-priced one, but restated questions clearly worse: 73% against 93% on practice questions when it did both. So the working budget is the mid-priced model to restate and the cheap one to read. On the SQLite server that is about **$40 a month at 1,000 questions and $108 at 10,000**, against $34 and $51 with the cheap model for both, and $69 and $393 with the mid-priced model for both. On S3 Vectors, take about $31 off each. The tier table below assumes the cheap model throughout.
 
 Assumptions: 1,500 tokens in and 300 out to interpret; 12,000 in and 600 out to judge; 50 passages of about 300 tokens to rerank. Writing the visitor's answer is existing conversation spend and is not counted.
 

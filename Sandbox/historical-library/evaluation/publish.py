@@ -42,7 +42,7 @@ for split in ("dev", "heldout"):
     t = json.loads((a.work / f"score_{split}.json").read_text())
     out[split] = {k: {m: round(x, 3) for m, x in v.items() if m != "per"} for k, v in t.items()}
 out["first_ten"] = {k: {q: [address(p) for p in ps[:10]] for q, ps in v.items()} for k, v in runs.items()
-                    if k.split()[0] in ("H1", "Q2", "Q4", "Q2C", "Q4C")}
+                    if k.split()[0] in ("H1", "Q1", "Q2", "Q4", "Q2C", "Q4C", "Q8", "Q8C")}
 (a.out / "results.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 
 with (a.out / "descriptions.jsonl").open("w", encoding="utf-8") as f:
@@ -53,7 +53,7 @@ with (a.out / "descriptions.jsonl").open("w", encoding="utf-8") as f:
 
 rng = random.Random(2027)
 pick = rng.sample([q for q in questions() if q["split"] == "heldout" and q["answerable"] == "yes"], 10)
-arms = {n: next(k for k in runs if k.split()[0] == n) for n in ("Q2", "Q2C")}
+arms = {n: next(k for k in runs if k.split()[0] == n) for n in ("Q8", "Q8C")}
 sheet, key = ["# Blind check for a human reader", "",
               "For each passage, write 3 (directly answers), 2 (helps in part), 1 (same topic, does not answer) or 0 (unrelated).",
               "You are not told how any passage was found. The key is in `human_check_key.json`; please do not open it first.", ""], {}

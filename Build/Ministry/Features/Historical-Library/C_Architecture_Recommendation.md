@@ -23,7 +23,7 @@ flowchart TD
   C --> N["Or: nothing here answers this"]
 ```
 
-On 92 kept-back questions this put a direct answer in the first five for 91%, against 30% for ordinary combined search (**Demonstrated**, on 42 files; section 7 of E gives the limits).
+**What to expect (Demonstrated, on 42 books).** The full method put a direct answer in the first five for 91% of 87 kept-back questions, against 30% for ordinary combined search. The version to build first, without meaning search, reached 78%. On little-known works expect nearer 80% than 91% from the full method. Section 7 of E gives the limits.
 
 ## 2. What each part does, and why it earns its place
 
@@ -32,13 +32,13 @@ On 92 kept-back questions this put a direct answer in the first five for 91%, ag
 | Original files | The only authority. Never edited | Everything else can be rebuilt from them | Nothing survives |
 | Passages | An address (file, start, end, fingerprint) for each paragraph-sized piece | 42,764 of 42,764 cut again exactly from the originals | Quotations cannot be checked |
 | Labels | Author, date, place, and whether the words are the author's own | Whole-Library search without them: 28% of first results from the wrong period or an editor, against about 15% with them (**Inferred** link) | More on-topic passages from the wrong century |
-| Word search | Finds names, rare words, exact phrases | Free, and reaches every file in 0.05 seconds a search | Names and quotations suffer |
-| Meaning search | Finds the same idea in other words and other languages | +13 points; where no answer was in English, 64% against 14% | See the simpler version below |
-| Restating the question | Carries the earlier conversation, the person's situation and the sources' vocabulary into the search | The largest gain: 30% to 80% | Back to ordinary search |
-| Careful reader | Judges whether a passage answers. Says so when none does | +10 points, and 8 of 9 unanswerable questions recognised | On-topic passages pass as answers |
+| Word search | Finds names, rare words, exact phrases | Free, and reaches every file. A restated question takes about 4 seconds over the whole Library | Names and quotations suffer |
+| Meaning search | Finds the same idea in other words and other languages | +13 points; where no answer was in English, 64% against 14%. Not yet run over the whole Library | See the simpler version below |
+| Restating the question | Completes it from what was said before, then writes several phrasings and an imagined answer in the sources' manner. The person's own words are searched too | The largest gain: 30% to 80%. Completing the question alone gives only 33% | Back to ordinary search |
+| Careful reader | Judges whether a passage answers. Says so when none does | +10 points. Recognised 6 to 8 of 9 unanswerable questions, and never claimed a full answer to one | On-topic passages pass as answers |
 | Records, shelves, edition links | Extra ways in, and help in reading what was found | 15% as the only route, and not a clear gain when added. Valuable for context and for checking | Less context. Search still works |
 
-Two rules protect discovery. **A label may sort a passage or warn about it, never hide it.** And **every passage in every file is searchable from the first day**, whether or not anyone has studied it.
+Two rules protect discovery. **A label may sort a passage or warn about it, never hide it.** And **every passage in every file is searchable from the first day**, whether or not anyone has studied it. The first prototype broke the first rule by setting aside passages under editors' headings. The independent challenge found it, and it is repaired (`H_Independent_Challenge.md`).
 
 ## 3. The simplest credible alternative
 
@@ -65,7 +65,7 @@ This is the right place to start. It costs nothing to hold on one computer, and 
 
 In order of value for effort (**Inferred** from the whole-Library run):
 
-1. **Author and date for each work, and a mark where the words are an editor's.** Start with the works that searches actually reach.
+1. **Author and date for each work, and a mark where the words are an editor's.** Start with the works that searches actually reach. This is hand work, and its hours are not yet known.
 2. **Marks on damaged scans and lost scripts**, so that "nothing found" is honest.
 3. **Links between editions and translations of one work**, so a Latin passage leads to its English.
 4. **The 87,262 scripture references already tagged** in 36 files and used by nothing today.
@@ -93,7 +93,8 @@ In order of value for effort (**Inferred** from the whole-Library run):
 ## 9. Unresolved
 
 - Whether a human historian agrees with the grades.
-- How meaning search behaves over 3.4 million passages. More text means more near misses.
+- How meaning search behaves over 3.4 million passages. More text means more near misses. Full-size vectors (14.7 GB) do not fit the proposed server; a compressed form (0.5 GB) should, and has not been tested.
 - How to reach Chinese, Latin and Arabic evidence reliably. Five of eight failures were there.
-- Whether paid models do better. None was tried.
+- Whether other meaning models do better. No paid one was tried.
+- How much a mid-priced model is needed for restating. The cheapest one was clearly worse (73% against 93% on practice questions).
 - Real visitors' questions. None were used.

@@ -94,6 +94,8 @@ PRICES = {
     "rr_cf_bge_mtok": (0.003, _WAI),
     "haiku55_in_mtok": (0.10, _ANT),
     "haiku55_out_mtok": (0.50, _ANT),
+    "sonnet56_in_mtok": (2.00, _ANT),
+    "sonnet56_out_mtok": (10.00, _ANT),
     "haiku45_in_mtok": (1.00, _ANT),
     "haiku45_out_mtok": (5.00, _ANT),
 }
@@ -103,7 +105,7 @@ def p(key):
     return PRICES[key][0]
 
 
-# Measured on cic/texts on 2027-01-01 (bytes, characters, words, file count).
+# Measured on cic/texts (bytes, characters, words, file count).
 SIZE = {
     "files": 3382,
     "bytes": 4_229_174_960,
@@ -257,11 +259,13 @@ def llm(model, i, o):
 ADDONS = {
     "Interpret the question, Haiku 5.5": llm("haiku55", A["interp_in"], A["interp_out"]),
     "Interpret the question, Haiku 4.5": llm("haiku45", A["interp_in"], A["interp_out"]),
+    "Interpret the question, Sonnet 5.6": llm("sonnet56", A["interp_in"], A["interp_out"]),
     "Rerank, Cloudflare bge-reranker-base": A["rerank_tokens_per_query"] * p("rr_cf_bge_mtok") / 1e3,
     "Rerank, Voyage rerank-3-lite": A["rerank_tokens_per_query"] * p("rr_voyage3_lite_mtok") / 1e3,
     "Rerank, Amazon Rerank": 1000 * p("rr_amazon_each"),
     "Rerank, Cohere 3.5 on Bedrock": 1000 * p("rr_cohere35_each"),
     "LLM judges 30 passages, Haiku 5.5": llm("haiku55", A["judge_in"], A["judge_out"]),
+    "LLM judges 30 passages, Sonnet 5.6": llm("sonnet56", A["judge_in"], A["judge_out"]),
 }
 
 
@@ -319,6 +323,14 @@ def main():
                          money(base + i * q / 1000 + (0 if own_rr else r * q / 1000))])
     table("Whole stacks (Haiku 5.5 interpretation; Amazon Rerank)",
           ["stack", "queries", "search only", "+ interpretation", "+ rerank"], rows)
+
+    rows = []
+    for label, restate, read in [("cheap model for both", "Haiku 5.5", "Haiku 5.5"),
+                                 ("mid-priced restates, cheap reads", "Sonnet 5.6", "Haiku 5.5"),
+                                 ("mid-priced for both", "Sonnet 5.6", "Sonnet 5.6")]:
+        each = ADDONS[f"Interpret the question, {restate}"] + ADDONS[f"LLM judges 30 passages, {read}"]
+        rows.append([label] + [money(sqlite_render(1, q) + each * q / 1000) for q in VOL])
+    table("Recommended method on SQLite on Render, whole monthly cost", ["models", "1k", "10k", "100k"], rows)
 
     rows = []
     for share in (0.1, 0.25, 1.0):

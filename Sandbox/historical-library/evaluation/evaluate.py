@@ -16,6 +16,7 @@ import re
 import sqlite3
 import sys
 import time
+from functools import partial
 from pathlib import Path
 
 import numpy as np
@@ -86,11 +87,17 @@ def embed_queries(work: Path, texts: list[str], model: str) -> dict[str, np.ndar
 
 
 def run(work: Path) -> None:
-    """Every route sees the same questions. `raw` uses only the person's own words."""
+    """Every route sees the same questions. H and K routes use only the person's own words.
+
+    Routes up to Q7 leave out passages under editorial headings; Q8 and Q9 search everything.
+    """
     views = {n: work / d for n, d in (("raw", "bge_raw"), ("head", "bge_head"), ("e5", "e5")) if (work / d / "all.npz").exists()}
     lib = Library(work / "lib.db", views)
+    bm25, dense = partial(lib.bm25, source_only=True), partial(lib.dense, source_only=True)
     qs = questions()
     interp = json.loads((work / "interpretations.json").read_text())
+    f = work / "interpretations_cheap.json"
+    cheap = json.loads(f.read_text()) if f.exists() else {}
     recs = load_records(lib.con)
     rec_db = sqlite3.connect(":memory:")
     rec_db.execute("CREATE VIRTUAL TABLE r USING fts5(t, tokenize='porter unicode61 remove_diacritics 2')")
@@ -99,6 +106,8 @@ def run(work: Path) -> None:
     for q in qs:
         i = interp[q["id"]]
         need += [q["question"], i["standalone"], i["passage"], *i["phrasings"]]
+        if c := cheap.get(q["id"]):
+            need += [c["standalone"], c["passage"], *c["phrasings"]]
     V = embed_queries(work, need, "BAAI/bge-m3")
     E = embed_queries(work, [q["question"] for q in qs], "intfloat/multilingual-e5-small") if "e5" in views else {}
     RV = embed_queries(work, [r["text"][:1500] for r in recs], "BAAI/bge-m3")
@@ -115,14 +124,14 @@ def run(work: Path) -> None:
         qid, text, i = q["id"], q["question"], interp[q["id"]]
         lim = i.get("limits")
         bm = {}
-        put("K0 keyword, plain", qid, lambda: lib.bm25(text, table="fts", head=0, source_only=False))
-        put("K1 keyword, stemmed+headings", qid, lambda: bm.setdefault("t", lib.bm25(text)))
+        put("K0 keyword, plain", qid, lambda: lib.bm25(text, table="fts", head=0))
+        put("K1 keyword, stemmed+headings", qid, lambda: bm.setdefault("t", bm25(text)))
         if "e5" in views:
-            put("M0 meaning, old small model", qid, lambda: lib.dense(E[text], "e5"))
+            put("M0 meaning, old small model", qid, lambda: dense(E[text], "e5"))
         if "raw" in views:
-            put("M1 meaning, passage only", qid, lambda: lib.dense(V[text], "raw"))
-        put("M2 meaning, with heading line", qid, lambda: lib.dense(V[text], "head"))
-        put("H1 hybrid", qid, lambda: rrf([lib.bm25(text), lib.dense(V[text], "head")]))
+            put("M1 meaning, passage only", qid, lambda: dense(V[text], "raw"))
+        put("M2 meaning, with heading line", qid, lambda: dense(V[text], "head"))
+        put("H1 hybrid", qid, lambda: rrf([bm25(text), dense(V[text], "head")]))
 
         def by_records():
             w = words(text)
@@ -133,26 +142,33 @@ def run(work: Path) -> None:
 
         put("R1 existing records only", qid, by_records)
         put("R2 records + hybrid", qid, lambda: rrf([by_records()[:20], runs["H1 hybrid"][qid]], weights=[0.5, 1]))
-        put("Q1 interpreted question, one form", qid, lambda: rrf([lib.bm25(i["standalone"]), lib.dense(V[i["standalone"]], "head")]))
+        put("Q1 interpreted question, one form", qid, lambda: rrf([bm25(i["standalone"]), dense(V[i["standalone"]], "head")]))
 
         def expanded(limits=None, texts=None):
             ls = []
             for t in texts or [i["standalone"], i["passage"], *i["phrasings"]]:
-                ls += [lib.bm25(t, limits=limits), lib.dense(V[t], "head", limits=limits)]
+                ls += [bm25(t, limits=limits), dense(V[t], "head", limits=limits)]
             return rrf(ls)
 
         put("Q2 interpreted, several searches", qid, expanded)
         put("Q3 interpreted + date/voice limits", qid, lambda: expanded(lim))
-        put("Q4 interpreted, keyword only", qid, lambda: rrf([lib.bm25(t) for t in [i["standalone"], i["passage"], *i["phrasings"]]]))
-        put("Q5 interpreted, meaning only", qid, lambda: rrf([lib.dense(V[t], "head") for t in [i["standalone"], i["passage"], *i["phrasings"]]]))
+        put("Q4 interpreted, keyword only", qid, lambda: rrf([bm25(t) for t in [i["standalone"], i["passage"], *i["phrasings"]]]))
+        put("Q5 interpreted, meaning only", qid, lambda: rrf([dense(V[t], "head") for t in [i["standalone"], i["passage"], *i["phrasings"]]]))
 
         put("Q6 interpreted, no imagined passage", qid, lambda: expanded(texts=[i["standalone"], *i["phrasings"]]))
         put("Q7 imagined passage only", qid, lambda: expanded(texts=[i["passage"]]))
 
         def foreign():
             other = {m[5] for m in lib.meta.values()} - {"eng"}
-            return rrf([lib.dense(V[t], "head", n=40, langs=other) for t in [i["standalone"], i["passage"], *i["phrasings"]]])
+            return rrf([dense(V[t], "head", n=40, langs=other) for t in [i["standalone"], i["passage"], *i["phrasings"]]])
 
+        def everything(x):
+            texts = [text, x["standalone"], x["passage"], *x["phrasings"]]
+            return rrf([l for t in texts for l in (lib.bm25(t), lib.dense(V[t], "head"))])
+
+        put("Q8 restated + own words, nothing hidden", qid, lambda: everything(i))
+        if qid in cheap:
+            put("Q9 as Q8, restated by a cheap model", qid, lambda: everything(cheap[qid]))
         put("X1 other-language shelf", qid, foreign)
     for f in sorted(work.glob("rerank_*.json")):
         runs.update(json.loads(f.read_text()))
