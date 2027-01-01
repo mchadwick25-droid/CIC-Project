@@ -83,7 +83,7 @@ On 23 February 1739 six armed men broke in on twenty-four people at prayer. For 
 - **Housemaid or child of the house?** She calls herself a housemaid in 1737; Oldendorp says she was treated as a child of the house.
 
 ## Words
-- **Slave, Negro, black.** "Negro" stands only in quotations. The sources call Rebecca *Mulattin*, a woman of mixed race.
+- **Slave, Negro, black.** "Negro" stands only in the count's words and the letter to the king. The sources call Rebecca *Mulattin*, a woman of mixed race.
 - **Saviour** (*Heiland*): the Moravians' constant name for Jesus.
 - **Creole**: Dutch-based language of the Danish islands, now extinct.
 - **Moravians**: the renewed Unity of the Brethren, gathered at Herrnhut in Saxony; the first two came to St Thomas in 1732.

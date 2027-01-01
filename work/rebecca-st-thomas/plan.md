@@ -32,7 +32,7 @@
 ## For Mark to decide
 1. **"Walked the plantations" is not in what I could open.** The sources I read have the enslaved coming to her by night. Sensbach's *Rebecca's Revival* may have more from the archives; I could not read it. Worth buying or borrowing before recording.
 2. **Prison "for teaching".** The legal charge was refusing an oath, then an unlawful marriage. The story says so, and shows the hostility behind it.
-3. **The word "Negro"** is kept only inside quotations of 1739, where it is what was said. Say if you want it changed for audio.
+3. **The word "Negro"** is kept only where the story gives the count's words and the king's letter, where it is what was said. Say if you want it changed for audio.
 4. The quotations in the last paragraph come from a modern translation of her 1739 letter, made for Sensbach's book (Harvard, 2005). Permission may be needed before publication.
 5. **The letter to the queen is in the Brief, not the story.** You asked for the enslaved Christians' own voices. The letter to the king, which Rebecca signed, does that. The queen's letter, by an African woman named Magdalena, or Damma, is extraordinary, but it needs her homeland, her earlier god and two differing versions explained. It deserves a story of its own.
 6. **Left out for length:** the armed raid on a prayer meeting a week after the count left, and the weeks when they met in the bush with watchers posted. Rebecca is not named there. Also her later life in Germany and West Africa: one sentence was asked for, and it weakened the ending; it is in the Brief.
