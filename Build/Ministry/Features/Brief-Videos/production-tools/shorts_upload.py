@@ -19,7 +19,7 @@ SAY = {  # in release order
     'they-disagreed-about-easter-and-shared-the-bread': 'Polycarp and Anicetus, two leaders of the second-century church, could not agree about the day of Easter.',
     'the-potter-who-wrote-hymns': 'Simeon worked clay in a Syrian village around the year 500, and made up songs that a church still has in its books.',
     'why-did-christians-fast-on-wednesday': 'Victorinus, a third-century bishop in what is now Slovenia, explains it with the number four.',
-    'the-women-who-went-down-to-the-harbor': 'Rome, probably in the year 250. Numeria and Candida cared for refugees, and hoped to be forgiven.',
+    'the-women-who-went-down-to-the-harbor': 'Rome, probably in the year 250. Numeria and Candida cared for refugees, and a man named Celerinus asked that they be forgiven.',
     'what-would-a-christian-carve-on-a-ring': 'Clement of Alexandria, around the year 200, on a dove, a fish, a ship and a fisherman.',
     'he-spoke-up-and-was-sentenced-to-death': 'Rome, in the middle of the second century. Lucius objects to a sentence, and is asked if he is a Christian too.',
     'what-did-early-christians-put-on-their-gravestones': 'Family tombs from third-century Phrygia, now in western Turkey, and the words cut on them.',
