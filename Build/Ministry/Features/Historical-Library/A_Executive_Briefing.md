@@ -77,9 +77,9 @@ These use a mid-priced model to rewrite the question and the cheapest to read. T
 
 ## What I need from you
 
-Only the first is needed soon. None is urgent today.
+None is urgent today.
 
-1. **May we run a private trial over the whole Library, for you and a few researchers?** It needs no hosting, and 50 questions would cost under $2 in model use, or nothing if run inside your plan. I recommend yes. We would log each question and mark whether it helped.
+1. **Approved and ready: a private trial over the whole Library.** You and a few researchers can ask about 50 real questions on [this private page](https://claude.ai/artifact/M1Jdn7SCRjQRjfC5ZM1xMH), and mark whether each answer helped. It runs inside your plan.
 2. **Who could check our grading?** An hour from a historian on `evaluation/human_check.md` would tell us more than another round of our own tests.
 3. **Should we keep a second copy of the original texts outside GitHub?** It costs cents a month. I recommend yes.
 
