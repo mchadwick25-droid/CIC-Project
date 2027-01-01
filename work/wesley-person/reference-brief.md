@@ -53,7 +53,7 @@ His severity has a background in his teaching on **perfection**: loving God with
 ## What the narrative leaves out
 
 - **The mobs.** At Wednesbury in October 1743 he was dragged by the hair through Walsall to cries of "knock his brains out"; a woman who had led one mob fought to defend him (*Journal* 3.98–101).
-- **Predestination.** His preaching against it strained his friendship with George Whitefield, who had first drawn him into the fields.
+- **Predestination.** Many believed that God had already chosen who would be saved. His preaching against this strained his friendship with George Whitefield, who had first drawn him into the fields.
 - **His critics.** Bishop Butler, 1739, after quoting Whitefield: "the pretending to extraordinary revelations and gifts of the Holy Ghost is a horrid thing, a very horrid thing!" He told Wesley he had no business in the diocese (*Journal* 2.256–57). Others were alarmed when hearers cried out and fell.
 - **His power.** Some of his own preachers said he was "shackling free-born Englishmen" and making himself "a Pope" (*Minutes*, 1766). He answered that he had not sought the power, and that anyone might leave.
 - **The poor.** A dispensary, houses for widows, and begging £200 through London's snow at eighty-one (*Plain Account*, pp. 27–30; *Journal* 7.42–43).
@@ -63,7 +63,7 @@ His severity has a background in his teaching on **perfection**: loving God with
 
 **Sophia Hopkey's side** survives in one sworn statement: he had urged her to leave her relations, offered marriage more than once, and after her wedding "often terrified her with the danger her soul would be in" if she did not go on talking with him (*Journal* 1.384–85).
 
-**His marriage.** Mary Vazeille, a widow, married him in 1751 and left him more than once. He says that she opened his papers and accused him with other women; he refused to give up his correspondence. An angry letter of hers to Charles survives from 22 May 1752 (Duke Divinity School, *Charles Wesley In-Correspondence 1751–55*, pp. 27–30), signed "Your much injured and offended friend and sister"; it concerns Charles more than the later quarrel. The quoted sentence follows, "of what importance is your character to mankind", meaning her reputation. The same letter says "I love you still". When she died in 1781 he was told a day or two after the burial. Stories of her violence come from others.
+**His marriage.** Mary Vazeille, a widow, married him in 1751 and left him more than once. He says that she opened his papers and accused him with other women; he refused to give up his correspondence. In his letter of 1774 the quoted sentence follows, "of what importance is your character to mankind", meaning her reputation. The same letter says "I love you still". When she died in 1781 he was told a day or two after the burial. Stories of her violence come from others. An angry letter of hers to Charles survives from 22 May 1752 (Duke Divinity School, *Charles Wesley In-Correspondence 1751–55*, pp. 27–30), signed "Your much injured and offended friend and sister"; it concerns Charles more than the later quarrel.
 
 ## Sayings
 

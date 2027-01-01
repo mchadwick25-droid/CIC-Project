@@ -29,5 +29,11 @@
 
 **Length.** About 1,000 words, at most 1,050 (7 minutes at 142 a minute).
 
+**Changed after the plan review.** The mob and the charge of being "a Pope" went to the Brief. The sermon of 1788 was added straight after the 1766 letter.
+
+**Finished length.** 1,047 words, about seven minutes and twenty seconds.
+
 **For Mark to decide**
-- Whether the 1766 letter should carry as much weight as it does here.
+- Whether the 1766 letter ("I do not love God. I never did") should carry as much weight as it does. It is one private letter. The narrative says so, and follows it with what he later taught.
+- The title, *Not Afraid to Die*: it is what the man on the ship said, not a claim about Wesley.
+- **Left out for length:** the mobs; the quarrel over predestination; his work for the sick and poor beyond the classes; *Thoughts upon Slavery*; and his teaching that a person could be filled with love for God in this life, which helps explain why he judged himself so hard. That last is the one historians will miss most. All are in the Brief.

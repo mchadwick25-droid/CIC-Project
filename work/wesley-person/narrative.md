@@ -18,7 +18,7 @@ In Savannah he grew fond of a young woman named Sophia Hopkey, but wavered over 
 
 "I went to America, to convert the Indians," he wrote on the voyage home, "but oh, who shall convert me?" While no danger was near, he could believe. "But let death look me in the face, and my spirit is troubled."
 
-In London another German Christian told him that faith was a gift, and brought assurance: a person could know that his own sins were forgiven. On the twenty-fourth of May 1738 he went, "very unwillingly," to a meeting in Aldersgate Street, where someone was reading from Martin Luther. "About a quarter before nine," he wrote, "I felt my heart strangely warmed. I felt I did trust in Christ, Christ alone for salvation; and an assurance was given me that he had taken away my sins, even mine."
+In London another German Christian told him that faith was a gift, and brought assurance: a person could know that his own sins were forgiven. On the twenty-fourth of May 1738 Wesley went, "very unwillingly," to a meeting in Aldersgate Street, where someone was reading from Martin Luther. "About a quarter before nine," he wrote, "I felt my heart strangely warmed. I felt I did trust in Christ, Christ alone for salvation; and an assurance was given me that he had taken away my sins, even mine."
 
 The following January he wrote, "I affirm I am not a Christian now." He had received, he said, "such a sense of the forgiveness of my sins as till then I never knew." But a Christian had love and peace and joy, and he could not find them in himself. "I have not any love of God."
 
