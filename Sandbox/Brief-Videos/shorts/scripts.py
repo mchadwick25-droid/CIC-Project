@@ -206,7 +206,7 @@ SHORTS = [
          'out-to-the-bread/bread', 'Roman loaf, burned black · Herculaneum, Italy · 79', (0.5, 0.5, 1), (0.5, 0.5, 0.85)),
     ]),
     dict(slug='what-would-a-christian-carve-on-a-ring', film='logos',
-         title='What Would a Christian Carve on a Ring?',
+         title='Your Ring Was Your Signature. What Would Clement Put on It?',
          invite='Meet Clement of Alexandria', shots=[
         ('A dove, a fish,',
          'taught-by-the-logos/fish-gem', 'Fish carved in chalcedony · early Christian, about 250–350', (0.55, 0.55, 0.5), (0.52, 0.55, 0.8)),
@@ -219,7 +219,7 @@ SHORTS = [
         ('¶If it was a fisherman, he said, the wearer would remember the apostle, and the children drawn up out of the water.',
          'taught-by-the-logos/fish-mosaic', 'Food from the sea · floor mosaic, Antioch · 200–230', (0.35, 0.5, 1), (0.45, 0.5, 1)),
         ('¶It should not be the face of a god.',
-         'taught-by-the-logos/serapis-ring', 'A god, probably Serapis, cut in jasper for a ring · 1st century BC–3rd century', (0.5, 0.5, 0.9), (0.5, 0.5, 0.6)),
+         'taught-by-the-logos/eros-ring', 'Gold ring carved with Eros, a god · Rome, 3rd century', (0.5, 0.45, 1), (0.5, 0.45, 0.7)),
         ('And it should not be a sword or a bow, for “we follow peace.”',
          'taught-by-the-logos/mole', 'Portrait of a man · Egypt, 130–150', (0.5, 0.4, 1), (0.5, 0.35, 0.85)),
     ]),

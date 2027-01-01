@@ -10,7 +10,7 @@ PICK = {  # the shot to use, counted from 0, and its framing
     'three-hundred-beds-for-the-hungry': (2, (.45, .5, .95)), 'he-had-three-hours-to-choose': (0, (.58, .42, .9)),
     'they-disagreed-about-easter-and-shared-the-bread': (3, (.5, .5, 1)), 'the-potter-who-wrote-hymns': (0, (.52, .35, .85)),
     'why-did-christians-fast-on-wednesday': (8, (.5, .5, 1)), 'the-women-who-went-down-to-the-harbor': (8, (.5, .5, .8)),
-    'what-would-a-christian-carve-on-a-ring': (1, (.5, .5, .95)), 'he-spoke-up-and-was-sentenced-to-death': (7, (.5, .24, .75)),
+    'what-would-a-christian-carve-on-a-ring': (5, (.5, .47, .95)), 'he-spoke-up-and-was-sentenced-to-death': (7, (.5, .24, .75)),
     'what-did-early-christians-put-on-their-gravestones': (1, (.5, .3, .9)), 'a-human-being-is-like-a-lyre': (0, (.55, .45, .9)),
     'a-church-raised-money-to-bring-captives-home': (0, (.45, .5, 1)), 'the-philosopher-and-the-old-man-by-the-sea': (0, (.5, .27, .95))}
 
