@@ -53,3 +53,51 @@
 - Historical correction: the parable stated as part of the 1373 showing.
 - Essential context: LT 64, Sawtre (checked in Foxe) and the purpose of bequests added. LT 38, 52–57, 63 and 64 read. Arundel's restrictions stated from general knowledge, for the Brief only.
 - Not done: LT 58 and 69–77 remain unread in full; 69–77 continue the night of temptation and her teaching on dread, for which the Short Text's chapters 23–25 were read.
+
+## Stage 2. Independent plan review
+
+**Who:** a fresh subagent, acting as documentary editor. **Given:** the standard, the assignment, `CLAUDE.md`, the benchmarks, `research.md`, then the first version of `plan.md`. **Withheld:** the first review.
+
+### Report
+
+I wrote my outline after reading the research and before opening the plan. I then checked key passages in Warrack and Harford. `review.md` was not read.
+
+**My own outline.** Centre: a woman who nearly died is promised that all shall be well, cannot see how, and spends decades trying to understand. Question: how could all be well, given the harm done? Opening: the sickroom, the priest, the child, the cross. Movement: nearness and the hazelnut; promise and protest; "I raved"; the anchoress in a city of plague; the servant; Christ as mother; Margery. Turn: the fallen servant, who cannot turn his face to the lord close by. Ending: "Love was his meaning", with the book "not yet performed".
+
+**The central choice.** It is right, and I reached it independently. Chronology from the sickbed is also right, as is holding Margery back. I found no stronger alternative subject. Three corrections:
+
+1. *The sentence overclaims.* "Keeps asking until she is old", and "forty years" under Ways in, are not evidenced. The last dated stage of her inquiry is about February 1393, when she was fifty. Kempe, about 1413, shows her giving counsel, not still asking. Use "for at least twenty years", and her own "I stand desiring, and will unto my end" (LT 45).
+2. *"Ah, good Lord, how?" is the question, not the turn.* It comes in movement 2 of 7, leaving the second half without a summit. Make the servant the turn.
+3. *Two questions are running.* Movement 2 asks how harm can be made well. Movement 5 asks how God can show no blame when the church teaches it. A listener will not connect them unaided. One plain sentence should: if all is to be well, what of the blame she had been taught sinners deserve?
+
+**Context to restore**
+
+- "Love was his meaning" (LT 86) appears nowhere in the plan. It is her own account of an answer, and listeners who know her will miss it. Place it after the servant and mother without implying sequence: it is "fifteen years after, and more", earlier than the twenty-year insight. Omit the interval or say "in those years".
+- What she means by "sin": also Christ's suffering and the pains of all creatures (LT 27). Without this, her question sounds narrowly moral.
+- Plague beside the question, not in the biography. One or two sentences: Norwich lost perhaps two-thirds of its people; she was about six; she never mentions it. Do not suggest that it explains her.
+- What an anchoress was, in one sentence, when the cell appears.
+
+**What to cut.** Seven movements at about 1,000 words allow some 140 each, and movements 2 and 5 need over 200. I would cut: the mother's hand, unless it takes one sentence; the loved person in movement 2 (moving, but a second unanswered question); the dream and burning smell, keeping only "it was no raving" and "Thou shalt not be overcome"; movement 4 as a catalogue of unknowns (two sentences); the two-book distinction, except where "because I am a woman" needs it; most of movement 7.
+
+**Where a listener may get lost**
+
+- From bleeding cross to hazelnut, if "showing" is not explained.
+- Movement 4, where the story stops for biography between the night and the servant.
+- Movement 5, the densest: wrath, parable, Adam, Christ, twenty years, motherhood. Tell the parable as a small story first, then say who the servant is. Let motherhood follow from the fall: the hurt child runs to its mother.
+- The damnation teaching. State simply that she kept the church's teaching and could not see how both were true. Do not imply universal salvation.
+- Movement 7: a jump of over two centuries, the Reformation, exile, France, a new person and another deathbed.
+
+**Opening, turn, ending**
+
+- Opening: keep it. "Look thereupon, and comfort thee" begins with someone speaking to her. The child and "Daughter" are only in the Short Text.
+- Turn: the worst of the servant's hurt is that "he could not turn his face to look upon his loving Lord, which was to him full near" (LT 51).
+- Ending: Gascoigne is a beautiful, documented echo of the first scene, and a defensible choice. But it introduces a new person in the last hundred words and moves the ending from Julian's question to her reception. I would end with Julian. If Gascoigne stays, limit her to about 80 words, leave her unnamed or name her once, and prepare the exile in one clause. Gascoigne's wording, "Lette me alone", differs from Warrack's LT 36, "Let be all thy love". Quote it as the nun's version, not Julian's.
+
+**Protect in drafting.** Her dissatisfaction: "how might all be well, for the great harm...?" "I had raved", the laugh, and the man turning serious. "Homely", met in the scene and heard again later. "He said not: Thou shalt not be tempested..." "Some deal eased", "in part answered": never say solved. "But, because I am a woman, should I therefore leave it alone...?" Margery in two or three sentences, with Julian's own advice. Cut her before the servant if space fails.
+
+### What was done
+
+- Structure: the turn, the central sentence, the plague's place, "Love was his meaning" and the meaning of "sin" all changed as advised. The loved person, the dream and most of the biography cut.
+- Declined: ending with Julian. The nun is kept, unnamed, in under 80 words, because the scene is documented and shows what the book was to those who kept it. Left for Mark as a choice.
+- Kept: the mother's hand, in two sentences.
+

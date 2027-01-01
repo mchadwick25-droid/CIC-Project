@@ -7,25 +7,31 @@
 2. *Margery Kempe at the window, about 1413, looking back.* It gives a real meeting, but spends the opening on a second woman and has to go back twice.
 3. *The words on the cup, then the book.* It corrects the listener before they have met her, and stands outside her world.
 
-**Central experience, in one sentence.** A woman who thought she was dying is told that all shall be well, asks how that can be, and keeps asking until she is old.
+**Central experience, in one sentence.** A woman who nearly died is promised that all shall be well, cannot see how, and goes on for some twenty years trying to understand.
 
 **Movement**
-1. Norwich, 1373. The bed, the priest, the cross. The blood; the nearness ("homely"). The little thing in her palm. Her mother's hand.
-2. The question: why was sin not prevented? "All shall be well." "Ah, good Lord, how?" What she is answered, and what is kept from her. The person she loved.
-3. The pain returns. She says that she raved. A man laughs, then stops laughing. That night: it was no raving.
-4. What is not known of her. The cell. The first book: "because I am a woman..."
-5. The contradiction: the church speaks of blame and wrath, and she saw none. The servant who falls; twenty years; Christ as mother. The second book. What stays unreconciled.
-6. Visitors. Margery Kempe.
-7. The book kept by nuns in exile. Margaret Gascoigne, dying, 1637.
+1. The sickroom. The priest, the child, the cross. God "homely" with her. The little thing in her palm. Her mother's hand.
+2. Why was sin not prevented? "All shall be well." "Ah, good Lord, how?" The plague, which she does not mention.
+3. The pain returns. She says that she raved. A man laughs, and stops laughing. "You shall not be overcome."
+4. She writes, "because I am a woman". The cell, and what is not known.
+5. The second half of her question: if all shall be well, what of the blame that sinners deserve? The servant who falls. Christ as mother. What she could not reconcile.
+6. Margery Kempe asks her advice. The second book: "Love was his meaning."
+7. The nun dying at Cambrai.
 
-**The turn.** "Ah, good Lord, how might all be well?"
+**The turn.** The fallen servant cannot turn his face to the lord who is close beside him.
 
-**The ending.** Another sick woman looking at a cross, with words from Julian's book written beneath it.
+**The ending.** Another sick woman with a cross before her, and Julian's words beneath it. Short, and the nun unnamed.
 
-**Must be in it.** The question and her not being satisfied; "I saw no manner of wrath in God" beside the teaching on damnation, which she kept; the parable of the servant; Christ as mother; what is unknown about her; the plague, with the plain statement that she does not mention it.
+**Must be in it.** Her not being satisfied; no anger in God, beside the teaching on hell, which she kept; the servant; the mother; "Love was his meaning"; what "sin" meant to her; what is unknown.
 
-**Belongs elsewhere (Brief).** The sixteen showings one by one; the three wounds; the devil in the night; the wills in detail; the rite of enclosure; the dating of the two texts; the manuscripts; the debate on her name, motherhood and education; Lollards and 1381; the Jews in chapter 33; 1942.
+**Left out, for the Brief.** The sixteen showings one by one; the three wounds; the person she loved, about whom she was told nothing; the dream of the devil; the wills and her maids; the enclosure rite; the dating of the two books; the manuscripts; the debates on her name, motherhood and schooling; heresy and 1381; the Jews in Long Text 33; 1942.
 
-**Uncertain.** The day in May; when she wrote the first book; when she entered the cell; her name; whether she was married, a mother or a nun; whether her words on obedience to the church are in part protection.
+**Uncertain.** The day in May; where she was living in 1373; when she wrote each book; when she entered the cell; her name and family.
 
-**Length.** About 1,000 words, at most 1,050.
+**Length.** Target 1,000 words, at most 1,050.
+
+## For Mark to decide
+
+1. **The ending.** I kept the dying nun of 1637. The plan reviewer would rather end with Julian herself ("The book was begun, she said, but not yet finished"). The piece can end there with one cut and no other change.
+2. **Modern wording.** Her words are put into present-day English throughout, except "all manner of thing shall be well", which people know. The published wording is in the Brief.
+3. **Left out for length:** the wills that leave money to her and name her maids, Sarah and Alice. They are the best evidence of her daily household.
