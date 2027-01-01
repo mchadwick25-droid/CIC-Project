@@ -39,9 +39,11 @@ LIBRARY_LISTS = re.compile(r"CORPUS-USE|DOWNLOAD-QUEUE|download-queue|WANTS-REGI
                            r"Library-Access-Gate|Historical-Library|/2026-[\d-]+_library|Source-Library/|"
                            r"corpus-map|LIBRARY-DECISION|Worklists/|records-by-world|year-audit|wanted-sources|BROWSER-FETCH")
 
+PATHED = re.compile(r"cic/texts/([\w.\-]+\.(?:txt|xml))\b")
 NAME = re.compile(r"(?<![\w.])([A-Za-z0-9][\w.\-]*\.(?:txt|xml))\b")
-KEY = re.compile(r"^(Title|Creator|Publisher|Publication Date|Rights|Rights basis|Language|Source|Source Collection|"
+KEY = re.compile(r"^[ \t]*(Title|Creator|Creator\(s\)|Print Basis|Publisher|Publication Date|Rights|Rights basis|Language|Source|Source Collection|"
                  r"Translator|Editor|Provenance note|Content note|Host record|Credit|Attribution[\w ]*):[ \t]*(.*)$")
+ALIAS = {"Creator(s)": "Creator", "Print Basis": "Publisher"}
 RULE = re.compile(r"^\s*(?:-{3,}|_{5,}|={3,})\s*$")
 YEAR = re.compile(r"\b(1[4-9]\d\d|20[0-2]\d)\b")
 ARCHIVE = re.compile(r"archive\.org/(?:details|download|stream)/([\w.\-]+)|"
@@ -55,7 +57,8 @@ SLICE = re.compile(r"\bslice\b|partial extract|extracted as a line-range|line-ra
                    r"only the (?:pages|chapters|sections)|PARTIAL\b|page range", re.I)
 WHOLE = re.compile(r"reproduced whole|whole djvu|whole item|whole host (?:text|file)|reproduced in full|byte count|"
                    r"body (?:text )?(?:otherwise )?unaltered|extracted unaltered|unchanged apart|follows unchanged|whole text|"
-                   r"is reproduced after this header|text file (?:is )?reproduced", re.I)
+                   r"(?:is reproduced after|follows) this header|text file (?:is )?reproduced|nothing (?:else )?(?:was|is) (?:removed|stripped)|"
+                   r"whole PDF|the whole of the|raw, uncorrected djvu|OCR text (?:is )?unchanged|body text .{0,80}unaltered|reproduced unchanged", re.I)
 DAMAGE = re.compile(r"incomplete|truncat|pages? (?:are |is )?(?:missing|lacking|wanting)|missing (?:pages|leaves)|breaks off|"
                     r"not in this (?:file|copy|scan)|lacks (?:the|its|pages)|leaves? (?:missing|wanting)", re.I)
 OCR_GOOD = re.compile(r"\bOCR(?: quality)?[^.;]{0,40}?\b(clean|good|very good|readable|reads well|strong|excellent)\b|clean (?:djvu )?(?:OCR|transcription)", re.I)
@@ -65,9 +68,11 @@ HEADING = re.compile(r"^[ \t]*(?:CHAPTER|Chapter|CHAP\.?|Chap\.|BOOK|Book|CAPUT|
                      r"KAPITEL|Kapitel|CHAPITRE|Chapitre|CAP[IÍ]TULO|Cap[ií]tulo|CAPITOLO|Capitolo|HOOFDSTUK|Hoofdstuk|LIVRE|PSALM|"
                      r"Psalm|LETTER|Letter|SERMON|Sermon|HOMILY|Homily|EPISTOLA|Epistola|ГЛАВА|Глава|ΚΕΦΑΛΑΙΟΝ|KAPITOLA|ROZDZIA[ŁL]|"
                      r"§)\s*[\dIVXLCivxlc]{1,8}", re.M)
-# Selected five-word runs: the same run in two files means shared text.
-RUN = re.compile(r"\b(?:qu[a-zà-ÿ]{5,}|vi[a-zà-ÿ]{5,}|zu[a-zà-ÿ]{5,}|πρ\w{5,}|свя\w{3,}|при\w{4,})\W+\w+\W+\w+\W+\w+\W+\w+")
+# Selected five-word runs: the same run in two files means shared text. One pattern a prefix, so each search is fast.
+RUNS = [re.compile(p + r"\W+\w+\W+\w+\W+\w+\W+\w+") for p in
+        (r" qu[a-zà-ÿ]{5,}", r" vi[a-zà-ÿ]{5,}", r" zu[a-zà-ÿ]{5,}", r" πρ\w{5,}", r" свя\w{3,}", r" при\w{4,}")]
 WORD = re.compile(r"[^\W\d_]{4,}")
+WORDS = re.compile(r"\w+")
 TAG = re.compile(r"<[^>]+>")
 
 STOP = {
@@ -96,14 +101,17 @@ METHODS = {
     "language_detected": "commonest language by stop-words in five 24 kB samples, or the script when it is not Latin; a check, not an authority",
     "pub_year": "first four-digit year in Publication Date; else in the edition part of the file name",
     "translation_signal": "yes when the header's Title, Creator, Translator or Publisher names a translator or a translation. A lower bound",
-    "completeness_stated": "slice = the header or registry says only part of an edition was taken; damage-noted = a note reports missing pages, a "
-                           "truncation or a part not in the copy; whole-item = the header says the host's item is reproduced whole; not-stated = none of "
-                           "these. whole-item means the whole scanned volume, not the whole work",
+    "completeness_stated": "slice = the file name or header says only part of an edition was taken; whole-item = the header says the host's item, or "
+                           "its whole text, is reproduced; not-stated = neither. whole-item means the whole scanned volume, not the whole work",
+    "gap_noted": "the header or registry uses words for missing pages, a truncation or a part not in the copy. Includes innocent mentions, such as an appendix "
+                 "printed elsewhere; read the note",
     "multi_volume": "the file name carries a volume, part or tome number",
     "ocr_wordlike": "of words of 4+ letters in the samples, the share that occur in at least 8 Library files. Long-s errors that recur are not caught; "
                     "minority languages score low because few files share their words",
     "ocr_cleantoken": "of whitespace tokens in the samples, the share that are plain words or numbers once edge punctuation is removed",
-    "ocr_band": "good >= 0.90 ocr_wordlike, fair 0.80-0.90, poor < 0.80; not-rated when the main script or language is shared by fewer than 25 files",
+    "ocr_band": "ocr_wordlike against the upper quartile of files in the same detected language: usual (within 0.08), below (0.08 to 0.20 under), "
+                "far-below (more than 0.20 under); not-rated when fewer than 25 files share the language; unreadable-sample when no language could be "
+                "recognised, which is either heavy OCR damage or a language outside the detector's list. A screen for choosing what to look at, not a verdict",
     "ocr_note": "the librarian's own words in the registry or header: good, poor, mixed (both) or none",
     "structure": "thml or tei markup; headings = two or more chapter-type heading lines in the samples; described = no headings seen, but the registry "
                  "describes the sections in words; none",
@@ -145,8 +153,8 @@ def parse_header(text: str, xml: bool) -> tuple[dict, int]:
             pos += len(line) + 1
             continue
         m = KEY.match(line)
-        if m and m[1] not in fields:
-            key = m[1]
+        if m and ALIAS.get(m[1], m[1]) not in fields:
+            key = ALIAS.get(m[1], m[1])
             fields[key] = m[2]
         elif key and line.strip():
             fields[key] += " " + line
@@ -161,7 +169,7 @@ def parse_header(text: str, xml: bool) -> tuple[dict, int]:
 def stated_languages(value: str) -> list[str]:
     head = re.split(r"[(;.]", value, maxsplit=1)[0] if value else ""
     codes = re.findall(r"\b([a-z]{3})\b", head)
-    codes = [c for c in codes if c not in ("and", "the", "see", "two", "old", "mid", "for")]
+    codes = [{"ger": "deu", "fre": "fra"}.get(c, c) for c in codes if c not in ("and", "the", "see", "two", "old", "mid", "for", "non", "its")]
     if not codes:
         codes = [c for w, c in LANG_WORDS.items() if w in value.lower()]
     else:
@@ -217,7 +225,7 @@ def front_matter(text: str) -> dict:
 
 def record_links(names: set[str]) -> dict:
     """What the records name, and how many of each kind exist."""
-    recs, by_kind, by_world = {}, Counter(), Counter()
+    recs, by_kind, by_world, broken = {}, Counter(), Counter(), Counter()
     for path in sorted(RECORDS.glob("*/*/*.md")):
         text = path.read_text(encoding="utf-8")
         meta = front_matter(text)
@@ -228,13 +236,13 @@ def record_links(names: set[str]) -> dict:
         by_world[world] += 1
         flat = re.sub(r"-\n\s*", "-", text)
         recs[meta.get("id", path.stem)] = (kind, meta, set(NAME.findall(flat)), world)
+        for f in set(PATHED.findall(flat)) - names:
+            broken[f] += 1
     source_files = {rid: {f for f in NAME.findall(squeeze(meta.get("edition"))) if f in names}
                     for rid, (kind, meta, _, _) in recs.items() if kind == "source"}
-    citing, quotes, sources, broken = defaultdict(set), defaultdict(set), defaultdict(set), Counter()
+    citing, quotes, sources = defaultdict(set), defaultdict(set), defaultdict(set)
     worlds = defaultdict(set)
     for rid, (kind, meta, found, world) in recs.items():
-        for f in found - names:
-            broken[f] += 1
         if kind == "source":
             for f in source_files[rid]:
                 sources[f].add(rid)
@@ -277,22 +285,25 @@ def census_links(names: set[str]) -> dict:
 
     for m in census["movements"]:
         for f in walk(m):
-            (pages[f].add(m["id"]) if f in names else broken.update([f]))
-            refs[f] += 1
+            if f in names:
+                pages[f].add(m["id"])
+                refs[f] += 1
+            elif not f.endswith("_djvu.txt"):
+                broken[f] += 1
     for key in ("edges", "stories", "riverCards", "eras"):
         for f in walk(census.get(key)):
-            refs[f] += 1
-            if f not in names:
-                broken[f] += 1
-            else:
+            if f in names:
+                refs[f] += 1
                 pages[f].add(key)
+            elif not f.endswith("_djvu.txt"):
+                broken[f] += 1
     return dict(pages=pages, refs=refs, broken=broken, with_lines=with_lines,
                 counts={k: len(census[k]) for k in ("movements", "edges", "stories", "eras")},
                 kinds=Counter(m.get("kind") or "tradition" for m in census["movements"]))
 
 
 def shelf_links(names: set[str]) -> dict:
-    rows, shelves, works, authors, broken = Counter(), defaultdict(set), set(), set(), set()
+    rows, shelves, works, authors, broken = Counter(), defaultdict(set), defaultdict(set), set(), set()
     roles, conf, optional, empty, total = Counter(), Counter(), Counter(), [], 0
     for path in sorted(MAP.glob("*.yaml")):
         if path.name in MAP_NOT_BUCKETS:
@@ -314,7 +325,7 @@ def shelf_links(names: set[str]) -> dict:
             else:
                 broken.add(str(f))
             title = re.sub(r"\W+", " ", unicodedata.normalize("NFKD", squeeze(r.get("work"))).encode("ascii", "ignore").decode().lower()).strip()
-            works.add((r.get("author"), title))
+            works[r.get("author"), title].add(f)
             authors.add(r.get("author"))
     staged, staged_rows, line_loci = set(), 0, 0
     for path in sorted((MAP / "_staging").glob("*.yaml")):
@@ -329,7 +340,7 @@ def shelf_links(names: set[str]) -> dict:
 
 
 def paper_links(names: set[str]) -> dict:
-    found, scanned, kinds = defaultdict(set), 0, Counter()
+    found, scanned, broken = defaultdict(set), 0, defaultdict(set)
     cue = re.compile(r"\.(?:txt|xml)\b")
     for root in ("Build", "Archive"):
         for path in (REPO / root).rglob("*"):
@@ -343,7 +354,10 @@ def paper_links(names: set[str]) -> dict:
             if cue.search(text):
                 for f in set(NAME.findall(text)) & names:
                     found[f].add(rel)
-    return dict(found=found, scanned=scanned)
+                if root == "Build":
+                    for f in set(PATHED.findall(text)) - names:
+                        broken[f].add(rel)
+    return dict(found=found, scanned=scanned, broken=broken)
 
 
 def main() -> None:
@@ -370,10 +384,9 @@ def main() -> None:
         prov = head.get("Provenance note", "") + " " + head.get("Content note", "")
         plain = TAG.sub(" ", text) if xml else text
         part = samples(plain, 0 if xml else start)
-        words = {w for w in (x.lower() for x in WORD.findall(part))}
-        sample_words[path.name] = Counter(x.lower() for x in WORD.findall(part))
-        df.update(words)
-        runs[path.name] = {hash(re.sub(r"\W+", " ", r)) for r in RUN.findall(plain)}
+        sample_words[path.name] = Counter(WORD.findall(part.lower()))
+        df.update(sample_words[path.name].keys())
+        runs[path.name] = {hash(tuple(WORDS.findall(r))) for run in RUNS for r in run.findall(plain)}
         script, lang = detect(part)
         stated = stated_languages(head.get("Language", ""))
         bits = path.stem.split("_")
@@ -384,6 +397,8 @@ def main() -> None:
         langs, lang_src = (stated, "header") if stated else (file_codes, "filename") if file_codes else (["eng"], "assumed-eng")
         source = head.get("Source", "") + " " + head.get("Source Collection", "")
         aid = ARCHIVE.search(source) or ARCHIVE.search(" ".join(head.values())) or re.search(r"archive\.org item (?:id )?([\w.\-]{5,})()", note, re.I)
+        aid = next((g for g in aid.groups() if g), "").rstrip(".") if aid else ""
+        aid = aid if re.search(r"[\d_]|[a-z][A-Z]", aid) else ""
         url = URL.search(source)
         rights = head.get("Rights", "")
         low = rights.lower()
@@ -391,8 +406,7 @@ def main() -> None:
                   else "public-domain" if "public domain" in low or "pd-" in low else "other-stated" if rights else "none")
         date = YEAR.search(head.get("Publication Date", "")) or YEAR.search(bits[-1]) or re.search(r"(1[4-9]\d\d)", bits[-1])
         both = prov + " " + note
-        state = ("slice" if SLICE.search(path.name) or SLICE.search(prov) else "damage-noted" if DAMAGE.search(both)
-                 else "whole-item" if WHOLE.search(both) else "not-stated")
+        state = ("slice" if SLICE.search(path.name) or SLICE.search(prov) else "whole-item" if WHOLE.search(both) else "not-stated")
         good, bad = bool(OCR_GOOD.search(both)), bool(OCR_BAD.search(both))
         tei = not xml and bool(re.search(r"urn:cts|<TEI|<div\b", text[:60000]))
         heads = len(HEADING.findall(part))
@@ -405,9 +419,10 @@ def main() -> None:
             "title": head.get("Title", "")[:400], "author_slug": bits[0], "creator": head.get("Creator", "")[:400],
             "translator_editor": "; ".join(dict.fromkeys(re.findall(r"(?:translat\w*|edit(?:ed|or)|trans\.|ed\.)[^;.]{0,160}", head.get("Creator", ""), re.I)))[:300],
             "pub_year": (date[1] if date else ""), "publisher": head.get("Publisher", "")[:200],
-            "archive_id": next((g for g in aid.groups() if g), "").rstrip(".") if aid else "", "source_url": url[0].rstrip(".") if url else "",
+            "archive_id": aid, "source_url": url[0].rstrip(".") if url else "",
             "rights_class": family, "rights_stated": rights[:200], "header_present": "yes" if head.get("Title") and rights else "no",
             "translation_signal": "yes" if TRANSLATED.search(people) else "", "completeness_stated": state,
+            "gap_noted": "yes" if DAMAGE.search(both) else "",
             "multi_volume": "yes" if VOLUME.search(path.stem) else "", "edition_key": re.sub(r"[-_]{2,}", "_", VOLUME.sub("", path.stem)),
             "date_added": str(registry.get(path.name, {}).get("date_added", ""))[:12],
             "map_rows": shelf["rows"][path.name], "shelves": ";".join(sorted(shelf["shelves"].get(path.name, ()))),
@@ -425,14 +440,19 @@ def main() -> None:
         if n % 500 == 0:
             print(f"{n} files {time.time() - t0:.0f}s", flush=True)
 
-    lang_files = Counter(r["language_detected"] for r in rows)
+    by_lang = defaultdict(list)
     for r in rows:
         name = Path(r["path"]).name
         c = sample_words[name]
         total = sum(c.values())
         r["ocr_wordlike"] = round(sum(v for w, v in c.items() if df[w] >= 8) / total, 4) if total else 0.0
+        by_lang[r["language_detected"]].append(r["ocr_wordlike"])
+    typical = {k: statistics.quantiles(v, n=4)[2] for k, v in by_lang.items() if len(v) >= 25 and k != "unclear"}
+    for r in rows:
+        ref = typical.get(r["language_detected"])
         q = r["ocr_wordlike"]
-        r["ocr_band"] = "not-rated" if lang_files[r["language_detected"]] < 25 else "good" if q >= 0.9 else "fair" if q >= 0.8 else "poor"
+        r["ocr_band"] = "unreadable-sample" if r["language_detected"] in ("unclear", "none") else "not-rated" if ref is None else \
+            "usual" if q >= ref - 0.08 else "below" if q >= ref - 0.20 else "far-below"
 
     where = defaultdict(list)
     for name, hs in runs.items():
@@ -499,6 +519,11 @@ def main() -> None:
     for r in rows:
         lang_words[r["languages"].split("+")[0]] += r["words"]
     eds = Counter(r["edition_key"] for r in rows)
+    titles = defaultdict(set)
+    for r in rows:
+        bits = r["edition_key"].split("_")
+        if len(bits) > 2:
+            titles[bits[0], re.sub(r"(?:-[a-z]{3}){1,3}$", "", bits[1])].add(bits[-1])
 
     def item(value, definition):
         return {"value": value, "definition": definition}
@@ -517,6 +542,9 @@ def main() -> None:
             "multi_volume_files": item(many(lambda r: r["multi_volume"]), METHODS["multi_volume"]),
             "works_labelled": item(len(shelf["works"]), "distinct (author, work title) pairs on the shelves. One work under two titles counts twice; a work on no "
                                                        "shelf is not counted"),
+            "works_labelled_in_two_or_more_files": item(sum(1 for v in shelf["works"].values() if len(v) > 1), "shelf titles, same author and same wording, that stand in two or more files: a "
+                                                       "floor for works held in more than one edition or volume"),
+            "author_title_in_two_or_more_editions": item(len([1 for v in titles.values() if len(v) > 1]), "file names with the same author and title part, volumes and language codes removed, but a different edition part"),
             "authors_on_shelves": item(len(shelf["authors"]), "distinct author slugs on shelf rows"),
             "author_slugs_in_filenames": item(len({r["author_slug"] for r in rows}), "distinct first parts of file names: authors, bodies, or titles of anonymous works"),
             "works_registry": item(len(load(MAP / "WORKS.yaml")["works"]), "hand-made work entries in WORKS.yaml, the only place editions of one work are joined"),
@@ -532,8 +560,9 @@ def main() -> None:
             "language_detected": item(count("language_detected"), METHODS["language_detected"]),
             "assumed_english_not_detected_english": item(sorted(Path(r["path"]).name + " -> " + r["language_detected"] for r in rows
                                                                 if r["language_source"] == "assumed-eng" and r["language_detected"] != "eng"), "files that state no language and do not test as English"),
-            "metadata": item({k: many(lambda r, k=k: r[k]) for k in ("title", "creator", "translator_editor", "pub_year", "publisher", "archive_id", "source_url", "rights_stated", "languages_stated")},
+            "metadata": item({k: many(lambda r, k=k: r[k]) for k in ("title", "creator", "translator_editor", "pub_year", "publisher", "archive_id", "source_url", "date_added", "rights_stated", "languages_stated")},
                              "files with a value in each field, parsed from the file's own header"),
+            "host_locator": item(many(lambda r: r["archive_id"] or r["source_url"]), "files whose header gives a host item id or a web address"),
             "header_present": item(count("header_present"), "a Title and a Rights line were read"),
             "rights": item(count("rights_class"), "licence family read from the file's own rights line"),
             "pub_year_by_half_century": item(dict(sorted(Counter(f"{int(r['pub_year']) // 50 * 50}" if r["pub_year"] else "none" for r in rows).items())), METHODS["pub_year"]),
@@ -544,8 +573,10 @@ def main() -> None:
             "ocr_band": item(count("ocr_band"), METHODS["ocr_band"]),
             "ocr_note": item(count("ocr_note"), METHODS["ocr_note"]),
             "ocr_note_against_score": item({k: round(statistics.median(v), 3) for k, v in
-                                            {n: [r["ocr_wordlike"] for r in rows if r["ocr_note"] == n and r["ocr_band"] != "not-rated"] for n in ("good", "mixed", "poor")}.items() if v},
-                                           "median ocr_wordlike for files the librarian called good, mixed or poor: a test of the score"),
+                                            {n: [r["ocr_wordlike"] for r in rows if r["ocr_note"] == n and r["language_detected"] == "eng"] for n in ("good", "mixed", "poor")}.items() if v},
+                                           "English files only: median ocr_wordlike for files the librarian called good, mixed or poor. A test of the score"),
+            "ocr_band_by_language": item({k: dict(Counter(r["ocr_band"] for r in rows if r["language_detected"] == k)) for k in typical}, "the same bands, by detected language"),
+            "gap_noted": item(many(lambda r: r["gap_noted"]), METHODS["gap_noted"]),
             "shelf_rows": item(shelf["total"], "assignment rows on all shelf files"),
             "shelves": item({"with_rows": len({s for v in shelf["shelves"].values() for s in v}), "empty": len(shelf["empty"])}, "shelf files in cic/corpus-map/"),
             "shelf_roles": item(dict(shelf["roles"]), "rows by role"),
@@ -567,7 +598,7 @@ def main() -> None:
             "no_shelf_no_use_no_papers": item(many(lambda r: not used(r) and not r["working_papers"] and not r["map_rows"]), "the same, and on no shelf"),
             "census": item({**census["counts"], "entry_kinds": dict(census["kinds"]), "file_mentions": sum(census["refs"].values()), "rows_with_file_and_lines": census["with_lines"]}, "the Church Family Tree's data"),
             "working_papers_scanned": item(papers["scanned"], "Build and Archive documents searched"),
-            "broken_names": item({"records": dict(recs["broken"]), "census": dict(census["broken"]), "shelves": sorted(shelf["broken"])}, "file names ending .txt or .xml that are not in the Library"),
+            "broken_names": item({"records": dict(recs["broken"]), "census": dict(census["broken"]), "shelves": sorted(shelf["broken"]), "build_papers": {k: len(v) for k, v in sorted(papers["broken"].items())}}, "names of texts that are not in the Library: for records and papers, names after cic/texts/; for the census, any .txt or .xml name except a host's own _djvu.txt"),
             "identical_files": item(sum(v - 1 for v in shas.values() if v > 1), "files with the same SHA-256 as another"),
             "shared_archive_ids": item({k: sorted(Path(r["path"]).name for r in rows if r["archive_id"] == k) for k, v in ids.items() if v > 1}, "host items named by more than one file"),
             "near_duplicate_groups": item(len(multi), METHODS["overlap"]),

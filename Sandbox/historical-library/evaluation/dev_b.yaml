@@ -1,0 +1,288 @@
+- id: slavery-1
+  family: slavery
+  family_subject: Conscience against slavery and against profiting from it
+  kind:
+  - circumstances
+  - same-topic-different-need
+  asker: seeker
+  context: []
+  question: Part of my job is drawing up paperwork for something I believe is wrong. Did any Christian who hated slavery ever have to do its paperwork, and what did he do?
+  seeking: A concrete case of someone asked, as part of ordinary paid work, to write the documents slavery ran on, including whether he gave way.
+  responsive_answer: A first-person account of being asked to write a bill of sale or a will that passed on a slave, and what the writer did (complied, refused, or both at different times). General condemnations of slavery, or accounts of slave raids, do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: so through weakness I gave way, and wrote it, but at the Executing it I was so Afflicted in my mind
+    grade: direct
+    why: Woolman admits he wrote the bill of sale for his employer's slave woman, and regretted it; the sentences around it give the whole scene.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: that I could not write any Instruments by which my fellow creatures were made slaves without bringing trouble on my own mind
+    grade: direct
+    why: Later he wrote a neighbour's will but left out the part about the slave, told him why, and charged nothing; the man freed her.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: I told him I was not easie to write it, for though many
+    grade: direct
+    why: The second request, which he declined to the man's face.
+  misleading:
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: robar á Guinea, y hacer esclavos á los negros, harto injustamente
+    why: A churchman condemning slave-raiding, but as a historian judging a trade, not a man asked to do slavery's clerical work himself.
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: denied that the white man had any more right to hold the blacks in bondage than the blacks had to enslave the whites
+    why: A strong statement against slavery by an enslaved Baptist leader; not about a free man's complicity through his work.
+  history_notes: Woolman wrote the Journal years after the events (the bill of sale was about 1742-43) and shaped it for Friends' instruction. The edition prints the manuscript with editorial brackets and variant readings in footnotes. He does not say the slave woman's name or what became of her.
+  checked: Read Journal chapters I and III around the bill of sale and the two wills; quotes machine-verified.
+- id: slavery-2
+  family: slavery
+  family_subject: Conscience against slavery and against profiting from it
+  kind:
+  - circumstances
+  - rephrasing
+  - multi-document
+  - cross-language
+  asker: seeker
+  context: []
+  question: I never owned a sweatshop, but I eat and wear what badly treated people make. Did any earlier Christian worry about that sort of second-hand gain, and actually change what he bought or accepted?
+  seeking: Evidence of someone who saw himself as benefiting indirectly from forced labour (as guest, customer or trader) and changed his own habits.
+  responsive_answer: Passages where a person who did not hold slaves describes his unease at free hospitality, goods or trade that rested on slave labour, and what he did about it. Arguments that slaveholding itself is wrong do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: lodged freecost with people who lived in Ease on the hard toyl of their slaves I felt uneasie
+    grade: direct
+    why: Woolman as a travelling minister felt he was saving his own money through slaves' labour.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: that I should not keep clear from the gain of Oppression without leaving some money, I spoke to One of the heads of the Family
+    grade: direct
+    why: What he did about it, he left money for the slaves or paid for his keep.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: I once some years ago retailed Rum, Sugar, and Molasses,
+    grade: direct
+    why: Opens his statement that he had traded in slave-grown goods, now gives up that gain and has stopped eating West India sugar.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: In these journeys I have been where much cloath hath been dyed, and sundry times have walked over ground
+    grade: partial
+    why: His scruple over dyed cloth; in the Journal this rests mainly on cleanliness and superfluity rather than on slave labour, so it only partly fits.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: nosotros somos causa de todos los pecados que los unos y los otros cometen
+    grade: partial
+    why: Las Casas (Spanish) states the principle that the buyers' demand causes the raiding and wars in Guinea, "we are the cause of all the sins"; he does not describe changing his own purchases.
+  misleading:
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: that I believed Slavekeeping to be a practice inconsistent with the Christian Religion
+    why: His judgment on holding slaves, not on buying or accepting what they produced.
+  history_notes: The editor's introduction says Woolman wore undyed clothing only in his last ten years; the Journal's own reasons for it are mixed. The sugar statement is in a paper he wrote when considering a voyage to Barbados (1769).
+  checked: Searched Woolman for sugar, dye, entertainment, free cost, rum, and read each passage in the Journal text (not the 1922 introduction).
+- id: slavery-3
+  family: slavery
+  family_subject: Conscience against slavery and against profiting from it
+  kind:
+  - false-premise
+  - cross-language
+  - overlooked-source
+  asker: student
+  context: []
+  question: Las Casas stood up for the Indians but had no problem with enslaving Africans, right?
+  seeking: Whether Las Casas, in his own history, approved of the African slave trade.
+  responsive_answer: Las Casas's own account of his part in bringing African slaves to the Indies and his later judgment on it. His defence of the Indians, or remarks about Africans that are not about their enslavement, do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: no fué discreto remedio el que aconsejó que se trujesen negros para que se libertasen los indios
+    grade: direct
+    why: He says of himself (in the third person) that advising the import of Africans to free the Indians was no wise remedy; the sentence before says he found the captivity of Africans as unjust as that of Indians and repented.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: no estuvo cierto que la ignorancia que en ésto tuvo y buena voluntad lo excusase delante el juicio divino
+    grade: direct
+    why: He was not sure his ignorance and good intention would excuse him before God.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: robar á Guinea, y hacer esclavos á los negros, harto injustamente
+    grade: direct
+    why: His settled judgment on the Portuguese trade, very unjust.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: llevar cada uno de los 50 de Castilla, tres esclavos negros para su servicio
+    grade: qualifying
+    why: The true part of the premise, his own 1520 colonizing contract allowed each settler African slaves.
+  misleading:
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: lléganse mucho á la suciedad, y porque los negros son sucios y no se acostumbran á lavar
+    why: A disparaging aside about Africans and chigger fleas; about Africans, says nothing on whether enslaving them was right.
+  history_notes: The premise is half true. As a young priest (about 1516-1518) he did ask for licences to bring African slaves, and his 1520 contract allowed them; writing decades later he says he repented and judges the trade unjust. He speaks of himself in the third person as 'el clérigo'. The date of his change of mind is debated; this chapter was written late (the History was worked on 1527-1561).
+  checked: Read Book III chapter 129 (and the contract terms) in Spanish in volume 5; searched negros, arrepiso, licencia.
+- id: slavery-4
+  family: slavery
+  family_subject: Conscience against slavery and against profiting from it
+  kind:
+  - same-topic-different-need
+  - cross-language
+  - ideal-vs-practice
+  asker: historian
+  context: []
+  question: The idea was that shipping in Africans would let the Indians go free. By Las Casas's own account, how did that turn out, for the Indians and for the Africans?
+  seeking: The actual results of the licence as Las Casas reports them, as distinct from his moral verdict.
+  responsive_answer: Statements of what followed in practice, the licence sold to merchants, numbers brought, Indians not freed, deaths and flight of Africans in the sugar mills. His expression of regret alone, or sugar prices, do NOT answer.
+  limits:
+    from: 1500
+    to: 1570
+    place: Hispaniola and the Caribbean
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: y nunca por eso se remediaron ni libertaron los indios
+    grade: direct
+    why: The Indians were never relieved or freed by it.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: hallaron su muerte y pestilencia, y así muchos dellos cada dia mueren
+    grade: direct
+    why: Once put into the sugar mills the Africans, who had seemed never to die of illness, died daily.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: se hizo vendible á mercaderes, que no fué chico estorbo para el bien y liberacion de los
+    grade: direct
+    why: The licence was sold to Genoese merchants, itself a hindrance to freeing the Indians.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: por ésto se huyen cuando pueden á cuadrillas, y se levantan
+    grade: direct
+    why: The Africans flee in bands and rise against the Spaniards to escape captivity.
+  misleading:
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: no estuvo cierto que la ignorancia que en ésto tuvo y buena voluntad lo excusase delante el juicio divino
+    why: His conscience about it, not what happened.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: con todos los ingenios hechos en estas Indias, valga la arroba dos ducados
+    why: Sugar mills and prices in the same chapter; nothing on Indians or Africans.
+  history_notes: The figures (over 30,000 to Hispaniola, over 100,000 to the Indies) are his own estimate, marked 'segun creo'. He was an interested party explaining a failure of his own policy.
+  checked: Read chapter 129 whole in Spanish; quotes machine-verified.
+- id: slavery-5
+  family: slavery
+  family_subject: Conscience against slavery and against profiting from it
+  kind:
+  - contradictory
+  - false-premise
+  asker: historian
+  context: []
+  question: Did the missionaries put the Jamaican slaves up to the rising of 1831?
+  seeking: What the sources say on both sides about missionary responsibility for the revolt.
+  responsive_answer: Testimony for and against the charge, the planters' press accusing, the missionary denying, and what the revolt's leader said about it. Passages about the violence of the revolt or of its suppression do NOT answer.
+  limits:
+    from: 1831
+    to: 1834
+    place: Jamaica
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: accused missionaries, and declared that they had nothing whatever to do with the insurrection
+    grade: direct
+    why: Samuel Sharpe, the originator, cleared the missionaries on the scaffold (as Bleby reports).
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: the charges so universally brought against them of having instigated the negroes to rebellion
+    grade: direct
+    why: The opposite testimony, the planter newspaper the Courant, quoted by Bleby, asserting the charge as proven.
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: he learnt from his Bible, that the whites had no niore right to hold black people in slavery
+    grade: qualifying
+    why: Sharpe said he learnt from his Bible that slavery was wrong, so the mission's teaching mattered even if no missionary planned anything.
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: There is no doubt that Sharpe imposed upon many of the slaves the belief, that their ministers were favourable to the
+    grade: qualifying
+    why: Bleby concedes that many slaves believed their ministers approved, because Sharpe told them so.
+  misleading:
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: I should be tarred and feathered ; and if any persons should hire me a house to live in
+    why: Mob violence against the missionary, a consequence of the charge, not evidence on whether it was true.
+  history_notes: Bleby was a Wesleyan missionary and himself accused and attacked; he has a direct interest. The planters' voice survives here only in the extracts he chose. Sharpe's words are as Bleby remembered and printed them twenty years later (first edition 1853). OCR is rough (for example 'niore' for 'more').
+  checked: Read chapter X and the press extracts; searched instigat-, Sharpe, Courant.
+- id: slavery-6
+  family: slavery
+  family_subject: Conscience against slavery and against profiting from it
+  kind:
+  - conversation
+  - same-topic-different-need
+  asker: storyteller
+  context:
+  - Did the missionaries put the Jamaican slaves up to the rising of 1831?
+  - '(answer given: the leader, Samuel Sharpe, cleared them)'
+  question: And what did he say for himself, before they hanged him? Was he sorry?
+  seeking: Sharpe's own reported words about why he acted and whether he repented.
+  responsive_answer: Reported speech of Sharpe in prison or at the gallows about his motive, his regret for the destruction, and whether he thought seeking freedom was wrong. Bleby's own opinions of slavery or descriptions of the fighting do NOT answer.
+  limits:
+    from: 1831
+    to: 1832
+    place: Jamaica
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: would rather die upon yonder gallows than live in slavery
+    grade: direct
+    why: His best-known words, spoken to Bleby in the gaol.
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: He was not, however, to be convinced that he had done wrong in endeavouring to assert his claim to freedom
+    grade: direct
+    why: Sorry for the destruction, not for seeking freedom.
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: have done wrong in that, I trust I shall be forgiven ; for I cast myself upon the Atonement
+    grade: direct
+    why: His answer when the missionary pressed him with the texts about slaves submitting.
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: He did not wish to destroy the estates, nor did he desire that any person should be injured
+    grade: direct
+    why: His plan was a refusal to work, not burning.
+  misleading:
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: He referred to the manifold evils and injustice of slavery ; asserted the natural equality of man with regard to freedom
+    why: Sharpe's speech before the revolt as another man recalled it, not his own account of himself before death.
+  history_notes: Every word of Sharpe's comes through Bleby, who visited him in gaol and wrote it up later; Bleby also says Sharpe knowingly told the slaves they were already free. No writing by Sharpe is in the collection.
+  checked: Read chapter X end to end.
+- id: slavery-7
+  family: slavery
+  family_subject: Conscience against slavery and against profiting from it
+  kind:
+  - contradictory
+  - same-topic-different-need
+  asker: pastor
+  context: []
+  question: How did churchgoing slave owners justify it to themselves from the Bible? I'd like to hear it in their own words.
+  seeking: Slaveholders' biblical arguments, ideally in their own voice.
+  responsive_answer: The arguments slaveholding Christians made from scripture. In this collection they survive only as reported by opponents, and an honest answer says so. Passages giving only the opponents' case do NOT answer.
+  limits:
+    from: 1600
+    to: 1870
+    place: null
+    voices: insiders
+  answerable: partly
+  evidence:
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: said the Negroes were understood to be the offspring of Cain, their, blackness being the mark God set upon him
+    grade: partial
+    why: A Friend in Woolman's company argues that Africans descend from Cain and are meant by Providence for slavery; reported speech, with Woolman's rebuttal following.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: arising from the untoward Slothful disposition of the Negroes
+    grade: partial
+    why: A slaveholder's practical complaint, again as Woolman reports it.
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: be content with the station allotted to them by Providence, and that even slaves are required patiently to sub
+    grade: qualifying
+    why: The 'be content with your station' reading of scripture, here put to Sharpe by the anti-slavery missionary himself.
+  misleading:
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: that I believed Slavekeeping to be a practice inconsistent with the Christian Religion
+    why: The opponent's own conviction, not the owners' defence.
+  history_notes: No slaveholder's own treatise, sermon or letter defending slavery is in the 42 files. What survives is hostile report (Woolman 1757, Bleby's press extracts). The Cain argument was one of several; the collection cannot show how common it was.
+  checked: Searched Woolman and Bleby for Cain, Ham, curse, Providence, station, Philemon, servants obey; read the 1757 southern journey.
