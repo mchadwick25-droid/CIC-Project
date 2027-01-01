@@ -39,5 +39,7 @@
 **For Mark to decide**
 - Title. Working title: *The Heart of a Stone*, from the Catholic teachers' words about her.
 - The translations from Ge'ez are my own working versions. Before recording, someone should compare them with Belcher and Kleiner's book (in copyright, and not open online), or ask a reader of Ge'ez.
-- How plainly to tell the severity. I propose one incident, told as the Life tells it, without comment.
+- How plainly to tell the severity. The draft has one incident, told as the Life tells it, without comment.
 - The friendship: the story says what the Life says of it. Belcher reads more in it, and Ethiopian Orthodox critics object strongly. Only the Brief mentions this.
+
+**Left out at the limit (the draft stands at 1,049 words), and why it matters.** What she prayed and loved, as against what she refused: the vision in which she says she is only mud, and Christ answers that mud mixed with straw grows strong and holds grain. It is the first thing I would restore, at about 30 words. Also the patriarch who came fasting on Saturdays, to draw her into fasting on a holy day; and the suffering of Ethiopian Catholics after 1632.

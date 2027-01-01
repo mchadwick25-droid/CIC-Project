@@ -28,7 +28,7 @@ The Jesuits who were there, and the scholars who used their letters, confirm the
 | Husband a chief counsellor | Life 9 (*liqa mamakert*) | Firm. Malka Krestos; not named in the story, because the rebel leader of 1632 had the same name (Life 61). |
 | The night, the monks, the mule; he was at war with the king | Life 12 | Life only. Three maids went with her. Date about 1615–17; the story's "four hundred years ago" is round. |
 | The crumb of bread | Life 12: getting down from her bed on to a carpet, a dry breadcrumb would hurt her feet and draw blood | The Life's picture of her delicacy |
-| Three children died | Life 10; B&K 43 | Firm |
+| Three children died | Life 10; B&K 43 | Firm. The Life says that while carrying them she prayed that the child should live if it would please God, and if not "die quickly"; and that she did not want to stay with her husband because she remembered that the world passes. |
 | Shaved head, the lake monastery | Life 13. Zage, on Lake Tana | Life only |
 | The town destroyed | Life 13–14. Robit, where a boatman had taken her in and carried her over | Life only |
 | "It is better that I should perish..." | Life 15 | Life. She first refused. Her teacher pressed her, partly with the town's tears (14). She asked also that she never be made to see her husband's mother. |
@@ -40,24 +40,24 @@ The Jesuits who were there, and the scholars who used their letters, confirm the
 | Ehete Kristos at the gate | Life 21–23 | Life. Walatta Petros also objected at first. The monk was Sege Haymanot. |
 | "Love was poured into the hearts of both" | Life 22; B&K translate "love was infused into both their hearts" | Firm text. See below. |
 | Saturday work | Almeida 20040–50; Telles 16476–90: first offence a cloth, second all one's goods | Firm. About 1620, before the king's public conversion in 1621–22. |
-| What each side taught about Christ | Life 25; B&K 10–11 | Both confessed him God and human. The Ethiopian phrase was "not divided nor separated in anything." Today many on both sides think the difference was largely one of words. |
+| What each side taught about Christ | Life 25; Telles 15960–65 (two natures "both united in the divine Person"); B&K 10–11 | Both confessed him God and human. The Ethiopian phrase was "not divided nor separated in anything." Today many on both sides think the difference was largely one of words. |
 | Provinces rebelled | Almeida 20890–95; Telles 16530ff. | Firm |
 | Her preaching; not naming the king at Mass; her family weeping | Life 26–28. Her mother bared her breasts and begged her to yield. | Life only |
-| The smile, and her husband's excuse | Life 29–30 | Life only. The book gives no reason of hers for laughing. Counsellors also warned the king that killing her would make enemies of her family. |
+| The smile, and her husband's excuse | Life 29–30 | Life only. The king ordered that she be killed, or her breasts cut off. The book gives no reason of hers for laughing. Counsellors also warned the king that killing her would make enemies of her family. |
 | 1626: the oath, the husband speaking, the death penalty | Almeida 28514–20, 28736–56; Telles 18300–18345. 11 February 1626 | Event firm. Almeida calls the speaker the king's cousin and former chief steward, "Melca Christos". Conti Rossini (pref. viii) and B&K (44–45) take him to be her husband. |
-| "Can water enter the heart of a stone?" | Life 46 | Life only |
-| The patriarch's Saturdays | Life 46. Afonso Mendes ("Afonsu"). That Ethiopians did not fast on Saturday: Almeida 29186–91 | The motive, to draw her into fasting, is the Life's |
-| Exile; the keeper; chains | Life 47–49. Zhebey, three years, about 1626–27 to 1629–30 | Life. Her mother sent a maid, Ilarya, who was with her before Ehete Kristos came. |
-| The queen; "so that the fever kills her" | Life 50 | Life. Whether he meant it, or said what the king needed to hear, the book does not say. |
+| "Can water enter the heart of a stone?"; the counsellors' warning | Life 46: "If you kill her, all the world will follow her and join her in death; and if the people are gone, over whom will you reign?" Shortened | Life only. The king ordered exile, and her husband asked to have her until the rains ended. |
+| The patriarch's Saturdays | Life 46. Afonso Mendes ("Afonsu") | Life only. The Life adds that he came without having eaten, to draw her by craft into fasting; Ethiopians did not fast on Saturdays (Almeida 29186–91). |
+| Exile; the keeper; chains | Life 47–49. Zhebey, three years, about 1626–27 to 1629–30. The heat: Conti Rossini, pref. vi, *terram aestuosissimam* | Life. Her mother sent a maid, Ilarya, who was with her before Ehete Kristos came. |
+| The queen; "so that the fever kills her" | Life 50. The queen put the request to him and he agreed to help. | Life. Whether he meant it, or said what the king needed to hear, the book does not say. |
 | "Why do you weep now..." | Life 51 | Life only |
 | Like bees; the first of seven | Life 53 (*mahbar*); B&K contents | Life |
-| June 1632, eight thousand dead | Telles 18905–20 | The Jesuits' count |
-| The proclamation | Telles 18964–69; Ludolf 21997–22010. Published wording: "Hear, Hear, we first gave you this Faith, believing it was good; but innumerable People have been kill'd about it, with Elos, Cabriel, Tecla, Guerguis, Cerica Christos, and now lately with these Peasants; for which Reason we restore you the Faith of your Fore-Fathers." Modernised and shortened in the story. | Two closely related accounts |
+| June 1632, eight thousand dead; "his own people" | Telles 18905–20. The number is clear in a second scan (archive.org, travelsofjesuits00alme). Those who told him were the party that favoured the old faith. | The Jesuits' count |
+| The proclamation | Telles 18964–69; Ludolf 21997–22010. Published wording: "Hear, Hear, we first gave you this Faith, believing it was good; but innumerable People have been kill'd about it, with Elos, Cabriel, Tecla, Guerguis, Cerica Christos, and now lately with these Peasants; for which Reason we restore you the Faith of your Fore-Fathers." Modernised and shortened in the story. The word "good" is garbled in the Library file and was read from a second scan (travelsofjesuits00alme). | Two closely related accounts |
 | People danced | Ludolf 22011ff. | Ludolf, from others |
 | The king's death; the Jesuits' end | Life 62 (September); Telles 19020–35; Ludolf 22636–40, 23037 | Firm |
-| The young nun and the ash | Life 84–85 | Life. This nun was also named Ehete Kristos; she is a different woman. |
+| The nun and the ash | Life 84–85 | Life, which tells it as done "by the power of our mother". This nun was also named Ehete Kristos; she is a different woman. |
 | Her last words | Life 109–110 | Life. Shortened. In this printed text what she says three times is "I have made them serve"; B&K (39) give the words about her friend as said three times. |
-| Ehete Kristos led them after her | B&K 47; until 1649 | Firm |
+| She named her friend; Ehete Kristos led them after her | Life 110 ("she told them in secret to appoint her after her"); B&K 47; until 1649 | Firm |
 
 ## What the story leaves out
 
