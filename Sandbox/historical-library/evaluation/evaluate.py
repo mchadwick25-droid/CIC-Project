@@ -37,6 +37,8 @@ def questions() -> list[dict]:
         for f in sorted(HERE.glob(f"{split}_*.yaml")):
             for q in yaml.safe_load(f.read_text()):
                 out.append({**q, "split": split})
+    ids = [q["id"] for q in out]
+    assert len(ids) == len(set(ids)), "two questions share an id"
     return out
 
 

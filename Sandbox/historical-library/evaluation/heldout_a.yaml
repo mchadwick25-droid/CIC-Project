@@ -199,7 +199,7 @@
       why: Ransom money raised by a collection among people and clergy; no vessels are mentioned.
   history_notes: The story is told of other bishops in works that are not among these files. The absence here says nothing about whether it happened.
   checked: Searched every early file for sacred, holy, church, silver, gold, eucharistic with vessels, plate, chalice, cups, and read each hit near sold, sell, melt, broke, ransom, captive, redeem, poor. Only the two Chrysostom passages and a Cyprian metaphor came up.
-- id: slavery-1
+- id: early-slavery-1
   family: slavery-and-masters
   family_subject: Slaves and masters among Christians, to about 600
   kind: [same-topic-different-need, circumstances, multi-document]
@@ -236,7 +236,7 @@
       why: A general claim about inner freedom; no counsel for the hard case.
   history_notes: Every text is written by free men, clergy or monks, about slaves. No slave's own view survives here. Chrysostom's reading of 1 Corinthians 7.21 is one side of an old dispute about that verse.
   checked: Read Apostolic Constitutions 4.12, 7.13, 8.32; Didache 4.10-11; Chrysostom Homily 19 on 1 Corinthians sections 5-6; Basil Longer Rule 11 from the file.
-- id: slavery-2
+- id: early-slavery-2
   family: slavery-and-masters
   family_subject: Slaves and masters among Christians, to about 600
   kind: [same-topic-different-need, multi-document, contradictory]
@@ -277,7 +277,7 @@
       why: Cyprian uses a pagan master's demands as an argument that the pagan should serve God; it is not a rule for Christian masters.
   history_notes: These are norms. The passages themselves show that Christian masters did beat, chain and starve slaves, since the rules and the sermon are directed against it. Whether a bishop ever refused a cruel owner's offering is not recorded here.
   checked: Read Apostolic Constitutions 4.6, 4.12, 8.33; Didache 4; Chrysostom Homily 40 on 1 Corinthians section 6; Cyprian To Demetrian 8.
-- id: slavery-3
+- id: early-slavery-3
   family: slavery-and-masters
   family_subject: Slaves and masters among Christians, to about 600
   kind: [same-topic-different-need, circumstances, multi-document]
@@ -310,7 +310,7 @@
       why: A monk enslaved by raiders who finds his slavery like monastic life; not a slave seeking a monastery.
   history_notes: Basil's rule is for his own communities in Cappadocia in the 360s-370s. The English translation in this file is an OCR scan with stray characters. No case of an actual runaway slave seeking a monastery is narrated in the files searched.
   checked: Read Longer Rule 11 in the file (text and its continuation on the next page); Apostolic Canon 82; searched runaway, fugitive, ran away, fled from his master in Palladius, the Sulpitius-Cassian volume and John of Ephesus; the words occur only as figures of speech for monks who desert, and once for a freedman who left his patron (Sulpitius, Dialogues); no case of a slave fleeing to a monastery is narrated.
-- id: slavery-4
+- id: early-slavery-4
   family: slavery-and-masters
   family_subject: Slaves and masters among Christians, to about 600
   kind: [same-topic-different-need, ideal-vs-practice, multi-document]
@@ -343,7 +343,7 @@
       why: An imperial law freeing Christian slaves of Jewish masters; compulsion by law, not an owner's act.
   history_notes: Palladius knew Melania's circle and writes to praise her; the figure is his and cannot be checked here. He reports it as part of giving away a vast fortune during Alaric's invasion, not as a statement against slavery, and the remaining slaves were passed on for a token price.
   checked: Read Palladius chapter 61 in the file; Chrysostom Homily 40 on 1 Corinthians; searched freed, set free, manumit, liberty near slaves and servants.
-- id: slavery-5
+- id: early-slavery-5
   family: slavery-and-masters
   family_subject: Slaves and masters among Christians, to about 600
   kind: [same-topic-different-need, false-premise, insufficient, multi-document]
