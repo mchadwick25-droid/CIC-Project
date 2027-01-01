@@ -80,12 +80,13 @@ else:
         d = json.loads(f.read_text())
         c = a.home / "checked" / f.name
         check = json.loads(c.read_text()) if c.exists() else None
-        if d.get("drop") or not check or check["verdict"] == "drop":
+        fixed = (check or {}).get("corrected") or {}
+        if not check or check["verdict"] == "drop" or (d.get("drop") and not {"from", "to", "english"} <= fixed.keys()):
             dropped.append(f.stem)
             continue
         e, _ = finds[keys[int(f.stem)]]
         spans = json.loads((a.home / "sheets" / f"{f.stem}.json").read_text())
-        d |= check.get("corrected") or {}
+        d |= fixed
         first, last = spans[str(d["from"])], spans[str(d["to"])]
         raw = (TEXTS / e["file"]).read_text(encoding="utf-8", errors="replace", newline="")
         rows.append({"book": e["id"], "address": f"{e['id']}:{first[0]}-{last[1]}", "original": clean(raw[first[0]:last[1]], formats[e["file"]] != "plain"),
