@@ -387,7 +387,7 @@ SHORTS = [
         ('¶Justin said it was only for those who believed, had been baptized, and were living as Christ taught.',
          'a-portion-for-the-absent/meal-2', 'Seven people at a meal · catacomb of Callixtus, Rome · 3rd century · color copy, 1903', WHOLE),
     ]),
-    dict(slug='would-they-take-him-back', film='logos', who='The Great Church · Alexandria, about 250', opening=2.2, breaks='Would They|Take Him Back?',
+    dict(slug='would-they-take-him-back', film='logos', who='The Church in Alexandria · about 250', opening=2.2, breaks='Would They|Take Him Back?',
          title='Would They Take Him Back?',
          invite='Discover Alexandria’s Christians', shots=[
         ('An old man named Serapion kept asking his church to take him back, and no one listened.',
