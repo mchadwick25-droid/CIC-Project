@@ -1,6 +1,6 @@
 kind: formation
 world_id: post-apostolic-house-church
-display_name: "Post-Apostolic Household-Church Christianity"
+display_name: "The Great Church"
 time_window: {start: 70, end: 200}
 place: "Antioch/Syria, Asia Minor, Rome"
 doorway_place: "Antioch, the cities of Asia Minor, and Rome"
@@ -14,7 +14,7 @@ doorway_description: >-
   yet and no finished New Testament, and the law did not protect them. In
   these years they were still settling who should lead, and how scattered
   households could stay one church by letter.
-card_name: "The Scattered Households"
+card_name: "The Great Church"
 app: {order: 2, accent_color: "#439975", portrait: "/images/portraits/thumb/house-churches.webp"}
 representative: {name: Chloe}
 state: admitted

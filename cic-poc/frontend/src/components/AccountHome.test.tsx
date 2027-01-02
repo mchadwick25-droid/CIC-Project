@@ -172,7 +172,7 @@ describe('the invitation in the panel', () => {
 describe('My home', () => {
   const shelf = {
     conversations: [
-      { session_id: 's1', mode: 'interview', worlds: ['The Scattered Households'], world_keys: ['w1'], title: 'A private first question', started: 'x', last_active: 'x', turns: 2, closed: false, holds_crisis_turn: false, saved: true },
+      { session_id: 's1', mode: 'interview', worlds: ['The Great Church'], world_keys: ['w1'], title: 'A private first question', started: 'x', last_active: 'x', turns: 2, closed: false, holds_crisis_turn: false, saved: true },
       { session_id: 's2', mode: 'interview', worlds: ['Another voice'], world_keys: ['w2'], title: 'Hidden', started: 'x', last_active: 'x', turns: 1, closed: true, holds_crisis_turn: false, saved: true },
     ],
   };
@@ -205,7 +205,7 @@ describe('My home', () => {
     expect(home().getByText('440 tokens left')).toBeInTheDocument();
     expect(home().getByText('440 free. They refill to 550 on the 14th of each month.')).toBeInTheDocument();
     expect(home().getByText(copy.freeFirst)).toBeInTheDocument();
-    expect(await home().findByText('The Scattered Households')).toBeInTheDocument();
+    expect(await home().findByText('The Great Church')).toBeInTheDocument();
     expect(home().queryByText('A private first question')).not.toBeInTheDocument();
     expect(home().queryByText('Hidden')).not.toBeInTheDocument();
     expect(home().getByText(copy.recoveryPrompt)).toBeInTheDocument();
@@ -225,7 +225,7 @@ describe('My home', () => {
     render(<AccountHome />);
     await act(async () => accounts.refresh());
     act(() => accounts.openHome());
-    fireEvent.click(await home().findByRole('button', { name: new RegExp('The Scattered Households') }));
+    fireEvent.click(await home().findByRole('button', { name: new RegExp('The Great Church') }));
     await waitFor(() => expect(reload).toHaveBeenCalled());
     expect(JSON.parse(sessionStorage.getItem('cic_session') ?? '{}')).toMatchObject({ sessionId: 's1', sessionCode: 'code-1', mode: 'interview', worldKey: 'w1' });
     expect(accounts.resourcesFirst('s1')).toBe('One.\n\nTwo.');
