@@ -22,8 +22,8 @@
   "notes": "Single source of truth for all three Atlas surfaces: the Story (cic-website/atlas.html and index.html), and the Wall Chart and Research Table (both consolidated into cic-website/world-atlas.html, reading this file at runtime instead of each keeping its own embedded copy). Status here follows records/worlds/*.yaml (this project's own registry), synced via engine.m6.census_sync; Imperial and Juridical Christianity's 'living' flag reflects its own confirmed Article 29 Living Tradition Status. Movements also carry numeric start/end year fields, sourced from the Wall Chart’s verified per-entry timeline data, so any surface can sort chronologically without re-parsing the display \"dates\" string. Entry kinds: `kind` is absent for a movement, \"person\" for a person entry, \"cross-church movement\", or \"major-council\" for a meeting of church leaders from more than one tradition. A person entry carries `toldWithin`, the ID of the movement whose story tells it, or null when no tradition tells it. Each movement has a `people` list, in date order: the person entries told within it, as {\"person\": ID}, and named voices from its `voices`, as {\"name\", \"year\", \"voice\": the index of the voices line that names them, and either \"author\" with \"held\": the Library author and the row_id of a work by them on the movement’s own shelf, or \"source\": {\"work\", \"file\", \"lines\", \"quote\"}, a quote of their own words}. A link may carry `concerns`, the ID of the person entry it is about, set only where its note or a source quote names that person. `livingEvidence.descentConfidence` grades a living tradition’s claim of descent on the five formation_confidence levels (Documented, Widely Accepted, Dominant Modern Reconstruction, Contested, Inferential-Thin), with livingEvidence.basis saying what the grade rests on. Where a living tradition has no other livingEvidence, the object may hold just these two fields. `reviewStatus` says how far an entry has been checked: \"AI-checked\", \"partner-contributed\" or \"scholar-reviewed\". A retired movement with `redirectTo` was taken into that movement, and its address leads there. A movement whose people list is empty carries `peopleNote`, one plain sentence saying why no one is shown. A named voice is listed only on words of their own: their own writing, a document issued or signed in their name, or verbatim minutes; speech others report for them and works of disputed authorship are not used. The `living` flag means the tradition an entry names is alive today (the method page, \"What the living mark means\"). `livingEvidence` says what the mark rests on: `basis`, in plain words; `carrier`, the entries that carry the same tradition today and hold its dated evidence; or the entry's own `evidence` and `grade` (CD, Contemporary-Documented; CR, Contemporary-Reported; or none, with no dated item after 2010 found); and `group`, how the mark was reached (line, episode, own, ended, influence). A person entry may carry `card`, the facts its person card shows: `knownFor`, one line; `role`; `keyWorks`, at most three, each with `title` and `about`; `legacy`, with `traces` (what traces to them) and `remembered` (how they are remembered, and by whom); `uncertain`, what is not settled; and `sources`, with `ownWords` (their works in the Library, each with `title`, `file` and `language`, and `disputed` only where the Library row says the authorship is in doubt) and `about` (works about them, each with `title`, `author`, `date`, `language` and `file`). A missing field is left out, never filled. Who, on the map and the tree pages, shows a tradition's person entries only; its named voices stay in this file and are not shown as people. A person card may also carry `otherNames` (other forms of the name, each a plain name or {\"name\", \"note\"}, where the note says where that form stands or what it is), `label` (only \"Outside witness\", for someone who writes of the church from outside it), `datesNote` and `placeNote` (the dates and places in the careful wording of the profile; `dates` and `placeLabel` stay the short forms for lists), and its `ownWords` sources may carry `author` and `date`. For a person entry, `start` and `end` place the person on the map: the earliest and latest years the card names; where it names none, a year from the Who scan or the census record. The dates line says what the sources give. Every quotation in a person's or a council's text stands word for word in a file listed under its sources. A major council has no `toldWithin`. Its `people` list is its Who: an item is {\"person\": ID, \"part\"} for someone who has a person entry (told within their own tradition and listed here as well), or {\"name\", \"verdict\", \"part\"} for someone with none, where `verdict` is WHO, STORY, LISTED or NOT SCORED and `part` says what part they played; no verdict is made by the council itself. Its `council` object holds `rivers` (the rivers it reached, by name, the first being its lane), `knownFor`, `datesNote`, `calledBy`, `issue` (what brought them together), `attended`, `decided`, `outcome`, `record` (each main witness with `witness`, `kind`, which is acts, participant, later narrative or modern reconstruction, an optional `side`, and `note`), `traditions` (each with `id`, `name`, `part`, which is Gathered, Condemned, Refused or Affected, and a sourced `note`), `uncertain`, and `sources` in three groups, `fromTheCouncil`, `fromThoseThere` and `writtenLater`, each item with `title`, `language`, `file` under cic/texts/ and an `author` where one applies. A missing field is left out, never filled. The card layout (Stage Two Kit, sections 1 and 2) adds five fields, kept in `card` for a person, in `council` for a major council, and on the entry for a tradition, a movement across churches and an era: `shortDescription`, one or two sentences shown first on the card; `briefSources`, the short list of old sources the brief draws on, each with `title` and an optional `author` and `file` under cic/texts/; `uncertain`, its open questions, each a plain string; `quotationOriginals`, the printed wording behind each quotation in the brief, as for a person; and `timeline`, a list of periods, each with `when`, a one-line `headline`, an optional `witness` named once at its head, and `lines`, each line with `when` (a date the old sources fix or that is Widely Accepted, or \"date unknown\", or the record's own phrase), `text`, `reference` and an optional `note` where that line differs from its period's witness. An era may also carry `longDescription`, its brief, and `modernWorks`.",
   "schemaVersion": 3,
   "release": {
-   "number": 73,
-   "date": "2026-12-31"
+   "number": 74,
+   "date": "2027-01-02"
   },
   "identifiers": "Movement IDs, link IDs and story IDs are permanent. Once published, an ID is never changed or reused. If a link is removed or merged, its ID moves to retiredLinks with the date, the reason and any replacement. If a movement is renamed, its old address redirects to the new one. If a movement is retired into another, it moves to retiredMovements with the date, the reason and redirectTo, and its old address redirects to the movement that took it in. If a story is replaced, its ID moves to retiredStories with the date, the reason and replacedBy, which names the tradition and the new story. Each release of this file carries a number and a date, so a citation can name the exact version it used. The Church Family Tree's home is https://www.churchfamilytree.com. Its movement pages, with their link anchors, also answer at the earlier address https://churchinconversation.com/tree/<id>, which redirects permanently, in one step, to the same page there. This file is served unchanged at both https://www.churchfamilytree.com/data/world-census.json and https://churchinconversation.com/data/world-census.json, and is never redirected.",
   "license": {
@@ -31,7 +31,7 @@
    "url": "https://churchinconversation.com/license",
    "name": "CC BY-NC 4.0",
    "holder": "Faithways Studio, Inc.",
-   "credit": "From the Church Family Tree by Faithways Studio, Inc., release 73 (December 31, 2026), CC BY-NC 4.0."
+   "credit": "From the Church Family Tree by Faithways Studio, Inc., release 74 (January 2, 2027), CC BY-NC 4.0."
   }
  },
  "eras": [
@@ -406,8 +406,8 @@
    "lane": 0,
    "title": "The First Churches",
    "dates": "From before the fire of Rome in 64 to the reign of Justinian",
-   "datesNote": "The map places the river’s first tradition at 70 only to place it. No old source on this card fixes the start of the first churches. Its first dated point is the fire of Rome in 64, which is Widely Accepted. Its last lines are the reports of Procopius under Justinian. Some later years are worked out from the old sources’ own reigns and consulates, with the working in the line. Others are the year an editor gives in a heading or a note, marked Widely Accepted. The household churches are recorded on the tree as carried on by living churches.",
-   "shortDescription": "The river of the first churches, before the other rivers part from it. It carries the household churches and the second-century defenders of the faith. It also carries the Ebionites, Montanism and Novatianism.",
+   "datesNote": "The map places the river’s first tradition at 70 only to place it. No old source on this card fixes the start of the first churches. Its first dated point is the fire of Rome in 64, which is Widely Accepted. Its last lines are the reports of Procopius under Justinian. Some later years are worked out from the old sources’ own reigns and consulates, with the working in the line. Others are the year an editor gives in a heading or a note, marked Widely Accepted. The Great Church is recorded on the tree as carried on by living churches.",
+   "shortDescription": "The river of the first churches, before the other rivers part from it. It carries the Great Church and the second-century defenders of the faith. It also carries the Ebionites, Montanism and Novatianism.",
    "timeline": [
     {
      "when": "Before the war at Jerusalem, and the fire of Rome in 64",
@@ -839,7 +839,7 @@
       "id": "post-apostolic-house-church",
       "years": "from Clement’s time to the Easter quarrel, about 189",
       "why": "The old sources show these churches through Rome’s letter, Ignatius, Polycarp, the Didache and Justin. Quadratus, Justin and Melito wrote to the emperors in defense of the faith. The tree records that they continued as the Roman church of the third century, that they influenced the school at Alexandria and the Latin apologists, and that they argued against Marcion, the Valentinians and Montanism.",
-      "reference": "See the timeline, periods 2, 3 and 5. Census edges from Post-Apostolic Household-Church Christianity: The Roman Church in the Third Century, continued as (Widely Accepted); Marcion / Marcionism, Valentinian & other Gnostic Christianities and Montanism (the New Prophecy), each argued against (Documented); Alexandrian Catechetical / Christian-Platonist Tradition and The Latin Apologists, each influenced (Documented). Clement of Alexandria, Stromata I.21, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 29724-29727."
+      "reference": "See the timeline, periods 2, 3 and 5. Census edges from The Great Church: The Roman Church in the Third Century, continued as (Widely Accepted); Marcion / Marcionism, Valentinian & other Gnostic Christianities and Montanism (the New Prophecy), each argued against (Documented); Alexandrian Catechetical / Christian-Platonist Tradition and The Latin Apologists, each influenced (Documented). Clement of Alexandria, Stromata I.21, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 29724-29727."
      },
      {
       "id": "apocryphal-and-pseudepigraphal-literature",
@@ -856,8 +856,8 @@
      {
       "id": "montanism-the-new-prophecy",
       "years": "from the proconsulship of Gratus to Justinian’s reign",
-      "why": "Tertullian quotes a saying he says the Paraclete, the Holy Spirit, gave \"by the mouth of the prophetess Prisca.\" The tree records that Montanism influenced Tertullian. It records that the household churches, Constantine’s empire and Justinian’s empire each argued against it.",
-      "reference": "See the timeline, periods 4, 8 and 9. Tertullian, On the Resurrection of the Flesh 11, cic/texts/anf03_tertullian.xml lines 47248-47251; Against Praxeas 2, same file, line 51117. Census edges: Montanism (the New Prophecy) to Tertullian, influenced (Documented); Post-Apostolic Household-Church Christianity, Imperial and Juridical Christianity and The Byzantine Imperial Church (Justinianic) to Montanism (the New Prophecy), each argued against (Documented)."
+      "why": "Tertullian quotes a saying he says the Paraclete, the Holy Spirit, gave \"by the mouth of the prophetess Prisca.\" The tree records that Montanism influenced Tertullian. It records that the Great Church, Constantine’s empire and Justinian’s empire each argued against it.",
+      "reference": "See the timeline, periods 4, 8 and 9. Tertullian, On the Resurrection of the Flesh 11, cic/texts/anf03_tertullian.xml lines 47248-47251; Against Praxeas 2, same file, line 51117. Census edges: Montanism (the New Prophecy) to Tertullian, influenced (Documented); The Great Church, Imperial and Juridical Christianity and The Byzantine Imperial Church (Justinianic) to Montanism (the New Prophecy), each argued against (Documented)."
      },
      {
       "id": "novatianism",
@@ -882,14 +882,14 @@
      {
       "id": "justin-martyr",
       "years": "in the time of Antoninus Pius, and after",
-      "why": "Tertullian names him first among the earlier writers who had written against the Valentinians. The tree records the household churches as influencing the Latin apologists, and cites Tertullian’s naming of Justin for it. At his trial, the prefect Rusticus sentenced him and his companions to be scourged and beheaded.",
-      "reference": "Tertullian, Against the Valentinians 5, on the timeline, period 3. The Martyrdom of Justin 5, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29396-29404. Census edge Post-Apostolic Household-Church Christianity to The Latin Apologists, influenced (Documented)."
+      "why": "Tertullian names him first among the earlier writers who had written against the Valentinians. The tree records the Great Church as influencing the Latin apologists, and cites Tertullian’s naming of Justin for it. At his trial, the prefect Rusticus sentenced him and his companions to be scourged and beheaded.",
+      "reference": "Tertullian, Against the Valentinians 5, on the timeline, period 3. The Martyrdom of Justin 5, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29396-29404. Census edge The Great Church to The Latin Apologists, influenced (Documented)."
      },
      {
       "id": "irenaeus-of-lyon",
       "years": "in the time of Eleutherus and Victor, bishops of Rome",
-      "why": "The tree cites his Against Heresies for three links of the household churches. They continued as the Roman church, and they argued against Marcion and the Valentinians. His list of Rome’s bishops and his letter to Victor are on the timeline.",
-      "reference": "See the timeline, period 5. Census edges Post-Apostolic Household-Church Christianity to The Roman Church in the Third Century (continued as, Widely Accepted), to Marcion / Marcionism and to Valentinian & other Gnostic Christianities (each argued against, Documented), citing Irenaeus, Against Heresies III.3 and III.4."
+      "why": "The tree cites his Against Heresies for three links of the Great Church. It continued as the Roman church, and it argued against Marcion and the Valentinians. His list of Rome’s bishops and his letter to Victor are on the timeline.",
+      "reference": "See the timeline, period 5. Census edges The Great Church to The Roman Church in the Third Century (continued as, Widely Accepted), to Marcion / Marcionism and to Valentinian & other Gnostic Christianities (each argued against, Documented), citing Irenaeus, Against Heresies III.3 and III.4."
      },
      {
       "id": "polycrates-of-ephesus",
@@ -915,7 +915,7 @@
     "The tree marks the household-church period as living. It records that the churches that trace their bishops back to these congregations carry it, through the Roman church and the other ancient sees.",
     "The tree records the apocryphal books as texts that scribes copied for centuries. It names no community that continued as their own body.",
     "The tree records Montanism, Novatianism and the Ebionite and Nazoraean current as ended. For Novatianism, its own text says the last communities faded in the East by about the seventh century.",
-    "The tree’s note on the household churches says almost every Christian tradition claims a root in these early gatherings."
+    "The tree’s note on the Great Church says almost every Christian tradition claims a root in these early gatherings."
    ],
    "uncertain": [
     "How the river begins. No old source on this card fixes the start of the first churches. Its first dated point is the fire of Rome in 64. The card has no line for the apostolic age before then.",
@@ -37499,10 +37499,10 @@
    "id": "post-apostolic-house-church",
    "atlasId": "I.1",
    "era": 1,
-   "name": "Post-Apostolic Household-Church Christianity",
-   "shortName": "Scattered Households",
-   "informalName": "The Scattered Households",
-   "dates": "late 1st to late 2nd c.",
+   "name": "The Great Church",
+   "shortName": "The Great Church",
+   "informalName": "The Great Church",
+   "dates": "c. 70 to c. 200 CE",
    "start": 70,
    "end": 200,
    "region": "Antioch, Asia Minor, Rome, Africa and Gaul",
@@ -37545,8 +37545,8 @@
    "entry": {
     "representativeId": "chloe",
     "representativeName": "Chloe",
-    "worldName": "The Scattered Households",
-    "subtitle": "Post-Apostolic Household-Church Christianity",
+    "worldName": "The Great Church",
+    "subtitle": "Christian churches of the late first and second centuries",
     "color": "#955FF0",
     "tile": "Early in the second century, Pliny, a Roman governor, questioned people who said they had stopped being Christians. They told him they used to meet before dawn and sing a hymn to Christ as to a god. In the hundred years after the apostles, Christians in Antioch, in the cities of Asia Minor and in Rome met together. A short manual taught newcomers the Two Ways, of life and of death, before baptism. Only the baptized shared the thanksgiving over bread and a cup on the Lord's day. Elders, bishops and deacons led them. When the church at Corinth removed some of its elders, the church of Rome wrote to Corinth. Men who had served blamelessly, it said, could not justly be removed. Ignatius, bishop of Antioch, wrote as a prisoner that each church should act as one around its bishop. He greeted the church at Smyrna household by household. Near the end of the century, Rome's bishop tried to cut off the churches of Asia, which kept Easter on the Passover date. Irenaeus of Lyon, who kept Rome's day himself, wrote to him that Rome's earlier elders had lived at peace with visitors who kept Asia's day.",
     "icon": "assets/world-icons/house-churches.svg",
@@ -38747,7 +38747,7 @@
     ],
     "group": "episode"
    },
-   "shortDescription": "Scattered Households is the tree's own name for the Christian churches of the second century, spread through the cities of the Roman Empire. They gave thanks over bread and a cup on Sunday, shared what they had with those in need, held together by letters, and many died rather than curse Christ.",
+   "shortDescription": "The Great Church is the tree's name for the Christian churches of the second century, spread through the cities of the Roman Empire. They gave thanks over bread and a cup on Sunday, shared what they had with those in need, held together by letters, and many died rather than curse Christ.",
    "timeline": [
     {
      "when": "After the fall of Jerusalem in 70",
@@ -106691,7 +106691,7 @@
    "c2": null,
    "sourcing": "Moderate. Against Heresies survives whole in Latin and English, and fragments of his lost writings survive too. Both sit on the Household-Church shelf. Most of what is known of his life comes from Eusebius of Caesarea.",
    "floorNote": "Not in question. He wrote more than a century before the Nicene Creed.",
-   "relationsSummary": "He is told within the Household Churches of the years after the apostles. He wrote against the Valentinians and Marcion. He also listed Rome's bishops, to show where the apostles' teaching was kept.",
+   "relationsSummary": "He is told within the Great Church. He wrote against the Valentinians and Marcion. He also listed Rome's bishops, to show where the apostles' teaching was kept.",
    "why": "As a boy Irenaeus heard Polycarp of Smyrna. Later he led the church at Lyon in Gaul. About 180 he wrote five books against the followers of Valentinus, who claimed, he says, a secret teaching deeper than the apostles'. They are the fullest answer to them that we still have.",
    "entry": null,
    "teaser": "Lyon, c. 177 to the late second century: a bishop who had heard Polycarp as a boy, answering the followers of Valentinus with the faith received at baptism, the apostles' churches and four Gospels.",
@@ -107242,7 +107242,7 @@
      "Eusebius, Church History V.15 and V.20: Florinus a presbyter at Rome; On Monarchy, or That God is not the Author of Evil; drawn away by the error of Valentinus; the presbyters before them, companions of the apostles, did not hand on such doctrines; the place where Polycarp sat, his goings out and comings in, his manner of life, his appearance and his discourses to the people, and his intercourse with John.",
      "Hippolytus, Refutation of All Heresies VI.37: the blessed presbyter. Tertullian, Against the Valentinians 5: that very exact inquirer. Epiphanius, Panarion 31: his opening account copied word for word, and the Greek it keeps, with the translators' note in the English Against Heresies. World census, Valentinian and other Gnostic Christianities: known through opponents for eighteen centuries, until the finds of 1945.",
      "Against Heresies I.9.4: who holds the rule received at baptism will know the gems but not take the fox for the king, and puts each in its place.",
-     "World census, Post-Apostolic Household-Church Christianity: his tradition."
+     "World census, The Great Church: his tradition."
     ],
     "quotationOriginals": [
      {
@@ -114021,7 +114021,7 @@
    "c2": null,
    "sourcing": "Thin on his own words, strong on his death. The Library holds one letter by him, to the church at Philippi. It also holds the Smyrna church's own account of his death. Irenaeus and Eusebius of Caesarea add what they knew of him.\n\nHis church's account gives the day and month of his death and no year; later writers put it in different reigns.",
    "floorNote": "Not in question.",
-   "relationsSummary": "Told within Post-Apostolic Household-Church Christianity, which holds his letter. Two of its links give what Irenaeus says of him. They deal with Marcion and Valentinus.",
+   "relationsSummary": "Told within the Great Church, which holds his letter. Two of its links give what Irenaeus says of him. They deal with Marcion and Valentinus.",
    "why": "Polycarp was bishop of Smyrna in Asia. His letter to the church at Philippi survives. Irenaeus saw him in his early youth and called him a pupil of the apostles. Polycarp died at Smyrna for refusing to curse Christ.",
    "entry": null,
    "teaser": "Smyrna, in the second century: an old bishop who told the governor he had served Christ eighty-six years, and would not curse him.",
@@ -129281,7 +129281,7 @@
      "Constantine's letter after the Council of Nicaea, in Eusebius, Life of Constantine III.18: the feast kept by all and in every place on one and the same day.",
      "Council of Antioch (341), canon 1, Nicene and Post-Nicene Fathers, second series, vol. 14: a bishop, presbyter or deacon keeping Easter with the Jews made an alien from the Church.",
      "McGiffert's note on Church History V.22: the date of his death not known; no early source records his death or grave.",
-     "World census, The Scattered Households: Asia Minor, in today's Turkey."
+     "World census, The Great Church: Asia Minor, in today's Turkey."
     ],
     "quotationOriginals": [
      {
@@ -166662,7 +166662,7 @@
    "teaser": "The earliest outside description of Christian worship exists because a Roman governor tortured two enslaved women to get it — and recorded that they were called 'ministers'.",
    "text": "Around 112 the governor Pliny the Younger wrote to the emperor Trajan asking how to handle the Christians being denounced to him in Bithynia. His letter (Epistles 10.96) is the first pagan account of what Christians actually did: they met before dawn on a fixed day, sang 'to Christ as to a god', bound themselves by oath not to steal or commit adultery, and then met again to share an ordinary meal. To confirm this Pliny says he judged it necessary to extract the truth by torture from 'two slave women, whom they call ministrae' — the Latin rendering of the Greek diakonoi — and found 'nothing but a depraved and excessive superstition'. Trajan's reply, that Christians were not to be sought out but were to be punished if denounced and unrepentant, set imperial policy for a century. The two women are never named. They are the first Christian office-holders in Asia Minor whose existence is attested by a hostile eyewitness rather than by the church itself.",
    "caveat": "Well attested: the letter and Trajan's rescript are genuine, transmitted in Pliny's own Book 10, and the word ministrae is in the text. Open: whether ministrae is a formal office title or Pliny's loose description, what the women said, and whether they survived.",
-   "relationsSummary": "The two enslaved women served among the Scattered Households, and Pliny the Younger had them tortured and recorded what they were called, ministrae. His hostile witness shows women serving the church in Asia Minor, whether or not ministrae named a formal office.",
+   "relationsSummary": "The two enslaved women served in the Great Church, and Pliny the Younger had them tortured and recorded what they were called, ministrae. His hostile witness shows women serving the church in Asia Minor, whether or not ministrae named a formal office.",
    "sources": [
     {
      "work": "Pliny the Younger, Epistles 10.96–97 (Pliny to Trajan and Trajan's rescript), c. 112",

@@ -1,4 +1,4 @@
-# Open Gaps — Post-Apostolic Household-Church Christianity ("The Scattered Households")
+# Open Gaps — The Great Church
 
 Running, dated ledger for the `pahc` world build. Same discipline as
 `Build/worlds/alx/Open_Gaps_Tracking.md`: dated entries, disclosed-recovery notes, honest status,
@@ -1153,3 +1153,11 @@ Status: Open, for the honest-uncertainty loss only. Owner: the voice-and-stance 
 ### OG-71. The record-talk sweep of this world's voice, 2026-12-17.
 
 Under Mark's ruling of 2026-12-16 (rigor comparison, option 3, "a"), record-talk is a horizon breach: the Representative never speaks of its evidence as an archivist would ("our record", "what survives", "our sources"), and states its limits in its own people's words. Mark's reconciling ruling of 2026-12-16 ("Yes follow the recomondation that has always been the rule") makes "has (not) come down to you" record-talk too, and keeps the N1 rule that a gap in our Library is never voiced as the tradition's own absence. Every voiced record, guard line and voice-craft note of this world was swept; Sonnet drafted and Opus reviewed every round within the cap, and the merge with the N1 absence rule (#2017) was reviewed again as a new cycle. The change log is `Build/Ministry/Features/Horizon-Guard/sweep/record-talk/pahc.md`; the reviews are `Build/Ministry/Features/Horizon-Guard/reviews/pahc_recordtalk_*` and `pahc_n1merge_*`. The M1 horizon gate finds no record-talk in this world, the absence gate passes, and the package is rebuilt and repinned. Advisory, not done: in `pahc.story.polycarp-forwards-letters`, "We cannot tell you" would read more plainly than "We do not tell". Still open: the Opus near-forms review found 7 archivist phrasings the detector does not yet catch ("is lost", "what remains", "corpus", "preserved" before a noun, and the like), listed by record in `Build/Ministry/Features/Horizon-Guard/reviews/fleet_recordtalk_nearforms_R1_review.md`; they wait for the next widening of the detector. The detector also misses "reaches you" (it catches "reaches us"); that is logged fleet-wide in the System Hub Decision Log.
+
+### OG-72. The world is renamed The Great Church, 2027-01-02.
+
+Mark's ruling of 2027-01-02. The registry's `display_name` and `card_name` and the sanctioned line ("I am a representative of the Great Church.") now carry it; the code `pahc` and the census id stay. Earlier entries keep the name of their day.
+
+Open: no second-century Christian text found so far uses the name of its own church. Celsus does, about 177 to 180 (Origen, *Against Celsus* V.59, `cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` near line 53549). The earliest Christian use found is the third-century *Didascalia*, chapter 9 (`cic/texts/didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903.txt`, line 4488). The second-century Christian phrase is "Catholic Church" (Ignatius, *Smyrnaeans* 8; *Martyrdom of Polycarp*). No record may say these Christians called themselves the Great Church until a source is found.
+
+Status: Open, for the source only. Owner: Mark's research.

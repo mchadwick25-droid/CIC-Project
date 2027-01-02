@@ -24,11 +24,11 @@ def test_door_turn_interpolates_world_name_not_display_name():
 def test_table_door_turn_interpolates_each_seat_world_name():
     seated = [
         {"representative_name": "Theon", "world_name": "Alexandrian Christianity"},
-        {"representative_name": "Chloe", "world_name": "The Scattered Households"},
+        {"representative_name": "Chloe", "world_name": "The Great Church"},
     ]
     event = facilitator_turns.table_door_turn(seated)
     assert "Alexandrian Christianity" in event["text"]
-    assert "The Scattered Households" in event["text"]
+    assert "The Great Church" in event["text"]
 
 
 def test_every_admitted_formation_world_has_a_card_name():
