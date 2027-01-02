@@ -92,7 +92,8 @@ def send(folder: Path, account: str, bucket: str, version: str) -> int:
 
     with ThreadPoolExecutor(3) as pool:
         list(pool.map(put, [a["name"] for a in index["archives"]]))
-    for name in [p.name for p in sorted(folder.iterdir()) if not p.name.endswith(".tar.gz") and p.name != "index.json"] + ["index.json"]:
+    first = {a["name"] for a in index["archives"]} | {"index.json"}
+    for name in [p.name for p in sorted(folder.iterdir()) if p.name not in first] + ["index.json"]:
         put(name)
     return len(index["archives"])
 
