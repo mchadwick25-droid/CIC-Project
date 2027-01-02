@@ -1,6 +1,6 @@
 # K. Read-only trial in story research
 
-Approved by Mark on 2027-01-02. Steps 1 and 2 are done. Step 3 is ready and waits until Mark names two stories.
+Approved by Mark on 2027-01-02. Steps 1 and 2 are done. In step 3 the searches are done; the result waits for the two stories.
 
 ## What it is
 
@@ -83,4 +83,24 @@ The story instructions on `faithways-narrative` are not changed.
 
 **What would show a gain** (proposed, set before either story begins): in both stories, at least one thing found only by the second look reaches the story or corrects it. The earlier mark of 40 in 50 useful first-five results is still reported.
 
+The quotations in both reports were checked against the originals on 2027-01-02, and match.
+
 Until then, no other system is connected and no search by meaning is paid for.
+
+### Searches done, 2027-01-02
+
+Mark chose *The Christians of Cappadocia* and *Samuel Ajayi Crowther and his mother*. Both sessions did their second look and saved it on their own branches. Copies are in `evaluation/story_trial/`.
+
+| Story | Questions | Helped | Partly | Not |
+|---|---:|---:|---:|---:|
+| Cappadocia | 16 | 4 | 3 | 9 |
+| Crowther | 12 | 2 | 1 | 9 |
+
+These marks are the story sessions' own. With the practice run, 58 questions have been asked.
+
+- **Cappadocia:** three sources that neither round of its research had listed: Gregory of Nazianzus on the temple, written within a year or two and not about eighty years later; a letter of Julian's from 362; and a late Greek note that tells the temple's fall differently from Sozomen.
+- **Crowther:** particulars of freed people going home, of the chiefs at Abeokuta and of Crowther's return to Lagos. They came from books it already used, from pages the session says it had not read. Nothing new on his mother.
+
+**Not a clean test.** Crowther already had a reviewed draft, and the idea for Cappadocia had already been shown to Mark, before the second look.
+
+**Still open:** whether anything found reaches the two stories. That decides step 3, and waits until both are written.
