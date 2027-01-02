@@ -174978,7 +174978,7 @@ const tourSeen=k=>{try{return localStorage.getItem(TOUR_STORE[k])==='seen';}catc
 const tourMark=k=>{try{localStorage.setItem(TOUR_STORE[k],'seen');}catch(e){}};
 const tourBox=document.getElementById('tourBox'), tourRing=document.getElementById('tourRing');
 const tour={on:null,offer:null,i:0,tok:0,saved:null,ownConn:false,opener:null,ring:null,raf:0,moveRaf:0};
-const tourTrad=()=>DATA.movements.find(m=>m.id==='post-apostolic-house-church');
+const tourTrad=()=>DATA.movements.find(m=>m.shortName==='The Great Church');
 const tourWait=ms=>new Promise(r=>setTimeout(r,ms));
 function tourFree(){
   const narrow=narrowScreen(), boxH=tourBox.hidden?0:tourBox.offsetHeight+24;
