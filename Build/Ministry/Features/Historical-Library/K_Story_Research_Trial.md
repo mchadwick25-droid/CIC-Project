@@ -1,6 +1,6 @@
 # K. Read-only trial in story research
 
-Approved by Mark on 2027-01-02 for steps 1 and 2. Step 3 waits until Mark names two stories.
+Approved by Mark on 2027-01-02. Steps 1 and 2 are done. Step 3 is ready and waits until Mark names two stories.
 
 ## What it is
 
@@ -65,4 +65,22 @@ Question by question, today's way won 8, the new way won 5, and 17 were ties.
 
 To repeat the marking: `python -m evaluation.story_trial score`, with the files in `evaluation/story_trial/`.
 
-**Recommended next, for Mark to decide.** Use the search as a second look in the next two stories: begin today's way, then search for what is missing, and count what it adds that reaches the story. Connect no other system, and pay for no search by meaning, until that shows a gain.
+## Step 3: a second look (approved by Mark, 2027-01-02)
+
+Changed from the first plan, because step 2 showed the search adds to today's way and does not replace it. The next two stories Mark names are researched today's way first. Then the session searches for what is missing. About ten questions for each story bring the count to 50.
+
+**How it starts.** Mark pastes this into each of the two story sessions:
+
+> This story is part of the Library trial. Research it the usual way first. When research.md is saved, and before you show me the idea, take a second look in the Library. Run these two commands and follow the instructions they print:
+>
+> `gh api -H "Accept: application/vnd.github.raw" "repos/mchadwick25-droid/cic-project/contents/Sandbox/historical-library/portable/second_look.sh?ref=claude/friendly-rubin-mfhxoh" > /tmp/second_look.sh`
+>
+> `sh /tmp/second_look.sh`
+
+The story instructions on `faithways-narrative` are not changed.
+
+**What is counted,** from each story's `second-look.md`: questions helped, partly helped or not; what reached the story; what reached only the Reference Brief; and anything it corrected.
+
+**What would show a gain** (proposed, set before either story begins): in both stories, at least one thing found only by the second look reaches the story or corrects it. The earlier mark of 40 in 50 useful first-five results is still reported.
+
+Until then, no other system is connected and no search by meaning is paid for.

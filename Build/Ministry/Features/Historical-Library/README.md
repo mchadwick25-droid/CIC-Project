@@ -18,7 +18,7 @@ Strategic research, tests and a working prototype, 1 January 2027. **Start with 
 | H | [Independent challenge](H_Independent_Challenge.md) | Done. Four serious findings, all acted on |
 | I | [The whole Library](I_The_Whole_Library.md): catalogue, witnesses, reach, comparison, quality, gaps | Done. No historian has checked it |
 | J | [The wider Library](J_The_Wider_Library.md): research, people, pictures, recordings, films, the links between them, and what can be read in English | Done. Proposed links wait for a person |
-| K | [Read-only trial in story research](K_Story_Research_Trial.md) | Steps 1 and 2 done. The new search did not beat today's way, and adds to it. Step 3 waits for Mark |
+| K | [Read-only trial in story research](K_Story_Research_Trial.md) | Steps 1 and 2 done. The new search did not beat today's way, and adds to it. Step 3, [a second look](Second_Look.md), is ready for two stories |
 
 **Kept safe:** a full copy is in private storage outside GitHub. [How to recover the Library from it](preservation/RECOVERY.md); [what was preserved and tested](preservation/Recovery_Report.md).
 

@@ -6,7 +6,7 @@ python3 ask.py show ADDRESS                           one passage, with what sta
 python3 ask.py book NAME                              what a book is, who speaks in it, when, and its rights
 python3 ask.py helped NUMBER yes|partly|no            notes whether a question was helped
 
-`ready` needs R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY and LIBRARY_ACCOUNT. The texts go in the folder library-search,
+`ready` needs R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY and R2_ACCOUNT_ID. The texts go in the folder library-search,
 beside this file, or where LIBRARY_HOME says. Every question is kept there in questions.jsonl.
 """
 import gzip
@@ -124,7 +124,7 @@ def asked():
 def main(what, rest):
     if what == "ready":
         from recover import Bucket
-        account = os.environ.get("LIBRARY_ACCOUNT") or sys.exit("FAILED: set LIBRARY_ACCOUNT first")
+        account = os.environ.get("R2_ACCOUNT_ID") or sys.exit("FAILED: set R2_ACCOUNT_ID first. Go on without the search.")
         ready(lambda folder: Bucket(account, BUCKET, folder))
     elif what == "find" and rest:
         got = find(rest)
