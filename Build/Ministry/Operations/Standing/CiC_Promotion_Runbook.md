@@ -48,7 +48,7 @@ here (egress-blocked, confirmed 2026-09-15).
    own values — never prod's. A scoped, separate AWS identity is worth setting up here
    rather than reusing prod's; nothing about staging needs prod's own blast radius.
 4. **Confirm the real cost.** `cic-engine-staging` is pinned to Render's `starter` plan
-   in `render.yaml` (cheaper than prod's `standard`) precisely because it never carries
+   in `render.yaml`, the same size as prod, and never carries
    real participant load — reduce further or pause it between verification passes if the
    monthly cost isn't worth carrying continuously.
 
