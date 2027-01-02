@@ -14,7 +14,7 @@ The 11 *Built & Live* entries are the 11 worlds that exist today. There is one t
 | id | name | dates | region | status |
 |---|---|---|---|---|
 | `josephus` | Josephus | 37 to after 93 | Jerusalem, Rome | Within Another World (A5) |
-| `post-apostolic-house-church` | The Great Church | late 1st to late 2nd c. | Antioch, Asia Minor, Rome, Africa and Gaul | Built & Live |
+| `post-apostolic-house-church` | The Great Church | c. 70 to c. 200 CE | Antioch, Asia Minor, Rome, Africa and Gaul | Built & Live |
 | `tacitus` | Tacitus | a generation or more after 64 | Rome | Within Another World (A5) |
 | `hermas` | Hermas | Second century | Rome | Within Another World (A5) |
 | `ignatius-of-antioch` | Ignatius of Antioch | died in the reign of Trajan, Eusebius says | Antioch, Smyrna | Within Another World (A5) |

@@ -171,6 +171,8 @@ These bind any text on the tree. A new narrative is still researched afresh from
 
 **What changed.** `post-apostolic-house-church` is The Great Church in every name field, in place of "Scattered Households", "The Scattered Households" and "Post-Apostolic Household-Church Christianity". Texts that name the entry follow. The conversation card's second line, which held the formal name, reads "Christian churches of the late first and second centuries". The film's poster and the tree's share picture carry the new name in the image. The census is release 74.
 
-**What stays.** The id, the address, the code `pahc`, the dates, the links and the recordings. "Scattered households" stays where it describes how people lived. Earlier log entries keep the name of their day.
+**Its dates.** Mark, the same day: "can we say about 70ad and 200ad like all the other traditions on the family tree, i am just wanting consistancy", and then "CE". The worded date is "c. 70 to c. 200 CE", in place of "late 1st to late 2nd c." The map spells "c." out as "about". The start and end years are unchanged.
+
+**What stays.** The id, the address, the code `pahc`, the links and the recordings. "Scattered households" stays where it describes how people lived. Earlier log entries keep the name of their day.
 
 **The name's source.** No text on the site says these Christians called themselves this. What the sources show is in `Build/worlds/pahc/Open_Gaps_Tracking.md`, OG-72.
