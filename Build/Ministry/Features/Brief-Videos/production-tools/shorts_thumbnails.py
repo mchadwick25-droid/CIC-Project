@@ -13,23 +13,8 @@ PICK = {  # the shot to use, counted from 0, and its framing
     'what-would-a-christian-carve-on-a-ring': (0, (.51, .49, .74)), 'he-spoke-up-and-was-sentenced-to-death': (7, (.5, .24, .75)),
     'what-did-early-christians-put-on-their-gravestones': (1, (.5, .3, .9)), 'a-human-being-is-like-a-lyre': (0, (.55, .45, .9)),
     'a-church-raised-money-to-bring-captives-home': (0, (.45, .5, 1)), 'the-philosopher-and-the-old-man-by-the-sea': (0, (.5, .27, .95)),
-    'what-if-you-missed-communion': (6, (.52, .3, 1)), 'who-was-allowed-to-take-communion': (0, (.5, .36, .9)),
+    'what-if-you-missed-communion': (0, (.52, .3, 1)), 'who-was-allowed-to-take-communion': (0, (.5, .36, .9)),
     'would-they-take-him-back': (0, (.5, .3, .95))}
-
-
-def best(title):
-    """The size and line breaks, up to three lines, that fill the width most evenly."""
-    words, found = title.split(), []
-    for size in (128, 120, 112, 106):
-        f = s.font(s.SERIF, size, 640)
-        for a in range(1, len(words)):
-            for b in [*range(a + 1, len(words)), len(words)]:
-                lines = [' '.join(q) for q in (words[:a], words[a:b], words[b:]) if q]
-                w = [f.getlength(q) for q in lines]
-                if max(w) <= 940:
-                    found.append(((max(w) - min(w)) + (128 - size) * 9, size, lines))
-    return min(found)[1:]
-
 
 up, out = sys.argv[1:3]; os.makedirs(out, exist_ok=True); plain = lambda t: t.strip('“”').replace('“', '').replace('”', '')
 by = {plain(x['title']): x for x in scripts.SHORTS}
@@ -37,8 +22,5 @@ for i, r in enumerate(json.load(open(up)), 1):
     x = by[plain(r['title'])]; k, f = PICK[x['slug']]
     fr = Image.new('RGB', (s.W, s.H), s.GROUND); fr.paste(s.framed(x['shots'][k][1], f, f, 0), (0, 0), s.fade_mask())
     lay = Image.new('RGBA', (s.W, s.H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-    size, lines = best(x['title']); ft = s.font(s.SERIF, size, 640); y = 1290
-    for line in lines:
-        s.shadowed(d, (s.LEFT, y), line, ft, s.INK); y += int(size * 1.06)
-    lay.alpha_composite(s.logo(), (s.LEFT - 4, y - 30)); s.shadowed(d, (s.LEFT + 72, y + 16), 'Church Family Tree', s.font(s.SANS, 38), s.QUOTE)
-    Image.alpha_composite(fr.convert('RGBA'), lay).convert('RGB').save(f"{out}/{i:02}-{r['slug']}-thumbnail.jpg", quality=92); print(i, x['title'], y)
+    s.headline(lay, d, x)
+    Image.alpha_composite(fr.convert('RGBA'), lay).convert('RGB').save(f"{out}/{i:02}-{r['slug']}-thumbnail.jpg", quality=92); print(i, x['title'])

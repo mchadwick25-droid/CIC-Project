@@ -210,6 +210,10 @@ class Film:
             first.setdefault(t[1], self.times[i][0])
         self.starts = [0.0] + [max(first[k] - 0.15, 0) for k in range(1, len(self.s['shots']))]
         self.cues = cues(self.tok, self.times)
+        self.opening = self.s.get('opening')  # seconds of large title before the captions; 0 is the whole first caption
+        if self.opening is not None:
+            a, b, g = self.cues[0]; self.opening = self.opening or b
+            self.cues[0] = (max(a, self.opening), b, g)
 
     def shot(self, k, t):
         s = self.s['shots'][k]
@@ -226,10 +230,14 @@ class Film:
         fr = Image.new('RGB', (W, H), GROUND); fr.paste(pic, (0, 0), fade_mask())
         lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
         title = min(1, 0.4 + t / 0.3) * ease((TITLE_FOR - t) / 0.5)
-        if title > 0:
+        if self.opening is not None:
+            if t < self.opening:
+                headline(lay, d, self.s, ease((self.opening - t) / 0.3), label=True)
+        elif title > 0:
             self.title(fr, lay, d, title)
         ends = self.voice_end + TAIL
-        self.label(d, k, t, 1 - ease((t - ends + 0.35) / 0.3))
+        if self.opening is None or t >= self.opening:
+            self.label(d, k, t, 1 - ease((t - ends + 0.35) / 0.3))
         for a, b, g in self.cues:
             if a <= t < b:
                 self.caption(d, g, min(1, (t - a) / 0.12 + 0.2) * (1 - ease((t - ends + 0.35) / 0.3)))
@@ -279,6 +287,47 @@ class Film:
         lay.alpha_composite(m, (LEFT - 4, y - 38))
         shadowed(d, (LEFT + 70, y + 8), 'Church Family Tree', font(SANS, 32), QUOTE, 255 * alpha)
         return Image.alpha_composite(fr.convert('RGBA'), lay).convert('RGB')
+
+
+@lru_cache(None)
+def headline_lines(title):
+    """The size and line breaks, up to three lines, that fill the width most evenly. A `|` in the title sets a break."""
+    if '|' in title:
+        lines = [q.strip() for q in title.split('|')]
+        return max(z for z in range(106, 152, 2) if max(font(SERIF, z, 640).getlength(q) for q in lines) <= 940), lines
+    words, found = title.split(), []
+    for size in (150, 142, 134, 128, 120, 112, 106):
+        f = font(SERIF, size, 640)
+        for a in range(1, len(words)):
+            for b in [*range(a + 1, len(words)), len(words)]:
+                lines = [' '.join(q) for q in (words[:a], words[a:b], words[b:]) if q]
+                w = [f.getlength(q) for q in lines]
+                if max(w) <= 940:
+                    found.append(((max(w) - min(w)) + (150 - size) * 9, size, lines))
+    return min(found)[1:]
+
+
+def headline(lay, d, short, alpha=1, label=False):
+    """The title, large, over the foot of the picture, with who, where and when under it, and the mark.
+
+    It ends by 1440: below that YouTube lays its own buttons and the channel name."""
+    title = short.get('breaks', short['title']); size, lines = headline_lines(title); f = font(SERIF, size, 640)
+    step = int(size * 1.02); y = 1322 - step * (len(lines) - 1); top = y - size - 230
+    shade = Image.new('L', (1, H), 0)
+    for q in range(max(top, 0), H):
+        shade.putpixel((0, q), int(255 * alpha * ease((q - top) / 300)))
+    lay.paste(Image.new('RGBA', (W, H), GROUND + (255,)), (0, 0), shade.resize((W, H)))
+    for line in lines:
+        shadowed(d, (LEFT, y), line, f, INK, 255 * alpha); y += step
+    if short.get('who'):
+        size = 54
+        while font(SANS, size).getlength(short['who']) > 940:
+            size -= 1
+        shadowed(d, (LEFT, 1436), short['who'], font(SANS, size), QUOTE, 255 * alpha)
+    m = logo().copy(); m.putalpha(m.getchannel('A').point(lambda v: int(v * alpha)))
+    lay.alpha_composite(m, (LEFT - 4, 1530)); shadowed(d, (LEFT + 72, 1576), 'Church Family Tree', font(SANS, 38), INK, 255 * alpha)
+    if label:
+        shadowed(d, (LEFT, 1488), short['shots'][0][2], font(SANS, 25), MUTED, 235 * alpha)
 
 
 @lru_cache(None)
