@@ -327,7 +327,7 @@ SHORTS = [
         ('¶As a Christian, he kept his philosopher’s cloak.',
          'the-philosophers-cloak/cloak', 'A philosopher in his cloak, probably · bronze · about 150 BC–AD 200', (0.5, 0.25, 0.8), (0.5, 0.32, 1)),
     ]),
-    dict(slug='what-if-you-missed-communion', film='portion', who='Early Christians · Rome, about 155', opening=0,
+    dict(slug='what-if-you-missed-communion', film='portion', who='The Great Church · Rome, about 155', opening=0,
          title='What If You Missed Communion?',
          invite='Explore early Christian worship', shots=[
         ('What happened if you missed communion 1,800 years ago?',
@@ -357,7 +357,7 @@ SHORTS = [
         ('carried a portion to those who were not there.',
          'a-portion-for-the-absent/bread-basket', 'Bread and a fish · catacomb of Callixtus, Rome · 3rd century · color copy, 1903', (0.42, 0.42, 0.85), (0.42, 0.45, 1)),
     ]),
-    dict(slug='who-was-allowed-to-take-communion', film='portion', who='Early Christians · Rome, about 155', opening=0, breaks='Who Was|Allowed to Take|Communion?',
+    dict(slug='who-was-allowed-to-take-communion', film='portion', who='The Great Church · Rome, about 155', opening=0, breaks='Who Was|Allowed to Take|Communion?',
          title='Who Was Allowed to Take Communion?',
          invite='Explore early Christian worship', shots=[
         ('Around the year 155, if you believed in Jesus, could you take communion?',
@@ -387,7 +387,7 @@ SHORTS = [
         ('¶Justin said it was only for those who believed, had been baptized, and were living as Christ taught.',
          'a-portion-for-the-absent/meal-2', 'Seven people at a meal · catacomb of Callixtus, Rome · 3rd century · color copy, 1903', WHOLE),
     ]),
-    dict(slug='would-they-take-him-back', film='logos', who='Early Christians · Alexandria, about 250', opening=2.2, breaks='Would They|Take Him Back?',
+    dict(slug='would-they-take-him-back', film='logos', who='The Great Church · Alexandria, about 250', opening=2.2, breaks='Would They|Take Him Back?',
          title='Would They Take Him Back?',
          invite='Discover Alexandria’s Christians', shots=[
         ('An old man named Serapion kept asking his church to take him back, and no one listened.',
