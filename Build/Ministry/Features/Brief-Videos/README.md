@@ -20,6 +20,7 @@ Videos of the Church Family Tree audio briefs, for a YouTube channel of their ow
     - `description.txt`, the YouTube description.
 - On the tree: `cft-website/video/manifest.json` and each video's still beside it. `Build/tools/generate_tree_pages.mjs` adds the player to the page.
 - A film's sources page: `Build/tools/video_sources/<slug>.md`. The same generator turns it into `www.churchfamilytree.com/video/<slug>`.
+- Shorts: the standard is `Shorts-Standard.md`, the sources are in `Shorts-Source-Notes.md`, and the scripts and renderer are in `Sandbox/Brief-Videos/shorts/`.
 - Decisions: `Decision-Log.md`.
 - Open gaps: `Open-Gaps.md`.
 - Reviews: `Reviews/`.
