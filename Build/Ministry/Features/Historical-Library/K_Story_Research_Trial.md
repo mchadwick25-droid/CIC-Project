@@ -32,3 +32,37 @@ A story session can ask the Library a question and get back passages, each with 
 - **Two results for the new way.** The first five the search returned to the first asking, untouched; and the five the session chose after looking further. The 40-of-50 mark uses the first. The comparison with today uses the second.
 - **Marking.** Passages from both ways are mixed and marked by a separate reader who is not told where each came from. Every passage is cut from the original file by a program, so a misquoted one counts as nothing.
 - **Marks.** Direct (it answers the question, from someone in a position to know), useful (it helps the story but does not answer), or no. A question is won by the way with the better best passage; then by the way with more direct passages; otherwise it is a tie.
+
+## Results of steps 1 and 2 (2027-01-02)
+
+**Step 1 passed.** A fresh session brought everything from storage and was ready in 38 seconds. Searches took under half a second. The search is in the bucket's `search-v1` folder (1.58 GB). It isn't locked, because it can be rebuilt from `v1`.
+
+**Step 2: the new way did not beat today's way.** It did bring evidence that today's way missed.
+
+| 30 questions | Today's way | New way | New way, first five untouched |
+|---|---:|---:|---:|
+| A direct answer | 17 | 13 | 12 |
+| Something useful or direct | 24 | 20 | 21 |
+| Different passages handed in | 97 | 84 | 150 |
+| Of them, direct | 28 | 25 | 18 |
+
+Question by question, today's way won 8, the new way won 5, and 17 were ties.
+
+| Pass mark | Result |
+|---|---|
+| Useful passage in the first five, 40 of 50 | 21 of 30 so far (70%). Behind the mark of 80% |
+| Wins clearly over today | **Not met** |
+| Every quotation matches | 212 of 213 as handed in, all 114 from today's way and 98 of 99 from the new way. The other changed Bede's "he" to "she". The check caught it and it counted as nothing. No story used any of them |
+| Safe to lose | Met. Today's way was run without the new search and worked |
+
+**Together they are stronger than either.** Of the direct passages, 12 came only through the new way, 15 only through today's, and 13 through both: 40 in all, against 28 for today's way alone. They mostly deepened questions that already had an answer. They did not add a newly answered question.
+
+**Why today's way did well.** It starts from the right book, fetches it whole and searches inside it. Its sessions could also use earlier research in the records. The new way matches words across every period at once, and 107 of its 150 first results were no use.
+
+**What the new way passed over.** Thirteen direct passages were in its own first five results and were not handed in by either way. Three of them would have answered questions that neither way answered directly. The search shows only the first 500 letters of a passage, which may be part of the reason. That was not tested.
+
+**Limits.** Thirty questions, three finished stories, one marker for each story. The stories had already been researched from this Library, which may favour today's way. Some sessions covered several questions with one command, and the yellow fever session working today's way also listed file names with git, which the rules did not allow. Nothing was adjusted after the results were seen.
+
+To repeat the marking: `python -m evaluation.story_trial score`, with the files in `evaluation/story_trial/`.
+
+**Recommended next, for Mark to decide.** Use the search as a second look in the next two stories: begin today's way, then search for what is missing, and count what it adds that reaches the story. Connect no other system, and pay for no search by meaning, until that shows a gain.

@@ -1,0 +1,934 @@
+{
+ "caedmon-01": {
+  "passages": [
+   "bede_ecclesiastical-history-english-people_giles1903:463830-464755",
+   "bede_ecclesiastical-history-english-people_giles1903:484617-485820",
+   "bede_ecclesiastical-history-english-people_giles1903:471705-473089",
+   "lowndes_nuns-of-port-royal-own-narratives_1909:530926-531779",
+   "clare-assisi_life-of-saint-clare-ascribed-to-thomas-of-celano_robinson1910:4741-5940",
+   "npnf214_seven-ecumenical-councils:2784154-2785806",
+   "gregory-tours_history-of-the-franks-v2_dalton1927:1010922-1012280",
+   "bede_ecclesiastical-history-english-people_giles1903:464756-466093",
+   "bede_ecclesiastical-history-english-people_giles1903:329986-330966"
+  ],
+  "first": [
+   "npnf214_seven-ecumenical-councils:2784154-2785806",
+   "bede_ecclesiastical-history-english-people_giles1903:464756-466093",
+   "lowndes_nuns-of-port-royal-own-narratives_1909:530926-531779",
+   "gregory-tours_history-of-the-franks-v2_dalton1927:1010922-1012280",
+   "clare-assisi_life-of-saint-clare-ascribed-to-thomas-of-celano_robinson1910:4741-5940"
+  ],
+  "old": [
+   "bede_ecclesiastical-history-english-people_giles1903:464756-466093",
+   "bede_ecclesiastical-history-english-people_giles1903:463830-464755",
+   "bede_ecclesiastical-history-english-people_giles1903:464756-466093",
+   "bede_ecclesiastical-history-english-people_giles1903:329986-330966",
+   "bede_ecclesiastical-history-english-people_giles1903:484617-485820"
+  ],
+  "new": [
+   "bede_ecclesiastical-history-english-people_giles1903:463830-464755",
+   "bede_ecclesiastical-history-english-people_giles1903:464756-466093",
+   "bede_ecclesiastical-history-english-people_giles1903:484617-485820",
+   "bede_ecclesiastical-history-english-people_giles1903:471705-473089",
+   "bede_ecclesiastical-history-english-people_giles1903:464756-466093"
+  ]
+ },
+ "caedmon-02": {
+  "passages": [
+   "bede_opera-historica-v1-historia-abbatum-lat_plummer1896:1472902-1474207",
+   "hoby_diary-1599-1605_meads1930:13700-14668",
+   "bede_ecclesiastical-history-english-people_giles1903:462935-463829",
+   "bede_ecclesiastical-history-english-people_giles1903:463830-464755",
+   "anglo-saxon-chronicle_newly-translated_gomme1909:85823-86879",
+   "bede_opera-historica-v1-historia-abbatum-lat_plummer1896:1474553-1475677",
+   "bede_ecclesiastical-history-english-people_giles1903:468003-468553",
+   "bede_opera-historica-v1-historia-abbatum-lat_plummer1896:1428501-1429338",
+   "bede_ecclesiastical-history-english-people_giles1903:461786-462919"
+  ],
+  "first": [
+   "hoby_diary-1599-1605_meads1930:13700-14668",
+   "bede_opera-historica-v1-historia-abbatum-lat_plummer1896:1474553-1475677",
+   "anglo-saxon-chronicle_newly-translated_gomme1909:85823-86879",
+   "bede_opera-historica-v1-historia-abbatum-lat_plummer1896:1472902-1474207",
+   "bede_opera-historica-v1-historia-abbatum-lat_plummer1896:1428501-1429338"
+  ],
+  "old": [
+   "bede_ecclesiastical-history-english-people_giles1903:461786-462919",
+   "bede_ecclesiastical-history-english-people_giles1903:463830-464755",
+   "bede_ecclesiastical-history-english-people_giles1903:461786-462919",
+   "bede_ecclesiastical-history-english-people_giles1903:463830-464755"
+  ],
+  "new": [
+   "bede_ecclesiastical-history-english-people_giles1903:461786-462919",
+   "bede_ecclesiastical-history-english-people_giles1903:463830-464755",
+   "bede_ecclesiastical-history-english-people_giles1903:462935-463829",
+   "bede_ecclesiastical-history-english-people_giles1903:468003-468553",
+   null
+  ]
+ },
+ "caedmon-03": {
+  "passages": [
+   "bede_ecclesiastical-history-english-people_giles1903:392113-392360",
+   "bede_ecclesiastical-history-english-people_giles1903:349582-350592",
+   "hefele_history-of-the-councils-v4-451-680_clark1895:1287492-1289270",
+   "bede_ecclesiastical-history-english-people_giles1903:338375-339465",
+   "bede_ecclesiastical-history-english-people_giles1903:335937-336922",
+   "bede_ecclesiastical-history-english-people_giles1903:348566-349581",
+   "ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864:800463-801630",
+   "bede_ecclesiastical-history-english-people_giles1903:350608-351952",
+   "bede_ecclesiastical-history-english-people_giles1903:336923-338374"
+  ],
+  "first": [
+   "ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864:800463-801630",
+   "hefele_history-of-the-councils-v4-451-680_clark1895:1287492-1289270",
+   "bede_ecclesiastical-history-english-people_giles1903:338375-339465",
+   "bede_ecclesiastical-history-english-people_giles1903:350608-351952",
+   "bede_ecclesiastical-history-english-people_giles1903:336923-338374"
+  ],
+  "old": [
+   "bede_ecclesiastical-history-english-people_giles1903:336923-338374",
+   "bede_ecclesiastical-history-english-people_giles1903:336923-338374",
+   "bede_ecclesiastical-history-english-people_giles1903:348566-349581",
+   "bede_ecclesiastical-history-english-people_giles1903:349582-350592",
+   "bede_ecclesiastical-history-english-people_giles1903:349582-350592"
+  ],
+  "new": [
+   "bede_ecclesiastical-history-english-people_giles1903:336923-338374",
+   "bede_ecclesiastical-history-english-people_giles1903:336923-338374",
+   "bede_ecclesiastical-history-english-people_giles1903:349582-350592",
+   "bede_ecclesiastical-history-english-people_giles1903:392113-392360",
+   "bede_ecclesiastical-history-english-people_giles1903:335937-336922"
+  ]
+ },
+ "caedmon-04": {
+  "passages": [
+   "bede_ecclesiastical-history-english-people_giles1903:476713-476941",
+   "benedict_rule-of-st-benedict-lat-eng_hunter-blair1907:272472-273573",
+   "bede_ecclesiastical-history-english-people_giles1903:381655-382914",
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:1030555-1032025",
+   "hefele_history-of-the-councils-v3-431-451_clark1883:1167506-1168552",
+   "bede_ecclesiastical-history-english-people_giles1903:473947-475225",
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:1032027-1033792",
+   "clare-assisi_life-of-saint-clare-ascribed-to-thomas-of-celano_robinson1910:162651-164086",
+   "john-of-ephesus_lives-of-the-eastern-saints_brooks1923:828511-829758",
+   "speer_report-on-india-and-persia-of-the-presbyterian-deputation_1922:140488-141277"
+  ],
+  "first": [
+   "clare-assisi_life-of-saint-clare-ascribed-to-thomas-of-celano_robinson1910:162651-164086",
+   "benedict_rule-of-st-benedict-lat-eng_hunter-blair1907:272472-273573",
+   "john-of-ephesus_lives-of-the-eastern-saints_brooks1923:828511-829758",
+   "hefele_history-of-the-councils-v3-431-451_clark1883:1167506-1168552",
+   "speer_report-on-india-and-persia-of-the-presbyterian-deputation_1922:140488-141277"
+  ],
+  "old": [
+   "bede_ecclesiastical-history-english-people_giles1903:473947-475225",
+   "bede_ecclesiastical-history-english-people_giles1903:476713-476941",
+   "bede_ecclesiastical-history-english-people_giles1903:381655-382914",
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:1030555-1032025",
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:1032027-1033792"
+  ],
+  "new": [
+   "bede_ecclesiastical-history-english-people_giles1903:476713-476941",
+   "bede_ecclesiastical-history-english-people_giles1903:473947-475225",
+   "bede_ecclesiastical-history-english-people_giles1903:381655-382914",
+   "bede_ecclesiastical-history-english-people_giles1903:381655-382914"
+  ]
+ },
+ "caedmon-05": {
+  "passages": [
+   "isidore-seville_sententiae-eccl-officiis-historia-gothorum-pl83-lat_migne1860:3831158-3832557",
+   "npnf108_augustine-exposition-psalms:3562630-3563402",
+   "bede_ecclesiastical-history-english-people_giles1903:473090-473930",
+   "morga_sucesos-islas-filipinas_blair-robertson1907:656505-657512",
+   "sachse_music-of-ephrata-cloister-beissel-treatise_1903:32952-34345",
+   "brumbaugh_history-german-baptist-brethren_1899:337884-338317",
+   "bede_ecclesiastical-history-english-people_giles1903:476713-476941"
+  ],
+  "first": [
+   "npnf108_augustine-exposition-psalms:3562630-3563402",
+   "brumbaugh_history-german-baptist-brethren_1899:337884-338317",
+   "sachse_music-of-ephrata-cloister-beissel-treatise_1903:32952-34345",
+   "morga_sucesos-islas-filipinas_blair-robertson1907:656505-657512",
+   "isidore-seville_sententiae-eccl-officiis-historia-gothorum-pl83-lat_migne1860:3831158-3832557"
+  ],
+  "old": [
+   "bede_ecclesiastical-history-english-people_giles1903:473090-473930",
+   "bede_ecclesiastical-history-english-people_giles1903:476713-476941",
+   "bede_ecclesiastical-history-english-people_giles1903:473090-473930",
+   "bede_ecclesiastical-history-english-people_giles1903:473090-473930"
+  ],
+  "new": [
+   "bede_ecclesiastical-history-english-people_giles1903:473090-473930",
+   "bede_ecclesiastical-history-english-people_giles1903:476713-476941",
+   "bede_ecclesiastical-history-english-people_giles1903:473090-473930"
+  ]
+ },
+ "caedmon-06": {
+  "passages": [
+   "bede_ecclesiastical-history-english-people_giles1903:543107-544528",
+   "npnf103_augustine-holy-trinity-doctrinal-moral-treatises:3263833-3265342",
+   "bede_ecclesiastical-history-english-people_giles1903:469631-470872",
+   "gregory-great_dialogues_gardner1911:597153-598340",
+   "bede_ecclesiastical-history-english-people_giles1903:484004-484616",
+   "bede_ecclesiastical-history-english-people_giles1903:470873-471667",
+   "wesley-j_journal-v2_curnock1909:717723-719292",
+   "antliff_life-of-the-venerable-hugh-bourne_1872:519900-521016",
+   "bede_ecclesiastical-history-english-people_giles1903:476713-476941",
+   "bede_ecclesiastical-history-english-people_giles1903:473947-475225",
+   "suso_life-of-blessed-henry-suso_knox1865:441781-443248"
+  ],
+  "first": [
+   "suso_life-of-blessed-henry-suso_knox1865:441781-443248",
+   "npnf103_augustine-holy-trinity-doctrinal-moral-treatises:3263833-3265342",
+   "antliff_life-of-the-venerable-hugh-bourne_1872:519900-521016",
+   "gregory-great_dialogues_gardner1911:597153-598340",
+   "wesley-j_journal-v2_curnock1909:717723-719292"
+  ],
+  "old": [
+   "bede_ecclesiastical-history-english-people_giles1903:476713-476941",
+   "bede_ecclesiastical-history-english-people_giles1903:543107-544528",
+   "bede_ecclesiastical-history-english-people_giles1903:469631-470872",
+   "bede_ecclesiastical-history-english-people_giles1903:470873-471667"
+  ],
+  "new": [
+   "bede_ecclesiastical-history-english-people_giles1903:476713-476941",
+   "bede_ecclesiastical-history-english-people_giles1903:473947-475225",
+   "bede_ecclesiastical-history-english-people_giles1903:484004-484616",
+   "bede_ecclesiastical-history-english-people_giles1903:469631-470872"
+  ]
+ },
+ "caedmon-07": {
+  "passages": [
+   "bede_ecclesiastical-history-english-people_giles1903:478874-480258",
+   "bede_ecclesiastical-history-english-people_giles1903:468554-469630",
+   "hansard_commons-prayer-book-measure_1928:61281-61895",
+   "bede_ecclesiastical-history-english-people_giles1903:574544-575437",
+   "ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864:623093-624500",
+   "npnf110_chrysostom-homilies-matthew:3227243-3229845",
+   "bede_ecclesiastical-history-english-people_giles1903:470873-471667",
+   "john-biclaro-leander-pl72-lat_migne1878:449517-450894",
+   "bede_ecclesiastical-history-english-people_giles1903:478815-478873"
+  ],
+  "first": [
+   "hansard_commons-prayer-book-measure_1928:61281-61895",
+   "bede_ecclesiastical-history-english-people_giles1903:478874-480258",
+   "john-biclaro-leander-pl72-lat_migne1878:449517-450894",
+   "ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864:623093-624500",
+   "npnf110_chrysostom-homilies-matthew:3227243-3229845"
+  ],
+  "old": [
+   "bede_ecclesiastical-history-english-people_giles1903:478815-478873",
+   "bede_ecclesiastical-history-english-people_giles1903:478815-478873",
+   "bede_ecclesiastical-history-english-people_giles1903:468554-469630",
+   "bede_ecclesiastical-history-english-people_giles1903:574544-575437",
+   "bede_ecclesiastical-history-english-people_giles1903:470873-471667"
+  ],
+  "new": [
+   "bede_ecclesiastical-history-english-people_giles1903:478815-478873",
+   "bede_ecclesiastical-history-english-people_giles1903:478815-478873",
+   "bede_ecclesiastical-history-english-people_giles1903:468554-469630"
+  ]
+ },
+ "caedmon-08": {
+  "passages": [
+   "bede_ecclesiastical-history-english-people_giles1903:120093-121101",
+   "ellis_martyr-church-christianity-in-madagascar_1870:780022-780910",
+   "ppts-v2_eucherius-breviary-theodosius-procopius-antoninus_stewart1890-97:383205-383337",
+   "bede_ecclesiastical-history-english-people_giles1903:493798-494718",
+   "marshall_karen-people-of-burma_1922:188950-190165",
+   "origen_opera-omnia-t7-pamphilus-apologia-pg17-grc-lat_migne1857:1353902-1355069",
+   "bede_ecclesiastical-history-english-people_giles1903:492596-493797",
+   "bede_ecclesiastical-history-english-people_giles1903:367993-369010",
+   "wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851:464274-465338",
+   "bede_ecclesiastical-history-english-people_giles1903:118954-120092"
+  ],
+  "first": [
+   "ellis_martyr-church-christianity-in-madagascar_1870:780022-780910",
+   "bede_ecclesiastical-history-english-people_giles1903:493798-494718",
+   "marshall_karen-people-of-burma_1922:188950-190165",
+   "origen_opera-omnia-t7-pamphilus-apologia-pg17-grc-lat_migne1857:1353902-1355069",
+   "ppts-v2_eucherius-breviary-theodosius-procopius-antoninus_stewart1890-97:383205-383337"
+  ],
+  "old": [
+   "bede_ecclesiastical-history-english-people_giles1903:492596-493797",
+   "bede_ecclesiastical-history-english-people_giles1903:120093-121101",
+   "bede_ecclesiastical-history-english-people_giles1903:118954-120092",
+   "bede_ecclesiastical-history-english-people_giles1903:367993-369010"
+  ],
+  "new": [
+   "bede_ecclesiastical-history-english-people_giles1903:492596-493797",
+   "bede_ecclesiastical-history-english-people_giles1903:492596-493797",
+   "wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851:464274-465338",
+   "wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851:464274-465338"
+  ]
+ },
+ "caedmon-09": {
+  "passages": [
+   "boniface_english-correspondence_kylie1911:148293-148374",
+   "bazin_charles-de-foucauld-hermit-and-explorer_keelan1923:369674-370965",
+   "boniface_english-correspondence_kylie1911:92240-93321",
+   "ignatius-loyola_letters-instructions-v1_oleary-goodier1914:31093-31656",
+   "boniface_english-correspondence_kylie1911:148422-149543",
+   "paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863:1034725-1036015",
+   "boniface_english-correspondence_kylie1911:93322-94753",
+   "boniface_english-correspondence_kylie1911:86876-87481",
+   "boniface_english-correspondence_kylie1911:30668-31968",
+   "eugippius_life-of-saint-severinus_robinson1914:197147-197294",
+   "boniface_english-correspondence_kylie1911:76764-77857"
+  ],
+  "first": [
+   "ignatius-loyola_letters-instructions-v1_oleary-goodier1914:31093-31656",
+   "bazin_charles-de-foucauld-hermit-and-explorer_keelan1923:369674-370965",
+   "boniface_english-correspondence_kylie1911:30668-31968",
+   "paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863:1034725-1036015",
+   "eugippius_life-of-saint-severinus_robinson1914:197147-197294"
+  ],
+  "old": [
+   "boniface_english-correspondence_kylie1911:148422-149543",
+   "boniface_english-correspondence_kylie1911:92240-93321",
+   "boniface_english-correspondence_kylie1911:93322-94753",
+   "boniface_english-correspondence_kylie1911:148293-148374",
+   "boniface_english-correspondence_kylie1911:93322-94753"
+  ],
+  "new": [
+   "boniface_english-correspondence_kylie1911:92240-93321",
+   "boniface_english-correspondence_kylie1911:148422-149543",
+   "boniface_english-correspondence_kylie1911:76764-77857",
+   "boniface_english-correspondence_kylie1911:86876-87481",
+   "boniface_english-correspondence_kylie1911:93322-94753"
+  ]
+ },
+ "caedmon-10": {
+  "passages": [
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:1055958-1057514",
+   "bede_ecclesiastical-history-english-people_giles1903:424735-426167",
+   "bede_ecclesiastical-history-english-people_giles1903:353929-355066",
+   "lansdell_through-siberia-5th-ed_sampson-low1883:1380804-1382181",
+   "varthema_travels-of-ludovico-di-varthema_jones-badger1863:430211-430735",
+   "adomnan_life-of-saint-columba_huyshe1905:327519-328502",
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:1120648-1121450",
+   "bede_ecclesiastical-history-english-people_giles1903:325493-326095",
+   "augustine_sermones-1-340-lat_migne-pl38:1695216-1696290",
+   "bede_ecclesiastical-history-english-people_giles1903:493798-494718"
+  ],
+  "first": [
+   "bede_ecclesiastical-history-english-people_giles1903:424735-426167",
+   "lansdell_through-siberia-5th-ed_sampson-low1883:1380804-1382181",
+   "adomnan_life-of-saint-columba_huyshe1905:327519-328502",
+   "augustine_sermones-1-340-lat_migne-pl38:1695216-1696290",
+   "varthema_travels-of-ludovico-di-varthema_jones-badger1863:430211-430735"
+  ],
+  "old": [
+   "bede_ecclesiastical-history-english-people_giles1903:353929-355066",
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:1120648-1121450",
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:1055958-1057514",
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:1055958-1057514",
+   "bede_ecclesiastical-history-english-people_giles1903:493798-494718"
+  ],
+  "new": [
+   "bede_ecclesiastical-history-english-people_giles1903:353929-355066",
+   "bede_ecclesiastical-history-english-people_giles1903:325493-326095",
+   "bede_ecclesiastical-history-english-people_giles1903:325493-326095"
+  ]
+ },
+ "fever-01": {
+  "passages": [
+   "allen-richard_life-experience-and-gospel-labors_1880:91532-92274",
+   "allen-richard_life-experience-and-gospel-labors_1880:69224-70874",
+   "allen-richard_life-experience-and-gospel-labors_1880:72925-73934",
+   "allen-richard_life-experience-and-gospel-labors_1880:89868-91532",
+   "stiles-ezra_literary-diary-v3_dexter1901:1397742-1399263",
+   "stiles-ezra_literary-diary-v3_dexter1901:1374174-1375351",
+   "allen-richard_life-experience-and-gospel-labors_1880:68120-69181",
+   "allen-richard_life-experience-and-gospel-labors_1880:97895-99144",
+   "allen-richard_life-experience-and-gospel-labors_1880:67215-68119",
+   "dwight-timothy_travels-in-new-england-and-new-york-v4_1822:577632-578785",
+   "allen-richard_life-experience-and-gospel-labors_1880:96430-97894"
+  ],
+  "first": [
+   "allen-richard_life-experience-and-gospel-labors_1880:67215-68119",
+   "stiles-ezra_literary-diary-v3_dexter1901:1397742-1399263",
+   "stiles-ezra_literary-diary-v3_dexter1901:1374174-1375351",
+   "allen-richard_life-experience-and-gospel-labors_1880:69224-70874",
+   "dwight-timothy_travels-in-new-england-and-new-york-v4_1822:577632-578785"
+  ],
+  "old": [
+   "allen-richard_life-experience-and-gospel-labors_1880:91532-92274",
+   "allen-richard_life-experience-and-gospel-labors_1880:89868-91532",
+   "allen-richard_life-experience-and-gospel-labors_1880:67215-68119",
+   "allen-richard_life-experience-and-gospel-labors_1880:97895-99144",
+   "allen-richard_life-experience-and-gospel-labors_1880:91532-92274"
+  ],
+  "new": [
+   "allen-richard_life-experience-and-gospel-labors_1880:68120-69181",
+   "allen-richard_life-experience-and-gospel-labors_1880:96430-97894",
+   "allen-richard_life-experience-and-gospel-labors_1880:72925-73934",
+   "allen-richard_life-experience-and-gospel-labors_1880:72925-73934"
+  ]
+ },
+ "fever-02": {
+  "passages": [
+   "allen-richard_life-experience-and-gospel-labors_1880:33774-34275",
+   "wright_centennial-encyclopaedia-of-the-african-methodist-episcopal-church_1916:64348-65854",
+   "payne_history-of-the-african-methodist-episcopal-church-v1_1891:52823-54414",
+   "allen-richard_life-experience-and-gospel-labors_1880:26176-27677",
+   "payne_history-of-the-african-methodist-episcopal-church-v1_1891:269531-271102",
+   "payne_history-of-the-african-methodist-episcopal-church-v1_1891:260359-260455",
+   "allen-richard_life-experience-and-gospel-labors_1880:29527-30076",
+   "payne_history-of-the-african-methodist-episcopal-church-v1_1891:54415-56178",
+   "allen-richard_life-experience-and-gospel-labors_1880:38355-39046",
+   "payne_history-of-the-african-methodist-episcopal-church-v1_1891:260504-261012",
+   "allen-richard_life-experience-and-gospel-labors_1880:39094-40641",
+   "allen-richard_life-experience-and-gospel-labors_1880:24772-26175"
+  ],
+  "first": [
+   "payne_history-of-the-african-methodist-episcopal-church-v1_1891:54415-56178",
+   "wright_centennial-encyclopaedia-of-the-african-methodist-episcopal-church_1916:64348-65854",
+   "payne_history-of-the-african-methodist-episcopal-church-v1_1891:260504-261012",
+   "payne_history-of-the-african-methodist-episcopal-church-v1_1891:269531-271102",
+   "allen-richard_life-experience-and-gospel-labors_1880:39094-40641"
+  ],
+  "old": [
+   "allen-richard_life-experience-and-gospel-labors_1880:24772-26175",
+   "allen-richard_life-experience-and-gospel-labors_1880:26176-27677",
+   "allen-richard_life-experience-and-gospel-labors_1880:29527-30076",
+   "allen-richard_life-experience-and-gospel-labors_1880:33774-34275",
+   "allen-richard_life-experience-and-gospel-labors_1880:38355-39046"
+  ],
+  "new": [
+   "allen-richard_life-experience-and-gospel-labors_1880:24772-26175",
+   "payne_history-of-the-african-methodist-episcopal-church-v1_1891:260359-260455",
+   "allen-richard_life-experience-and-gospel-labors_1880:38355-39046",
+   "payne_history-of-the-african-methodist-episcopal-church-v1_1891:52823-54414",
+   "allen-richard_life-experience-and-gospel-labors_1880:38355-39046"
+  ]
+ },
+ "fever-03": {
+  "passages": [
+   "allen-richard_life-experience-and-gospel-labors_1880:69224-70874",
+   "woodforde_diary-of-a-country-parson-v2_beresford1926:267062-268521",
+   "jesuit-relations_thwaites-v57-fra-eng_1896-1901:426637-427145",
+   "woodforde_diary-of-a-country-parson-v2_beresford1926:165841-166815",
+   "dwight-timothy_travels-in-new-england-and-new-york-v4_1822:577632-578785",
+   "stiles-ezra_literary-diary-v1_dexter1901:214868-216149",
+   "allen-richard_life-experience-and-gospel-labors_1880:95186-96429"
+  ],
+  "first": [
+   "woodforde_diary-of-a-country-parson-v2_beresford1926:267062-268521",
+   "dwight-timothy_travels-in-new-england-and-new-york-v4_1822:577632-578785",
+   "stiles-ezra_literary-diary-v1_dexter1901:214868-216149",
+   "woodforde_diary-of-a-country-parson-v2_beresford1926:165841-166815",
+   "jesuit-relations_thwaites-v57-fra-eng_1896-1901:426637-427145"
+  ],
+  "old": [
+   "allen-richard_life-experience-and-gospel-labors_1880:95186-96429",
+   "allen-richard_life-experience-and-gospel-labors_1880:69224-70874"
+  ],
+  "new": [
+   "allen-richard_life-experience-and-gospel-labors_1880:69224-70874",
+   "allen-richard_life-experience-and-gospel-labors_1880:95186-96429"
+  ]
+ },
+ "fever-04": {
+  "passages": [
+   "allen-richard_life-experience-and-gospel-labors_1880:75976-77642",
+   "allen-richard_life-experience-and-gospel-labors_1880:86842-88461",
+   "allen-richard_life-experience-and-gospel-labors_1880:77642-78334",
+   "philostorgius_ecclesiastical-history_walford1855:112300-113343",
+   "allen-richard_life-experience-and-gospel-labors_1880:75367-75934",
+   "dwight-timothy_travels-in-new-england-and-new-york-v4_1822:577632-578785",
+   "fliedner-life_life-of-pastor-fliedner-of-kaiserswerth_winkworth1867:17967-19309",
+   "allen-richard_life-experience-and-gospel-labors_1880:73935-75366"
+  ],
+  "first": [
+   "allen-richard_life-experience-and-gospel-labors_1880:75367-75934",
+   "fliedner-life_life-of-pastor-fliedner-of-kaiserswerth_winkworth1867:17967-19309",
+   "allen-richard_life-experience-and-gospel-labors_1880:77642-78334",
+   "dwight-timothy_travels-in-new-england-and-new-york-v4_1822:577632-578785",
+   "philostorgius_ecclesiastical-history_walford1855:112300-113343"
+  ],
+  "old": [
+   "allen-richard_life-experience-and-gospel-labors_1880:75367-75934",
+   "allen-richard_life-experience-and-gospel-labors_1880:77642-78334",
+   "allen-richard_life-experience-and-gospel-labors_1880:75367-75934",
+   "allen-richard_life-experience-and-gospel-labors_1880:86842-88461",
+   "allen-richard_life-experience-and-gospel-labors_1880:77642-78334"
+  ],
+  "new": [
+   "allen-richard_life-experience-and-gospel-labors_1880:73935-75366",
+   "allen-richard_life-experience-and-gospel-labors_1880:75367-75934",
+   "allen-richard_life-experience-and-gospel-labors_1880:77642-78334",
+   "allen-richard_life-experience-and-gospel-labors_1880:77642-78334",
+   "allen-richard_life-experience-and-gospel-labors_1880:75976-77642"
+  ]
+ },
+ "fever-05": {
+  "passages": [
+   "hodder_life-and-work-of-seventh-earl-of-shaftesbury-v3_1886:313930-314561",
+   "smith_aggrey-of-africa_1929:240779-241750",
+   "international-review-of-missions_v15_1926:804066-804485",
+   "philadelphia-yearly-meeting_rules-of-discipline-and-christian-advices_1797:277835-279382",
+   "allen-richard_life-experience-and-gospel-labors_1880:77642-78334",
+   "allen-richard_life-experience-and-gospel-labors_1880:24772-26175",
+   "allgemeine-missions-zeitschrift_jg31-deu_berlin1904:1064888-1065957",
+   "allen-richard_life-experience-and-gospel-labors_1880:24084-24770",
+   "allen-richard_life-experience-and-gospel-labors_1880:109028-109214",
+   "moreau-de-saint-mery_description-partie-francaise-saint-domingue-t1-fra_1797:2413744-2414917",
+   "allen-richard_life-experience-and-gospel-labors_1880:85601-86841"
+  ],
+  "first": [
+   "international-review-of-missions_v15_1926:804066-804485",
+   "hodder_life-and-work-of-seventh-earl-of-shaftesbury-v3_1886:313930-314561",
+   "smith_aggrey-of-africa_1929:240779-241750",
+   "moreau-de-saint-mery_description-partie-francaise-saint-domingue-t1-fra_1797:2413744-2414917",
+   "allgemeine-missions-zeitschrift_jg31-deu_berlin1904:1064888-1065957"
+  ],
+  "old": [
+   "allen-richard_life-experience-and-gospel-labors_1880:85601-86841",
+   "allen-richard_life-experience-and-gospel-labors_1880:24772-26175",
+   "allen-richard_life-experience-and-gospel-labors_1880:109028-109214",
+   "philadelphia-yearly-meeting_rules-of-discipline-and-christian-advices_1797:277835-279382"
+  ],
+  "new": [
+   "allen-richard_life-experience-and-gospel-labors_1880:24084-24770",
+   "allen-richard_life-experience-and-gospel-labors_1880:109028-109214",
+   "allen-richard_life-experience-and-gospel-labors_1880:77642-78334"
+  ]
+ },
+ "fever-06": {
+  "passages": [
+   "allen-richard_life-experience-and-gospel-labors_1880:68120-69181",
+   "baxter-w_life-of-elder-walter-scott_1874:109312-110987",
+   "allen-richard_life-experience-and-gospel-labors_1880:93711-95185",
+   "allen-richard_life-experience-and-gospel-labors_1880:69224-70874",
+   "butcher_story-of-the-church-of-egypt-v2_1897:857885-859128",
+   "paul-of-aleppo_travels-of-macarius-v1_belfour1836:1069098-1070760",
+   "philo_works-v4_yonge1854:283572-283934",
+   "orourke-john_history-of-the-great-irish-famine-of-1847_3rd-ed1902:959940-961557",
+   "allen-richard_life-experience-and-gospel-labors_1880:97895-99144",
+   "allen-richard_life-experience-and-gospel-labors_1880:101582-102731"
+  ],
+  "first": [
+   "paul-of-aleppo_travels-of-macarius-v1_belfour1836:1069098-1070760",
+   "philo_works-v4_yonge1854:283572-283934",
+   "baxter-w_life-of-elder-walter-scott_1874:109312-110987",
+   "butcher_story-of-the-church-of-egypt-v2_1897:857885-859128",
+   "orourke-john_history-of-the-great-irish-famine-of-1847_3rd-ed1902:959940-961557"
+  ],
+  "old": [
+   "allen-richard_life-experience-and-gospel-labors_1880:101582-102731",
+   "allen-richard_life-experience-and-gospel-labors_1880:97895-99144",
+   "allen-richard_life-experience-and-gospel-labors_1880:68120-69181",
+   "allen-richard_life-experience-and-gospel-labors_1880:93711-95185"
+  ],
+  "new": [
+   "allen-richard_life-experience-and-gospel-labors_1880:68120-69181",
+   "allen-richard_life-experience-and-gospel-labors_1880:97895-99144",
+   "allen-richard_life-experience-and-gospel-labors_1880:69224-70874"
+  ]
+ },
+ "fever-07": {
+  "passages": [
+   "asbury_journal-v2_1821:510824-512104",
+   "stone_biography-of-elder-barton-warren-stone_rogers1847:768812-769227",
+   "london-yearly-meeting_extracts-from-minutes-and-advices_1783:374814-375963",
+   "asbury_journal-v2_1821:509847-510823",
+   "edwards_selected-sermons_gardiner1904:272347-273592",
+   "baird-samuel_collection-of-the-acts-deliverances-and-testimonies-presbyterian_1856:3554055-3555677",
+   "allen-richard_life-experience-and-gospel-labors_1880:67215-68119",
+   "allen-richard_life-experience-and-gospel-labors_1880:70874-71634",
+   "calvin_institutes-christian-religion-vol3_beveridge1845:595568-596995"
+  ],
+  "first": [
+   "stone_biography-of-elder-barton-warren-stone_rogers1847:768812-769227",
+   "baird-samuel_collection-of-the-acts-deliverances-and-testimonies-presbyterian_1856:3554055-3555677",
+   "london-yearly-meeting_extracts-from-minutes-and-advices_1783:374814-375963",
+   "calvin_institutes-christian-religion-vol3_beveridge1845:595568-596995",
+   "edwards_selected-sermons_gardiner1904:272347-273592"
+  ],
+  "old": [
+   "asbury_journal-v2_1821:510824-512104",
+   "asbury_journal-v2_1821:509847-510823",
+   "allen-richard_life-experience-and-gospel-labors_1880:67215-68119"
+  ],
+  "new": [
+   "asbury_journal-v2_1821:509847-510823",
+   "asbury_journal-v2_1821:509847-510823",
+   "asbury_journal-v2_1821:510824-512104",
+   "allen-richard_life-experience-and-gospel-labors_1880:70874-71634"
+  ]
+ },
+ "fever-08": {
+  "passages": [
+   "guilday_life-and-times-of-john-carroll-v2_1922:1174656-1176285",
+   "struthers-gavin_history-of-the-relief-church_fullarton1843:1286377-1287879",
+   "allen-richard_life-experience-and-gospel-labors_1880:101582-102731",
+   "muller_narrative-of-the-lords-dealings-pt4_1856:610856-612234",
+   "allen-richard_life-experience-and-gospel-labors_1880:97895-99144",
+   "shea_history-of-the-catholic-church-in-the-united-states-v2_1888:837795-839241",
+   "allen-richard_life-experience-and-gospel-labors_1880:82170-82978",
+   "allen-richard_life-experience-and-gospel-labors_1880:67215-68119",
+   "chalmers_tiyo-soga-a-page-of-south-african-mission-work_1877:261992-262611"
+  ],
+  "first": [
+   "guilday_life-and-times-of-john-carroll-v2_1922:1174656-1176285",
+   "muller_narrative-of-the-lords-dealings-pt4_1856:610856-612234",
+   "shea_history-of-the-catholic-church-in-the-united-states-v2_1888:837795-839241",
+   "struthers-gavin_history-of-the-relief-church_fullarton1843:1286377-1287879",
+   "chalmers_tiyo-soga-a-page-of-south-african-mission-work_1877:261992-262611"
+  ],
+  "old": [
+   "allen-richard_life-experience-and-gospel-labors_1880:97895-99144",
+   "allen-richard_life-experience-and-gospel-labors_1880:101582-102731",
+   "allen-richard_life-experience-and-gospel-labors_1880:82170-82978",
+   "allen-richard_life-experience-and-gospel-labors_1880:67215-68119"
+  ],
+  "new": [
+   "allen-richard_life-experience-and-gospel-labors_1880:97895-99144",
+   "allen-richard_life-experience-and-gospel-labors_1880:97895-99144",
+   "allen-richard_life-experience-and-gospel-labors_1880:82170-82978",
+   "allen-richard_life-experience-and-gospel-labors_1880:67215-68119"
+  ]
+ },
+ "fever-09": {
+  "passages": [
+   "parsons_life-of-saint-colette_1879:419030-419762",
+   "allen-richard_life-experience-and-gospel-labors_1880:83029-84492",
+   "taylor-william_story-of-my-life_ridpath1895:1048119-1049489",
+   "jesuit-relations_thwaites-v19-fra-eng_1896-1901:3457-4703",
+   "allen-richard_life-experience-and-gospel-labors_1880:82170-82978",
+   "bleby_death-struggles-of-slavery_3rd-ed1868:210865-212183"
+  ],
+  "first": [
+   "allen-richard_life-experience-and-gospel-labors_1880:83029-84492",
+   "jesuit-relations_thwaites-v19-fra-eng_1896-1901:3457-4703",
+   "parsons_life-of-saint-colette_1879:419030-419762",
+   "bleby_death-struggles-of-slavery_3rd-ed1868:210865-212183",
+   "taylor-william_story-of-my-life_ridpath1895:1048119-1049489"
+  ],
+  "old": [
+   "allen-richard_life-experience-and-gospel-labors_1880:83029-84492",
+   "allen-richard_life-experience-and-gospel-labors_1880:83029-84492",
+   "allen-richard_life-experience-and-gospel-labors_1880:82170-82978",
+   "allen-richard_life-experience-and-gospel-labors_1880:82170-82978"
+  ],
+  "new": [
+   "allen-richard_life-experience-and-gospel-labors_1880:82170-82978",
+   "allen-richard_life-experience-and-gospel-labors_1880:83029-84492",
+   "allen-richard_life-experience-and-gospel-labors_1880:82170-82978",
+   "allen-richard_life-experience-and-gospel-labors_1880:83029-84492"
+  ]
+ },
+ "fever-10": {
+  "passages": [
+   "propagation-de-la-foi_annales-de-l-association-t4-fra_1830:205853-207315",
+   "asbury_journal-v2_1821:514681-515968",
+   "asbury_journal-v2_1821:513495-514680",
+   "ignatius-loyola_autobiography_oconor1900:58971-60323",
+   "asbury_journal-v2_1821:508567-509846",
+   "wright_centennial-encyclopaedia-of-the-african-methodist-episcopal-church_1916:2001428-2002941",
+   "guilday_life-and-times-of-john-carroll-v2_1922:462971-464244",
+   "winthrop_journal-v1_hosmer1908:558730-559515"
+  ],
+  "first": [
+   "guilday_life-and-times-of-john-carroll-v2_1922:462971-464244",
+   "ignatius-loyola_autobiography_oconor1900:58971-60323",
+   "winthrop_journal-v1_hosmer1908:558730-559515",
+   "wright_centennial-encyclopaedia-of-the-african-methodist-episcopal-church_1916:2001428-2002941",
+   "propagation-de-la-foi_annales-de-l-association-t4-fra_1830:205853-207315"
+  ],
+  "old": [
+   "asbury_journal-v2_1821:513495-514680",
+   "asbury_journal-v2_1821:514681-515968",
+   "asbury_journal-v2_1821:514681-515968",
+   "asbury_journal-v2_1821:508567-509846"
+  ],
+  "new": []
+ },
+ "rome-01": {
+  "passages": [
+   "koch_cyprianische-untersuchungen-deu_1926:63790-65062",
+   "saunders_history-of-the-baptists-of-the-maritime-provinces_1902:305844-307282",
+   "anf05_hippolytus-cyprian-caius-novatian:2290466-2290994",
+   "cyprian_opera-omnia-critical_hartel-csel3-pars1-2:1098790-1100141",
+   "wodrow_history-of-the-sufferings-of-the-church-of-scotland-v2_burns1830:2941189-2942864",
+   "anf05_hippolytus-cyprian-caius-novatian:2293030-2296241",
+   "cyprian_epistulae-lat_hartel1871-csel3-tei:293789-301533"
+  ],
+  "first": [
+   "cyprian_epistulae-lat_hartel1871-csel3-tei:293789-301533",
+   "koch_cyprianische-untersuchungen-deu_1926:63790-65062",
+   "cyprian_opera-omnia-critical_hartel-csel3-pars1-2:1098790-1100141",
+   "saunders_history-of-the-baptists-of-the-maritime-provinces_1902:305844-307282",
+   "wodrow_history-of-the-sufferings-of-the-church-of-scotland-v2_burns1830:2941189-2942864"
+  ],
+  "old": [
+   "anf05_hippolytus-cyprian-caius-novatian:2293030-2296241",
+   "anf05_hippolytus-cyprian-caius-novatian:2290466-2290994"
+  ],
+  "new": [
+   "anf05_hippolytus-cyprian-caius-novatian:2290466-2290994"
+  ]
+ },
+ "rome-02": {
+  "passages": [
+   "anf05_hippolytus-cyprian-caius-novatian:2156197-2157520",
+   "cyprian_de-lapsis-lat_hartel1868-csel3-tei:30358-34144",
+   "anf05_hippolytus-cyprian-caius-novatian:3306545-3307131",
+   "anf05_hippolytus-cyprian-caius-novatian:2525378-2525908",
+   "anf05_hippolytus-cyprian-caius-novatian:2281401-2282176",
+   "cyprian_de-lapsis-lat_hartel1868-csel3-tei:21688-25259",
+   "medhurst_pamphlets-issued-by-the-chinese-insurgents-at-nan-king_1853:193914-195018",
+   "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3:818810-819501",
+   "koch_cyprianische-untersuchungen-deu_1926:753597-755186",
+   "anf05_hippolytus-cyprian-caius-novatian:2291047-2292976",
+   "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808:252659-253852",
+   "cyprian_epistulae-lat_hartel1871-csel3-tei:349786-354076",
+   "koch_cyprianische-untersuchungen-deu_1926:450352-451858"
+  ],
+  "first": [
+   "koch_cyprianische-untersuchungen-deu_1926:753597-755186",
+   "koch_cyprianische-untersuchungen-deu_1926:450352-451858",
+   "medhurst_pamphlets-issued-by-the-chinese-insurgents-at-nan-king_1853:193914-195018",
+   "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3:818810-819501",
+   "collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808:252659-253852"
+  ],
+  "old": [
+   "anf05_hippolytus-cyprian-caius-novatian:2525378-2525908",
+   "anf05_hippolytus-cyprian-caius-novatian:3306545-3307131",
+   "anf05_hippolytus-cyprian-caius-novatian:2291047-2292976",
+   "anf05_hippolytus-cyprian-caius-novatian:2281401-2282176"
+  ],
+  "new": [
+   "anf05_hippolytus-cyprian-caius-novatian:2291047-2292976",
+   "cyprian_epistulae-lat_hartel1871-csel3-tei:349786-354076",
+   "cyprian_de-lapsis-lat_hartel1868-csel3-tei:30358-34144",
+   "anf05_hippolytus-cyprian-caius-novatian:2156197-2157520",
+   "cyprian_de-lapsis-lat_hartel1868-csel3-tei:21688-25259"
+  ]
+ },
+ "rome-03": {
+  "passages": [
+   "dunstan_memorials-of-saint-dunstan-rolls-series-63-lat_stubbs1874:1478494-1479847",
+   "anf05_hippolytus-cyprian-caius-novatian:2156197-2157520",
+   "anf05_hippolytus-cyprian-caius-novatian:2291047-2292976",
+   "anf05_hippolytus-cyprian-caius-novatian:2157574-2159217",
+   "benson_cyprian-his-life-his-times-his-work_1897:523862-525278",
+   "benson_cyprian-his-life-his-times-his-work_1897:525279-526809",
+   "anf05_hippolytus-cyprian-caius-novatian:2521133-2521874",
+   "anf05_hippolytus-cyprian-caius-novatian:2504794-2507239",
+   "anf05_hippolytus-cyprian-caius-novatian:4986328-4986663"
+  ],
+  "first": [
+   "anf05_hippolytus-cyprian-caius-novatian:2504794-2507239",
+   "benson_cyprian-his-life-his-times-his-work_1897:523862-525278",
+   "dunstan_memorials-of-saint-dunstan-rolls-series-63-lat_stubbs1874:1478494-1479847",
+   "benson_cyprian-his-life-his-times-his-work_1897:525279-526809",
+   "anf05_hippolytus-cyprian-caius-novatian:4986328-4986663"
+  ],
+  "old": [
+   "anf05_hippolytus-cyprian-caius-novatian:2157574-2159217",
+   "anf05_hippolytus-cyprian-caius-novatian:2156197-2157520",
+   "anf05_hippolytus-cyprian-caius-novatian:2521133-2521874",
+   "anf05_hippolytus-cyprian-caius-novatian:4986328-4986663"
+  ],
+  "new": [
+   "anf05_hippolytus-cyprian-caius-novatian:2157574-2159217",
+   "anf05_hippolytus-cyprian-caius-novatian:2156197-2157520",
+   "anf05_hippolytus-cyprian-caius-novatian:2291047-2292976"
+  ]
+ },
+ "rome-04": {
+  "passages": [
+   "anf05_hippolytus-cyprian-caius-novatian:3109973-3111712",
+   "cyprian_epistulae-lat_hartel1871-csel3-tei:1493916-1498575",
+   "hefele_history-of-the-councils-v1-to-nicaea_clark1872:245988-247303",
+   "anf05_hippolytus-cyprian-caius-novatian:3108699-3109917",
+   "benson_cyprian-his-life-his-times-his-work_1897:1361867-1363300"
+  ],
+  "first": [
+   "cyprian_epistulae-lat_hartel1871-csel3-tei:1493916-1498575",
+   "hefele_history-of-the-councils-v1-to-nicaea_clark1872:245988-247303",
+   "anf05_hippolytus-cyprian-caius-novatian:3109973-3111712",
+   "benson_cyprian-his-life-his-times-his-work_1897:1361867-1363300",
+   "anf05_hippolytus-cyprian-caius-novatian:3108699-3109917"
+  ],
+  "old": [
+   "anf05_hippolytus-cyprian-caius-novatian:3109973-3111712",
+   "anf05_hippolytus-cyprian-caius-novatian:3108699-3109917"
+  ],
+  "new": [
+   "anf05_hippolytus-cyprian-caius-novatian:3109973-3111712",
+   "anf05_hippolytus-cyprian-caius-novatian:3108699-3109917"
+  ]
+ },
+ "rome-05": {
+  "passages": [
+   "origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836:211801-213158",
+   "suetonius_lives-of-the-twelve-caesars_thomson-forester1909:594334-594855",
+   "world-missionary-conference_edinburgh-1910-v9-history-and-records_1910:261384-261641",
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1476136-1476558",
+   "minucius-felix_octavius-lat_halm1867-csel2-tei:46036-46606",
+   "erasmus_epistles-v3_nichols1917:357339-358795",
+   "minucius-felix_octavius-lat_halm1867-csel2-tei:49652-50071",
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1489541-1491428",
+   "minucius-felix_octavius-lat_halm1867-csel2-tei:45510-45973",
+   "minucius-felix_octavius-lat_halm1867-csel2-tei:50498-50967"
+  ],
+  "first": [
+   "erasmus_epistles-v3_nichols1917:357339-358795",
+   "origen_commentarii-in-epistolam-ad-romanos-libri-1-5-lat_lommatzsch1836:211801-213158",
+   "minucius-felix_octavius-lat_halm1867-csel2-tei:46036-46606",
+   "suetonius_lives-of-the-twelve-caesars_thomson-forester1909:594334-594855",
+   "world-missionary-conference_edinburgh-1910-v9-history-and-records_1910:261384-261641"
+  ],
+  "old": [
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1476136-1476558",
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1476136-1476558",
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1489541-1491428"
+  ],
+  "new": [
+   "minucius-felix_octavius-lat_halm1867-csel2-tei:45510-45973",
+   "minucius-felix_octavius-lat_halm1867-csel2-tei:50498-50967",
+   "minucius-felix_octavius-lat_halm1867-csel2-tei:49652-50071"
+  ]
+ },
+ "rome-06": {
+  "passages": [
+   "anf05_hippolytus-cyprian-caius-novatian:1009699-1012954",
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1615154-1616050",
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1489541-1491428",
+   "liber-pontificalis_book-of-the-popes-v1_loomis1916:35816-36603",
+   "minucius-felix_octavius-lat_waltzing1912:192238-193492",
+   "liber-pontificalis_book-of-the-popes-v1_loomis1916:255677-256894",
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1616109-1617660",
+   "anf05_hippolytus-cyprian-caius-novatian:2157574-2159217",
+   "consett_collection-of-tracts-on-peter-the-great-v2_1729:252775-253876",
+   "procopius_wars-5-6-gothic_dewing1919:147108-147949",
+   "gregory-great_moralia-in-job-books-i-x_bliss1844:643245-644417"
+  ],
+  "first": [
+   "liber-pontificalis_book-of-the-popes-v1_loomis1916:255677-256894",
+   "gregory-great_moralia-in-job-books-i-x_bliss1844:643245-644417",
+   "liber-pontificalis_book-of-the-popes-v1_loomis1916:35816-36603",
+   "consett_collection-of-tracts-on-peter-the-great-v2_1729:252775-253876",
+   "procopius_wars-5-6-gothic_dewing1919:147108-147949"
+  ],
+  "old": [
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1615154-1616050",
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1489541-1491428",
+   "anf05_hippolytus-cyprian-caius-novatian:2157574-2159217",
+   "anf04_tertullian4-minucius-felix-commodian-origen1-2:1616109-1617660"
+  ],
+  "new": [
+   "anf05_hippolytus-cyprian-caius-novatian:2157574-2159217",
+   "anf05_hippolytus-cyprian-caius-novatian:1009699-1012954",
+   "minucius-felix_octavius-lat_waltzing1912:192238-193492"
+  ]
+ },
+ "rome-07": {
+  "passages": [
+   "anf05_hippolytus-cyprian-caius-novatian:2711570-2713306",
+   "anf05_hippolytus-cyprian-caius-novatian:1002685-1003474",
+   "visigothic-code-forum-judicum_scott1910:72402-73578",
+   "anf05_hippolytus-cyprian-caius-novatian:1003535-1005381",
+   "anf03_tertullian:527910-529543",
+   "anf05_hippolytus-cyprian-caius-novatian:1020423-1021983",
+   "balmes_protestantism-and-catholicity-compared_burns1849:2185705-2186942",
+   "visigothic-code-forum-judicum_scott1910:75939-77583"
+  ],
+  "first": [
+   "visigothic-code-forum-judicum_scott1910:72402-73578",
+   "visigothic-code-forum-judicum_scott1910:75939-77583",
+   "balmes_protestantism-and-catholicity-compared_burns1849:2185705-2186942",
+   "anf03_tertullian:527910-529543",
+   "anf05_hippolytus-cyprian-caius-novatian:1003535-1005381"
+  ],
+  "old": [
+   "anf05_hippolytus-cyprian-caius-novatian:1020423-1021983",
+   "anf05_hippolytus-cyprian-caius-novatian:1002685-1003474",
+   "anf05_hippolytus-cyprian-caius-novatian:2711570-2713306"
+  ],
+  "new": [
+   "anf05_hippolytus-cyprian-caius-novatian:1020423-1021983",
+   "anf05_hippolytus-cyprian-caius-novatian:1002685-1003474"
+  ]
+ },
+ "rome-08": {
+  "passages": [
+   "cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v1_1928:397013-398076",
+   "anf05_hippolytus-cyprian-caius-novatian:2093335-2094717",
+   "npnf201_eusebius-church-history-life-of-constantine:2576357-2577615",
+   "anf05_hippolytus-cyprian-caius-novatian:2157574-2159217",
+   "alcuin_opera-omnia-letters_migne-pl100-101_1863:2040579-2041497",
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:4215707-4216978",
+   "van-braght_martyrs-mirror_sohm-elkhart1886:7430452-7432075",
+   "paul-the-deacon_history-of-the-langobards_foulke1907:499412-500772"
+  ],
+  "first": [
+   "acta-sanctorum_martii-tomus-3-lat-grc_palme1865:4215707-4216978",
+   "cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v1_1928:397013-398076",
+   "paul-the-deacon_history-of-the-langobards_foulke1907:499412-500772",
+   "van-braght_martyrs-mirror_sohm-elkhart1886:7430452-7432075",
+   "alcuin_opera-omnia-letters_migne-pl100-101_1863:2040579-2041497"
+  ],
+  "old": [
+   "npnf201_eusebius-church-history-life-of-constantine:2576357-2577615",
+   "anf05_hippolytus-cyprian-caius-novatian:2157574-2159217",
+   "anf05_hippolytus-cyprian-caius-novatian:2093335-2094717"
+  ],
+  "new": [
+   "npnf201_eusebius-church-history-life-of-constantine:2576357-2577615",
+   "anf05_hippolytus-cyprian-caius-novatian:2157574-2159217",
+   "anf05_hippolytus-cyprian-caius-novatian:2093335-2094717"
+  ]
+ },
+ "rome-09": {
+  "passages": [
+   "cyprian_epistulae-lat_hartel1871-csel3-tei:293789-301533",
+   "acta-martyrum-selecta_gebhardt1902:133688-134047",
+   "cyprian_epistulae-lat_hartel1871-csel3-tei:293641-293709",
+   "international-review-of-missions_v17_1928:669103-669958",
+   "anf05_hippolytus-cyprian-caius-novatian:2281401-2282176",
+   "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859:627673-629014",
+   "gerard-john_condition-of-catholics-under-james-i_morris1871:532264-533042",
+   "anf03_tertullian:5396042-5397516",
+   "anf03_tertullian:5388613-5389537",
+   "benson_cyprian-his-life-his-times-his-work_1897:275146-276468"
+  ],
+  "first": [
+   "international-review-of-missions_v17_1928:669103-669958",
+   "gerard-john_condition-of-catholics-under-james-i_morris1871:532264-533042",
+   "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859:627673-629014",
+   "benson_cyprian-his-life-his-times-his-work_1897:275146-276468",
+   "cyprian_epistulae-lat_hartel1871-csel3-tei:293789-301533"
+  ],
+  "old": [
+   "anf03_tertullian:5388613-5389537",
+   "anf03_tertullian:5396042-5397516",
+   "anf05_hippolytus-cyprian-caius-novatian:2281401-2282176"
+  ],
+  "new": [
+   "cyprian_epistulae-lat_hartel1871-csel3-tei:293641-293709",
+   "acta-martyrum-selecta_gebhardt1902:133688-134047"
+  ]
+ },
+ "rome-10": {
+  "passages": [
+   "van-braght_martyrs-mirror_sohm-elkhart1886:1343629-1345057",
+   "overton_the-nonjurors_smith-elder1902:814455-816182",
+   "augustine_sermones-1-340-lat_migne-pl38:1846869-1848105",
+   "van-braght_martyrs-mirror_sohm-elkhart1886:594794-596619",
+   "trumbull_life-story-of-c-i-scofield_1920:8904-10096"
+  ],
+  "first": [
+   "overton_the-nonjurors_smith-elder1902:814455-816182",
+   "van-braght_martyrs-mirror_sohm-elkhart1886:1343629-1345057",
+   "van-braght_martyrs-mirror_sohm-elkhart1886:594794-596619",
+   "augustine_sermones-1-340-lat_migne-pl38:1846869-1848105",
+   "trumbull_life-story-of-c-i-scofield_1920:8904-10096"
+  ],
+  "old": [],
+  "new": []
+ }
+}
