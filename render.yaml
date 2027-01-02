@@ -87,7 +87,7 @@ services:
     runtime: docker
     dockerfilePath: ./engine/Dockerfile
     dockerContext: .
-    plan: standard
+    plan: starter
     healthCheckPath: /health
     domains:
       - app.churchinconversation.com
@@ -195,8 +195,8 @@ services:
       - key: VITE_DEEPER_SITE_ORIGIN
         value: https://churchinconversation.com
 
-  # STAGING: deploys `main` with the same image and Dockerfile, a smaller plan
-  # and its own disk. The two services must never share a disk (SQLite, one
+  # STAGING: deploys `main` with the same image, Dockerfile and plan, and
+  # its own disk. The two services must never share a disk (SQLite, one
   # writer). It may be suspended in the dashboard between releases.
   # `CIC_ENFORCE_ADMISSION` is "0" here on purpose: a built-but-not-yet-
   # admitted world is testable on staging before Mark admits it.

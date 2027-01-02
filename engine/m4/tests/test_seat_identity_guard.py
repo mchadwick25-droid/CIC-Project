@@ -26,7 +26,7 @@ def test_catches_the_exact_staging_repro():
     # Guarding Papnoute's own turn: Papnoute's own label is never in
     # `labels` (self-labeling is out of scope, see the module docstring) -
     # only the Facilitator and the OTHER two seats.
-    labels = [FACILITATOR, THEON_FULL, THEON_BARE, "Chloe (The Scattered Households)", "Chloe"]
+    labels = [FACILITATOR, THEON_FULL, THEON_BARE, "Chloe (The Great Church)", "Chloe"]
     offending = find_seat_identity_violation(text, labels)
     # The Facilitator label opens the text, so it is the first match found
     # - confirms detection fires before any of the impersonated content is

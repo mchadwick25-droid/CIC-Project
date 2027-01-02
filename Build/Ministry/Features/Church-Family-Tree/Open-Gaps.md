@@ -98,3 +98,8 @@ What was still open on 2026-12-31, drawn from the full list of 567 entries, now 
 630. **Athenagoras is listed under Scattered Households, but its timeline does not name him.** The timeline of the retired Greek Apologists told of him. (2026-12-31)
 631. **Alexandria's map card has two tellings of Potamiaena,** the story from its page beside an older one from the world's own record. (2026-12-31)
 632. **Third-Century Anatolia's timeline still has one line on the women forced by the raiders** (canon 1 of Gregory's letter). Mark had that passage left out of the film and the page's text. (2026-12-31)
+633. **The communion Short on Alexandria is labeled "The Great Church · Alexandria, about 250",** but the tree's Great Church ends about 200 and Alexandria is its own tradition. The Short is on `claude/bold-allen-jbkiz3`. (2027-01-02)
+    - 2027-01-02: closed. The Short reads "The Church in Alexandria · about 250".
+634. **The first pilot film shows "Scattered Households" on screen and in its YouTube description.** It is the earlier film of the first tradition, not the one on the page. (2027-01-02)
+635. **The share picture of the tree still shows "The Apologists",** a tradition retired on 2026-12-31 (`cft-website/share/church-family-tree.jpg`). (2027-01-02)
+636. **The YouTube thumbnail of *A Portion for the Absent* carries "Scattered Households".** The poster on the tree page is corrected; the one on YouTube is changed there, by Mark. (2027-01-02)

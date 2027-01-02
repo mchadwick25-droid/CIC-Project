@@ -550,7 +550,7 @@ def test_list_worlds_excludes_the_fixture_and_carries_the_doorway_fields(world_l
     assert {w["world_key"] for w in worlds} == {k for k, v in registry.items() if v.get("kind") == "formation" and v.get("package") and is_built(v)}
 
     pahc = next(w for w in worlds if w["world_key"] == "pahc")
-    assert pahc["display_name"] == "Post-Apostolic Household-Church Christianity"
+    assert pahc["display_name"] == "The Great Church"
     assert pahc["representative"] == {"name": "Chloe"}
     assert pahc["census_id"] == "post-apostolic-house-church"
     assert pahc["horizon"] and "Antioch" in pahc["horizon"]

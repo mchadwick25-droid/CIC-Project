@@ -140,7 +140,7 @@ Coastlines and rivers come from Natural Earth (public domain). They are today’
 
 ## Part 3. The history
 
-**Where it belongs.** A story within the Scattered Households, the tradition whose profile is *A Portion for the Absent*. It can be followed without it.
+**Where it belongs.** A story within the Great Church, the tradition whose profile is *A Portion for the Absent*. It can be followed without it.
 
 **Short titles.** 1 Ap and 2 Ap: Justin's *First* and *Second Apology*. Dial: his *Dialogue with Trypho*. Trial: the *Martyrdom of Justin*, also called the *Acts of Justin*. HE: Eusebius, *Church History*. ANF: *Ante-Nicene Fathers*, volume 1, the English series in which Justin's works stand.
 
