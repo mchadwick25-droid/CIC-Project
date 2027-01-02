@@ -26,6 +26,9 @@ SAY = {  # in release order
     'a-human-being-is-like-a-lyre': 'Montanus, Priscilla and Maximilla prophesied in the second century, in what is now western Turkey. These are some of their words.',
     'a-church-raised-money-to-bring-captives-home': 'About 253, raiders carried off Christians in Roman North Africa. The church at Carthage answered with money and a list of names.',
     'the-philosopher-and-the-old-man-by-the-sea': 'Justin went looking for God among the philosophers. Then, he tells us, he met an old man by the sea.',
+    'what-if-you-missed-communion': 'Around the year 155, Justin told the emperor how Christians worshiped on Sunday, and what the deacons did for those who were not there.',
+    'who-was-allowed-to-take-communion': 'Around the year 155, Justin described how a person came to share the bread and wine: prayer and fasting, the water, and a way of life.',
+    'would-they-take-him-back': 'Alexandria, around 250. Serapion sacrificed to the gods, and begged to be forgiven. Dionysius, his bishop, tells what happened one night.',
 }
 EXTRA = {'taught-by-the-logos': 'The silver ring with the fish is in the J. Paul Getty Museum, 84.AN.1.65: www.getty.edu/art/collection/object/103YKS. Its black-and-white photograph is tinted and set on a plain background.\nThe gold ring with Eros is in the Art Institute of Chicago, 2013.1105: www.artic.edu/artworks/203700',
          'the-church-and-my-family': 'Two of the gravestones are from W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), in the public domain in the United States.',
@@ -51,8 +54,10 @@ def main(root, out):
         d = [say, f'The whole story is in our film “{film}”: https://youtu.be/{YT[slug]}',
              'Explore the Church Family Tree: https://www.churchfamilytree.com',
              f'Sources and picture details: https://www.churchfamilytree.com/video/{slug}']
-        if slug in EXTRA:
+        if slug in EXTRA and (slug != 'taught-by-the-logos' or any('-ring' in p for p in seen)):
             d.append(EXTRA[slug])
+        if key == 'what-if-you-missed-communion':  # a picture from another film
+            d.append('The page of the Gospel of John is Papyrus 90, from Oxyrhynchus in Egypt, late 2nd century, now in Oxford.')
         d.append('No picture was made by AI. Pictures are cropped and move on screen.')
         if free:
             d.append('Photographs under Creative Commons licenses:\n' + '\n'.join(free) + '\nLicenses: creativecommons.org/licenses')

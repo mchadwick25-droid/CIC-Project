@@ -12,7 +12,9 @@ PICK = {  # the shot to use, counted from 0, and its framing
     'why-did-christians-fast-on-wednesday': (8, (.5, .5, 1)), 'the-women-who-went-down-to-the-harbor': (8, (.5, .5, .8)),
     'what-would-a-christian-carve-on-a-ring': (0, (.51, .49, .74)), 'he-spoke-up-and-was-sentenced-to-death': (7, (.5, .24, .75)),
     'what-did-early-christians-put-on-their-gravestones': (1, (.5, .3, .9)), 'a-human-being-is-like-a-lyre': (0, (.55, .45, .9)),
-    'a-church-raised-money-to-bring-captives-home': (0, (.45, .5, 1)), 'the-philosopher-and-the-old-man-by-the-sea': (0, (.5, .27, .95))}
+    'a-church-raised-money-to-bring-captives-home': (0, (.45, .5, 1)), 'the-philosopher-and-the-old-man-by-the-sea': (0, (.5, .27, .95)),
+    'what-if-you-missed-communion': (6, (.52, .3, 1)), 'who-was-allowed-to-take-communion': (0, (.5, .36, .9)),
+    'would-they-take-him-back': (0, (.5, .3, .95))}
 
 
 def best(title):
