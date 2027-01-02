@@ -169,7 +169,7 @@ These bind any text on the tree. A new narrative is still researched afresh from
 
 **Mark's words** (in the Shorts session): "after more research we need to change the name of the first tradition to "The Great Church" that they called themselves and this should be reflected on these and the tree. this is a significant change on the tree and throughout the system, but its the right one." And in this thread: "i think this is just a straight name change, througout the system, but see what else it would impact".
 
-**What changed.** `post-apostolic-house-church` is The Great Church in every name field, in place of "Scattered Households", "The Scattered Households" and "Post-Apostolic Household-Church Christianity". Texts that name the entry follow. The conversation card's second line, which held the formal name, reads "Christian churches of the late first and second centuries". The census is release 74.
+**What changed.** `post-apostolic-house-church` is The Great Church in every name field, in place of "Scattered Households", "The Scattered Households" and "Post-Apostolic Household-Church Christianity". Texts that name the entry follow. The conversation card's second line, which held the formal name, reads "Christian churches of the late first and second centuries". The film's poster and the tree's share picture carry the new name in the image. The census is release 74.
 
 **What stays.** The id, the address, the code `pahc`, the dates, the links and the recordings. "Scattered households" stays where it describes how people lived. Earlier log entries keep the name of their day.
 
