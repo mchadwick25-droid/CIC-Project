@@ -46,7 +46,7 @@ def passage(con, address: str, titles: dict[str, str]) -> dict:
     start = int(span.split("-")[0])
     fid, name, fmt = con.execute("SELECT fid,name,format FROM files WHERE name IN (?,?)", (stem + ".txt", stem + ".xml")).fetchone()
     pid, path = con.execute("SELECT pid,path FROM passages WHERE fid=? AND start=?", (fid, start)).fetchone()
-    raw = (TEXTS / name).read_text(encoding="utf-8", errors="replace", newline="")
+    raw = (TEXTS / name).read_bytes().decode("utf-8", errors="replace")
     near = {p: clean(raw[x:y], fmt != "plain") for p, x, y in
             con.execute('SELECT pid,start,"end" FROM passages WHERE fid=? AND pid BETWEEN ? AND ?', (fid, pid - 1, pid + 1))}
     meta = parse(TEXTS / name).meta

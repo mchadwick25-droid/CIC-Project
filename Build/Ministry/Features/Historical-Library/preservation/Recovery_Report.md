@@ -1,8 +1,8 @@
 # Recovery report: the Historical Library
 
-2027-01-01. Engineering Assignment 1, Preservation and Recovery.
+2027-01-02. Engineering Assignment 1, Preservation and Recovery.
 
-**In short.** The Library is packed, and it was recovered whole from its packages in a sealed-off space. Everything in git is on GitHub. The copy in private storage outside GitHub **is not made yet**: the bucket is ready and empty, and the storage key in this workspace is not allowed to write to it. One change by the account owner opens it (see "Open").
+**In short.** The Library now has a complete private copy outside GitHub, in Cloudflare R2. It was brought back from there into a sealed-off space, and every file, quotation and link checked out. It adds nothing to the bill. What remains unsaved is the finished films, listed below.
 
 ## The packing fault
 
@@ -41,30 +41,39 @@ Two differences from the closeout, both small. One document still gave an older 
 
 | Place | State |
 |---|---|
-| GitHub, branch `claude/friendly-rubin-mfhxoh` | Saved. The exact commit is in each package's `index.json` |
-| Cloudflare R2, bucket `historical-library` | Private, standard storage, **empty** |
+| GitHub, branch `claude/friendly-rubin-mfhxoh` | Saved. The stored copy was made from commit `2dcdb098002539902fab4889922d2eeae2eb738d`; this report and a correction to the guide came after |
+| Cloudflare R2, bucket `historical-library`, folder `v1` | 33 files, 4,004,170,048 bytes. Private, standard storage. Every file matched its original on arrival |
+| The same bucket, folder `guide` | The newest recovery guide, this report and the corrected programs |
 
-**Branches the assets depend on.** The pictures, recordings, research and film files come from `main` (6,087 files) and 117 other branches, listed with their commits in `branches.csv`. All 118 still exist. Until the outside copy is made, deleting one of those branches could lose files. `claude/picture-library` matters most, with 790.
+**Protected.** The `v1` folder is locked with no end date: an attempt to overwrite a file was refused. Public access is off. A later version goes in a new folder. Only the account owner can lift the lock, in the bucket's settings.
 
-**Cost.** Nothing so far. The account holds 0.14 GB. With this copy it would hold about 4.1 GB of the 10 GB that is free each month, and there is room for a second full version. Downloads are free.
+**Branches the assets depend on.** The pictures, recordings, research and film files come from `main` (6,087 files) and 117 other branches, listed with their commits in `branches.csv`. All 118 still exist. The stored copy no longer needs them. Making a new version does, so keep them. `claude/picture-library` matters most, with 790.
+
+**Cost.** No added cost is expected. The account now holds 4.14 GB, and the first 10 GB each month is free. There is room for a second full version. Past 10 GB it is about 2 cents per GB a month. Downloads are free. The upload and the recovery used well under 200 requests, of a million or more that are free each month.
 
 ## The recovery test
 
-Done in a space where the project, its working folders and its installed packages could not be seen, with only Python 3.12 and the archives. **The archives came from this computer, not yet from the storage.**
+Done in a space where the project, its working folders and its installed packages could not be seen, with only Python 3.12. Everything, the recovery program included, was downloaded from the storage.
 
 | Step | Result | Time |
 |---|---|---|
-| Unpack 29 archives and check them | All whole | 53 s |
-| Compare every file with the baseline | All the same | 7 s |
-| Match every quotation to its original | 14,113 of 14,113 | 4 s |
+| Download 29 archives, check and unpack them | All whole | 2 min 27 s |
+| Compare every file with the baseline | All the same | 3 s |
+| Match every quotation to its original | 14,113 of 14,113 | 3 s |
 | Follow every link, asset and witness | None leads nowhere | 1 s |
 | Rebuild the search | 3,424,413 passages, as before | 6 min |
 | Search in English, Latin, French, Russian and Greek | Answers in all | about 0.1 s each; the first takes 20 s |
 | Rebuild the private site | Identical, file for file | 1 s |
 | Alter one letter; remove an original, a picture, an archive | Each one caught | |
 | Put the films' working folders back | 19 of 22 ready to render | |
+| Build the small prototype from the recovered project folder | 42,764 passages, all matching | 18 s |
+| Run the project's own 37 tests there | All pass on Python 3.13; three failed on 3.12 | 3 s |
 
-It needed four processors, about 10 GB of disk for the finished copy, and nothing installed. Rendering needs `ffmpeg` and one Python package. One film was rendered for four seconds as a test.
+From nothing to a working, searchable Library took about nine minutes, on four processors and about 10 GB of disk, with nothing installed.
+
+The test found two gaps in the instructions, both closed. The project's own programs need `numpy` for some searches and for the tests, which the guide had not said. Nine of them also used a feature found only in Python 3.13. They are corrected, pass all 37 tests on 3.12 and 3.13, and are stored in the `guide` folder and on GitHub. The recovery tools themselves were not affected.
+
+ Rendering needs `ffmpeg` and one Python package. One film was rendered for four seconds as a test.
 
 **What the copy alone cannot do:** search by meaning, which needs models from outside; the 1,939 translations and the descriptions are kept as results, and making them again would give different words.
 
@@ -85,11 +94,10 @@ To close this: collect the full files from Mark's computer or YouTube Studio, or
 
 ## Open
 
-1. **The outside copy.** In Cloudflare, under R2, then Manage API tokens, the existing token for `cic-audio` needs `historical-library` added to its buckets, with Object Read & Write. The upload, the lock on the stored version and the recovery from storage then run without further help.
-2. **The repository is public.** GitHub shows it as public, so everything on its branches can be read by anyone.
-3. **The finished films and the Shorts**, as above.
-4. **About 300 recordings changed on `main` today**, after the Library was finished: the same readings at a corrected volume. The preserved copy has the earlier versions. The new ones are on `main`.
-5. **Machine-made work is unchecked by a historian:** descriptions, translations and the 8,503 proposed links.
+1. **The repository is public.** GitHub shows it as public, so everything on its branches can be read by anyone.
+2. **The finished films and the Shorts**, as above.
+3. **About 300 recordings changed on `main` today**, after the Library was finished: the same readings at a corrected volume. The preserved copy has the earlier versions. The new ones are on `main`.
+4. **Machine-made work is unchecked by a historian:** descriptions, translations and the 8,503 proposed links.
 
 ## To recover it
 

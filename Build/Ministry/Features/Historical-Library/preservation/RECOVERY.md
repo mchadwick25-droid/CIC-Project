@@ -4,7 +4,7 @@ Use this if the computer or the session that made the Library is gone. You need 
 
 ## 1. Get permission
 
-The copy is in a private Cloudflare R2 bucket named `historical-library`, in the project's own Cloudflare account. Its folders are versions, such as `v1`. The account owner opens the Cloudflare dashboard, goes to **R2 Object Storage**, then **Manage API tokens**, and makes a token with **Object Read only** permission for that one bucket. Cloudflare then shows an Access Key ID and a Secret Access Key. The owner also gives you the account ID.
+The copy is in a private Cloudflare R2 bucket named `historical-library`, in the project's own Cloudflare account. Its folders are versions, such as `v1`, and `guide`, which holds the newest copy of these instructions. The account owner opens the Cloudflare dashboard, goes to **R2 Object Storage**, then **Manage API tokens**, and makes a token with **Object Read only** permission for that one bucket. Cloudflare then shows an Access Key ID and a Secret Access Key. The owner also gives you the account ID.
 
 Put the two keys in your terminal. Do not write them in a file:
 
@@ -20,7 +20,7 @@ Without keys, the owner can download the archives and `index.json` from the dash
 
 ## 2. Bring it back
 
-Download `recover.py` and `baseline.json` from the same version folder, or take them from GitHub (`Sandbox/historical-library/portable/recover.py` and this folder). Then run:
+Download `recover.py` and `baseline.json` from the `v1` folder, or take them from GitHub (`Sandbox/historical-library/portable/recover.py` and this folder). Then run:
 
 ```bash
 python3 recover.py fetch --to library-back --account ACCOUNT_ID --bucket historical-library --version v1
@@ -83,9 +83,9 @@ Rendering it needs `ffmpeg` and the Python package `pillow`. The steps are in th
 
 ## 4. Go on working
 
-The branch `claude/friendly-rubin-mfhxoh` on GitHub holds the same programs and documents, with their history. Without GitHub, `source/data` is the project folder. Copy `library/data/originals` into its `cic/texts`, and every program runs as `D_Running_the_Experiments.md` says. Those need the package `PyYAML`, and the tests need `pytest`.
+The branch `claude/friendly-rubin-mfhxoh` on GitHub holds the same programs and documents, with their history. Without GitHub, `source/data` is the project folder. Copy `library/data/originals` into its `cic/texts`, and every program runs as `D_Running_the_Experiments.md` says. Those need the package `PyYAML`. The prototype's search and the tests also need `numpy`, and the tests need `pytest`. The programs inside `v1` need Python 3.13. The corrected ones, in `guide/programs.tar.gz` and on GitHub, also run on 3.12.
 
-Searching by meaning also needs packages and models from outside. They are not in this copy: `numpy`, `model2vec`, `torch`, `transformers` and `sentence-transformers`, and the models named in `hl/embed.py` and `hl/meaning.py`. Word search needs none of them.
+Searching by meaning also needs packages and models from outside. They are not in this copy: `model2vec`, `torch`, `transformers` and `sentence-transformers`, and the models named in `hl/embed.py` and `hl/meaning.py`. Word search needs none of them.
 
 ## Making the next version
 

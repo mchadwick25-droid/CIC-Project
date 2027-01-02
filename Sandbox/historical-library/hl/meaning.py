@@ -40,7 +40,7 @@ def one(job) -> int:
     rows = sqlite3.connect(db).execute('SELECT pid,start,"end" FROM passages WHERE fid=? ORDER BY pid', (fid,)).fetchall()
     if not rows:
         return 0
-    raw = (TEXTS / name).read_text(encoding="utf-8", errors="replace", newline="")
+    raw = (TEXTS / name).read_bytes().decode("utf-8", errors="replace")
     v = small(model().encode([clean(raw[a:b], fmt != "plain") for _, a, b in rows]))
     out = np.load(path, mmap_mode="r+")
     out[rows[0][0] - 1:rows[-1][0]] = v

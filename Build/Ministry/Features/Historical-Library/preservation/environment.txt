@@ -1,15 +1,15 @@
 What the work was done with. Only Python is needed to recover and use the Library.
 
-Python 3.13.18 with SQLite 3.55.0 (FTS5). Python 3.12 is the earliest that will do.
+Python 3.13.18 with SQLite 3.55.0 (FTS5). Python 3.12 is the earliest that will do; the project's programs inside the stored version v1 need 3.13.
 git 2.43.0
 Linux x86_64, 4 processors, 15 GB of memory
 
 For the project's own programs and tests:
 PyYAML 6.0.5
+numpy 2.6.0
 pytest 9.2.0
 
 For searching by meaning only (with models fetched from outside):
-numpy 2.6.0
 model2vec 0.13.0
 torch 2.16.0+cpu
 transformers 5.27.1

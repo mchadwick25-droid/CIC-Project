@@ -62,7 +62,7 @@ elif a.cmd == "sheets":
         start = int(f["address"].rsplit(":", 1)[1].split("-")[0])
         fid, fmt = con.execute("SELECT fid,format FROM files WHERE name=?", (e["file"],)).fetchone()
         pid = con.execute("SELECT pid FROM passages WHERE fid=? AND start=?", (fid, start)).fetchone()[0]
-        raw = (TEXTS / e["file"]).read_text(encoding="utf-8", errors="replace", newline="")
+        raw = (TEXTS / e["file"]).read_bytes().decode("utf-8", errors="replace")
         lines = [f"BOOK {json.dumps({x: e.get(x) for x in ('title', 'author', 'editor', 'written', 'printed', 'voice', 'languages', 'summary', 'caution')}, ensure_ascii=False)}",
                  f"CHOSEN BECAUSE {f['what']} {f['why']}", ""]
         spans = {}
@@ -88,7 +88,7 @@ else:
         spans = json.loads((a.home / "sheets" / f"{f.stem}.json").read_text())
         d |= fixed
         first, last = spans[str(d["from"])], spans[str(d["to"])]
-        raw = (TEXTS / e["file"]).read_text(encoding="utf-8", errors="replace", newline="")
+        raw = (TEXTS / e["file"]).read_bytes().decode("utf-8", errors="replace")
         rows.append({"book": e["id"], "address": f"{e['id']}:{first[0]}-{last[1]}", "original": clean(raw[first[0]:last[1]], formats[e["file"]] != "plain"),
                      "check": check["verdict"], "english": d["english"], "themes": d["themes"],
                      **{x: plain(d[x]) for x in ("headline", "who", "when", "where", "setting", "limits")}})

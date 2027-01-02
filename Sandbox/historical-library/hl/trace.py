@@ -36,7 +36,7 @@ def records():
 
 @lru_cache(maxsize=8)
 def text_of(name: str):
-    raw = (TEXTS / name).read_text(encoding="utf-8", errors="replace", newline="")
+    raw = (TEXTS / name).read_bytes().decode("utf-8", errors="replace")
     return raw, [0, *(m.end() for m in re.finditer("\n", raw)), len(raw) + 1]
 
 

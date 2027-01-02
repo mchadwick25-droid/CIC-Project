@@ -58,7 +58,7 @@ if a.cmd == "pick":
         out = []
         for n, p in enumerate(picked[i:i + 20], i):
             title, fmt = con.execute("SELECT title,format FROM files WHERE name=?", (p["file"],)).fetchone()
-            raw = (TEXTS / p["file"]).read_text(encoding="utf-8", errors="replace", newline="")
+            raw = (TEXTS / p["file"]).read_bytes().decode("utf-8", errors="replace")
             out.append(f"PASSAGE {n} | {title[:140]} | {p['lang']}")
             for q, s, e in con.execute('SELECT p.pid,p.start,p."end" FROM passages p JOIN files f USING(fid) WHERE f.name=? AND pid BETWEEN ? AND ?', (p["file"], p["pid"] - 1, p["pid"] + 1)):
                 out.append(f"{'THE PASSAGE' if q == p['pid'] else 'before' if q < p['pid'] else 'after'}: {clean(raw[s:e], fmt != 'plain')}")

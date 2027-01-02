@@ -70,7 +70,7 @@ def show(db: Path, address: str) -> dict:
     con = sqlite3.connect(db)
     fid, name, fmt, title = con.execute("SELECT fid,name,format,title FROM files WHERE name IN (?,?)", (stem + ".txt", stem + ".xml")).fetchone()
     path = con.execute("SELECT path FROM passages WHERE fid=? AND start=?", (fid, a)).fetchone()[0]
-    raw = (TEXTS / name).read_text(encoding="utf-8", errors="replace", newline="")
+    raw = (TEXTS / name).read_bytes().decode("utf-8", errors="replace")
     return {"ref": address, "title": title, "section": path, "text": clean(raw[a:b], fmt != "plain")}
 
 

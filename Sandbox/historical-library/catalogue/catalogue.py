@@ -134,7 +134,7 @@ def headings(rows: list) -> list[str]:
 
 
 def sheet(fid: int, name: str, fmt: str) -> str:
-    raw = (TEXTS / name).read_text(encoding="utf-8", errors="replace", newline="")
+    raw = (TEXTS / name).read_bytes().decode("utf-8", errors="replace")
     rows = con.execute('SELECT pid,start,"end",path FROM passages WHERE fid=? ORDER BY pid', (fid,)).fetchall()
     texts = Texts(raw, rows, fmt != "plain")
     inv = inventory[name]
@@ -181,7 +181,7 @@ else:
         if bad := problems(d, keys):
             wrong[fid] = bad
             continue
-        raw = (TEXTS / name).read_text(encoding="utf-8", errors="replace", newline="")
+        raw = (TEXTS / name).read_bytes().decode("utf-8", errors="replace")
         for x in d.get("finds", []):
             s, e = keys[str(x.pop("n"))]
             x |= {"address": f"{Path(name).stem}:{s}-{e}", "text": clean(raw[s:e], fmt != "plain")}

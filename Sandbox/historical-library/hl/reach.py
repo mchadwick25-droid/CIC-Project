@@ -73,7 +73,7 @@ class Library:
     def show(self, pid: int) -> dict:
         name, fmt, title, a, b, path = self.con.execute("""SELECT f.name,f.format,f.title,p.start,p."end",p.path FROM passages p JOIN files f USING(fid)
             WHERE p.pid=?""", (pid,)).fetchone()
-        raw = (TEXTS / name).read_text(encoding="utf-8", errors="replace", newline="")
+        raw = (TEXTS / name).read_bytes().decode("utf-8", errors="replace")
         return {"ref": ref(Path(name).stem, a, b), "title": title, "section": path, "text": clean(raw[a:b], fmt != "plain")}
 
 

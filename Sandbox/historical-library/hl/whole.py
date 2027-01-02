@@ -63,7 +63,7 @@ def search(db: Path, q: str, k: int):
              (SELECT rowid,bm25(fts,1.0,0.3) s FROM fts WHERE fts MATCH ? ORDER BY s LIMIT ?) r
              JOIN passages p ON p.pid=r.rowid JOIN files f ON f.fid=p.fid ORDER BY r.s"""
     for name, fmt, title, a, b, path in con.execute(sql, (" OR ".join(f'"{w}"' for w in words), k)):
-        raw = (TEXTS / name).read_text(encoding="utf-8", errors="replace", newline="")
+        raw = (TEXTS / name).read_bytes().decode("utf-8", errors="replace")
         yield {"ref": ref(Path(name).stem, a, b), "title": title, "section": path, "text": clean(raw[a:b], fmt != "plain")}
 
 

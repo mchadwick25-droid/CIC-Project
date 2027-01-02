@@ -4,7 +4,7 @@ The code is in `Sandbox/historical-library/`. It reads `cic/texts` and writes on
 
 ## Set up
 
-Word search needs Python 3.11 and PyYAML only. Meaning search also needs `torch`, `transformers`, `sentence-transformers` and `numpy`, plus a 2.3 GB model download.
+Word search needs Python 3.12 and PyYAML. The prototype's comparisons and the tests also need `numpy`. Meaning search also needs `torch`, `transformers`, `sentence-transformers` and `numpy`, plus a 2.3 GB model download.
 
 Run everything from `Sandbox/historical-library`, with `W` as your working folder.
 
